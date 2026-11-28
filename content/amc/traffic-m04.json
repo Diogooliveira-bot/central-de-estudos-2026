@@ -1,0 +1,88 @@
+{
+  "id": "traffic-m04",
+  "title": "AMC — CTB: estrutura, circulação, fiscalização e responsabilidades",
+  "discipline": "Legislação de Trânsito",
+  "verifiedAt": "2026-11-28",
+  "sources": [
+    {
+      "title": "Código de Trânsito Brasileiro — texto compilado oficial",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    },
+    {
+      "title": "Lei nº 14.599/2023 — alterações do CTB e competências",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14599.htm"
+    },
+    {
+      "title": "SENATRAN — resoluções vigentes do CONTRAN",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    },
+    {
+      "title": "Edital nº 172/2023 — referência histórica",
+      "url": "https://concursos.fortaleza.ce.gov.br/images/banners/EDITAL_172_2023_AMC_Final_31_08_2023.pdf"
+    }
+  ],
+  "review": [
+    {
+      "title": "O que é o CTB e quem cuida do trânsito",
+      "html": "<p><strong>O que é o CTB?</strong> É a lei que organiza o trânsito no Brasil. Ela explica como pessoas, veículos e órgãos devem agir nas vias.</p><p><strong>Para que serve?</strong> Para reduzir riscos, definir regras e dizer quem pode fiscalizar cada situação.</p><p>O Sistema Nacional de Trânsito reúne órgãos da União, dos Estados, do Distrito Federal e dos Municípios. Cada órgão tem tarefas próprias. O CONTRAN cria regras técnicas dentro dos limites da lei. A SENATRAN executa tarefas nacionais. DETRANs cuidam de assuntos de veículos e condutores em sua área. Órgãos municipais atuam nas vias sob sua responsabilidade, conforme o CTB.</p><p><strong>Exemplo:</strong> numa rua municipal, o agente verifica primeiro se o órgão tem competência para fiscalizar aquele fato naquele local.</p><p><strong>Pegadinha:</strong> dizer que “todo órgão de trânsito pode fazer tudo” está errado. É preciso conferir atribuição, local e eventual convênio.</p><details><summary>Check rápido</summary><p>Por que é importante saber qual órgão atua?</p><p><strong>Resposta:</strong> porque cada órgão tem competências e limites próprios.</p></details>"
+    },
+    {
+      "title": "Veículos, condutores e documentos",
+      "html": "<p>O CTB também estabelece regras para veículos e pessoas que dirigem. O veículo precisa estar registrado e licenciado quando a lei exigir. O condutor precisa estar habilitado para a categoria e situação correspondentes.</p><p><strong>Registro</strong> é a inclusão do veículo no cadastro. <strong>Licenciamento</strong> é a autorização anual para circular, depois de atendidas as exigências legais. <strong>CNH</strong> é o documento que comprova a habilitação do condutor.</p><p>As regras de aprendizagem, exames e emissão da habilitação mudam por lei e resolução. O edital histórico cita normas antigas; para a regra atual, o material AMC indica a Resolução 1.020/2025. Os módulos de trânsito M01 e M02 também explicam identificação, placas, modificações e equipamentos.</p><p><strong>Exemplo:</strong> numa abordagem, não basta olhar se existe um documento no celular. O agente precisa conferir os dados e a situação nos sistemas permitidos.</p><p><strong>Pegadinha:</strong> registro e licenciamento são etapas diferentes; ter um não prova automaticamente o outro.</p><details><summary>Check rápido</summary><p>Qual é a diferença entre registrar e licenciar?</p><p><strong>Resposta:</strong> registrar inclui no cadastro; licenciar autoriza a circulação periódica após os requisitos.</p></details>"
+    },
+    {
+      "title": "Circulação, sinalização e cuidado com as pessoas",
+      "html": "<p>As regras de circulação dizem como dividir a via com segurança. O CTB manda dirigir com atenção, manter controle do veículo e respeitar sinalização e preferência.</p><p><strong>Sinalização</strong> é a comunicação feita por placas, semáforos, marcas no chão, gestos e dispositivos. Se sinais entrarem em conflito, o CTB estabelece uma ordem de prevalência. O agente deve observar a sinalização concreta e não inventar uma regra que não esteja indicada.</p><p>O Código dá proteção especial a quem está mais exposto. Em geral, veículos maiores devem proteger os menores; veículos motorizados devem proteger os não motorizados; e todos devem cuidar dos pedestres. Isso não elimina os deveres próprios de cada usuário.</p><p><strong>Exemplo:</strong> ao ver uma pessoa começar a atravessar na faixa, o condutor deve reduzir e respeitar a preferência prevista em lei.</p><p><strong>Pegadinha:</strong> a regra de preferência não autoriza ignorar semáforo ou placa. Primeiro verifique a sinalização e a situação da via.</p><details><summary>Check rápido</summary><p>O que fazer quando houver placa ou semáforo no local?</p><p><strong>Resposta:</strong> considerar a sinalização e aplicar a regra correspondente.</p></details>"
+    },
+    {
+      "title": "Infração, autuação, penalidade e defesa",
+      "html": "<p>Quando alguém descumpre uma regra do CTB, pode haver uma infração. Mas a infração não é a mesma coisa que a multa.</p><p><strong>Autuação</strong> é o registro do fato. <strong>Penalidade</strong> é a consequência aplicada depois do processo. <strong>Medida administrativa</strong> é uma providência prevista em lei para a situação imediata, como retenção ou remoção, quando cabível.</p><p>Depois do registro, há etapas de notificação e possibilidade de defesa e recurso. Cada fase tem prazo e órgão responsável. A JARI julga recursos administrativos na esfera correspondente. O conteúdo Completo do GMF M06 já explica o fluxo; este complemento organiza os conceitos para o edital AMC.</p><p><strong>Exemplo:</strong> o agente registra uma conduta. A autoridade analisa o auto e segue o procedimento de notificação; o condutor pode apresentar defesa nos prazos legais.</p><p><strong>Pegadinha:</strong> o agente que constata o fato não decide sozinho todas as etapas do processo nem a culpabilidade criminal.</p><details><summary>Check rápido</summary><p>Autuação e penalidade são a mesma coisa?</p><p><strong>Resposta:</strong> Não. Autuação registra; penalidade é aplicada em etapa posterior conforme o processo.</p></details>"
+    },
+    {
+      "title": "Infração administrativa e crime de trânsito",
+      "html": "<p>Algumas condutas podem gerar consequência administrativa. Outras também podem ser crime. São coisas diferentes.</p><p><strong>Crime</strong> é uma conduta descrita na lei penal. Para existir, os elementos do crime precisam estar presentes. No CTB, há crimes próprios de trânsito, como conduzir com capacidade psicomotora alterada nas condições previstas no art. 306.</p><p>O mesmo fato pode ter análise administrativa e criminal, mas uma não prova automaticamente a outra. A recusa a procedimento de fiscalização tem consequência administrativa específica. Ela, sozinha, não comprova todos os elementos de um crime.</p><p><strong>Exemplo:</strong> numa ocorrência, o agente registra o que viu e preserva provas; a apuração criminal cabe às autoridades competentes.</p><p><strong>Pegadinha:</strong> não confunda multa, medida administrativa e pena criminal. Cada uma tem base, finalidade e procedimento próprios.</p><details><summary>Check rápido</summary><p>Uma infração administrativa prova automaticamente um crime?</p><p><strong>Resposta:</strong> Não. O crime exige os elementos previstos na lei penal.</p></details>"
+    }
+  ],
+  "complete": [
+    {
+      "title": "Estrutura do CTB, Sistema Nacional de Trânsito e competências",
+      "html": "<p>A Lei 9.503/1997 institui o Código de Trânsito Brasileiro. Os arts. 1º a 25 estruturam o sistema, os órgãos e suas competências. Trânsito é a utilização das vias por pessoas, veículos e animais para circulação, parada, estacionamento e operações de carga ou descarga, conforme o art. 1º, § 1º.</p><p>O SNT compreende órgãos e entidades da União, Estados, Distrito Federal e Municípios e exerce atividades de planejamento, normatização, registro, habilitação, educação, engenharia, operação, fiscalização e julgamento. O art. 7º enumera os componentes; arts. 12, 19, 22, 24, 24-A e 25 distribuem competências. A Lei 14.599/2023 alterou essa distribuição, inclusive quanto a competências concorrentes e privativas.</p><p>O agente deve verificar circunscrição, competência material, integração municipal ao SNT e delegação formal quando houver. Convênio não autoriza atuação fora de seu objeto ou dos limites legais. Competência para constatar e lavrar auto não deve ser confundida com competência para impor penalidade ou julgar recurso.</p><p><strong>Referências:</strong> CTB, arts. 1º a 25; Lei 14.599/2023; Constituição Federal, arts. 23, 30 e 144.</p>"
+    },
+    {
+      "title": "Veículos, identificação, registro e habilitação",
+      "html": "<p>O CTB disciplina classificação e características dos veículos, registro, licenciamento, equipamentos, identificação, habilitação e formação de condutores. A consulta para prova deve combinar o Código atualizado com as resoluções atuais, porque o edital de 2023 menciona atos que foram substituídos.</p><p>Para a AMC, os módulos traffic-m01 e traffic-m02 complementam este capítulo com conteúdo específico sobre identificação veicular, placas, carga, licenciamento, habilitação, veículos novos, modificações, retenção infantil, capacete, vidros, equipamentos e micromobilidade. Use o conteúdo completo desses módulos com o texto atual do CTB e normas vigentes. Resolução 1.020/2025 é a referência atual de formação e habilitação, substituindo a Resolução 789/2020.</p><p>Registro cadastra o veículo; licenciamento autoriza circulação periódica após requisitos legais. A CNH e a Permissão para Dirigir correspondem a condições distintas previstas no CTB. A fiscalização deve conferir categoria, validade e restrições segundo a situação e as regras vigentes.</p><p><strong>Referências:</strong> CTB, arts. 96 a 160; Resoluções CONTRAN 968/2022, 969/2022, 1.020/2025 e demais atos referenciados nos módulos M01 e M02.</p>"
+    },
+    {
+      "title": "Normas gerais de circulação, conduta e sinalização",
+      "html": "<p>Os arts. 26 a 90 do CTB organizam deveres de circulação e conduta, regras de preferência, ultrapassagem, velocidade, parada, estacionamento, uso de luzes, circulação de pedestres e normas de sinalização. A aplicação depende da via, sinalização existente, conduta observada e circunstâncias.</p><p>Os usuários devem evitar atos que criem perigo ou obstáculo e o condutor deve manter controle do veículo e atenção. As regras do art. 29 tratam de circulação, preferência e proteção de usuários vulneráveis. O art. 89 estabelece prevalência da sinalização na ordem legal: ordens do agente, semáforos, sinais e demais normas, conforme a hipótese.</p><p>O edital histórico discrimina normas específicas de sinalização de advertência, velocidade e estacionamento; os módulos M01 e M03 oferecem complementação atual. Uma placa ou marca precisa ser observada no ponto e sentido de circulação correspondentes. A ausência ou deficiência de sinalização pode ser juridicamente relevante.</p><p><strong>Referências:</strong> CTB, arts. 26 a 90; Resoluções CONTRAN 36/1998, 798/2020 e 804/2020, e 965/2022, com alterações vigentes.</p>"
+    },
+    {
+      "title": "Infração, fiscalização, processo e recursos",
+      "html": "<p>Infração é a inobservância de preceito do CTB ou da legislação complementar (art. 161). O art. 280 indica elementos do auto de infração, e os arts. 281 a 290 regulam julgamento e recursos, com atualizações posteriores. O processo deve garantir notificação e oportunidade de defesa nas formas e prazos legais.</p><p>Penalidades estão no art. 256; medidas administrativas, no art. 269 e seguintes. A primeira categoria corresponde a sanções, como multa e suspensão nos casos legais. A segunda reúne providências para regularização ou segurança imediata. Podem coexistir quando autorizadas, mas não são sinônimas.</p><p>O módulo GMF M06 já oferece conteúdo compartilhado sobre o fluxo do auto, penalidades, medidas e competências, incluindo teoria aprofundada. O módulo traffic-m03 complementa os pontos específicos do edital sobre procedimentos de fiscalização. Para uma questão, identifique: fato, enquadramento, agente/órgão competente, prova, formalidade e fase processual.</p><p><strong>Referências:</strong> CTB, arts. 161 a 290; Lei 14.599/2023; Resoluções CONTRAN 985/2022 e 1.031/2026, conforme vigência e tema.</p>"
+    },
+    {
+      "title": "Crimes de trânsito e distinção de responsabilidades",
+      "html": "<p>Os arts. 291 a 312-A tratam dos crimes de trânsito e regras penais e processuais correspondentes. Cada crime exige os elementos descritos em seu tipo. Entre eles estão homicídio e lesão culposos na direção, omissão de socorro, afastamento do local, embriaguez ao volante, violação de suspensão, competição não autorizada e direção sem habilitação com perigo de dano.</p><p>Responsabilidade administrativa, civil e penal pode surgir do mesmo fato, mas cada esfera tem requisitos e procedimento próprios. A infração do art. 165 e o crime do art. 306, por exemplo, não são intercambiáveis. A infração do art. 165-A por recusa a procedimento é distinta da comprovação dos elementos do art. 306.</p><p>O agente municipal registra circunstâncias e atua dentro de sua competência; a autoridade policial e o sistema de Justiça conduzem a apuração criminal conforme a lei. Evite declarar culpabilidade no local ou presumir um crime a partir de infração administrativa.</p><p><strong>Referências:</strong> CTB, arts. 291 a 312-A; Código Penal e Código de Processo Penal nos pontos de aplicação subsidiária previstos em lei; Resolução CONTRAN 1.031/2026.</p>"
+    }
+  ],
+  "reviewCheck": "<ol><li>O que organiza o CTB?</li><li>Qual a diferença entre registro e licenciamento?</li><li>Quais elementos devem ser observados na sinalização?</li><li>Qual a diferença entre autuação e penalidade?</li><li>Uma infração administrativa prova automaticamente um crime?</li></ol>",
+  "leiEmDia": [
+    {
+      "article": "CTB — Lei nº 9.503/1997",
+      "text": "Use o texto compilado do Planalto. O CTB recebeu alterações posteriores ao edital de referência."
+    },
+    {
+      "article": "CTB, arts. 24, 24-A, 89, 161, 256, 269, 280–290 e 291–312-A",
+      "text": "Competências, sinalização, infrações, processo administrativo e crimes, conferidos no texto vigente."
+    }
+  ],
+  "filters": [
+    {
+      "title": "Qconcursos — Código de Trânsito Brasileiro",
+      "url": "https://www.qconcursos.com/questoes-de-concursos/disciplinas/direito-legislacao-de-transito/questoes",
+      "quantity": null,
+      "validated": false,
+      "note": "Filtro amplo. Não disponibilizar até restringir por assunto e validar contagem entre 20 e 100."
+    }
+  ]
+}
