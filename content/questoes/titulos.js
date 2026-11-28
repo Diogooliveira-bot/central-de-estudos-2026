@@ -190,3 +190,4 @@ Object.assign(window.BC_QUESTOES_TITULOS,{
 });
 
 Object.assign(window.BC_QUESTOES_TITULOS,{etica:{1:"Ética Pública — Revisão Guiada",2:"Ética Pública — Conteúdo Completo"}});
+Object.assign(window.BC_QUESTOES_TITULOS,{transito:{1:"AMC Legislação de Trânsito M01 — Revisão Guiada",2:"AMC Legislação de Trânsito M01 — Conteúdo Completo"}});
