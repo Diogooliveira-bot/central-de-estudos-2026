@@ -1558,7 +1558,8 @@
         "m06",
         "traffic-m01",
         "traffic-m02",
-        "traffic-m03"
+        "traffic-m03",
+        "traffic-m04"
       ],
       "syllabus": [
         {
@@ -1572,6 +1573,14 @@
               "status": "approved",
               "scope": "partial",
               "evidence": "O Conteúdo Completo GMF M06 trata SNT, circulação, competências, infrações, penalidades, medidas administrativas e crimes; conteúdo de referência, sem questões AMC e sem pretensão de reproduzir integralmente o CTB."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m04",
+              "title": "Código de Trânsito Brasileiro — guia integrado AMC",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Complementa o material compartilhado GMF M06 com uma primeira aula AMC, articulação dos módulos de trânsito M01–M03 e questões próprias; cobre estrutura, veículos, circulação, sinalização, processo e crimes no escopo do edital histórico. Revisado em 28/11/2026."
             }
           ],
           "currentNorm": "Lei vigente, em texto atualizado até a data da consulta",
