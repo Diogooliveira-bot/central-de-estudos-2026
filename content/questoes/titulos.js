@@ -195,3 +195,5 @@ Object.assign(window.BC_QUESTOES_TITULOS,{transito:{1:"AMC Legislação de Trân
 Object.assign(window.BC_QUESTOES_TITULOS,{transito:{...window.BC_QUESTOES_TITULOS.transito,5:"AMC Legislação de Trânsito M03 — Revisão Guiada",6:"AMC Legislação de Trânsito M03 — Conteúdo Completo"}});
 
 Object.assign(window.BC_QUESTOES_TITULOS,{transito:{...window.BC_QUESTOES_TITULOS.transito,7:"AMC CTB M04 — Revisão Guiada",8:"AMC CTB M04 — Conteúdo Completo"}});
+
+Object.assign(window.BC_QUESTOES_TITULOS,{adm:{...window.BC_QUESTOES_TITULOS.adm,21:"AMC — Regime funcional municipal (Revisão Guiada)",22:"AMC — Regime funcional municipal (Conteúdo Completo)"}});
