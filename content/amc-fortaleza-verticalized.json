@@ -1167,36 +1167,36 @@
               "moduleId": "penal-03",
               "title": "Teoria do Crime",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M03 tipicidade; M04 ilicitude; M05 culpabilidade/erro; M08 punibilidade. Conjunto cobre as categorias requeridas."
+              "scope": "full",
+              "evidence": "Cobertura integral do subassunto tipicidade e estrutura do fato típico no módulo existente. O tópico completo fica atendido pelo conjunto dos módulos M03, M04, M05 e M08, sem duplicar conteúdo. Revisado em 28/11/2026."
             },
             {
               "subjectId": "penal",
               "moduleId": "penal-04",
               "title": "Ilicitude",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M03 tipicidade; M04 ilicitude; M05 culpabilidade/erro; M08 punibilidade. Conjunto cobre as categorias requeridas."
+              "scope": "full",
+              "evidence": "Cobertura integral do subassunto ilicitude e causas de justificação no módulo existente. O tópico completo fica atendido pelo conjunto dos módulos M03, M04, M05 e M08, sem duplicar conteúdo. Revisado em 28/11/2026."
             },
             {
               "subjectId": "penal",
               "moduleId": "penal-05",
               "title": "Culpabilidade e Teoria do Erro",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M03 tipicidade; M04 ilicitude; M05 culpabilidade/erro; M08 punibilidade. Conjunto cobre as categorias requeridas."
+              "scope": "full",
+              "evidence": "Cobertura integral do subassunto culpabilidade, imputabilidade e teoria do erro no módulo existente. O tópico completo fica atendido pelo conjunto dos módulos M03, M04, M05 e M08, sem duplicar conteúdo. Revisado em 28/11/2026."
             },
             {
               "subjectId": "penal",
               "moduleId": "penal-08",
               "title": "Punibilidade e Prescrição",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M03 tipicidade; M04 ilicitude; M05 culpabilidade/erro; M08 punibilidade. Conjunto cobre as categorias requeridas."
+              "scope": "full",
+              "evidence": "Cobertura integral do subassunto punibilidade e prescrição no módulo existente. O tópico completo fica atendido pelo conjunto dos módulos M03, M04, M05 e M08, sem duplicar conteúdo. Revisado em 28/11/2026."
             }
           ],
           "evidence": "M03 tipicidade; M04 ilicitude; M05 culpabilidade/erro; M08 punibilidade. Conjunto cobre as categorias requeridas.",
-          "coverage": "partial"
+          "coverage": "full"
         },
         {
           "id": "amc-penal-04",
