@@ -1575,7 +1575,16 @@
         {
           "id": "amc-transito-02",
           "title": "Resolução CONTRAN nº 24/1998 — identificação de veículos",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ],
           "historicalReference": "Resolução CONTRAN nº 24/1998",
           "legalStatus": "substituída",
           "currentNorm": "Resolução CONTRAN nº 968/2022 — identificação de veículos",
@@ -1584,17 +1593,44 @@
         {
           "id": "amc-transito-03",
           "title": "Resolução CONTRAN nº 26/1998 — transporte de carga em veículos de passageiros",
-          "links": []
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ]
         },
         {
           "id": "amc-transito-04",
           "title": "Resolução CONTRAN nº 36/1998 — sinalização de advertência",
-          "links": []
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ]
         },
         {
           "id": "amc-transito-05",
           "title": "Resolução CONTRAN nº 110/2000 — calendário de renovação do licenciamento",
-          "links": []
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ]
         },
         {
           "id": "amc-transito-06",
@@ -1608,7 +1644,16 @@
         {
           "id": "amc-transito-07",
           "title": "Resolução CONTRAN nº 789/2020 — processo de habilitação",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ],
           "historicalReference": "Resolução CONTRAN nº 789/2020",
           "legalStatus": "revogada",
           "currentNorm": "Resolução CONTRAN nº 1.020/2025 — aprendizagem, habilitação e expedição de documentos de condutores",
@@ -1627,12 +1672,30 @@
         {
           "id": "amc-transito-10",
           "title": "Resolução CONTRAN nº 911/2022 — trânsito de veículos novos",
-          "links": []
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ]
         },
         {
           "id": "amc-transito-11",
           "title": "Resolução CONTRAN nº 916/2022 — modificações em veículos",
-          "links": []
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ]
         },
         {
           "id": "amc-transito-12",
