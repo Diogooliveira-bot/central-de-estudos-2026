@@ -1,5 +1,5 @@
 {
-  "build": "20261128-amc-fortaleza-preedital-v1",
+  "build": "20261128-amc-ethics-m01-v1",
   "files": [
     "/central-v119.html",
     "/ui/discipline-standard.js?v=20261113orient1",
@@ -224,18 +224,18 @@
     "/ui/external-question-filters-v1.js?v=20261119adminonly1",
     "/ui/cpc-approved-layout-v1.css?v=20261115responsive1",
     "/ui/approved-cpc-layout-v1.js?v=20261113orient1",
-    "/ui/study-objectives-catalog-v1.js?v=20261127prf1",
+    "/ui/study-objectives-catalog-v1.js?v=20261128amc-ethics2",
     "/ui/tablet-scale-v1.css?v=20261115responsive1",
     "/ui/auto-scale-v1.css?v=20261115responsive1",
     "/ui/tablet-legibility-v1.css?v=20261121r2",
     "/ui/tablet-scale-v1.js?v=20261117tablet1",
     "/ui/orientation-defaults-v1.js?v=20261113orient2",
     "/ui/orientation-v1.js?v=20261115responsive1",
-    "/ui/study-objectives-v1.js?v=20261128vertical1",
+    "/ui/study-objectives-v1.js?v=20261128amcethics1",
     "/ui/study-objectives-v1.css?v=20261119r1",
     "/content/tjpb-2026-verticalized.js?v=20261020exam1",
     "/content/trt8-2026-verticalized.js?v=20261021multiexam2",
-    "/ui/exam-verticalized-v1.js?v=20261128vertical4",
+    "/ui/exam-verticalized-v1.js?v=20261128vertical6",
     "/ui/exam-verticalized-v1.css?v=20261128vertical2",
     "/ui/available-disciplines-v1.js?v=20261023-remove-labor-disciplines-v1",
     "/ui/home-minimal-a-v1.css?v=20261115responsive1",
@@ -299,7 +299,7 @@
     "/ui/old-questions-removed-v1.js?v=20261123-theory-clean-v2",
     "/ui/old-questions-removed-v1.css?v=20261115-responsive-v15",
     "/ui/questoes-area-v1.css?v=20261121adm-m01-m02-artes1",
-    "/ui/questoes-bank-v1.js?v=20261121gmfobj2",
+    "/ui/questoes-bank-v1.js?v=20261128etica1",
     "/ui/questoes-area-v1.js?v=20261125r1",
     "/ui/questoes-modulo-card-v1.js?v=20261113q7",
     "/central-module-catalog.js?v=20261124concursos4",
@@ -338,6 +338,9 @@
     "/ui/contest-admin-form.js?v=20261124r1",
     "/ui/concursos-catalog-v1.js?v=20261127prf1",
     "/ui/concursos-catalog-v1.css?v=20261123concursos2",
-    "/content/amc-fortaleza-verticalized.json"
+    "/content/amc-fortaleza-verticalized.json",
+    "/ui/amc-course-reader-v1.js?v=20261128r1",
+    "/content/amc/ethics-m01.json",
+    "/ui/amc-course-reader-v1.css?v=20261128r1"
   ]
 }

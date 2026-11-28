@@ -1327,8 +1327,8 @@
     {
       "id": "amc-etica",
       "name": "Noções de Ética",
-      "centralId": null,
-      "coverage": "partial",
+      "centralId": "amc",
+      "coverage": "complete",
       "topics": [
         "Ética, moral e condição humana",
         "Ética e moral diante dos dilemas da vida",
@@ -1341,31 +1341,73 @@
       ],
       "weight": 8,
       "moduleIds": [
-        "adm-01",
-        "adm-05"
+        "ethics-m01",
+        "ethics-m02"
       ],
       "syllabus": [
         {
           "id": "amc-etica-01",
           "title": "Ética, moral e condição humana",
-          "links": []
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ]
         },
         {
           "id": "amc-etica-02",
           "title": "Ética e moral diante dos dilemas da vida",
-          "links": []
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ]
         },
         {
           "id": "amc-etica-03",
           "title": "Princípios éticos e valores",
           "links": [
             {
-              "subjectId": "adm",
-              "moduleId": "adm-01",
-              "title": "Princípios da Administração Pública",
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "O módulo canônico de Direito Administrativo aborda princípios administrativos e legalidade/impessoalidade/moralidade; ele não substitui a discussão de ética, dilemas morais, cidadania e ética profissional prevista no edital."
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
             }
           ]
         },
@@ -1374,20 +1416,20 @@
           "title": "Ética e cidadania no mundo do trabalho",
           "links": [
             {
-              "subjectId": "adm",
-              "moduleId": "adm-01",
-              "title": "Princípios da Administração Pública",
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "O módulo canônico de Direito Administrativo aborda princípios administrativos e legalidade/impessoalidade/moralidade; ele não substitui a discussão de ética, dilemas morais, cidadania e ética profissional prevista no edital."
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
             },
             {
-              "subjectId": "adm",
-              "moduleId": "adm-05",
-              "title": "Agentes Públicos",
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "O módulo de agentes públicos aborda deveres funcionais e regime de atuação; não cobre integralmente ética profissional, responsabilidade ética e cidadania no trabalho."
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
             }
           ]
         },
@@ -1396,20 +1438,20 @@
           "title": "Ética profissional e ética da responsabilidade; cidadania",
           "links": [
             {
-              "subjectId": "adm",
-              "moduleId": "adm-01",
-              "title": "Princípios da Administração Pública",
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "O módulo canônico de Direito Administrativo aborda princípios administrativos e legalidade/impessoalidade/moralidade; ele não substitui a discussão de ética, dilemas morais, cidadania e ética profissional prevista no edital."
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
             },
             {
-              "subjectId": "adm",
-              "moduleId": "adm-05",
-              "title": "Agentes Públicos",
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "O módulo de agentes públicos aborda deveres funcionais e regime de atuação; não cobre integralmente ética profissional, responsabilidade ética e cidadania no trabalho."
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
             }
           ]
         },
@@ -1418,20 +1460,20 @@
           "title": "Ética, conduta, trabalho, trabalhador e organizações contemporâneas; perfil e competências profissionais",
           "links": [
             {
-              "subjectId": "adm",
-              "moduleId": "adm-01",
-              "title": "Princípios da Administração Pública",
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "O módulo canônico de Direito Administrativo aborda princípios administrativos e legalidade/impessoalidade/moralidade; ele não substitui a discussão de ética, dilemas morais, cidadania e ética profissional prevista no edital."
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
             },
             {
-              "subjectId": "adm",
-              "moduleId": "adm-05",
-              "title": "Agentes Públicos",
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "O módulo de agentes públicos aborda deveres funcionais e regime de atuação; não cobre integralmente ética profissional, responsabilidade ética e cidadania no trabalho."
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
             }
           ]
         },
@@ -1440,19 +1482,44 @@
           "title": "Ética e cidadania em uma sociedade contraditória",
           "links": [
             {
-              "subjectId": "adm",
-              "moduleId": "adm-01",
-              "title": "Princípios da Administração Pública",
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "O módulo canônico de Direito Administrativo aborda princípios administrativos e legalidade/impessoalidade/moralidade; ele não substitui a discussão de ética, dilemas morais, cidadania e ética profissional prevista no edital."
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
             }
           ]
         },
         {
           "id": "amc-etica-08",
           "title": "Código de Ética, Conduta e Integridade da Administração Pública Municipal de Fortaleza — Lei Municipal nº 11.360/2023",
-          "links": []
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ]
         }
       ]
     },

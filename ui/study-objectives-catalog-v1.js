@@ -175,7 +175,7 @@
         {id:'amc-adm',title:'Noções de Direito Administrativo',subjectId:'adm',status:'partial',note:'Módulos gerais vinculados; Estatuto de Fortaleza ainda sem vínculo navegável.'},
         {id:'amc-cf',title:'Noções de Direito Constitucional',subjectId:'cf',status:'available',note:'Cinco tópicos vinculados a módulos existentes.'},
         {id:'amc-penal',title:'Noções de Direito Penal e Processual Penal',subjectId:'penal',status:'partial',note:'Módulos existentes vinculados; conferência final do conjunto pendente.'},
-        {id:'amc-etica',title:'Noções de Ética',status:'partial',note:'Aproveita fundamentos de Direito Administrativo; Ética municipal e tópicos específicos seguem em preparação.'},
+        {id:'amc-etica',title:'Noções de Ética',status:'available',note:'Revisão Guiada e Conteúdo Completo próprios, com referência ao Código de Ética Municipal.'},
         {id:'amc-transito',title:'Legislação de Trânsito',status:'partial',note:'CTB e Estatuto municipal têm material relacionado; resoluções do edital exigem revisão de vigência e conteúdo.'},
       ]},
     {id:'exam-tjpa-em-preparacao',area:'judiciaria',

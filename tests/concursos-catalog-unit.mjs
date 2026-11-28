@@ -84,7 +84,7 @@ test('AMC é pré-edital, mantém o programa integral do Anexo II e separa cober
   ]);
   assert.equal(amc.subjects.reduce((total, subject) => total + subject.topics.length, 0), 80);
   assert.equal(amc.subjects.find((subject)=>subject.id==='amc-cf').coverage,'complete');
-  assert.equal(amc.subjects.find((subject)=>subject.id==='amc-etica').coverage,'partial');
+  assert.equal(amc.subjects.find((subject)=>subject.id==='amc-etica').coverage,'complete');
   assert.equal(amc.subjects.find((subject)=>subject.id==='amc-transito').coverage,'partial');
   assert.ok(amc.sources.some((source) => source.url.endsWith('EDITAL_172_2023_AMC_Final_31_08_2023.pdf')));
   assert.equal(amc.sources.filter((source) => source.type === 'retificacao').length, 3);

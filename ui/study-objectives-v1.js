@@ -76,7 +76,7 @@
       if(item?.id!==contestId||!Array.isArray(item.subjects))return null;
       previewContests=[item];
       const goal=catalog.goals['exam-catalog-amc-fortaleza-cargo-1'];
-      if(goal)goal.examSubjects=item.subjects.map(subject=>({id:subject.id,title:subject.name,subjectId:catalog.subjects[subject.centralId]?subject.centralId:null,status:'preparation',note:'Pré-edital; veja os assuntos da referência e os vínculos ainda em auditoria.',topics:subject.topics||[]}));
+      if(goal)goal.examSubjects=item.subjects.map(subject=>{const topics=subject.syllabus||[];const states=topics.map(topic=>(topic.links||[]).some(link=>link.status==='approved'&&link.scope==='full')?'complete':(topic.links||[]).some(link=>link.status==='approved')?'partial':'missing');const status=states.length&&states.every(state=>state==='complete')?'available':states.some(state=>state!=='missing')?'partial':'preparation';return {id:subject.id,title:subject.name,subjectId:catalog.subjects[subject.centralId]?subject.centralId:null,status,note:status==='available'?'Conteúdo conferido e vinculado ao Edital Vertical.':status==='partial'?'Há módulos relacionados; confira o escopo de cada vínculo no Edital Vertical.':'Em preparação.',topics:subject.topics||[]};});
       return item;
     }catch(_){return null;}
   }
