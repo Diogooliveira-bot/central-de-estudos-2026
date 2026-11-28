@@ -1,5 +1,5 @@
 {
-  "build": "20261128-amc-traffic-m02-v1",
+  "build": "20261128-amc-traffic-m03-v1",
   "files": [
     "/central-v119.html",
     "/ui/discipline-standard.js?v=20261113orient1",
@@ -343,6 +343,10 @@
     "/content/amc/ethics-m01.json",
     "/ui/amc-course-reader-v1.css?v=20261128r1",
     "/content/amc/traffic-m01.json",
-    "/content/amc/traffic-m02.json"
+    "/content/amc/traffic-m02.json",
+    "/ui/amc-course-reader-v1.js?v=20261128r4",
+    "/content/amc/traffic-m03.json",
+    "/content/questoes/transito/m05.js",
+    "/content/questoes/transito/m06.js"
   ]
 }
