@@ -26,6 +26,7 @@
   let loading = false;
   let returnFocus = null;
   let contestItems = null;
+  let previewContests = [];
   let selectedContestIds = [];
   try { const ids=JSON.parse(localStorage.getItem(CONTESTS_KEY)||'[]'); if(Array.isArray(ids)) selectedContestIds=ids.filter((id)=>typeof id==='string'&&/^exam-[a-z0-9-]+$/.test(id)).slice(0,10); } catch (_) { /* sem seleção local */ }
   let currentStep = 'areas';
@@ -41,7 +42,8 @@
     })));
   }
   async function loadContestGoals() {
-    if (contestItems || global.__BASE_COMPLETA_PREVIEW_GUEST__ === true) return;
+    if (contestItems) return;
+    if (global.__BASE_COMPLETA_PREVIEW_GUEST__ === true) return;
     try {
       const response = await fetch('/api/concursos', {cache:'no-store',credentials:'same-origin'});
       if (!response.ok) return;
@@ -56,11 +58,27 @@
           id:option.id, type:'exam', group:'Por edital', title:option.name + ' — ' + option.cargo,
           shortLabel:option.name, description:option.status === 'publicado' ? 'Edital publicado; confira o programa por cargo na fonte oficial.' : 'Concurso previsto/autorizado; programa do novo edital ainda não publicado.',
           subjectIds:[...new Set(subjects.map((item) => item.centralId))],
-          examSubjects:option.status === 'publicado' ? (contest?.subjects || []).map((item) => ({id:item.id,title:item.name,subjectId:catalog.subjects[item.centralId] ? item.centralId : null,status:item.centralId ? (item.coverage === 'complete' ? 'available' : item.coverage === 'partial' ? 'partial' : 'preparation') : 'preparation',note:item.centralId ? 'Cobertura inicial; confira os assuntos exigidos para o cargo no edital.' : 'Sem cobertura cadastrada.'})) : [],
+          // Pré-editais podem conter um programa histórico explicitamente identificado.
+          // Exibir esses tópicos no edital vertical sem tratá-los como edital novo/publicado.
+          examSubjects:(contest?.subjects || []).map((item) => ({id:item.id,title:item.name,subjectId:catalog.subjects[item.centralId] ? item.centralId : null,status:item.centralId ? (item.coverage === 'complete' ? 'available' : item.coverage === 'partial' ? 'partial' : 'preparation') : 'preparation',note:item.centralId ? 'Referência de estudo; confira as lacunas do edital vertical.' : 'Em preparação.'})),
         };
       }
       if (currentStep === 'exams' && document.getElementById('studyObjectiveDialog')) renderChooser('exams');
     } catch (_) { /* edital indisponível: os dois objetivos já existentes continuam acessíveis */ }
+  }
+  async function loadPreviewContest(contestId) {
+    if(global.__BASE_COMPLETA_PREVIEW_GUEST__!==true||contestId!=='amc-fortaleza')return null;
+    if(previewContests.length)return previewContests.find(item=>item.id===contestId)||null;
+    try{
+      const response=await fetch('/content/amc-fortaleza-verticalized.json',{cache:'force-cache'});
+      if(!response.ok)return null;
+      const item=await response.json();
+      if(item?.id!==contestId||!Array.isArray(item.subjects))return null;
+      previewContests=[item];
+      const goal=catalog.goals['exam-catalog-amc-fortaleza-cargo-1'];
+      if(goal)goal.examSubjects=item.subjects.map(subject=>({id:subject.id,title:subject.name,subjectId:catalog.subjects[subject.centralId]?subject.centralId:null,status:'preparation',note:'Pré-edital; veja os assuntos da referência e os vínculos ainda em auditoria.',topics:subject.topics||[]}));
+      return item;
+    }catch(_){return null;}
   }
 
   const goal = () => catalog.goals[activeId] || null;
@@ -155,9 +173,19 @@
   }
   async function toggleCatalogContest(contestId,cargoIndex=0) {
     await loadContestGoals();
-    const entry=examOptions().find((option)=>option.contest?.id===contestId && option.id.endsWith('-cargo-'+(cargoIndex+1))) ||
+    const expectedId='exam-catalog-'+contestId+'-cargo-'+(cargoIndex+1);
+    const entry=examOptions().find((option)=>option.id===expectedId) ||
+      examOptions().find((option)=>option.contest?.id===contestId && option.id.endsWith('-cargo-'+(cargoIndex+1))) ||
       examOptions().find((option)=>option.contest?.id===contestId);
     return entry ? toggleContest(entry.id) : false;
+  }
+  async function selectCatalogContest(contestId,cargoIndex=0) {
+    if(global.__BASE_COMPLETA_PREVIEW_GUEST__===true)await loadPreviewContest(contestId);else await loadContestGoals();
+    const expectedId='exam-catalog-'+contestId+'-cargo-'+(cargoIndex+1);
+    const entry=examOptions().find((option)=>option.id===expectedId) ||
+      examOptions().find((option)=>option.contest?.id===contestId && option.id.endsWith('-cargo-'+(cargoIndex+1))) ||
+      examOptions().find((option)=>option.contest?.id===contestId);
+    return entry ? selectObjective(entry.id) : false;
   }
   function objectiveCard(subject, examEntry) {
     const preparation = examEntry.status === 'preparation';
@@ -512,12 +540,13 @@
   document.addEventListener('base-completa-auth-ready', () => { if (!loaded) load(); });
 
   global.CentralStudyObjectives = {
-    catalog, open, setActive, selectObjective, toggleContest, toggleCatalogContest, selectedContestIds:()=>selectedContestIds.slice(), getActive:() => activeId,
+    catalog, open, setActive, selectObjective, toggleContest, toggleCatalogContest, selectCatalogContest, selectedContestIds:()=>selectedContestIds.slice(), getActive:() => activeId,
     hasActiveObjective:() => !!activeId,
     activeSubjectIds, questionDisciplineKeys:activeQuestionKeys,
     async activeContest() {
       await loadContestGoals();
-      return examOptions().find(option=>option.id===activeId)?.contest || null;
+      if(global.__BASE_COMPLETA_PREVIEW_GUEST__===true&&activeId.startsWith('exam-catalog-amc-fortaleza-'))await loadPreviewContest('amc-fortaleza');
+      return examOptions().find(option=>option.id===activeId)?.contest || previewContests.find(item=>activeId.startsWith('exam-catalog-'+item.id+'-cargo-')) || null;
     },
     load, get loaded() { return loaded; },
   };

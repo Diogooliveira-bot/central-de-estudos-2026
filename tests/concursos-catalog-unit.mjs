@@ -69,6 +69,31 @@ test('GMF é prevista e deixa explícito que o conteúdo é referência de 2023'
   assert.ok(gmf.subjects.length >= 9);
 });
 
+test('AMC é pré-edital, mantém o programa integral do Anexo II como referência e não declara cobertura sem conferência', () => {
+  const amc = CONCURSOS_2026_SEED.find((item) => item.id === 'amc-fortaleza');
+  assert.ok(amc);
+  assert.equal(amc.status, 'previsto');
+  assert.equal(amc.noticeNumber, null);
+  assert.match(amc.currentStage, /Pré-edital/);
+  assert.match(amc.currentStage, /172\/2023/);
+  assert.equal(amc.subjects.length, 8);
+  assert.deepEqual(amc.subjects.map((subject) => subject.name), [
+    'Língua Portuguesa','Raciocínio Lógico','Noções de Informática','Noções de Direito Administrativo',
+    'Noções de Direito Constitucional','Noções de Direito Penal e Processual Penal','Noções de Ética','Legislação de Trânsito'
+  ]);
+  assert.equal(amc.subjects.reduce((total, subject) => total + subject.topics.length, 0), 80);
+  assert.ok(amc.subjects.every((subject) => subject.coverage === 'missing'));
+  assert.ok(amc.sources.some((source) => source.url.endsWith('EDITAL_172_2023_AMC_Final_31_08_2023.pdf')));
+  assert.equal(amc.sources.filter((source) => source.type === 'retificacao').length, 3);
+  assert.equal(amc.cargos[0].vacancies, null);
+  assert.equal(amc.board, null);
+  const normalized=normalizeContest(amc);
+  assert.equal(normalized.subjects.reduce((total,subject)=>total+subject.topics.length,0),80);
+  const offline=JSON.parse(readFileSync(new URL('../central-offline-files-v66172.json',import.meta.url),'utf8'));
+  assert.ok(offline.files.includes('/content/amc-fortaleza-verticalized.json'));
+  assert.equal(offline.build,readFileSync(new URL('../sw.js',import.meta.url),'utf8').match(/CACHE='central-(.*?)'/)?.[1]);
+});
+
 test('TCE-CE fica inativo após verificação de fonte antiga; Receita e Banco Central mantêm cargos autorizados', () => {
   const tce = CONCURSOS_2026_SEED.find((item) => item.id === 'tce-ce-monitoramento');
   assert.equal(tce.active, false);

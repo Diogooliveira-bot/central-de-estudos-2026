@@ -85,6 +85,31 @@ test('catálogo TJPB possui dez blocos oficiais e sem links fictícios para prep
   dom.window.close();
 });
 
+test('atalho da AMC está na área de trânsito e permanece marcado como pré-edital', () => {
+  const {dom}=setup(),c=dom.window.CentralStudyObjectiveCatalog;
+  const id='exam-catalog-amc-fortaleza-cargo-1',goal=c.goals[id];
+  assert.ok(c.areas.find(area=>area.id==='transito'));
+  assert.ok(c.examShortcuts.some(item=>item.id===id&&item.area==='transito'));
+  assert.equal(goal.type,'exam');
+  assert.match(goal.description,/Pré-edital/);
+  assert.equal(goal.examSubjects.length,8);
+  assert.ok(goal.examSubjects.every(subject=>subject.status==='preparation'));
+  dom.window.close();
+});
+
+test('prévia convidado carrega o edital AMC do arquivo estático sem consultar APIs', async()=>{
+  const {dom}=setup(),w=dom.window,source=JSON.parse(read('content/amc-fortaleza-verticalized.json'));
+  const requests=[];
+  w.fetch=async url=>{requests.push(String(url));return String(url)==='/content/amc-fortaleza-verticalized.json'?{ok:true,json:async()=>source}:{ok:false};};
+  assert.equal(await w.CentralStudyObjectives.selectCatalogContest('amc-fortaleza'),true);
+  assert.equal(w.CentralStudyObjectives.getActive(),'exam-catalog-amc-fortaleza-cargo-1');
+  const active=await w.CentralStudyObjectives.activeContest();
+  assert.equal(active.id,'amc-fortaleza');
+  assert.equal(active.subjects.reduce((count,subject)=>count+subject.topics.length,0),80);
+  assert.deepEqual(requests,['/content/amc-fortaleza-verticalized.json']);
+  dom.window.close();
+});
+
 test('boas-vindas: três caminhos diretos, carreira e editais em telas separadas',async()=>{
   const storage=makeStorage({'central-v6:done:cf-m01':'1'});
   const {dom}=setup(storage),w=dom.window;
@@ -96,7 +121,7 @@ test('boas-vindas: três caminhos diretos, carreira e editais em telas separadas
   assert.ok(free.compareDocumentPosition(w.document.querySelector('[data-study-careers]')) & 4,'Estudo livre vem primeiro');
   assert.equal(w.document.querySelectorAll('[data-study-area],[data-study-exam]').length,0,'detalhes ficam no caminho escolhido');
   w.document.querySelector('[data-study-exams]').click();
-  assert.equal(w.document.querySelectorAll('[data-study-exam]').length,4,'GMF, PRF, TJPA e TJAL ficam à vista');
+  assert.equal(w.document.querySelectorAll('[data-study-exam]').length,5,'AMC, GMF, PRF, TJPA e TJAL ficam à vista');
   assert.equal(w.document.querySelector('[data-study-exam-request]'),null,'sem pedido ou listagem extra na seleção simplificada');
   w.document.querySelector('[data-study-back]').click();
   w.document.querySelector('[data-study-careers]').click();
@@ -150,6 +175,7 @@ test('editais antigos permanecem carregáveis e novos concursos aparecem na sele
   assert.deepEqual(options.map(x=>x.dataset.studyExam),[
     'exam-catalog-prf-2021-policial-rodoviario-federal-cargo-1',
     'exam-catalog-gmf-fortaleza-monitoramento-cargo-1',
+    'exam-catalog-amc-fortaleza-cargo-1',
     'exam-tjpa-em-preparacao','exam-tjal-em-preparacao',
     'exam-catalog-receita-federal-autorizado-2026-cargo-1',
   ]);
