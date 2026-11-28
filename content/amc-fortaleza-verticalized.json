@@ -22,8 +22,7 @@
   "pending": [
     "Aguardar novo edital oficial para substituir a referência de 2023.",
     "Cobertura pedagógica verificada: os tópicos sem vínculo aprovado continuam em preparação; módulos relacionados têm escopo parcial.",
-    "No bloco de trânsito, Resoluções CONTRAN 24/1998, 432/2013 e 789/2020 da referência histórica foram substituídas/revogadas; conferir texto consolidado vigente antes de produzir questões e Lei em Dia.",
-    "Produzir material específico das Resoluções CONTRAN ainda vigentes listadas no edital histórico, seus atos alteradores e normas substitutas aplicáveis."
+    "Completar a auditoria individual de vigência das demais resoluções do edital histórico e produzir os materiais e questões correspondentes; os quatro apontamentos de status já confirmados estão registrados em legalAudit."
   ],
   "sources": [
     {
@@ -50,6 +49,11 @@
       "type": "retificacao",
       "title": "Terceiro Aditivo ao Edital nº 172/2023",
       "url": "https://concursos.fortaleza.ce.gov.br/images/Terceiro_Aditivo_Edital_172_2023_AMC.pdf"
+    },
+    {
+      "type": "legislacao-vigente",
+      "title": "Base oficial de resoluções do CONTRAN — SENATRAN (consulta de vigência)",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
     }
   ],
   "cargos": [
@@ -1571,7 +1575,11 @@
         {
           "id": "amc-transito-02",
           "title": "Resolução CONTRAN nº 24/1998 — identificação de veículos",
-          "links": []
+          "links": [],
+          "historicalReference": "Resolução CONTRAN nº 24/1998",
+          "legalStatus": "substituída",
+          "currentNorm": "Resolução CONTRAN nº 968/2022 — identificação de veículos",
+          "currentNormUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9682022.pdf/@@download/file"
         },
         {
           "id": "amc-transito-03",
@@ -1591,12 +1599,20 @@
         {
           "id": "amc-transito-06",
           "title": "Resolução CONTRAN nº 432/2013 — fiscalização de alcoolemia",
-          "links": []
+          "links": [],
+          "historicalReference": "Resolução CONTRAN nº 432/2013",
+          "legalStatus": "revogada",
+          "currentNorm": "Resolução CONTRAN nº 1.031/2026 — fiscalização de álcool e outras substâncias psicoativas",
+          "currentNormUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
         },
         {
           "id": "amc-transito-07",
           "title": "Resolução CONTRAN nº 789/2020 — processo de habilitação",
-          "links": []
+          "links": [],
+          "historicalReference": "Resolução CONTRAN nº 789/2020",
+          "legalStatus": "revogada",
+          "currentNorm": "Resolução CONTRAN nº 1.020/2025 — aprendizagem, habilitação e expedição de documentos de condutores",
+          "currentNormUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf"
         },
         {
           "id": "amc-transito-08",
@@ -1646,7 +1662,11 @@
         {
           "id": "amc-transito-17",
           "title": "Resolução CONTRAN nº 985/2022 — Manual Brasileiro de Fiscalização de Trânsito, parte geral, sem fichas de fiscalização",
-          "links": []
+          "links": [],
+          "historicalReference": "Resolução CONTRAN nº 985/2022 — MBFT",
+          "legalStatus": "vigente-com-alteracao",
+          "currentNorm": "Resolução 985/2022 com alterações, inclusive as do art. 14 da Resolução 1.031/2026, vigentes após o prazo de 60 dias da publicação",
+          "currentNormUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10312026.pdf"
         },
         {
           "id": "amc-transito-18",
@@ -1660,5 +1680,44 @@
         }
       ]
     }
-  ]
+  ],
+  "legalAudit": {
+    "checkedAt": "2026-11-28",
+    "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "note": "Os títulos do edital de 2023 são mantidos como referência histórica. Os links e o estudo devem priorizar os atos vigentes e consolidados; esta auditoria inicial não substitui a revisão integral de cada resolução listada.",
+    "items": [
+      {
+        "historicalTopicId": "amc-transito-02",
+        "reference": "Resolução CONTRAN nº 24/1998",
+        "status": "substituída",
+        "currentNorm": "Resolução CONTRAN nº 968/2022 — identificação de veículos",
+        "verifiedBy": "Catálogo oficial da SENATRAN; texto oficial da Resolução 968/2022",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9682022.pdf/@@download/file"
+      },
+      {
+        "historicalTopicId": "amc-transito-06",
+        "reference": "Resolução CONTRAN nº 432/2013",
+        "status": "revogada",
+        "currentNorm": "Resolução CONTRAN nº 1.031/2026 — fiscalização de álcool e outras substâncias psicoativas",
+        "verifiedBy": "Catálogo oficial da SENATRAN e Resolução 1.031/2026",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-07",
+        "reference": "Resolução CONTRAN nº 789/2020",
+        "status": "revogada",
+        "currentNorm": "Resolução CONTRAN nº 1.020/2025 — aprendizagem, habilitação e expedição de documentos de condutores",
+        "verifiedBy": "Catálogo oficial da SENATRAN e Resolução 1.020/2025",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf"
+      },
+      {
+        "historicalTopicId": "amc-transito-17",
+        "reference": "Resolução CONTRAN nº 985/2022 — MBFT",
+        "status": "vigente-com-alteracao",
+        "currentNorm": "Resolução 985/2022 com alterações, inclusive as do art. 14 da Resolução 1.031/2026, vigentes após o prazo de 60 dias da publicação",
+        "verifiedBy": "Catálogo oficial da SENATRAN e art. 14, c/c art. 16, I, da Resolução 1.031/2026",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10312026.pdf"
+      }
+    ]
+  }
 }
