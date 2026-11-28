@@ -1555,7 +1555,10 @@
       ],
       "weight": 18,
       "moduleIds": [
-        "m06"
+        "m06",
+        "traffic-m01",
+        "traffic-m02",
+        "traffic-m03"
       ],
       "syllabus": [
         {
@@ -1648,7 +1651,16 @@
         {
           "id": "amc-transito-06",
           "title": "Resolução CONTRAN nº 432/2013 — fiscalização de alcoolemia",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m03",
+              "title": "Legislação de Trânsito — fiscalização e estacionamento",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo AMC com Revisão Guiada, Conteúdo Completo, Lei em Dia e 20 questões autorais; filtro externo pendente de validação."
+            }
+          ],
           "historicalReference": "Resolução CONTRAN nº 432/2013",
           "legalStatus": "revogada",
           "currentNorm": "Resolução CONTRAN nº 1.031/2026 — fiscalização de álcool e substâncias psicoativas",
@@ -1677,7 +1689,16 @@
         {
           "id": "amc-transito-08",
           "title": "Resolução CONTRAN nº 798/2020 — fiscalização de velocidade",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m03",
+              "title": "Legislação de Trânsito — fiscalização e estacionamento",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo AMC com Revisão Guiada, Conteúdo Completo, Lei em Dia e 20 questões autorais; filtro externo pendente de validação."
+            }
+          ],
           "currentNorm": "Resolução CONTRAN nº 798/2020, alterada pela Resolução nº 804/2020",
           "legalStatus": "vigente-com-alteracao",
           "legalStatusVerifiedAt": "2026-11-28"
@@ -1787,7 +1808,16 @@
         {
           "id": "amc-transito-15",
           "title": "Resolução CONTRAN nº 965/2022 — áreas de estacionamento de veículos",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m03",
+              "title": "Legislação de Trânsito — fiscalização e estacionamento",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo AMC com Revisão Guiada, Conteúdo Completo, Lei em Dia e 20 questões autorais; filtro externo pendente de validação."
+            }
+          ],
           "currentNorm": "Resolução CONTRAN nº 965/2022, alterada pela Resolução nº 1.012/2024",
           "legalStatus": "vigente-com-alteracao",
           "legalStatusVerifiedAt": "2026-11-28"
@@ -1803,7 +1833,16 @@
         {
           "id": "amc-transito-17",
           "title": "Resolução CONTRAN nº 985/2022 — Manual Brasileiro de Fiscalização de Trânsito, parte geral, sem fichas de fiscalização",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m03",
+              "title": "Legislação de Trânsito — fiscalização e estacionamento",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo AMC com Revisão Guiada, Conteúdo Completo, Lei em Dia e 20 questões autorais; filtro externo pendente de validação."
+            }
+          ],
           "historicalReference": "Resolução CONTRAN nº 985/2022 — MBFT",
           "legalStatus": "vigente-com-alteracao",
           "currentNorm": "Resolução nº 985/2022 com alterações pelas Resoluções nº 1.003/2023, 1.009/2024, 1.012/2024 e 1.031/2026",
