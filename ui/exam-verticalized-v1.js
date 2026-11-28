@@ -152,7 +152,7 @@
     // CentralStudyNavigation já conhece os módulos de CF, ADM, Civil, CPC, Penal e CPP.
     const navigation = global.CentralStudyNavigation;
     const gmfReuse=['atual','fortaleza','legesp','dh'].includes(disciplineId);
-    if(disciplineId==='amc' && /^(?:ethics|traffic)-m\d{2}$/.test(moduleId)) {
+    if(disciplineId==='amc' && /^(?:ethics|traffic|admin)-m\d{2}$/.test(moduleId)) {
       close();
       if(!global.AMCCourseReader) {
         try { await loadAMCCourseReader(); } catch(error) { console.error('[Edital AMC] Falha ao carregar leitor',error); open(); return false; }
@@ -168,7 +168,7 @@
       if(!global.GmfCourseReaderV2) {
         if(!gmfReaderLoading) gmfReaderLoading=new Promise((resolve,reject)=>{
           const script=document.createElement('script');
-          script.src='/ui/gmf-course-reader-v2.js?v=20261128r6';
+          script.src='/ui/gmf-course-reader-v2.js?v=20261128r7';
           script.onload=()=>global.GmfCourseReaderV2?resolve(global.GmfCourseReaderV2):reject(new Error('Leitor GMF indisponível.'));
           script.onerror=()=>reject(new Error('Não foi possível carregar o leitor GMF.'));
           document.head.appendChild(script);
@@ -191,7 +191,7 @@
   }
   async function loadAMCCourseReader() {
     const script=document.createElement('script');
-    script.src='/ui/amc-course-reader-v1.js?v=20261128r1';
+    script.src='/ui/amc-course-reader-v1.js?v=20261128r7';
     document.head.appendChild(script);
     await new Promise((resolve,reject)=>{script.onload=resolve;script.onerror=()=>reject(new Error('Leitor AMC indisponível.'));});
     if(!global.AMCCourseReader)throw new Error('Leitor AMC não inicializado.');
@@ -263,7 +263,7 @@
   function readComplete(t){
     const id=t.subjectId,n=moduleNumber(t);if(!n)return false;
     const nn=padded(n),data=global.CentralHomeProgressData||{},read100=k=>Number(storageValue(k))>=100;
-    if(id==='amc'&&/^(?:ethics|traffic)-m\d{2}$/.test(t.moduleId)){const course=t.moduleId,mode=course==='ethics-m02'?'complete':'review',count=course==='traffic-m01'?8:course==='traffic-m02'?6:course==='traffic-m03'?4:course==='traffic-m04'?5:8;return Array.from({length:count},(_,i)=>storageValue('central-v6:amc:'+course+':'+mode+':chapter:'+i+':read')==='1').every(Boolean);}
+    if(id==='amc'&&/^(?:ethics|traffic|admin)-m\d{2}$/.test(t.moduleId)){const course=t.moduleId,mode=course==='ethics-m02'?'complete':'review',count=course==='traffic-m01'?8:course==='traffic-m02'?6:course==='traffic-m03'?4:course==='traffic-m04'?5:course==='admin-m01'?3:8;return Array.from({length:count},(_,i)=>storageValue('central-v6:amc:'+course+':'+mode+':chapter:'+i+':read')==='1').every(Boolean);}
     if(id==='cf'){const m=storageJson('central-v6:cf-native-v2').modules?.[n];return m?.completeRead===true||storageJson('cf_tjce_fcc_guided_v23').weeks?.['w'+n]?.reading===true;}
     if(id==='adm'){const uid=data.admModuleIds?.[n-1]||actualTarget(t).moduleId;return read100('central-v6:adm-native:'+uid+':complete:read');}
     if(id==='cpc'){const prefix=n===8?'central-v6:cpc-m08:':'central-v6:native-reader:cpc:cpc'+n+':chapter:';return completeChapters(data.cpc?.['m'+nn]?.chapters?.complete,prefix+'complete:');}
@@ -329,8 +329,8 @@
         for(const rawTarget of targets){const target=actualTarget(rawTarget);
           const button=safe('button',targetLabel(target),'exam-module-link');button.type='button';button.addEventListener('click',async()=>{
             genericClose();
-            if(target.subjectId==='amc'&&['ethics-m01','ethics-m02'].includes(target.moduleId)){
-              try{if(!global.AMCCourseReader){const s=document.createElement('script');s.src='/ui/amc-course-reader-v1.js?v=20261128r1';document.head.append(s);await new Promise((ok,no)=>{s.onload=ok;s.onerror=no;});}await global.AMCCourseReader?.open(target.moduleId,target.moduleId==='ethics-m02'?'complete':'review');}
+            if(target.subjectId==='amc'&&/^(?:ethics|traffic|admin)-m\\d{2}$/.test(target.moduleId)){
+              try{if(!global.AMCCourseReader){const s=document.createElement('script');s.src='/ui/amc-course-reader-v1.js?v=20261128r7';document.head.append(s);await new Promise((ok,no)=>{s.onload=ok;s.onerror=no;});}await global.AMCCourseReader?.open(target.moduleId,target.moduleId==='ethics-m02'?'complete':'review');}
               catch(error){console.error('[AMC] Não foi possível abrir o módulo',error);}return;
             }
             if(global.BaseCompletaFocusNavigation?.openByModuleId){const ok=await global.BaseCompletaFocusNavigation.openByModuleId(target.subjectId,target.moduleId);if(!ok)global.CentralStudyNavigation?.openContext?.({subject:target.subjectId,module:target.moduleId});}
