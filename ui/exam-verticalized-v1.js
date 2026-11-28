@@ -19,6 +19,7 @@
   const storageKey = () => 'central-v6:exam-progress:' + DATA.examId + ':' + identity();
   const pendingKey = () => storageKey() + ':pending';
   let state = {};
+  let gmfReaderLoading = null;
   let syncTimer = 0;
   let loaded = false;
   let syncing = false;
@@ -150,11 +151,29 @@
     // A Central usa expansores nativos (.open e estado persistido), não <details>.
     // CentralStudyNavigation já conhece os módulos de CF, ADM, Civil, CPC, Penal e CPP.
     const navigation = global.CentralStudyNavigation;
-    if (!disciplineId || !moduleId || typeof navigation?.openContext !== 'function') {
+    const gmfReuse=['atual','fortaleza','legesp','dh'].includes(disciplineId);
+    if (!disciplineId || !moduleId || (!gmfReuse && typeof navigation?.openContext !== 'function')) {
       console.warn('[Edital verticalizado] Navegação para módulo indisponível', disciplineId, moduleId);
       return false;
     }
     close();
+    if(gmfReuse) {
+      if(!global.GmfCourseReaderV2) {
+        if(!gmfReaderLoading) gmfReaderLoading=new Promise((resolve,reject)=>{
+          const script=document.createElement('script');
+          script.src='/ui/gmf-course-reader-v2.js?v=20261128r1';
+          script.onload=()=>global.GmfCourseReaderV2?resolve(global.GmfCourseReaderV2):reject(new Error('Leitor GMF indisponível.'));
+          script.onerror=()=>reject(new Error('Não foi possível carregar o leitor GMF.'));
+          document.head.appendChild(script);
+        }).catch(error=>{gmfReaderLoading=null;throw error});
+        try { await gmfReaderLoading; } catch(error) { console.error('[Edital AMC] Falha ao carregar conteúdo reaproveitado',error); open(); return false; }
+      }
+      if(typeof global.GmfCourseReaderV2?.open!=='function'){open();return false;}
+      const n=moduleNumber({subjectId:disciplineId,moduleId});
+      const normalized='m'+String(n).padStart(2,'0');
+      global.GmfCourseReaderV2.open(disciplineId,normalized,'review');
+      return true;
+    }
     if(DATA.singleCheck && typeof global.BaseCompletaFocusNavigation?.openByModuleId === 'function') {
       const opened = await global.BaseCompletaFocusNavigation.openByModuleId(disciplineId,moduleId);
       if(!opened){open();const status=document.getElementById(dialogId)?.querySelector('[data-exam-sync-status]');if(status)status.textContent='Não foi possível localizar este módulo. Tente novamente ou consulte a disciplina.';}
@@ -357,7 +376,7 @@
       const topics=topicEntries(s);
       return {id:s.id,title:s.name||s.title,rows:topics.map(t=>{
         const topic=s.id+':'+t.id;
-        const approved=(t.links||[]).filter(l=>l.status==='approved'&&l.moduleId&&l.subjectId);const targets=approved.map(l=>actualTarget({subjectId:l.subjectId,moduleId:l.moduleId}));const read=allRead(targets);
+        const approved=(t.links||[]).filter(l=>l.status==='approved'&&l.moduleId&&l.subjectId);const targets=approved.map(l=>actualTarget({subjectId:l.subjectId,moduleId:l.moduleId,title:l.title,chapterId:l.chapterId}));const read=allRead(targets);
         return {id:topic,title:t.title,pct:read||marks[topic]?.value===true?100:0,read,note:approved.length?'Material vinculado':(t.links||[]).length?'Vínculos em auditoria':'Em preparação / sem vínculo conferido',targets,onToggle(value){const next=readMarks(id);next[topic]={value,at:new Date().toISOString()};saveMarks(id,next);drawContest(contest,goal,id);syncCatalog(contest,goal,id);}};
       })};
     });

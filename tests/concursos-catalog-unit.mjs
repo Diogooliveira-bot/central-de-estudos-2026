@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { CONCURSOS_2026_SEED, RESEARCH_REJECTIONS } from '../lib/concursos-seed.js';
 import { coverage, normalizeContest } from '../lib/concursos-handler.js';
+import { SHARED_MODULES } from '../lib/shared-module-catalog.js';
 import { JSDOM } from 'jsdom';
 
 test('catálogo público previamente aberto continua legível offline sem liberar administração',async()=>{
@@ -69,7 +70,7 @@ test('GMF é prevista e deixa explícito que o conteúdo é referência de 2023'
   assert.ok(gmf.subjects.length >= 9);
 });
 
-test('AMC é pré-edital, mantém o programa integral do Anexo II como referência e não declara cobertura sem conferência', () => {
+test('AMC é pré-edital, mantém o programa integral do Anexo II e separa cobertura auditada da pendente', () => {
   const amc = CONCURSOS_2026_SEED.find((item) => item.id === 'amc-fortaleza');
   assert.ok(amc);
   assert.equal(amc.status, 'previsto');
@@ -82,16 +83,39 @@ test('AMC é pré-edital, mantém o programa integral do Anexo II como referênc
     'Noções de Direito Constitucional','Noções de Direito Penal e Processual Penal','Noções de Ética','Legislação de Trânsito'
   ]);
   assert.equal(amc.subjects.reduce((total, subject) => total + subject.topics.length, 0), 80);
-  assert.ok(amc.subjects.every((subject) => subject.coverage === 'missing'));
+  assert.equal(amc.subjects.find((subject)=>subject.id==='amc-cf').coverage,'complete');
+  assert.equal(amc.subjects.find((subject)=>subject.id==='amc-etica').coverage,'partial');
+  assert.equal(amc.subjects.find((subject)=>subject.id==='amc-transito').coverage,'partial');
   assert.ok(amc.sources.some((source) => source.url.endsWith('EDITAL_172_2023_AMC_Final_31_08_2023.pdf')));
   assert.equal(amc.sources.filter((source) => source.type === 'retificacao').length, 3);
   assert.equal(amc.cargos[0].vacancies, null);
   assert.equal(amc.board, null);
   const normalized=normalizeContest(amc);
   assert.equal(normalized.subjects.reduce((total,subject)=>total+subject.topics.length,0),80);
+  const gmfLinks=normalized.subjects.flatMap(subject=>subject.syllabus||[]).flatMap(topic=>topic.links||[]).filter(link=>link.subjectId==='legesp');
+  assert.deepEqual(gmfLinks.map(link=>link.moduleId).sort(),['m06','m11']);
+  assert.ok(readFileSync(new URL('../content/gmf/legesp/m06-full-v1.js',import.meta.url),'utf8').includes('Código de Trânsito Brasileiro'));
+  assert.ok(readFileSync(new URL('../content/gmf/legesp/m11-full-v1.js',import.meta.url),'utf8').includes('Estatuto dos Servidores'));
   const offline=JSON.parse(readFileSync(new URL('../central-offline-files-v66172.json',import.meta.url),'utf8'));
   assert.ok(offline.files.includes('/content/amc-fortaleza-verticalized.json'));
   assert.equal(offline.build,readFileSync(new URL('../sw.js',import.meta.url),'utf8').match(/CACHE='central-(.*?)'/)?.[1]);
+});
+
+test('AMC mapeia os dez tópicos de Português aos módulos existentes com evidência pedagógica', () => {
+  const amc=CONCURSOS_2026_SEED.find((item)=>item.id==='amc-fortaleza');
+  const portuguese=amc.subjects.find((subject)=>subject.id==='amc-pt');
+  assert.equal(portuguese.syllabus.length,10);
+  assert.equal(portuguese.coverage,'partial','o vínculo por módulos não deve ser confundido com 100% de cobertura do assunto');
+  for(const topic of portuguese.syllabus){
+    assert.ok(topic.links.length>0,topic.title+' sem módulo vinculado');
+    for(const link of topic.links){
+      assert.equal(link.status,'approved');
+      assert.ok(link.evidence.length>=40,topic.title+' sem justificativa de auditoria');
+      assert.ok(SHARED_MODULES.pt.some((module)=>module.id===link.moduleId),link.moduleId+' não existe');
+    }
+  }
+  const normalized=normalizeContest(amc);
+  assert.equal(normalized.subjects.find((subject)=>subject.id==='amc-pt').syllabus.length,10);
 });
 
 test('TCE-CE fica inativo após verificação de fonte antiga; Receita e Banco Central mantêm cargos autorizados', () => {
