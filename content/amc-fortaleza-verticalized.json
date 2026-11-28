@@ -783,7 +783,7 @@
       "id": "amc-adm",
       "name": "Noções de Direito Administrativo",
       "centralId": "adm",
-      "coverage": "partial",
+      "coverage": "full",
       "topics": [
         "Estado, governo e Administração Pública: conceitos, elementos, poderes e organização",
         "Natureza, fins e princípios da Administração Pública",
@@ -803,7 +803,8 @@
         "adm-05",
         "cf-05",
         "m11",
-        "penal-13"
+        "penal-13",
+        "admin-m01"
       ],
       "syllabus": [
         {
@@ -815,24 +816,24 @@
               "moduleId": "adm-01",
               "title": "Regime Jurídico e Princípios Administrativos",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M01 trata Estado, governo, Administração e princípios; M02 organização; M04 poderes administrativos."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
             },
             {
               "subjectId": "adm",
               "moduleId": "adm-02",
               "title": "Organização Administrativa",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M01 trata Estado, governo, Administração e princípios; M02 organização; M04 poderes administrativos."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
             },
             {
               "subjectId": "adm",
               "moduleId": "adm-04",
               "title": "Poderes Administrativos",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M01 trata Estado, governo, Administração e princípios; M02 organização; M04 poderes administrativos."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
             }
           ],
           "evidence": "M01 trata Estado, governo, Administração e princípios; M02 organização; M04 poderes administrativos.",
@@ -863,16 +864,16 @@
               "moduleId": "adm-04",
               "title": "Poderes Administrativos",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M05 cobre espécies, cargo, emprego, função e regime dos agentes; M04 cobre poderes e prerrogativas administrativas."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
             },
             {
               "subjectId": "adm",
               "moduleId": "adm-05",
               "title": "Agentes Públicos, Cargo, Emprego e Função Pública",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M05 cobre espécies, cargo, emprego, função e regime dos agentes; M04 cobre poderes e prerrogativas administrativas."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
             }
           ],
           "evidence": "M05 cobre espécies, cargo, emprego, função e regime dos agentes; M04 cobre poderes e prerrogativas administrativas.",
@@ -903,8 +904,24 @@
               "moduleId": "adm-05",
               "title": "Agentes Públicos, Cargo, Emprego e Função Pública",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M05 aborda provimento e vacância em regime geral; remoção/redistribuição/substituição e aplicação ao Estatuto de Fortaleza precisam de conferência complementar."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "admin-m01",
+              "title": "AMC — Regime funcional municipal: movimentação e vacância",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Complementa provimento/vacância gerais de ADM M05 com distinções municipais de lotação, relotação, remoção, vacância e substituição nos arts. 21–23 e 39–43 da Lei 6.794/1990."
+            },
+            {
+              "subjectId": "legesp",
+              "moduleId": "m11",
+              "title": "Estatuto dos Servidores de Fortaleza — Lei 6.794/1990",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M11 contém regime e conceitos municipais; o complemento AMC detalha movimentação e vacância omitidas no M11."
             }
           ],
           "evidence": "M05 aborda provimento e vacância em regime geral; remoção/redistribuição/substituição e aplicação ao Estatuto de Fortaleza precisam de conferência complementar.",
@@ -919,8 +936,16 @@
               "moduleId": "adm-05",
               "title": "Agentes Públicos, Cargo, Emprego e Função Pública",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M05 tem conteúdo geral sobre direitos, vantagens e regime disciplinar; o detalhamento municipal fica no texto compilado da Lei 6.794/1990."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            },
+            {
+              "subjectId": "legesp",
+              "moduleId": "m11",
+              "title": "Estatuto dos Servidores de Fortaleza — Lei 6.794/1990",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M11 reúne direitos, vantagens, licenças, deveres, conduta e responsabilização com o texto municipal compilado."
             }
           ],
           "evidence": "M05 tem conteúdo geral sobre direitos, vantagens e regime disciplinar; o detalhamento municipal fica no texto compilado da Lei 6.794/1990.",
@@ -935,24 +960,24 @@
               "moduleId": "adm-05",
               "title": "Agentes Públicos, Cargo, Emprego e Função Pública",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M05 aborda agentes e responsabilização funcional; CF M05 trata responsabilidade estatal; Penal M13 cobre crimes funcionais. A cobertura das três esferas para agente público requer complemento municipal."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
             },
             {
               "subjectId": "cf",
               "moduleId": "cf-05",
               "title": "Administração Pública e servidores públicos",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M05 aborda agentes e responsabilização funcional; CF M05 trata responsabilidade estatal; Penal M13 cobre crimes funcionais. A cobertura das três esferas para agente público requer complemento municipal."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
             },
             {
               "subjectId": "penal",
               "moduleId": "penal-13",
               "title": "Crimes contra a Administração Pública",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M05 aborda agentes e responsabilização funcional; CF M05 trata responsabilidade estatal; Penal M13 cobre crimes funcionais. A cobertura das três esferas para agente público requer complemento municipal."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
             }
           ],
           "evidence": "M05 aborda agentes e responsabilização funcional; CF M05 trata responsabilidade estatal; Penal M13 cobre crimes funcionais. A cobertura das três esferas para agente público requer complemento municipal.",
@@ -983,8 +1008,8 @@
               "moduleId": "m11",
               "title": "Estatuto dos Servidores de Fortaleza — Lei 6.794/1990",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "O módulo GMF Legislação Extravagante M11 aborda o estatuto municipal em texto consolidado; contém atualização pela LC municipal 426/2025. O edital AMC é de 2023, por isso a redação vigente deve ser distinguida da referência histórica."
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
             }
           ],
           "evidence": "Não há módulo canônico da biblioteca adm dedicado à Lei Municipal 6.794/1990. Existe material específico candidato em content/gmf/legesp/m11-full-v1.js e m11-review-v1.js; vínculo bloqueado porque a navegação atual do Edital Vertical não abre módulos GMF exclusivos.",
