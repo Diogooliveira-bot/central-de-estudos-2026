@@ -1,0 +1,84 @@
+{
+  "id": "traffic-m03",
+  "title": "AMC — Legislação de Trânsito: fiscalização e estacionamento",
+  "discipline": "Legislação de Trânsito",
+  "verifiedAt": "2026-11-28",
+  "sources": [
+    {
+      "title": "Resolução CONTRAN nº 1.031/2026 — fiscalização de álcool e outras substâncias",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10312026.pdf"
+    },
+    {
+      "title": "Resolução CONTRAN nº 798/2020 e alterações — fiscalização de velocidade",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    },
+    {
+      "title": "Resolução CONTRAN nº 965/2022 e alterações — áreas de estacionamento",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    },
+    {
+      "title": "Resolução CONTRAN nº 985/2022 e alterações — MBFT",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    },
+    {
+      "title": "Código de Trânsito Brasileiro — Lei nº 9.503/1997, texto vigente",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    }
+  ],
+  "review": [
+    {
+      "title": "Álcool e outras substâncias: regra atual",
+      "html": "<p><strong>O que é?</strong> É a fiscalização para verificar se a pessoa pode dirigir com segurança após consumir álcool ou substância que altere sua capacidade.</p><p><strong>Por que importa?</strong> A alteração reduz atenção, coordenação e tempo de reação. Em uma abordagem, a regra protege todos na via.</p><p>A Resolução CONTRAN 1.031/2026 substituiu a antiga 432/2013. A fiscalização pode usar teste, exame ou sinais observados, conforme as regras. O agente registra fatos e segue o procedimento previsto; não presume o resultado apenas pelo cheiro.</p><p><strong>Exemplo:</strong> numa blitz, o condutor aceita o etilômetro. O aparelho deve ser utilizado conforme os requisitos técnicos e o resultado deve ser documentado.</p><p><strong>Pegadinha:</strong> a recusa ao teste não apaga a infração. Ela tem enquadramento próprio no CTB, com procedimento correspondente.</p><details><summary>Check rápido</summary><p>Qual resolução atual substituiu a 432/2013?</p><p><strong>Resposta:</strong> Resolução CONTRAN 1.031/2026.</p></details>"
+    },
+    {
+      "title": "Fiscalização de velocidade",
+      "html": "<p><strong>O que é?</strong> É a medição da velocidade do veículo por equipamento regulamentado.</p><p>O limite depende da sinalização e das regras do CTB. Para autuar com medidor, o equipamento deve atender às exigências técnicas, ter verificação metrológica válida e ser usado no local e na forma permitidos.</p><p><strong>Exemplo:</strong> numa avenida, a placa define o limite. A fiscalização precisa registrar a velocidade medida e a considerada, além das informações exigidas no auto.</p><p>A Resolução 798/2020 permanece como referência, com alterações, inclusive a 804/2020. O órgão deve observar regras de instalação, visibilidade e informação ao público.</p><p><strong>Pegadinha:</strong> não se calcula a infração comparando diretamente o limite com qualquer número exibido pelo aparelho; aplicam-se tolerância e velocidade considerada conforme norma metrológica.</p><details><summary>Check rápido</summary><p>O equipamento precisa de verificação metrológica válida?</p><p><strong>Resposta:</strong> Sim, conforme os requisitos aplicáveis.</p></details>"
+    },
+    {
+      "title": "Áreas de estacionamento e credenciais",
+      "html": "<p><strong>O que é?</strong> São espaços da via reservados ou organizados para determinados usos, como idosos, pessoas com deficiência, carga e descarga ou estacionamento rotativo.</p><p>A sinalização indica a regra e o trecho alcançado. Algumas vagas exigem credencial válida, exibida da forma prevista. O agente deve conferir a placa, a sinalização horizontal e a credencial, quando necessária.</p><p><strong>Exemplo:</strong> uma vaga reservada para pessoa idosa está sinalizada. Estacionar ali sem credencial pode caracterizar infração, mesmo que a rua esteja vazia.</p><p>A Resolução CONTRAN 965/2022 disciplina áreas de estacionamento específico e foi alterada, entre outras, pela Resolução 1.012/2024.</p><p><strong>Pegadinha:</strong> vaga reservada não é autorização para parar em qualquer ponto próximo; vale a delimitação e a sinalização existentes.</p><details><summary>Check rápido</summary><p>O que o agente deve conferir antes de concluir a infração?</p><p><strong>Resposta:</strong> sinalização, delimitação da vaga e, quando exigida, credencial.</p></details>"
+    },
+    {
+      "title": "Noções gerais do MBFT",
+      "html": "<p><strong>O que é o MBFT?</strong> É o Manual Brasileiro de Fiscalização de Trânsito. Ele ajuda a aplicar as regras de fiscalização de forma uniforme.</p><p>A parte geral explica princípios e procedimentos. O edital histórico pede a parte geral, sem fichas de fiscalização; por isso este capítulo não substitui o estudo de cada infração.</p><p>Durante a fiscalização, o agente identifica a situação, verifica os elementos objetivos, registra o que observou e aplica o enquadramento correto. O auto deve conter as informações exigidas pelo CTB e pelas normas.</p><p><strong>Exemplo:</strong> antes de registrar uma irregularidade, confira se o fato observado corresponde ao tipo legal e se os dados do veículo e do local foram anotados.</p><p>A Resolução 985/2022 instituiu o manual e recebeu alterações posteriores, inclusive da Resolução 1.031/2026. Consulte a versão vigente publicada pela SENATRAN.</p><p><strong>Pegadinha:</strong> a impressão pessoal do agente não substitui os elementos da infração nem o preenchimento regular do auto.</p><details><summary>Check rápido</summary><p>Para que serve o MBFT?</p><p><strong>Resposta:</strong> orientar a aplicação uniforme dos procedimentos de fiscalização.</p></details>"
+    }
+  ],
+  "complete": [
+    {
+      "title": "Fiscalização de álcool e substâncias psicoativas — Resolução 1.031/2026",
+      "html": "<p>A Resolução CONTRAN 1.031/2026 disciplina procedimentos de fiscalização do consumo de álcool e de outras substâncias psicoativas que determinem dependência. Ela substituiu a Resolução 432/2013, referência histórica indicada no Edital 172/2023.</p><p>O agente deve observar os meios de constatação admitidos e documentar os elementos pertinentes. A fiscalização pode envolver teste em aparelho, exame clínico ou constatação de sinais, conforme a hipótese e o procedimento normativo. A recusa do condutor ao procedimento previsto no art. 277 do CTB tem tratamento próprio no art. 165-A; recusa e constatação de alteração psicomotora são situações juridicamente distintas.</p><p>O uso de etilômetro depende de aparelho aprovado e verificado, observada a regulamentação metrológica. Resultado, identificação do equipamento e circunstâncias devem ser registrados nos termos aplicáveis. O agente não deve substituir o protocolo por suposição baseada em odor, fala ou comportamento isolado.</p><p>A Resolução 1.031/2026 revogou a 432/2013 e alterou a 985/2022. Na abordagem, o órgão deve aplicar a versão vigente e respeitar os requisitos de constatação, documentação e medidas administrativas.</p><p><strong>Referências:</strong> CTB, arts. 165, 165-A, 276, 277 e 306; Resolução CONTRAN 1.031/2026; legislação metrológica aplicável.</p>"
+    },
+    {
+      "title": "Fiscalização de velocidade — Resolução 798/2020",
+      "html": "<p>A Resolução CONTRAN 798/2020 regula a fiscalização de velocidade por medidores, com alterações posteriores, entre elas a Resolução 804/2020. O estudo deve considerar o texto consolidado vigente e a regulamentação metrológica.</p><p>O medidor deve estar aprovado e submetido às verificações exigidas pelo INMETRO. A resolução classifica equipamentos e estabelece condições de operação, estudos técnicos, instalação, sinalização e publicidade de informações, conforme o tipo. A aplicação depende da situação concreta e do equipamento usado.</p><p>Para fins de autuação, distinguem-se velocidade medida e velocidade considerada. A considerada resulta da aplicação do erro máximo admissível previsto na regulamentação metrológica. O auto deve trazer os dados previstos na norma, incluindo identificação do equipamento e registros da medição.</p><p>Não basta haver um limite genérico: é necessário verificar a sinalização aplicável, a regularidade do equipamento e a adequação do local. O órgão mantém estudos e informações acessíveis nos casos previstos pela resolução.</p><p><strong>Referências:</strong> CTB, arts. 218 e 280; Resoluções CONTRAN 798/2020 e 804/2020; regulamentos metrológicos do INMETRO vigentes.</p>"
+    },
+    {
+      "title": "Estacionamento específico — Resolução 965/2022",
+      "html": "<p>A Resolução CONTRAN 965/2022 define e regulamenta áreas de estacionamento específico, incluindo categorias reservadas e locais sujeitos a condições especiais. Deve ser lida com suas alterações, inclusive a Resolução 1.012/2024.</p><p>A validade da autuação depende da correspondência entre a conduta, a sinalização e o tipo de área. A norma contempla, entre outras, vagas para idosos e pessoas com deficiência, estacionamento rotativo pago, carga e descarga, ambulâncias e curta duração, observadas as regras de implantação e sinalização.</p><p>Credenciais de estacionamento especial são emitidas e utilizadas conforme a regulamentação específica. O agente deve verificar validade e forma de exibição, sem ampliar a autorização além da vaga e das condições sinalizadas.</p><p>A fiscalização deve observar também o CTB: estacionar em vaga reservada sem credencial é infração do art. 181, conforme o enquadramento aplicável. A classificação e as consequências devem ser consultadas no CTB e no MBFT vigente.</p><p><strong>Referências:</strong> CTB, art. 181; Resolução CONTRAN 965/2022 e alterações; Resolução 1.012/2024; MBFT vigente.</p>"
+    },
+    {
+      "title": "Manual Brasileiro de Fiscalização de Trânsito — parte geral",
+      "html": "<p>A Resolução CONTRAN 985/2022 instituiu o MBFT. O edital histórico delimitou o conteúdo à parte geral, sem fichas de fiscalização. O manual orienta os agentes e órgãos para aplicação uniforme das normas e deve ser consultado em sua versão vigente e consolidada.</p><p>A parte geral trata da fiscalização, lavratura do auto, consistência das informações, responsabilidade e procedimentos correlatos. A infração deve corresponder a uma conduta descrita em lei. O registro precisa atender ao art. 280 do CTB e às regras complementares, sem omissões relevantes.</p><p>O MBFT foi alterado por atos posteriores, entre eles Resoluções 1.003/2023, 1.009/2024, 1.012/2024 e 1.031/2026. A consulta deve ser feita na fonte oficial para evitar usar versão superada. A Resolução 1.031/2026, além de revogar a Resolução 432/2013, alterou dispositivos da 985/2022 e estabelece vacatio legis para parte das mudanças.</p><p>Na prática, a decisão deve separar observação do fato, enquadramento legal e providência administrativa. Medida administrativa não é penalidade: é providência imediata prevista em lei para regularizar ou assegurar a situação.</p><p><strong>Referências:</strong> CTB, arts. 269 a 280; Resolução CONTRAN 985/2022 e alterações vigentes; Manual Brasileiro de Fiscalização de Trânsito publicado pela SENATRAN.</p>"
+    }
+  ],
+  "reviewCheck": "<ol><li>Qual norma atual substituiu a Resolução 432/2013?</li><li>Quais dados devem ser verificados na fiscalização de velocidade?</li><li>O que precisa ser conferido numa vaga reservada?</li><li>Para que serve a parte geral do MBFT?</li></ol>",
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 165, 165-A, 276, 277 e 306",
+      "text": "Consulte o texto consolidado oficial e confira a redação vigente antes da prova."
+    },
+    {
+      "article": "CTB, arts. 181, 218 e 280",
+      "text": "Regras de estacionamento, excesso de velocidade e requisitos do auto de infração."
+    }
+  ],
+  "filters": [
+    {
+      "title": "Qconcursos — legislação de trânsito: fiscalização e resoluções",
+      "url": "https://www.qconcursos.com/questoes-de-concursos/disciplinas/direito-legislacao-de-transito/resolucoes-do-contran/questoes",
+      "quantity": 1461,
+      "validated": false,
+      "note": "Página pública confirmada, mas excede o limite de 100 questões; não disponibilizar como filtro válido."
+    }
+  ]
+}
