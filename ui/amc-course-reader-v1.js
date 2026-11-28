@@ -8,7 +8,8 @@
     'traffic-m02':{url:'/content/amc/traffic-m02.json',discipline:'transito',reviewQuestions:3,completeQuestions:4,subject:'legesp'},
     'traffic-m03':{url:'/content/amc/traffic-m03.json',discipline:'transito',reviewQuestions:5,completeQuestions:6,subject:'legesp'},
     'traffic-m04':{url:'/content/amc/traffic-m04.json',discipline:'transito',reviewQuestions:7,completeQuestions:8,subject:'legesp'},
-    'admin-m01':{url:'/content/amc/admin-m01.json',discipline:'adm',reviewQuestions:21,completeQuestions:22,subject:'adm'}
+    'admin-m01':{url:'/content/amc/admin-m01.json',discipline:'adm',reviewQuestions:21,completeQuestions:22,subject:'adm'},
+    'info-m01':{url:'/content/amc/info-m01.json',discipline:'info',reviewQuestions:14,completeQuestions:15,subject:'info'}
   }; let cache={}, cached=null, overlay=null, body=null, mode='review', chapters=[];
   if(!document.querySelector('link[data-amc-reader-style]')){const style=document.createElement('link');style.rel='stylesheet';style.href='/ui/amc-course-reader-v1.css?v=20261128r1';style.dataset.amcReaderStyle='';document.head.append(style);}
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
