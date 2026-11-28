@@ -1685,7 +1685,16 @@
         {
           "id": "amc-transito-09",
           "title": "Resolução CONTRAN nº 819/2021 — transporte de crianças menores de 10 anos",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
           "currentNorm": "Resolução CONTRAN nº 819/2021 — transporte de crianças",
           "legalStatus": "vigente",
           "legalStatusVerifiedAt": "2026-11-28"
@@ -1727,7 +1736,16 @@
         {
           "id": "amc-transito-12",
           "title": "Resolução CONTRAN nº 940/2022 — capacete",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
           "currentNorm": "Resolução CONTRAN nº 940/2022 — capacetes motociclísticos",
           "legalStatus": "vigente",
           "legalStatusVerifiedAt": "2026-11-28"
@@ -1735,7 +1753,16 @@
         {
           "id": "amc-transito-13",
           "title": "Resolução CONTRAN nº 955/2022 — transporte de carga nas partes externas",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
           "currentNorm": "Resolução CONTRAN nº 955/2022 — cargas em partes externas de veículos",
           "legalStatus": "vigente",
           "legalStatusVerifiedAt": "2026-11-28"
@@ -1743,7 +1770,16 @@
         {
           "id": "amc-transito-14",
           "title": "Resolução CONTRAN nº 960/2022 — requisitos de segurança dos vidros",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
           "currentNorm": "Resolução CONTRAN nº 960/2022 — vidros e visibilidade",
           "legalStatus": "vigente",
           "legalStatusVerifiedAt": "2026-11-28"
@@ -1777,7 +1813,16 @@
         {
           "id": "amc-transito-18",
           "title": "Resolução CONTRAN nº 993/2023 — equipamentos obrigatórios",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
           "currentNorm": "Resolução CONTRAN nº 993/2023 — equipamentos obrigatórios",
           "legalStatus": "vigente",
           "legalStatusVerifiedAt": "2026-11-28"
@@ -1785,7 +1830,16 @@
         {
           "id": "amc-transito-19",
           "title": "Resolução CONTRAN nº 996/2023 — ciclomotores, bicicletas elétricas e equipamentos de mobilidade individual autopropelidos",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
           "currentNorm": "Resolução CONTRAN nº 996/2023 — ciclomotores, bicicletas elétricas e autopropelidos",
           "legalStatus": "vigente",
           "legalStatusVerifiedAt": "2026-11-28"
