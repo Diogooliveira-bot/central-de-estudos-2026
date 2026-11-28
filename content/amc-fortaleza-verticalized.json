@@ -1825,7 +1825,16 @@
         {
           "id": "amc-transito-16",
           "title": "Resolução CONTRAN nº 969/2022 e Anexos I e II — sistema de placas de identificação de veículos",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro, habilitação e placas",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M01 inclui capítulo de Revisão Guiada e capítulo aprofundado sobre a Resolução 969/2022 e alterações; conferido em 28/11/2026."
+            }
+          ],
           "currentNorm": "Resolução CONTRAN nº 969/2022 — Sistema de Placas de Identificação de Veículos",
           "legalStatus": "vigente",
           "legalStatusVerifiedAt": "2026-11-28"
