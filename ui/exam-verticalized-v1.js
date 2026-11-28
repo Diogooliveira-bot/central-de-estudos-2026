@@ -329,7 +329,7 @@
         for(const rawTarget of targets){const target=actualTarget(rawTarget);
           const button=safe('button',targetLabel(target),'exam-module-link');button.type='button';button.addEventListener('click',async()=>{
             genericClose();
-            if(target.subjectId==='amc'&&/^(?:ethics|traffic|admin)-m\\d{2}$/.test(target.moduleId)){
+            if(target.subjectId==='amc'&&/^(?:ethics|traffic|admin)-m\d{2}$/.test(target.moduleId)){
               try{if(!global.AMCCourseReader){const s=document.createElement('script');s.src='/ui/amc-course-reader-v1.js?v=20261128r7';document.head.append(s);await new Promise((ok,no)=>{s.onload=ok;s.onerror=no;});}await global.AMCCourseReader?.open(target.moduleId,target.moduleId==='ethics-m02'?'complete':'review');}
               catch(error){console.error('[AMC] Não foi possível abrir o módulo',error);}return;
             }
