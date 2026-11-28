@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 
 const vertical=JSON.parse(await readFile(new URL('../content/amc-fortaleza-verticalized.json',import.meta.url),'utf8'));
 const traffic=vertical.subjects.find(subject=>subject.id==='amc-transito');
+const guided=await Promise.all(['traffic-m01','traffic-m02','traffic-m03','traffic-m04'].map(async id=>JSON.parse(await readFile(new URL(`../content/amc/${id}.json`,import.meta.url),'utf8'))));
 
 test('AMC separa referência histórica de atos de trânsito vigentes verificados',()=>{
   assert.equal(vertical.currentStage.startsWith('Pré-edital.'),true);
@@ -22,4 +23,11 @@ test('AMC separa referência histórica de atos de trânsito vigentes verificado
   assert.equal(traffic.syllabus.filter(topic=>topic.links.some(link=>link.scope==='full'&&link.status==='approved')).length,19);
   assert.equal(traffic.syllabus.find(topic=>topic.id==='amc-transito-01').links.some(link=>link.scope==='partial'),true);
   assert.equal(traffic.syllabus.find(topic=>topic.id==='amc-transito-16').links.some(link=>link.moduleId==='traffic-m01'&&link.scope==='full'),true);
+});
+test('todas as revisões de trânsito partem de situações claras e incluem exemplos e checks',()=>{
+  const chapters=guided.flatMap(module=>module.review);
+  assert.equal(chapters.length,23);
+  assert.ok(chapters.every(chapter=>chapter.html.includes('Check rápido')));
+  assert.ok(chapters.every(chapter=>/Exemplo|Por exemplo|Imagine|situação/i.test(chapter.html)));
+  assert.ok(chapters.every(chapter=>!/^\s*<p>Art\./i.test(chapter.html)),'a revisão explica a regra antes de citar dispositivos');
 });

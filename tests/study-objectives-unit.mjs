@@ -94,9 +94,7 @@ test('atalho da AMC está na área de trânsito e permanece marcado como pré-ed
   assert.match(goal.description,/Pré-edital/);
   assert.equal(goal.examSubjects.length,8);
   assert.equal(goal.examSubjects.find(subject=>subject.id==='amc-cf').status,'available');
-  assert.equal(goal.examSubjects.find(subject=>subject.id==='amc-pt').status,'partial');
-  assert.equal(goal.examSubjects.find(subject=>subject.id==='amc-etica').status,'partial');
-  assert.equal(goal.examSubjects.find(subject=>subject.id==='amc-transito').status,'partial');
+  assert.ok(goal.examSubjects.every(subject=>subject.status==='available'));
   dom.window.close();
 });
 

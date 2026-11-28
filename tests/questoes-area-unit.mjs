@@ -34,7 +34,7 @@ test('área: hub → disciplina → módulo; selecionar e só então responder',
   w.BCQuestoesArea.openHub();
   assert.equal(d.querySelectorAll('[data-bc-questoes-area] [data-disc]').length, 13); // inclui 4 disciplinas GMF quando não há filtro de objetivo
   d.querySelector('[data-disc="adm"]').click();
-  assert.equal(d.querySelectorAll('[data-mod]').length, 20);
+  assert.equal(d.querySelectorAll('[data-mod]').length, 22);
   d.querySelector('[data-mod="3"]').click();
   await tick();
   assert.equal(d.querySelectorAll('.bcqa-q').length, 10);
@@ -144,7 +144,7 @@ test('ligação na Central: scripts e estilos no bootstrap; banco atrás do logi
   }
   const arquivos = fs.readdirSync(path.join(root, 'content/questoes')).filter(d => fs.statSync(path.join(root, 'content/questoes', d)).isDirectory())
     .flatMap(d => fs.readdirSync(path.join(root, 'content/questoes', d)).map(f => `/content/questoes/${d}/${f}`));
-  assert.equal(arquivos.length, 193); // 161 módulos originais + 30 GMF + 2 módulos autorais de Ética AMC
+  assert.equal(arquivos.length, 205); // módulos preexistentes + GMF + 14 bancos autorais AMC
   // Índice e títulos (sem gabarito) valem para todo aluno logado. Os arquivos de módulo trazem o GABARITO:
   // o Gratuito não os baixa (enunciados e correção saem de /api/questoes, que aplica o limite diário).
   for (const a of ['/content/questoes/index.js', '/content/questoes/titulos.js']) assert.equal(protectedAsset(a)?.feature, 'theory.summary', a);
@@ -169,7 +169,7 @@ test('módulo com mais de 10 questões: tudo acompanha a quantidade real', async
   assert.match(d.querySelector('.bcqa-q[data-i="11"] .bcqa-meta').textContent, /QUESTÃO 12 DE 12/);
   assert.match(d.querySelector('[data-stats]').textContent, /0\/12 respondidas/);
   w.BCQuestoesArea.openHub();
-  assert.match(d.querySelector('[data-disc="adm"]').textContent, /202 questões/);
+  assert.match(d.querySelector('[data-disc="adm"]').textContent, /222 questões/);
   assert.doesNotMatch(d.body.textContent, /Dez questões|10 questões inéditas/);
   dom.window.close();
 });

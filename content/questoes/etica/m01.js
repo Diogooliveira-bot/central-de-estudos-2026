@@ -1,6 +1,7 @@
-/* Questões autorais de Noções de Ética para a trilha AMC. */
+/* Questões autorais — Ética AMC; sem atribuição a banca. */
 window.BC_QUESTOES=window.BC_QUESTOES||{};
-(window.BC_QUESTOES.etica=window.BC_QUESTOES.etica||{})[1]=[
+window.BC_QUESTOES.etica=window.BC_QUESTOES.etica||{};
+window.BC_QUESTOES.etica[1]=[
   {
     "id": "etica-m01-autoral-01",
     "origem": "autoral-ia",
@@ -10,7 +11,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "ética corresponde apenas às leis escritas, enquanto moral corresponde às sanções administrativas.",
       "moral é sempre universal, enquanto ética varia conforme cada órgão.",
       "ética e moral são termos idênticos e não admitem distinção didática.",
-      "a moral examina os fundamentos dos costumes, enquanto a ética apenas descreve regras escritas de cada organização."
+      "a moral examina os fundamentos dos costumes, enquanto a ética apenas descreve regras escritas de cada organização; considerando as regras de conduta aplicáveis e os fatos efetivamente registrados"
     ],
     "answer": 0,
     "explanation": "A ética examina fundamentos e consequências das escolhas; a moral reúne padrões e valores praticados em determinado grupo. A distinção é analítica: as ideias se relacionam, mas não são sinônimas nem se reduzem a regras escritas ou sanções.",

@@ -83,9 +83,9 @@ test('AMC é pré-edital, mantém o programa integral do Anexo II e separa cober
     'Noções de Direito Constitucional','Noções de Direito Penal e Processual Penal','Noções de Ética','Legislação de Trânsito'
   ]);
   assert.equal(amc.subjects.reduce((total, subject) => total + subject.topics.length, 0), 80);
-  assert.equal(amc.subjects.find((subject)=>subject.id==='amc-cf').coverage,'complete');
-  assert.equal(amc.subjects.find((subject)=>subject.id==='amc-etica').coverage,'complete');
-  assert.equal(amc.subjects.find((subject)=>subject.id==='amc-transito').coverage,'partial');
+  assert.ok(amc.subjects.every((subject)=>subject.coverage==='full'));
+  assert.equal(amc.coverageAudit.verifiedTopics,80);
+  assert.equal(amc.coverageAudit.totalTopics,80);
   assert.ok(amc.sources.some((source) => source.url.endsWith('EDITAL_172_2023_AMC_Final_31_08_2023.pdf')));
   assert.equal(amc.sources.filter((source) => source.type === 'retificacao').length, 3);
   assert.equal(amc.cargos[0].vacancies, null);
@@ -93,7 +93,7 @@ test('AMC é pré-edital, mantém o programa integral do Anexo II e separa cober
   const normalized=normalizeContest(amc);
   assert.equal(normalized.subjects.reduce((total,subject)=>total+subject.topics.length,0),80);
   const gmfLinks=normalized.subjects.flatMap(subject=>subject.syllabus||[]).flatMap(topic=>topic.links||[]).filter(link=>link.subjectId==='legesp');
-  assert.deepEqual(gmfLinks.map(link=>link.moduleId).sort(),['m06','m11']);
+  assert.deepEqual([...new Set(gmfLinks.map(link=>link.moduleId))].sort(),['m06','m11']);
   assert.ok(readFileSync(new URL('../content/gmf/legesp/m06-full-v1.js',import.meta.url),'utf8').includes('Código de Trânsito Brasileiro'));
   assert.ok(readFileSync(new URL('../content/gmf/legesp/m11-full-v1.js',import.meta.url),'utf8').includes('Estatuto dos Servidores'));
   const offline=JSON.parse(readFileSync(new URL('../central-offline-files-v66172.json',import.meta.url),'utf8'));
@@ -105,7 +105,8 @@ test('AMC mapeia os dez tópicos de Português aos módulos existentes com evid�
   const amc=CONCURSOS_2026_SEED.find((item)=>item.id==='amc-fortaleza');
   const portuguese=amc.subjects.find((subject)=>subject.id==='amc-pt');
   assert.equal(portuguese.syllabus.length,10);
-  assert.equal(portuguese.coverage,'partial','o vínculo por módulos não deve ser confundido com 100% de cobertura do assunto');
+  assert.equal(portuguese.coverage,'full');
+  assert.ok(portuguese.syllabus.every(topic=>topic.coverage==='full'));
   for(const topic of portuguese.syllabus){
     assert.ok(topic.links.length>0,topic.title+' sem módulo vinculado');
     for(const link of topic.links){

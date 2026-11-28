@@ -1,6 +1,7 @@
-/* Questões autorais de Noções de Ética para a trilha AMC. */
+/* Questões autorais — Ética AMC; sem atribuição a banca. */
 window.BC_QUESTOES=window.BC_QUESTOES||{};
-(window.BC_QUESTOES.etica=window.BC_QUESTOES.etica||{})[2]=[
+window.BC_QUESTOES.etica=window.BC_QUESTOES.etica||{};
+window.BC_QUESTOES.etica[2]=[
   {
     "id": "etica-m02-autoral-01",
     "origem": "autoral-ia",
@@ -10,7 +11,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "A ética é o conjunto de leis coercíveis, e moral é o conjunto de decisões judiciais.",
       "Moral é sempre individual, enquanto ética só existe em organizações públicas.",
       "A ética confirma qualquer costume social que seja majoritário.",
-      "ética é apenas a aplicação de códigos profissionais, enquanto moral corresponde às sanções impostas pelo Estado."
+      "ética é apenas a aplicação de códigos profissionais, enquanto moral corresponde às sanções impostas pelo Estado; sem transformar preferência pessoal em dever funcional"
     ],
     "answer": 0,
     "explanation": "Moral designa padrões e valores vividos em um contexto; ética examina criticamente razões, escolhas e consequências. Nenhuma delas se reduz à legislação escrita, e costumes majoritários também podem ser questionados.",
@@ -24,8 +25,8 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "atender ao pedido caso o conhecido prometa corrigir a conduta depois.",
       "adotar o mesmo critério que aplicaria em caso equivalente, conferindo tipificação, competência e procedimento.",
       "registrar automaticamente sem conferir elementos, em nome da igualdade.",
-      "substituir a regra por uma advertência informal sempre que houver relação pessoal.",
-      "seguir a prática usual do setor ainda que ela substitua critérios legais por favorecimento pessoal."
+      "substituir a regra por uma advertência informal sempre que houver relação pessoal; considerando as regras de conduta aplicáveis e os fatos efetivamente registrados",
+      "seguir a prática usual do setor ainda que ela substitua critérios legais por favorecimento pessoal; respeitando a finalidade pública, a imparcialidade e os limites funcionais do servidor"
     ],
     "answer": 1,
     "explanation": "O agente deve decidir com base nos elementos verificáveis, na competência e no procedimento aplicável, não em relações pessoais. Registrar e agir com imparcialidade protege usuários e a própria regularidade da fiscalização.",
@@ -85,7 +86,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "prova, por si só, o cometimento de infração e determina demissão.",
       "deve ser ocultado até que exista dano financeiro.",
       "é irrelevante se o agente acredita que consegue permanecer imparcial.",
-      "afastar-se da análise sem comunicar o motivo ou registrar a situação pelos canais funcionais adequados."
+      "afastar-se da análise sem comunicar o motivo ou registrar a situação pelos canais funcionais adequados; considerando as regras de conduta aplicáveis e os fatos efetivamente registrados"
     ],
     "answer": 0,
     "explanation": "A Lei nº 11.360/2023 define conflito quando interesse particular entra em choque com dever funcional e admite providências de prevenção. A aparência de conflito pede cuidado, mas não prova automaticamente infração nem impõe afastamento definitivo.",
@@ -100,7 +101,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "três servidores públicos, sendo pelo menos dois ocupantes de cargos efetivos, com mandato de dois anos, prorrogável por mais dois.",
       "cinco servidores efetivos indicados por eleição geral, sem prazo de mandato.",
       "três servidores comissionados, por prazo indeterminado.",
-      "três servidores, todos efetivos, com mandato de dois anos prorrogável por igual período."
+      "três servidores, todos efetivos, com mandato de dois anos prorrogável por igual período; sem transformar preferência pessoal em dever funcional"
     ],
     "answer": 1,
     "explanation": "O art. 18 da Lei Municipal nº 11.360/2023 prevê três servidores, pelo menos dois ocupantes de cargos efetivos, com mandato de dois anos prorrogável por mais dois. A lei não exige que todos sejam efetivos.",
@@ -111,11 +112,11 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
     "origem": "autoral-ia",
     "q": "A Comissão de Ética pode iniciar apuração de ofício?",
     "options": [
-      "Não; somente decisão judicial pode iniciar apuração ética.",
+      "Não; somente decisão judicial pode iniciar apuração ética; considerando as regras de conduta aplicáveis e os fatos efetivamente registrados",
       "Sim, mas apenas após autorização do Poder Legislativo.",
       "Sim; o art. 17 prevê instauração de processo e sindicância de ofício, além de conhecer manifestações nas condições legais.",
       "Não; toda apuração depende de requerimento do acusado.",
-      "pode ser iniciada de ofício, mas apenas depois de uma denúncia formal e da oitiva do denunciante."
+      "pode ser iniciada de ofício, mas apenas depois de uma denúncia formal e da oitiva do denunciante; respeitando a finalidade pública, a imparcialidade e os limites funcionais do servidor"
     ],
     "answer": 2,
     "explanation": "O art. 17 da Lei Municipal nº 11.360/2023 permite à Comissão instaurar, de ofício, processo e sindicância sobre fato lesivo à ética pública. A iniciativa não depende de denúncia formal prévia.",
@@ -130,7 +131,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "advertência ética e censura ética afastam qualquer apuração administrativa ou civil.",
       "a Comissão de Ética aplica pena criminal após sindicância sumária.",
       "advertência ética é prevista para agente em exercício e censura ética para quem já deixou o cargo, sem prejuízo de outras sanções cabíveis.",
-      "advertência e censura devem ser escolhidas apenas pela gravidade e aplicam-se indistintamente a quem esteja ou não no cargo."
+      "advertência e censura devem ser escolhidas apenas pela gravidade e aplicam-se indistintamente a quem esteja ou não no cargo; considerando as regras de conduta aplicáveis e os fatos efetivamente registrados"
     ],
     "answer": 3,
     "explanation": "O art. 24 distingue as sanções pela situação funcional: advertência ética para quem está no cargo e censura ética para quem já o deixou. Elas não substituem as demais esferas e seguem a apuração prevista na lei.",
