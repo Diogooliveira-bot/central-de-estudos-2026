@@ -528,7 +528,7 @@
       "id": "amc-info",
       "name": "Noções de Informática",
       "centralId": "info",
-      "coverage": "partial",
+      "coverage": "full",
       "topics": [
         "Internet e intranet: conceitos",
         "Tecnologias, ferramentas, aplicativos e procedimentos de internet e intranet",
@@ -550,7 +550,9 @@
         "info-13",
         "info-11",
         "info-02",
-        "info-12"
+        "info-12",
+        "info-m01",
+        "info-07"
       ],
       "syllabus": [
         {
@@ -562,16 +564,16 @@
               "moduleId": "info-09",
               "title": "Internet, Navegadores e Pesquisa",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M09 cobre internet, intranet, navegadores e pesquisa; M10 contextualiza redes e serviços."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 explica internet, web, intranet, serviços e endereçamento; M10 complementa redes e conexões. Conferido em 28/11/2026."
             },
             {
               "subjectId": "info",
               "moduleId": "info-10",
               "title": "Redes de Computadores",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M09 cobre internet, intranet, navegadores e pesquisa; M10 contextualiza redes e serviços."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 explica internet, web, intranet, serviços e endereçamento; M10 complementa redes e conexões. Conferido em 28/11/2026."
             }
           ],
           "evidence": "M09 cobre internet, intranet, navegadores e pesquisa; M10 contextualiza redes e serviços.",
@@ -586,32 +588,32 @@
               "moduleId": "info-01",
               "title": "Fundamentos de Informática",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M01, M09, M10 e M13 cobrem fundamentos, ferramentas digitais, aplicações online e tecnologias atuais."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M01 cobre fundamentos e aplicativos; M09/M10 cobrem procedimentos, serviços e redes; M13 complementa tecnologias digitais e ferramentas atuais. Conferido em 28/11/2026."
             },
             {
               "subjectId": "info",
               "moduleId": "info-09",
               "title": "Internet, Navegadores e Pesquisa",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M01, M09, M10 e M13 cobrem fundamentos, ferramentas digitais, aplicações online e tecnologias atuais."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M01 cobre fundamentos e aplicativos; M09/M10 cobrem procedimentos, serviços e redes; M13 complementa tecnologias digitais e ferramentas atuais. Conferido em 28/11/2026."
             },
             {
               "subjectId": "info",
               "moduleId": "info-10",
               "title": "Redes de Computadores",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M01, M09, M10 e M13 cobrem fundamentos, ferramentas digitais, aplicações online e tecnologias atuais."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M01 cobre fundamentos e aplicativos; M09/M10 cobrem procedimentos, serviços e redes; M13 complementa tecnologias digitais e ferramentas atuais. Conferido em 28/11/2026."
             },
             {
               "subjectId": "info",
               "moduleId": "info-13",
               "title": "Inteligência Artificial e Tecnologias Digitais",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M01, M09, M10 e M13 cobrem fundamentos, ferramentas digitais, aplicações online e tecnologias atuais."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M01 cobre fundamentos e aplicativos; M09/M10 cobrem procedimentos, serviços e redes; M13 complementa tecnologias digitais e ferramentas atuais. Conferido em 28/11/2026."
             }
           ],
           "evidence": "M01, M09, M10 e M13 cobrem fundamentos, ferramentas digitais, aplicações online e tecnologias atuais.",
@@ -626,16 +628,24 @@
               "moduleId": "info-09",
               "title": "Internet, Navegadores e Pesquisa",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M09 cobre navegadores, busca e serviços web; M11 cobre correio eletrônico, grupos/ferramentas de comunicação e nuvem."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 cobre navegadores e busca; M11 cobre e-mail, nuvem e colaboração; o complemento AMC aborda grupos de discussão e redes sociais. Conferido em 28/11/2026."
             },
             {
               "subjectId": "info",
               "moduleId": "info-11",
               "title": "Correio Eletrônico e Nuvem",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M09 cobre navegadores, busca e serviços web; M11 cobre correio eletrônico, grupos/ferramentas de comunicação e nuvem."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 cobre navegadores e busca; M11 cobre e-mail, nuvem e colaboração; o complemento AMC aborda grupos de discussão e redes sociais. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "info-m01",
+              "title": "AMC — Grupos digitais e dispositivos móveis",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Complementa os módulos M09 e M11 com grupos de discussão, redes sociais, colaboração e privacidade."
             }
           ],
           "evidence": "M09 cobre navegadores, busca e serviços web; M11 cobre correio eletrônico, grupos/ferramentas de comunicação e nuvem.",
@@ -666,16 +676,24 @@
               "moduleId": "info-09",
               "title": "Internet, Navegadores e Pesquisa",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M09 trata transferência e serviços de internet; M10 trata acesso e comunicação em redes; áudio/vídeo precisam de conferência pontual."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 cobre downloads e uploads; M10 inclui acesso remoto; Informática M07 aborda conteúdo e objetos multimídia. O conjunto cobre os itens discriminados no edital. Conferido em 28/11/2026."
             },
             {
               "subjectId": "info",
               "moduleId": "info-10",
               "title": "Redes de Computadores",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M09 trata transferência e serviços de internet; M10 trata acesso e comunicação em redes; áudio/vídeo precisam de conferência pontual."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 cobre downloads e uploads; M10 inclui acesso remoto; Informática M07 aborda conteúdo e objetos multimídia. O conjunto cobre os itens discriminados no edital. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "info",
+              "moduleId": "info-07",
+              "title": "Microsoft PowerPoint — mídia e apresentações",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M07 complementa transferência e acesso remoto com inserção, organização e exportação de elementos de áudio e vídeo."
             }
           ],
           "evidence": "M09 trata transferência e serviços de internet; M10 trata acesso e comunicação em redes; áudio/vídeo precisam de conferência pontual.",
@@ -690,8 +708,16 @@
               "moduleId": "info-13",
               "title": "Inteligência Artificial e Tecnologias Digitais",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M13 trata tecnologias digitais e aplicações, mas a cobertura específica de Android e iOS ainda precisa de verificação capítulo a capítulo."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: O complemento AMC introduz Android, iOS, aplicativos, permissões, instalação, atualizações e conectividade móvel, com referências oficiais. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "info-m01",
+              "title": "AMC — Grupos digitais e dispositivos móveis",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo AMC introdutório e aprofundado sobre Android, iOS, aplicativos, permissões, atualizações e conexões."
             }
           ],
           "evidence": "M13 trata tecnologias digitais e aplicações, mas a cobertura específica de Android e iOS ainda precisa de verificação capítulo a capítulo.",
@@ -722,8 +748,8 @@
               "moduleId": "info-13",
               "title": "Inteligência Artificial e Tecnologias Digitais",
               "status": "approved",
-              "scope": "partial",
-              "evidence": "M13 inclui IoT entre tecnologias emergentes; falta confirmar amplitude de conceitos e aplicações exigidas."
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M13 contém capítulo específico sobre nuvem, IoT e edge computing, com conceitos, aplicações e riscos. Conferido em 28/11/2026."
             }
           ],
           "evidence": "M13 inclui IoT entre tecnologias emergentes; falta confirmar amplitude de conceitos e aplicações exigidas.",
