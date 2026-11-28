@@ -197,3 +197,5 @@ Object.assign(window.BC_QUESTOES_TITULOS,{transito:{...window.BC_QUESTOES_TITULO
 Object.assign(window.BC_QUESTOES_TITULOS,{transito:{...window.BC_QUESTOES_TITULOS.transito,7:"AMC CTB M04 — Revisão Guiada",8:"AMC CTB M04 — Conteúdo Completo"}});
 
 Object.assign(window.BC_QUESTOES_TITULOS,{adm:{...window.BC_QUESTOES_TITULOS.adm,21:"AMC — Regime funcional municipal (Revisão Guiada)",22:"AMC — Regime funcional municipal (Conteúdo Completo)"}});
+
+Object.assign(window.BC_QUESTOES_TITULOS,{info:{...window.BC_QUESTOES_TITULOS.info,14:"AMC — Grupos digitais e dispositivos móveis (Revisão Guiada)",15:"AMC — Grupos digitais e dispositivos móveis (Conteúdo Completo)"}});
