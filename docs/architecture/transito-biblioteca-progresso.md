@@ -99,11 +99,11 @@ Arquivos: `content/transito/transito-m01.json`, `content/transito/artes/m01-camp
 - `aeaba26ace0209ad4d764199914659eab932732a` — remoção das hierarquias não verificadas e atualização de limitações.
 - `8d40657fd40` — Lei em Dia atualizada com o texto integral dos arts. 1º a 4º.
 - `39af057430348b6f6860ab11c46ca6b69c6f97bc` — progresso local separado por modo e estilo dos botões de questão.
-- Commit desta atualização de progresso: será registrado pelo retorno da gravação nesta branch.
+- Commit da atualização de progresso imediatamente anterior: `d648eae8b2cae30dd349381d8ee421a3e721b296`.
 
 ## Próxima ação
 
 Retomar pelo teste de resposta às questões e por viewport móvel na prévia. Depois concluir o glossário legal temático com cotejo oficial, auditoria das 20 questões e aprofundamento do Conteúdo Completo. Em paralelo, conferir a hierarquia e o status dispositivo a dispositivo; somente então concluir o M01 e integrar o runtime compartilhado da Central. Não iniciar/aprovar M02 até o M01 superar essas validações.
 
 Último commit validado de conteúdo: `39af057430348b6f6860ab11c46ca6b69c6f97bc`.  
-Último commit validado imediatamente antes da atualização deste relatório: `39af057430348b6f6860ab11c46ca6b69c6f97bc`.
+Último commit de conteúdo/funcionalidade validado: `39af057430348b6f6860ab11c46ca6b69c6f97bc`. O commit `d648eae8b2cae30dd349381d8ee421a3e721b296` registra este relatório de progresso.
