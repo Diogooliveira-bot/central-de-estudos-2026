@@ -53,22 +53,25 @@ Arquivos: `content/transito/transito-m01.json`, `content/transito/artes/m01-camp
 - Criado `content/transito/m01-preview.html`: leitor isolado com modos RG, Conteúdo Completo, Lei em Dia e questões; navegação por capítulo; gravação de leitura por ID canônico no navegador; resposta comentada e aproveitamento calculado a partir das respostas da sessão; layout responsivo por CSS.
 - A prévia não é o reader integrado da Central, não compartilha estado entre dispositivos/contas, e não altera o Edital Vertical.
 - O mecanismo já existente `BC_PREVIEW_GUEST_TOKEN` foi configurado como segredo criptografado exclusivamente para Preview e restrito à branch deste PR. Ele só habilita sessão sintética de leitura, sem acesso a contas ou banco de alunos; Production não foi alterado.
-- O deployment para o commit `3158c84a9ed3c1e8874d875c7ef76093b02056ca` ficou READY antes da configuração do segredo. Um novo commit de progresso abaixo acionará outro build com a variável vinculada à branch. Ainda falta testar a rota `bc_preview` nesse deployment.
-- O deployment automático de preview da branch não é publicação em produção.
+- O deployment de preview para o commit `39af057430348b6f6860ab11c46ca6b69c6f97bc` ficou READY e a rota autorizada abriu diretamente sem login. A URL canônica exibida após o acesso não contém o token; o token deve ser compartilhado apenas no link seguro entregue ao responsável pelo projeto.
+- Teste real na prévia: os modos abriram; a leitura de Conteúdo Completo foi salva em 1/4 (25%); ao trocar para Revisão Guiada, a marcação ficou separada (0/3), corrigindo o defeito de estado cruzado. Lei em Dia exibiu o texto integral dos arts. 1º a 4º e indicou o § 4º do art. 1º como vetado. A lista de questões e seus botões C/E renderizaram; o teste de interação de resposta na deployment atual ainda precisa de nova confirmação após o ajuste visual.
+- A tela observada no navegador tinha largura desktop. A CSS contém breakpoints responsivos, mas viewport móvel/tablet real ainda não foi testado; portanto a responsividade não está aprovada.
+- O deployment automático de branch é somente preview, não produção. Nenhuma publicação de produção ocorreu.
 
 ## Percentuais e denominadores
 
 1. Cobertura estrutural do CTB: 389/389 artigos identificados e distribuídos (100% da lista extraída); 1.116/1.116 subdivisões listadas (100% da extração). Hierarquia validada: 2/389 artigos. Status jurídico por todos os dispositivos: pendente, exceto marcações explícitas parciais. Anexo I: 124/124 rótulos limpos/indexados; 0/124 definições aprovadas no glossário pedagógico.
 2. Cobertura PRF: 36/36 fontes programáticas mapeadas (CTB + Lei nº 5.970/1973 + 34 referências); mapeamento não equivale a cobertura de conteúdo. Auditoria textual das resoluções: 0/34 concluídas.
 3. Produção pedagógica: M01 iniciado de 33; 3 capítulos RG, 4 completos, 3 entradas Lei em Dia, 4 checks e 20 questões produzidas. M01 aprovado: 0/1; módulos completos aprovados: 0/33.
-4. Validação jurídica: artigos conferidos nesta sessão para conteúdo M01: arts. 1º a 4º no texto Planalto; validação integral do glossário e de todos os dispositivos não concluída. Módulos aprovados: 0/33.
+4. Validação jurídica: arts. 1º a 4º e o texto do Anexo I usado no material de M01 consultados no Planalto, mas o cotejo definição por definição e todos os dispositivos ensinados não foram validados integralmente. Módulos aprovados: 0/33.
 5. Integração técnica: IDs declarados no índice: 33/33; módulos realmente integrados ao reader/banco/Edital Vertical/progresso compartilhado da Central: 0/33.
 
 ## Testes e correções
 
 - 15/15 verificações estruturais do JSON e vínculos passaram após os commits desta sessão: parse de JSON; 389 IDs únicos; parágrafo único do art. 2º presente na lista e árvore; ausência de U+FFFD; 124 rótulos; contagem dos capítulos e questões; unicidade de IDs; vínculo das questões com capítulos canônicos; referências no final dos capítulos; Lei em Dia presente; arte em RG e ausente do conteúdo completo.
-- Testes reais de navegador, carregamento dos arquivos pela prévia, questões clicáveis, localStorage e responsividade: pendentes até o deployment READY e validação em browser.
-- Correções feitas: parágrafo único ausente; codificação dos rótulos; inferência de hierarquia não comprovada removida dos demais artigos; status do art. 1º, § 4º; IDs da RG 06 e capítulos alinhados ao índice.
+- Testes reais de navegador: abertura da rota com sessão sintética sem login, navegação RG/Conteúdo Completo/Lei em Dia/Questões, salvamento de progresso local e separação do progresso por modo conferidos visualmente na deployment READY.
+- Pendente: interação de resposta após o ajuste CSS mais recente; teste em viewport móvel/tablet; teste do reader e banco oficiais da Central, que ainda não estão integrados.
+- Correções feitas: parágrafo único ausente; codificação dos rótulos; inferência de hierarquia não comprovada removida dos demais artigos; status do art. 1º, § 4º; IDs da RG 06 e capítulos alinhados ao índice; estado de leitura separado por modo; exibição integral dos artigos na Lei em Dia; estilo dos botões da lista de questões.
 - Nenhum teste de produção foi executado; produção não foi alterada.
 
 ## Fases e retomada
@@ -81,7 +84,7 @@ Arquivos: `content/transito/transito-m01.json`, `content/transito/artes/m01-camp
 | 4 — Lei nº 5.970/1973 M33 | Não iniciada. |
 | 5 — Auditoria integral | Não iniciada. |
 | 6 — Integração PRF/AMC | Não iniciada no runtime. |
-| 7 — Testes e prévia | HTML isolado criado; deployment e navegador pendentes. |
+| 7 — Testes e prévia | HTML isolado criado; deployment READY e inspecionada no navegador; testes móveis e integração runtime pendentes. |
 | 8 — Homologação | Não iniciada. PR permanece draft; sem produção. |
 
 ## Commits desta sessão
@@ -94,10 +97,13 @@ Arquivos: `content/transito/transito-m01.json`, `content/transito/artes/m01-camp
 - `89135b0bc35dc4d773848c5663151f1dc5c5b3c9` — arte inserida somente na RG.
 - `e3793fc09ce008af75ece929c11bd3961bc0a9cc` — prévia funcional isolada criada.
 - `aeaba26ace0209ad4d764199914659eab932732a` — remoção das hierarquias não verificadas e atualização de limitações.
+- `8d40657fd40` — Lei em Dia atualizada com o texto integral dos arts. 1º a 4º.
+- `39af057430348b6f6860ab11c46ca6b69c6f97bc` — progresso local separado por modo e estilo dos botões de questão.
+- Commit desta atualização de progresso: será registrado pelo retorno da gravação nesta branch.
 
 ## Próxima ação
 
-Aguardar e validar o deployment da prévia; corrigir falhas reais no HTML/JSON. Em seguida, completar o glossário do Anexo I com texto oficial e explicação temática, auditar os 20 itens e ampliar o conteúdo completo. Implementar a integração da Central somente após examinar os pontos de entrada e testes do runtime no PR #425. Não iniciar/aprovar M02 até o M01 superar essas validações.
+Retomar pelo teste de resposta às questões e por viewport móvel na prévia. Depois concluir o glossário legal temático com cotejo oficial, auditoria das 20 questões e aprofundamento do Conteúdo Completo. Em paralelo, conferir a hierarquia e o status dispositivo a dispositivo; somente então concluir o M01 e integrar o runtime compartilhado da Central. Não iniciar/aprovar M02 até o M01 superar essas validações.
 
-Último commit do progresso imediatamente antes desta edição: `3158c84a9ed3c1e8874d875c7ef76093b02056ca`.  
-Último commit de conteúdo imediatamente antes desta edição: `aeaba26ace0209ad4d764199914659eab932732a`.
+Último commit validado de conteúdo: `39af057430348b6f6860ab11c46ca6b69c6f97bc`.  
+Último commit validado imediatamente antes da atualização deste relatório: `39af057430348b6f6860ab11c46ca6b69c6f97bc`.
