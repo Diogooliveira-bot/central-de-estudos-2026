@@ -1,89 +1,102 @@
 # Base Completa — relatório da Biblioteca Nacional de Legislação de Trânsito
 
-Data de referência: 29/11/2026  
+Data de referência: 29/11/2026 (America/Fortaleza)  
 PR: [#425 — Biblioteca compartilhada de Legislação de Trânsito](https://github.com/Diogooliveira-bot/central-de-estudos-2026/pull/425)  
 Branch: `codex/biblioteca-legislacao-transito-prf`  
-Estado: PR aberto, em rascunho; sem publicação em produção.
+Estado: PR aberto/em rascunho; nenhuma publicação em produção.
 
-## Estado desta sessão
+## Marco desta sessão
 
-### Inventário do CTB
+Corrigidos pontos estruturais específicos do inventário e ampliado o M01. O M01 **continua reprovado para homologação final**: o glossário integral e sua explicação didática não estão concluídos; a hierarquia só foi verificada nos arts. 1º e 2º; os 389 artigos ainda não tiveram status jurídico auditado dispositivo por dispositivo; o runtime oficial ainda não consome a biblioteca.
 
-- O arquivo `docs/architecture/transito-ctb-inventario-granular.json` registra **389 identificadores de artigo** extraídos do CTB compilado, cada um vinculado a um dos 21 módulos.
-- Foram extraídas e vinculadas **1.116 subdivisões**: 428 parágrafos, 604 incisos e 84 alíneas. O inventário guarda os identificadores e linhas de origem da extração.
-- O Anexo I tem **124 termos individualizados** no inventário, todos com vínculo canônico ao capítulo de conceitos do M01.
-- O Anexo II está mapeado por categorias de sinalização e pela regulamentação sucessora, mas o inventário sinal a sinal ainda não foi produzido.
-- Estes números comprovam a extração e distribuição automática. Não comprovam, por si, revisão manual de cada dispositivo nem cobertura pedagógica integral. A auditoria jurídica artigo a artigo permanece aberta.
+## Inventário legal
 
-### Resoluções históricas do edital PRF 2021
+Arquivo: `docs/architecture/transito-ctb-inventario-granular.json` (schema 3).
 
-- As **34 referências** têm linhas individuais na auditoria `docs/architecture/transito-resolucoes-prf-2021-auditoria.md`, com tema, módulo canônico, status informado pela relação oficial e cadeia sucessória identificada.
-- A página oficial foi consultada em 29/11/2026. O índice foi atualizado em 04/11/2026.
-- A tabela diferencia norma revogada, cadeia sucessória, norma temporalmente esgotada, ato mantido como vigente na lista e ato sem revogação posterior indicada.
-- A leitura integral e consolidada dos atos sucessores e alterações ainda é necessária antes de aprovar juridicamente os módulos M22–M32. Portanto, **34/34 foram individualmente triadas no índice oficial; 0/34 estão aprovadas após auditoria integral dos textos**.
-- Atualizações relevantes identificadas: Resoluções 1.020/2025 (habilitação), 1.027/2026 (registro/documentação) e 1.031/2026 (fiscalização de álcool e alteração do MBFT).
+- 389 artigos continuam listados e distribuídos entre os módulos do CTB.
+- 1.116 subdivisões extraídas continuam registradas: 428 parágrafos, 604 incisos e 84 alíneas, sujeitos à validação contextual.
+- O art. 2º, parágrafo único, foi inserido no inventário granular com linha 22 da fonte oficial e hierarquia conferida.
+- Hierarquia explícita validada nesta sessão: arts. 1º e 2º. Para os outros 387 artigos, o arquivo agora declara que a ordem da fonte foi extraída, mas a relação pai/filho permanece sem validação. Não se presume estrutura.
+- O art. 1º, § 4º, está marcado como vetado. Situação por dispositivo nos outros artigos permanece pendente, sem presumir vigência.
+- Todos os 124 rótulos detectados do Anexo I foram corrigidos para UTF-8 limpo. O termo “PATRULHAMENTO” está marcado como revogado conforme nota no texto compilado; os demais status continuam pendentes de cotejo individual.
+- A matriz de módulos é estrutural e não comprova cobertura integral do texto dos dispositivos. Anexo II ainda não foi inventariado sinal a sinal.
+- Testes de leitura dos quatro arquivos legais consultados: inventário granular, matriz, planejamento e auditoria histórica das resoluções não contêm caractere U+FFFD.
 
-### Arquitetura compartilhada
+## Resoluções históricas PRF 2021
 
-- Criado `content/transito/transito-native-index.json` com 33 IDs canônicos permanentes: 21 módulos do CTB, 11 de CONTRAN e 1 da Lei nº 5.970/1973.
-- O M01 tem quatro identificadores de capítulo; os demais aparecem como `in_preparation`, sem conteúdo ou capítulo ficticiamente declarado.
-- Regras de arquitetura registradas: leitura pode ser compartilhada por ID canônico + modo + identidade do aluno; conclusão no Edital Vertical fica separada por edital.
-- **Integração de runtime não concluída.** O gerador de catálogo, a navegação/reader e o salvamento sincronizado ainda não foram alterados. O leitor AMC consultado usa chave localStorage por módulo AMC, portanto não prova compartilhamento de leitura entre editais.
-- O acesso técnico à trilha AMC foi somente de leitura. O PR #424 não foi modificado.
+- A auditoria existente tem 34 entradas individualizadas e se baseou na relação oficial da SENATRAN. Isso comprova triagem do índice, não cotejo integral das 34 normas, alterações e sucessoras.
+- Auditoria integral dos atos: 0/34 concluídos. A sequência M22–M32 não pode ser aprovada antes da conferência textual de cada ato vigente.
+- PR #424 permaneceu somente como fonte de leitura; não foi alterado nesta sessão. A lista de conteúdos AMC identificada anteriormente continua sendo um mapa de reaproveitamento possível, não material juridicamente migrado.
 
-### Reaproveitamento AMC identificado
+## Arquitetura e reaproveitamento
 
-- Consultados `content/amc/traffic-m01.json` a `traffic-m04.json` e `content/questoes/transito/m01.js` a `m08.js` no branch do PR #424.
-- Há capítulos reaproveitáveis por tema, principalmente registro/documentação, identificação, habilitação, vidros, velocidade, álcool, estacionamento, MBFT, sinalização e conduta.
-- O conteúdo AMC cita normas revogadas em alguns pontos e não será copiado em bloco. A migração será capítulo a capítulo, com atualização jurídica.
-- Questões AMC não foram contabilizadas como questões PRF aprovadas.
+- O índice conserva 33 IDs canônicos para módulos.
+- A compatibilidade real entre reader, banco de questões, catálogo, Edital Vertical e progresso entre PRF/AMC **não está implementada**. O índice descreve a meta; não comprova integração.
+- O progresso do protótipo M01 usa chave canônica de capítulo em armazenamento local do navegador. Isso valida o comportamento apenas na prévia isolada; ainda não sincroniza conta do aluno nem integra progresso do Edital Vertical.
+- Reaproveitamento AMC anteriormente identificado em temas como documentação/registro, habilitação, vidros, velocidade, álcool, estacionamento, MBFT, sinalização e conduta; conteúdo não foi copiado em lote.
 
-## M01 — produção iniciada
+## M01
 
-Arquivo: `content/transito/transito-m01.json`  
-Status: rascunho de conteúdo; integração de runtime e aprovação final pendentes.
+Arquivos: `content/transito/transito-m01.json`, `content/transito/artes/m01-campo-de-incidencia.svg`, `content/transito/m01-preview.html`.
 
-- Revisão Guiada: **3 capítulos**.
-- Conteúdo Completo: **4 capítulos**.
-- Lei em Dia: **3 entradas** com fontes oficiais e data de conferência.
-- Check Final exclusivo da Revisão Guiada: **4 itens**.
-- Questões internas autorais: **20 rascunhos** — 10 vinculados à Revisão Guiada e 10 ao Conteúdo Completo, IDs, dificuldade, comentário, fundamentação e data de revisão incluídos.
-- Questões aprovadas após auditoria independente final: **0**. A auditoria estrutural e de consistência foi aprovada; a revisão de conteúdo e integração ao banco de questões seguem pendentes.
-- Artes aprovadas: **0**.
-- Filtros externos validados: **0**.
-- A Lei em Dia do M01 cobre arts. 1º–4º; o glossário do Anexo I está mapeado, mas seu tratamento pedagógico integral e a revisão sinal a sinal do Anexo II ainda não estão completos.
+- Revisão Guiada: 3 capítulos; acrescentada explicação do veto do art. 1º, alcance do parágrafo único do art. 2º e distinções de agente/autoridade. O capítulo inicial contém uma arte didática SVG.
+- Conteúdo Completo: 4 capítulos; foram acrescentadas relações entre os parágrafos do art. 1º, implicações do art. 2º e roteiro sistemático para resolver casos. Ainda precisa de aprofundamento substancial compatível com a PRF e cotejo completo dos dispositivos ensinados.
+- Lei em Dia: 3 entradas com transcrição explicativa dos arts. 1º a 4º, status do § 4º vetado, redação histórica do art. 2º, fonte Planalto e conferência em 29/11/2026.
+- Check Final da Revisão Guiada: 4 itens mantidos; a cobertura pedagógica precisa de auditoria final depois de completar o glossário.
+- Questões: 10 de Revisão Guiada + 10 de Conteúdo Completo. Corrigidos ID inconsistente da questão RG 06, identificadores e capítulos canônicos; reescritas questões da revisão sobre competência e alcance subjetivo; ajustadas dificuldades superestimadas. Auditoria independente final: pendente; **0/20 aprovadas**.
+- Artes: 1 SVG em produção, apenas referenciada pela Revisão Guiada; ainda não aprovada em visualização responsiva.
+- Filtros Qconcursos: 0 validados e 0 inventados; continuam pendentes.
+- Glossário Anexo I com 124 termos e respectivas definições legais atuais + explicações temáticas: pendente. A indexação nominal existente não é o glossário solicitado.
 
-## Percentuais com denominadores explícitos
+## Prévia isolada e limites de integração
 
-1. **Cobertura do CTB — mapeamento:** 389/389 artigos identificados e distribuídos (**100%** do inventário extraído); 1.116/1.116 subdivisões detectadas distribuídas (**100%** do inventário extraído). Anexo I: 124/124 termos indexados (**100%** dos termos detectados). Anexo II: cobertura categorial, inventário sinal a sinal pendente. **Cobertura jurídica aprovada: 0% até revisão manual.**
-2. **Cobertura PRF — mapeamento do programa:** CTB + Lei nº 5.970/1973 + 34 referências de resolução ligados à biblioteca (**36/36 fontes programáticas mapeadas = 100%**). Cobertura pedagógica validada do programa: ainda não calculável/concluída; somente M01 está em rascunho e não equivale ao CTB completo.
-3. **Produção pedagógica:** 1/33 módulos iniciados (**3,0%**); módulos concluídos e aprovados: 0/33. Produção efetiva do M01: 3 capítulos RG, 4 capítulos completos, 3 entradas Lei em Dia, 4 checks e 20 questões em rascunho.
-4. **Validação jurídica:** 34/34 referências históricas triadas no índice oficial; 0/34 aprovadas após cotejo integral dos atos. Módulos juridicamente aprovados: 0/33.
-5. **Integração técnica:** 33/33 IDs registrados no índice de arquitetura; integração ao catálogo público, reader, banco, Edital Vertical e persistência: 0/33 (**0%**).
+- Criado `content/transito/m01-preview.html`: leitor isolado com modos RG, Conteúdo Completo, Lei em Dia e questões; navegação por capítulo; gravação de leitura por ID canônico no navegador; resposta comentada e aproveitamento calculado a partir das respostas da sessão; layout responsivo por CSS.
+- A prévia não é o reader integrado da Central, não compartilha estado entre dispositivos/contas, e não altera o Edital Vertical.
+- A Vercel enfileirou um deployment para o commit `e3793fc09ce008af75ece929c11bd3961bc0a9cc`. Não foi constatado ainda que o deployment passou a READY nem que a URL segura temporária abre a página. Logo, link funcional sem login e teste visual real continuam pendentes.
+- O deployment automático de preview da branch não é publicação em produção.
 
-## Verificações executadas
+## Percentuais e denominadores
 
-- **20/20 checagens estruturais passaram** em arquivos recém-lidos do branch: parse JSON, unicidade de artigos e IDs canônicos, 389 artigos com módulo, 1.116 subdivisões por tipo, 124 termos do Anexo I, 33 módulos, quatro capítulos M01, 34 linhas de resoluções, capítulos RG/Completo, 20 IDs de questões, metadados, gabaritos booleanos, check RG HTML, fontes e data de Lei em Dia.
-- Essa verificação foi estrutural e de consistência do conteúdo remoto; não substitui testes de aplicação ou auditoria jurídica substantiva independente.
-- Testes de reader, progresso, mobile, navegação, cache, banco real e Edital Vertical: pendentes, pois o runtime ainda não foi integrado.
-- Erros encontrados e corrigidos: artigo 68 indevidamente classificado no M05; links temáticos de várias resoluções apontavam para módulos vizinhos; contagem inicial não identificava parágrafos por causa da codificação da extração; check final do M01 foi convertido para HTML compatível com o reader esperado.
+1. Cobertura estrutural do CTB: 389/389 artigos identificados e distribuídos (100% da lista extraída); 1.116/1.116 subdivisões listadas (100% da extração). Hierarquia validada: 2/389 artigos. Status jurídico por todos os dispositivos: pendente, exceto marcações explícitas parciais. Anexo I: 124/124 rótulos limpos/indexados; 0/124 definições aprovadas no glossário pedagógico.
+2. Cobertura PRF: 36/36 fontes programáticas mapeadas (CTB + Lei nº 5.970/1973 + 34 referências); mapeamento não equivale a cobertura de conteúdo. Auditoria textual das resoluções: 0/34 concluídas.
+3. Produção pedagógica: M01 iniciado de 33; 3 capítulos RG, 4 completos, 3 entradas Lei em Dia, 4 checks e 20 questões produzidas. M01 aprovado: 0/1; módulos completos aprovados: 0/33.
+4. Validação jurídica: artigos conferidos nesta sessão para conteúdo M01: arts. 1º a 4º no texto Planalto; validação integral do glossário e de todos os dispositivos não concluída. Módulos aprovados: 0/33.
+5. Integração técnica: IDs declarados no índice: 33/33; módulos realmente integrados ao reader/banco/Edital Vertical/progresso compartilhado da Central: 0/33.
 
-## Fases
+## Testes e correções
 
-| Fase | Estado | Evidência/pendência |
-|---|---|---|
-| 1 — Mapeamento e arquitetura compartilhada | Parcial | Inventário granular automatizado e triagem de 34 resoluções; Anexo II, revisão manual de dispositivos e arquitetura de runtime pendentes. |
-| 2 — CTB M01–M21 | Em execução no M01 | M01 contém rascunho pedagógico e 20 questões; falta auditoria final e integração funcional. M02 ainda não iniciado. |
-| 3 — CONTRAN M22–M32 | Não iniciada | 34 referências históricas triadas; atos atuais precisam cotejo integral. |
-| 4 — Lei nº 5.970/1973 M33 | Não iniciada | Fonte e conteúdo atual pendentes. |
-| 5 — Auditoria integral | Não iniciada | Depende da produção e revisão por módulo. |
-| 6 — Integração PRF/AMC | Não iniciada | Catálogo, reader, edital e progresso compartilhado pendentes. |
-| 7 — Testes e prévia funcional | Não iniciada | Não há prévia funcional sem login neste PR. |
-| 8 — Homologação | Não iniciada | PR permanece em rascunho; produção não foi alterada. |
+- 15/15 verificações estruturais do JSON e vínculos passaram após os commits desta sessão: parse de JSON; 389 IDs únicos; parágrafo único do art. 2º presente na lista e árvore; ausência de U+FFFD; 124 rótulos; contagem dos capítulos e questões; unicidade de IDs; vínculo das questões com capítulos canônicos; referências no final dos capítulos; Lei em Dia presente; arte em RG e ausente do conteúdo completo.
+- Testes reais de navegador, carregamento dos arquivos pela prévia, questões clicáveis, localStorage e responsividade: pendentes até o deployment READY e validação em browser.
+- Correções feitas: parágrafo único ausente; codificação dos rótulos; inferência de hierarquia não comprovada removida dos demais artigos; status do art. 1º, § 4º; IDs da RG 06 e capítulos alinhados ao índice.
+- Nenhum teste de produção foi executado; produção não foi alterada.
 
-## Commit e próxima ação
+## Fases e retomada
 
-- Commit de base analisado: `8d3d3bbfdbce1c68b56640eb187c7f80848a8cb6`.
-- Último commit de implementação conhecido antes deste registro: `44c08ae6cea2ba3e7c97758861cc25aa882c5729`; o commit desta atualização será registrado pelo GitHub no próprio histórico do PR.
-- Próxima ação: fechar a revisão do inventário e dos anexos; auditar texto consolidado das normas sucessoras relacionadas ao M01; executar auditoria jurídica e pedagógica independente das 20 questões; integrar M01 ao reader, questões, catálogo e sincronização por ID canônico; executar testes de interface/progresso. Só depois do M01 validado, iniciar o M02.
-- PR #425 segue em rascunho e não será publicado em produção sem autorização.
+| Fase | Situação verificável |
+|---|---|
+| 1 — Mapeamento e arquitetura compartilhada | Parcial: inventário corrigido em pontos, status/hierarquia completos pendentes; runtime compartilhado pendente. |
+| 2 — CTB M01–M21 | M01 em produção e pendente de auditoria final; M02 ainda não iniciado porque M01 não foi validado. |
+| 3 — Resoluções M22–M32 | Não iniciada; 34 referências triadas apenas no índice. |
+| 4 — Lei nº 5.970/1973 M33 | Não iniciada. |
+| 5 — Auditoria integral | Não iniciada. |
+| 6 — Integração PRF/AMC | Não iniciada no runtime. |
+| 7 — Testes e prévia | HTML isolado criado; deployment e navegador pendentes. |
+| 8 — Homologação | Não iniciada. PR permanece draft; sem produção. |
+
+## Commits desta sessão
+
+- `5e9cd884bfedb7391da0c2ea5a92b40600ae0420` — parágrafo único e estrutura/status iniciais.
+- `92e10fdbd7bebfcbb44d78fef781a6f2da2c01eb` — correção dos rótulos Anexo I.
+- `4a6d2c4b237ccc1b69215a9564c7f7e2b33d2121` — revisão inicial de conteúdo M01 e questões.
+- `69d95c80f171f43db26cece2a7b398a81d14bf26` — capítulos com IDs canônicos.
+- `e0dda2e8078a7478a8395a98810f4b3b558a666a` — arte RG.
+- `89135b0bc35dc4d773848c5663151f1dc5c5b3c9` — arte inserida somente na RG.
+- `e3793fc09ce008af75ece929c11bd3961bc0a9cc` — prévia funcional isolada criada.
+- `aeaba26ace0209ad4d764199914659eab932732a` — remoção das hierarquias não verificadas e atualização de limitações.
+
+## Próxima ação
+
+Aguardar e validar o deployment da prévia; corrigir falhas reais no HTML/JSON. Em seguida, completar o glossário do Anexo I com texto oficial e explicação temática, auditar os 20 itens e ampliar o conteúdo completo. Implementar a integração da Central somente após examinar os pontos de entrada e testes do runtime no PR #425. Não iniciar/aprovar M02 até o M01 superar essas validações.
+
+Último commit do progresso imediatamente antes desta edição: `aeaba26ace0209ad4d764199914659eab932732a`.  
+Último commit de conteúdo imediatamente antes desta edição: `aeaba26ace0209ad4d764199914659eab932732a`.
