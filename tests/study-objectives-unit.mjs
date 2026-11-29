@@ -113,6 +113,29 @@ test('selecionar AMC mostra apenas as oito disciplinas do edital, sem Civil ou P
   dom.window.close();
 });
 
+test('selecionar AMC oculta matérias fora do edital na página inicial e restaura ao trocar de objetivo',async()=>{
+  const {dom}=setup(),w=dom.window;
+  await settle(w);
+  const info=w.document.createElement('article');info.className='subject';info.dataset.id='info';
+  info.innerHTML='<button class="subject-head">Informática</button>';
+  w.document.getElementById('subjects').appendChild(info);
+  await settle(w);
+  const id='exam-catalog-amc-fortaleza-cargo-1';
+  w.CentralStudyObjectives.setActive(id);
+  await settle(w);
+  const visible=[...w.document.querySelectorAll('#subjects > .subject')].filter(section=>!section.hidden).map(section=>section.dataset.id);
+  assert.deepEqual(visible,['pt','cf','adm','penal','cpp','rlm','info']);
+  assert.equal(w.document.querySelector('#subjects [data-id="civil"]').hidden,true);
+  assert.equal(w.document.querySelector('#subjects [data-id="cpc"]').hidden,true);
+  w.CentralStudyObjectives.setActive('free-study');
+  await settle(w);
+  assert.equal([...w.document.querySelectorAll('#subjects > .subject')].filter(section=>section.hidden).length,0,
+    'trocar para estudo livre restaura todas as disciplinas');
+  w.document.getElementById('disciplineGrid').__studyObjectiveGridObserver?.disconnect();
+  w.document.querySelector('#subjects').__studyObjectiveObserver?.disconnect();
+  dom.window.close();
+});
+
 test('prévia convidado carrega o edital AMC do arquivo estático sem consultar APIs', async()=>{
   const {dom}=setup(),w=dom.window,source=JSON.parse(read('content/amc-fortaleza-verticalized.json'));
   const requests=[];

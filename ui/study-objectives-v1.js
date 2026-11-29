@@ -259,17 +259,21 @@
     renderTopbar();
     renderDisciplineCards();
   }
-  // Nenhuma disciplina é escondida: a trilha escolhida só vem primeiro e recebe a etiqueta "Na sua trilha".
+  // Editais com lista estrita exibem somente suas matérias na página inicial.
+  // Nos demais objetivos, a biblioteca inteira permanece disponível.
   function markTrail(sections) {
     const trail = trailIds();
+    const restrictToExam = goal()?.type === 'exam' && goal()?.onlyExamSubjects === true;
     // A explicação "Barra verde = disciplinas da sua trilha…" foi removida; limpa a que versões antigas deixaram.
     document.querySelectorAll('.study-trail-legend').forEach((legend) => legend.remove());
     sections.forEach((section) => {
-      section.hidden = false;
-      section.classList.remove('study-objective-hidden');
       // As disciplinas exclusivas do GMF fazem parte da trilha quando esse concurso está escolhido.
       const gmfTrail = global.GmfStudyObjective?.current?.() === 'gmf-fortaleza' && global.GmfStudyObjective.allowsSubject?.(section.dataset.id);
-      if (activeId) section.dataset.studyTrail = (trail.has(section.dataset.id) || gmfTrail) ? '1' : '0';
+      const inTrail = trail.has(section.dataset.id) || gmfTrail;
+      const hideFromExamHome = restrictToExam && !inTrail;
+      section.hidden = hideFromExamHome;
+      section.classList.toggle('study-objective-hidden', hideFromExamHome);
+      if (activeId) section.dataset.studyTrail = inTrail ? '1' : '0';
       else delete section.dataset.studyTrail;
     });
   }
