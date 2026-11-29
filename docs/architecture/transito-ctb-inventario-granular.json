@@ -760,70 +760,70 @@
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VE�CULO ARTICULADO",
+          "term": "VEÍCULO ARTICULADO",
           "sourceLine": 3651,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VE�CULO AUTOMOTOR",
+          "term": "VEÍCULO AUTOMOTOR",
           "sourceLine": 3652,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VE�CULO DE CARGA",
+          "term": "VEÍCULO DE CARGA",
           "sourceLine": 3653,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VE�CULO DE COLE��O",
+          "term": "VEÍCULO DE COLEÇÃO",
           "sourceLine": 3655,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VE�CULO CONJUGADO",
+          "term": "VEÍCULO CONJUGADO",
           "sourceLine": 3656,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VE�CULO DE GRANDE PORTE",
+          "term": "VEÍCULO DE GRANDE PORTE",
           "sourceLine": 3658,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VE�CULO DE PASSAGEIROS",
+          "term": "VEÍCULO DE PASSAGEIROS",
           "sourceLine": 3660,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VE�CULO MISTO",
+          "term": "VEÍCULO MISTO",
           "sourceLine": 3661,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VE�CULO EM ESTADO DE ABANDONO",
+          "term": "VEÍCULO EM ESTADO DE ABANDONO",
           "sourceLine": 3663,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VE�CULO ESPECIAL",
+          "term": "VEÍCULO ESPECIAL",
           "sourceLine": 3664,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
@@ -837,7 +837,7 @@
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VIA DE TR�NSITO R�PIDO",
+          "term": "VIA DE TRÂNSITO RÁPIDO",
           "sourceLine": 3667,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
@@ -879,7 +879,7 @@
           "status": "requires_individual_status_audit"
         },
         {
-          "term": "VIAS E �REAS DE PEDESTRES",
+          "term": "VIAS E ÁREAS DE PEDESTRES",
           "sourceLine": 3677,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
