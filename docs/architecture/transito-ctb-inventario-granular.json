@@ -3,9 +3,9 @@
   "asOf": "2026-11-29",
   "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
   "status": "granular_inventory_generated_pending_human_legal_review",
-  "method": "Artigos e subdivisões extraídos do texto compilado. SourceLine é a linha 0-based da extração oficial; a validação jurídica e a verificação do HTML publicado permanecem pendentes. Caputs são representados pelo próprio artigo; parágrafos, incisos e alíneas têm registros individualizados.",
+  "method": "Artigos e subdivisões extraídos do texto compilado do Planalto. Caputs são representados pelo artigo; §§/parágrafo único, incisos e alíneas têm IDs e linhas de origem 0-based. A enumeração é automatizada e continua sujeita a revisão jurídica manual.",
   "articleCount": 389,
-  "subprovisionCount": 688,
+  "subprovisionCount": 1116,
   "annexes": [
     {
       "id": "anexo-I",
@@ -885,13 +885,7 @@
         "64",
         "65",
         "66",
-        "67"
-      ]
-    },
-    {
-      "id": "ctb-05",
-      "title": "Motoristas profissionais",
-      "articleIds": [
+        "67",
         "67-A",
         "67-C",
         "67-D",
@@ -899,10 +893,16 @@
       ]
     },
     {
+      "id": "ctb-05",
+      "title": "Motoristas profissionais",
+      "articleIds": [
+        "68"
+      ]
+    },
+    {
       "id": "ctb-06",
       "title": "Pedestres e direitos do cidadão",
       "articleIds": [
-        "68",
         "69",
         "70",
         "71",
@@ -1313,7 +1313,33 @@
       "moduleId": "ctb-01",
       "moduleTitle": "Disposições preliminares e conceitos",
       "sourceLine": 12,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 14
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 15
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 16
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 18
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 19
+        }
+      ]
     },
     {
       "id": "2",
@@ -1414,7 +1440,23 @@
       "moduleId": "ctb-02",
       "moduleTitle": "Sistema Nacional de Trânsito e competências",
       "sourceLine": 56,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 57
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 59
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 61
+        }
+      ]
     },
     {
       "id": "8",
@@ -1585,6 +1627,41 @@
           "type": "inciso",
           "id": "XXX",
           "sourceLine": 124
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 126
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 128
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 130
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3-A",
+          "sourceLine": 131
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 133
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 134
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 136
         }
       ]
     },
@@ -1684,6 +1761,26 @@
           "sourceLine": 166
         },
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 167
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 168
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 169
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 171
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 172
@@ -1692,6 +1789,11 @@
           "type": "inciso",
           "id": "II",
           "sourceLine": 174
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 175
         }
       ]
     },
@@ -1701,6 +1803,26 @@
       "moduleTitle": "Sistema Nacional de Trânsito e competências",
       "sourceLine": 177,
       "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 178
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 179
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 181
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 182
+        },
         {
           "type": "inciso",
           "id": "I",
@@ -1801,7 +1923,23 @@
       "moduleId": "ctb-02",
       "moduleTitle": "Sistema Nacional de Trânsito e competências",
       "sourceLine": 218,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 220
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 221
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 223
+        }
+      ]
     },
     {
       "id": "16",
@@ -2000,6 +2138,31 @@
           "type": "inciso",
           "id": "XXXII",
           "sourceLine": 288
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 289
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 290
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 292
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 294
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 295
         }
       ]
     },
@@ -2251,6 +2414,11 @@
           "sourceLine": 368
         },
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 370
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 371
@@ -2259,6 +2427,11 @@
           "type": "inciso",
           "id": "II",
           "sourceLine": 373
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 374
         }
       ]
     },
@@ -2430,6 +2603,26 @@
           "type": "inciso",
           "id": "XXIII",
           "sourceLine": 430
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 432
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 433
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 434
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 435
         }
       ]
     },
@@ -2445,7 +2638,18 @@
       "moduleId": "ctb-02",
       "moduleTitle": "Sistema Nacional de Trânsito e competências",
       "sourceLine": 439,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 440
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 441
+        }
+      ]
     },
     {
       "id": "25-A",
@@ -2631,6 +2835,26 @@
           "type": "inciso",
           "id": "XIII",
           "sourceLine": 499
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 501
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 502
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 504
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 505
         }
       ]
     },
@@ -2786,6 +3010,16 @@
           "type": "inciso",
           "id": "VII",
           "sourceLine": 549
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 551
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 552
         }
       ]
     },
@@ -2877,7 +3111,23 @@
       "moduleId": "ctb-04",
       "moduleTitle": "Velocidade, manobras e regras de circulação",
       "sourceLine": 574,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 576
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 577
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 579
+        }
+      ]
     },
     {
       "id": "49",
@@ -3061,6 +3311,11 @@
       "sourceLine": 635,
       "provisions": [
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 637
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 639
@@ -3104,6 +3359,11 @@
           "type": "alinea",
           "id": "c",
           "sourceLine": 661
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 663
         }
       ]
     },
@@ -3172,8 +3432,8 @@
     },
     {
       "id": "67-A",
-      "moduleId": "ctb-05",
-      "moduleTitle": "Motoristas profissionais",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
       "sourceLine": 688,
       "provisions": [
         {
@@ -3185,36 +3445,184 @@
           "type": "inciso",
           "id": "II",
           "sourceLine": 692
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 693
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 695
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 697
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 699
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 701
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 702
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 704
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 706
         }
       ]
     },
     {
       "id": "67-C",
-      "moduleId": "ctb-05",
-      "moduleTitle": "Motoristas profissionais",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
       "sourceLine": 709,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 710
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 711
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 712
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 713
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 714
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 716
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 717
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 718
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 719
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9",
+          "sourceLine": 720
+        }
+      ]
     },
     {
       "id": "67-D",
-      "moduleId": "ctb-05",
-      "moduleTitle": "Motoristas profissionais",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
       "sourceLine": 722,
       "provisions": []
     },
     {
       "id": "67-E",
-      "moduleId": "ctb-05",
-      "moduleTitle": "Motoristas profissionais",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
       "sourceLine": 724,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 725
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1-A",
+          "sourceLine": 726
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 727
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 728
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 730
+        }
+      ]
     },
     {
       "id": "68",
-      "moduleId": "ctb-06",
-      "moduleTitle": "Pedestres e direitos do cidadão",
+      "moduleId": "ctb-05",
+      "moduleTitle": "Motoristas profissionais",
       "sourceLine": 734,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 736
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 737
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 738
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 740
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 741
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 743
+        }
+      ]
     },
     {
       "id": "69",
@@ -3292,14 +3700,36 @@
       "moduleId": "ctb-07",
       "moduleTitle": "Educação, sinalização e engenharia",
       "sourceLine": 771,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 772
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 774
+        }
+      ]
     },
     {
       "id": "75",
       "moduleId": "ctb-07",
       "moduleTitle": "Educação, sinalização e engenharia",
       "sourceLine": 775,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 777
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 778
+        }
+      ]
     },
     {
       "id": "76",
@@ -3348,7 +3778,23 @@
       "moduleId": "ctb-07",
       "moduleTitle": "Educação, sinalização e engenharia",
       "sourceLine": 791,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 793
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 797
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 808
+        }
+      ]
     },
     {
       "id": "77-C",
@@ -3374,6 +3820,16 @@
           "type": "inciso",
           "id": "III",
           "sourceLine": 816
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 818
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 819
         }
       ]
     },
@@ -3403,7 +3859,23 @@
       "moduleId": "ctb-07",
       "moduleTitle": "Educação, sinalização e engenharia",
       "sourceLine": 829,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 830
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 832
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 833
+        }
+      ]
     },
     {
       "id": "81",
@@ -3527,7 +3999,18 @@
       "moduleId": "ctb-07",
       "moduleTitle": "Educação, sinalização e engenharia",
       "sourceLine": 868,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 870
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 872
+        }
+      ]
     },
     {
       "id": "91",
@@ -3562,7 +4045,28 @@
       "moduleId": "ctb-07",
       "moduleTitle": "Educação, sinalização e engenharia",
       "sourceLine": 884,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 885
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 887
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 888
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 889
+        }
+      ]
     },
     {
       "id": "96",
@@ -3684,28 +4188,102 @@
       "moduleId": "ctb-08",
       "moduleTitle": "Classificação, segurança e identificação veicular",
       "sourceLine": 1015,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1016
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1017
+        }
+      ]
     },
     {
       "id": "99",
       "moduleId": "ctb-08",
       "moduleTitle": "Classificação, segurança e identificação veicular",
       "sourceLine": 1019,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1020
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1022
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1023
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1025
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 1026
+        }
+      ]
     },
     {
       "id": "100",
       "moduleId": "ctb-08",
       "moduleTitle": "Classificação, segurança e identificação veicular",
       "sourceLine": 1028,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1029
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1031
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1032
+        }
+      ]
     },
     {
       "id": "101",
       "moduleId": "ctb-08",
       "moduleTitle": "Classificação, segurança e identificação veicular",
       "sourceLine": 1033,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1034
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1036
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1037
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1038
+        }
+      ]
     },
     {
       "id": "102",
@@ -3719,14 +4297,66 @@
       "moduleId": "ctb-08",
       "moduleTitle": "Classificação, segurança e identificação veicular",
       "sourceLine": 1046,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1047
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1048
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1049
+        }
+      ]
     },
     {
       "id": "104",
       "moduleId": "ctb-08",
       "moduleTitle": "Classificação, segurança e identificação veicular",
       "sourceLine": 1050,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1052
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1054
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1056
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1058
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 1059
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 1060
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 1061
+        }
+      ]
     },
     {
       "id": "105",
@@ -3773,6 +4403,36 @@
           "type": "inciso",
           "id": "VIII",
           "sourceLine": 1076
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1078
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1079
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1081
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1082
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 1083
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 1084
         }
       ]
     },
@@ -3853,14 +4513,86 @@
       "moduleId": "ctb-08",
       "moduleTitle": "Classificação, segurança e identificação veicular",
       "sourceLine": 1107,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1109
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1110
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1112
+        }
+      ]
     },
     {
       "id": "115",
       "moduleId": "ctb-08",
       "moduleTitle": "Classificação, segurança e identificação veicular",
       "sourceLine": 1113,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1115
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1116
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1117
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1118
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4-A",
+          "sourceLine": 1119
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 1121
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 1122
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 1123
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 1124
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9",
+          "sourceLine": 1125
+        },
+        {
+          "type": "paragrafo",
+          "id": "§10",
+          "sourceLine": 1126
+        }
+      ]
     },
     {
       "id": "116",
@@ -3888,14 +4620,36 @@
       "moduleId": "ctb-09",
       "moduleTitle": "Registro e transferência",
       "sourceLine": 1135,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1136
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1137
+        }
+      ]
     },
     {
       "id": "120",
       "moduleId": "ctb-09",
       "moduleTitle": "Registro e transferência",
       "sourceLine": 1141,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1142
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1143
+        }
+      ]
     },
     {
       "id": "121",
@@ -3947,6 +4701,26 @@
           "type": "inciso",
           "id": "IV",
           "sourceLine": 1158
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1160
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1161
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1163
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1164
         },
         {
           "type": "inciso",
@@ -4066,7 +4840,18 @@
       "moduleId": "ctb-09",
       "moduleTitle": "Registro e transferência",
       "sourceLine": 1200,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1201
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1203
+        }
+      ]
     },
     {
       "id": "127",
@@ -4108,21 +4893,79 @@
       "moduleId": "ctb-10",
       "moduleTitle": "Licenciamento, transporte escolar e motofrete",
       "sourceLine": 1216,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1218
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1220
+        }
+      ]
     },
     {
       "id": "131",
       "moduleId": "ctb-10",
       "moduleTitle": "Licenciamento, transporte escolar e motofrete",
       "sourceLine": 1221,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1223
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1224
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1226
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1227
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 1228
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 1229
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 1230
+        }
+      ]
     },
     {
       "id": "132",
       "moduleId": "ctb-10",
       "moduleTitle": "Licenciamento, transporte escolar e motofrete",
       "sourceLine": 1232,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1233
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1235
+        }
+      ]
     },
     {
       "id": "133",
@@ -4247,7 +5090,18 @@
       "moduleId": "ctb-10",
       "moduleTitle": "Licenciamento, transporte escolar e motofrete",
       "sourceLine": 1278,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1285
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1286
+        }
+      ]
     },
     {
       "id": "139-B",
@@ -4284,7 +5138,18 @@
       "moduleId": "ctb-11",
       "moduleTitle": "Habilitação",
       "sourceLine": 1300,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1301
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1303
+        }
+      ]
     },
     {
       "id": "142",
@@ -4323,6 +5188,31 @@
           "type": "inciso",
           "id": "V",
           "sourceLine": 1313
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1314
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1315
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2-A",
+          "sourceLine": 1316
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1317
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1318
         }
       ]
     },
@@ -4368,6 +5258,11 @@
           "type": "inciso",
           "id": "IV",
           "sourceLine": 1332
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1336
         }
       ]
     },
@@ -4417,6 +5312,21 @@
           "sourceLine": 1350
         },
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1352
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1-A",
+          "sourceLine": 1353
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1359
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 1361
@@ -4430,6 +5340,31 @@
           "type": "inciso",
           "id": "III",
           "sourceLine": 1364
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1365
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1366
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 1367
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 1369
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 1371
         }
       ]
     },
@@ -4438,14 +5373,61 @@
       "moduleId": "ctb-11",
       "moduleTitle": "Habilitação",
       "sourceLine": 1372,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1373
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1374
+        }
+      ]
     },
     {
       "id": "148",
       "moduleId": "ctb-11",
       "moduleTitle": "Habilitação",
       "sourceLine": 1375,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1377
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1378
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1380
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1381
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 1382
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 1383
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 1384
+        }
+      ]
     },
     {
       "id": "148-A",
@@ -4453,6 +5435,31 @@
       "moduleTitle": "Habilitação",
       "sourceLine": 1385,
       "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1386
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1387
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1388
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1390
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 1392
+        },
         {
           "type": "inciso",
           "id": "I",
@@ -4462,6 +5469,16 @@
           "type": "inciso",
           "id": "II",
           "sourceLine": 1395
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 1396
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 1397
         },
         {
           "type": "inciso",
@@ -4479,6 +5496,11 @@
           "sourceLine": 1402
         },
         {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 1404
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 1405
@@ -4487,6 +5509,21 @@
           "type": "inciso",
           "id": "II",
           "sourceLine": 1407
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9",
+          "sourceLine": 1408
+        },
+        {
+          "type": "paragrafo",
+          "id": "§10",
+          "sourceLine": 1409
+        },
+        {
+          "type": "paragrafo",
+          "id": "§11",
+          "sourceLine": 1410
         }
       ]
     },
@@ -4516,7 +5553,28 @@
       "moduleId": "ctb-11",
       "moduleTitle": "Habilitação",
       "sourceLine": 1418,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1420
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1421
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1422
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1423
+        }
+      ]
     },
     {
       "id": "153",
@@ -4531,6 +5589,16 @@
       "moduleTitle": "Habilitação",
       "sourceLine": 1428,
       "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1429
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1430
+        },
         {
           "type": "inciso",
           "id": "I",
@@ -4584,6 +5652,16 @@
           "type": "inciso",
           "id": "II",
           "sourceLine": 1447
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1448
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1450
         }
       ]
     },
@@ -4607,6 +5685,71 @@
           "type": "inciso",
           "id": "III",
           "sourceLine": 1457
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1458
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1-A",
+          "sourceLine": 1460
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1462
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 1463
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 1465
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 1467
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 1469
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 1470
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 1472
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9",
+          "sourceLine": 1474
+        },
+        {
+          "type": "paragrafo",
+          "id": "§10",
+          "sourceLine": 1475
+        },
+        {
+          "type": "paragrafo",
+          "id": "§11",
+          "sourceLine": 1477
+        },
+        {
+          "type": "paragrafo",
+          "id": "§12",
+          "sourceLine": 1478
         }
       ]
     },
@@ -4615,7 +5758,18 @@
       "moduleId": "ctb-11",
       "moduleTitle": "Habilitação",
       "sourceLine": 1479,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1480
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1482
+        }
+      ]
     },
     {
       "id": "161",
@@ -4777,7 +5931,18 @@
       "moduleId": "ctb-14",
       "moduleTitle": "Infrações relacionadas aos condutores",
       "sourceLine": 1633,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1640
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1641
+        }
+      ]
     },
     {
       "id": "175",
@@ -4963,6 +6128,16 @@
           "type": "inciso",
           "id": "XX",
           "sourceLine": 1843
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 1850
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 1852
         }
       ]
     },
@@ -5784,6 +6959,16 @@
           "type": "inciso",
           "id": "XXIV",
           "sourceLine": 2405
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2407
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2408
         }
       ]
     },
@@ -6023,6 +7208,11 @@
           "sourceLine": 2587
         },
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2607
+        },
+        {
           "type": "alinea",
           "id": "a",
           "sourceLine": 2609
@@ -6036,6 +7226,16 @@
           "type": "alinea",
           "id": "c",
           "sourceLine": 2613
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2615
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2620
         }
       ]
     },
@@ -6215,7 +7415,23 @@
       "moduleId": "ctb-16",
       "moduleTitle": "Demais infrações",
       "sourceLine": 2728,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2735
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2736
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2738
+        }
+      ]
     },
     {
       "id": "254",
@@ -6257,6 +7473,21 @@
           "type": "inciso",
           "id": "VII",
           "sourceLine": 2755
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2757
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2759
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2761
         }
       ]
     },
@@ -6307,6 +7538,21 @@
           "type": "inciso",
           "id": "VII",
           "sourceLine": 2786
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2788
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2790
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2791
         }
       ]
     },
@@ -6316,6 +7562,61 @@
       "moduleTitle": "Penalidades",
       "sourceLine": 2793,
       "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2794
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2795
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2796
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 2798
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 2799
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 2801
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 2802
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 2803
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9",
+          "sourceLine": 2804
+        },
+        {
+          "type": "paragrafo",
+          "id": "§10",
+          "sourceLine": 2806
+        },
+        {
+          "type": "paragrafo",
+          "id": "§11",
+          "sourceLine": 2807
+        },
         {
           "type": "inciso",
           "id": "I",
@@ -6358,6 +7659,26 @@
           "type": "inciso",
           "id": "IV",
           "sourceLine": 2820
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2822
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2824
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2826
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 2828
         }
       ]
     },
@@ -6388,6 +7709,26 @@
           "sourceLine": 2837
         },
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2839
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2841
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2843
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 2844
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 2845
@@ -6409,7 +7750,28 @@
       "moduleId": "ctb-17",
       "moduleTitle": "Penalidades",
       "sourceLine": 2849,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2851
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2852
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2854
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 2855
+        }
+      ]
     },
     {
       "id": "261",
@@ -6448,6 +7810,11 @@
           "sourceLine": 2866
         },
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2868
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 2869
@@ -6461,6 +7828,66 @@
           "type": "inciso",
           "id": "III",
           "sourceLine": 2872
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2873
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2875
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 2876
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 2877
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 2878
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 2880
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 2881
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9",
+          "sourceLine": 2882
+        },
+        {
+          "type": "paragrafo",
+          "id": "§10",
+          "sourceLine": 2883
+        },
+        {
+          "type": "paragrafo",
+          "id": "§11",
+          "sourceLine": 2884
+        },
+        {
+          "type": "paragrafo",
+          "id": "§12",
+          "sourceLine": 2886
+        },
+        {
+          "type": "paragrafo",
+          "id": "§13",
+          "sourceLine": 2888
         }
       ]
     },
@@ -6496,6 +7923,21 @@
           "type": "inciso",
           "id": "IV",
           "sourceLine": 2899
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2900
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2902
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2904
         }
       ]
     },
@@ -6525,7 +7967,18 @@
       "moduleId": "ctb-17",
       "moduleTitle": "Penalidades",
       "sourceLine": 2910,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2912
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2913
+        }
+      ]
     },
     {
       "id": "268",
@@ -6571,6 +8024,21 @@
       "moduleTitle": "Penalidades",
       "sourceLine": 2928,
       "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 2948
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 2949
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 2951
+        },
         {
           "type": "inciso",
           "id": "I",
@@ -6650,6 +8118,21 @@
           "sourceLine": 2981
         },
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2982
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2984
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2985
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 2987
@@ -6663,6 +8146,16 @@
           "type": "inciso",
           "id": "III",
           "sourceLine": 2991
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 2993
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 2994
         }
       ]
     },
@@ -6671,14 +8164,136 @@
       "moduleId": "ctb-18",
       "moduleTitle": "Medidas administrativas",
       "sourceLine": 2996,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 2997
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 2998
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 2999
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3001
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3002
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 3003
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 3004
+        }
+      ]
     },
     {
       "id": "271",
       "moduleId": "ctb-18",
       "moduleTitle": "Medidas administrativas",
       "sourceLine": 3006,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3007
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3009
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3010
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3011
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3012
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 3013
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 3014
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 3016
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9",
+          "sourceLine": 3017
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9-A",
+          "sourceLine": 3018
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9-B",
+          "sourceLine": 3020
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9-C",
+          "sourceLine": 3021
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9-D",
+          "sourceLine": 3022
+        },
+        {
+          "type": "paragrafo",
+          "id": "§10",
+          "sourceLine": 3024
+        },
+        {
+          "type": "paragrafo",
+          "id": "§11",
+          "sourceLine": 3025
+        },
+        {
+          "type": "paragrafo",
+          "id": "§12",
+          "sourceLine": 3027
+        },
+        {
+          "type": "paragrafo",
+          "id": "§13",
+          "sourceLine": 3028
+        }
+      ]
     },
     {
       "id": "272",
@@ -6747,7 +8362,23 @@
       "moduleId": "ctb-18",
       "moduleTitle": "Medidas administrativas",
       "sourceLine": 3049,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3051
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3052
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3053
+        }
+      ]
     },
     {
       "id": "278",
@@ -6761,7 +8392,18 @@
       "moduleId": "ctb-18",
       "moduleTitle": "Medidas administrativas",
       "sourceLine": 3057,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3059
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3060
+        }
+      ]
     },
     {
       "id": "279",
@@ -6775,7 +8417,18 @@
       "moduleId": "ctb-18",
       "moduleTitle": "Medidas administrativas",
       "sourceLine": 3062,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3064
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3065
+        }
+      ]
     },
     {
       "id": "280",
@@ -6812,6 +8465,36 @@
           "type": "inciso",
           "id": "VI",
           "sourceLine": 3084
+        },
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3086
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3087
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3088
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3089
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3091
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 3092
         }
       ]
     },
@@ -6822,6 +8505,11 @@
       "sourceLine": 3096,
       "provisions": [
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3098
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 3100
@@ -6830,6 +8518,11 @@
           "type": "inciso",
           "id": "II",
           "sourceLine": 3101
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3103
         }
       ]
     },
@@ -6847,6 +8540,36 @@
       "sourceLine": 3105,
       "provisions": [
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3106
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3107
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3109
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3110
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3112
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 3113
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 3115
@@ -6855,6 +8578,21 @@
           "type": "inciso",
           "id": "II",
           "sourceLine": 3116
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6-A",
+          "sourceLine": 3117
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 3118
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 3120
         }
       ]
     },
@@ -6863,7 +8601,33 @@
       "moduleId": "ctb-19",
       "moduleTitle": "Processo administrativo",
       "sourceLine": 3121,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3122
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3123
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3124
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3126
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3127
+        }
+      ]
     },
     {
       "id": "283",
@@ -6877,21 +8641,94 @@
       "moduleId": "ctb-19",
       "moduleTitle": "Processo administrativo",
       "sourceLine": 3131,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3132
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3134
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3135
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3136
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3137
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 3138
+        }
+      ]
     },
     {
       "id": "285",
       "moduleId": "ctb-19",
       "moduleTitle": "Processo administrativo",
       "sourceLine": 3139,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3141
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3142
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3144
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3145
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3147
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 3148
+        }
+      ]
     },
     {
       "id": "286",
       "moduleId": "ctb-19",
       "moduleTitle": "Processo administrativo",
       "sourceLine": 3150,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3152
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3153
+        }
+      ]
     },
     {
       "id": "287",
@@ -6905,7 +8742,18 @@
       "moduleId": "ctb-19",
       "moduleTitle": "Processo administrativo",
       "sourceLine": 3158,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3159
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3161
+        }
+      ]
     },
     {
       "id": "289",
@@ -6989,6 +8837,11 @@
       "sourceLine": 3191,
       "provisions": [
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3192
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 3194
@@ -7002,6 +8855,21 @@
           "type": "inciso",
           "id": "III",
           "sourceLine": 3197
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3198
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3200
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3201
         }
       ]
     },
@@ -7017,7 +8885,18 @@
       "moduleId": "ctb-20",
       "moduleTitle": "Crimes de trânsito",
       "sourceLine": 3204,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3205
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3207
+        }
+      ]
     },
     {
       "id": "294",
@@ -7045,7 +8924,23 @@
       "moduleId": "ctb-20",
       "moduleTitle": "Crimes de trânsito",
       "sourceLine": 3213,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3215
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3217
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3218
+        }
+      ]
     },
     {
       "id": "298",
@@ -7118,6 +9013,11 @@
       "sourceLine": 3244,
       "provisions": [
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3247
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 3249
@@ -7141,6 +9041,16 @@
           "type": "inciso",
           "id": "V",
           "sourceLine": 3255
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3257
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3259
         }
       ]
     },
@@ -7149,7 +9059,18 @@
       "moduleId": "ctb-20",
       "moduleTitle": "Crimes de trânsito",
       "sourceLine": 3262,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3265
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3266
+        }
+      ]
     },
     {
       "id": "304",
@@ -7172,6 +9093,11 @@
       "sourceLine": 3275,
       "provisions": [
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3279
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 3280
@@ -7180,6 +9106,21 @@
           "type": "inciso",
           "id": "II",
           "sourceLine": 3282
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3283
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3284
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3286
         }
       ]
     },
@@ -7195,7 +9136,18 @@
       "moduleId": "ctb-20",
       "moduleTitle": "Crimes de trânsito",
       "sourceLine": 3292,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3294
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3295
+        }
+      ]
     },
     {
       "id": "309",
@@ -7328,7 +9280,33 @@
       "moduleId": "ctb-21",
       "moduleTitle": "Disposições finais",
       "sourceLine": 3335,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3336
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3337
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3338
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3339
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3340
+        }
+      ]
     },
     {
       "id": "320-A",
@@ -7370,7 +9348,23 @@
       "moduleId": "ctb-21",
       "moduleTitle": "Disposições finais",
       "sourceLine": 3351,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3352
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3353
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3354
+        }
+      ]
     },
     {
       "id": "326",
@@ -7386,6 +9380,56 @@
       "sourceLine": 3357,
       "provisions": [
         {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3359
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3361
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3362
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3364
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3365
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 3367
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 3368
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 3369
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9",
+          "sourceLine": 3370
+        },
+        {
+          "type": "paragrafo",
+          "id": "§10",
+          "sourceLine": 3371
+        },
+        {
           "type": "inciso",
           "id": "I",
           "sourceLine": 3373
@@ -7399,6 +9443,26 @@
           "type": "inciso",
           "id": "III",
           "sourceLine": 3376
+        },
+        {
+          "type": "paragrafo",
+          "id": "§11",
+          "sourceLine": 3377
+        },
+        {
+          "type": "paragrafo",
+          "id": "§12",
+          "sourceLine": 3379
+        },
+        {
+          "type": "paragrafo",
+          "id": "§13",
+          "sourceLine": 3380
+        },
+        {
+          "type": "paragrafo",
+          "id": "§14",
+          "sourceLine": 3381
         },
         {
           "type": "inciso",
@@ -7438,7 +9502,98 @@
       "moduleId": "ctb-21",
       "moduleTitle": "Disposições finais",
       "sourceLine": 3391,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3392
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3397
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3399
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3400
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3402
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 3403
+        },
+        {
+          "type": "paragrafo",
+          "id": "§7",
+          "sourceLine": 3414
+        },
+        {
+          "type": "paragrafo",
+          "id": "§8",
+          "sourceLine": 3416
+        },
+        {
+          "type": "paragrafo",
+          "id": "§9",
+          "sourceLine": 3417
+        },
+        {
+          "type": "paragrafo",
+          "id": "§10",
+          "sourceLine": 3419
+        },
+        {
+          "type": "paragrafo",
+          "id": "§11",
+          "sourceLine": 3420
+        },
+        {
+          "type": "paragrafo",
+          "id": "§12",
+          "sourceLine": 3421
+        },
+        {
+          "type": "paragrafo",
+          "id": "§13",
+          "sourceLine": 3422
+        },
+        {
+          "type": "paragrafo",
+          "id": "§14",
+          "sourceLine": 3423
+        },
+        {
+          "type": "paragrafo",
+          "id": "§15",
+          "sourceLine": 3424
+        },
+        {
+          "type": "paragrafo",
+          "id": "§16",
+          "sourceLine": 3425
+        },
+        {
+          "type": "paragrafo",
+          "id": "§17",
+          "sourceLine": 3426
+        },
+        {
+          "type": "paragrafo",
+          "id": "§18",
+          "sourceLine": 3427
+        }
+      ]
     },
     {
       "id": "329",
@@ -7453,6 +9608,11 @@
       "moduleTitle": "Disposições finais",
       "sourceLine": 3429,
       "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3431
+        },
         {
           "type": "inciso",
           "id": "I",
@@ -7482,6 +9642,31 @@
           "type": "inciso",
           "id": "VI",
           "sourceLine": 3442
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3443
+        },
+        {
+          "type": "paragrafo",
+          "id": "§3",
+          "sourceLine": 3444
+        },
+        {
+          "type": "paragrafo",
+          "id": "§4",
+          "sourceLine": 3446
+        },
+        {
+          "type": "paragrafo",
+          "id": "§5",
+          "sourceLine": 3447
+        },
+        {
+          "type": "paragrafo",
+          "id": "§6",
+          "sourceLine": 3449
         }
       ]
     },
@@ -7504,7 +9689,18 @@
       "moduleId": "ctb-21",
       "moduleTitle": "Disposições finais",
       "sourceLine": 3452,
-      "provisions": []
+      "provisions": [
+        {
+          "type": "paragrafo",
+          "id": "§1",
+          "sourceLine": 3454
+        },
+        {
+          "type": "paragrafo",
+          "id": "§2",
+          "sourceLine": 3455
+        }
+      ]
     },
     {
       "id": "334",
@@ -7571,13 +9767,13 @@
     }
   ],
   "provisionCounts": {
-    "paragraphs": 0,
+    "paragraphs": 428,
     "incisos": 604,
     "alineas": 84
   },
   "auditLimitations": [
-    "O parser registra ocorrência por linha inicial da subdivisão; a conferência de redação, hierarquia de incisos/alíneas e redações vetadas ainda é necessária.",
+    "A extração do HTML oficial apresenta caracteres de formatação e codificação irregular; os rótulos foram normalizados para IDs, sem reproduzir redação integral. Validar a hierarquia e todos os identificadores no texto publicado antes de aprovar juridicamente.",
     "O Anexo II foi mapeado por categorias da regulamentação vigente, mas o inventário sinal a sinal não foi concluído.",
-    "As linhas de fonte são índices 0-based da extração da página compilada; consultar o dispositivo oficial pelo identificador, não tratar a linha como número de artigo."
+    "As linhas de origem são índices 0-based da extração da página compilada; localizar cada dispositivo pelo identificador legal."
   ]
 }
