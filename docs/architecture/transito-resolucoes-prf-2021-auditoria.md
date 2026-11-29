@@ -20,26 +20,26 @@
 | 253/2007 | contran-03 | medição de transmitância luminosa | revogada | 960/2022 | A Res. 960/22 revogou expressamente a 253/07. |
 | 254/2007 | contran-03 | vidros de segurança, inscrições e películas | revogada | 960/2022 | A Res. 960/22 revogou expressamente a 254/07. |
 | 290/2008 | contran-04 | pesos e dimensões (norma alteradora/relacionada) | revogada | 882/2021 | A Res. 882/21 revogou expressamente a 290/08. |
-| 349/2010 | contran-06 | transporte eventual de cargas/bicicletas em automóveis | revogada | 955/2022 | A Res. 955/22 revogou as Res. 349/10 e 589/16. |
-| 360/2010 | contran-07 | habilitação de condutor estrangeiro | revogada / cadeia normativa | 1.020/2025 | A Res. 360/10 foi revogada pela 933/22; a Res. 1.020/25 revogou a 933/22 e reorganizou aprendizagem, habilitação e expedição. |
-| 432/2013 | contran-08 | fiscalização de álcool e substâncias psicoativas | revogada | 1.031/2026 | A Res. 1.031/26 revogou a 432/13 e alterou também o anexo da Res. 985/22; observar vigências diferenciadas previstas no ato. |
-| 441/2013 | contran-06 | transporte de sólidos a granel | revogada | 946/2022 | A Res. 946/22 revogou a 441/13 e alterações. |
-| 471/2013 | contran-08 | fiscalização por videomonitoramento | revogada | 909/2022 | A Res. 909/22 revogou a 471/13 e consolidou a fiscalização por videomonitoramento. |
-| 508/2014 | contran-06 | transporte precário de passageiros em compartimento de carga | sem revogação posterior indicada no índice consultado | — | O índice registra a revogação da Res. 82/98 pela 508/14 e não aponta revogação posterior; texto consolidado/alcance deve ser confirmado. |
+| 349/2010 | contran-05 | transporte eventual de cargas/bicicletas em automóveis | revogada | 955/2022 | A Res. 955/22 revogou as Res. 349/10 e 589/16. |
+| 360/2010 | contran-06 | habilitação de condutor estrangeiro | revogada / cadeia normativa | 1.020/2025 | A Res. 360/10 foi revogada pela 933/22; a Res. 1.020/25 revogou a 933/22 e reorganizou aprendizagem, habilitação e expedição. |
+| 432/2013 | contran-07 | fiscalização de álcool e substâncias psicoativas | revogada | 1.031/2026 | A Res. 1.031/26 revogou a 432/13 e alterou também o anexo da Res. 985/22; observar vigências diferenciadas previstas no ato. |
+| 441/2013 | contran-05 | transporte de sólidos a granel | revogada | 946/2022 | A Res. 946/22 revogou a 441/13 e alterações. |
+| 471/2013 | contran-07 | fiscalização por videomonitoramento | revogada | 909/2022 | A Res. 909/22 revogou a 471/13 e consolidou a fiscalização por videomonitoramento. |
+| 508/2014 | contran-05 | transporte precário de passageiros em compartimento de carga | sem revogação posterior indicada no índice consultado | — | O índice registra a revogação da Res. 82/98 pela 508/14 e não aponta revogação posterior; texto consolidado/alcance deve ser confirmado. |
 | 520/2015 | contran-04 | veículos com dimensões excedentes / AET | revogada | 882/2021 | A Res. 882/21 revogou expressamente a 520/15. |
-| 525/2015 | contran-09 | fiscalização do tempo de direção de motorista profissional | sem revogação posterior indicada no índice consultado | — | A listagem atual consultada não indica revogação posterior; validar texto, alterações e relação com arts. 67-A a 67-E. |
-| 552/2015 (exceto anexos) | contran-06 | amarração e transporte de cargas | revogada | 945/2022 | A Res. 945/22 revogou as Res. 552/15, 631/16 e 676/17; norma atual contém anexos técnicos. |
-| 561/2015 (exceto fichas) | contran-08 | Manual Brasileiro de Fiscalização de Trânsito (MBFT) | revogada | 985/2022 e alterações | A Res. 985/22 revogou a 561/15; consultar texto e anexos vigentes do MBFT, inclusive alteração pela 1.031/26. |
-| 667/2017 (exceto anexos) | contran-03 | sinalização e iluminação de veículos | revogada | 970/2022 | A Res. 970/22 revogou a 667/17. |
-| 735/2018 (exceto anexos) | contran-05 | combinações para transporte de veículos e cargas paletizadas | sem revogação posterior indicada no índice consultado | — | A Res. 735/18 consta na relação oficial; validar alterações e anexos técnicos específicos antes de aprovar o módulo. |
-| 740/2018 | contran-10 | PNATRANS | revogada | 870/2021; revogação deste ato pela 1.004/2023 | A 740/18 foi revogada pela 870/21; o índice registra que a 870/21 foi revogada a partir de 02/01/2024 pela 1.004/23. Usar a política/ato atual, não a norma histórica. |
+| 525/2015 | contran-08 | fiscalização do tempo de direção de motorista profissional | sem revogação posterior indicada no índice consultado | — | A listagem atual consultada não indica revogação posterior; validar texto, alterações e relação com arts. 67-A a 67-E. |
+| 552/2015 (exceto anexos) | contran-05 | amarração e transporte de cargas | revogada | 945/2022 | A Res. 945/22 revogou as Res. 552/15, 631/16 e 676/17; norma atual contém anexos técnicos. |
+| 561/2015 (exceto fichas) | contran-07 | Manual Brasileiro de Fiscalização de Trânsito (MBFT) | revogada | 985/2022 e alterações | A Res. 985/22 revogou a 561/15; consultar texto e anexos vigentes do MBFT, inclusive alteração pela 1.031/26. |
+| 667/2017 (exceto anexos) | contran-02 | sinalização e iluminação de veículos | revogada | 970/2022 | A Res. 970/22 revogou a 667/17. |
+| 735/2018 (exceto anexos) | contran-04 | combinações para transporte de veículos e cargas paletizadas | sem revogação posterior indicada no índice consultado | — | A Res. 735/18 consta na relação oficial; validar alterações e anexos técnicos específicos antes de aprovar o módulo. |
+| 740/2018 | contran-09 | PNATRANS | revogada | 870/2021; revogação deste ato pela 1.004/2023 | A 740/18 foi revogada pela 870/21; o índice registra que a 870/21 foi revogada a partir de 02/01/2024 pela 1.004/23. Usar a política/ato atual, não a norma histórica. |
 | 780/2019 | contran-01 | placas de identificação veicular | revogada | 969/2022 | A Res. 969/22 revogou a 780/19 e atos alteradores. |
-| 789/2020 (Anexo I) | contran-07 | formação, aprendizagem e habilitação | revogada | 1.020/2025 | A Res. 1.020/25 revogou expressamente a 789/20 e diversas normas correlatas. |
-| 798/2020 | contran-08 | fiscalização de velocidade por equipamento | vigente com alteração indicada | 804/2020 | A Res. 804/20 alterou a 798/20; o índice a mantém como referência. Confirmar texto consolidado e anexos técnicos. |
-| 803/2020 | contran-05 | fiscalização de excesso de peso e capacidade de tração | revogada | 882/2021 | A Res. 882/21 revogou expressamente a 803/20; regras de pesagem e tolerância devem seguir o regime atual. |
-| 806/2020 | contran-10 | campanha educativa nacional de 2021 | ato temporalmente esgotado e revogado | 871/2021; depois 980/2022 | Era cronograma anual de 2021; foi revogada em 2022. Não é regra permanente atual. |
-| 809/2020 | contran-11 | documentação e transferência eletrônica de veículos | revogada | 1.027/2026 | A Res. 1.027/26 revogou expressamente a 809/20, a 817/21 e a 999/23. |
-| 810/2020 | contran-11 | classificação de danos e regularização após sinistro | em vigor com alteração indicada | 851/2021 | A Res. 851/21 alterou a 810/20; a listagem consultada a mantém vigente. |
+| 789/2020 (Anexo I) | contran-06 | formação, aprendizagem e habilitação | revogada | 1.020/2025 | A Res. 1.020/25 revogou expressamente a 789/20 e diversas normas correlatas. |
+| 798/2020 | contran-07 | fiscalização de velocidade por equipamento | vigente com alteração indicada | 804/2020 | A Res. 804/20 alterou a 798/20; o índice a mantém como referência. Confirmar texto consolidado e anexos técnicos. |
+| 803/2020 | contran-04 | fiscalização de excesso de peso e capacidade de tração | revogada | 882/2021 | A Res. 882/21 revogou expressamente a 803/20; regras de pesagem e tolerância devem seguir o regime atual. |
+| 806/2020 | contran-09 | campanha educativa nacional de 2021 | ato temporalmente esgotado e revogado | 871/2021; depois 980/2022 | Era cronograma anual de 2021; foi revogada em 2022. Não é regra permanente atual. |
+| 809/2020 | contran-01 | documentação e transferência eletrônica de veículos | revogada | 1.027/2026 | A Res. 1.027/26 revogou expressamente a 809/20, a 817/21 e a 999/23. |
+| 810/2020 | contran-10 | classificação de danos e regularização após sinistro | em vigor com alteração indicada | 851/2021 | A Res. 851/21 alterou a 810/20; a listagem consultada a mantém vigente. |
 
 ## Conclusão de auditoria
 
