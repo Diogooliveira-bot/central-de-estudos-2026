@@ -70,12 +70,7 @@
       "html": "<p>Os quatro primeiros artigos formam a porta de entrada do CTB. O art. 1º define alcance, conceito amplo de trânsito, direito à segurança, responsabilidade dos órgãos e prioridade de ações; o art. 2º identifica vias e circunscrição; o art. 3º define pessoas e veículos alcançados; o art. 4º conduz ao Anexo I.</p><p>Leia esses elementos como sequência. Primeiro, confirme se a situação envolve trânsito em via alcançada. Segundo, identifique os usuários e conceitos técnicos. Terceiro, localize o órgão competente e a circunscrição. Por fim, examine a regra concreta, a regulamentação vigente e os requisitos de fiscalização.</p><p><strong>Relações importantes:</strong> o art. 2º se conecta às competências dos arts. 20 a 25; o direito seguro do art. 1º orienta deveres do SNT; conceitos do Anexo I são utilizados ao longo do Código; e a disciplina regulamentar do CONTRAN não autoriza afastar a lei.</p><p>Esta unidade não esgota as competências dos órgãos, que são estudadas no M02. Também não confunde incidência do CTB em local com autorização irrestrita para qualquer órgão atuar ali.</p>"
     }
   ],
-  "reviewCheck": [
-    "O conceito legal de trânsito alcança apenas veículos em movimento?",
-    "Quais três situações especiais o parágrafo único do art. 2º inclui como vias terrestres?",
-    "Como os §§ 2º e 3º do art. 1º delimitam o dever e a responsabilidade dos órgãos do SNT?",
-    "Por que o Anexo I deve ser consultado ao interpretar termos técnicos do CTB?"
-  ],
+  "reviewCheck": "<ol><li>O conceito legal de trânsito alcança apenas veículos em movimento?</li><li>Quais três situações especiais o parágrafo único do art. 2º inclui como vias terrestres?</li><li>Como os §§ 2º e 3º do art. 1º delimitam o dever e a responsabilidade dos órgãos do SNT?</li><li>Por que o Anexo I deve ser consultado ao interpretar termos técnicos do CTB?</li></ol>",
   "leiEmDia": [
     {
       "article": "CTB, art. 1º, caput e §§ 1º a 5º",
@@ -362,5 +357,23 @@
       }
     ]
   },
-  "filters": []
+  "filters": [],
+  "reviewCheckItems": [
+    "O conceito legal de trânsito alcança apenas veículos em movimento?",
+    "Quais três situações especiais o parágrafo único do art. 2º inclui como vias terrestres?",
+    "Como os §§ 2º e 3º do art. 1º delimitam o dever e a responsabilidade dos órgãos do SNT?",
+    "Por que o Anexo I deve ser consultado ao interpretar termos técnicos do CTB?"
+  ],
+  "integration": {
+    "canonicalModuleId": "ctb-01",
+    "chapterIds": [
+      "ctb-01-cap-01",
+      "ctb-01-cap-02",
+      "ctb-01-cap-03",
+      "ctb-01-cap-04"
+    ],
+    "readerRegistration": "pending",
+    "questionBankRegistration": "pending",
+    "sharedReadingProgress": "pending"
+  }
 }
