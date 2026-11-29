@@ -885,7 +885,13 @@
         "64",
         "65",
         "66",
-        "67",
+        "67"
+      ]
+    },
+    {
+      "id": "ctb-05",
+      "title": "Motoristas profissionais",
+      "articleIds": [
         "67-A",
         "67-C",
         "67-D",
@@ -893,16 +899,10 @@
       ]
     },
     {
-      "id": "ctb-05",
-      "title": "Motoristas profissionais",
-      "articleIds": [
-        "68"
-      ]
-    },
-    {
       "id": "ctb-06",
       "title": "Pedestres e direitos do cidadão",
       "articleIds": [
+        "68",
         "69",
         "70",
         "71",
@@ -3432,8 +3432,8 @@
     },
     {
       "id": "67-A",
-      "moduleId": "ctb-04",
-      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "moduleId": "ctb-05",
+      "moduleTitle": "Motoristas profissionais",
       "sourceLine": 688,
       "provisions": [
         {
@@ -3490,8 +3490,8 @@
     },
     {
       "id": "67-C",
-      "moduleId": "ctb-04",
-      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "moduleId": "ctb-05",
+      "moduleTitle": "Motoristas profissionais",
       "sourceLine": 709,
       "provisions": [
         {
@@ -3548,15 +3548,15 @@
     },
     {
       "id": "67-D",
-      "moduleId": "ctb-04",
-      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "moduleId": "ctb-05",
+      "moduleTitle": "Motoristas profissionais",
       "sourceLine": 722,
       "provisions": []
     },
     {
       "id": "67-E",
-      "moduleId": "ctb-04",
-      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "moduleId": "ctb-05",
+      "moduleTitle": "Motoristas profissionais",
       "sourceLine": 724,
       "provisions": [
         {
@@ -3588,8 +3588,8 @@
     },
     {
       "id": "68",
-      "moduleId": "ctb-05",
-      "moduleTitle": "Motoristas profissionais",
+      "moduleId": "ctb-06",
+      "moduleTitle": "Pedestres e direitos do cidadão",
       "sourceLine": 734,
       "provisions": [
         {
