@@ -76,7 +76,7 @@
       if(item?.id!==contestId||!Array.isArray(item.subjects))return null;
       previewContests=[item];
       const goal=catalog.goals['exam-catalog-amc-fortaleza-cargo-1'];
-      if(goal)goal.examSubjects=item.subjects.map(subject=>{const topics=subject.syllabus||[];const states=topics.map(topic=>(topic.links||[]).some(link=>link.status==='approved'&&link.scope==='full')?'complete':(topic.links||[]).some(link=>link.status==='approved')?'partial':'missing');const status=states.length&&states.every(state=>state==='complete')?'available':states.some(state=>state!=='missing')?'partial':'preparation';return {id:subject.id,title:subject.name,subjectId:catalog.subjects[subject.centralId]?subject.centralId:null,status,note:status==='available'?'Conteúdo conferido e vinculado ao Edital Vertical.':status==='partial'?'Há módulos relacionados; confira o escopo de cada vínculo no Edital Vertical.':'Em preparação.',topics:subject.topics||[]};});
+      if(goal)goal.examSubjects=item.subjects.map(subject=>{const topics=subject.syllabus||[];const states=topics.map(topic=>(topic.links||[]).some(link=>link.status==='approved'&&link.scope==='full')?'complete':(topic.links||[]).some(link=>link.status==='approved')?'partial':'missing');const status=states.length&&states.every(state=>state==='complete')?'available':states.some(state=>state!=='missing')?'partial':'preparation';const virtualSubject=['amc-etica','amc-transito'].includes(subject.id)?subject.id:null;return {id:subject.id,title:subject.name,subjectId:catalog.subjects[subject.centralId]?subject.centralId:virtualSubject,status,note:status==='available'?'Conteúdo conferido e vinculado ao Edital Vertical.':status==='partial'?'Há módulos relacionados; confira o escopo de cada vínculo no Edital Vertical.':'Em preparação.',topics:subject.topics||[]};});
       return item;
     }catch(_){return null;}
   }
@@ -260,26 +260,26 @@
     renderTopbar();
     renderDisciplineCards();
   }
-  // Matérias próprias da AMC não possuem uma disciplina canônica compartilhada
-  // na biblioteca. Exiba-as na lista principal e abra seus módulos específicos.
+  // Matérias próprias da AMC usam páginas próprias, sem alterar disciplinas compartilhadas.
   function renderAmcSpecificSubjects() {
     const host = document.getElementById('subjects');
     if (!host) return;
     host.querySelectorAll(':scope > [data-amc-exam-shortcut]').forEach((item) => item.remove());
     const current = goal();
     if (current?.type !== 'exam' || current.onlyExamSubjects !== true) return;
-    const shortcuts = (current.examSubjects || []).filter((entry) => !entry.subjectId && /^amc-(?:etica|transito)$/.test(entry.id));
+    const shortcuts = (current.examSubjects || []).filter((entry) => /^amc-(?:etica|transito)$/.test(entry.id));
     shortcuts.forEach((entry) => {
-      const moduleId = entry.id === 'amc-etica' ? 'ethics-m01' : 'traffic-m01';
       const section = document.createElement('section');
       section.className = 'subject';
       section.dataset.amcExamShortcut = entry.id;
-      section.innerHTML = `<button type="button" class="subject-head" data-study-open-amc-course="${moduleId}"><span class="bc-row-icon" aria-hidden="true">↗</span><span class="subject-name">${UX.escapeHTML(entry.title)}</span><span class="bc-row-meta">AMC</span><span aria-hidden="true">›</span></button>`;
+      section.dataset.id = entry.id;
+      const count = entry.id === 'amc-etica' ? '2 opções' : '4 módulos';
+      section.innerHTML = `<button type="button" class="subject-head"><span class="bc-row-icon" aria-hidden="true">↗</span><span class="subject-name">${UX.escapeHTML(entry.title)}</span><span class="bc-row-meta">${count}</span><span aria-hidden="true">›</span></button>`;
       host.appendChild(section);
     });
   }
   async function openAmcCourse(moduleId) {
-    if (!/^ethics-m01$|^traffic-m01$/.test(String(moduleId)) || goal()?.type !== 'exam' || goal()?.onlyExamSubjects !== true) return false;
+    if (!/^(?:ethics-m0[12]|traffic-m0[1-4])$/.test(String(moduleId)) || goal()?.type !== 'exam' || goal()?.onlyExamSubjects !== true) return false;
     try {
       if (!global.AMCCourseReader) {
         const script = document.createElement('script');
@@ -287,7 +287,8 @@
         document.head.appendChild(script);
         await new Promise((resolve, reject) => { script.onload = resolve; script.onerror = reject; });
       }
-      return await global.AMCCourseReader?.open(moduleId, 'review') || false;
+      const mode = moduleId === 'ethics-m02' ? 'complete' : 'review';
+      return await global.AMCCourseReader?.open(moduleId, mode) || false;
     } catch (error) { console.error('[AMC] Não foi possível abrir o conteúdo específico.', error); return false; }
   }
   // Editais com lista estrita exibem somente suas matérias na página inicial.
@@ -300,7 +301,8 @@
     sections.forEach((section) => {
       // As disciplinas exclusivas do GMF fazem parte da trilha quando esse concurso está escolhido.
       const gmfTrail = global.GmfStudyObjective?.current?.() === 'gmf-fortaleza' && global.GmfStudyObjective.allowsSubject?.(section.dataset.id);
-      const inTrail = trail.has(section.dataset.id) || gmfTrail;
+      const amcSpecific = restrictToExam && /^amc-(?:etica|transito)$/.test(section.dataset.id);
+      const inTrail = trail.has(section.dataset.id) || gmfTrail || amcSpecific;
       const hideFromExamHome = restrictToExam && !inTrail;
       section.hidden = hideFromExamHome;
       section.classList.toggle('study-objective-hidden', hideFromExamHome);

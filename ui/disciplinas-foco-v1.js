@@ -28,6 +28,19 @@
   function moduleNodes(subject) {
     if (!subject) return [];
     const id=subject.dataset.id;
+    const amcModules={
+      'amc-etica':[
+        {key:'ethics-m01',label:'Noções de Ética · Revisão Guiada',count:'MÓDULO 01',amcCourse:'ethics-m01'},
+        {key:'ethics-m02',label:'Noções de Ética · Conteúdo Completo',count:'MÓDULO 02',amcCourse:'ethics-m02'},
+      ],
+      'amc-transito':[
+        {key:'traffic-m01',label:'Veículos, registro e habilitação',count:'MÓDULO 01',amcCourse:'traffic-m01'},
+        {key:'traffic-m02',label:'Segurança, carga e mobilidade',count:'MÓDULO 02',amcCourse:'traffic-m02'},
+        {key:'traffic-m03',label:'Fiscalização e estacionamento',count:'MÓDULO 03',amcCourse:'traffic-m03'},
+        {key:'traffic-m04',label:'CTB: circulação e responsabilidades',count:'MÓDULO 04',amcCourse:'traffic-m04'},
+      ],
+    };
+    if(amcModules[id])return amcModules[id];
     if (global.CentralDisciplineLoader?.isReady(id)===false && global.CentralModuleCatalog?.[id]) {
       if (state.loadingModule || global.CentralDisciplineLoader.hasError(id)) return [];
       return global.CentralModuleCatalog[id].map(m=>({key:String(m.number),label:m.title,count:'MÓDULO '+String(m.number).padStart(2,'0'),meta:'',progress:'',catalog:true}));
@@ -192,7 +205,7 @@
     if(!s)return;
     try{performance.mark('bc:modules-start')}catch(_){}
     state.measured=false;state.loadingModule=false;state.subject=id;state.stage='modules';state.moduleKey='';state.moduleTitle='';state.moduleNumber='';
-    if(!s.classList.contains('open') && !(global.CentralModuleCatalog?.[id] && global.CentralDisciplineLoader?.isReady(id)===false)){
+    if(!s.dataset.amcExamShortcut && !s.classList.contains('open') && !(global.CentralModuleCatalog?.[id] && global.CentralDisciplineLoader?.isReady(id)===false)){
       if(typeof global.toggleSubject==='function')global.toggleSubject(id);
       else s.querySelector('.subject-head')?.click();
     }
@@ -219,13 +232,19 @@
     }
     // The catalog does not expand the legacy subject. Materialize its real module
     // DOM only after authorization/loading, before resolving the selected index.
-    if(current() && !current().classList.contains('open')) global.toggleSubject?.(subjectId);
+    if(current() && !current().dataset.amcExamShortcut && !current().classList.contains('open')) global.toggleSubject?.(subjectId);
     // Civil/CPP replace the legacy body through their native observers. Resolve
     // the module only after that replacement, never from the transient markup.
     await new Promise(resolve=>requestAnimationFrame(resolve));
     if(ticket!==selection||state.subject!==subjectId||state.stage!=='modules')return;
     const modules=moduleNodes(current()),m=modules[index];
     if(!m)return;
+    if(m.amcCourse){
+      state.moduleKey=m.key;state.moduleTitle=m.label;state.moduleNumber=m.count;
+      schedule();
+      await global.CentralStudyObjectives?.openAmcCourse?.(m.amcCourse);
+      return;
+    }
     state.stage='reading';state.moduleKey=m.key;state.moduleTitle=m.label;state.moduleNumber=m.count;
     const alreadyOpen=m.box.classList.contains('open')||m.box.open===true||m.head.getAttribute('aria-expanded')==='true';
     if(!alreadyOpen)m.head.click();

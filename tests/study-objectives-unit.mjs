@@ -11,6 +11,7 @@ const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
 const catalogSource = read('ui/study-objectives-catalog-v1.js');
 const uxSource = read('ui/student-ux-core-v3.js');
 const objectivesSource = read('ui/study-objectives-v1.js');
+const focusNavigationSource = read('ui/disciplinas-foco-v1.js');
 const ids = ['pt','cf','adm','civil','cpc','penal','cpp','trab','ptra','rlm'];
 
 test('objetivo usa persistência de preferência própria e não entra no snapshot de progresso', () => {
@@ -124,12 +125,14 @@ test('selecionar AMC mostra suas matérias específicas, oculta as demais e rest
   w.CentralStudyObjectives.setActive(id);
   await settle(w);
   const visible=[...w.document.querySelectorAll('#subjects > .subject[data-id]')].filter(section=>!section.hidden).map(section=>section.dataset.id);
-  assert.deepEqual(visible,['pt','cf','adm','penal','cpp','rlm','info']);
+  assert.deepEqual(visible,['pt','cf','adm','penal','cpp','rlm','info','amc-etica','amc-transito']);
   assert.equal(w.document.querySelector('#subjects [data-id="civil"]').hidden,true);
   assert.equal(w.document.querySelector('#subjects [data-id="cpc"]').hidden,true);
-  const shortcuts=[...w.document.querySelectorAll('#subjects > [data-amc-exam-shortcut]')];
+  const shortcuts=[...w.document.querySelectorAll('#subjects > .subject[data-amc-exam-shortcut]')];
   assert.deepEqual(shortcuts.map(item=>item.querySelector('.subject-name')?.textContent),['Noções de Ética','Legislação de Trânsito']);
-  assert.deepEqual(shortcuts.map(item=>item.querySelector('[data-study-open-amc-course]')?.dataset.studyOpenAmcCourse),['ethics-m01','traffic-m01']);
+  assert.deepEqual(shortcuts.map(item=>item.dataset.id),['amc-etica','amc-transito']);
+  const ethicsCard=[...w.document.querySelectorAll('#disciplineGrid [data-study-open-subject]')].find(item=>item.textContent.includes('Noções de Ética'));
+  assert.equal(ethicsCard?.dataset.studyOpenSubject,'amc-etica','Ética é um cartão navegável de disciplina');
   w.CentralStudyObjectives.setActive('free-study');
   await settle(w);
   assert.equal(w.document.querySelectorAll('#subjects > [data-amc-exam-shortcut]').length,0);
@@ -137,6 +140,32 @@ test('selecionar AMC mostra suas matérias específicas, oculta as demais e rest
     'trocar para estudo livre restaura todas as disciplinas');
   w.document.getElementById('disciplineGrid').__studyObjectiveGridObserver?.disconnect();
   w.document.querySelector('#subjects').__studyObjectiveObserver?.disconnect();
+  dom.window.close();
+});
+
+test('Ética abre página própria com opções de revisão e conteúdo completo',async()=>{
+  const {dom}=setup(),w=dom.window;
+  w.requestAnimationFrame=(callback)=>{callback();return 1;};
+  w.eval(focusNavigationSource);
+  w.document.dispatchEvent(new w.Event('DOMContentLoaded'));
+  await settle(w);
+  w.CentralStudyObjectives.setActive('exam-catalog-amc-fortaleza-cargo-1');
+  await settle(w);
+  w.document.querySelector('#subjects [data-amc-exam-shortcut="amc-etica"] .subject-head').click();
+  await settle(w);
+  assert.equal(w.BaseCompletaFocusNavigation.state.subject,'amc-etica');
+  const modules=[...w.document.querySelectorAll('#bcFocusModules .bc-focus-module-card')];
+  assert.equal(modules.length,2);
+  assert.match(modules[0].textContent,/Revisão Guiada/);
+  assert.match(modules[1].textContent,/Conteúdo Completo/);
+  let opened='';
+  w.CentralStudyObjectives.openAmcCourse=async id=>{opened=id;return true;};
+  modules[0].click();
+  await settle(w);
+  assert.equal(opened,'ethics-m01');
+  modules[1].click();
+  await settle(w);
+  assert.equal(opened,'ethics-m02');
   dom.window.close();
 });
 
