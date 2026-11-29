@@ -1,3 +1,9 @@
-/* Complementos pequenos; tipografia, paleta e estrutura vêm da camada nativa de Administrativo. */
-.amc-reading-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px;padding:0 0 12px;border-bottom:1px solid var(--line2,var(--line,#26364f))}.amc-reading-tools button,.amc-reading-tools summary{font:inherit}.amc-reading-tools button{border:1px solid var(--line2,var(--line,#26364f));border-radius:8px;padding:8px 12px;background:var(--card,#0c1828);color:var(--text,#e8eef6);cursor:pointer}.amc-reading-tools button:hover{border-color:var(--adm-native-accent,#19c2c9)}.amc-reading-tools details{flex-basis:100%;padding:10px 12px;border:1px solid var(--line2,var(--line,#26364f));border-radius:9px}.amc-reading-tools details p{margin:10px 0}.amc-reading-chapter{scroll-margin-top:20px}.amc-reading-chapter h2{padding-bottom:8px;border-bottom:1px solid var(--line2,var(--line,#26364f))}.amc-native-content .study-callout{border-left:3px solid var(--adm-native-accent,#19c2c9);padding:12px 14px;background:color-mix(in srgb,var(--bg,#08111f) 90%,var(--adm-native-accent,#19c2c9) 10%);border-radius:8px;margin:14px 0}.amc-native-content .study-table-wrap{overflow:auto}
-@media(max-width:680px){.amc-reading-tools button{flex:1 1 auto}.amc-reading-chapter{margin-bottom:22px}}
+/* Ajustes de conteúdo AMC; o leitor e a identidade visual vêm da sessão compartilhada. */
+.amc-reading-chapter{scroll-margin-top:20px;margin:0 0 24px}
+.amc-reading-chapter h2{scroll-margin-top:20px}
+.amc-reading-law{margin:24px 0;padding:12px 14px;border:1px solid var(--bc-reading-line,#c9d4dc);border-radius:9px;background:var(--bc-reading-paper,#fff);color:var(--bc-reading-text,#243447)}
+.amc-reading-law>summary{cursor:pointer;font-weight:750;color:var(--bc-reading-accent,#176b8b)}
+.amc-reading-law section{padding-top:10px}
+.amc-reading-law h4{margin:10px 0 4px}
+.amc-native-content .study-callout{border-left:3px solid var(--bc-reading-accent,#176b8b);padding:12px 14px;background:var(--bc-reading-inset,#f4f6f7);border-radius:8px;margin:14px 0}
+.amc-native-content .study-table-wrap{max-width:100%;overflow:auto}

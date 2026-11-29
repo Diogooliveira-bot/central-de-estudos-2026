@@ -286,7 +286,7 @@
     try {
       if (!global.AMCCourseReader) {
         const script = document.createElement('script');
-        script.src = '/ui/amc-course-reader-v1.js?v=20261128r8';
+        script.src = '/ui/amc-course-reader-v1.js?v=20261129native1';
         document.head.appendChild(script);
         await new Promise((resolve, reject) => { script.onload = resolve; script.onerror = reject; });
       }
