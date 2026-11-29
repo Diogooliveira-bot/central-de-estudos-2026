@@ -3,7 +3,7 @@
 Data de referência do trabalho: 2026-11-29  
 PR: [#425 — Planejamento da biblioteca compartilhada](https://github.com/Diogooliveira-bot/central-de-estudos-2026/pull/425)  
 Branch: `codex/biblioteca-legislacao-transito-prf`  
-Último commit validado no início desta sessão: `8d3d3bbfdbce1c68b56640eb187c7f80848a8cb6`
+Commit registrado no início desta sessão: `8d3d3bbfdbce1c68b56640eb187c7f80848a8cb6`
 
 ## Escopo e ponto de partida
 
@@ -77,7 +77,7 @@ Os indicadores abaixo não tratam assunto mapeado como assunto produzido/validad
 - Questões desta biblioteca aprovadas: 0.
 - Artes aprovadas: 0.
 - Filtros externos validados para esta biblioteca: 0.
-- Testes executados nesta branch nesta sessão: nenhum; nenhum código de integração foi modificado.
+- Verificação executada nesta sessão: matriz JSON recarregada do branch e analisada por `JSON.parse`; conferidos 21 IDs CTB únicos, 34 referências históricas distintas e 2 anexos. Não foram executados testes de aplicação, pois nenhum código de integração foi modificado.
 - Evidência técnica reutilizável consultada no PR #424: testes AMC de trânsito validam matérias históricas/atuais específicas, 23 capítulos de Revisão Guiada nos quatro JSON examinados, estrutura de 10 questões por versão para alguns módulos e vínculos AMC. Isso não prova que o material cubra o edital PRF ou que possa ser migrado sem mapeamento capítulo a capítulo.
 
 ## Problemas e correções
@@ -89,7 +89,7 @@ Os indicadores abaixo não tratam assunto mapeado como assunto produzido/validad
 
 ## Commit e próxima ação
 
-- Último commit validado **antes** desta atualização: `8d3d3bbfdbce1c68b56640eb187c7f80848a8cb6`.
-- Commit da atualização: preencher após a resposta do GitHub.
+- Commit de base analisado: `8d3d3bbfdbce1c68b56640eb187c7f80848a8cb6`.
+- Último commit validado desta sessão: `1f046d5047e5c5c692095a644fa319cde6d1ad29` (validação estrutural da matriz JSON, contagem e unicidade de módulos e referências).
 - Próxima ação: completar a matriz de dispositivos do CTB por artigo e subdivisão; auditar os atos atuais correspondentes às 34 resoluções do edital e registrar fonte e status de vigência individual. Em seguida, comparar IDs/progresso e pontos de integração com a estrutura atual da Central e dos conteúdos AMC, sem alterar o PR #424.
 - PR #425 segue em rascunho e não será publicado em produção sem autorização.
