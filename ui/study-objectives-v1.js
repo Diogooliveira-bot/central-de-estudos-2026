@@ -268,6 +268,9 @@
     const current = goal();
     if (current?.type !== 'exam' || current.onlyExamSubjects !== true) return;
     const shortcuts = (current.examSubjects || []).filter((entry) => /^amc-(?:etica|transito)$/.test(entry.id));
+    // Keep AMC-specific subjects at the top so they are visible on mobile
+    // without requiring the student to scroll past the shared disciplines.
+    const firstSharedSubject = host.querySelector(':scope > .subject[data-id]:not([data-amc-exam-shortcut])');
     shortcuts.forEach((entry) => {
       const section = document.createElement('section');
       section.className = 'subject';
@@ -275,7 +278,7 @@
       section.dataset.id = entry.id;
       const count = entry.id === 'amc-etica' ? '2 opções' : '4 módulos';
       section.innerHTML = `<button type="button" class="subject-head"><span class="bc-row-icon" aria-hidden="true">↗</span><span class="subject-name">${UX.escapeHTML(entry.title)}</span><span class="bc-row-meta">${count}</span><span aria-hidden="true">›</span></button>`;
-      host.appendChild(section);
+      host.insertBefore(section, firstSharedSubject);
     });
   }
   async function openAmcCourse(moduleId) {

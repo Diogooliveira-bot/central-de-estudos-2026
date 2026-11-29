@@ -125,7 +125,8 @@ test('selecionar AMC mostra suas matérias específicas, oculta as demais e rest
   w.CentralStudyObjectives.setActive(id);
   await settle(w);
   const visible=[...w.document.querySelectorAll('#subjects > .subject[data-id]')].filter(section=>!section.hidden).map(section=>section.dataset.id);
-  assert.deepEqual(visible,['pt','cf','adm','penal','cpp','rlm','info','amc-etica','amc-transito']);
+  assert.deepEqual(visible,['amc-etica','amc-transito','pt','cf','adm','penal','cpp','rlm','info'],
+    'Ética e Legislação de Trânsito ficam no início da lista, visíveis sem rolagem em telas pequenas');
   assert.equal(w.document.querySelector('#subjects [data-id="civil"]').hidden,true);
   assert.equal(w.document.querySelector('#subjects [data-id="cpc"]').hidden,true);
   const shortcuts=[...w.document.querySelectorAll('#subjects > .subject[data-amc-exam-shortcut]')];
