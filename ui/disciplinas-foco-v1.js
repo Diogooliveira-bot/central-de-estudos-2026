@@ -326,6 +326,12 @@
     document.addEventListener('click',event=>{
       const target=event.target instanceof Element?event.target:event.target?.parentElement;
       if(!target)return;
+      const amcCourse=target.closest('[data-study-open-amc-course]');
+      if(amcCourse){
+        event.preventDefault();event.stopImmediatePropagation();
+        global.CentralStudyObjectives?.openAmcCourse?.(amcCourse.dataset.studyOpenAmcCourse);
+        return;
+      }
       const back=target.closest('[data-bc-back]');
       if(back){
         event.preventDefault();event.stopPropagation();

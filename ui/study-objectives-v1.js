@@ -278,6 +278,18 @@
       host.appendChild(section);
     });
   }
+  async function openAmcCourse(moduleId) {
+    if (!/^ethics-m01$|^traffic-m01$/.test(String(moduleId)) || goal()?.type !== 'exam' || goal()?.onlyExamSubjects !== true) return false;
+    try {
+      if (!global.AMCCourseReader) {
+        const script = document.createElement('script');
+        script.src = '/ui/amc-course-reader-v1.js?v=20261128r8';
+        document.head.appendChild(script);
+        await new Promise((resolve, reject) => { script.onload = resolve; script.onerror = reject; });
+      }
+      return await global.AMCCourseReader?.open(moduleId, 'review') || false;
+    } catch (error) { console.error('[AMC] Não foi possível abrir o conteúdo específico.', error); return false; }
+  }
   // Editais com lista estrita exibem somente suas matérias na página inicial.
   // Nos demais objetivos, a biblioteca inteira permanece disponível.
   function markTrail(sections) {
@@ -558,19 +570,11 @@
 
   document.addEventListener('click', async (event) => {
     const amcCourse = event.target.closest('[data-study-open-amc-course]');
-    if (amcCourse && goal()?.type === 'exam' && goal()?.onlyExamSubjects === true) {
+    if (amcCourse) {
       event.preventDefault();
       event.stopPropagation();
       event.stopImmediatePropagation();
-      try {
-        if (!global.AMCCourseReader) {
-          const script = document.createElement('script');
-          script.src = '/ui/amc-course-reader-v1.js?v=20261128r8';
-          document.head.appendChild(script);
-          await new Promise((resolve, reject) => { script.onload = resolve; script.onerror = reject; });
-        }
-        await global.AMCCourseReader?.open(amcCourse.dataset.studyOpenAmcCourse, 'review');
-      } catch (error) { console.error('[AMC] Não foi possível abrir o conteúdo específico.', error); }
+      await openAmcCourse(amcCourse.dataset.studyOpenAmcCourse);
       return;
     }
     const button = event.target.closest('[data-study-open-subject]');
@@ -582,7 +586,7 @@
   global.CentralStudyObjectives = {
     catalog, open, setActive, selectObjective, toggleContest, toggleCatalogContest, selectCatalogContest, selectedContestIds:()=>selectedContestIds.slice(), getActive:() => activeId,
     hasActiveObjective:() => !!activeId,
-    activeSubjectIds, questionDisciplineKeys:activeQuestionKeys,
+    activeSubjectIds, questionDisciplineKeys:activeQuestionKeys, openAmcCourse,
     async activeContest() {
       await loadContestGoals();
       if(global.__BASE_COMPLETA_PREVIEW_GUEST__===true&&activeId.startsWith('exam-catalog-amc-fortaleza-'))await loadPreviewContest('amc-fortaleza');
