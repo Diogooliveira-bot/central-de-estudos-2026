@@ -1,0 +1,6815 @@
+{
+  "schemaVersion": 2,
+  "asOf": "2026-11-29",
+  "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "status": "granular_inventory_generated_pending_human_legal_review",
+  "method": "Artigos e subdivisões extraídos do texto compilado. SourceLine é a linha 0-based da extração oficial; a validação jurídica e a verificação do HTML publicado permanecem pendentes. Caputs são representados pelo próprio artigo; parágrafos, incisos e alíneas têm registros individualizados.",
+  "articleCount": 389,
+  "subprovisionCount": 688,
+  "annexes": [
+    {
+      "id": "anexo-I",
+      "title": "Conceitos e definições",
+      "moduleIds": [
+        "ctb-01",
+        "ctb-02",
+        "ctb-03",
+        "ctb-04",
+        "ctb-08",
+        "ctb-11",
+        "ctb-12",
+        "ctb-15",
+        "ctb-16"
+      ],
+      "status": "identified_pending_term_level_inventory"
+    },
+    {
+      "id": "anexo-II",
+      "title": "Sinalização",
+      "moduleIds": [
+        "ctb-07"
+      ],
+      "status": "identified_pending_sign_by_sign_inventory"
+    }
+  ],
+  "modules": [
+    {
+      "id": "ctb-01",
+      "title": "Disposições preliminares e conceitos",
+      "articleIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "ctb-02",
+      "title": "Sistema Nacional de Trânsito e competências",
+      "articleIds": [
+        "5",
+        "6",
+        "7",
+        "7-A",
+        "8",
+        "9",
+        "10",
+        "10-A",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "24-A",
+        "25",
+        "25-A"
+      ]
+    },
+    {
+      "id": "ctb-03",
+      "title": "Circulação, preferência e ultrapassagem",
+      "articleIds": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ]
+    },
+    {
+      "id": "ctb-04",
+      "title": "Velocidade, manobras e regras de circulação",
+      "articleIds": [
+        "42",
+        "43",
+        "44",
+        "44-A",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "56-A",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "67-A",
+        "67-C",
+        "67-D",
+        "67-E"
+      ]
+    },
+    {
+      "id": "ctb-05",
+      "title": "Motoristas profissionais",
+      "articleIds": [
+        "68"
+      ]
+    },
+    {
+      "id": "ctb-06",
+      "title": "Pedestres e direitos do cidadão",
+      "articleIds": [
+        "69",
+        "70",
+        "71",
+        "72",
+        "73"
+      ]
+    },
+    {
+      "id": "ctb-07",
+      "title": "Educação, sinalização e engenharia",
+      "articleIds": [
+        "74",
+        "75",
+        "76",
+        "77",
+        "77-A",
+        "77-B",
+        "77-C",
+        "77-D",
+        "77-E",
+        "77-F",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "86-A",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95"
+      ]
+    },
+    {
+      "id": "ctb-08",
+      "title": "Classificação, segurança e identificação veicular",
+      "articleIds": [
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117"
+      ]
+    },
+    {
+      "id": "ctb-09",
+      "title": "Registro e transferência",
+      "articleIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129",
+        "129-A",
+        "129-B"
+      ]
+    },
+    {
+      "id": "ctb-10",
+      "title": "Licenciamento, transporte escolar e motofrete",
+      "articleIds": [
+        "130",
+        "131",
+        "132",
+        "133",
+        "134",
+        "134-A",
+        "135",
+        "136",
+        "137",
+        "138",
+        "139",
+        "139-A",
+        "139-B"
+      ]
+    },
+    {
+      "id": "ctb-11",
+      "title": "Habilitação",
+      "articleIds": [
+        "140",
+        "141",
+        "142",
+        "143",
+        "144",
+        "145",
+        "145-A",
+        "146",
+        "147",
+        "147-A",
+        "148",
+        "148-A",
+        "149",
+        "150",
+        "151",
+        "152",
+        "153",
+        "154",
+        "155",
+        "156",
+        "157",
+        "158",
+        "159",
+        "160"
+      ]
+    },
+    {
+      "id": "ctb-12",
+      "title": "Infrações de circulação e velocidade",
+      "articleIds": [
+        "184",
+        "185",
+        "186",
+        "187",
+        "188",
+        "189",
+        "190",
+        "191",
+        "192",
+        "193",
+        "194",
+        "195",
+        "196",
+        "197",
+        "198",
+        "199",
+        "200",
+        "201",
+        "202",
+        "203",
+        "204",
+        "205",
+        "206",
+        "207",
+        "208",
+        "209",
+        "209-A",
+        "210",
+        "211",
+        "212",
+        "213",
+        "214",
+        "215",
+        "216",
+        "217",
+        "218",
+        "219",
+        "220"
+      ]
+    },
+    {
+      "id": "ctb-13",
+      "title": "Infrações de parada e estacionamento",
+      "articleIds": [
+        "181",
+        "182",
+        "183"
+      ]
+    },
+    {
+      "id": "ctb-14",
+      "title": "Infrações relacionadas aos condutores",
+      "articleIds": [
+        "162",
+        "163",
+        "164",
+        "165",
+        "165-A",
+        "165-B",
+        "165-C",
+        "165-D",
+        "166",
+        "167",
+        "168",
+        "169",
+        "170",
+        "171",
+        "172",
+        "173",
+        "174",
+        "175",
+        "176",
+        "177",
+        "178",
+        "179",
+        "180"
+      ]
+    },
+    {
+      "id": "ctb-15",
+      "title": "Infrações relacionadas aos veículos",
+      "articleIds": [
+        "221",
+        "222",
+        "223",
+        "224",
+        "225",
+        "226",
+        "227",
+        "228",
+        "229",
+        "230",
+        "231",
+        "232",
+        "233"
+      ]
+    },
+    {
+      "id": "ctb-16",
+      "title": "Demais infrações",
+      "articleIds": [
+        "161",
+        "234",
+        "235",
+        "236",
+        "237",
+        "238",
+        "239",
+        "240",
+        "241",
+        "242",
+        "242-A",
+        "243",
+        "244",
+        "245",
+        "246",
+        "247",
+        "248",
+        "249",
+        "250",
+        "251",
+        "252",
+        "253",
+        "253-A",
+        "254",
+        "255"
+      ]
+    },
+    {
+      "id": "ctb-17",
+      "title": "Penalidades",
+      "articleIds": [
+        "256",
+        "257",
+        "258",
+        "259",
+        "260",
+        "261",
+        "262",
+        "263",
+        "264",
+        "265",
+        "266",
+        "267",
+        "268",
+        "268-A"
+      ]
+    },
+    {
+      "id": "ctb-18",
+      "title": "Medidas administrativas",
+      "articleIds": [
+        "269",
+        "270",
+        "271",
+        "272",
+        "273",
+        "274",
+        "275",
+        "276",
+        "277",
+        "278",
+        "278-A",
+        "279",
+        "279-A"
+      ]
+    },
+    {
+      "id": "ctb-19",
+      "title": "Processo administrativo",
+      "articleIds": [
+        "280",
+        "281",
+        "281-A",
+        "282",
+        "282-A",
+        "283",
+        "284",
+        "285",
+        "286",
+        "287",
+        "288",
+        "289",
+        "289-A",
+        "290",
+        "290-A"
+      ]
+    },
+    {
+      "id": "ctb-20",
+      "title": "Crimes de trânsito",
+      "articleIds": [
+        "291",
+        "292",
+        "293",
+        "294",
+        "295",
+        "296",
+        "297",
+        "298",
+        "299",
+        "300",
+        "301",
+        "302",
+        "303",
+        "304",
+        "305",
+        "306",
+        "307",
+        "308",
+        "309",
+        "310",
+        "310-A",
+        "311",
+        "312",
+        "312-A",
+        "312-B"
+      ]
+    },
+    {
+      "id": "ctb-21",
+      "title": "Disposições finais",
+      "articleIds": [
+        "313",
+        "314",
+        "315",
+        "316",
+        "317",
+        "318",
+        "319",
+        "319-A",
+        "320",
+        "320-A",
+        "321",
+        "322",
+        "323",
+        "324",
+        "325",
+        "326",
+        "326-A",
+        "326-B",
+        "326-C",
+        "327",
+        "328",
+        "329",
+        "330",
+        "331",
+        "332",
+        "333",
+        "334",
+        "335",
+        "336",
+        "337",
+        "338",
+        "338-A",
+        "339",
+        "340",
+        "341"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "1",
+      "moduleId": "ctb-01",
+      "moduleTitle": "Disposições preliminares e conceitos",
+      "sourceLine": 12,
+      "provisions": []
+    },
+    {
+      "id": "2",
+      "moduleId": "ctb-01",
+      "moduleTitle": "Disposições preliminares e conceitos",
+      "sourceLine": 21,
+      "provisions": []
+    },
+    {
+      "id": "3",
+      "moduleId": "ctb-01",
+      "moduleTitle": "Disposições preliminares e conceitos",
+      "sourceLine": 23,
+      "provisions": []
+    },
+    {
+      "id": "4",
+      "moduleId": "ctb-01",
+      "moduleTitle": "Disposições preliminares e conceitos",
+      "sourceLine": 25,
+      "provisions": []
+    },
+    {
+      "id": "5",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 32,
+      "provisions": []
+    },
+    {
+      "id": "6",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 33,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 35
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 37
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 38
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 43,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 45
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 46
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 48
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 50
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 52
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 53
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 55
+        }
+      ]
+    },
+    {
+      "id": "7-A",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 56,
+      "provisions": []
+    },
+    {
+      "id": "8",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 62,
+      "provisions": []
+    },
+    {
+      "id": "9",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 64,
+      "provisions": []
+    },
+    {
+      "id": "10",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 65,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 67
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 69
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 73
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 75
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 76
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 78
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 80
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 82
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 84
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 86
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 88
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 90
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 92
+        },
+        {
+          "type": "inciso",
+          "id": "XIV",
+          "sourceLine": 94
+        },
+        {
+          "type": "inciso",
+          "id": "XV",
+          "sourceLine": 96
+        },
+        {
+          "type": "inciso",
+          "id": "XVI",
+          "sourceLine": 98
+        },
+        {
+          "type": "inciso",
+          "id": "XVII",
+          "sourceLine": 100
+        },
+        {
+          "type": "inciso",
+          "id": "XVIII",
+          "sourceLine": 101
+        },
+        {
+          "type": "inciso",
+          "id": "XIX",
+          "sourceLine": 103
+        },
+        {
+          "type": "inciso",
+          "id": "XX",
+          "sourceLine": 105
+        },
+        {
+          "type": "inciso",
+          "id": "XXI",
+          "sourceLine": 107
+        },
+        {
+          "type": "inciso",
+          "id": "XXII",
+          "sourceLine": 109
+        },
+        {
+          "type": "inciso",
+          "id": "XXIII",
+          "sourceLine": 111
+        },
+        {
+          "type": "inciso",
+          "id": "XXIV",
+          "sourceLine": 113
+        },
+        {
+          "type": "inciso",
+          "id": "XXV",
+          "sourceLine": 115
+        },
+        {
+          "type": "inciso",
+          "id": "XXVI",
+          "sourceLine": 116
+        },
+        {
+          "type": "inciso",
+          "id": "XXVII",
+          "sourceLine": 118
+        },
+        {
+          "type": "inciso",
+          "id": "XXVIII",
+          "sourceLine": 120
+        },
+        {
+          "type": "inciso",
+          "id": "XXIX",
+          "sourceLine": 122
+        },
+        {
+          "type": "inciso",
+          "id": "XXX",
+          "sourceLine": 124
+        }
+      ]
+    },
+    {
+      "id": "10-A",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 137,
+      "provisions": []
+    },
+    {
+      "id": "11",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 139,
+      "provisions": []
+    },
+    {
+      "id": "12",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 141,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 143
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 144
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 146
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 148
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 150
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 152
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 154
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 155
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 157
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 158
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 160
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 162
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 163
+        },
+        {
+          "type": "inciso",
+          "id": "XIV",
+          "sourceLine": 165
+        },
+        {
+          "type": "inciso",
+          "id": "XV",
+          "sourceLine": 166
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 172
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 174
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 177,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 184
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 186
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 188
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 190
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 192,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 194
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 196
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 197
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 199
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 201
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 203
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 205
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 206
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 208
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 210
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 211
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 213
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 215
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 218,
+      "provisions": []
+    },
+    {
+      "id": "16",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 225,
+      "provisions": []
+    },
+    {
+      "id": "17",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 228,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 230
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 232
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 233
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 235,
+      "provisions": []
+    },
+    {
+      "id": "19",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 237,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 239
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 240
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 242
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 243
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 245
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 246
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 248
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 250
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 251
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 253
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 255
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 256
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 258
+        },
+        {
+          "type": "inciso",
+          "id": "XIV",
+          "sourceLine": 259
+        },
+        {
+          "type": "inciso",
+          "id": "XV",
+          "sourceLine": 261
+        },
+        {
+          "type": "inciso",
+          "id": "XVI",
+          "sourceLine": 262
+        },
+        {
+          "type": "inciso",
+          "id": "XVII",
+          "sourceLine": 264
+        },
+        {
+          "type": "inciso",
+          "id": "XVIII",
+          "sourceLine": 266
+        },
+        {
+          "type": "inciso",
+          "id": "XIX",
+          "sourceLine": 267
+        },
+        {
+          "type": "inciso",
+          "id": "XXI",
+          "sourceLine": 270
+        },
+        {
+          "type": "inciso",
+          "id": "XXII",
+          "sourceLine": 272
+        },
+        {
+          "type": "inciso",
+          "id": "XXIII",
+          "sourceLine": 273
+        },
+        {
+          "type": "inciso",
+          "id": "XXIV",
+          "sourceLine": 275
+        },
+        {
+          "type": "inciso",
+          "id": "XXV",
+          "sourceLine": 276
+        },
+        {
+          "type": "inciso",
+          "id": "XXVI",
+          "sourceLine": 278
+        },
+        {
+          "type": "inciso",
+          "id": "XXVII",
+          "sourceLine": 280
+        },
+        {
+          "type": "inciso",
+          "id": "XXVIII",
+          "sourceLine": 281
+        },
+        {
+          "type": "inciso",
+          "id": "XXIX",
+          "sourceLine": 283
+        },
+        {
+          "type": "inciso",
+          "id": "XXX",
+          "sourceLine": 285
+        },
+        {
+          "type": "inciso",
+          "id": "XXXI",
+          "sourceLine": 286
+        },
+        {
+          "type": "inciso",
+          "id": "XXXII",
+          "sourceLine": 288
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 297,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 299
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 300
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 301
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 302
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 304
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 305
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 306
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 308
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 310
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 311
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 312
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 313
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 315
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 316,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 318
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 320
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 321
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 323
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 325
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 326
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 328
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 329
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 331
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 333
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 334
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 336
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 337
+        },
+        {
+          "type": "inciso",
+          "id": "XIV",
+          "sourceLine": 339
+        },
+        {
+          "type": "inciso",
+          "id": "XV",
+          "sourceLine": 340
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 344,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 345
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 347
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 348
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 350
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 351
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 352
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 354
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 355
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 357
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 359
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 360
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 362
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 363
+        },
+        {
+          "type": "inciso",
+          "id": "XIV",
+          "sourceLine": 364
+        },
+        {
+          "type": "inciso",
+          "id": "XV",
+          "sourceLine": 365
+        },
+        {
+          "type": "inciso",
+          "id": "XVI",
+          "sourceLine": 367
+        },
+        {
+          "type": "inciso",
+          "id": "XVII",
+          "sourceLine": 368
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 371
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 373
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 376,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 378
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 380
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 381
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 383
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 385
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 387
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 389
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 391
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 394,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 396
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 397
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 399
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 400
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 402
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 403
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 405
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 407
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 409
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 411
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 412
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 414
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 415
+        },
+        {
+          "type": "inciso",
+          "id": "XIV",
+          "sourceLine": 417
+        },
+        {
+          "type": "inciso",
+          "id": "XV",
+          "sourceLine": 418
+        },
+        {
+          "type": "inciso",
+          "id": "XVI",
+          "sourceLine": 420
+        },
+        {
+          "type": "inciso",
+          "id": "XVII",
+          "sourceLine": 421
+        },
+        {
+          "type": "inciso",
+          "id": "XVIII",
+          "sourceLine": 423
+        },
+        {
+          "type": "inciso",
+          "id": "XIX",
+          "sourceLine": 425
+        },
+        {
+          "type": "inciso",
+          "id": "XX",
+          "sourceLine": 426
+        },
+        {
+          "type": "inciso",
+          "id": "XXI",
+          "sourceLine": 428
+        },
+        {
+          "type": "inciso",
+          "id": "XXII",
+          "sourceLine": 429
+        },
+        {
+          "type": "inciso",
+          "id": "XXIII",
+          "sourceLine": 430
+        }
+      ]
+    },
+    {
+      "id": "24-A",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 436,
+      "provisions": []
+    },
+    {
+      "id": "25",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 439,
+      "provisions": []
+    },
+    {
+      "id": "25-A",
+      "moduleId": "ctb-02",
+      "moduleTitle": "Sistema Nacional de Trânsito e competências",
+      "sourceLine": 442,
+      "provisions": []
+    },
+    {
+      "id": "26",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 449,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 450
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 452
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 453,
+      "provisions": []
+    },
+    {
+      "id": "28",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 455,
+      "provisions": []
+    },
+    {
+      "id": "29",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 456,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 458
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 460
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 461
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 463
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 465
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 467
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 468
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 469
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 471
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 472
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 473
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 474
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 476
+        },
+        {
+          "type": "alinea",
+          "id": "d",
+          "sourceLine": 477
+        },
+        {
+          "type": "alinea",
+          "id": "e",
+          "sourceLine": 479
+        },
+        {
+          "type": "alinea",
+          "id": "f",
+          "sourceLine": 480
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 481
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 482
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 484
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 486
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 487
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 489
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 491
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 493
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 494
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 496
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 497
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 499
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 507,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 508
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 510
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 513,
+      "provisions": []
+    },
+    {
+      "id": "32",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 514,
+      "provisions": []
+    },
+    {
+      "id": "33",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 516,
+      "provisions": []
+    },
+    {
+      "id": "34",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 517,
+      "provisions": []
+    },
+    {
+      "id": "35",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 518,
+      "provisions": []
+    },
+    {
+      "id": "36",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 521,
+      "provisions": []
+    },
+    {
+      "id": "37",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 523,
+      "provisions": []
+    },
+    {
+      "id": "38",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 524,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 526
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 527
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 529,
+      "provisions": []
+    },
+    {
+      "id": "40",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 531,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 532
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 534
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 536
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 537
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 539
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 540
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 542
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 544
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 546
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 548
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 549
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "moduleId": "ctb-03",
+      "moduleTitle": "Circulação, preferência e ultrapassagem",
+      "sourceLine": 554,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 555
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 557
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 559,
+      "provisions": []
+    },
+    {
+      "id": "43",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 560,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 562
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 563
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 565
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 566,
+      "provisions": []
+    },
+    {
+      "id": "44-A",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 567,
+      "provisions": []
+    },
+    {
+      "id": "45",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 568,
+      "provisions": []
+    },
+    {
+      "id": "46",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 570,
+      "provisions": []
+    },
+    {
+      "id": "47",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 571,
+      "provisions": []
+    },
+    {
+      "id": "48",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 574,
+      "provisions": []
+    },
+    {
+      "id": "49",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 580,
+      "provisions": []
+    },
+    {
+      "id": "50",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 583,
+      "provisions": []
+    },
+    {
+      "id": "51",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 585,
+      "provisions": []
+    },
+    {
+      "id": "52",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 586,
+      "provisions": []
+    },
+    {
+      "id": "53",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 588,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 589
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 591
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 593,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 595
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 596
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 598
+        }
+      ]
+    },
+    {
+      "id": "55",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 600,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 602
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 604
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 606
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 608,
+      "provisions": []
+    },
+    {
+      "id": "56-A",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 609,
+      "provisions": []
+    },
+    {
+      "id": "57",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 611,
+      "provisions": []
+    },
+    {
+      "id": "58",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 613,
+      "provisions": []
+    },
+    {
+      "id": "59",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 616,
+      "provisions": []
+    },
+    {
+      "id": "60",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 618,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 619
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 621
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 623
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 625
+        },
+        {
+          "type": "alinea",
+          "id": "d",
+          "sourceLine": 627
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 629
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 631
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 633
+        }
+      ]
+    },
+    {
+      "id": "61",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 635,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 639
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 640
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 642
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 644
+        },
+        {
+          "type": "alinea",
+          "id": "d",
+          "sourceLine": 646
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 648
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 650
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 656
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 661
+        }
+      ]
+    },
+    {
+      "id": "62",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 664,
+      "provisions": []
+    },
+    {
+      "id": "63",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 666,
+      "provisions": []
+    },
+    {
+      "id": "64",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 667,
+      "provisions": []
+    },
+    {
+      "id": "65",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 670,
+      "provisions": []
+    },
+    {
+      "id": "66",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 672,
+      "provisions": []
+    },
+    {
+      "id": "67",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 673,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 675
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 677
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 678
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 680
+        }
+      ]
+    },
+    {
+      "id": "67-A",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 688,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 690
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 692
+        }
+      ]
+    },
+    {
+      "id": "67-C",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 709,
+      "provisions": []
+    },
+    {
+      "id": "67-D",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 722,
+      "provisions": []
+    },
+    {
+      "id": "67-E",
+      "moduleId": "ctb-04",
+      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "sourceLine": 724,
+      "provisions": []
+    },
+    {
+      "id": "68",
+      "moduleId": "ctb-05",
+      "moduleTitle": "Motoristas profissionais",
+      "sourceLine": 734,
+      "provisions": []
+    },
+    {
+      "id": "69",
+      "moduleId": "ctb-06",
+      "moduleTitle": "Pedestres e direitos do cidadão",
+      "sourceLine": 744,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 746
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 747
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 749
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 751
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 753
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 754
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 756
+        }
+      ]
+    },
+    {
+      "id": "70",
+      "moduleId": "ctb-06",
+      "moduleTitle": "Pedestres e direitos do cidadão",
+      "sourceLine": 757,
+      "provisions": []
+    },
+    {
+      "id": "71",
+      "moduleId": "ctb-06",
+      "moduleTitle": "Pedestres e direitos do cidadão",
+      "sourceLine": 760,
+      "provisions": []
+    },
+    {
+      "id": "72",
+      "moduleId": "ctb-06",
+      "moduleTitle": "Pedestres e direitos do cidadão",
+      "sourceLine": 764,
+      "provisions": []
+    },
+    {
+      "id": "73",
+      "moduleId": "ctb-06",
+      "moduleTitle": "Pedestres e direitos do cidadão",
+      "sourceLine": 765,
+      "provisions": []
+    },
+    {
+      "id": "74",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 771,
+      "provisions": []
+    },
+    {
+      "id": "75",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 775,
+      "provisions": []
+    },
+    {
+      "id": "76",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 779,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 782
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 783
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 785
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 786
+        }
+      ]
+    },
+    {
+      "id": "77",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 787,
+      "provisions": []
+    },
+    {
+      "id": "77-A",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 790,
+      "provisions": []
+    },
+    {
+      "id": "77-B",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 791,
+      "provisions": []
+    },
+    {
+      "id": "77-C",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 809,
+      "provisions": []
+    },
+    {
+      "id": "77-D",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 810,
+      "provisions": []
+    },
+    {
+      "id": "77-E",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 811,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 816
+        }
+      ]
+    },
+    {
+      "id": "77-F",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 821,
+      "provisions": []
+    },
+    {
+      "id": "78",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 822,
+      "provisions": []
+    },
+    {
+      "id": "79",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 824,
+      "provisions": []
+    },
+    {
+      "id": "80",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 829,
+      "provisions": []
+    },
+    {
+      "id": "81",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 834,
+      "provisions": []
+    },
+    {
+      "id": "82",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 836,
+      "provisions": []
+    },
+    {
+      "id": "83",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 837,
+      "provisions": []
+    },
+    {
+      "id": "84",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 839,
+      "provisions": []
+    },
+    {
+      "id": "85",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 840,
+      "provisions": []
+    },
+    {
+      "id": "86",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 842,
+      "provisions": []
+    },
+    {
+      "id": "86-A",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 843,
+      "provisions": []
+    },
+    {
+      "id": "87",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 845,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 847
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 849
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 851
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 852
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 854
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 856
+        }
+      ]
+    },
+    {
+      "id": "88",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 858,
+      "provisions": []
+    },
+    {
+      "id": "89",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 861,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 863
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 865
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 867
+        }
+      ]
+    },
+    {
+      "id": "90",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 868,
+      "provisions": []
+    },
+    {
+      "id": "91",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 876,
+      "provisions": []
+    },
+    {
+      "id": "92",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 878,
+      "provisions": []
+    },
+    {
+      "id": "93",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 879,
+      "provisions": []
+    },
+    {
+      "id": "94",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 881,
+      "provisions": []
+    },
+    {
+      "id": "95",
+      "moduleId": "ctb-07",
+      "moduleTitle": "Educação, sinalização e engenharia",
+      "sourceLine": 884,
+      "provisions": []
+    },
+    {
+      "id": "96",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 897,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 899
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 901
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 902
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 904
+        },
+        {
+          "type": "alinea",
+          "id": "d",
+          "sourceLine": 906
+        },
+        {
+          "type": "alinea",
+          "id": "e",
+          "sourceLine": 908
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 910
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 912
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 937
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 957
+        },
+        {
+          "type": "alinea",
+          "id": "d",
+          "sourceLine": 965
+        },
+        {
+          "type": "alinea",
+          "id": "e",
+          "sourceLine": 967
+        },
+        {
+          "type": "alinea",
+          "id": "f",
+          "sourceLine": 976
+        },
+        {
+          "type": "alinea",
+          "id": "g",
+          "sourceLine": 1001
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1002
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 1004
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 1006
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 1008
+        },
+        {
+          "type": "alinea",
+          "id": "d",
+          "sourceLine": 1010
+        },
+        {
+          "type": "alinea",
+          "id": "e",
+          "sourceLine": 1012
+        }
+      ]
+    },
+    {
+      "id": "97",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1014,
+      "provisions": []
+    },
+    {
+      "id": "98",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1015,
+      "provisions": []
+    },
+    {
+      "id": "99",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1019,
+      "provisions": []
+    },
+    {
+      "id": "100",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1028,
+      "provisions": []
+    },
+    {
+      "id": "101",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1033,
+      "provisions": []
+    },
+    {
+      "id": "102",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1039,
+      "provisions": []
+    },
+    {
+      "id": "103",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1046,
+      "provisions": []
+    },
+    {
+      "id": "104",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1050,
+      "provisions": []
+    },
+    {
+      "id": "105",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1063,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1064
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1066
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1067
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1069
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1071
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 1073
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 1074
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 1076
+        }
+      ]
+    },
+    {
+      "id": "106",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1085,
+      "provisions": []
+    },
+    {
+      "id": "107",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1087,
+      "provisions": []
+    },
+    {
+      "id": "108",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1088,
+      "provisions": []
+    },
+    {
+      "id": "109",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1090,
+      "provisions": []
+    },
+    {
+      "id": "110",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1092,
+      "provisions": []
+    },
+    {
+      "id": "111",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1094,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1096
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1097
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1099
+        }
+      ]
+    },
+    {
+      "id": "112",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1102,
+      "provisions": []
+    },
+    {
+      "id": "113",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1103,
+      "provisions": []
+    },
+    {
+      "id": "114",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1107,
+      "provisions": []
+    },
+    {
+      "id": "115",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1113,
+      "provisions": []
+    },
+    {
+      "id": "116",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1127,
+      "provisions": []
+    },
+    {
+      "id": "117",
+      "moduleId": "ctb-08",
+      "moduleTitle": "Classificação, segurança e identificação veicular",
+      "sourceLine": 1129,
+      "provisions": []
+    },
+    {
+      "id": "118",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1133,
+      "provisions": []
+    },
+    {
+      "id": "119",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1135,
+      "provisions": []
+    },
+    {
+      "id": "120",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1141,
+      "provisions": []
+    },
+    {
+      "id": "121",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1145,
+      "provisions": []
+    },
+    {
+      "id": "122",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1146,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1148
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1149
+        }
+      ]
+    },
+    {
+      "id": "123",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1151,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1153
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1155
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1156
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1158
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1165
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1166
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1167
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1169
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1170
+        }
+      ]
+    },
+    {
+      "id": "124",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1172,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1174
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1176
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1177
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1179
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1181
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 1182
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 1184
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 1185
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 1187
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 1189
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 1190
+        }
+      ]
+    },
+    {
+      "id": "125",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1192,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1194
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1196
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1198
+        }
+      ]
+    },
+    {
+      "id": "126",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1200,
+      "provisions": []
+    },
+    {
+      "id": "127",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1204,
+      "provisions": []
+    },
+    {
+      "id": "128",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1207,
+      "provisions": []
+    },
+    {
+      "id": "129",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1208,
+      "provisions": []
+    },
+    {
+      "id": "129-A",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1209,
+      "provisions": []
+    },
+    {
+      "id": "129-B",
+      "moduleId": "ctb-09",
+      "moduleTitle": "Registro e transferência",
+      "sourceLine": 1210,
+      "provisions": []
+    },
+    {
+      "id": "130",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1216,
+      "provisions": []
+    },
+    {
+      "id": "131",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1221,
+      "provisions": []
+    },
+    {
+      "id": "132",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1232,
+      "provisions": []
+    },
+    {
+      "id": "133",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1237,
+      "provisions": []
+    },
+    {
+      "id": "134",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1239,
+      "provisions": []
+    },
+    {
+      "id": "134-A",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1242,
+      "provisions": []
+    },
+    {
+      "id": "135",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1243,
+      "provisions": []
+    },
+    {
+      "id": "136",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1247,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1249
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1251
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1252
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1254
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1255
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 1257
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 1259
+        }
+      ]
+    },
+    {
+      "id": "137",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1260,
+      "provisions": []
+    },
+    {
+      "id": "138",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1262,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1264
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1266
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1268
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1269
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1271
+        }
+      ]
+    },
+    {
+      "id": "139",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1273,
+      "provisions": []
+    },
+    {
+      "id": "139-A",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1278,
+      "provisions": []
+    },
+    {
+      "id": "139-B",
+      "moduleId": "ctb-10",
+      "moduleTitle": "Licenciamento, transporte escolar e motofrete",
+      "sourceLine": 1287,
+      "provisions": []
+    },
+    {
+      "id": "140",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1291,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1293
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1295
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1296
+        }
+      ]
+    },
+    {
+      "id": "141",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1300,
+      "provisions": []
+    },
+    {
+      "id": "142",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1305,
+      "provisions": []
+    },
+    {
+      "id": "143",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1307,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1308
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1310
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1311
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1312
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1313
+        }
+      ]
+    },
+    {
+      "id": "144",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1319,
+      "provisions": []
+    },
+    {
+      "id": "145",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1322,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1323
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1325
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 1327
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 1329
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1331
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1332
+        }
+      ]
+    },
+    {
+      "id": "145-A",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1337,
+      "provisions": []
+    },
+    {
+      "id": "146",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1339,
+      "provisions": []
+    },
+    {
+      "id": "147",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1340,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1342
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1344
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1346
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1348
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1350
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1361
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1362
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1364
+        }
+      ]
+    },
+    {
+      "id": "147-A",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1372,
+      "provisions": []
+    },
+    {
+      "id": "148",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1375,
+      "provisions": []
+    },
+    {
+      "id": "148-A",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1385,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1393
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1395
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1399
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1400
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1402
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1405
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1407
+        }
+      ]
+    },
+    {
+      "id": "149",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1412,
+      "provisions": []
+    },
+    {
+      "id": "150",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1413,
+      "provisions": []
+    },
+    {
+      "id": "151",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1417,
+      "provisions": []
+    },
+    {
+      "id": "152",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1418,
+      "provisions": []
+    },
+    {
+      "id": "153",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1425,
+      "provisions": []
+    },
+    {
+      "id": "154",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1428,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1432
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1434
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1436
+        }
+      ]
+    },
+    {
+      "id": "155",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1437,
+      "provisions": []
+    },
+    {
+      "id": "156",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1439,
+      "provisions": []
+    },
+    {
+      "id": "157",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1441,
+      "provisions": []
+    },
+    {
+      "id": "158",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1443,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1445
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1447
+        }
+      ]
+    },
+    {
+      "id": "159",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1452,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1453
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1455
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1457
+        }
+      ]
+    },
+    {
+      "id": "160",
+      "moduleId": "ctb-11",
+      "moduleTitle": "Habilitação",
+      "sourceLine": 1479,
+      "provisions": []
+    },
+    {
+      "id": "161",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 1486,
+      "provisions": []
+    },
+    {
+      "id": "162",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1489,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1491
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1498
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1504
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1511
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1513
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 1520
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 1527
+        }
+      ]
+    },
+    {
+      "id": "163",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1534,
+      "provisions": []
+    },
+    {
+      "id": "164",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1541,
+      "provisions": []
+    },
+    {
+      "id": "165",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1548,
+      "provisions": []
+    },
+    {
+      "id": "165-A",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1556,
+      "provisions": []
+    },
+    {
+      "id": "165-B",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1564,
+      "provisions": []
+    },
+    {
+      "id": "165-C",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1570,
+      "provisions": []
+    },
+    {
+      "id": "165-D",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1574,
+      "provisions": []
+    },
+    {
+      "id": "166",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1581,
+      "provisions": []
+    },
+    {
+      "id": "167",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1586,
+      "provisions": []
+    },
+    {
+      "id": "168",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1594,
+      "provisions": []
+    },
+    {
+      "id": "169",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1601,
+      "provisions": []
+    },
+    {
+      "id": "170",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1607,
+      "provisions": []
+    },
+    {
+      "id": "171",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1614,
+      "provisions": []
+    },
+    {
+      "id": "172",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1620,
+      "provisions": []
+    },
+    {
+      "id": "173",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1626,
+      "provisions": []
+    },
+    {
+      "id": "174",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1633,
+      "provisions": []
+    },
+    {
+      "id": "175",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1643,
+      "provisions": []
+    },
+    {
+      "id": "176",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1651,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1653
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1655
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1657
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1658
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1660
+        }
+      ]
+    },
+    {
+      "id": "177",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1667,
+      "provisions": []
+    },
+    {
+      "id": "178",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1673,
+      "provisions": []
+    },
+    {
+      "id": "179",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1678,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1680
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1688
+        }
+      ]
+    },
+    {
+      "id": "180",
+      "moduleId": "ctb-14",
+      "moduleTitle": "Infrações relacionadas aos condutores",
+      "sourceLine": 1693,
+      "provisions": []
+    },
+    {
+      "id": "181",
+      "moduleId": "ctb-13",
+      "moduleTitle": "Infrações de parada e estacionamento",
+      "sourceLine": 1701,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1703
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1710
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1718
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1726
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1733
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 1741
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 1748
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 1755
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 1763
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 1770
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 1778
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 1786
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 1793
+        },
+        {
+          "type": "inciso",
+          "id": "XIV",
+          "sourceLine": 1800
+        },
+        {
+          "type": "inciso",
+          "id": "XV",
+          "sourceLine": 1808
+        },
+        {
+          "type": "inciso",
+          "id": "XVI",
+          "sourceLine": 1814
+        },
+        {
+          "type": "inciso",
+          "id": "XVII",
+          "sourceLine": 1821
+        },
+        {
+          "type": "inciso",
+          "id": "XVIII",
+          "sourceLine": 1829
+        },
+        {
+          "type": "inciso",
+          "id": "XIX",
+          "sourceLine": 1836
+        },
+        {
+          "type": "inciso",
+          "id": "XX",
+          "sourceLine": 1843
+        }
+      ]
+    },
+    {
+      "id": "182",
+      "moduleId": "ctb-13",
+      "moduleTitle": "Infrações de parada e estacionamento",
+      "sourceLine": 1854,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1856
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1861
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1867
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 1873
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 1878
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 1884
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 1890
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 1895
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 1901
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 1907
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 1912
+        }
+      ]
+    },
+    {
+      "id": "183",
+      "moduleId": "ctb-13",
+      "moduleTitle": "Infrações de parada e estacionamento",
+      "sourceLine": 1918,
+      "provisions": []
+    },
+    {
+      "id": "184",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 1924,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1925
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1931
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 1936
+        }
+      ]
+    },
+    {
+      "id": "185",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 1943,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1945
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1947
+        }
+      ]
+    },
+    {
+      "id": "186",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 1953,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1954
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1960
+        }
+      ]
+    },
+    {
+      "id": "187",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 1965,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 1967
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 1973
+        }
+      ]
+    },
+    {
+      "id": "188",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 1975,
+      "provisions": []
+    },
+    {
+      "id": "189",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 1980,
+      "provisions": []
+    },
+    {
+      "id": "190",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 1985,
+      "provisions": []
+    },
+    {
+      "id": "191",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 1991,
+      "provisions": []
+    },
+    {
+      "id": "192",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 1997,
+      "provisions": []
+    },
+    {
+      "id": "193",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2002,
+      "provisions": []
+    },
+    {
+      "id": "194",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2008,
+      "provisions": []
+    },
+    {
+      "id": "195",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2013,
+      "provisions": []
+    },
+    {
+      "id": "196",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2019,
+      "provisions": []
+    },
+    {
+      "id": "197",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2024,
+      "provisions": []
+    },
+    {
+      "id": "198",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2030,
+      "provisions": []
+    },
+    {
+      "id": "199",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2035,
+      "provisions": []
+    },
+    {
+      "id": "200",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2041,
+      "provisions": []
+    },
+    {
+      "id": "201",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2046,
+      "provisions": []
+    },
+    {
+      "id": "202",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2052,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2054
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2056
+        }
+      ]
+    },
+    {
+      "id": "203",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2061,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2063
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2065
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2067
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2069
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2070
+        }
+      ]
+    },
+    {
+      "id": "204",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2077,
+      "provisions": []
+    },
+    {
+      "id": "205",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2082,
+      "provisions": []
+    },
+    {
+      "id": "206",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2088,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2090
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2092
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2093
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2095
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2097
+        }
+      ]
+    },
+    {
+      "id": "207",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2102,
+      "provisions": []
+    },
+    {
+      "id": "208",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2108,
+      "provisions": []
+    },
+    {
+      "id": "209",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2113,
+      "provisions": []
+    },
+    {
+      "id": "209-A",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2119,
+      "provisions": []
+    },
+    {
+      "id": "210",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2124,
+      "provisions": []
+    },
+    {
+      "id": "211",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2132,
+      "provisions": []
+    },
+    {
+      "id": "212",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2139,
+      "provisions": []
+    },
+    {
+      "id": "213",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2145,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2147
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2152
+        }
+      ]
+    },
+    {
+      "id": "214",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2158,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2160
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2162
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2164
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2169
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2171
+        }
+      ]
+    },
+    {
+      "id": "215",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2177,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2179
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 2181
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 2182
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2184
+        }
+      ]
+    },
+    {
+      "id": "216",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2190,
+      "provisions": []
+    },
+    {
+      "id": "217",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2195,
+      "provisions": []
+    },
+    {
+      "id": "218",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2201,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2202
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2208
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2213
+        }
+      ]
+    },
+    {
+      "id": "219",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2218,
+      "provisions": []
+    },
+    {
+      "id": "220",
+      "moduleId": "ctb-12",
+      "moduleTitle": "Infrações de circulação e velocidade",
+      "sourceLine": 2223,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2225
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2231
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2233
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2234
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2236
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 2238
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 2240
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 2242
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 2244
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 2246
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 2247
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 2249
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 2255
+        },
+        {
+          "type": "inciso",
+          "id": "XIV",
+          "sourceLine": 2260
+        }
+      ]
+    },
+    {
+      "id": "221",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2266,
+      "provisions": []
+    },
+    {
+      "id": "222",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2274,
+      "provisions": []
+    },
+    {
+      "id": "223",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2280,
+      "provisions": []
+    },
+    {
+      "id": "224",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2287,
+      "provisions": []
+    },
+    {
+      "id": "225",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2293,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2294
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2296
+        }
+      ]
+    },
+    {
+      "id": "226",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2302,
+      "provisions": []
+    },
+    {
+      "id": "227",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2308,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2309
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2311
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2313
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2315
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2317
+        }
+      ]
+    },
+    {
+      "id": "228",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2322,
+      "provisions": []
+    },
+    {
+      "id": "229",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2330,
+      "provisions": []
+    },
+    {
+      "id": "230",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2337,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2339
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2341
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2343
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2344
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2346
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 2348
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 2356
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 2357
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 2359
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 2361
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 2363
+        },
+        {
+          "type": "inciso",
+          "id": "XII",
+          "sourceLine": 2365
+        },
+        {
+          "type": "inciso",
+          "id": "XIII",
+          "sourceLine": 2366
+        },
+        {
+          "type": "inciso",
+          "id": "XIV",
+          "sourceLine": 2368
+        },
+        {
+          "type": "inciso",
+          "id": "XV",
+          "sourceLine": 2370
+        },
+        {
+          "type": "inciso",
+          "id": "XVI",
+          "sourceLine": 2371
+        },
+        {
+          "type": "inciso",
+          "id": "XVII",
+          "sourceLine": 2373
+        },
+        {
+          "type": "inciso",
+          "id": "XVIII",
+          "sourceLine": 2375
+        },
+        {
+          "type": "inciso",
+          "id": "XIX",
+          "sourceLine": 2377
+        },
+        {
+          "type": "inciso",
+          "id": "XX",
+          "sourceLine": 2384
+        },
+        {
+          "type": "inciso",
+          "id": "XXI",
+          "sourceLine": 2391
+        },
+        {
+          "type": "inciso",
+          "id": "XXII",
+          "sourceLine": 2393
+        },
+        {
+          "type": "inciso",
+          "id": "XXIII",
+          "sourceLine": 2398
+        },
+        {
+          "type": "inciso",
+          "id": "XXIV",
+          "sourceLine": 2405
+        }
+      ]
+    },
+    {
+      "id": "231",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2410,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2412
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2414
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 2416
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 2418
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 2419
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2427
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2429
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2436
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 2441
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 2443
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 2444
+        },
+        {
+          "type": "alinea",
+          "id": "d",
+          "sourceLine": 2446
+        },
+        {
+          "type": "alinea",
+          "id": "e",
+          "sourceLine": 2447
+        },
+        {
+          "type": "alinea",
+          "id": "f",
+          "sourceLine": 2449
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 2452
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 2460
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 2461
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 2468
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 2476
+        }
+      ]
+    },
+    {
+      "id": "232",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2485,
+      "provisions": []
+    },
+    {
+      "id": "233",
+      "moduleId": "ctb-15",
+      "moduleTitle": "Infrações relacionadas aos veículos",
+      "sourceLine": 2492,
+      "provisions": []
+    },
+    {
+      "id": "234",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2500,
+      "provisions": []
+    },
+    {
+      "id": "235",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2508,
+      "provisions": []
+    },
+    {
+      "id": "236",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2515,
+      "provisions": []
+    },
+    {
+      "id": "237",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2521,
+      "provisions": []
+    },
+    {
+      "id": "238",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2528,
+      "provisions": []
+    },
+    {
+      "id": "239",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2535,
+      "provisions": []
+    },
+    {
+      "id": "240",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2543,
+      "provisions": []
+    },
+    {
+      "id": "241",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2550,
+      "provisions": []
+    },
+    {
+      "id": "242",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2556,
+      "provisions": []
+    },
+    {
+      "id": "242-A",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2561,
+      "provisions": []
+    },
+    {
+      "id": "243",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2563,
+      "provisions": []
+    },
+    {
+      "id": "244",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2570,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2572
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2573
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2575
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2577
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2578
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 2585
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 2587
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 2609
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 2611
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 2613
+        }
+      ]
+    },
+    {
+      "id": "245",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2622,
+      "provisions": []
+    },
+    {
+      "id": "246",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2631,
+      "provisions": []
+    },
+    {
+      "id": "247",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2637,
+      "provisions": []
+    },
+    {
+      "id": "248",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2643,
+      "provisions": []
+    },
+    {
+      "id": "249",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2650,
+      "provisions": []
+    },
+    {
+      "id": "250",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2656,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2658
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 2660
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 2661
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 2663
+        },
+        {
+          "type": "alinea",
+          "id": "d",
+          "sourceLine": 2665
+        },
+        {
+          "type": "alinea",
+          "id": "e",
+          "sourceLine": 2666
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2668
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2670
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2675
+        }
+      ]
+    },
+    {
+      "id": "251",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2683,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2684
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2686
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 2688
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 2690
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 2692
+        }
+      ]
+    },
+    {
+      "id": "252",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2697,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2699
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2701
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2703
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2705
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2706
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 2708
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 2714
+        }
+      ]
+    },
+    {
+      "id": "253",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2721,
+      "provisions": []
+    },
+    {
+      "id": "253-A",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2728,
+      "provisions": []
+    },
+    {
+      "id": "254",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2740,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2741
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2743
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2745
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2746
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2748
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 2750
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 2755
+        }
+      ]
+    },
+    {
+      "id": "255",
+      "moduleId": "ctb-16",
+      "moduleTitle": "Demais infrações",
+      "sourceLine": 2763,
+      "provisions": []
+    },
+    {
+      "id": "256",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2773,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2775
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2777
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2779
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2780
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2782
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 2784
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 2786
+        }
+      ]
+    },
+    {
+      "id": "257",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2793,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2809
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2811
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2812
+        }
+      ]
+    },
+    {
+      "id": "258",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2814,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2816
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2817
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2819
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2820
+        }
+      ]
+    },
+    {
+      "id": "259",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2829,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2831
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2833
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2835
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2837
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2845
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2846
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2848
+        }
+      ]
+    },
+    {
+      "id": "260",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2849,
+      "provisions": []
+    },
+    {
+      "id": "261",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2857,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2858
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 2860
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 2861
+        },
+        {
+          "type": "alinea",
+          "id": "c",
+          "sourceLine": 2863
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2864
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2866
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2869
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2870
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2872
+        }
+      ]
+    },
+    {
+      "id": "262",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2890,
+      "provisions": []
+    },
+    {
+      "id": "263",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2892,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2893
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2895
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2897
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2899
+        }
+      ]
+    },
+    {
+      "id": "264",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2905,
+      "provisions": []
+    },
+    {
+      "id": "265",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2907,
+      "provisions": []
+    },
+    {
+      "id": "266",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2909,
+      "provisions": []
+    },
+    {
+      "id": "267",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2910,
+      "provisions": []
+    },
+    {
+      "id": "268",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2915,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2917
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2919
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2920
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2922
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2924
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 2926
+        }
+      ]
+    },
+    {
+      "id": "268-A",
+      "moduleId": "ctb-17",
+      "moduleTitle": "Penalidades",
+      "sourceLine": 2928,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2952
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2954
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2956
+        }
+      ]
+    },
+    {
+      "id": "269",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 2961,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2963
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2964
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2966
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 2968
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 2970
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 2972
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 2974
+        },
+        {
+          "type": "inciso",
+          "id": "VIII",
+          "sourceLine": 2976
+        },
+        {
+          "type": "inciso",
+          "id": "IX",
+          "sourceLine": 2978
+        },
+        {
+          "type": "inciso",
+          "id": "X",
+          "sourceLine": 2979
+        },
+        {
+          "type": "inciso",
+          "id": "XI",
+          "sourceLine": 2981
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 2987
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 2989
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 2991
+        }
+      ]
+    },
+    {
+      "id": "270",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 2996,
+      "provisions": []
+    },
+    {
+      "id": "271",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3006,
+      "provisions": []
+    },
+    {
+      "id": "272",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3029,
+      "provisions": []
+    },
+    {
+      "id": "273",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3031,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3033
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3034
+        }
+      ]
+    },
+    {
+      "id": "274",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3036,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3038
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3040
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 3042
+        }
+      ]
+    },
+    {
+      "id": "275",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3043,
+      "provisions": []
+    },
+    {
+      "id": "276",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3046,
+      "provisions": []
+    },
+    {
+      "id": "277",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3049,
+      "provisions": []
+    },
+    {
+      "id": "278",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3054,
+      "provisions": []
+    },
+    {
+      "id": "278-A",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3057,
+      "provisions": []
+    },
+    {
+      "id": "279",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3061,
+      "provisions": []
+    },
+    {
+      "id": "279-A",
+      "moduleId": "ctb-18",
+      "moduleTitle": "Medidas administrativas",
+      "sourceLine": 3062,
+      "provisions": []
+    },
+    {
+      "id": "280",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3073,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3075
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3077
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 3078
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 3080
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 3082
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 3084
+        }
+      ]
+    },
+    {
+      "id": "281",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3096,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3100
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3101
+        }
+      ]
+    },
+    {
+      "id": "281-A",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3104,
+      "provisions": []
+    },
+    {
+      "id": "282",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3105,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3115
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3116
+        }
+      ]
+    },
+    {
+      "id": "282-A",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3121,
+      "provisions": []
+    },
+    {
+      "id": "283",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3129,
+      "provisions": []
+    },
+    {
+      "id": "284",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3131,
+      "provisions": []
+    },
+    {
+      "id": "285",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3139,
+      "provisions": []
+    },
+    {
+      "id": "286",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3150,
+      "provisions": []
+    },
+    {
+      "id": "287",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3155,
+      "provisions": []
+    },
+    {
+      "id": "288",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3158,
+      "provisions": []
+    },
+    {
+      "id": "289",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3162,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3163
+        },
+        {
+          "type": "alinea",
+          "id": "a",
+          "sourceLine": 3165
+        },
+        {
+          "type": "alinea",
+          "id": "b",
+          "sourceLine": 3167
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3168
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3172
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3173
+        }
+      ]
+    },
+    {
+      "id": "289-A",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3174,
+      "provisions": []
+    },
+    {
+      "id": "290",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3176,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3177
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3179
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 3181
+        }
+      ]
+    },
+    {
+      "id": "290-A",
+      "moduleId": "ctb-19",
+      "moduleTitle": "Processo administrativo",
+      "sourceLine": 3184,
+      "provisions": []
+    },
+    {
+      "id": "291",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3191,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3194
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3195
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 3197
+        }
+      ]
+    },
+    {
+      "id": "292",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3202,
+      "provisions": []
+    },
+    {
+      "id": "293",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3204,
+      "provisions": []
+    },
+    {
+      "id": "294",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3208,
+      "provisions": []
+    },
+    {
+      "id": "295",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3211,
+      "provisions": []
+    },
+    {
+      "id": "296",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3212,
+      "provisions": []
+    },
+    {
+      "id": "297",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3213,
+      "provisions": []
+    },
+    {
+      "id": "298",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3220,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3222
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3224
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 3226
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 3227
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 3229
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 3231
+        },
+        {
+          "type": "inciso",
+          "id": "VII",
+          "sourceLine": 3232
+        }
+      ]
+    },
+    {
+      "id": "299",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3236,
+      "provisions": []
+    },
+    {
+      "id": "300",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3238,
+      "provisions": []
+    },
+    {
+      "id": "301",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3239,
+      "provisions": []
+    },
+    {
+      "id": "302",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3244,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3249
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3250
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 3252
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 3254
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 3255
+        }
+      ]
+    },
+    {
+      "id": "303",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3262,
+      "provisions": []
+    },
+    {
+      "id": "304",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3267,
+      "provisions": []
+    },
+    {
+      "id": "305",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3272,
+      "provisions": []
+    },
+    {
+      "id": "306",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3275,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3280
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3282
+        }
+      ]
+    },
+    {
+      "id": "307",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3287,
+      "provisions": []
+    },
+    {
+      "id": "308",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3292,
+      "provisions": []
+    },
+    {
+      "id": "309",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3296,
+      "provisions": []
+    },
+    {
+      "id": "310",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3299,
+      "provisions": []
+    },
+    {
+      "id": "310-A",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3303,
+      "provisions": []
+    },
+    {
+      "id": "311",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3304,
+      "provisions": []
+    },
+    {
+      "id": "312",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3307,
+      "provisions": []
+    },
+    {
+      "id": "312-A",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3311,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3312
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3314
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 3315
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 3317
+        }
+      ]
+    },
+    {
+      "id": "312-B",
+      "moduleId": "ctb-20",
+      "moduleTitle": "Crimes de trânsito",
+      "sourceLine": 3318,
+      "provisions": []
+    },
+    {
+      "id": "313",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3323,
+      "provisions": []
+    },
+    {
+      "id": "314",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3324,
+      "provisions": []
+    },
+    {
+      "id": "315",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3326,
+      "provisions": []
+    },
+    {
+      "id": "316",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3327,
+      "provisions": []
+    },
+    {
+      "id": "317",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3329,
+      "provisions": []
+    },
+    {
+      "id": "318",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3331,
+      "provisions": []
+    },
+    {
+      "id": "319",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3332,
+      "provisions": []
+    },
+    {
+      "id": "319-A",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3333,
+      "provisions": []
+    },
+    {
+      "id": "320",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3335,
+      "provisions": []
+    },
+    {
+      "id": "320-A",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3341,
+      "provisions": []
+    },
+    {
+      "id": "321",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3343,
+      "provisions": []
+    },
+    {
+      "id": "322",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3345,
+      "provisions": []
+    },
+    {
+      "id": "323",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3346,
+      "provisions": []
+    },
+    {
+      "id": "324",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3350,
+      "provisions": []
+    },
+    {
+      "id": "325",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3351,
+      "provisions": []
+    },
+    {
+      "id": "326",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3356,
+      "provisions": []
+    },
+    {
+      "id": "326-A",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3357,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3373
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3374
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 3376
+        },
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3382
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3384
+        }
+      ]
+    },
+    {
+      "id": "326-B",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3385,
+      "provisions": []
+    },
+    {
+      "id": "326-C",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3387,
+      "provisions": []
+    },
+    {
+      "id": "327",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3388,
+      "provisions": []
+    },
+    {
+      "id": "328",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3391,
+      "provisions": []
+    },
+    {
+      "id": "329",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3428,
+      "provisions": []
+    },
+    {
+      "id": "330",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3429,
+      "provisions": [
+        {
+          "type": "inciso",
+          "id": "I",
+          "sourceLine": 3433
+        },
+        {
+          "type": "inciso",
+          "id": "II",
+          "sourceLine": 3435
+        },
+        {
+          "type": "inciso",
+          "id": "III",
+          "sourceLine": 3436
+        },
+        {
+          "type": "inciso",
+          "id": "IV",
+          "sourceLine": 3438
+        },
+        {
+          "type": "inciso",
+          "id": "V",
+          "sourceLine": 3440
+        },
+        {
+          "type": "inciso",
+          "id": "VI",
+          "sourceLine": 3442
+        }
+      ]
+    },
+    {
+      "id": "331",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3450,
+      "provisions": []
+    },
+    {
+      "id": "332",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3451,
+      "provisions": []
+    },
+    {
+      "id": "333",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3452,
+      "provisions": []
+    },
+    {
+      "id": "334",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3456,
+      "provisions": []
+    },
+    {
+      "id": "335",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3458,
+      "provisions": []
+    },
+    {
+      "id": "336",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3459,
+      "provisions": []
+    },
+    {
+      "id": "337",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3461,
+      "provisions": []
+    },
+    {
+      "id": "338",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3462,
+      "provisions": []
+    },
+    {
+      "id": "338-A",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3463,
+      "provisions": []
+    },
+    {
+      "id": "339",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3465,
+      "provisions": []
+    },
+    {
+      "id": "340",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3467,
+      "provisions": []
+    },
+    {
+      "id": "341",
+      "moduleId": "ctb-21",
+      "moduleTitle": "Disposições finais",
+      "sourceLine": 3468,
+      "provisions": []
+    }
+  ]
+}
