@@ -52,7 +52,8 @@ Arquivos: `content/transito/transito-m01.json`, `content/transito/artes/m01-camp
 
 - Criado `content/transito/m01-preview.html`: leitor isolado com modos RG, Conteúdo Completo, Lei em Dia e questões; navegação por capítulo; gravação de leitura por ID canônico no navegador; resposta comentada e aproveitamento calculado a partir das respostas da sessão; layout responsivo por CSS.
 - A prévia não é o reader integrado da Central, não compartilha estado entre dispositivos/contas, e não altera o Edital Vertical.
-- A Vercel enfileirou um deployment para o commit `e3793fc09ce008af75ece929c11bd3961bc0a9cc`. Não foi constatado ainda que o deployment passou a READY nem que a URL segura temporária abre a página. Logo, link funcional sem login e teste visual real continuam pendentes.
+- O mecanismo já existente `BC_PREVIEW_GUEST_TOKEN` foi configurado como segredo criptografado exclusivamente para Preview e restrito à branch deste PR. Ele só habilita sessão sintética de leitura, sem acesso a contas ou banco de alunos; Production não foi alterado.
+- O deployment para o commit `3158c84a9ed3c1e8874d875c7ef76093b02056ca` ficou READY antes da configuração do segredo. Um novo commit de progresso abaixo acionará outro build com a variável vinculada à branch. Ainda falta testar a rota `bc_preview` nesse deployment.
 - O deployment automático de preview da branch não é publicação em produção.
 
 ## Percentuais e denominadores
@@ -98,5 +99,5 @@ Arquivos: `content/transito/transito-m01.json`, `content/transito/artes/m01-camp
 
 Aguardar e validar o deployment da prévia; corrigir falhas reais no HTML/JSON. Em seguida, completar o glossário do Anexo I com texto oficial e explicação temática, auditar os 20 itens e ampliar o conteúdo completo. Implementar a integração da Central somente após examinar os pontos de entrada e testes do runtime no PR #425. Não iniciar/aprovar M02 até o M01 superar essas validações.
 
-Último commit do progresso imediatamente antes desta edição: `aeaba26ace0209ad4d764199914659eab932732a`.  
+Último commit do progresso imediatamente antes desta edição: `3158c84a9ed3c1e8874d875c7ef76093b02056ca`.  
 Último commit de conteúdo imediatamente antes desta edição: `aeaba26ace0209ad4d764199914659eab932732a`.
