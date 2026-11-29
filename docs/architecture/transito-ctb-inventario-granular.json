@@ -21,7 +21,754 @@
         "ctb-15",
         "ctb-16"
       ],
-      "status": "identified_pending_term_level_inventory"
+      "status": "terms_individually_indexed_content_teaching_pending",
+      "definitionCount": 124,
+      "definitions": [
+        {
+          "term": "ACOSTAMENTO",
+          "sourceLine": 3484,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "AGENTE DA AUTORIDADE DE TR�NSITO",
+          "sourceLine": 3485,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "AGENTE DE TR�NSITO",
+          "sourceLine": 3487,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "AR ALVEOLAR",
+          "sourceLine": 3488,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "�REA DE ESPERA",
+          "sourceLine": 3490,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "AUTOM�VEL",
+          "sourceLine": 3491,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "AUTORIDADE DE TR�NSITO",
+          "sourceLine": 3493,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "BALAN�O TRASEIRO",
+          "sourceLine": 3494,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "BICICLETA",
+          "sourceLine": 3496,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "BICICLET�RIO",
+          "sourceLine": 3498,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "BONDE",
+          "sourceLine": 3499,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "BORDO DA PISTA",
+          "sourceLine": 3501,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CAL�ADA",
+          "sourceLine": 3503,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CAMINH�O-TRATOR",
+          "sourceLine": 3504,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CAMINHONETE",
+          "sourceLine": 3506,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CAMIONETA",
+          "sourceLine": 3508,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CAMINH�O",
+          "sourceLine": 3509,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CANTEIRO CENTRAL",
+          "sourceLine": 3511,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CAPACIDADE M�XIMA DE TRA��O",
+          "sourceLine": 3512,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CARREATA",
+          "sourceLine": 3514,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CARRO DE M�O",
+          "sourceLine": 3515,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CARRO�A",
+          "sourceLine": 3517,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CATADI�PTRICO",
+          "sourceLine": 3519,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CHARRETE",
+          "sourceLine": 3521,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CICLO",
+          "sourceLine": 3523,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CICLOFAIXA",
+          "sourceLine": 3524,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CICLOMOTOR",
+          "sourceLine": 3525,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CICLOVIA",
+          "sourceLine": 3526,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CIRCULA��O",
+          "sourceLine": 3528,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CONVERS�O",
+          "sourceLine": 3530,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "CRUZAMENTO",
+          "sourceLine": 3532,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "DISPOSITIVO DE SEGURAN�A",
+          "sourceLine": 3533,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "ESTACIONAMENTO",
+          "sourceLine": 3535,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "ESTRADA",
+          "sourceLine": 3537,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "ETIL�METRO",
+          "sourceLine": 3538,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "FAIXAS DE DOM�NIO",
+          "sourceLine": 3540,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "FAIXAS DE TR�NSITO",
+          "sourceLine": 3541,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "FISCALIZA��O",
+          "sourceLine": 3542,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "FOCO DE PEDESTRES",
+          "sourceLine": 3544,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "FREIO DE ESTACIONAMENTO",
+          "sourceLine": 3545,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "FREIO DE SEGURAN�A OU MOTOR",
+          "sourceLine": 3547,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "FREIO DE SERVI�O",
+          "sourceLine": 3549,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "GESTOS DE AGENTES",
+          "sourceLine": 3550,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "GESTOS DE CONDUTORES",
+          "sourceLine": 3551,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "ILHA",
+          "sourceLine": 3553,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "INFRA��O",
+          "sourceLine": 3554,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "INTERSE��O",
+          "sourceLine": 3556,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "INTERRUP��O DE MARCHA",
+          "sourceLine": 3558,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "LICENCIAMENTO",
+          "sourceLine": 3559,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "LOGRADOURO P�BLICO",
+          "sourceLine": 3561,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "LOTA��O",
+          "sourceLine": 3562,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "LOTE LINDEIRO",
+          "sourceLine": 3564,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "LUZ ALTA",
+          "sourceLine": 3566,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "LUZ BAIXA",
+          "sourceLine": 3567,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "LUZ DE FREIO",
+          "sourceLine": 3569,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "LUZ DE MARCHA � R�",
+          "sourceLine": 3572,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "LUZ DE NEBLINA",
+          "sourceLine": 3573,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "MANOBRA",
+          "sourceLine": 3577,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "MARCAS VI�RIAS",
+          "sourceLine": 3578,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "MICRO�NIBUS",
+          "sourceLine": 3580,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "MOTOCICLETA",
+          "sourceLine": 3582,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "MOTONETA",
+          "sourceLine": 3584,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "MOTOR-CASA (MOTOR-HOME)",
+          "sourceLine": 3585,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "NOITE",
+          "sourceLine": 3587,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "�NIBUS",
+          "sourceLine": 3589,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "OPERA��O DE CARGA E DESCARGA",
+          "sourceLine": 3590,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "OPERA��O DE TR�NSITO",
+          "sourceLine": 3591,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PARADA",
+          "sourceLine": 3592,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PASSAGEM DE N�VEL",
+          "sourceLine": 3594,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PASSAGEM POR OUTRO VE�CULO",
+          "sourceLine": 3596,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PASSAGEM SUBTERR�NEA",
+          "sourceLine": 3597,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PASSARELA",
+          "sourceLine": 3599,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PASSEIO",
+          "sourceLine": 3601,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PATRULHAMENTO",
+          "sourceLine": 3602,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PATRULHAMENTO OSTENSIVO",
+          "sourceLine": 3604,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PATRULHAMENTO VI�RIO",
+          "sourceLine": 3605,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PER�METRO URBANO",
+          "sourceLine": 3607,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PESO BRUTO TOTAL",
+          "sourceLine": 3609,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PESO BRUTO TOTAL COMBINADO",
+          "sourceLine": 3610,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PISCA-ALERTA",
+          "sourceLine": 3612,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PISTA",
+          "sourceLine": 3613,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PLACAS",
+          "sourceLine": 3615,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "POLICIAMENTO OSTENSIVO DE TR�NSITO",
+          "sourceLine": 3616,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "PONTE",
+          "sourceLine": 3618,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "QUADRICICLO",
+          "sourceLine": 3619,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "REBOQUE",
+          "sourceLine": 3621,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "REGULAMENTA��O DA VIA",
+          "sourceLine": 3622,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "REF�GIO",
+          "sourceLine": 3624,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "RENACH",
+          "sourceLine": 3626,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "RENAVAM",
+          "sourceLine": 3627,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "RETORNO",
+          "sourceLine": 3629,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "RODOVIA",
+          "sourceLine": 3631,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "SEMI-REBOQUE",
+          "sourceLine": 3633,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "SINAIS DE TR�NSITO",
+          "sourceLine": 3634,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "SINALIZA��O",
+          "sourceLine": 3635,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "SINISTRO DE TR�NSITO",
+          "sourceLine": 3636,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "SONS POR APITO",
+          "sourceLine": 3637,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "TARA",
+          "sourceLine": 3638,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "TRAILER",
+          "sourceLine": 3640,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "TR�NSITO",
+          "sourceLine": 3641,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "TRANSPOSI��O DE FAIXAS",
+          "sourceLine": 3643,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "TRATOR",
+          "sourceLine": 3645,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "TRICICLO",
+          "sourceLine": 3646,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "ULTRAPASSAGEM",
+          "sourceLine": 3648,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "UTILIT�RIO",
+          "sourceLine": 3649,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VE�CULO ARTICULADO",
+          "sourceLine": 3651,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VE�CULO AUTOMOTOR",
+          "sourceLine": 3652,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VE�CULO DE CARGA",
+          "sourceLine": 3653,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VE�CULO DE COLE��O",
+          "sourceLine": 3655,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VE�CULO CONJUGADO",
+          "sourceLine": 3656,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VE�CULO DE GRANDE PORTE",
+          "sourceLine": 3658,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VE�CULO DE PASSAGEIROS",
+          "sourceLine": 3660,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VE�CULO MISTO",
+          "sourceLine": 3661,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VE�CULO EM ESTADO DE ABANDONO",
+          "sourceLine": 3663,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VE�CULO ESPECIAL",
+          "sourceLine": 3664,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VIA",
+          "sourceLine": 3666,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VIA DE TR�NSITO R�PIDO",
+          "sourceLine": 3667,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VIA ARTERIAL",
+          "sourceLine": 3669,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VIA COLETORA",
+          "sourceLine": 3670,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VIA LOCAL",
+          "sourceLine": 3672,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VIA RURAL",
+          "sourceLine": 3674,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VIA URBANA",
+          "sourceLine": 3675,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VIAS E �REAS DE PEDESTRES",
+          "sourceLine": 3677,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        },
+        {
+          "term": "VIADUTO",
+          "sourceLine": 3679,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03"
+        }
+      ]
     },
     {
       "id": "anexo-II",
@@ -29,7 +776,18 @@
       "moduleIds": [
         "ctb-07"
       ],
-      "status": "identified_pending_sign_by_sign_inventory"
+      "officialSuccessor": "Resolução CONTRAN 973/2022 e alterações",
+      "scope": [
+        "sinalização vertical",
+        "sinalização horizontal",
+        "dispositivos auxiliares",
+        "sinalização semafórica",
+        "sinalização temporária",
+        "sinalização cicloviária",
+        "sinalização de travessia"
+      ],
+      "status": "category_level_inventory_sign_level_audit_pending",
+      "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
     }
   ],
   "modules": [
@@ -137,14 +895,13 @@
     {
       "id": "ctb-05",
       "title": "Motoristas profissionais",
-      "articleIds": [
-        "68"
-      ]
+      "articleIds": []
     },
     {
       "id": "ctb-06",
       "title": "Pedestres e direitos do cidadão",
       "articleIds": [
+        "68",
         "69",
         "70",
         "71",
@@ -2453,8 +3210,8 @@
     },
     {
       "id": "68",
-      "moduleId": "ctb-05",
-      "moduleTitle": "Motoristas profissionais",
+      "moduleId": "ctb-06",
+      "moduleTitle": "Pedestres e direitos do cidadão",
       "sourceLine": 734,
       "provisions": []
     },
@@ -6811,5 +7568,15 @@
       "sourceLine": 3468,
       "provisions": []
     }
+  ],
+  "provisionCounts": {
+    "paragraphs": 0,
+    "incisos": 604,
+    "alineas": 84
+  },
+  "auditLimitations": [
+    "O parser registra ocorrência por linha inicial da subdivisão; a conferência de redação, hierarquia de incisos/alíneas e redações vetadas ainda é necessária.",
+    "O Anexo II foi mapeado por categorias da regulamentação vigente, mas o inventário sinal a sinal não foi concluído.",
+    "As linhas de fonte são índices 0-based da extração da página compilada; consultar o dispositivo oficial pelo identificador, não tratar a linha como número de artigo."
   ]
 }
