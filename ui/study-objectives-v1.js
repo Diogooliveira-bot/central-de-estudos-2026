@@ -212,8 +212,9 @@
     } else {
       html = selectedIds.map((id) => { shown.add(id); return objectiveCard(catalog.subjects[id], { subjectId:id, title:catalog.subjects[id].name }); }).join('');
     }
-    // Acesso a tudo: as disciplinas fora da trilha continuam disponíveis, em seguida.
-    const rest = allSubjectIds().filter((id) => !shown.has(id));
+    // Alguns editais (como a AMC) exibem somente as matérias previstas no programa.
+    // Nas demais trilhas, a biblioteca completa continua acessível em seguida.
+    const rest = current.onlyExamSubjects ? [] : allSubjectIds().filter((id) => !shown.has(id));
     // Uma lista de examSubjects vazia é válida (edital em preparação).
     // Usar `||` aqui somava selectedIds sem renderizá-los, causando
     // discrepância permanente e laço infinito no MutationObserver da grade.

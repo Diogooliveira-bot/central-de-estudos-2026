@@ -95,6 +95,21 @@ test('atalho da AMC está na área de trânsito e permanece marcado como pré-ed
   assert.equal(goal.examSubjects.length,8);
   assert.equal(goal.examSubjects.find(subject=>subject.id==='amc-cf').status,'available');
   assert.ok(goal.examSubjects.every(subject=>subject.status==='available'));
+  assert.equal(goal.onlyExamSubjects,true);
+  dom.window.close();
+});
+
+test('selecionar AMC mostra apenas as oito disciplinas do edital, sem Civil ou Processo Civil', async()=>{
+  const {dom}=setup(),w=dom.window;
+  await settle(w);
+  w.CentralStudyObjectives.setActive('exam-catalog-amc-fortaleza-cargo-1');
+  const cards=[...w.document.querySelectorAll('#disciplineGrid .study-objective-card')];
+  assert.equal(cards.length,8);
+  const labels=cards.map(card=>card.querySelector('b')?.textContent.trim());
+  assert.deepEqual(labels,Array.from(w.CentralStudyObjectiveCatalog.goals['exam-catalog-amc-fortaleza-cargo-1'].examSubjects,subject=>subject.title));
+  assert.doesNotMatch(labels.join(' '),/Direito Civil|Processual Civil/);
+  await settle(w);
+  w.document.getElementById('disciplineGrid').__studyObjectiveGridObserver?.disconnect();
   dom.window.close();
 });
 

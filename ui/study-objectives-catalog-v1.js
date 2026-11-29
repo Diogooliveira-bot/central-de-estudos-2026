@@ -168,6 +168,7 @@
       title:'AMC Fortaleza — Agente Municipal de Operação e Fiscalização de Trânsito',
       description:'Pré-edital. Programa de referência do Edital nº 172/2023 e aditivos; novo edital não confirmado.',
       subjectIds:['pt','rlm','cf','adm','info','penal','cpp'],
+      onlyExamSubjects:true,
       examSubjects:[
         {id:'amc-pt',title:'Língua Portuguesa',subjectId:'pt',status:'available',note:'80 de 80 assuntos do edital de referência verificados e vinculados.'},
         {id:'amc-rlm',title:'Raciocínio Lógico',subjectId:'rlm',status:'available',note:'Conteúdo verificado e vinculado ao Edital Vertical da AMC.'},
@@ -191,6 +192,7 @@
       id:exam.id,type:'exam',group:'Por edital',area:exam.area,
       title:exam.title,shortLabel:exam.title,description:exam.description,
       subjectIds:exam.subjectIds.slice(),examSubjects:exam.examSubjects || [],
+      onlyExamSubjects:exam.onlyExamSubjects === true,
     };
   }
   global.CentralStudyObjectiveCatalog = Object.freeze({
