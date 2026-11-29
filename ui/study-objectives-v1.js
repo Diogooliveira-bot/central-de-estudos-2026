@@ -256,8 +256,27 @@
   }
   function applyObjective() {
     markTrail(document.querySelectorAll('#subjects > .subject[data-id]'));
+    renderAmcSpecificSubjects();
     renderTopbar();
     renderDisciplineCards();
+  }
+  // Matérias próprias da AMC não possuem uma disciplina canônica compartilhada
+  // na biblioteca. Exiba-as na lista principal e abra seus módulos específicos.
+  function renderAmcSpecificSubjects() {
+    const host = document.getElementById('subjects');
+    if (!host) return;
+    host.querySelectorAll(':scope > [data-amc-exam-shortcut]').forEach((item) => item.remove());
+    const current = goal();
+    if (current?.type !== 'exam' || current.onlyExamSubjects !== true) return;
+    const shortcuts = (current.examSubjects || []).filter((entry) => !entry.subjectId && /^amc-(?:etica|transito)$/.test(entry.id));
+    shortcuts.forEach((entry) => {
+      const moduleId = entry.id === 'amc-etica' ? 'ethics-m01' : 'traffic-m01';
+      const section = document.createElement('section');
+      section.className = 'subject';
+      section.dataset.amcExamShortcut = entry.id;
+      section.innerHTML = `<button type="button" class="subject-head" data-study-open-amc-course="${moduleId}"><span class="bc-row-icon" aria-hidden="true">↗</span><span class="subject-name">${UX.escapeHTML(entry.title)}</span><span class="bc-row-meta">AMC</span><span aria-hidden="true">›</span></button>`;
+      host.appendChild(section);
+    });
   }
   // Editais com lista estrita exibem somente suas matérias na página inicial.
   // Nos demais objetivos, a biblioteca inteira permanece disponível.
@@ -537,7 +556,23 @@
     else dispatchChange();
   }
 
-  document.addEventListener('click', (event) => {
+  document.addEventListener('click', async (event) => {
+    const amcCourse = event.target.closest('[data-study-open-amc-course]');
+    if (amcCourse && goal()?.type === 'exam' && goal()?.onlyExamSubjects === true) {
+      event.preventDefault();
+      event.stopPropagation();
+      event.stopImmediatePropagation();
+      try {
+        if (!global.AMCCourseReader) {
+          const script = document.createElement('script');
+          script.src = '/ui/amc-course-reader-v1.js?v=20261128r8';
+          document.head.appendChild(script);
+          await new Promise((resolve, reject) => { script.onload = resolve; script.onerror = reject; });
+        }
+        await global.AMCCourseReader?.open(amcCourse.dataset.studyOpenAmcCourse, 'review');
+      } catch (error) { console.error('[AMC] Não foi possível abrir o conteúdo específico.', error); }
+      return;
+    }
     const button = event.target.closest('[data-study-open-subject]');
     if (button) (global.centralHardSubject || global.jumpSubject)?.(button.dataset.studyOpenSubject);
   });

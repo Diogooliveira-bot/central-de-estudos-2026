@@ -113,7 +113,7 @@ test('selecionar AMC mostra apenas as oito disciplinas do edital, sem Civil ou P
   dom.window.close();
 });
 
-test('selecionar AMC oculta matérias fora do edital na página inicial e restaura ao trocar de objetivo',async()=>{
+test('selecionar AMC mostra suas matérias específicas, oculta as demais e restaura ao trocar de objetivo',async()=>{
   const {dom}=setup(),w=dom.window;
   await settle(w);
   const info=w.document.createElement('article');info.className='subject';info.dataset.id='info';
@@ -123,12 +123,16 @@ test('selecionar AMC oculta matérias fora do edital na página inicial e restau
   const id='exam-catalog-amc-fortaleza-cargo-1';
   w.CentralStudyObjectives.setActive(id);
   await settle(w);
-  const visible=[...w.document.querySelectorAll('#subjects > .subject')].filter(section=>!section.hidden).map(section=>section.dataset.id);
+  const visible=[...w.document.querySelectorAll('#subjects > .subject[data-id]')].filter(section=>!section.hidden).map(section=>section.dataset.id);
   assert.deepEqual(visible,['pt','cf','adm','penal','cpp','rlm','info']);
   assert.equal(w.document.querySelector('#subjects [data-id="civil"]').hidden,true);
   assert.equal(w.document.querySelector('#subjects [data-id="cpc"]').hidden,true);
+  const shortcuts=[...w.document.querySelectorAll('#subjects > [data-amc-exam-shortcut]')];
+  assert.deepEqual(shortcuts.map(item=>item.querySelector('.subject-name')?.textContent),['Noções de Ética','Legislação de Trânsito']);
+  assert.deepEqual(shortcuts.map(item=>item.querySelector('[data-study-open-amc-course]')?.dataset.studyOpenAmcCourse),['ethics-m01','traffic-m01']);
   w.CentralStudyObjectives.setActive('free-study');
   await settle(w);
+  assert.equal(w.document.querySelectorAll('#subjects > [data-amc-exam-shortcut]').length,0);
   assert.equal([...w.document.querySelectorAll('#subjects > .subject')].filter(section=>section.hidden).length,0,
     'trocar para estudo livre restaura todas as disciplinas');
   w.document.getElementById('disciplineGrid').__studyObjectiveGridObserver?.disconnect();
