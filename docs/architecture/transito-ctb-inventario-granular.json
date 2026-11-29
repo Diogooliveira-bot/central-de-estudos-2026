@@ -885,17 +885,18 @@
         "64",
         "65",
         "66",
-        "67",
-        "67-A",
-        "67-C",
-        "67-D",
-        "67-E"
+        "67"
       ]
     },
     {
       "id": "ctb-05",
       "title": "Motoristas profissionais",
-      "articleIds": []
+      "articleIds": [
+        "67-A",
+        "67-C",
+        "67-D",
+        "67-E"
+      ]
     },
     {
       "id": "ctb-06",
@@ -3171,8 +3172,8 @@
     },
     {
       "id": "67-A",
-      "moduleId": "ctb-04",
-      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "moduleId": "ctb-05",
+      "moduleTitle": "Motoristas profissionais",
       "sourceLine": 688,
       "provisions": [
         {
@@ -3189,22 +3190,22 @@
     },
     {
       "id": "67-C",
-      "moduleId": "ctb-04",
-      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "moduleId": "ctb-05",
+      "moduleTitle": "Motoristas profissionais",
       "sourceLine": 709,
       "provisions": []
     },
     {
       "id": "67-D",
-      "moduleId": "ctb-04",
-      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "moduleId": "ctb-05",
+      "moduleTitle": "Motoristas profissionais",
       "sourceLine": 722,
       "provisions": []
     },
     {
       "id": "67-E",
-      "moduleId": "ctb-04",
-      "moduleTitle": "Velocidade, manobras e regras de circulação",
+      "moduleId": "ctb-05",
+      "moduleTitle": "Motoristas profissionais",
       "sourceLine": 724,
       "provisions": []
     },
