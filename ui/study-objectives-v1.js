@@ -276,23 +276,31 @@
       section.className = 'subject';
       section.dataset.amcExamShortcut = entry.id;
       section.dataset.id = entry.id;
-      const count = entry.id === 'amc-etica' ? '2 opções' : '4 módulos';
+      const count = entry.id === 'amc-etica' ? '1 módulo' : '4 módulos';
       section.innerHTML = `<button type="button" class="subject-head"><span class="bc-row-icon" aria-hidden="true">↗</span><span class="subject-name">${UX.escapeHTML(entry.title)}</span><span class="bc-row-meta">${count}</span><span aria-hidden="true">›</span></button>`;
       host.insertBefore(section, firstSharedSubject);
     });
   }
-  async function openAmcCourse(moduleId) {
+  async function ensureAmcCourseReader() {
+    if (global.AMCCourseReader) return global.AMCCourseReader;
+    const script = document.createElement('script');
+    script.src = '/ui/amc-course-reader-v1.js?v=20261129modulepage2';
+    document.head.appendChild(script);
+    await new Promise((resolve, reject) => { script.onload = resolve; script.onerror = reject; });
+    if (!global.AMCCourseReader) throw new Error('Leitor AMC não inicializado.');
+    return global.AMCCourseReader;
+  }
+  async function openAmcCourse(moduleId, mode='review') {
     if (!/^(?:ethics-m0[12]|traffic-m0[1-4])$/.test(String(moduleId)) || goal()?.type !== 'exam' || goal()?.onlyExamSubjects !== true) return false;
     try {
-      if (!global.AMCCourseReader) {
-        const script = document.createElement('script');
-        script.src = '/ui/amc-course-reader-v1.js?v=20261129native1';
-        document.head.appendChild(script);
-        await new Promise((resolve, reject) => { script.onload = resolve; script.onerror = reject; });
-      }
-      const mode = moduleId === 'ethics-m02' ? 'complete' : 'review';
-      return await global.AMCCourseReader?.open(moduleId, mode) || false;
+      const reader=await ensureAmcCourseReader();
+      return await reader.open(moduleId, mode || (moduleId==='ethics-m02'?'complete':'review')) || false;
     } catch (error) { console.error('[AMC] Não foi possível abrir o conteúdo específico.', error); return false; }
+  }
+  async function openAmcQuestions(moduleId, mode='review') {
+    if (!/^(?:ethics-m0[12]|traffic-m0[1-4])$/.test(String(moduleId)) || goal()?.type !== 'exam' || goal()?.onlyExamSubjects !== true) return false;
+    try { const reader=await ensureAmcCourseReader(); return reader.openQuestions(moduleId,mode) || false; }
+    catch (error) { console.error('[AMC] Não foi possível abrir as questões do módulo.',error); return false; }
   }
   // Editais com lista estrita exibem somente suas matérias na página inicial.
   // Nos demais objetivos, a biblioteca inteira permanece disponível.
@@ -591,7 +599,7 @@
   global.CentralStudyObjectives = {
     catalog, open, setActive, selectObjective, toggleContest, toggleCatalogContest, selectCatalogContest, selectedContestIds:()=>selectedContestIds.slice(), getActive:() => activeId,
     hasActiveObjective:() => !!activeId,
-    activeSubjectIds, questionDisciplineKeys:activeQuestionKeys, openAmcCourse,
+    activeSubjectIds, questionDisciplineKeys:activeQuestionKeys, openAmcCourse, openAmcQuestions,
     async activeContest() {
       await loadContestGoals();
       if(global.__BASE_COMPLETA_PREVIEW_GUEST__===true&&activeId.startsWith('exam-catalog-amc-fortaleza-'))await loadPreviewContest('amc-fortaleza');

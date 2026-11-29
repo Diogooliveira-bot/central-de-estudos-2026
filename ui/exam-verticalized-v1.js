@@ -154,10 +154,15 @@
     const gmfReuse=['atual','fortaleza','legesp','dh'].includes(disciplineId);
     if(disciplineId==='amc' && /^(?:ethics|traffic|admin|info)-m\d{2}$/.test(moduleId)) {
       close();
-      if(!global.AMCCourseReader) {
-        try { await loadAMCCourseReader(); } catch(error) { console.error('[Edital AMC] Falha ao carregar leitor',error); open(); return false; }
+      const subjectId=moduleId.startsWith('ethics-')?'amc-etica':moduleId.startsWith('traffic-')?'amc-transito':null;
+      if(subjectId&&typeof global.BaseCompletaFocusNavigation?.openByModuleId==='function')
+        return global.BaseCompletaFocusNavigation.openByModuleId(subjectId,moduleId);
+      if(!subjectId&&/^(?:admin|info)-m\d{2}$/.test(moduleId)){
+        try{if(!global.AMCCourseReader)await loadAMCCourseReader();return global.AMCCourseReader?.open(moduleId,'review')||false;}
+        catch(error){console.error('[Edital AMC] Falha ao abrir conteúdo complementar',error);open();return false;}
       }
-      return global.AMCCourseReader.open(moduleId,moduleId==='ethics-m02'?'complete':'review');
+      console.warn('[Edital AMC] Módulo sem página de estudo integrada à Central.',moduleId);
+      return false;
     }
     if (!disciplineId || !moduleId || (!gmfReuse && typeof navigation?.openContext !== 'function')) {
       console.warn('[Edital verticalizado] Navegação para módulo indisponível', disciplineId, moduleId);
@@ -191,7 +196,7 @@
   }
   async function loadAMCCourseReader() {
     const script=document.createElement('script');
-    script.src='/ui/amc-course-reader-v1.js?v=20261128r8';
+    script.src='/ui/amc-course-reader-v1.js?v=20261129modulepage2';
     document.head.appendChild(script);
     await new Promise((resolve,reject)=>{script.onload=resolve;script.onerror=()=>reject(new Error('Leitor AMC indisponível.'));});
     if(!global.AMCCourseReader)throw new Error('Leitor AMC não inicializado.');
@@ -330,8 +335,11 @@
           const button=safe('button',targetLabel(target),'exam-module-link');button.type='button';button.addEventListener('click',async()=>{
             genericClose();
             if(target.subjectId==='amc'&&/^(?:ethics|traffic|admin|info)-m\d{2}$/.test(target.moduleId)){
-              try{if(!global.AMCCourseReader){const s=document.createElement('script');s.src='/ui/amc-course-reader-v1.js?v=20261128r8';document.head.append(s);await new Promise((ok,no)=>{s.onload=ok;s.onerror=no;});}await global.AMCCourseReader?.open(target.moduleId,target.moduleId==='ethics-m02'?'complete':'review');}
-              catch(error){console.error('[AMC] Não foi possível abrir o módulo',error);}return;
+              const subjectId=target.moduleId.startsWith('ethics-')?'amc-etica':target.moduleId.startsWith('traffic-')?'amc-transito':null;
+              if(subjectId&&global.BaseCompletaFocusNavigation?.openByModuleId){const ok=await global.BaseCompletaFocusNavigation.openByModuleId(subjectId,target.moduleId);if(!ok)console.error('[AMC] Não foi possível abrir a página do módulo',target.moduleId);}
+              else if(!subjectId&&/^(?:admin|info)-m\d{2}$/.test(target.moduleId)){try{if(!global.AMCCourseReader)await loadAMCCourseReader();await global.AMCCourseReader?.open(target.moduleId,'review');}catch(error){console.error('[AMC] Não foi possível abrir o conteúdo complementar',error);}}
+              else console.warn('[AMC] Módulo sem página de estudo integrada à Central.',target.moduleId);
+              return;
             }
             if(global.BaseCompletaFocusNavigation?.openByModuleId){const ok=await global.BaseCompletaFocusNavigation.openByModuleId(target.subjectId,target.moduleId);if(!ok)global.CentralStudyNavigation?.openContext?.({subject:target.subjectId,module:target.moduleId});}
             else global.CentralStudyNavigation?.openContext?.({subject:target.subjectId,module:target.moduleId});
