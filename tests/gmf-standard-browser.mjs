@@ -138,9 +138,18 @@ try {
     assert.equal(await page.evaluate(()=>window.CentralGMFVerticalized.overall()),0);
     await shot(page,`gmf-${nome}-4-edital`);
     await edital.locator('[data-exam-module="gmf-fortaleza-m02"]').first().click();
-    await page.waitForFunction(()=>window.BaseCompletaFocusNavigation?.state.stage==='reading'&&window.BaseCompletaFocusNavigation?.state.subject==='fortaleza'&&window.BaseCompletaFocusNavigation?.state.moduleTitle==='Hidrografia',{timeout:15000});
+    // Fortaleza usa o leitor nativo compartilhado do catálogo GMF; não o navegador de módulos legados.
+    await page.waitForFunction(()=>{
+      const root=document.getElementById('gmf-native-reader');
+      return root?.classList.contains('bc-native-reader-overlay')
+        &&root.querySelector('.bc-native-reader-title b')?.textContent.trim()==='Hidrografia'
+        &&root.querySelector('.bc-native-article h2')?.textContent.includes('Conceitos essenciais');
+    },{timeout:30000});
     assert.equal(await edital.isVisible(),false);
+    assert.equal(await page.evaluate(()=>document.querySelectorAll('#gmf-native-reader .bc-native-article h2').length),4,`${nome}: leitor abriu os quatro capítulos de Hidrografia`);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+    await page.evaluate(()=>window.GmfCourseReaderV2.close());
+    assert.equal(await page.locator('#gmf-native-reader').count(),0,`${nome}: leitor GMF fecha antes da próxima etapa`);
     // PRF: usa um objetivo histórico independente da GMF e o mesmo checklist.
     const prfGoal='exam-catalog-prf-2021-policial-rodoviario-federal-cargo-1';
     assert.equal(await page.evaluate(id=>window.CentralStudyObjectives.setActive(id),prfGoal),true);
