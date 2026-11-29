@@ -284,7 +284,7 @@
   async function ensureAmcCourseReader() {
     if (global.AMCCourseReader) return global.AMCCourseReader;
     const script = document.createElement('script');
-    script.src = '/ui/amc-course-reader-v1.js?v=20261129modulepage2';
+    script.src = '/ui/amc-course-reader-v1.js?v=20261129modulepage3';
     document.head.appendChild(script);
     await new Promise((resolve, reject) => { script.onload = resolve; script.onerror = reject; });
     if (!global.AMCCourseReader) throw new Error('Leitor AMC não inicializado.');
