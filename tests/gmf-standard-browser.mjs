@@ -146,7 +146,7 @@ try {
         &&root.querySelector('.bc-native-article h2')?.textContent.includes('Conceitos essenciais');
     },{timeout:30000});
     assert.equal(await edital.isVisible(),false);
-    assert.equal(await page.evaluate(()=>document.querySelectorAll('#gmf-native-reader .bc-native-article h2').length),4,`${nome}: leitor abriu os quatro capítulos de Hidrografia`);
+    assert.equal(await page.evaluate(()=>document.querySelectorAll('#gmf-native-reader .bc-native-article h2').length),3,`${nome}: leitor abriu os três capítulos da Revisão Guiada de Hidrografia`);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
     await page.evaluate(()=>window.GmfCourseReaderV2.close());
     assert.equal(await page.locator('#gmf-native-reader').count(),0,`${nome}: leitor GMF fecha antes da próxima etapa`);
