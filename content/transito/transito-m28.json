@@ -1,0 +1,110 @@
+{
+  "id": "ctb-28",
+  "uid": "transito-ctb-28",
+  "title": "Fiscalização de álcool, velocidade e MBFT",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+  ],
+  "legalScope": {
+    "articles": [
+      "165–165-A",
+      "218",
+      "276–277",
+      "269"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "432/2013",
+        "status": "Revogada pela Res. 1.031/2026 (artigos desde 18/08/2026; alteração anexo MBFT após 60 dias)",
+        "subject": "álcool/substâncias",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "471/2013",
+        "status": "Revogada/substituída pela Res. 909/2022",
+        "subject": "fiscalização remota",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "561/2015",
+        "status": "Revogada pela Res. 985/2022, com alterações posteriores",
+        "subject": "MBFT",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "798/2020",
+        "status": "Em vigor segundo índice oficial consultado",
+        "subject": "fiscalização de velocidade",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ],
+    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+  },
+  "review": [
+    {
+      "id": "ctb-28-cap-01",
+      "title": "Álcool e substâncias psicoativas",
+      "html": "<section><h3>Álcool e substâncias psicoativas</h3><p>A fiscalização pode usar teste, exame clínico, perícia, vídeo, testemunho e outros meios admitidos. Recusar o teste não apaga a infração administrativa: há tipo autônomo no art. 165-A. O crime do art. 306 exige seus próprios elementos probatórios.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 165, 165-A, 276, 277, 269 e 306; Res. 1.031/2026; Res. 985/2022 alterada."
+    },
+    {
+      "id": "ctb-28-cap-02",
+      "title": "Velocidade medida e enquadramento",
+      "html": "<section><h3>Velocidade medida e enquadramento</h3><p>A velocidade registrada não é necessariamente a velocidade considerada. O sistema desconta erro máximo admissível segundo regra metrológica. A infração do art. 218 depende da comparação da velocidade considerada com o limite regulamentado.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 218 e 280; Res. 798/2020 e alterações; regulamentação metrológica do Inmetro."
+    },
+    {
+      "id": "ctb-28-cap-03",
+      "title": "MBFT, enquadramento e abordagem",
+      "html": "<section><h3>MBFT, enquadramento e abordagem</h3><p>O MBFT orienta o preenchimento e a uniformidade da fiscalização. Ele ajuda a encontrar descrição, código e providência, mas não pode criar infração sem lei nem afastar o CTB.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 280–281; Res. 985/2022 e alterações; Res. 1.031/2026."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-28-cap-01",
+      "title": "1. Álcool e substâncias psicoativas",
+      "html": "<section><h3>Álcool e substâncias psicoativas</h3><p>CTB arts. 165, 165-A, 276, 277 e 306 distinguem direção sob influência, recusa e crime. A Res. 1.031/2026 revogou a 432/13: entrou em vigor na publicação para os artigos gerais e em 60 dias para alterações do anexo da Res. 985/22. Ela disciplina abordagem, sinais, meios de constatação, medidas e documentação. Não confundir limite administrativo de alcoolemia com exigência de prova do crime: a tipificação penal e o procedimento investigatório têm requisitos próprios. A recusa tem penalidade de multa gravíssima multiplicada por dez e suspensão por 12 meses, além das medidas previstas no CTB; reincidência no período legal aciona duplicação conforme art. 165-A.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 165, 165-A, 276, 277, 269 e 306; Res. 1.031/2026; Res. 985/2022 alterada."
+    },
+    {
+      "id": "ctb-28-cap-02",
+      "title": "2. Velocidade medida e enquadramento",
+      "html": "<section><h3>Velocidade medida e enquadramento</h3><p>Art. 218 divide excesso em até 20%, mais de 20% até 50%, e superior a 50%: infração média (multa), grave (multa) e gravíssima com multa multiplicada por três e suspensão. A Res. 798/20 disciplina fiscalização por medidor, requisitos técnicos, estudos/sinalização para equipamentos fixos e operação, além de dados mínimos do registro; aplicar alterações e anexos vigentes. A Res. 1.031/26 não substitui a 798 para velocidade. Fiscalização deve guardar imagem, identificação, velocidade medida/considerada, limite, local, equipamento e verificação metrológica. Tolerância não autoriza o motorista a exceder o limite.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 218 e 280; Res. 798/2020 e alterações; regulamentação metrológica do Inmetro."
+    },
+    {
+      "id": "ctb-28-cap-03",
+      "title": "3. MBFT, enquadramento e abordagem",
+      "html": "<section><h3>MBFT, enquadramento e abordagem</h3><p>A Res. 985/22 aprovou o Manual Brasileiro de Fiscalização de Trânsito; deve ser lida com alterações posteriores, inclusive atualização decorrente da Res. 1.031/26 após o prazo de 60 dias quanto ao anexo. Para cada auto, relacionar fato observado, tipo legal, código, competência, agente/equipamento, local, data e medidas. Abordagem não é requisito universal: depende do tipo e das regras do manual. A autoridade analisa consistência e regularidade nos termos dos arts. 280–281; erro de capitulação não se corrige por texto genérico quando muda fato ou defesa.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 280–281; Res. 985/2022 e alterações; Res. 1.031/2026."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M28",
+    "items": [
+      {
+        "id": "ctb-28-check-1",
+        "prompt": "Explique com suas palavras a regra central de “Álcool e substâncias psicoativas” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-28-check-2",
+        "prompt": "Explique com suas palavras a regra central de “Velocidade medida e enquadramento” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-28-check-3",
+        "prompt": "Explique com suas palavras a regra central de “MBFT, enquadramento e abordagem” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      }
+    ]
+  }
+}
