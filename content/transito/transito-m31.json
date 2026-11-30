@@ -74,18 +74,18 @@
     "items": [
       {
         "id": "ctb-31-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Deveres no sinistro e desobstrução” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Em que hipótese a Lei 5.970/1973 permite remover veículos antes da perícia?",
+        "answer": "Sinistro com vítima e necessidade para segurança/fluidez, desde que se preservem o estado das coisas e os vestígios necessários à perícia."
       },
       {
         "id": "ctb-31-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Classificação de danos e inspeção” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Classificação visual do dano basta para regularizar veículo?",
+        "answer": "Não. Aplicam-se critérios e procedimentos técnicos da Res. 810/2020 consolidada; classificação/inspeção e registro devem seguir laudos e atos pertinentes."
       },
       {
         "id": "ctb-31-check-3",
-        "prompt": "Explique com suas palavras a regra central de “Leilão, baixa e retorno à circulação” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "O que diferencia baixa definitiva de restrição ou pendência administrativa?",
+        "answer": "Baixa extingue o registro nas hipóteses legais; restrição/pendência limita ato ou circulação até regularização. Verificar cadastro, motivo e procedimento do CTB."
       }
     ]
   }
