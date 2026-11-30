@@ -244,3 +244,23 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Ajustes jurídicos feitos após a primeira verificação: arts. 201–205 do M12 corrigidos (cruzamento ferroviário está no art. 212); arts. 289-A/290-A e 319-A/320-A/338-A especificados; art. 320 do M21 atualizado conforme Lei nº 15.153/2025, sem reproduzir percentuais históricos como regra vigente.
 - A validação acima é estrutural e de alinhamento de escopo. Não equivale à aprovação jurídica integral de cada dispositivo nem a testes de execução da Central.
 - Check items desta etapa: M11–M15 = **24**; M16–M21 = **29**. IDs/capítulos permanecem reutilizáveis entre concursos.
+
+
+
+## Continuidade — lotes 5 e 6 e início da auditoria geral (30/11/2026)
+
+- PR #425 / branch `codex/biblioteca-legislacao-transito-prf`; sem deployment e sem publicação em produção.
+- Produzidos M22–M33 no formato autorizado: Revisão Guiada, Conteúdo Completo e Check Final. Cada módulo tem 3 capítulos; total: **36 capítulos RG, 36 capítulos CC e 36 itens de Check Final**. Os 12 módulos permanecem `in_preparation`.
+- Criadas as projeções `*-study-content.json` para os 12 módulos; cada par canônico/projeção foi comparado e está idêntico.
+- Índice canônico atualizado com 36 capítulos de navegação para M22–M33. Lei em Dia, questões internas e externas e filtros constam como “Em produção”; nenhum desses conteúdos foi criado ou liberado.
+- Matriz histórica registrou individualmente as **34 resoluções CONTRAN de referência da PRF 2021**, com assunto, situação/sucessor, e referência ao catálogo oficial. A pesquisa corrigiu, entre outros, a sucessão Res. 24/98 → 968/22 (desde 01/01/2025); Res. 740/18 → 870/21 → 1.004/23; Res. 806/20 → 871/21 → 980/22; e Res. 623/16 → 1.025/26. A Res. 809/20 foi substituída pela 1.027/26; a Res. 432/13 pela 1.031/26, com vigências distintas para artigos e atualização do anexo MBFT.
+- A triagem individual e o registro de sucessores não equivalem ao cotejo integral de todos os textos, anexos e regras de transição. A validação final das 34 cadeias, anexos técnicos e datas de produção de efeitos permanece pendente; não aprovar módulos CONTRAN até fechar essa conferência.
+- Início da auditoria geral: M20 ampliado com quadro de penas/requisitos dos arts. 291–312, parâmetros de alcoolemia e precedentes STF Tema 907/STJ Súmula 575; M21 aprofundado (arts. 313–341, art. 320 atualizado pela Lei 15.153/2025, leilão e regras vetadas/revogadas). Foi removido o texto genérico e a referência repetida do M21. M31/M33 corrigidos à luz do texto oficial da Lei 5.970/1973 e CPP, art. 6º, I; M33 agora descreve a hipótese legal e o boletim sem atribuir à lei exigência que ela não contém.
+- As pendências registradas para a auditoria final permanecem: (a) retirar qualquer anotação de dúvida jurídica em conteúdo pedagógico; (b) individualizar, com classificação, valor/multiplicador, penalidade e medida administrativa, os tipos dos arts. 184–220, 181–183, 162–180, 221–233 e 161/234–255, em M12–M16; (c) revisão completa de jurisprudência/requisitos/penas de M20 apesar do aprofundamento inicial; (d) conferência dispositivo por dispositivo e eliminação de texto genérico/referências duplicadas em M01–M33. Não se declara auditoria jurídica integral concluída.
+- Verificação estrutural executada em M20–M21 e M22–M33: parse JSON, igualdade canônico/projeção, referências por capítulo, existência de Check, estado `in_preparation`, ausência de campos de questões/Lei em Dia/artes/filtros e alinhamento dos 36 capítulos no índice. Resultado: **zero falhas estruturais**; a matriz contém 34 linhas históricas para M22–M31.
+- Não executados testes de interface, dispositivos móveis, persistência, cache, integração do reader ou Edital Vertical. O índice continua declarando a integração de runtime como não implementada. Não houve prévia funcional nem deployment.
+- Materiais AMC preservados; não foram modificados.
+
+**Último commit validado antes desta atualização de progresso:** `e3cd6a949814e0dd0a5fc4b4237ee07ce181d991` (head do PR consultado em 30/11/2026). Esta atualização gera novo commit subsequente no mesmo branch.
+
+**Próxima ação:** continuar a auditoria geral pelos itens pendentes, começando pela individualização jurídica e pedagógica de M12–M16; depois concluir revisão de M01–M21 e cotejar, em fonte oficial, o texto integral/anexos/vigências das 34 resoluções. Fazer homologação visual somente quando o serviço estiver disponível; não publicar em produção.
