@@ -505,3 +505,10 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - O CTB compilado confirma a exceção expressa do art. 32 (sinalização permissiva) e a redação aberta do art. 73 (“dentro de prazos mínimos”), sem indicar quantidade geral de dias no próprio artigo. Permanecem necessários cotejo granular de legislação superveniente e decisões nos módulos M04–M06; todos seguem sem homologação integral.
 - Fonte oficial: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; STF, ADI 5.322 e embargos — https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925
 - **Backup/checkpoint:** conteúdo analisado já está nos commits canônicos do branch; checkpoint desta auditoria registrado neste commit. Sem publicação em produção.
+
+## Auditoria jurídica/pedagógica — M07–M09 (30/11/2026)
+- Revisados estrutura, abrangência, linguagem de Revisão Guiada e Conteúdo Completo dos arts. 74–95 (M07), 96–117 (M08) e 118–129-B (M09), incluindo registros de dispositivos vetados/revogados e remissões a atos posteriores.
+- M07 mantém a separação entre campanhas e publicidade, inclui o art. 77 como campanha de primeiros socorros e arts. 77-A a 77-E como mensagens em publicidade, distingue hierarquia de sinalização e exige permissão, sinalização e comunicação em obras/eventos. M08 diferencia classificação, alteração, peso/AET, inspeção, equipamentos e identificação. M09 distingue registro, transferência, débitos/exceções, baixa e circulação internacional.
+- Não surgiu nesta passada outra divergência material que justificasse alteração textual. Isso não conclui cotejo integral dos atos complementares (especialmente anexos técnicos de inspeção, identificação veicular, placas, AET e procedimentos eletrônicos); os três módulos permanecem em revisão e sem homologação integral.
+- Fonte oficial principal: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; atos CONTRAN citados em cada módulo devem ser validados nos respectivos anexos antes da homologação.
+- **Backup/checkpoint:** revisão registrada neste commit; os módulos não foram alterados neste lote. Sem publicação em produção.
