@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "law": "Lei nº 9.503/1997 — Código de Trânsito Brasileiro",
+  "annex": "Anexo I — Conceitos e Definições",
+  "canonical": true,
+  "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "checkedAt": "2026-11-30",
+  "expectedEntries": 126,
+  "entriesProcessed": 25,
+  "batches": [
+    {
+      "number": 1,
+      "from": 1,
+      "to": 25,
+      "status": "reviewed",
+      "terms": [
+        "ACOSTAMENTO",
+        "AGENTE DA AUTORIDADE DE TRÂNSITO",
+        "AGENTE DE TRÂNSITO",
+        "AR ALVEOLAR",
+        "ÁREA DE ESPERA",
+        "AUTOMÓVEL",
+        "AUTORIDADE DE TRÂNSITO",
+        "BALANÇO TRASEIRO",
+        "BICICLETA",
+        "BICICLETÁRIO",
+        "BONDE",
+        "BORDO DA PISTA",
+        "CALÇADA",
+        "CAMINHÃO-TRATOR",
+        "CAMINHONETE",
+        "CAMIONETA",
+        "CAMINHÃO",
+        "CANTEIRO CENTRAL",
+        "CAPACIDADE MÁXIMA DE TRAÇÃO",
+        "CARREATA",
+        "CARRO DE MÃO",
+        "CARROÇA",
+        "CATADIÓPTRICO",
+        "CHARRETE",
+        "CICLO"
+      ]
+    }
+  ],
+  "search": {
+    "normalization": "NFD diacritics removed; case-insensitive",
+    "fields": [
+      "name",
+      "legalDefinition",
+      "plainExplanation",
+      "theme",
+      "searchText"
+    ],
+    "implementation": "to be wired into the Central reader"
+  },
+  "themes": [
+    "infraestrutura_via",
+    "agentes_e_competencias",
+    "fiscalizacao_e_medicao",
+    "classificacao_veiculos",
+    "dimensoes_e_pesos",
+    "veiculos_nao_motorizados",
+    "eventos_e_operacao",
+    "sinalizacao_e_dispositivos"
+  ],
+  "entries": [
+    {
+      "id": "anexo-i-acostamento",
+      "name": "ACOSTAMENTO",
+      "legalDefinition": "Parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim.",
+      "plainExplanation": "É uma área lateral à pista. Serve para emergência e, na falta de espaço próprio, também pode ser usada por pedestres e bicicletas.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "ACOSTAMENTO Parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim. É uma área lateral à pista. Serve para emergência e, na falta de espaço próprio, também pode ser usada por pedestres e bicicletas. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-agente-da-autoridade-de-transito",
+      "name": "AGENTE DA AUTORIDADE DE TRÂNSITO",
+      "legalDefinition": "Agente de trânsito e policial rodoviário federal que atuam na fiscalização, no controle e na operação de trânsito e no patrulhamento, competentes para a lavratura do auto de infração e para os procedimentos dele decorrentes, incluídos o policial militar ou os agentes referidos no art. 25-A deste Código, quando designados pela autoridade de trânsito com circunscrição sobre a via, mediante convênio, na forma prevista neste Código.",
+      "plainExplanation": "É a categoria de pessoas que pode atuar na fiscalização e lavrar autos nos limites legais. A definição inclui PRF e certas atuações por convênio; isso não elimina a necessidade de verificar a competência sobre a via.",
+      "theme": "agentes_e_competencias",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-02",
+        "ctb-19"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "AGENTE DA AUTORIDADE DE TRÂNSITO Agente de trânsito e policial rodoviário federal que atuam na fiscalização, no controle e na operação de trânsito e no patrulhamento, competentes para a lavratura do auto de infração e para os procedimentos dele decorrentes, incluídos o policial militar ou os agentes referidos no art. 25-A deste Código, quando designados pela autoridade de trânsito com circunscrição sobre a via, mediante convênio, na forma prevista neste Código. É a categoria de pessoas que pode atuar na fiscalização e lavrar autos nos limites legais. A definição inclui PRF e certas atuações por convênio; isso não elimina a necessidade de verificar a competência sobre a via. agentes_e_competencias"
+    },
+    {
+      "id": "anexo-i-agente-de-transito",
+      "name": "AGENTE DE TRÂNSITO",
+      "legalDefinition": "Servidor civil efetivo de carreira do órgão ou entidade executivos de trânsito ou rodoviário, com as atribuições de educação, operação e fiscalização de trânsito e de transporte no exercício regular do poder de polícia de trânsito para promover a segurança viária nos termos da Constituição Federal.",
+      "plainExplanation": "A definição exige vínculo efetivo de carreira e atribuições legais. O termo não é sinônimo de autoridade de trânsito nem inclui automaticamente qualquer servidor que trabalhe em órgão público.",
+      "theme": "agentes_e_competencias",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-02"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "AGENTE DE TRÂNSITO Servidor civil efetivo de carreira do órgão ou entidade executivos de trânsito ou rodoviário, com as atribuições de educação, operação e fiscalização de trânsito e de transporte no exercício regular do poder de polícia de trânsito para promover a segurança viária nos termos da Constituição Federal. A definição exige vínculo efetivo de carreira e atribuições legais. O termo não é sinônimo de autoridade de trânsito nem inclui automaticamente qualquer servidor que trabalhe em órgão público. agentes_e_competencias"
+    },
+    {
+      "id": "anexo-i-ar-alveolar",
+      "name": "AR ALVEOLAR",
+      "legalDefinition": "Ar expirado pela boca de um indivíduo, originário dos alvéolos pulmonares.",
+      "plainExplanation": "É a parcela do ar expirado que vem dos pulmões. O conceito aparece em procedimentos de medição de álcool por etilômetro.",
+      "theme": "fiscalizacao_e_medicao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-14",
+        "ctb-28"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "AR ALVEOLAR Ar expirado pela boca de um indivíduo, originário dos alvéolos pulmonares. É a parcela do ar expirado que vem dos pulmões. O conceito aparece em procedimentos de medição de álcool por etilômetro. fiscalizacao_e_medicao"
+    },
+    {
+      "id": "anexo-i-area-de-espera",
+      "name": "ÁREA DE ESPERA",
+      "legalDefinition": "Área delimitada por 2 (duas) linhas de retenção, destinada exclusivamente à espera de motocicletas, motonetas e ciclomotores, junto à aproximação semafórica, imediatamente à frente da linha de retenção dos demais veículos.",
+      "plainExplanation": "É o espaço reservado à frente da linha dos demais veículos, junto ao semáforo, para a espera dos veículos indicados na definição.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-32"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "ÁREA DE ESPERA Área delimitada por 2 (duas) linhas de retenção, destinada exclusivamente à espera de motocicletas, motonetas e ciclomotores, junto à aproximação semafórica, imediatamente à frente da linha de retenção dos demais veículos. É o espaço reservado à frente da linha dos demais veículos, junto ao semáforo, para a espera dos veículos indicados na definição. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-automovel",
+      "name": "AUTOMÓVEL",
+      "legalDefinition": "Veículo automotor destinado ao transporte de passageiros, com capacidade para até oito pessoas, exclusive o condutor.",
+      "plainExplanation": "A capacidade legal é de até oito passageiros, sem contar quem dirige. A classificação depende da destinação e da lotação definida, não do tamanho externo do veículo.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "AUTOMÓVEL Veículo automotor destinado ao transporte de passageiros, com capacidade para até oito pessoas, exclusive o condutor. A capacidade legal é de até oito passageiros, sem contar quem dirige. A classificação depende da destinação e da lotação definida, não do tamanho externo do veículo. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-autoridade-de-transito",
+      "name": "AUTORIDADE DE TRÂNSITO",
+      "legalDefinition": "Dirigente máximo de órgão ou entidade executivo integrante do Sistema Nacional de Trânsito ou pessoa por ele expressamente credenciada.",
+      "plainExplanation": "É quem dirige o órgão executivo de trânsito ou foi expressamente credenciado por essa pessoa. Não se confunde com o agente que executa a fiscalização na rua.",
+      "theme": "agentes_e_competencias",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-02",
+        "ctb-17",
+        "ctb-18",
+        "ctb-19"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "AUTORIDADE DE TRÂNSITO Dirigente máximo de órgão ou entidade executivo integrante do Sistema Nacional de Trânsito ou pessoa por ele expressamente credenciada. É quem dirige o órgão executivo de trânsito ou foi expressamente credenciado por essa pessoa. Não se confunde com o agente que executa a fiscalização na rua. agentes_e_competencias"
+    },
+    {
+      "id": "anexo-i-balanco-traseiro",
+      "name": "BALANÇO TRASEIRO",
+      "legalDefinition": "Distância entre o plano vertical passando pelos centros das rodas traseiras extremas e o ponto mais recuado do veículo, considerando-se todos os elementos rigidamente fixados ao mesmo.",
+      "plainExplanation": "É a medida da parte do veículo que fica para trás do eixo das rodas traseiras extremas, incluindo elementos fixados rigidamente.",
+      "theme": "dimensoes_e_pesos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-25"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "BALANÇO TRASEIRO Distância entre o plano vertical passando pelos centros das rodas traseiras extremas e o ponto mais recuado do veículo, considerando-se todos os elementos rigidamente fixados ao mesmo. É a medida da parte do veículo que fica para trás do eixo das rodas traseiras extremas, incluindo elementos fixados rigidamente. dimensoes_e_pesos"
+    },
+    {
+      "id": "anexo-i-bicicleta",
+      "name": "BICICLETA",
+      "legalDefinition": "Veículo de propulsão humana, dotado de duas rodas, não sendo, para efeito deste Código, similar à motocicleta, motoneta e ciclomotor.",
+      "plainExplanation": "A bicicleta é movida por força humana e tem duas rodas. O CTB a distingue expressamente das categorias motorizadas de duas rodas.",
+      "theme": "veiculos_nao_motorizados",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-06",
+        "ctb-32"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "BICICLETA Veículo de propulsão humana, dotado de duas rodas, não sendo, para efeito deste Código, similar à motocicleta, motoneta e ciclomotor. A bicicleta é movida por força humana e tem duas rodas. O CTB a distingue expressamente das categorias motorizadas de duas rodas. veiculos_nao_motorizados"
+    },
+    {
+      "id": "anexo-i-bicicletario",
+      "name": "BICICLETÁRIO",
+      "legalDefinition": "Local, na via ou fora dela, destinado ao estacionamento de bicicletas.",
+      "plainExplanation": "É um local reservado para estacionar bicicletas; pode estar dentro ou fora da via.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-06",
+        "ctb-32"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "BICICLETÁRIO Local, na via ou fora dela, destinado ao estacionamento de bicicletas. É um local reservado para estacionar bicicletas; pode estar dentro ou fora da via. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-bonde",
+      "name": "BONDE",
+      "legalDefinition": "Veículo de propulsão elétrica que se move sobre trilhos.",
+      "plainExplanation": "A definição combina duas características: propulsão elétrica e deslocamento sobre trilhos.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "BONDE Veículo de propulsão elétrica que se move sobre trilhos. A definição combina duas características: propulsão elétrica e deslocamento sobre trilhos. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-bordo-da-pista",
+      "name": "BORDO DA PISTA",
+      "legalDefinition": "Margem da pista, podendo ser demarcada por linhas longitudinais de bordo que delineiam a parte da via destinada à circulação de veículos.",
+      "plainExplanation": "É a margem da pista. Uma linha longitudinal pode indicar onde termina a parte destinada à circulação de veículos.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "BORDO DA PISTA Margem da pista, podendo ser demarcada por linhas longitudinais de bordo que delineiam a parte da via destinada à circulação de veículos. É a margem da pista. Uma linha longitudinal pode indicar onde termina a parte destinada à circulação de veículos. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-calcada",
+      "name": "CALÇADA",
+      "legalDefinition": "Parte da via, normalmente segregada e em nível diferente, não destinada à circulação de veículos, reservada ao trânsito de pedestres e, quando possível, à implantação de mobiliário urbano, sinalização, vegetação e outros fins.",
+      "plainExplanation": "É a parte normalmente elevada ou separada da pista para circulação de pedestres e instalação de itens urbanos. Não é, em regra, espaço de circulação de veículos.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-06",
+        "ctb-13"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CALÇADA Parte da via, normalmente segregada e em nível diferente, não destinada à circulação de veículos, reservada ao trânsito de pedestres e, quando possível, à implantação de mobiliário urbano, sinalização, vegetação e outros fins. É a parte normalmente elevada ou separada da pista para circulação de pedestres e instalação de itens urbanos. Não é, em regra, espaço de circulação de veículos. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-caminhao-trator",
+      "name": "CAMINHÃO-TRATOR",
+      "legalDefinition": "Veículo automotor destinado a tracionar ou arrastar outro.",
+      "plainExplanation": "É o veículo motorizado cuja função é puxar ou arrastar outro veículo, como um semirreboque.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-25"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CAMINHÃO-TRATOR Veículo automotor destinado a tracionar ou arrastar outro. É o veículo motorizado cuja função é puxar ou arrastar outro veículo, como um semirreboque. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-caminhonete",
+      "name": "CAMINHONETE",
+      "legalDefinition": "Veículo destinado ao transporte de carga com peso bruto total de até três mil e quinhentos quilogramas.",
+      "plainExplanation": "A definição legal usa a destinação para carga e o limite de peso bruto total de 3.500 kg. Não confundir com camioneta, definida pelo transporte de passageiros e carga no mesmo compartimento.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-12"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CAMINHONETE Veículo destinado ao transporte de carga com peso bruto total de até três mil e quinhentos quilogramas. A definição legal usa a destinação para carga e o limite de peso bruto total de 3.500 kg. Não confundir com camioneta, definida pelo transporte de passageiros e carga no mesmo compartimento. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-camioneta",
+      "name": "CAMIONETA",
+      "legalDefinition": "Veículo misto destinado ao transporte de passageiros e carga no mesmo compartimento.",
+      "plainExplanation": "O elemento decisivo é transportar passageiros e carga no mesmo compartimento. A caminhonete, por sua vez, é definida como veículo para carga até o limite legal de peso bruto total.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CAMIONETA Veículo misto destinado ao transporte de passageiros e carga no mesmo compartimento. O elemento decisivo é transportar passageiros e carga no mesmo compartimento. A caminhonete, por sua vez, é definida como veículo para carga até o limite legal de peso bruto total. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-caminhao",
+      "name": "CAMINHÃO",
+      "legalDefinition": "Veículo automotor destinado ao transporte de carga com peso bruto total superior a 3.500 kg (três mil e quinhentos quilogramas), podendo tracionar ou arrastar outro veículo, respeitada a capacidade máxima de tração.",
+      "plainExplanation": "É um veículo motorizado para transporte de carga cujo peso bruto total excede 3.500 kg; a tração de outro veículo depende da capacidade máxima de tração.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-25"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CAMINHÃO Veículo automotor destinado ao transporte de carga com peso bruto total superior a 3.500 kg (três mil e quinhentos quilogramas), podendo tracionar ou arrastar outro veículo, respeitada a capacidade máxima de tração. É um veículo motorizado para transporte de carga cujo peso bruto total excede 3.500 kg; a tração de outro veículo depende da capacidade máxima de tração. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-canteiro-central",
+      "name": "CANTEIRO CENTRAL",
+      "legalDefinition": "Obstáculo físico construído como separador de duas pistas de rolamento, eventualmente substituído por marcas viárias (canteiro fictício).",
+      "plainExplanation": "Separa duas pistas. Pode ser construído fisicamente ou, em certos casos, representado por marcas viárias.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-07"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CANTEIRO CENTRAL Obstáculo físico construído como separador de duas pistas de rolamento, eventualmente substituído por marcas viárias (canteiro fictício). Separa duas pistas. Pode ser construído fisicamente ou, em certos casos, representado por marcas viárias. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-capacidade-maxima-de-tracao",
+      "name": "CAPACIDADE MÁXIMA DE TRAÇÃO",
+      "legalDefinition": "Máximo peso que a unidade de tração é capaz de tracionar, indicado pelo fabricante, baseado em condições sobre suas limitações de geração e multiplicação de momento de força e resistência dos elementos que compõem a transmissão.",
+      "plainExplanation": "É o peso máximo que o veículo trator pode puxar conforme indicação do fabricante e limites mecânicos do conjunto de transmissão.",
+      "theme": "dimensoes_e_pesos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-25"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CAPACIDADE MÁXIMA DE TRAÇÃO Máximo peso que a unidade de tração é capaz de tracionar, indicado pelo fabricante, baseado em condições sobre suas limitações de geração e multiplicação de momento de força e resistência dos elementos que compõem a transmissão. É o peso máximo que o veículo trator pode puxar conforme indicação do fabricante e limites mecânicos do conjunto de transmissão. dimensoes_e_pesos"
+    },
+    {
+      "id": "anexo-i-carreata",
+      "name": "CARREATA",
+      "legalDefinition": "Deslocamento em fila na via de veículos automotores em sinal de regozijo, de reivindicação, de protesto cívico ou de uma classe.",
+      "plainExplanation": "É um deslocamento organizado em fila de veículos automotores, associado a celebração ou manifestação.",
+      "theme": "eventos_e_operacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-07",
+        "ctb-30"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CARREATA Deslocamento em fila na via de veículos automotores em sinal de regozijo, de reivindicação, de protesto cívico ou de uma classe. É um deslocamento organizado em fila de veículos automotores, associado a celebração ou manifestação. eventos_e_operacao"
+    },
+    {
+      "id": "anexo-i-carro-de-mao",
+      "name": "CARRO DE MÃO",
+      "legalDefinition": "Veículo de propulsão humana utilizado no transporte de pequenas cargas.",
+      "plainExplanation": "É um veículo movido por força humana, empregado para transportar pequenas cargas.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CARRO DE MÃO Veículo de propulsão humana utilizado no transporte de pequenas cargas. É um veículo movido por força humana, empregado para transportar pequenas cargas. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-carroca",
+      "name": "CARROÇA",
+      "legalDefinition": "Veículo de tração animal destinado ao transporte de carga.",
+      "plainExplanation": "É um veículo puxado por animal e destinado a transportar carga. A charrete, em contraste, é destinada a pessoas.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CARROÇA Veículo de tração animal destinado ao transporte de carga. É um veículo puxado por animal e destinado a transportar carga. A charrete, em contraste, é destinada a pessoas. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-catadioptrico",
+      "name": "CATADIÓPTRICO",
+      "legalDefinition": "Dispositivo de reflexão e refração da luz utilizado na sinalização de vias e veículos (olho-de-gato).",
+      "plainExplanation": "É um elemento que reflete e refrata luz para tornar a sinalização de vias ou veículos mais visível.",
+      "theme": "sinalizacao_e_dispositivos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-07",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CATADIÓPTRICO Dispositivo de reflexão e refração da luz utilizado na sinalização de vias e veículos (olho-de-gato). É um elemento que reflete e refrata luz para tornar a sinalização de vias ou veículos mais visível. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-charrete",
+      "name": "CHARRETE",
+      "legalDefinition": "Veículo de tração animal destinado ao transporte de pessoas.",
+      "plainExplanation": "É puxada por animal e destinada a transportar pessoas; a carroça é definida para transporte de carga.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CHARRETE Veículo de tração animal destinado ao transporte de pessoas. É puxada por animal e destinada a transportar pessoas; a carroça é definida para transporte de carga. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-ciclo",
+      "name": "CICLO",
+      "legalDefinition": "Veículo de pelo menos duas rodas a propulsão humana.",
+      "plainExplanation": "É um veículo de duas ou mais rodas movido por força humana; a bicicleta é uma categoria específica com duas rodas.",
+      "theme": "veiculos_nao_motorizados",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-06"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CICLO Veículo de pelo menos duas rodas a propulsão humana. É um veículo de duas ou mais rodas movido por força humana; a bicicleta é uma categoria específica com duas rodas. veiculos_nao_motorizados"
+    }
+  ]
+}
