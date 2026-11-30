@@ -90,18 +90,18 @@
     "items": [
       {
         "id": "ctb-24-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Sinalização viária e hierarquia” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Qual é a ordem de prevalência entre agente, semáforo, sinalização e regra geral?",
+        "answer": "Ordem do agente prevalece sobre semáforo; semáforo sobre sinais; sinais sobre normas gerais, conforme art. 89 do CTB."
       },
       {
         "id": "ctb-24-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Películas e transparência dos vidros” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "O que precisa ser examinado para avaliar película?",
+        "answer": "Área do vidro, transmitância luminosa, medição quando necessária, chancela, obstrução e exceções conforme Res. 960/2022 consolidada; aparência isolada não mede transparência."
       },
       {
         "id": "ctb-24-check-3",
-        "prompt": "Explique com suas palavras a regra central de “Sinalização no local de fiscalização” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Quais condições devem ser conferidas antes de autuar uma infração dependente de sinalização?",
+        "answer": "Implantação, visibilidade, manutenção, comando aplicável e requisitos do tipo; art. 90 impede sanção quando sinalização for insuficiente ou incorreta."
       }
     ]
   }
