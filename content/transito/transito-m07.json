@@ -81,41 +81,41 @@
     {
       "id": "ctb-07-cap-01",
       "title": "Educação para o trânsito",
-      "html": "<section><p>Educação para o trânsito é direito de todos e dever prioritário do SNT. Cada órgão deve ter coordenação educacional; órgãos executivos promovem escolas públicas de trânsito. As campanhas nacionais são definidas anualmente pelo CONTRAN, e cada órgão também deve tratar das necessidades locais.<p><strong>Exemplo:</strong> campanha local em período escolar complementa a campanha nacional, não a substitui.</p></p><p><strong>Referências:</strong> Arts. 74 a 79.</p></section>",
+      "html": "<section><h3>Educação para o trânsito</h3><p>É direito de todas as pessoas e tarefa prioritária dos órgãos e entidades do Sistema Nacional de Trânsito (SNT). Cada órgão deve manter coordenação educacional. Os órgãos executivos devem promover Escolas Públicas de Trânsito, diretamente ou por convênio.</p><p>O CONTRAN define todos os anos temas e cronogramas das campanhas nacionais. Cada órgão também planeja ações locais conforme as necessidades de sua região. As campanhas são permanentes; a intensificação em férias, feriados e na Semana Nacional não as transforma em ações apenas sazonais.</p><p><strong>Exemplo:</strong> uma cidade pode reforçar orientação perto de escolas, mantendo também as campanhas nacionais.</p><p><strong>Referências:</strong> CTB, Arts. 74 a 79 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
-        "Arts. 74 a 79."
+        "CTB, Arts. 74 a 79."
       ]
     },
     {
       "id": "ctb-07-cap-02",
-      "title": "Publicidade e mensagem educativa",
-      "html": "<section><p>Peças comerciais de veículos, peças e acessórios precisam trazer mensagem educativa de trânsito nos meios previstos. Outdoor junto a rodovia tem regra ampliada para qualquer produto/anunciante. Publicidade irregular pode gerar advertência, suspensão e multa, além de suspensão imediata da peça até regularização.<p>O art. 77-F está vetado.</p></p><p><strong>Referências:</strong> Arts. 77-A a 78.</p></section>",
+      "title": "Mensagens educativas na publicidade",
+      "html": "<section><h3>Mensagens educativas na publicidade</h3><p>Publicidade comercial de veículos automotores e de componentes, peças ou acessórios deve incluir mensagem educativa de trânsito nos meios enumerados pelo CTB. A regra alcança fabricantes e, para esse fim, também montadores, encarroçadores, importadores e revendedores autorizados.</p><p>O outdoor instalado à margem de rodovia segue regra mais ampla: a mensagem é exigida para propaganda de qualquer produto ou anunciante, inclusive institucional ou eleitoral, esteja dentro ou fora da faixa de domínio. O CONTRAN define conteúdo e formato. A lei prevê sanções e suspensão imediata da peça irregular até a adequação. O art. 77-F está vetado.</p><p><strong>Referências:</strong> CTB, Arts. 77-A a 77-F — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
-        "Arts. 77-A a 78."
+        "CTB, Arts. 77-A a 77-F."
       ]
     },
     {
       "id": "ctb-07-cap-03",
-      "title": "Implantação e conservação de sinalização",
-      "html": "<section><p>A sinalização deve ser prevista no CTB ou legislação complementar, visível e legível de dia e de noite. Obra ou manutenção não pode reabrir via pavimentada sem sinalização adequada. O agente prevalece sobre o semáforo; o semáforo prevalece sobre placas; placas prevalecem sobre regra geral.<p><strong>Memorize:</strong> agente → semáforo → sinais → normas gerais.</p></p><p><strong>Referências:</strong> Arts. 80 a 90.</p></section>",
+      "title": "Como manter a sinalização segura",
+      "html": "<section><h3>Como manter a sinalização segura</h3><p>A sinalização usada deve pertencer ao sistema previsto no CTB ou em norma complementar, permanecer visível e legível e ser instalada a distância compatível com a segurança. Elementos que confundem, escondem ou desviam a atenção podem ser proibidos ou removidos; publicidade junto à via depende das condições legais e da aprovação cabível.</p><p>Faixas e marcas devem indicar travessias de pedestres; entradas e saídas de estabelecimentos que cruzam a calçada devem ser identificadas; vagas especiais precisam dos sinais regulamentares. Os sinais se classificam em verticais, horizontais, dispositivos auxiliares, luminosos, sonoros e gestos.</p><p><strong>Referências:</strong> CTB, Arts. 80 a 87 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
-        "Arts. 80 a 90."
+        "CTB, Arts. 80 a 87."
       ]
     },
     {
       "id": "ctb-07-cap-04",
-      "title": "Engenharia de tráfego e polos geradores",
-      "html": "<section><p>O CONTRAN fixa padrões nacionais das soluções de engenharia de tráfego. Um projeto que possa atrair grande fluxo depende de anuência do órgão com circunscrição e deve prever estacionamento e acessos adequados. Obstáculo que não possa ser removido precisa ser sinalizado imediatamente.<p><strong>Exemplo:</strong> antes de aprovar um centro comercial, o órgão avalia acesso, circulação e estacionamento.</p></p><p><strong>Referências:</strong> Arts. 91 a 94.</p></section>",
+      "title": "Via pronta, sinais e hierarquia",
+      "html": "<section><h3>Via pronta, sinais e hierarquia</h3><p>Uma via pavimentada não deve ser aberta ao trânsito — nem reaberta após obra ou manutenção — sem sinalização adequada. A norma não autoriza sinalizar depois e deixar o tráfego exposto durante a abertura.</p><table><thead><tr><th>Prevalência</th><th>Ordem</th></tr></thead><tbody><tr><td>1</td><td>Ordens do agente de trânsito</td></tr><tr><td>2</td><td>Indicações do semáforo</td></tr><tr><td>3</td><td>Sinais de trânsito</td></tr><tr><td>4</td><td>Regras gerais de circulação</td></tr></tbody></table><p>Se a sinalização for insuficiente ou incorreta, não se aplica sanção pela inobservância daquele sinal; a responsabilidade pela implantação é do órgão com circunscrição sobre a via.</p><p><strong>Referências:</strong> CTB, Arts. 88 a 90 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
-        "Arts. 91 a 94."
+        "CTB, Arts. 88 a 90."
       ]
     },
     {
       "id": "ctb-07-cap-05",
-      "title": "Obras, eventos e interdições",
-      "html": "<section><p>Obra ou evento que perturbe circulação ou coloque pessoas em risco exige permissão prévia do órgão com circunscrição. O responsável pela obra/evento sinaliza. Salvo emergência, a comunidade deve ser avisada com 48 horas de antecedência e receber indicação de rotas alternativas.<p><strong>Pegadinha:</strong> o aviso público não substitui a permissão; o organizador não transfere ao órgão o dever de sinalizar a obra.</p></p><p><strong>Referências:</strong> Art. 95.</p></section>",
+      "title": "Empreendimentos, obstáculos, obras e eventos",
+      "html": "<section><h3>Empreendimentos, obstáculos, obras e eventos</h3><p>Projeto de edificação capaz de atrair ou gerar tráfego depende de anuência prévia do órgão com circunscrição, com previsão de estacionamento e acessos adequados. Obstáculo que não possa ser retirado deve ser sinalizado imediatamente. Ondulações transversais e sonorizadores só podem ser usados como redutores nas situações admitidas pelo órgão competente e segundo critérios do CONTRAN.</p><p>Obra ou evento que perturbe a circulação ou ponha usuários em risco exige permissão prévia. Quem executa ou mantém a obra/evento responde pela sinalização. Salvo emergência, a autoridade deve avisar a comunidade com 48 horas de antecedência e indicar rotas alternativas; aviso e permissão são deveres distintos.</p><p><strong>Referências:</strong> CTB, Arts. 91 a 95 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
-        "Art. 95."
+        "CTB, Arts. 91 a 95."
       ]
     }
   ],
