@@ -16,6 +16,8 @@
   ],
   "legalScope": {
     "articles": [
+      "118",
+      "119",
       "120",
       "121",
       "122",
@@ -30,6 +32,10 @@
       "129-B"
     ],
     "coverageMap": [
+      [
+        "118–119",
+        "cap-05"
+      ],
       [
         "120 a 122 e 125",
         "CC 1"
@@ -80,6 +86,14 @@
       "references": [
         "CTB, Arts. 126 a 129-B."
       ]
+    },
+    {
+      "id": "ctb-09-cap-05",
+      "title": "Veículos estrangeiros e controle de fronteira",
+      "html": "<section><h3>Circulação internacional</h3><p>O tráfego internacional de veículos segue o CTB e também convenções e acordos internacionais ratificados pelo Brasil (art. 118). Órgãos aduaneiros e de controle de fronteira comunicam diretamente ao RENAVAM a entrada e a saída temporária ou definitiva de veículos (art. 119).</p><p>Veículo licenciado no exterior não pode sair do Brasil sem pagamento ou depósito judicial/administrativo das multas e reparação de danos causados a bens públicos ou privados, qualquer que seja a fase do processo. O § 2º do art. 119 está revogado e não deve ser apresentado como regra atual.</p><p><strong>Exemplo:</strong> uma abordagem pode gerar autuação e registro no sistema; antes de o veículo estrangeiro deixar o país, o responsável deve quitar ou depositar valores e reparar danos, mesmo que a discussão administrativa ainda não tenha terminado.</p><p><strong>Referências:</strong> CTB, arts. 118 e 119; § 2º revogado — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 118 e 119; art. 119, § 2º revogado."
+      ]
     }
   ],
   "complete": [
@@ -114,6 +128,14 @@
       "references": [
         "CTB, 126 a 129-B."
       ]
+    },
+    {
+      "id": "ctb-09-cap-05",
+      "title": "Circulação internacional, RENAVAM e saída do veículo estrangeiro",
+      "html": "<p>O art. 118 submete a circulação internacional de veículos no território brasileiro ao CTB e às convenções e acordos internacionais ratificados pelo Brasil. A norma interna e o compromisso internacional devem ser lidos em conjunto, observando-se a vigência e o âmbito de cada instrumento.</p><p>O art. 119 atribui aos órgãos aduaneiros e de controle de fronteira o dever de comunicar diretamente ao RENAVAM a entrada e saída temporária ou definitiva de veículos. Isso integra controle de fronteira com o registro nacional, sem transformar o órgão aduaneiro em autoridade geral de trânsito.</p><p>O § 1º impede a saída do território nacional de veículo licenciado no exterior antes do pagamento ou depósito judicial/administrativo das multas e da reparação dos danos a bens públicos ou privados. A exigência independe da fase em que se encontre o processo. Trata-se de condição para a saída, não de dispensa de defesa nem de declaração automática de definitividade da sanção. O § 2º consta como revogado pela Lei nº 13.281/2016 e não deve ser aplicado como texto vigente.</p><p><strong>Referências oficiais:</strong> CTB, arts. 118 e 119, especialmente § 1º; Lei nº 13.281/2016 (revogação do § 2º); <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 118 e 119; Lei nº 13.281/2016."
+      ]
     }
   ],
   "reviewCheck": {
@@ -123,8 +145,21 @@
       "Quais quatro fatos obrigam expedir novo CRV e quais prazos se aplicam?",
       "Quais condições legais devem estar presentes na transferência eletrônica?",
       "Em que hipóteses os débitos ficam a cargo do proprietário anterior?",
-      "Débitos impedem baixa de veículo irrecuperável?"
+      "Débitos impedem baixa de veículo irrecuperável?",
+      "Qual é a relação entre CTB e convenções ratificadas no tráfego internacional?",
+      "O que deve ser quitado, depositado ou reparado para veículo licenciado no exterior deixar o país?",
+      "Qual é a situação do art. 119, § 2º?"
     ],
     "scope": "Revisão Guiada — M09"
-  }
+  },
+  "reviewCheckItems": [
+    "Qual critério territorial define o órgão e município do registro?",
+    "Quais quatro fatos obrigam expedir novo CRV e quais prazos se aplicam?",
+    "Quais condições legais devem estar presentes na transferência eletrônica?",
+    "Em que hipóteses os débitos ficam a cargo do proprietário anterior?",
+    "Débitos impedem baixa de veículo irrecuperável?",
+    "Qual é a relação entre CTB e convenções ratificadas no tráfego internacional?",
+    "O que deve ser quitado, depositado ou reparado para veículo licenciado no exterior deixar o país?",
+    "Qual é a situação do art. 119, § 2º?"
+  ]
 }
