@@ -1,0 +1,114 @@
+{
+  "id": "ctb-18",
+  "uid": "transito-ctb-18",
+  "title": "Medidas administrativas",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "269",
+      "270",
+      "271",
+      "272",
+      "273",
+      "274",
+      "275",
+      "276",
+      "277",
+      "278",
+      "278-A",
+      "279",
+      "279-A"
+    ],
+    "coverageMap": [
+      [
+        "269–273",
+        "cap-01"
+      ],
+      [
+        "274–277",
+        "cap-02"
+      ],
+      [
+        "278–279-A",
+        "cap-03"
+      ]
+    ],
+    "note": "Distribuição por faixa conforme inventário granular. Exige conferência jurídica dispositivo a dispositivo antes de marcar módulo como aprovado."
+  },
+  "review": [
+    {
+      "id": "ctb-18-cap-01",
+      "title": "Finalidade e catálogo de medidas",
+      "html": "<section><h3>Finalidade e catálogo de medidas</h3><p>Medidas administrativas do art.269 incluem retenção, remoção, recolhimento de documentos, transbordo, teste de alcoolemia e outras providências previstas para assegurar regularidade e segurança. Diferem das penalidades: podem ser adotadas no contexto da fiscalização e têm função instrumental, enquanto a penalidade decorre de processo sancionador. Cada medida depende de hipótese legal e procedimento próprio. Retenção permite saneamento no local ou apresentação de condutor; remoção desloca o veículo para depósito nos termos do art.271. Não aplicar uma medida sem verificar os requisitos e exceções do artigo.</p><p><strong>Na prova:</strong> localize o verbo do tipo, os elementos de fato, sujeito responsável e consequência expressamente prevista.</p><p><strong>Referências:</strong> O art.269 lista medidas adotadas pela autoridade e seus agentes dentro da competência e circunscrição, observando o procedimento do CTB. Recolher documento, reter e remover veículo são atos diferentes. O art.270 prevê retenção para regularizar; se não for possível sanar no local, aplica-se a solução prevista nos §§ do artigo e nas condições de segurança. O art.271 disciplina remoção, depósito, restituição, cobrança de despesas e limites temporais; alterações recentes vedam cobrança após período legal de custódia quando inércia do órgão. As medidas não devem ser convertidas em pena antecipada. Referências: CTB, arts. 269–273. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "O art.269 lista medidas adotadas pela autoridade e seus agentes dentro da competência e circunscrição, observando o procedimento do CTB. Recolher documento, reter e remover veículo são atos diferentes. O art.270 prevê retenção para regularizar; se não for possível sanar no local, aplica-se a solução prevista nos §§ do artigo e nas condições de segurança. O art.271 disciplina remoção, depósito, restituição, cobrança de despesas e limites temporais; alterações recentes vedam cobrança após período legal de custódia quando inércia do órgão. As medidas não devem ser convertidas em pena antecipada. Referências: CTB, arts. 269–273."
+      ]
+    },
+    {
+      "id": "ctb-18-cap-02",
+      "title": "Retenção, remoção e recolhimento de documentos",
+      "html": "<section><h3>Retenção, remoção e recolhimento de documentos</h3><p>Arts.270–275 detalham retenção, remoção, recolhimento de CNH/CRV/CLA, transbordo e recolhimento da habilitação. A retenção deve cessar após regularização ou quando o CTB prevê liberação segura a condutor habilitado; a remoção exige hipótese específica e registro do estado do veículo. Transbordo corrige excesso de carga e deve respeitar segurança, custo e regulamentação. Recolhimento de documento não significa, por si só, cassação ou suspensão. A autoridade deve informar motivo, providências, local de depósito e meios de restituição.</p><p><strong>Na prova:</strong> localize o verbo do tipo, os elementos de fato, sujeito responsável e consequência expressamente prevista.</p><p><strong>Referências:</strong> Veículo sem licenciamento, carga excedente e documento irregular acionam medidas distintas. Nas hipóteses de retenção, o saneamento pode ser feito no local; se impossível e veículo oferecer risco, aplica-se a disciplina legal de liberação/remoção. A remoção do art.271 deve ser documentada, com inventário, depósito e restituição ao proprietário/condutor habilitado após pagamento das despesas legalmente exigíveis e regularização. Art.275 prevê transbordo para excesso de carga; a medida não substitui multa. Art.276 fixa tolerância zero para álcool em termos administrativos, segundo critérios técnicos vigentes. Referências: CTB, arts. 270–276. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "Veículo sem licenciamento, carga excedente e documento irregular acionam medidas distintas. Nas hipóteses de retenção, o saneamento pode ser feito no local; se impossível e veículo oferecer risco, aplica-se a disciplina legal de liberação/remoção. A remoção do art.271 deve ser documentada, com inventário, depósito e restituição ao proprietário/condutor habilitado após pagamento das despesas legalmente exigíveis e regularização. Art.275 prevê transbordo para excesso de carga; a medida não substitui multa. Art.276 fixa tolerância zero para álcool em termos administrativos, segundo critérios técnicos vigentes. Referências: CTB, arts. 270–276."
+      ]
+    },
+    {
+      "id": "ctb-18-cap-03",
+      "title": "Álcool, exames e sinistros",
+      "html": "<section><h3>Álcool, exames e sinistros</h3><p>Arts.276–279 regulam alcoolemia, fiscalização por testes/exames e medidas em sinistros envolvendo produtos perigosos. Art.277 permite submeter condutor envolvido em sinistro ou alvo de fiscalização aos procedimentos destinados a certificar álcool/substância psicoativa, conforme regulamentação; recusa implica consequências administrativas do art.165-A, sem confusão com prova penal. O art.278 permite recolher animal solto e aplicar providências. Arts.278-A, 279 e 279-A disciplinam efeitos sobre veículo de pessoa condenada por crime de receptação/contrabando/descaminho, equipamento de registro e remoção/depósito em hipóteses específicas.</p><p><strong>Na prova:</strong> localize o verbo do tipo, os elementos de fato, sujeito responsável e consequência expressamente prevista.</p><p><strong>Referências:</strong> Para a fiscalização de álcool, diferencie: teste em etilômetro; exame clínico/perícia; sinais observáveis; recusa; e padrão criminal. A consequência administrativa dos arts.165/165-A depende da lei e da regulamentação, enquanto condenação criminal requer procedimento próprio. Art.277 possui alcance objetivo e protocolos de fiscalização; registrar a oferta, procedimento, resultado e sinais observados. Art.278-A impõe consequência de cassação do documento em hipótese de condenação pelos crimes nele indicados e requer trânsito em julgado, com prazos e efeitos definidos. Art.279-A cuida de remoção/depósito em situações legalmente delimitadas. Referências: CTB, arts. 276–279-A; regulamentação CONTRAN. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "Para a fiscalização de álcool, diferencie: teste em etilômetro; exame clínico/perícia; sinais observáveis; recusa; e padrão criminal. A consequência administrativa dos arts.165/165-A depende da lei e da regulamentação, enquanto condenação criminal requer procedimento próprio. Art.277 possui alcance objetivo e protocolos de fiscalização; registrar a oferta, procedimento, resultado e sinais observados. Art.278-A impõe consequência de cassação do documento em hipótese de condenação pelos crimes nele indicados e requer trânsito em julgado, com prazos e efeitos definidos. Art.279-A cuida de remoção/depósito em situações legalmente delimitadas. Referências: CTB, arts. 276–279-A; regulamentação CONTRAN."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-18-cap-01",
+      "title": "1. Finalidade e catálogo de medidas",
+      "html": "<p>O art.269 lista medidas adotadas pela autoridade e seus agentes dentro da competência e circunscrição, observando o procedimento do CTB. Recolher documento, reter e remover veículo são atos diferentes. O art.270 prevê retenção para regularizar; se não for possível sanar no local, aplica-se a solução prevista nos §§ do artigo e nas condições de segurança. O art.271 disciplina remoção, depósito, restituição, cobrança de despesas e limites temporais; alterações recentes vedam cobrança após período legal de custódia quando inércia do órgão. As medidas não devem ser convertidas em pena antecipada. Referências: CTB, arts. 269–273.</p><p><strong>Leitura sistemática:</strong> aplique o texto vigente, distinguindo elementos objetivos, sujeito ativo/responsável, exceções e consequência. O enquadramento deve corresponder ao fato provado e à competência do órgão fiscalizador.</p><p><strong>Referências oficiais:</strong> O art.269 lista medidas adotadas pela autoridade e seus agentes dentro da competência e circunscrição, observando o procedimento do CTB. Recolher documento, reter e remover veículo são atos diferentes. O art.270 prevê retenção para regularizar; se não for possível sanar no local, aplica-se a solução prevista nos §§ do artigo e nas condições de segurança. O art.271 disciplina remoção, depósito, restituição, cobrança de despesas e limites temporais; alterações recentes vedam cobrança após período legal de custódia quando inércia do órgão. As medidas não devem ser convertidas em pena antecipada. Referências: CTB, arts. 269–273.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "O art.269 lista medidas adotadas pela autoridade e seus agentes dentro da competência e circunscrição, observando o procedimento do CTB. Recolher documento, reter e remover veículo são atos diferentes. O art.270 prevê retenção para regularizar; se não for possível sanar no local, aplica-se a solução prevista nos §§ do artigo e nas condições de segurança. O art.271 disciplina remoção, depósito, restituição, cobrança de despesas e limites temporais; alterações recentes vedam cobrança após período legal de custódia quando inércia do órgão. As medidas não devem ser convertidas em pena antecipada. Referências: CTB, arts. 269–273."
+      ]
+    },
+    {
+      "id": "ctb-18-cap-02",
+      "title": "2. Retenção, remoção e recolhimento de documentos",
+      "html": "<p>Veículo sem licenciamento, carga excedente e documento irregular acionam medidas distintas. Nas hipóteses de retenção, o saneamento pode ser feito no local; se impossível e veículo oferecer risco, aplica-se a disciplina legal de liberação/remoção. A remoção do art.271 deve ser documentada, com inventário, depósito e restituição ao proprietário/condutor habilitado após pagamento das despesas legalmente exigíveis e regularização. Art.275 prevê transbordo para excesso de carga; a medida não substitui multa. Art.276 fixa tolerância zero para álcool em termos administrativos, segundo critérios técnicos vigentes. Referências: CTB, arts. 270–276.</p><p><strong>Leitura sistemática:</strong> aplique o texto vigente, distinguindo elementos objetivos, sujeito ativo/responsável, exceções e consequência. O enquadramento deve corresponder ao fato provado e à competência do órgão fiscalizador.</p><p><strong>Referências oficiais:</strong> Veículo sem licenciamento, carga excedente e documento irregular acionam medidas distintas. Nas hipóteses de retenção, o saneamento pode ser feito no local; se impossível e veículo oferecer risco, aplica-se a disciplina legal de liberação/remoção. A remoção do art.271 deve ser documentada, com inventário, depósito e restituição ao proprietário/condutor habilitado após pagamento das despesas legalmente exigíveis e regularização. Art.275 prevê transbordo para excesso de carga; a medida não substitui multa. Art.276 fixa tolerância zero para álcool em termos administrativos, segundo critérios técnicos vigentes. Referências: CTB, arts. 270–276.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "Veículo sem licenciamento, carga excedente e documento irregular acionam medidas distintas. Nas hipóteses de retenção, o saneamento pode ser feito no local; se impossível e veículo oferecer risco, aplica-se a disciplina legal de liberação/remoção. A remoção do art.271 deve ser documentada, com inventário, depósito e restituição ao proprietário/condutor habilitado após pagamento das despesas legalmente exigíveis e regularização. Art.275 prevê transbordo para excesso de carga; a medida não substitui multa. Art.276 fixa tolerância zero para álcool em termos administrativos, segundo critérios técnicos vigentes. Referências: CTB, arts. 270–276."
+      ]
+    },
+    {
+      "id": "ctb-18-cap-03",
+      "title": "3. Álcool, exames e sinistros",
+      "html": "<p>Para a fiscalização de álcool, diferencie: teste em etilômetro; exame clínico/perícia; sinais observáveis; recusa; e padrão criminal. A consequência administrativa dos arts.165/165-A depende da lei e da regulamentação, enquanto condenação criminal requer procedimento próprio. Art.277 possui alcance objetivo e protocolos de fiscalização; registrar a oferta, procedimento, resultado e sinais observados. Art.278-A impõe consequência de cassação do documento em hipótese de condenação pelos crimes nele indicados e requer trânsito em julgado, com prazos e efeitos definidos. Art.279-A cuida de remoção/depósito em situações legalmente delimitadas. Referências: CTB, arts. 276–279-A; regulamentação CONTRAN.</p><p><strong>Leitura sistemática:</strong> aplique o texto vigente, distinguindo elementos objetivos, sujeito ativo/responsável, exceções e consequência. O enquadramento deve corresponder ao fato provado e à competência do órgão fiscalizador.</p><p><strong>Referências oficiais:</strong> Para a fiscalização de álcool, diferencie: teste em etilômetro; exame clínico/perícia; sinais observáveis; recusa; e padrão criminal. A consequência administrativa dos arts.165/165-A depende da lei e da regulamentação, enquanto condenação criminal requer procedimento próprio. Art.277 possui alcance objetivo e protocolos de fiscalização; registrar a oferta, procedimento, resultado e sinais observados. Art.278-A impõe consequência de cassação do documento em hipótese de condenação pelos crimes nele indicados e requer trânsito em julgado, com prazos e efeitos definidos. Art.279-A cuida de remoção/depósito em situações legalmente delimitadas. Referências: CTB, arts. 276–279-A; regulamentação CONTRAN.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "Para a fiscalização de álcool, diferencie: teste em etilômetro; exame clínico/perícia; sinais observáveis; recusa; e padrão criminal. A consequência administrativa dos arts.165/165-A depende da lei e da regulamentação, enquanto condenação criminal requer procedimento próprio. Art.277 possui alcance objetivo e protocolos de fiscalização; registrar a oferta, procedimento, resultado e sinais observados. Art.278-A impõe consequência de cassação do documento em hipótese de condenação pelos crimes nele indicados e requer trânsito em julgado, com prazos e efeitos definidos. Art.279-A cuida de remoção/depósito em situações legalmente delimitadas. Referências: CTB, arts. 276–279-A; regulamentação CONTRAN."
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Qual é a diferença funcional entre penalidade e medida administrativa?",
+      "Quando retenção pode ser sanada no local e quando pode haver remoção?",
+      "A recusa ao etilômetro equivale a condenação criminal por embriaguez?",
+      "Que documentação deve acompanhar a remoção e restituição do veículo?",
+      "Qual pressuposto específico se aplica à consequência prevista no art. 278-A?"
+    ],
+    "scope": "Revisão Guiada — M18"
+  },
+  "reviewCheckItems": [
+    "Qual é a diferença funcional entre penalidade e medida administrativa?",
+    "Quando retenção pode ser sanada no local e quando pode haver remoção?",
+    "A recusa ao etilômetro equivale a condenação criminal por embriaguez?",
+    "Que documentação deve acompanhar a remoção e restituição do veículo?",
+    "Qual pressuposto específico se aplica à consequência prevista no art. 278-A?"
+  ]
+}
