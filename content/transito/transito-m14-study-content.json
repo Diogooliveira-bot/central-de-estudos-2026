@@ -1,0 +1,144 @@
+{
+  "id": "ctb-14",
+  "uid": "transito-ctb-14",
+  "title": "Infrações relacionadas aos condutores",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "162",
+      "163",
+      "164",
+      "165",
+      "165-A",
+      "165-B",
+      "165-C",
+      "165-D",
+      "166",
+      "167",
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "176",
+      "177",
+      "178",
+      "179",
+      "180"
+    ],
+    "coverageMap": [
+      [
+        "162–164",
+        "cap-01"
+      ],
+      [
+        "165–165-D",
+        "cap-02"
+      ],
+      [
+        "166–170",
+        "cap-03"
+      ],
+      [
+        "171–180",
+        "cap-04"
+      ]
+    ],
+    "note": "Escopo distribuído conforme inventário granular do CTB. Conteúdo pedagógico do módulo, sem declarar auditoria individual de todos os incisos e redações históricas além dos pontos expressamente identificados."
+  },
+  "review": [
+    {
+      "id": "ctb-14-cap-01",
+      "title": "Habilitação, categoria e responsabilidade pela entrega",
+      "html": "<section><h3>Habilitação, categoria e responsabilidade pela entrega</h3><p>O art. 162 diferencia conduzir sem habilitação/ACC, com documento suspenso ou cassado, com categoria incompatível, documento vencido além de 30 dias, sem lentes/adaptações obrigatórias e sem cursos exigidos. A classificação e as consequências variam: podem incluir multa multiplicada, suspensão, retenção do veículo até apresentação de condutor habilitado ou recolhimento do documento. Os arts. 163 e 164 alcançam, respectivamente, entregar e permitir a direção a pessoa em situação irregular, com responsabilidade própria do proprietário/possuidor. Não basta que o veículo esteja irregular: é necessário enquadrar a conduta do agente. <strong>Referências:</strong> CTB, arts. 162–164.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 162 a 164 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 162 a 164"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-02",
+      "title": "Álcool, recusa e regras de segurança",
+      "html": "<section><h3>Álcool, recusa e regras de segurança</h3><p>Art. 165: conduzir sob influência de álcool ou substância psicoativa, com infração gravíssima, multa multiplicada por dez e suspensão por 12 meses, além de recolhimento da habilitação e retenção até apresentação de condutor habilitado. Reincidência em 12 meses dobra a multa. Art. 165-A: recusar teste, exame clínico, perícia ou outro procedimento previsto no art. 277 produz consequências administrativas próprias, sem equivaler automaticamente a prova criminal da embriaguez. Arts. 165-B a 165-D cobrem situações documentais e de exame toxicológico para categorias profissionais, nos termos legais vigentes; os prazos e destinatários devem ser conferidos por inciso e regulamentação atual. A fiscalização deve registrar a oferta/recusa e o procedimento realizado. <strong>Referências:</strong> CTB, arts. 165–165-D e 276–277; Resolução CONTRAN de alcoolemia.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 165 a 165-D, 276 e 277 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 165 a 165-D, 276 e 277"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-03",
+      "title": "Dever de segurança e comportamento do condutor",
+      "html": "<section><h3>Dever de segurança e comportamento do condutor</h3><p>Os arts. 166 a 170 tratam de confiar/entregar direção a pessoa sem condições, falta de cinto, transporte irregular de criança, condução sem atenção e ameaça a pedestres/veículos. A gravidade muda conforme a conduta; o art. 170 prevê sanção elevada e suspensão quando o condutor ameaça usuários vulneráveis. O agente deve descrever os elementos observados — por exemplo, ausência de cinto efetivamente usado, criança sem dispositivo apropriado ou manobra que gere ameaça — evitando inferir um tipo apenas pelo risco abstrato. <strong>Referências:</strong> CTB, arts. 166–170; arts. 64–65.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 166 a 170, 64 e 65 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 166 a 170, 64 e 65"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-04",
+      "title": "Condutas diversas, sinistros e socorro",
+      "html": "<section><h3>Condutas diversas, sinistros e socorro</h3><p>Arts. 171–175 envolvem uso de veículo para arremessar água/detritos, ameaça a pedestres, deixar de indicar manobra, disputa e exibição de perícia/manobra perigosa. Arts. 176–178 diferenciam deveres do condutor envolvido em sinistro com vítima — socorro, prevenção de perigo, preservação do local, remoção quando determinada e identificação — de deveres em sinistro sem vítima. Art. 177 pune deixar de prestar socorro quando solicitado pela autoridade/agente; art. 178 trata de não remover veículo quando necessário à segurança e fluidez. Arts. 179–180 regulam reparo na via e veículo imobilizado por falta de combustível. Penalidade administrativa não substitui eventual responsabilidade penal. <strong>Referências:</strong> CTB, arts. 171–180; arts. 302–304.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 171 a 180 e 302 a 304 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 171 a 180 e 302 a 304"
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-14-cap-01",
+      "title": "1. Habilitação, categoria e responsabilidade pela entrega",
+      "html": "<p>O art. 162 diferencia conduzir sem habilitação/ACC, com documento suspenso ou cassado, com categoria incompatível, documento vencido além de 30 dias, sem lentes/adaptações obrigatórias e sem cursos exigidos. A classificação e as consequências variam: podem incluir multa multiplicada, suspensão, retenção do veículo até apresentação de condutor habilitado ou recolhimento do documento. Os arts. 163 e 164 alcançam, respectivamente, entregar e permitir a direção a pessoa em situação irregular, com responsabilidade própria do proprietário/possuidor. Não basta que o veículo esteja irregular: é necessário enquadrar a conduta do agente. <strong>Referências:</strong> CTB, arts. 162–164. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.Art.162: inciso I sem CNH/PPD/ACC (gravíssima com multa multiplicada); II com suspensão/cassação; III categoria diferente; V CNH vencida há mais de 30 dias; VI sem lentes/adaptação/veículo adequado; IV documento de categoria vencida? (consultar redação vigente do inciso). Regra de retenção até condutor habilitado aparece em hipóteses específicas. O art.163 pune entregar a direção; o art.164, permitir que pessoa sem condições conduza.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 162 a 164; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 162 a 164"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-02",
+      "title": "2. Álcool, recusa e regras de segurança",
+      "html": "<p>Art. 165: conduzir sob influência de álcool ou substância psicoativa, com infração gravíssima, multa multiplicada por dez e suspensão por 12 meses, além de recolhimento da habilitação e retenção até apresentação de condutor habilitado. Reincidência em 12 meses dobra a multa. Art. 165-A: recusar teste, exame clínico, perícia ou outro procedimento previsto no art. 277 produz consequências administrativas próprias, sem equivaler automaticamente a prova criminal da embriaguez. Arts. 165-B a 165-D cobrem situações documentais e de exame toxicológico para categorias profissionais, nos termos legais vigentes; os prazos e destinatários devem ser conferidos por inciso e regulamentação atual. A fiscalização deve registrar a oferta/recusa e o procedimento realizado. <strong>Referências:</strong> CTB, arts. 165–165-D e 276–277; Resolução CONTRAN de alcoolemia. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.Arts.165 e 165-A são infrações autônomas com consequência administrativa correspondente, inclusive multiplicador dez e suspensão por 12 meses. A recusa a procedimento previsto no art.277 aciona consequências administrativas sem, por si, estabelecer crime ou provar concentração de álcool. Arts.165-B–D devem ser aplicados somente às categorias e prazos indicados pelo texto vigente; alterações recentes tornam desatualizados materiais anteriores.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 165 a 165-D, 276 e 277; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 165 a 165-D, 276 e 277"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-03",
+      "title": "3. Dever de segurança e comportamento do condutor",
+      "html": "<p>Os arts. 166 a 170 tratam de confiar/entregar direção a pessoa sem condições, falta de cinto, transporte irregular de criança, condução sem atenção e ameaça a pedestres/veículos. A gravidade muda conforme a conduta; o art. 170 prevê sanção elevada e suspensão quando o condutor ameaça usuários vulneráveis. O agente deve descrever os elementos observados — por exemplo, ausência de cinto efetivamente usado, criança sem dispositivo apropriado ou manobra que gere ameaça — evitando inferir um tipo apenas pelo risco abstrato. <strong>Referências:</strong> CTB, arts. 166–170; arts. 64–65. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.Arts.166–170 variam entre permitir condução perigosa, falta de cinto, transporte de criança, desatenção e ameaça. Art.168 é gravíssima, retenção até sanar e apresentação de responsável quando pertinente. Art.170 tem multa, suspensão e retenção. Para criança, aplicar art.64 e regulamentação; exceções regulamentares não podem ser ampliadas por analogia.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 166 a 170, 64 e 65; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 166 a 170, 64 e 65"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-04",
+      "title": "4. Condutas diversas, sinistros e socorro",
+      "html": "<p>Arts. 171–175 envolvem uso de veículo para arremessar água/detritos, ameaça a pedestres, deixar de indicar manobra, disputa e exibição de perícia/manobra perigosa. Arts. 176–178 diferenciam deveres do condutor envolvido em sinistro com vítima — socorro, prevenção de perigo, preservação do local, remoção quando determinada e identificação — de deveres em sinistro sem vítima. Art. 177 pune deixar de prestar socorro quando solicitado pela autoridade/agente; art. 178 trata de não remover veículo quando necessário à segurança e fluidez. Arts. 179–180 regulam reparo na via e veículo imobilizado por falta de combustível. Penalidade administrativa não substitui eventual responsabilidade penal. <strong>Referências:</strong> CTB, arts. 171–180; arts. 302–304. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.O art.176 tem multa multiplicada e suspensão pelas omissões listadas após sinistro com vítima; art.177 é deixar de prestar socorro quando solicitado; art.178 cuida de remover veículo de sinistro sem vítima quando necessário à segurança e fluidez. Arts.179 e 180 são infrações distintas de reparo em via e falta de combustível. Incidência penal depende de elementos do tipo criminal e não é automática.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 171 a 180 e 302 a 304; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 171 a 180 e 302 a 304"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Como se diferenciam conduzir sem habilitação, entregar e permitir a direção?",
+      "Quais consequências administrativas estão associadas ao art. 165 e como a recusa do art. 165-A se distingue?",
+      "Quais deveres específicos recaem sobre o condutor envolvido em sinistro com vítima?",
+      "Que diferença existe entre os arts. 177 e 178?",
+      "Por que a fiscalização deve descrever fatos observáveis ao enquadrar os arts. 166–170?"
+    ],
+    "scope": "Revisão Guiada — M14"
+  },
+  "reviewCheckItems": [
+    "Como se diferenciam conduzir sem habilitação, entregar e permitir a direção?",
+    "Quais consequências administrativas estão associadas ao art. 165 e como a recusa do art. 165-A se distingue?",
+    "Quais deveres específicos recaem sobre o condutor envolvido em sinistro com vítima?",
+    "Que diferença existe entre os arts. 177 e 178?",
+    "Por que a fiscalização deve descrever fatos observáveis ao enquadrar os arts. 166–170?"
+  ]
+}
