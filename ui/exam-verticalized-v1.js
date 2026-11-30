@@ -268,7 +268,7 @@
   function readComplete(t){
     const id=t.subjectId,n=moduleNumber(t);if(!n)return false;
     const nn=padded(n),data=global.CentralHomeProgressData||{},read100=k=>Number(storageValue(k))>=100;
-    if(id==='amc'&&/^(?:ethics|traffic|admin|info)-m\d{2}$/.test(t.moduleId)){const course=t.moduleId,mode=course==='ethics-m02'?'complete':'review',count=course==='traffic-m01'?8:course==='traffic-m02'?6:course==='traffic-m03'?4:course==='traffic-m04'?5:course==='admin-m01'?3:course==='info-m01'?2:8;return Array.from({length:count},(_,i)=>storageValue('central-v6:amc:'+course+':'+mode+':chapter:'+i+':read')==='1').every(Boolean);}
+    if(id==='amc'&&/^(?:ethics|traffic|admin|info)-m\d{2}$/.test(t.moduleId)){const course=t.moduleId,mode=course==='ethics-m02'?'complete':'review',count=course==='traffic-m01'?8:course==='traffic-m02'?6:course==='traffic-m03'?4:course==='traffic-m04'?5:course==='admin-m01'?3:course==='info-m01'?2:8;return Array.from({length:count},(_,i)=>{const read=c=>storageValue('central-v6:amc:'+c+':'+mode+':chapter:'+i+':read')==='1';return read(course)||(course==='ethics-m02'&&read('ethics-m01'));}).every(Boolean);}
     if(id==='cf'){const m=storageJson('central-v6:cf-native-v2').modules?.[n];return m?.completeRead===true||storageJson('cf_tjce_fcc_guided_v23').weeks?.['w'+n]?.reading===true;}
     if(id==='adm'){const uid=data.admModuleIds?.[n-1]||actualTarget(t).moduleId;return read100('central-v6:adm-native:'+uid+':complete:read');}
     if(id==='cpc'){const prefix=n===8?'central-v6:cpc-m08:':'central-v6:native-reader:cpc:cpc'+n+':chapter:';return completeChapters(data.cpc?.['m'+nn]?.chapters?.complete,prefix+'complete:');}

@@ -144,29 +144,54 @@ test('selecionar AMC mostra suas matérias específicas, oculta as demais e rest
   dom.window.close();
 });
 
-test('Ética abre página própria com opções de revisão e conteúdo completo',async()=>{
+test('AMC abre módulos de Ética e Trânsito com as ações do padrão nativo',async()=>{
   const {dom}=setup(),w=dom.window;
+  w.HTMLElement.prototype.scrollIntoView=()=>{};
   w.requestAnimationFrame=(callback)=>{callback();return 1;};
   w.eval(focusNavigationSource);
   w.document.dispatchEvent(new w.Event('DOMContentLoaded'));
   await settle(w);
   w.CentralStudyObjectives.setActive('exam-catalog-amc-fortaleza-cargo-1');
   await settle(w);
-  w.document.querySelector('#subjects [data-amc-exam-shortcut="amc-etica"] .subject-head').click();
-  await settle(w);
-  assert.equal(w.BaseCompletaFocusNavigation.state.subject,'amc-etica');
-  const modules=[...w.document.querySelectorAll('#bcFocusModules .bc-focus-module-card')];
-  assert.equal(modules.length,2);
-  assert.match(modules[0].textContent,/Revisão Guiada/);
-  assert.match(modules[1].textContent,/Conteúdo Completo/);
-  let opened='';
-  w.CentralStudyObjectives.openAmcCourse=async id=>{opened=id;return true;};
-  modules[0].click();
-  await settle(w);
-  assert.equal(opened,'ethics-m01');
-  modules[1].click();
-  await settle(w);
-  assert.equal(opened,'ethics-m02');
+  const calls=[];
+  w.CentralStudyObjectives.openAmcCourse=async(id,mode)=>{calls.push([id,mode]);return true;};
+  w.CentralStudyObjectives.openAmcQuestions=async(id,mode)=>{calls.push([id,'questions',mode]);return true;};
+  const navigation=w.BaseCompletaFocusNavigation;
+  for(const [subject,ids] of [['amc-etica',['ethics-m01']],['amc-transito',['traffic-m01','traffic-m02','traffic-m03','traffic-m04']]]){
+    navigation.backToSubjects();
+    w.document.querySelector('#subjects [data-amc-exam-shortcut="'+subject+'"] .subject-head').click();
+    await settle(w);
+    assert.equal(navigation.state.subject,subject);
+    for(let i=0;i<ids.length;i++){
+      const modules=[...w.document.querySelectorAll('#bcFocusModules .bc-focus-module-card')];
+      assert.equal(modules.length,ids.length);
+      modules[i].click();
+      await settle(w);
+      assert.equal(navigation.state.stage,'reading');
+      assert.equal(navigation.state.moduleKey,ids[i]);
+      const page=w.document.querySelector('#subjects [data-amc-module="'+ids[i]+'"]');
+      assert.ok(page);
+      assert.match(page.textContent,/Como estudar este módulo/);
+      assert.match(page.textContent,/Versão de revisão/);
+      assert.match(page.textContent,/Teoria completa/);
+      assert.match(page.textContent,/Lei em Dia/);
+      assert.match(page.textContent,/Filtros Qconcursos/);
+      assert.match(page.textContent,/ainda está em validação/);
+      for(const action of ['review','complete','law','questions-review']){
+        const button=page.querySelector('[data-amc-page-action="'+action+'"]');
+        assert.ok(button,action);
+        button.click();
+        assert.deepEqual(calls.at(-1),action==='questions-review'?[ids[i],'questions','review']:[ids[i],action]);
+      }
+      await new Promise(resolve=>w.setTimeout(resolve,110));
+      navigation.backToModules();
+      await settle(w);
+    }
+  }
+  assert.equal(calls.length,20);
+  await new Promise(resolve=>w.setTimeout(resolve,110));
+  w.document.getElementById('disciplineGrid').__studyObjectiveGridObserver?.disconnect();
+  w.document.querySelector('#subjects').__studyObjectiveObserver?.disconnect();
   dom.window.close();
 });
 
