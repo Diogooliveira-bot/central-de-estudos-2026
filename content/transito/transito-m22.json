@@ -26,7 +26,7 @@
       {
         "number": "24/1998",
         "status": "Revogada a partir de 01/01/2025 pela Res. 968/2022; alterada pela Res. 581/2016",
-        "subject": "placas de experiência; confirmar escopo no consolidado",
+        "subject": "critério de identificação veicular (art. 114 do CTB): VIN/identificadores, não placas",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
       },
       {
@@ -74,11 +74,11 @@
     {
       "id": "ctb-22-cap-01",
       "title": "1. Registro, identificação e procedência",
-      "html": "<section><h3>Registro, identificação e procedência</h3><p>O registro inicial e as alterações seguem CTB arts. 120–129 e a regulamentação vigente. O art. 123 define hipóteses de expedição de novo CRV; no caso de transferência, o adquirente deve adotar as providências no prazo legal, sob consequência do art. 233. Alteração de característica requer autorização prévia, inspeção/certificação quando prevista e atualização cadastral. A fiscalização verifica identidade física, sinais identificadores, compatibilidade com cadastro e documentação eletrônica. A placa Mercosul e o sistema de estampagem são tratados pela regulamentação atual; não se presume que toda irregularidade documental seja falsidade criminal: a subsunção depende da conduta e prova.</p></section>",
+      "html": "<section><h3>Registro, identificação e procedência</h3><p>O registro inicial e as alterações seguem CTB arts. 120–129 e a regulamentação vigente. O art. 123 define hipóteses de expedição de novo CRV; no caso de transferência, o adquirente deve adotar as providências no prazo legal, sob consequência do art. 233. Alteração de característica requer autorização prévia, inspeção/certificação quando prevista e atualização cadastral. A fiscalização verifica identidade física, sinais identificadores, compatibilidade com cadastro e documentação eletrônica. A identificação veicular (VIN e demais identificadores) é disciplinada pela Res. 968/22, que substituiu a Res. 24/98 desde 1º/1/2025; placas e estampagem são matéria distinta, disciplinada pela Res. 969/22; não se presume que toda irregularidade documental seja falsidade criminal: a subsunção depende da conduta e prova.</p></section>",
       "references": [
         "CTB arts. 114–119 e 120–129",
-        "Res. 968/2022 (identificação veicular) e Res. 969/2022 (placas)",
-        "Lei nº 14.071/2020; Res. CONTRAN 1.027/2026",
+        "Res. 968/2022 (identificação veicular; sucessora da 24/1998) e Res. 969/2022 (placas)",
+        "Res. 1.027/2026 (registro e transferência)",
         "Índice oficial CONTRAN"
       ]
     },
