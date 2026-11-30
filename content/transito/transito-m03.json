@@ -1,0 +1,93 @@
+{
+  "id": "ctb-03",
+  "uid": "transito-ctb-03",
+  "title": "Circulação, preferência e ultrapassagem",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "content_in_progress",
+  "sources": [
+    {
+      "title": "Lei nº 9.503/1997 — CTB compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-11-30",
+      "scope": "arts. 26 a 42, 44 a 45"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "26 a 42",
+      "44 a 45"
+    ],
+    "articleProvisions": [
+      "Arts. 26 a 42",
+      "Arts. 44 a 45"
+    ],
+    "note": "Escopo do módulo organizado pela biblioteca compartilhada; regras específicas de infrações e procedimentos são estudadas nos módulos próprios."
+  },
+  "review": [
+    {
+      "id": "ctb-03-cap-01",
+      "title": "Deveres gerais de circulação",
+      "html": "<section><p>Os usuários das vias devem evitar atos que criem perigo ou obstáculo e não devem lançar ou abandonar objetos na via. O condutor deve manter domínio do veículo, dirigir com atenção e cuidados indispensáveis à segurança. Antes de iniciar qualquer manobra, precisa certificar-se de que pode executá-la sem risco para os demais usuários.<p><strong>Exemplo:</strong> entrar numa faixa de rolamento a partir de estacionamento exige observar quem já circula e sinalizar a intenção; a preferência não autoriza manobra abrupta.</p><p><strong>Ideia-chave:</strong> segurança e previsibilidade orientam a conduta, mas cada situação também deve ser lida com a regra específica de preferência, conversão ou ultrapassagem.</p></p></section>",
+      "references": [
+        "CTB, 26 a 42; 44 a 45."
+      ]
+    },
+    {
+      "id": "ctb-03-cap-02",
+      "title": "Preferência e cruzamentos",
+      "html": "<section><p>Em regra, a circulação ocorre pelo lado direito, ressalvadas as exceções sinalizadas. Em cruzamento não sinalizado, o CTB estabelece critérios de preferência: em rodovia, tem preferência quem nela estiver circulando; em rotatória, quem já estiver circulando por ela; nos demais casos, o veículo que vier pela direita do condutor. Veículos precedidos de batedores, socorro, polícia, fiscalização e operação de trânsito têm prioridade de passagem quando observadas as condições legais, inclusive sinalização sonora e luminosa quando exigida.<p><strong>Exemplo urbano:</strong> numa rotatória sem sinalização específica, o veículo que já circula nela tem preferência perante o que pretende ingressar.</p><p><strong>Pegadinha:</strong> preferência não equivale a autorização para ignorar cautela, sinalização ou dever de reduzir a velocidade.</p></p></section>",
+      "references": [
+        "CTB, 26 a 42; 44 a 45."
+      ]
+    },
+    {
+      "id": "ctb-03-cap-03",
+      "title": "Passagem e ultrapassagem",
+      "html": "<section><p>Ultrapassagem exige verificar distância e visibilidade suficientes, sinalizar e concluir sem criar perigo. Como regra, ocorre pela esquerda; há exceções legais, como quando o veículo da frente sinaliza conversão à esquerda. Em cruzamentos e suas proximidades, a ultrapassagem é vedada, ressalvadas as hipóteses legais. Antes de ultrapassar, o condutor deve certificar-se de que nenhum veículo atrás iniciou manobra e de que o veículo à frente não indicou intenção de ultrapassar ou desviar.<p><strong>Distinção do Anexo I:</strong> passar à frente de veículo mais lento em faixa distinta é “passagem por outro veículo”; ultrapassagem envolve sair e retornar à faixa de origem para passar à frente.</p><p><strong>Referências:</strong> CTB, arts. 26 a 42 e 44 a 45; Anexo I.</p></p></section>",
+      "references": [
+        "CTB, 26 a 42; 44 a 45."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-03-cap-01",
+      "title": "Deveres gerais de circulação",
+      "html": "<section><p>Os usuários das vias devem evitar atos que criem perigo ou obstáculo e não devem lançar ou abandonar objetos na via. O condutor deve manter domínio do veículo, dirigir com atenção e cuidados indispensáveis à segurança. Antes de iniciar qualquer manobra, precisa certificar-se de que pode executá-la sem risco para os demais usuários.<p><strong>Exemplo:</strong> entrar numa faixa de rolamento a partir de estacionamento exige observar quem já circula e sinalizar a intenção; a preferência não autoriza manobra abrupta.</p><p><strong>Ideia-chave:</strong> segurança e previsibilidade orientam a conduta, mas cada situação também deve ser lida com a regra específica de preferência, conversão ou ultrapassagem.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 26 a 42; 44 a 45."
+      ]
+    },
+    {
+      "id": "ctb-03-cap-02",
+      "title": "Preferência e cruzamentos",
+      "html": "<section><p>Em regra, a circulação ocorre pelo lado direito, ressalvadas as exceções sinalizadas. Em cruzamento não sinalizado, o CTB estabelece critérios de preferência: em rodovia, tem preferência quem nela estiver circulando; em rotatória, quem já estiver circulando por ela; nos demais casos, o veículo que vier pela direita do condutor. Veículos precedidos de batedores, socorro, polícia, fiscalização e operação de trânsito têm prioridade de passagem quando observadas as condições legais, inclusive sinalização sonora e luminosa quando exigida.<p><strong>Exemplo urbano:</strong> numa rotatória sem sinalização específica, o veículo que já circula nela tem preferência perante o que pretende ingressar.</p><p><strong>Pegadinha:</strong> preferência não equivale a autorização para ignorar cautela, sinalização ou dever de reduzir a velocidade.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 26 a 42; 44 a 45."
+      ]
+    },
+    {
+      "id": "ctb-03-cap-03",
+      "title": "Passagem e ultrapassagem",
+      "html": "<section><p>Ultrapassagem exige verificar distância e visibilidade suficientes, sinalizar e concluir sem criar perigo. Como regra, ocorre pela esquerda; há exceções legais, como quando o veículo da frente sinaliza conversão à esquerda. Em cruzamentos e suas proximidades, a ultrapassagem é vedada, ressalvadas as hipóteses legais. Antes de ultrapassar, o condutor deve certificar-se de que nenhum veículo atrás iniciou manobra e de que o veículo à frente não indicou intenção de ultrapassar ou desviar.<p><strong>Distinção do Anexo I:</strong> passar à frente de veículo mais lento em faixa distinta é “passagem por outro veículo”; ultrapassagem envolve sair e retornar à faixa de origem para passar à frente.</p><p><strong>Referências:</strong> CTB, arts. 26 a 42 e 44 a 45; Anexo I.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 26 a 42; 44 a 45."
+      ]
+    }
+  ],
+  "reviewCheckItems": [
+    "Explique com suas palavras o núcleo de circulação, preferência e ultrapassagem.",
+    "Dê um exemplo prático de aplicação dos arts. 26 a 42 e 44 a 45.",
+    "Qual exceção ou distinção do módulo exige atenção para não generalizar a regra?"
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Explique com suas palavras o núcleo de circulação, preferência e ultrapassagem.",
+      "Dê um exemplo prático de aplicação dos arts. 26 a 42 e 44 a 45.",
+      "Qual exceção ou distinção do módulo exige atenção para não generalizar a regra?"
+    ]
+  }
+}
