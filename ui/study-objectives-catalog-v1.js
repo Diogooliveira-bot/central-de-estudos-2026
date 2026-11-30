@@ -164,6 +164,21 @@
       title:'Guarda Municipal de Fortaleza (GMF)',
       description:'Referência: edital de 2023. Não confundir com novo edital publicado.',
       subjectIds:['pt','rlm','info','cf','adm','penal','cpp']},
+    {id:'exam-catalog-amc-fortaleza-cargo-1',area:'transito',
+      title:'AMC Fortaleza — Agente Municipal de Operação e Fiscalização de Trânsito',
+      description:'Pré-edital. Programa de referência do Edital nº 172/2023 e aditivos; novo edital não confirmado.',
+      subjectIds:['pt','rlm','cf','adm','info','penal','cpp'],
+      onlyExamSubjects:true,
+      examSubjects:[
+        {id:'amc-pt',title:'Língua Portuguesa',subjectId:'pt',status:'available',note:'80 de 80 assuntos do edital de referência verificados e vinculados.'},
+        {id:'amc-rlm',title:'Raciocínio Lógico',subjectId:'rlm',status:'available',note:'Conteúdo verificado e vinculado ao Edital Vertical da AMC.'},
+        {id:'amc-info',title:'Noções de Informática',subjectId:'info',status:'available',note:'Conteúdo verificado e vinculado ao Edital Vertical da AMC.'},
+        {id:'amc-adm',title:'Noções de Direito Administrativo',subjectId:'adm',status:'available',note:'Conteúdo verificado, incluindo o Estatuto dos Servidores de Fortaleza.'},
+        {id:'amc-cf',title:'Noções de Direito Constitucional',subjectId:'cf',status:'available',note:'Cinco tópicos vinculados a módulos existentes.'},
+        {id:'amc-penal',title:'Noções de Direito Penal e Processual Penal',subjectId:'penal',status:'available',note:'Conteúdo verificado e vinculado ao Edital Vertical da AMC.'},
+        {id:'amc-etica',title:'Noções de Ética',subjectId:'amc-etica',status:'available',note:'Revisão Guiada e Conteúdo Completo próprios, com referência ao Código de Ética Municipal.'},
+        {id:'amc-transito',title:'Legislação de Trânsito',subjectId:'amc-transito',status:'available',note:'CTB e normas do edital histórico foram conferidos, com atualização de vigência.'},
+      ]},
     {id:'exam-tjpa-em-preparacao',area:'judiciaria',
       title:'TJPA — Pará',description:'Edital para organização dos estudos: em preparação.',
       subjectIds:[]},
@@ -177,6 +192,7 @@
       id:exam.id,type:'exam',group:'Por edital',area:exam.area,
       title:exam.title,shortLabel:exam.title,description:exam.description,
       subjectIds:exam.subjectIds.slice(),examSubjects:exam.examSubjects || [],
+      onlyExamSubjects:exam.onlyExamSubjects === true,
     };
   }
   global.CentralStudyObjectiveCatalog = Object.freeze({

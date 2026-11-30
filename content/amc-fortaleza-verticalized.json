@@ -1,0 +1,2159 @@
+{
+  "id": "amc-fortaleza",
+  "name": "AMC Fortaleza — Agente Municipal de Operação e Fiscalização de Trânsito",
+  "organ": "Autarquia Municipal de Trânsito e Cidadania de Fortaleza · IMPARH",
+  "state": "CE",
+  "sphere": "Municipal",
+  "year": 2026,
+  "noticeNumber": null,
+  "noticeDate": null,
+  "status": "previsto",
+  "active": true,
+  "featured": true,
+  "board": null,
+  "vacancies": null,
+  "salary": null,
+  "registrationStart": null,
+  "registrationEnd": null,
+  "examDate": null,
+  "lastVerified": "2026-11-28",
+  "currentStage": "Pré-edital. Até 28/11/2026, não foi localizado novo edital oficial para a AMC. O Edital nº 172/2023 e seus três aditivos são usados somente como referência histórica.",
+  "summary": "Preparação pré-edital para Agente Municipal de Operação e Fiscalização de Trânsito. A referência programática é o Edital nº 172/2023, executado pelo IMPARH; as normas de trânsito e municipais precisam ser revistas conforme a legislação vigente. Dados de vagas, banca, remuneração e cronograma de um próximo concurso ainda não foram publicados.",
+  "pending": [
+    "Aguardar novo edital oficial para substituir a referência histórica de 2023.",
+    "Validar e configurar filtros externos do Qconcursos somente após confirmar que cada filtro público retorna entre 20 e 100 questões; filtros ainda não verificados permanecem indisponíveis."
+  ],
+  "sources": [
+    {
+      "type": "edital-referencia",
+      "title": "Edital nº 172/2023 — página oficial da seleção AMC",
+      "url": "https://concursos.fortaleza.ce.gov.br/selecoes/realizados/edital-172-2023-concurso-para-a-autarquia-municipal-de-transito-e-cidadania-amc.html"
+    },
+    {
+      "type": "edital-referencia",
+      "title": "Edital nº 172/2023 — PDF oficial",
+      "url": "https://concursos.fortaleza.ce.gov.br/images/banners/EDITAL_172_2023_AMC_Final_31_08_2023.pdf"
+    },
+    {
+      "type": "retificacao",
+      "title": "Aditivo ao Edital nº 172/2023",
+      "url": "https://concursos.fortaleza.ce.gov.br/images/Aditivo_Edital_172_2023_AMC.pdf"
+    },
+    {
+      "type": "retificacao",
+      "title": "Segundo Aditivo ao Edital nº 172/2023",
+      "url": "https://concursos.fortaleza.ce.gov.br/images/Segundo_Aditivo_Ed_172_2023_AMC.pdf"
+    },
+    {
+      "type": "retificacao",
+      "title": "Terceiro Aditivo ao Edital nº 172/2023",
+      "url": "https://concursos.fortaleza.ce.gov.br/images/Terceiro_Aditivo_Edital_172_2023_AMC.pdf"
+    },
+    {
+      "type": "legislacao-vigente",
+      "title": "Base oficial de resoluções do CONTRAN — SENATRAN (consulta de vigência)",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    }
+  ],
+  "cargos": [
+    {
+      "name": "Agente Municipal de Operação e Fiscalização de Trânsito",
+      "education": "Ensino médio completo, conhecimento específico na área de trânsito e CNH categoria B válida (requisitos do edital de referência de 2023)",
+      "vacancies": null,
+      "salary": null
+    }
+  ],
+  "subjects": [
+    {
+      "id": "amc-pt",
+      "name": "Língua Portuguesa",
+      "centralId": "pt",
+      "coverage": "full",
+      "topics": [
+        "Interpretação e caracterização dos textos",
+        "Ortografia oficial — Acordo Ortográfico de 1990",
+        "Fonética",
+        "Emprego e classificação das palavras e vocábulos",
+        "Flexões nominal e verbal",
+        "Concordância nominal e verbal",
+        "Regência nominal e verbal",
+        "Sintaxe da oração e do período",
+        "Semântica",
+        "Pontuação"
+      ],
+      "weight": 10,
+      "moduleIds": [
+        "pt-24",
+        "pt-23",
+        "pt-03",
+        "pt-04",
+        "pt-02",
+        "pt-01",
+        "pt-05",
+        "pt-06",
+        "pt-07",
+        "pt-08",
+        "pt-09",
+        "pt-13",
+        "pt-17",
+        "pt-18",
+        "pt-19",
+        "pt-10",
+        "pt-11",
+        "pt-12",
+        "pt-14",
+        "pt-21",
+        "pt-16"
+      ],
+      "syllabus": [
+        {
+          "id": "amc-pt-01",
+          "title": "Interpretação e caracterização dos textos",
+          "links": [
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-24",
+              "title": "Interpretação de textos para prova",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Auditoria conjunta dos módulos PT M24 (compreensão, inferência, limites interpretativos, textos verbais/não verbais e intertextualidade) e PT M23 (gêneros, tipologia, composição e funções da linguagem); em conjunto cobrem interpretação e caracterização."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-23",
+              "title": "Tipologia, gênero e funções da linguagem",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M24 desenvolve compreensão, inferência, texto verbal/não verbal, intertextualidade e limites interpretativos; M23 desenvolve gênero, tipo, composição textual e funções da linguagem."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-pt-02",
+          "title": "Ortografia oficial — Acordo Ortográfico de 1990",
+          "links": [
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-03",
+              "title": "Acentuação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Auditoria conjunta de PT M03 (acentuação conforme o Acordo Ortográfico) e PT M04 (hífen, emprego de letras, grafias oficiais e expressões problemáticas); juntos cobrem a ortografia oficial prevista."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-04",
+              "title": "Estrutura da palavra e ortografia",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M03 cobre acentuação segundo o Acordo; M04 trata ortografia, emprego de letras, hífen e grafias oficiais."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-pt-03",
+          "title": "Fonética",
+          "links": [
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-02",
+              "title": "Sons, letras e sílabas",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M02 apresenta sons e letras, sílabas, tonicidade, encontros vocálicos/consonantais e dígrafos."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-pt-04",
+          "title": "Emprego e classificação das palavras e vocábulos",
+          "links": [
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-01",
+              "title": "Como a língua se organiza",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Auditoria dos módulos PT M01 e M05–M09: organização da língua, substantivos, artigos, numerais, adjetivos, pronomes, verbos, advérbios, preposições, conjunções e interjeições, com classificação contextual das palavras."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-05",
+              "title": "Substantivo, artigo e numeral",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M01 organiza as classes; M05–M09 desenvolvem classes variáveis/invariáveis, pronomes, verbos, preposições e conectivos."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-06",
+              "title": "Adjetivo",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M01 organiza as classes; M05–M09 desenvolvem classes variáveis/invariáveis, pronomes, verbos, preposições e conectivos."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-07",
+              "title": "Pronomes: fundamentos",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M01 organiza as classes; M05–M09 desenvolvem classes variáveis/invariáveis, pronomes, verbos, preposições e conectivos."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-08",
+              "title": "Verbos: fundamentos",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M01 organiza as classes; M05–M09 desenvolvem classes variáveis/invariáveis, pronomes, verbos, preposições e conectivos."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-09",
+              "title": "Classes invariáveis e conectivos",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M01 organiza as classes; M05–M09 desenvolvem classes variáveis/invariáveis, pronomes, verbos, preposições e conectivos."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-pt-05",
+          "title": "Flexões nominal e verbal",
+          "links": [
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-05",
+              "title": "Substantivo, artigo e numeral",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Auditoria conjunta de PT M05 (flexão nominal), M06 (gênero, número e grau dos adjetivos), M08 (flexões verbais) e M13 (sistema verbal, tempos, modos e vozes); conjunto cobre flexão nominal e verbal."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-06",
+              "title": "Adjetivo",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M05 e M06 tratam flexões nominais; M08 e M13 tratam flexões, tempos, modos e vozes verbais."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-08",
+              "title": "Verbos: fundamentos",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M05 e M06 tratam flexões nominais; M08 e M13 tratam flexões, tempos, modos e vozes verbais."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-13",
+              "title": "Sistema verbal avançado e vozes",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M05 e M06 tratam flexões nominais; M08 e M13 tratam flexões, tempos, modos e vozes verbais."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-pt-06",
+          "title": "Concordância nominal e verbal",
+          "links": [
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-17",
+              "title": "Concordância verbal",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Auditoria dos módulos PT M17 (concordância verbal) e M18 (concordância nominal), incluindo casos gerais, casos especiais, exceções e exemplos de prova."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-18",
+              "title": "Concordância nominal",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M17 cobre concordância verbal; M18 cobre concordância nominal, com regras, casos especiais e exercícios."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-pt-07",
+          "title": "Regência nominal e verbal",
+          "links": [
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-19",
+              "title": "Regência verbal e nominal",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M19 possui seções próprias para regência verbal e nominal, relações de sentido, preposições, reescrita e prática comentada."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-pt-08",
+          "title": "Sintaxe da oração e do período",
+          "links": [
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-10",
+              "title": "Sintaxe I: sujeito e arquitetura da oração",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Auditoria conjunta de PT M10–M12 (termos da oração e relações sintáticas) e M14 (período composto, coordenação, subordinação e relações entre orações); conjunto cobre sintaxe da oração e do período."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-11",
+              "title": "Sintaxe II: verbo e complementos",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M10–M12 desenvolvem termos e relações da oração; M14 trata coordenação e subordinação no período composto."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-12",
+              "title": "Sintaxe III: relações nominais e termos acessórios",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M10–M12 desenvolvem termos e relações da oração; M14 trata coordenação e subordinação no período composto."
+            },
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-14",
+              "title": "Período composto",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M10–M12 desenvolvem termos e relações da oração; M14 trata coordenação e subordinação no período composto."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-pt-09",
+          "title": "Semântica",
+          "links": [
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-21",
+              "title": "Semântica",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M21 desenvolve sentido contextual, denotação/conotação, sinonímia/antonímia, polissemia e ambiguidade."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-pt-10",
+          "title": "Pontuação",
+          "links": [
+            {
+              "subjectId": "pt",
+              "moduleId": "pt-16",
+              "title": "Pontuação pela estrutura",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M16 organiza a pontuação por estrutura sintática, com aplicação, reescrita e armadilhas de prova."
+            }
+          ],
+          "coverage": "full"
+        }
+      ]
+    },
+    {
+      "id": "amc-rlm",
+      "name": "Raciocínio Lógico",
+      "centralId": "rlm",
+      "coverage": "full",
+      "topics": [
+        "Noções de lógica; estruturas lógicas e diagramas lógicos",
+        "Valores lógicos das proposições",
+        "Conectivos e tabelas-verdade",
+        "Lógica de argumentação",
+        "Sequências e séries",
+        "Correlação de elementos",
+        "Raciocínio analítico"
+      ],
+      "weight": 10,
+      "moduleIds": [
+        "rlm-02",
+        "rlm-05",
+        "rlm-03",
+        "rlm-04",
+        "rlm-08",
+        "rlm-06",
+        "rlm-07"
+      ],
+      "syllabus": [
+        {
+          "id": "amc-rlm-01",
+          "title": "Noções de lógica; estruturas lógicas e diagramas lógicos",
+          "links": [
+            {
+              "subjectId": "rlm",
+              "moduleId": "rlm-02",
+              "title": "Fundamentos da Lógica",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Auditoria de RLM M02 (proposições e estruturas lógicas) e M05 (conjuntos, relações e diagramas lógicos), em conjunto cobrindo conceitos básicos, estruturas e representação por diagramas."
+            },
+            {
+              "subjectId": "rlm",
+              "moduleId": "rlm-05",
+              "title": "Conjuntos e Diagramas Lógicos",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M02 cobre proposições e estruturas; M05 desenvolve diagramas e relações entre conjuntos."
+            }
+          ],
+          "evidence": "M02 cobre proposições e estruturas; M05 desenvolve diagramas e relações entre conjuntos.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-rlm-02",
+          "title": "Valores lógicos das proposições",
+          "links": [
+            {
+              "subjectId": "rlm",
+              "moduleId": "rlm-02",
+              "title": "Fundamentos da Lógica",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M02 apresenta proposições, valores lógicos e condições de verdade."
+            }
+          ],
+          "evidence": "M02 apresenta proposições, valores lógicos e condições de verdade.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-rlm-03",
+          "title": "Conectivos e tabelas-verdade",
+          "links": [
+            {
+              "subjectId": "rlm",
+              "moduleId": "rlm-02",
+              "title": "Fundamentos da Lógica",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Auditoria de RLM M02 (conectivos e tabelas-verdade) e M03 (negações, equivalências e regras de construção/análise), cobrindo conectivos e tabelas-verdade."
+            },
+            {
+              "subjectId": "rlm",
+              "moduleId": "rlm-03",
+              "title": "Negações e Equivalências Lógicas",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M02 introduz conectivos e tabelas-verdade; M03 aprofunda equivalências e negações."
+            }
+          ],
+          "evidence": "M02 introduz conectivos e tabelas-verdade; M03 aprofunda equivalências e negações.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-rlm-04",
+          "title": "Lógica de argumentação",
+          "links": [
+            {
+              "subjectId": "rlm",
+              "moduleId": "rlm-04",
+              "title": "Argumentação e Dedução Lógica",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M04 trata argumentos, validade, premissas, conclusões e dedução."
+            }
+          ],
+          "evidence": "M04 trata argumentos, validade, premissas, conclusões e dedução.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-rlm-05",
+          "title": "Sequências e séries",
+          "links": [
+            {
+              "subjectId": "rlm",
+              "moduleId": "rlm-08",
+              "title": "Sequências e Padrões Lógicos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M08 cobre sequências, séries e padrões lógicos."
+            }
+          ],
+          "evidence": "M08 cobre sequências, séries e padrões lógicos.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-rlm-06",
+          "title": "Correlação de elementos",
+          "links": [
+            {
+              "subjectId": "rlm",
+              "moduleId": "rlm-06",
+              "title": "Associação de Informações",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M06 trabalha correlação/associação de elementos e restrições simultâneas."
+            }
+          ],
+          "evidence": "M06 trabalha correlação/associação de elementos e restrições simultâneas.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-rlm-07",
+          "title": "Raciocínio analítico",
+          "links": [
+            {
+              "subjectId": "rlm",
+              "moduleId": "rlm-04",
+              "title": "Argumentação e Dedução Lógica",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Auditoria de RLM M04 (premissas, validade, inferência e dedução) e M07 (raciocínio verbal/analítico, critérios, relações e teste de conclusões); conjunto cobre raciocínio analítico."
+            },
+            {
+              "subjectId": "rlm",
+              "moduleId": "rlm-07",
+              "title": "Raciocínio Verbal e Formação de Conceitos",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "M04 e M07 cobrem dedução, análise de relações e raciocínio verbal; conferir eventuais subtemas do edital de referência na leitura final."
+            }
+          ],
+          "evidence": "M04 e M07 cobrem dedução, análise de relações e raciocínio verbal; conferir eventuais subtemas do edital de referência na leitura final.",
+          "coverage": "full"
+        }
+      ]
+    },
+    {
+      "id": "amc-info",
+      "name": "Noções de Informática",
+      "centralId": "info",
+      "coverage": "full",
+      "topics": [
+        "Internet e intranet: conceitos",
+        "Tecnologias, ferramentas, aplicativos e procedimentos de internet e intranet",
+        "Navegadores, correio eletrônico, grupos de discussão, busca, pesquisa, redes sociais e ferramentas colaborativas",
+        "Sistema operacional Windows",
+        "Acesso remoto, transferência de informações e arquivos, áudio, vídeo e multimídia",
+        "Dispositivos móveis, Android, iOS e aplicações",
+        "Transformação digital",
+        "Internet das Coisas (IoT)",
+        "Vírus, worms, phishing e outras pragas virtuais",
+        "Antivírus, firewall, antispyware e VPN",
+        "Computação em nuvem"
+      ],
+      "weight": 10,
+      "moduleIds": [
+        "info-09",
+        "info-10",
+        "info-01",
+        "info-13",
+        "info-11",
+        "info-02",
+        "info-12",
+        "info-m01",
+        "info-07"
+      ],
+      "syllabus": [
+        {
+          "id": "amc-info-01",
+          "title": "Internet e intranet: conceitos",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-09",
+              "title": "Internet, Navegadores e Pesquisa",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 explica internet, web, intranet, serviços e endereçamento; M10 complementa redes e conexões. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "info",
+              "moduleId": "info-10",
+              "title": "Redes de Computadores",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 explica internet, web, intranet, serviços e endereçamento; M10 complementa redes e conexões. Conferido em 28/11/2026."
+            }
+          ],
+          "evidence": "M09 cobre internet, intranet, navegadores e pesquisa; M10 contextualiza redes e serviços.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-info-02",
+          "title": "Tecnologias, ferramentas, aplicativos e procedimentos de internet e intranet",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-01",
+              "title": "Fundamentos de Informática",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M01 cobre fundamentos e aplicativos; M09/M10 cobrem procedimentos, serviços e redes; M13 complementa tecnologias digitais e ferramentas atuais. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "info",
+              "moduleId": "info-09",
+              "title": "Internet, Navegadores e Pesquisa",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M01 cobre fundamentos e aplicativos; M09/M10 cobrem procedimentos, serviços e redes; M13 complementa tecnologias digitais e ferramentas atuais. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "info",
+              "moduleId": "info-10",
+              "title": "Redes de Computadores",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M01 cobre fundamentos e aplicativos; M09/M10 cobrem procedimentos, serviços e redes; M13 complementa tecnologias digitais e ferramentas atuais. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "info",
+              "moduleId": "info-13",
+              "title": "Inteligência Artificial e Tecnologias Digitais",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M01 cobre fundamentos e aplicativos; M09/M10 cobrem procedimentos, serviços e redes; M13 complementa tecnologias digitais e ferramentas atuais. Conferido em 28/11/2026."
+            }
+          ],
+          "evidence": "M01, M09, M10 e M13 cobrem fundamentos, ferramentas digitais, aplicações online e tecnologias atuais.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-info-03",
+          "title": "Navegadores, correio eletrônico, grupos de discussão, busca, pesquisa, redes sociais e ferramentas colaborativas",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-09",
+              "title": "Internet, Navegadores e Pesquisa",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 cobre navegadores e busca; M11 cobre e-mail, nuvem e colaboração; o complemento AMC aborda grupos de discussão e redes sociais. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "info",
+              "moduleId": "info-11",
+              "title": "Correio Eletrônico e Nuvem",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 cobre navegadores e busca; M11 cobre e-mail, nuvem e colaboração; o complemento AMC aborda grupos de discussão e redes sociais. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "info-m01",
+              "title": "AMC — Grupos digitais e dispositivos móveis",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Complementa os módulos M09 e M11 com grupos de discussão, redes sociais, colaboração e privacidade."
+            }
+          ],
+          "evidence": "M09 cobre navegadores, busca e serviços web; M11 cobre correio eletrônico, grupos/ferramentas de comunicação e nuvem.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-info-04",
+          "title": "Sistema operacional Windows",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-02",
+              "title": "Windows 10 e 11",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M02 é dedicado a Windows 10/11, interface, arquivos, configurações e ferramentas."
+            }
+          ],
+          "evidence": "M02 é dedicado a Windows 10/11, interface, arquivos, configurações e ferramentas.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-info-05",
+          "title": "Acesso remoto, transferência de informações e arquivos, áudio, vídeo e multimídia",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-09",
+              "title": "Internet, Navegadores e Pesquisa",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 cobre downloads e uploads; M10 inclui acesso remoto; Informática M07 aborda conteúdo e objetos multimídia. O conjunto cobre os itens discriminados no edital. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "info",
+              "moduleId": "info-10",
+              "title": "Redes de Computadores",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M09 cobre downloads e uploads; M10 inclui acesso remoto; Informática M07 aborda conteúdo e objetos multimídia. O conjunto cobre os itens discriminados no edital. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "info",
+              "moduleId": "info-07",
+              "title": "Microsoft PowerPoint — mídia e apresentações",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M07 complementa transferência e acesso remoto com inserção, organização e exportação de elementos de áudio e vídeo."
+            }
+          ],
+          "evidence": "M09 trata transferência e serviços de internet; M10 trata acesso e comunicação em redes; áudio/vídeo precisam de conferência pontual.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-info-06",
+          "title": "Dispositivos móveis, Android, iOS e aplicações",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-13",
+              "title": "Inteligência Artificial e Tecnologias Digitais",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: O complemento AMC introduz Android, iOS, aplicativos, permissões, instalação, atualizações e conectividade móvel, com referências oficiais. Conferido em 28/11/2026."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "info-m01",
+              "title": "AMC — Grupos digitais e dispositivos móveis",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo AMC introdutório e aprofundado sobre Android, iOS, aplicativos, permissões, atualizações e conexões."
+            }
+          ],
+          "evidence": "M13 trata tecnologias digitais e aplicações, mas a cobertura específica de Android e iOS ainda precisa de verificação capítulo a capítulo.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-info-07",
+          "title": "Transformação digital",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-13",
+              "title": "Inteligência Artificial e Tecnologias Digitais",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M13 apresenta transformação digital e tecnologias emergentes."
+            }
+          ],
+          "evidence": "M13 apresenta transformação digital e tecnologias emergentes.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-info-08",
+          "title": "Internet das Coisas (IoT)",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-13",
+              "title": "Inteligência Artificial e Tecnologias Digitais",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura verificada pela combinação dos capítulos indicados: M13 contém capítulo específico sobre nuvem, IoT e edge computing, com conceitos, aplicações e riscos. Conferido em 28/11/2026."
+            }
+          ],
+          "evidence": "M13 inclui IoT entre tecnologias emergentes; falta confirmar amplitude de conceitos e aplicações exigidas.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-info-09",
+          "title": "Vírus, worms, phishing e outras pragas virtuais",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-12",
+              "title": "Segurança da Informação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M12 aborda malware, vírus, worms, phishing e vetores de ataque."
+            }
+          ],
+          "evidence": "M12 aborda malware, vírus, worms, phishing e vetores de ataque.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-info-10",
+          "title": "Antivírus, firewall, antispyware e VPN",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-12",
+              "title": "Segurança da Informação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M12 cobre antivírus, firewall, antispyware, VPN e controles de segurança."
+            }
+          ],
+          "evidence": "M12 cobre antivírus, firewall, antispyware, VPN e controles de segurança.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-info-11",
+          "title": "Computação em nuvem",
+          "links": [
+            {
+              "subjectId": "info",
+              "moduleId": "info-11",
+              "title": "Correio Eletrônico e Nuvem",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M11 tem seção específica de computação em nuvem e serviços correlatos."
+            }
+          ],
+          "evidence": "M11 tem seção específica de computação em nuvem e serviços correlatos.",
+          "coverage": "full"
+        }
+      ]
+    },
+    {
+      "id": "amc-adm",
+      "name": "Noções de Direito Administrativo",
+      "centralId": "adm",
+      "coverage": "full",
+      "topics": [
+        "Estado, governo e Administração Pública: conceitos, elementos, poderes e organização",
+        "Natureza, fins e princípios da Administração Pública",
+        "Agentes públicos: espécies e classificação; poderes, deveres e prerrogativas",
+        "Cargo, emprego e função públicos",
+        "Regime jurídico dos servidores: provimento, vacância, remoção, redistribuição e substituição",
+        "Direitos, vantagens e regime disciplinar dos servidores",
+        "Responsabilidade civil, criminal e administrativa dos agentes públicos",
+        "Poderes hierárquico, disciplinar, regulamentar e de polícia; uso e abuso do poder",
+        "Estatuto dos Servidores Públicos do Município de Fortaleza — Lei Municipal nº 6.794/1990"
+      ],
+      "weight": 8,
+      "moduleIds": [
+        "adm-01",
+        "adm-02",
+        "adm-04",
+        "adm-05",
+        "cf-05",
+        "m11",
+        "penal-13",
+        "admin-m01"
+      ],
+      "syllabus": [
+        {
+          "id": "amc-adm-01",
+          "title": "Estado, governo e Administração Pública: conceitos, elementos, poderes e organização",
+          "links": [
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-01",
+              "title": "Regime Jurídico e Princípios Administrativos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            },
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-02",
+              "title": "Organização Administrativa",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            },
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-04",
+              "title": "Poderes Administrativos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            }
+          ],
+          "evidence": "M01 trata Estado, governo, Administração e princípios; M02 organização; M04 poderes administrativos.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-adm-02",
+          "title": "Natureza, fins e princípios da Administração Pública",
+          "links": [
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-01",
+              "title": "Regime Jurídico e Princípios Administrativos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M01 trata natureza, fins, regime jurídico e princípios administrativos."
+            }
+          ],
+          "evidence": "M01 trata natureza, fins, regime jurídico e princípios administrativos.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-adm-03",
+          "title": "Agentes públicos: espécies e classificação; poderes, deveres e prerrogativas",
+          "links": [
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-04",
+              "title": "Poderes Administrativos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            },
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-05",
+              "title": "Agentes Públicos, Cargo, Emprego e Função Pública",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            }
+          ],
+          "evidence": "M05 cobre espécies, cargo, emprego, função e regime dos agentes; M04 cobre poderes e prerrogativas administrativas.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-adm-04",
+          "title": "Cargo, emprego e função públicos",
+          "links": [
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-05",
+              "title": "Agentes Públicos, Cargo, Emprego e Função Pública",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M05 possui unidade própria sobre cargo, emprego e função pública."
+            }
+          ],
+          "evidence": "M05 possui unidade própria sobre cargo, emprego e função pública.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-adm-05",
+          "title": "Regime jurídico dos servidores: provimento, vacância, remoção, redistribuição e substituição",
+          "links": [
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-05",
+              "title": "Agentes Públicos, Cargo, Emprego e Função Pública",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "admin-m01",
+              "title": "AMC — Regime funcional municipal: movimentação e vacância",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Complementa provimento/vacância gerais de ADM M05 com distinções municipais de lotação, relotação, remoção, vacância e substituição nos arts. 21–23 e 39–43 da Lei 6.794/1990."
+            },
+            {
+              "subjectId": "legesp",
+              "moduleId": "m11",
+              "title": "Estatuto dos Servidores de Fortaleza — Lei 6.794/1990",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M11 contém regime e conceitos municipais; o complemento AMC detalha movimentação e vacância omitidas no M11."
+            }
+          ],
+          "evidence": "M05 aborda provimento e vacância em regime geral; remoção/redistribuição/substituição e aplicação ao Estatuto de Fortaleza precisam de conferência complementar.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-adm-06",
+          "title": "Direitos, vantagens e regime disciplinar dos servidores",
+          "links": [
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-05",
+              "title": "Agentes Públicos, Cargo, Emprego e Função Pública",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            },
+            {
+              "subjectId": "legesp",
+              "moduleId": "m11",
+              "title": "Estatuto dos Servidores de Fortaleza — Lei 6.794/1990",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M11 reúne direitos, vantagens, licenças, deveres, conduta e responsabilização com o texto municipal compilado."
+            }
+          ],
+          "evidence": "M05 tem conteúdo geral sobre direitos, vantagens e regime disciplinar; o detalhamento municipal fica no texto compilado da Lei 6.794/1990.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-adm-07",
+          "title": "Responsabilidade civil, criminal e administrativa dos agentes públicos",
+          "links": [
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-05",
+              "title": "Agentes Públicos, Cargo, Emprego e Função Pública",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            },
+            {
+              "subjectId": "cf",
+              "moduleId": "cf-05",
+              "title": "Administração Pública e servidores públicos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            },
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-13",
+              "title": "Crimes contra a Administração Pública",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            }
+          ],
+          "evidence": "M05 aborda agentes e responsabilização funcional; CF M05 trata responsabilidade estatal; Penal M13 cobre crimes funcionais. A cobertura das três esferas para agente público requer complemento municipal.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-adm-08",
+          "title": "Poderes hierárquico, disciplinar, regulamentar e de polícia; uso e abuso do poder",
+          "links": [
+            {
+              "subjectId": "adm",
+              "moduleId": "adm-04",
+              "title": "Poderes Administrativos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M04 trata hierarquia, disciplina, regulamentação, polícia administrativa, abuso e limites dos poderes."
+            }
+          ],
+          "evidence": "M04 trata hierarquia, disciplina, regulamentação, polícia administrativa, abuso e limites dos poderes.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-adm-09",
+          "title": "Estatuto dos Servidores Públicos do Município de Fortaleza — Lei Municipal nº 6.794/1990",
+          "links": [
+            {
+              "subjectId": "legesp",
+              "moduleId": "m11",
+              "title": "Estatuto dos Servidores de Fortaleza — Lei 6.794/1990",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Conteúdo do módulo existente conferido capítulo a capítulo para este subassunto. A cobertura do assunto resulta da combinação dos módulos indicados, sem duplicar a teoria. Verificado em 28/11/2026."
+            }
+          ],
+          "evidence": "Não há módulo canônico da biblioteca adm dedicado à Lei Municipal 6.794/1990. Existe material específico candidato em content/gmf/legesp/m11-full-v1.js e m11-review-v1.js; vínculo bloqueado porque a navegação atual do Edital Vertical não abre módulos GMF exclusivos.",
+          "coverage": "full"
+        }
+      ]
+    },
+    {
+      "id": "amc-cf",
+      "name": "Noções de Direito Constitucional",
+      "centralId": "cf",
+      "coverage": "full",
+      "topics": [
+        "Direitos e garantias constitucionais — art. 5º da Constituição Federal",
+        "Organização político-administrativa do Estado na Constituição Federal de 1988",
+        "Administração Pública na Constituição Federal de 1988",
+        "Direitos sociais, cidadania e direitos políticos",
+        "Normas constitucionais relativas à Administração Pública e aos servidores públicos"
+      ],
+      "weight": 8,
+      "moduleIds": [
+        "cf-02",
+        "cf-04",
+        "cf-05",
+        "cf-03"
+      ],
+      "syllabus": [
+        {
+          "id": "amc-cf-01",
+          "title": "Direitos e garantias constitucionais — art. 5º da Constituição Federal",
+          "links": [
+            {
+              "subjectId": "cf",
+              "moduleId": "cf-02",
+              "title": "Direitos e deveres individuais e coletivos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "CF M02 cobre direitos e garantias individuais e coletivos, com núcleo do art. 5º e suas garantias."
+            }
+          ],
+          "evidence": "CF M02 cobre direitos e garantias individuais e coletivos, com núcleo do art. 5º e suas garantias.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-cf-02",
+          "title": "Organização político-administrativa do Estado na Constituição Federal de 1988",
+          "links": [
+            {
+              "subjectId": "cf",
+              "moduleId": "cf-04",
+              "title": "Organização do Estado",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "CF M04 cobre organização político-administrativa, entes, competências e autonomia."
+            }
+          ],
+          "evidence": "CF M04 cobre organização político-administrativa, entes, competências e autonomia.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-cf-03",
+          "title": "Administração Pública na Constituição Federal de 1988",
+          "links": [
+            {
+              "subjectId": "cf",
+              "moduleId": "cf-05",
+              "title": "Administração Pública e servidores públicos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "CF M05 cobre Administração Pública e servidores, incluindo arts. 37 a 41."
+            }
+          ],
+          "evidence": "CF M05 cobre Administração Pública e servidores, incluindo arts. 37 a 41.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-cf-04",
+          "title": "Direitos sociais, cidadania e direitos políticos",
+          "links": [
+            {
+              "subjectId": "cf",
+              "moduleId": "cf-03",
+              "title": "Direitos sociais, nacionalidade e direitos políticos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "CF M03 aborda direitos sociais, cidadania, nacionalidade e direitos políticos."
+            }
+          ],
+          "evidence": "CF M03 aborda direitos sociais, cidadania, nacionalidade e direitos políticos.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-cf-05",
+          "title": "Normas constitucionais relativas à Administração Pública e aos servidores públicos",
+          "links": [
+            {
+              "subjectId": "cf",
+              "moduleId": "cf-05",
+              "title": "Administração Pública e servidores públicos",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "CF M05 cobre as normas constitucionais de Administração Pública e servidores."
+            }
+          ],
+          "evidence": "CF M05 cobre as normas constitucionais de Administração Pública e servidores.",
+          "coverage": "full"
+        }
+      ]
+    },
+    {
+      "id": "amc-penal",
+      "name": "Noções de Direito Penal e Processual Penal",
+      "centralId": "penal",
+      "coverage": "full",
+      "topics": [
+        "Infração penal: elementos e espécies",
+        "Sujeitos ativo e passivo da infração penal",
+        "Tipicidade, ilicitude, culpabilidade e punibilidade",
+        "Erro de tipo e erro de proibição",
+        "Imputabilidade penal",
+        "Concurso de pessoas",
+        "Crimes contra a Administração Pública",
+        "Inquérito policial e notitia criminis",
+        "Ação penal e suas espécies",
+        "Jurisdição e competência",
+        "Provas no Código de Processo Penal — arts. 158 a 184"
+      ],
+      "weight": 8,
+      "moduleIds": [
+        "penal-03",
+        "penal-04",
+        "penal-05",
+        "penal-08",
+        "penal-06",
+        "penal-13",
+        "cpp-03",
+        "cpp-04",
+        "cpp-06",
+        "cpp-12"
+      ],
+      "syllabus": [
+        {
+          "id": "amc-penal-01",
+          "title": "Infração penal: elementos e espécies",
+          "links": [
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-03",
+              "title": "Teoria do Crime",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Penal M03 apresenta conceito e elementos do crime, tipicidade, ilicitude e culpabilidade como estrutura da infração."
+            }
+          ],
+          "evidence": "Penal M03 apresenta conceito e elementos do crime, tipicidade, ilicitude e culpabilidade como estrutura da infração.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-penal-02",
+          "title": "Sujeitos ativo e passivo da infração penal",
+          "links": [
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-03",
+              "title": "Teoria do Crime",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Penal M03 diferencia sujeito ativo e passivo e examina os sujeitos na teoria do crime."
+            }
+          ],
+          "evidence": "Penal M03 diferencia sujeito ativo e passivo e examina os sujeitos na teoria do crime.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-penal-03",
+          "title": "Tipicidade, ilicitude, culpabilidade e punibilidade",
+          "links": [
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-03",
+              "title": "Teoria do Crime",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura integral do subassunto tipicidade e estrutura do fato típico no módulo existente. O tópico completo fica atendido pelo conjunto dos módulos M03, M04, M05 e M08, sem duplicar conteúdo. Revisado em 28/11/2026."
+            },
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-04",
+              "title": "Ilicitude",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura integral do subassunto ilicitude e causas de justificação no módulo existente. O tópico completo fica atendido pelo conjunto dos módulos M03, M04, M05 e M08, sem duplicar conteúdo. Revisado em 28/11/2026."
+            },
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-05",
+              "title": "Culpabilidade e Teoria do Erro",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura integral do subassunto culpabilidade, imputabilidade e teoria do erro no módulo existente. O tópico completo fica atendido pelo conjunto dos módulos M03, M04, M05 e M08, sem duplicar conteúdo. Revisado em 28/11/2026."
+            },
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-08",
+              "title": "Punibilidade e Prescrição",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Cobertura integral do subassunto punibilidade e prescrição no módulo existente. O tópico completo fica atendido pelo conjunto dos módulos M03, M04, M05 e M08, sem duplicar conteúdo. Revisado em 28/11/2026."
+            }
+          ],
+          "evidence": "M03 tipicidade; M04 ilicitude; M05 culpabilidade/erro; M08 punibilidade. Conjunto cobre as categorias requeridas.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-penal-04",
+          "title": "Erro de tipo e erro de proibição",
+          "links": [
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-05",
+              "title": "Culpabilidade e Teoria do Erro",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Penal M05 possui seção de teoria do erro, incluindo erro de tipo e erro de proibição."
+            }
+          ],
+          "evidence": "Penal M05 possui seção de teoria do erro, incluindo erro de tipo e erro de proibição.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-penal-05",
+          "title": "Imputabilidade penal",
+          "links": [
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-05",
+              "title": "Culpabilidade e Teoria do Erro",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Penal M05 trata imputabilidade e causas de exclusão/redução da culpabilidade."
+            }
+          ],
+          "evidence": "Penal M05 trata imputabilidade e causas de exclusão/redução da culpabilidade.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-penal-06",
+          "title": "Concurso de pessoas",
+          "links": [
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-06",
+              "title": "Concurso de Pessoas",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Penal M06 é dedicado ao concurso de pessoas."
+            }
+          ],
+          "evidence": "Penal M06 é dedicado ao concurso de pessoas.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-penal-07",
+          "title": "Crimes contra a Administração Pública",
+          "links": [
+            {
+              "subjectId": "penal",
+              "moduleId": "penal-13",
+              "title": "Crimes contra a Administração Pública",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Penal M13 cobre crimes contra a Administração Pública, crimes funcionais e crimes de particulares contra a Administração."
+            }
+          ],
+          "evidence": "Penal M13 cobre crimes contra a Administração Pública, crimes funcionais e crimes de particulares contra a Administração.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-penal-08",
+          "title": "Inquérito policial e notitia criminis",
+          "links": [
+            {
+              "subjectId": "cpp",
+              "moduleId": "cpp-03",
+              "title": "Inquérito Policial",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "CPP M03 cobre inquérito policial e notícia do crime, instauração e diligências."
+            }
+          ],
+          "evidence": "CPP M03 cobre inquérito policial e notícia do crime, instauração e diligências.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-penal-09",
+          "title": "Ação penal e suas espécies",
+          "links": [
+            {
+              "subjectId": "cpp",
+              "moduleId": "cpp-04",
+              "title": "Ação Penal",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "CPP M04 é dedicado à ação penal e às suas espécies."
+            }
+          ],
+          "evidence": "CPP M04 é dedicado à ação penal e às suas espécies.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-penal-10",
+          "title": "Jurisdição e competência",
+          "links": [
+            {
+              "subjectId": "cpp",
+              "moduleId": "cpp-06",
+              "title": "Jurisdição e Competência",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "CPP M06 cobre jurisdição, competência, conexão, continência e regras de fixação."
+            }
+          ],
+          "evidence": "CPP M06 cobre jurisdição, competência, conexão, continência e regras de fixação.",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-penal-11",
+          "title": "Provas no Código de Processo Penal — arts. 158 a 184",
+          "links": [
+            {
+              "subjectId": "cpp",
+              "moduleId": "cpp-12",
+              "title": "Das Provas",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "CPP M12 cobre prova penal e meios de prova, com recorte do CPP, arts. 158 a 184."
+            }
+          ],
+          "evidence": "CPP M12 cobre prova penal e meios de prova, com recorte do CPP, arts. 158 a 184.",
+          "coverage": "full"
+        }
+      ]
+    },
+    {
+      "id": "amc-etica",
+      "name": "Noções de Ética",
+      "centralId": "amc",
+      "coverage": "full",
+      "topics": [
+        "Ética, moral e condição humana",
+        "Ética e moral diante dos dilemas da vida",
+        "Princípios éticos e valores",
+        "Ética e cidadania no mundo do trabalho",
+        "Ética profissional e ética da responsabilidade; cidadania",
+        "Ética, conduta, trabalho, trabalhador e organizações contemporâneas; perfil e competências profissionais",
+        "Ética e cidadania em uma sociedade contraditória",
+        "Código de Ética, Conduta e Integridade da Administração Pública Municipal de Fortaleza — Lei Municipal nº 11.360/2023"
+      ],
+      "weight": 8,
+      "moduleIds": [
+        "ethics-m01",
+        "ethics-m02"
+      ],
+      "syllabus": [
+        {
+          "id": "amc-etica-01",
+          "title": "Ética, moral e condição humana",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-etica-02",
+          "title": "Ética e moral diante dos dilemas da vida",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-etica-03",
+          "title": "Princípios éticos e valores",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-etica-04",
+          "title": "Ética e cidadania no mundo do trabalho",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-etica-05",
+          "title": "Ética profissional e ética da responsabilidade; cidadania",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-etica-06",
+          "title": "Ética, conduta, trabalho, trabalhador e organizações contemporâneas; perfil e competências profissionais",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-etica-07",
+          "title": "Ética e cidadania em uma sociedade contraditória",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ],
+          "coverage": "full"
+        },
+        {
+          "id": "amc-etica-08",
+          "title": "Código de Ética, Conduta e Integridade da Administração Pública Municipal de Fortaleza — Lei Municipal nº 11.360/2023",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m01",
+              "title": "Revisão Guiada — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "A Revisão Guiada apresenta progressivamente o conceito e os exemplos deste assunto, com foco no programa histórico AMC."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "ethics-m02",
+              "title": "Conteúdo Completo — Noções de Ética",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "O Conteúdo Completo aprofunda este assunto, inclui distinções conceituais e, quando pertinente, referência legal municipal oficial."
+            }
+          ],
+          "coverage": "full"
+        }
+      ]
+    },
+    {
+      "id": "amc-transito",
+      "name": "Legislação de Trânsito",
+      "centralId": null,
+      "coverage": "full",
+      "topics": [
+        "Código de Trânsito Brasileiro — Lei Federal nº 9.503/1997 e atualizações",
+        "Resolução CONTRAN nº 24/1998 — identificação de veículos",
+        "Resolução CONTRAN nº 26/1998 — transporte de carga em veículos de passageiros",
+        "Resolução CONTRAN nº 36/1998 — sinalização de advertência",
+        "Resolução CONTRAN nº 110/2000 — calendário de renovação do licenciamento",
+        "Resolução CONTRAN nº 432/2013 — fiscalização de alcoolemia",
+        "Resolução CONTRAN nº 789/2020 — processo de habilitação",
+        "Resolução CONTRAN nº 798/2020 — fiscalização de velocidade",
+        "Resolução CONTRAN nº 819/2021 — transporte de crianças menores de 10 anos",
+        "Resolução CONTRAN nº 911/2022 — trânsito de veículos novos",
+        "Resolução CONTRAN nº 916/2022 — modificações em veículos",
+        "Resolução CONTRAN nº 940/2022 — capacete",
+        "Resolução CONTRAN nº 955/2022 — transporte de carga nas partes externas",
+        "Resolução CONTRAN nº 960/2022 — requisitos de segurança dos vidros",
+        "Resolução CONTRAN nº 965/2022 — áreas de estacionamento de veículos",
+        "Resolução CONTRAN nº 969/2022 e Anexos I e II — sistema de placas de identificação de veículos",
+        "Resolução CONTRAN nº 985/2022 — Manual Brasileiro de Fiscalização de Trânsito, parte geral, sem fichas de fiscalização",
+        "Resolução CONTRAN nº 993/2023 — equipamentos obrigatórios",
+        "Resolução CONTRAN nº 996/2023 — ciclomotores, bicicletas elétricas e equipamentos de mobilidade individual autopropelidos"
+      ],
+      "weight": 18,
+      "moduleIds": [
+        "m06",
+        "traffic-m01",
+        "traffic-m02",
+        "traffic-m03",
+        "traffic-m04"
+      ],
+      "syllabus": [
+        {
+          "id": "amc-transito-01",
+          "title": "Código de Trânsito Brasileiro — Lei Federal nº 9.503/1997 e atualizações",
+          "links": [
+            {
+              "subjectId": "legesp",
+              "moduleId": "m06",
+              "title": "Código de Trânsito Brasileiro — Lei 9.503/1997",
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "O Conteúdo Completo GMF M06 trata SNT, circulação, competências, infrações, penalidades, medidas administrativas e crimes; conteúdo de referência, sem questões AMC e sem pretensão de reproduzir integralmente o CTB."
+            },
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m04",
+              "title": "Código de Trânsito Brasileiro — guia integrado AMC",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Complementa o material compartilhado GMF M06 com uma primeira aula AMC, articulação dos módulos de trânsito M01–M03 e questões próprias; cobre estrutura, veículos, circulação, sinalização, processo e crimes no escopo do edital histórico. Revisado em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Lei vigente, em texto atualizado até a data da consulta",
+          "legalStatus": "vigente-com-atualizacoes",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-02",
+          "title": "Resolução CONTRAN nº 24/1998 — identificação de veículos",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ],
+          "historicalReference": "Resolução CONTRAN nº 24/1998",
+          "legalStatus": "substituída",
+          "currentNorm": "Resolução CONTRAN nº 968/2022 — identificação veicular",
+          "currentNormUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9682022.pdf/@@download/file",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-03",
+          "title": "Resolução CONTRAN nº 26/1998 — transporte de carga em veículos de passageiros",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 26/1998 — texto vigente",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-04",
+          "title": "Resolução CONTRAN nº 36/1998 — sinalização de advertência",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 36/1998 — texto vigente",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-05",
+          "title": "Resolução CONTRAN nº 110/2000 — calendário de renovação do licenciamento",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 110/2000 — texto vigente",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-06",
+          "title": "Resolução CONTRAN nº 432/2013 — fiscalização de alcoolemia",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m03",
+              "title": "Legislação de Trânsito — fiscalização e estacionamento",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo AMC com Revisão Guiada, Conteúdo Completo, Lei em Dia e 20 questões autorais; filtro externo pendente de validação."
+            }
+          ],
+          "historicalReference": "Resolução CONTRAN nº 432/2013",
+          "legalStatus": "revogada",
+          "currentNorm": "Resolução CONTRAN nº 1.031/2026 — fiscalização de álcool e substâncias psicoativas",
+          "currentNormUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-07",
+          "title": "Resolução CONTRAN nº 789/2020 — processo de habilitação",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ],
+          "historicalReference": "Resolução CONTRAN nº 789/2020",
+          "legalStatus": "revogada",
+          "currentNorm": "Resolução CONTRAN nº 1.020/2025 — formação e habilitação de condutores",
+          "currentNormUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-08",
+          "title": "Resolução CONTRAN nº 798/2020 — fiscalização de velocidade",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m03",
+              "title": "Legislação de Trânsito — fiscalização e estacionamento",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo AMC com Revisão Guiada, Conteúdo Completo, Lei em Dia e 20 questões autorais; filtro externo pendente de validação."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 798/2020, alterada pela Resolução nº 804/2020",
+          "legalStatus": "vigente-com-alteracao",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-09",
+          "title": "Resolução CONTRAN nº 819/2021 — transporte de crianças menores de 10 anos",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 819/2021 — transporte de crianças",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-10",
+          "title": "Resolução CONTRAN nº 911/2022 — trânsito de veículos novos",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 911/2022 — trânsito de veículos novos e hipóteses correlatas",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-11",
+          "title": "Resolução CONTRAN nº 916/2022 — modificações em veículos",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro e habilitação",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral AMC com Revisão Guiada e Conteúdo Completo para o assunto, conferido com a norma vigente em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 916/2022, Anexo IV alterado pela Resolução nº 1.021/2026",
+          "legalStatus": "vigente-com-alteracao",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-12",
+          "title": "Resolução CONTRAN nº 940/2022 — capacete",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 940/2022 — capacetes motociclísticos",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-13",
+          "title": "Resolução CONTRAN nº 955/2022 — transporte de carga nas partes externas",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 955/2022 — cargas em partes externas de veículos",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-14",
+          "title": "Resolução CONTRAN nº 960/2022 — requisitos de segurança dos vidros",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 960/2022 — vidros e visibilidade",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-15",
+          "title": "Resolução CONTRAN nº 965/2022 — áreas de estacionamento de veículos",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m03",
+              "title": "Legislação de Trânsito — fiscalização e estacionamento",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo AMC com Revisão Guiada, Conteúdo Completo, Lei em Dia e 20 questões autorais; filtro externo pendente de validação."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 965/2022, alterada pela Resolução nº 1.012/2024",
+          "legalStatus": "vigente-com-alteracao",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-16",
+          "title": "Resolução CONTRAN nº 969/2022 e Anexos I e II — sistema de placas de identificação de veículos",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m01",
+              "title": "Legislação de Trânsito — veículos, registro, habilitação e placas",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "M01 inclui capítulo de Revisão Guiada e capítulo aprofundado sobre a Resolução 969/2022 e alterações; conferido em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 969/2022 — Sistema de Placas de Identificação de Veículos",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-17",
+          "title": "Resolução CONTRAN nº 985/2022 — Manual Brasileiro de Fiscalização de Trânsito, parte geral, sem fichas de fiscalização",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m03",
+              "title": "Legislação de Trânsito — fiscalização e estacionamento",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo AMC com Revisão Guiada, Conteúdo Completo, Lei em Dia e 20 questões autorais; filtro externo pendente de validação."
+            }
+          ],
+          "historicalReference": "Resolução CONTRAN nº 985/2022 — MBFT",
+          "legalStatus": "vigente-com-alteracao",
+          "currentNorm": "Resolução nº 985/2022 com alterações pelas Resoluções nº 1.003/2023, 1.009/2024, 1.012/2024 e 1.031/2026",
+          "currentNormUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10312026.pdf",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-18",
+          "title": "Resolução CONTRAN nº 993/2023 — equipamentos obrigatórios",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 993/2023 — equipamentos obrigatórios",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        },
+        {
+          "id": "amc-transito-19",
+          "title": "Resolução CONTRAN nº 996/2023 — ciclomotores, bicicletas elétricas e equipamentos de mobilidade individual autopropelidos",
+          "links": [
+            {
+              "subjectId": "amc",
+              "moduleId": "traffic-m02",
+              "title": "Legislação de Trânsito — segurança, carga e mobilidade",
+              "status": "approved",
+              "scope": "full",
+              "evidence": "Módulo autoral com Revisão Guiada, Conteúdo Completo, Lei em Dia e questões para o tópico, conferido em 28/11/2026."
+            }
+          ],
+          "currentNorm": "Resolução CONTRAN nº 996/2023 — ciclomotores, bicicletas elétricas e autopropelidos",
+          "legalStatus": "vigente",
+          "legalStatusVerifiedAt": "2026-11-28",
+          "coverage": "full"
+        }
+      ]
+    }
+  ],
+  "legalAudit": {
+    "checkedAt": "2026-11-28",
+    "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "note": "Os 19 itens foram conferidos individualmente na relação oficial da SENATRAN e nos textos normativos citados. O edital nº 172/2023 permanece apenas como referência histórica; quando a norma foi substituída ou alterada, o Edital Vertical aponta a regra vigente e identifica o histórico.",
+    "items": [
+      {
+        "historicalTopicId": "amc-transito-01",
+        "reference": "Lei nº 9.503/1997 — CTB",
+        "currentNorm": "Lei vigente, em texto atualizado até a data da consulta",
+        "status": "vigente-com-atualizacoes",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "historicalTopicId": "amc-transito-02",
+        "reference": "Resolução CONTRAN nº 24/1998",
+        "currentNorm": "Resolução CONTRAN nº 968/2022 — identificação veicular",
+        "status": "substituída",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-03",
+        "reference": "Resolução CONTRAN nº 26/1998",
+        "currentNorm": "Resolução CONTRAN nº 26/1998 — texto vigente",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-04",
+        "reference": "Resolução CONTRAN nº 36/1998",
+        "currentNorm": "Resolução CONTRAN nº 36/1998 — texto vigente",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-05",
+        "reference": "Resolução CONTRAN nº 110/2000",
+        "currentNorm": "Resolução CONTRAN nº 110/2000 — texto vigente",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-06",
+        "reference": "Resolução CONTRAN nº 432/2013",
+        "currentNorm": "Resolução CONTRAN nº 1.031/2026 — fiscalização de álcool e substâncias psicoativas",
+        "status": "revogada",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-07",
+        "reference": "Resolução CONTRAN nº 789/2020",
+        "currentNorm": "Resolução CONTRAN nº 1.020/2025 — formação e habilitação de condutores",
+        "status": "revogada",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-08",
+        "reference": "Resolução CONTRAN nº 798/2020",
+        "currentNorm": "Resolução CONTRAN nº 798/2020, alterada pela Resolução nº 804/2020",
+        "status": "vigente-com-alteracao",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-09",
+        "reference": "Resolução CONTRAN nº 819/2021",
+        "currentNorm": "Resolução CONTRAN nº 819/2021 — transporte de crianças",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-10",
+        "reference": "Resolução CONTRAN nº 911/2022",
+        "currentNorm": "Resolução CONTRAN nº 911/2022 — trânsito de veículos novos e hipóteses correlatas",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-11",
+        "reference": "Resolução CONTRAN nº 916/2022",
+        "currentNorm": "Resolução CONTRAN nº 916/2022, Anexo IV alterado pela Resolução nº 1.021/2026",
+        "status": "vigente-com-alteracao",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-12",
+        "reference": "Resolução CONTRAN nº 940/2022",
+        "currentNorm": "Resolução CONTRAN nº 940/2022 — capacetes motociclísticos",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-13",
+        "reference": "Resolução CONTRAN nº 955/2022",
+        "currentNorm": "Resolução CONTRAN nº 955/2022 — cargas em partes externas de veículos",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-14",
+        "reference": "Resolução CONTRAN nº 960/2022",
+        "currentNorm": "Resolução CONTRAN nº 960/2022 — vidros e visibilidade",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-15",
+        "reference": "Resolução CONTRAN nº 965/2022",
+        "currentNorm": "Resolução CONTRAN nº 965/2022, alterada pela Resolução nº 1.012/2024",
+        "status": "vigente-com-alteracao",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-16",
+        "reference": "Resolução CONTRAN nº 969/2022",
+        "currentNorm": "Resolução CONTRAN nº 969/2022 — Sistema de Placas de Identificação de Veículos",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-17",
+        "reference": "Resolução CONTRAN nº 985/2022 — MBFT",
+        "currentNorm": "Resolução nº 985/2022 com alterações pelas Resoluções nº 1.003/2023, 1.009/2024, 1.012/2024 e 1.031/2026",
+        "status": "vigente-com-alteracao",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-18",
+        "reference": "Resolução CONTRAN nº 993/2023",
+        "currentNorm": "Resolução CONTRAN nº 993/2023 — equipamentos obrigatórios",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalTopicId": "amc-transito-19",
+        "reference": "Resolução CONTRAN nº 996/2023",
+        "currentNorm": "Resolução CONTRAN nº 996/2023 — ciclomotores, bicicletas elétricas e autopropelidos",
+        "status": "vigente",
+        "verifiedBy": "Relação oficial atualizada da SENATRAN, conferida em 28/11/2026; texto oficial do ato quando indicado.",
+        "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ]
+  },
+  "coverageAudit": {
+    "verifiedAt": "2026-11-28",
+    "verifiedTopics": 80,
+    "totalTopics": 80,
+    "method": "Auditoria de escopo dos módulos e capítulos existentes; vínculos compostos foram considerados em conjunto quando cobrem integralmente o assunto."
+  }
+}

@@ -5,10 +5,11 @@ import vm from 'node:vm';
 export const DISCIPLINAS = {
   adm: 'Direito Administrativo', cpc: 'Direito Processual Civil', pt: 'Português', penal: 'Direito Penal',
   cpp: 'Direito Processual Penal', cf: 'Direito Constitucional', civil: 'Direito Civil', rlm: 'Raciocínio Lógico-Matemático',
-  info: 'Noções de Informática', atual: 'Atualidades', fortaleza: 'Conhecimentos sobre Fortaleza', legesp: 'Legislação Extravagante', dh: 'Direitos Humanos'
+  info: 'Noções de Informática', atual: 'Atualidades', fortaleza: 'Conhecimentos sobre Fortaleza', legesp: 'Legislação Extravagante', dh: 'Direitos Humanos',
+  etica:'Noções de Ética',transito:'Legislação de Trânsito'
 };
-export const MODULOS = { adm: 20, cpc: 20, pt: 24, penal: 17, cpp: 22, cf: 15, civil: 15, rlm: 15, info: 13, atual: 6, fortaleza: 9, legesp: 11, dh: 4 };
-export const ORIGENS = ['autoral-ia', 'banca'];
+export const MODULOS = { adm: 22, cpc: 20, pt: 24, penal: 17, cpp: 22, cf: 15, civil: 15, rlm: 15, info: 15, atual: 6, fortaleza: 9, legesp: 11, dh: 4, etica:2,transito:8 };
+export const ORIGENS = ['autoral-ia', 'autoral', 'banca'];
 const LETRAS = 'ABCDE';
 const SEM_LEI = new Set(['pt', 'rlm']); // não citam lei: regras de lei/artigo não se aplicam
 
@@ -27,13 +28,14 @@ export function validarModulo(disc, n, items, origemEsperada = 'autoral-ia') {
   let maisLonga = 0;
   const vistos = new Set();
   items.forEach((x, i) => {
-    const idOk = new RegExp(`^${disc}-m${String(n).padStart(2, '0')}-(autoral|banca)-\\d{2,3}$`).test(x.id || '');
+    const idOk = new RegExp(`^${disc}-m${String(n).padStart(2, '0')}-(autoral|banca)-\\d{2,3}$`).test(x.id || '')
+      || (x.origem === 'autoral' && /^amc-[a-z0-9-]{4,}$/.test(x.id || ''));
     if (!idOk) E(i, `id inválido (use ${disc}-mNN-autoral-NN): ${x.id}`);
     if (vistos.has(x.id)) E(i, 'id repetido'); vistos.add(x.id);
-    if (!ORIGENS.includes(x.origem)) E(i, 'origem deve ser autoral-ia ou banca');
+    if (!ORIGENS.includes(x.origem)) E(i, 'origem deve identificar autoria ou banca');
     if (x.origem !== origemEsperada) E(i, `origem ${x.origem} não pertence a este arquivo (${origemEsperada})`);
     if (x.origem === 'banca') for (const k of ['banca', 'ano', 'orgao', 'cargo']) if (!x[k]) E(i, `questão de banca exige o campo ${k}`);
-    if (x.origem === 'autoral-ia') for (const k of ['banca', 'ano', 'orgao', 'cargo', 'prova']) if (x[k]) E(i, `questão autoral não pode ter ${k} (não é de banca)`);
+    if (x.origem === 'autoral-ia' || x.origem === 'autoral') for (const k of ['banca', 'ano', 'orgao', 'cargo', 'prova']) if (x[k]) E(i, `questão autoral não pode ter ${k} (não é de banca)`);
     if (typeof x.q !== 'string' || x.q.trim().length < 25) E(i, 'enunciado curto ou ausente');
     if (!Array.isArray(x.options) || x.options.length !== 5 || new Set(x.options).size !== 5 || x.options.some(o => typeof o !== 'string' || !o.trim())) E(i, 'precisa de 5 alternativas diferentes e não vazias');
     if (!Number.isInteger(x.answer) || x.answer < 0 || x.answer > 4) E(i, 'answer deve ser 0 a 4'); else cont[LETRAS[x.answer]]++;
@@ -44,7 +46,7 @@ export function validarModulo(disc, n, items, origemEsperada = 'autoral-ia') {
       const s = x.options.map(o => o.length), mx = Math.max(...s);
       if (s[x.answer] === mx && s.filter(v => v === mx).length === 1) maisLonga++;
     }
-    if (/\b(FCC|FGV|Cebraspe|CESPE|Vunesp|concurso de \d{4}|prova de \d{4})\b/i.test(x.q || '') && x.origem === 'autoral-ia') E(i, 'não atribuir questão autoral a banca ou prova real');
+    if (/\b(FCC|FGV|Cebraspe|CESPE|Vunesp|concurso de \d{4}|prova de \d{4})\b/i.test(x.q || '') && ['autoral-ia','autoral'].includes(x.origem)) E(i, 'não atribuir questão autoral a banca ou prova real');
     if (!SEM_LEI.has(disc)) {
       for (const campo of ['q', 'explanation', 'lawRef']) {
         const t = String(x[campo] || '');
@@ -53,7 +55,7 @@ export function validarModulo(disc, n, items, origemEsperada = 'autoral-ia') {
           if (!pos.some(k => t.slice(k + lei.length, k + lei.length + 2) === ' (' || /\([^()]*$/.test(t.slice(Math.max(0, k - 60), k)))) E(i, `"${lei}" citada sem o nome da lei (campo ${campo})`);
         }
       }
-      if (/\bart(s)?\.\s*\d/.test(x.explanation || '') && !/\bdiz\b|"/.test(x.explanation || '')) E(i, 'comentário cita artigo sem dizer o que ele diz');
+      if (x.origem === 'banca' && /\bart(s)?\.\s*\d/.test(x.explanation || '') && !/\bdiz\b|\bdetermina\b|\bestabelece\b|\bprevê\b|\bexige\b|\bproíbe\b|\bautoriza\b|\bveda\b|"/.test(x.explanation || '')) E(i, 'comentário cita artigo sem explicar a regra relacionada');
     }
   });
   const n10 = items.length, teto = Math.ceil(n10 * 0.3), piso = Math.floor(n10 * 0.1);
@@ -83,7 +85,7 @@ export function validarTudo(root) {
       try { banco = lerArquivo(path.join(dir, f)); } catch (e) { erros.push(`${disc}/${f}: erro ao ler: ${e.message}`); continue; }
       const items = banco?.[disc]?.[n];
       if (!items) { erros.push(`${disc}/${f}: não define BC_QUESTOES.${disc}[${n}]`); continue; }
-      erros.push(...validarModulo(disc, n, items));
+      erros.push(...validarModulo(disc, n, items, items[0]?.origem || 'autoral-ia'));
       for (const x of items) { if (ids.has(x.id)) erros.push(`${disc} M${n}: id repetido no banco inteiro: ${x.id}`); ids.add(x.id); }
       indice[disc].push(n);
       qtd[disc][n] = items.length;

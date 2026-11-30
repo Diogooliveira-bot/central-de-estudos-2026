@@ -28,6 +28,21 @@
   function moduleNodes(subject) {
     if (!subject) return [];
     const id=subject.dataset.id;
+    const amcModules={
+      'amc-etica':[
+        {key:'ethics-m01',label:'Noções de Ética e Ética Pública Municipal',count:'MÓDULO 01',amcCourse:'ethics-m01',focus:'Ética, moral, dilemas éticos e deveres de quem atua no serviço público.'},
+      ],
+      'amc-transito':[
+        {key:'traffic-m01',label:'Veículos, registro e habilitação',count:'MÓDULO 01',amcCourse:'traffic-m01',focus:'Identificação dos veículos, registro, licenciamento e habilitação dos condutores.'},
+        {key:'traffic-m02',label:'Segurança, carga e mobilidade',count:'MÓDULO 02',amcCourse:'traffic-m02',focus:'Regras de segurança para crianças, capacetes, cargas, bicicletas e mobilidade.'},
+        {key:'traffic-m03',label:'Fiscalização e estacionamento',count:'MÓDULO 03',amcCourse:'traffic-m03',focus:'Fiscalização de álcool e velocidade, estacionamento e atuação prática do agente.'},
+        {key:'traffic-m04',label:'CTB: circulação e responsabilidades',count:'MÓDULO 04',amcCourse:'traffic-m04',focus:'Código de Trânsito, circulação, sinalização, infrações e responsabilidades.'},
+      ],
+    };
+    if(amcModules[id])return amcModules[id].map(module=>({ ...module,
+      box:subject.querySelector('[data-amc-module="'+module.amcCourse+'"]'),
+      head:subject.querySelector('[data-amc-module="'+module.amcCourse+'"] > .cf-module-head')
+    }));
     if (global.CentralDisciplineLoader?.isReady(id)===false && global.CentralModuleCatalog?.[id]) {
       if (state.loadingModule || global.CentralDisciplineLoader.hasError(id)) return [];
       return global.CentralModuleCatalog[id].map(m=>({key:String(m.number),label:m.title,count:'MÓDULO '+String(m.number).padStart(2,'0'),meta:'',progress:'',catalog:true}));
@@ -192,7 +207,7 @@
     if(!s)return;
     try{performance.mark('bc:modules-start')}catch(_){}
     state.measured=false;state.loadingModule=false;state.subject=id;state.stage='modules';state.moduleKey='';state.moduleTitle='';state.moduleNumber='';
-    if(!s.classList.contains('open') && !(global.CentralModuleCatalog?.[id] && global.CentralDisciplineLoader?.isReady(id)===false)){
+    if(!s.dataset.amcExamShortcut && !s.classList.contains('open') && !(global.CentralModuleCatalog?.[id] && global.CentralDisciplineLoader?.isReady(id)===false)){
       if(typeof global.toggleSubject==='function')global.toggleSubject(id);
       else s.querySelector('.subject-head')?.click();
     }
@@ -203,6 +218,23 @@
   function openOriginal(){
     state.stage='reading';state.moduleKey='';state.moduleNumber='';state.moduleTitle='Conteúdo da disciplina';
     schedule();setTimeout(focusScroll,30);
+  }
+  const amcEscape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  function mountAmcModulePage(subject,m){
+    if(!subject||!m?.amcCourse)return;
+    let body=subject.querySelector(':scope > .subject-body');
+    if(!body){body=document.createElement('div');body.className='subject-body';subject.appendChild(body);}
+    const id=amcEscape(m.amcCourse),number=amcEscape(m.count.replace(/\D/g,'')),title=amcEscape(m.label),focus=amcEscape(m.focus||m.label);
+    body.innerHTML='<div class="cf-modules"><section class="cf-module bc-accordion ds-module gmf-std-module bc-focus-current-module open" data-std-module="1" data-amc-module="'+id+'">'+
+      '<button type="button" class="cf-module-head bc-accordion-header ds-module-head" aria-expanded="true"><span class="cf-module-no">MÓDULO '+number+'</span><span class="cf-module-title">'+title+'</span><span class="chev" aria-hidden="true">⌄</span></button>'+
+      '<div class="cf-module-body ds-module-body"><section class="cf-native-oriented"><section class="bc-orient" aria-label="Como estudar este módulo"><div class="bc-orient-head"><b>Como estudar este módulo</b></div><div class="bc-orient-body"><p><strong>Foco:</strong> '+focus+'</p><p><strong>Como estudar:</strong> comece pela versão de revisão, aprofunde na teoria completa e finalize com as questões.</p></div></section></section>'+
+      '<section class="cf-native-cards"><article class="cf-study-card cf-study-review"><span class="cf-study-icon" aria-hidden="true">⚡</span><b>Versão de revisão</b><small>Explicações simples, exemplos, pontos de atenção e check de compreensão.</small><span class="cf-study-tags" aria-hidden="true"><span>Guia didático</span><span>Revisão Guiada</span></span><div class="cf-study-actions"><button type="button" class="cf-study-open" data-amc-page-action="review" data-amc-course="'+id+'">Revisar conteúdo</button></div></article>'+
+      '<article class="cf-study-card cf-study-primary"><span class="cf-study-icon" aria-hidden="true">📚</span><b>Teoria completa</b><small>Material aprofundado para estudar o conteúdo do módulo por capítulos.</small><span class="cf-study-tags" aria-hidden="true"><span>Apostila</span><span>Conteúdo completo</span></span><div class="cf-study-actions"><button type="button" class="cf-study-open" data-amc-page-action="complete" data-amc-course="'+id+'">Estudar conteúdo</button></div></article>'+
+      '<article class="bcmc-card bcmc-law"><div class="bcmc-icon" aria-hidden="true">⚖️</div><div class="bcmc-copy"><h3>Lei em Dia</h3><p>Legislação indicada para este módulo e links para consulta nas fontes oficiais.</p><div class="bcmc-tags"><span>Lei seca</span><span>Vinculada ao módulo</span></div></div><div class="bcmc-actions"><button type="button" class="bcmc-primary" data-amc-page-action="law" data-amc-course="'+id+'">Abrir Lei em Dia</button></div></article>'+
+      '<article class="bcmc-card bcmc-questions" data-bc-questoes-area="1"><div class="bcmc-icon" aria-hidden="true">✍️</div><div class="bcmc-copy"><h3>Questões do módulo</h3><p>Questões autorais comentadas para praticar o conteúdo deste módulo.</p><div class="bcmc-tags"><span>Questões inéditas</span><span>Com comentário</span></div></div><div class="bcmc-actions"><button type="button" class="bcmc-primary" data-amc-page-action="questions-review" data-amc-course="'+id+'">Resolver questões</button></div></article></section>'+
+      '<section class="bc-module-links" aria-label="Filtros de questões externas"><div class="bc-module-links-head"><span>QUESTÕES DO MÓDULO</span><b>Filtros Qconcursos</b></div><p>O filtro deste módulo ainda está em validação. As questões autorais já estão disponíveis acima.</p></section>'+
+      '<section class="adm-native-notes" data-ds-notes="amc:'+id+'"><div class="adm-native-notes-head"><div><span>ANOTAÇÕES DO MÓDULO</span><b>Registre sua dúvida, regra ou pegadinha</b></div><small>Notas salvas neste aparelho</small></div><textarea placeholder="Escreva uma anotação sobre este módulo..."></textarea><div class="adm-native-note-actions"><button type="button" data-ds-save-note>Salvar anotação</button></div><p role="status" hidden></p></section></div></div></section>';
+    subject.classList.add('open');
   }
   async function openModule(index){
     const ticket=selection;
@@ -219,7 +251,7 @@
     }
     // The catalog does not expand the legacy subject. Materialize its real module
     // DOM only after authorization/loading, before resolving the selected index.
-    if(current() && !current().classList.contains('open')) global.toggleSubject?.(subjectId);
+    if(current() && !current().dataset.amcExamShortcut && !current().classList.contains('open')) global.toggleSubject?.(subjectId);
     // Civil/CPP replace the legacy body through their native observers. Resolve
     // the module only after that replacement, never from the transient markup.
     await new Promise(resolve=>requestAnimationFrame(resolve));
@@ -227,6 +259,7 @@
     const modules=moduleNodes(current()),m=modules[index];
     if(!m)return;
     state.stage='reading';state.moduleKey=m.key;state.moduleTitle=m.label;state.moduleNumber=m.count;
+    if(m.amcCourse){mountAmcModulePage(current(),m);schedule();setTimeout(()=>{schedule();focusScroll()},100);return;}
     const alreadyOpen=m.box.classList.contains('open')||m.box.open===true||m.head.getAttribute('aria-expanded')==='true';
     if(!alreadyOpen)m.head.click();
     schedule();setTimeout(()=>{schedule();focusScroll()},100);setTimeout(schedule,500);
@@ -248,7 +281,7 @@
         await new Promise(resolve=>setTimeout(resolve,80));
         if(ticket!==selection||state.subject!==subjectId||state.stage!=='modules')return false;
         const modules=moduleNodes(current());
-        const index=modules.findIndex(m=>m.key===moduleId||Array.from(m.box?.attributes||[]).some(a=>a.name.startsWith('data-')&&a.value===moduleId)||
+        const index=modules.findIndex(m=>m.key===moduleId||m.amcCourse===moduleId||(subjectId==='amc-etica'&&moduleId==='ethics-m02'&&m.amcCourse==='ethics-m01')||Array.from(m.box?.attributes||[]).some(a=>a.name.startsWith('data-')&&a.value===moduleId)||
           (subjectId==='pt'&&expected&&Number(m.count.match(/\d+/)?.[0])===Number(expected[1]))||
           (subjectId==='cpp'&&cppExpected&&Number(m.box?.getAttribute('data-cpp-native-module'))===Number(cppExpected[1])));
         if(index>=0){await openModule(index);return state.stage==='reading'&&state.subject===subjectId;}
@@ -326,6 +359,20 @@
     document.addEventListener('click',event=>{
       const target=event.target instanceof Element?event.target:event.target?.parentElement;
       if(!target)return;
+      const amcCourse=target.closest('[data-study-open-amc-course]');
+      if(amcCourse){
+        event.preventDefault();event.stopImmediatePropagation();
+        global.CentralStudyObjectives?.openAmcCourse?.(amcCourse.dataset.studyOpenAmcCourse);
+        return;
+      }
+      const amcAction=target.closest('[data-amc-page-action][data-amc-course]');
+      if(amcAction){
+        event.preventDefault();event.stopImmediatePropagation();
+        const id=amcAction.dataset.amcCourse,action=amcAction.dataset.amcPageAction;
+        if(action==='review'||action==='complete'||action==='law')global.CentralStudyObjectives?.openAmcCourse?.(id,action);
+        else if(action==='questions-review'||action==='questions-complete')global.CentralStudyObjectives?.openAmcQuestions?.(id,action==='questions-complete'?'complete':'review');
+        return;
+      }
       const back=target.closest('[data-bc-back]');
       if(back){
         event.preventDefault();event.stopPropagation();

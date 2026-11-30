@@ -1,0 +1,51 @@
+{
+  "id": "info-m01",
+  "title": "AMC — Grupos digitais e dispositivos móveis",
+  "discipline": "Noções de Informática",
+  "verifiedAt": "2026-11-28",
+  "sources": [
+    {
+      "title": "Android Developers — Privacy and app permissions",
+      "url": "https://developer.android.com/privacy"
+    },
+    {
+      "title": "Android Developers — Permissions on Android",
+      "url": "https://developer.android.com/guide/topics/permissions/overview"
+    },
+    {
+      "title": "Apple Support — Control access to information in apps on iPhone",
+      "url": "https://support.apple.com/en-mide/guide/iphone/iph251e92810/ios"
+    }
+  ],
+  "review": [
+    {
+      "title": "1. Grupos, redes sociais e colaboração",
+      "html": "<p><strong>O que são grupos de discussão?</strong> São espaços em que várias pessoas trocam mensagens sobre um tema. Podem funcionar por fórum, lista de e-mail ou outro serviço.</p><p><strong>Rede social</strong> é um serviço que ajuda pessoas a criar perfis, compartilhar conteúdo e conversar. <strong>Ferramenta colaborativa</strong> permite que pessoas trabalhem juntas em arquivos, tarefas ou projetos.</p><p><strong>Exemplo:</strong> num fórum, a pessoa publica uma dúvida e outros respondem. Numa rede social, ela pode publicar uma foto. Num documento colaborativo, várias pessoas podem editar o mesmo arquivo, conforme as permissões.</p><p>O conteúdo publicado pode ficar visível para outras pessoas e ser copiado. Confira quem pode ver e editar. Desconfie de links inesperados e de pedidos de senha.</p><p><strong>Pegadinha:</strong> grupo de discussão, rede social e ferramenta colaborativa podem ter recursos em comum, mas não têm exatamente a mesma finalidade.</p><details><summary>Check rápido</summary><p>Qual recurso permite trabalhar no mesmo documento com outras pessoas?</p><p><strong>Resposta:</strong> uma ferramenta colaborativa, se as permissões autorizarem.</p></details>"
+    },
+    {
+      "title": "2. Celular, Android, iOS e aplicativos",
+      "html": "<p><strong>Celular inteligente</strong>, ou smartphone, é um aparelho que combina telefone com funções de computador. Tablet é um dispositivo móvel com tela maior. Os dois usam um sistema operacional para abrir aplicativos e controlar recursos.</p><p><strong>Android</strong> e <strong>iOS</strong> são sistemas operacionais móveis. Cada um tem sua interface e formas de organizar configurações e aplicativos. Um aplicativo pode pedir acesso à câmera, localização, microfone ou contatos. Permita só o que fizer sentido para a função.</p><p><strong>Exemplo:</strong> um mapa pode pedir localização para mostrar onde você está. Uma calculadora simples não precisa de acesso aos seus contatos.</p><p>Instale aplicativos por fontes oficiais, confira o nome do desenvolvedor e mantenha o sistema atualizado. Wi-Fi e Bluetooth conectam aparelhos; desative conexões que não estiver usando quando isso for adequado.</p><p><strong>Pegadinha:</strong> Android e iOS são sistemas operacionais, não aplicativos. E conceder uma permissão não significa que todo acesso será necessário para sempre; as configurações podem ser revisadas.</p><details><summary>Check rápido</summary><p>O que fazer quando um aplicativo pede permissão sem relação com sua função?</p><p><strong>Resposta:</strong> não conceder automaticamente; verificar a necessidade e revisar a permissão.</p></details>"
+    }
+  ],
+  "complete": [
+    {
+      "title": "Grupos de discussão, redes sociais e ferramentas colaborativas",
+      "html": "<p>Grupos de discussão organizam conversas em torno de um assunto e podem usar fóruns, listas de e-mail, comunidades ou serviços de mensagens. Em alguns modelos, a troca é assíncrona: cada participante lê e responde em momentos diferentes. Redes sociais organizam perfis, conexões e publicações. Ferramentas colaborativas dão suporte à produção compartilhada de documentos, agendas, quadros ou tarefas.</p><p>As fronteiras podem se sobrepor. Um serviço pode possuir grupo, perfil social e edição colaborativa, mas a questão deve ser respondida pela função principal descrita. “Grupo de discussão” não é sinônimo obrigatório de rede social; “colaboração” pode ocorrer em documentos, videoconferência e gestão de projetos.</p><table><thead><tr><th>Serviço</th><th>Uso típico</th><th>Cuidado</th></tr></thead><tbody><tr><td>Fórum/lista de discussão</td><td>Debater tema e arquivar mensagens</td><td>Verificar se a publicação é pública ou restrita</td></tr><tr><td>Rede social</td><td>Manter perfis, conexões e compartilhar conteúdo</td><td>Revisar audiência, privacidade e links</td></tr><tr><td>Ferramenta colaborativa</td><td>Produzir ou organizar trabalho em conjunto</td><td>Definir permissões de leitura, comentário e edição</td></tr></tbody></table><p>Compartilhar arquivo com permissão de visualização não concede necessariamente edição. Publicar conteúdo em grupo fechado também não garante sigilo absoluto: participantes podem copiar ou encaminhar informação.</p><p><strong>Referências:</strong> conceitos de serviços de internet e colaboração, conforme conteúdo do edital histórico; documentação oficial dos serviços utilizados, quando indicada pela banca.</p>"
+    },
+    {
+      "title": "Dispositivos móveis, Android, iOS e aplicações",
+      "html": "<p>Dispositivos móveis incluem smartphones e tablets. O sistema operacional administra recursos físicos e lógicos do aparelho, como armazenamento, conectividade, contas, tela e execução de aplicações. Android e iOS são exemplos de sistemas operacionais móveis; cada plataforma possui interface, mecanismos de distribuição e configuração próprios.</p><p>Aplicativos podem ser instalados por lojas oficiais e solicitar permissões para acessar dados ou recursos, como câmera, microfone, localização, contatos e fotos. A permissão deve corresponder à finalidade. Android controla permissões por mecanismos do próprio sistema; o usuário pode revisar acessos nas configurações. No iOS, o usuário controla quais informações e recursos cada app acessa, conforme as opções oferecidas pelo sistema. Interfaces e nomes dos menus variam por versão.</p><p>Atualizações podem corrigir falhas, melhorar compatibilidade e incluir recursos. Instale atualizações por mecanismos oficiais e mantenha bloqueio de tela. Use autenticação forte, evite instalar arquivos de origem desconhecida e revise as permissões. Cópias de segurança sincronizadas com nuvem dependem de conta, configuração e espaço disponível; sincronização não equivale automaticamente a backup independente.</p><p>Wi-Fi conecta o dispositivo a uma rede local e pode dar acesso à internet; dados móveis conectam-se à rede da operadora. Bluetooth é comunicação de curto alcance para acessórios e transferência de dados. Hotspot móvel compartilha conexão de dados do telefone com outros dispositivos e pode consumir o plano contratado.</p><p><strong>Referências:</strong> Android Developers, “Privacy” e “Permissions on Android”; Apple Support, “Control access to information in apps on iPhone”; conteúdo de Informática da Central, módulos 01, 09, 10 e 12.</p>"
+    }
+  ],
+  "reviewCheck": "<ol><li>Qual a diferença entre grupo de discussão e ferramenta colaborativa?</li><li>Quais são dois exemplos de sistemas operacionais móveis?</li><li>Quando é prudente conceder permissão de câmera ou localização?</li></ol>",
+  "leiEmDia": [],
+  "filters": [
+    {
+      "title": "Qconcursos — informática: dispositivos móveis e comunicação digital",
+      "url": "https://www.qconcursos.com/questoes-de-concursos/disciplinas/informatica",
+      "quantity": null,
+      "validated": false,
+      "note": "A contagem ainda precisa de refinamento por assunto para entrar no intervalo de 20 a 100."
+    }
+  ]
+}

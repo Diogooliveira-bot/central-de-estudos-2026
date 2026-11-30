@@ -238,3 +238,22 @@ test('dois módulos de um assunto ficam ordenados e leitura de apenas um não co
  assert.equal(panel.querySelector('input').checked,true);
  dom.window.close();
 });
+
+
+test('Ética AMC reconhece a teoria completa do módulo unificado sem perder progresso legado',()=>{
+ const {dom,w,storage}=setup();
+ const target={subjectId:'amc',moduleId:'ethics-m02'};
+ const read=()=>w.CentralUnifiedVertical.readComplete(target);
+ assert.equal(read(),false);
+ for(let i=0;i<8;i++) storage.setItem('central-v6:amc:ethics-m01:review:chapter:'+i+':read','1');
+ assert.equal(read(),false,'a revisão não equivale à teoria completa');
+ for(let i=0;i<7;i++) storage.setItem('central-v6:amc:ethics-m01:complete:chapter:'+i+':read','1');
+ assert.equal(read(),false);
+ storage.setItem('central-v6:amc:ethics-m02:complete:chapter:7:read','1');
+ assert.equal(read(),true,'progresso misto novo e legado é preservado');
+ for(let i=0;i<8;i++){storage.removeItem('central-v6:amc:ethics-m02:complete:chapter:'+i+':read');storage.setItem('central-v6:amc:ethics-m01:complete:chapter:'+i+':read','1');}
+ assert.equal(read(),true);
+ for(let i=0;i<8;i++){storage.removeItem('central-v6:amc:ethics-m01:complete:chapter:'+i+':read');storage.setItem('central-v6:amc:ethics-m02:complete:chapter:'+i+':read','1');}
+ assert.equal(read(),true);
+ dom.window.close();
+});

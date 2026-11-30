@@ -26,6 +26,7 @@
   let loading = false;
   let returnFocus = null;
   let contestItems = null;
+  let previewContests = [];
   let selectedContestIds = [];
   try { const ids=JSON.parse(localStorage.getItem(CONTESTS_KEY)||'[]'); if(Array.isArray(ids)) selectedContestIds=ids.filter((id)=>typeof id==='string'&&/^exam-[a-z0-9-]+$/.test(id)).slice(0,10); } catch (_) { /* sem seleção local */ }
   let currentStep = 'areas';
@@ -41,7 +42,8 @@
     })));
   }
   async function loadContestGoals() {
-    if (contestItems || global.__BASE_COMPLETA_PREVIEW_GUEST__ === true) return;
+    if (contestItems) return;
+    if (global.__BASE_COMPLETA_PREVIEW_GUEST__ === true) return;
     try {
       const response = await fetch('/api/concursos', {cache:'no-store',credentials:'same-origin'});
       if (!response.ok) return;
@@ -56,11 +58,27 @@
           id:option.id, type:'exam', group:'Por edital', title:option.name + ' — ' + option.cargo,
           shortLabel:option.name, description:option.status === 'publicado' ? 'Edital publicado; confira o programa por cargo na fonte oficial.' : 'Concurso previsto/autorizado; programa do novo edital ainda não publicado.',
           subjectIds:[...new Set(subjects.map((item) => item.centralId))],
-          examSubjects:option.status === 'publicado' ? (contest?.subjects || []).map((item) => ({id:item.id,title:item.name,subjectId:catalog.subjects[item.centralId] ? item.centralId : null,status:item.centralId ? (item.coverage === 'complete' ? 'available' : item.coverage === 'partial' ? 'partial' : 'preparation') : 'preparation',note:item.centralId ? 'Cobertura inicial; confira os assuntos exigidos para o cargo no edital.' : 'Sem cobertura cadastrada.'})) : [],
+          // Pré-editais podem conter um programa histórico explicitamente identificado.
+          // Exibir esses tópicos no edital vertical sem tratá-los como edital novo/publicado.
+          examSubjects:(contest?.subjects || []).map((item) => ({id:item.id,title:item.name,subjectId:catalog.subjects[item.centralId] ? item.centralId : null,status:item.centralId ? (item.coverage === 'complete' ? 'available' : item.coverage === 'partial' ? 'partial' : 'preparation') : 'preparation',note:item.centralId ? 'Referência de estudo; confira as lacunas do edital vertical.' : 'Em preparação.'})),
         };
       }
       if (currentStep === 'exams' && document.getElementById('studyObjectiveDialog')) renderChooser('exams');
     } catch (_) { /* edital indisponível: os dois objetivos já existentes continuam acessíveis */ }
+  }
+  async function loadPreviewContest(contestId) {
+    if(global.__BASE_COMPLETA_PREVIEW_GUEST__!==true||contestId!=='amc-fortaleza')return null;
+    if(previewContests.length)return previewContests.find(item=>item.id===contestId)||null;
+    try{
+      const response=await fetch('/content/amc-fortaleza-verticalized.json',{cache:'force-cache'});
+      if(!response.ok)return null;
+      const item=await response.json();
+      if(item?.id!==contestId||!Array.isArray(item.subjects))return null;
+      previewContests=[item];
+      const goal=catalog.goals['exam-catalog-amc-fortaleza-cargo-1'];
+      if(goal)goal.examSubjects=item.subjects.map(subject=>{const topics=subject.syllabus||[];const states=topics.map(topic=>(topic.links||[]).some(link=>link.status==='approved'&&link.scope==='full')?'complete':(topic.links||[]).some(link=>link.status==='approved')?'partial':'missing');const status=states.length&&states.every(state=>state==='complete')?'available':states.some(state=>state!=='missing')?'partial':'preparation';const virtualSubject=['amc-etica','amc-transito'].includes(subject.id)?subject.id:null;return {id:subject.id,title:subject.name,subjectId:catalog.subjects[subject.centralId]?subject.centralId:virtualSubject,status,note:status==='available'?'Conteúdo conferido e vinculado ao Edital Vertical.':status==='partial'?'Há módulos relacionados; confira o escopo de cada vínculo no Edital Vertical.':'Em preparação.',topics:subject.topics||[]};});
+      return item;
+    }catch(_){return null;}
   }
 
   const goal = () => catalog.goals[activeId] || null;
@@ -155,9 +173,19 @@
   }
   async function toggleCatalogContest(contestId,cargoIndex=0) {
     await loadContestGoals();
-    const entry=examOptions().find((option)=>option.contest?.id===contestId && option.id.endsWith('-cargo-'+(cargoIndex+1))) ||
+    const expectedId='exam-catalog-'+contestId+'-cargo-'+(cargoIndex+1);
+    const entry=examOptions().find((option)=>option.id===expectedId) ||
+      examOptions().find((option)=>option.contest?.id===contestId && option.id.endsWith('-cargo-'+(cargoIndex+1))) ||
       examOptions().find((option)=>option.contest?.id===contestId);
     return entry ? toggleContest(entry.id) : false;
+  }
+  async function selectCatalogContest(contestId,cargoIndex=0) {
+    if(global.__BASE_COMPLETA_PREVIEW_GUEST__===true)await loadPreviewContest(contestId);else await loadContestGoals();
+    const expectedId='exam-catalog-'+contestId+'-cargo-'+(cargoIndex+1);
+    const entry=examOptions().find((option)=>option.id===expectedId) ||
+      examOptions().find((option)=>option.contest?.id===contestId && option.id.endsWith('-cargo-'+(cargoIndex+1))) ||
+      examOptions().find((option)=>option.contest?.id===contestId);
+    return entry ? selectObjective(entry.id) : false;
   }
   function objectiveCard(subject, examEntry) {
     const preparation = examEntry.status === 'preparation';
@@ -184,8 +212,9 @@
     } else {
       html = selectedIds.map((id) => { shown.add(id); return objectiveCard(catalog.subjects[id], { subjectId:id, title:catalog.subjects[id].name }); }).join('');
     }
-    // Acesso a tudo: as disciplinas fora da trilha continuam disponíveis, em seguida.
-    const rest = allSubjectIds().filter((id) => !shown.has(id));
+    // Alguns editais (como a AMC) exibem somente as matérias previstas no programa.
+    // Nas demais trilhas, a biblioteca completa continua acessível em seguida.
+    const rest = current.onlyExamSubjects ? [] : allSubjectIds().filter((id) => !shown.has(id));
     // Uma lista de examSubjects vazia é válida (edital em preparação).
     // Usar `||` aqui somava selectedIds sem renderizá-los, causando
     // discrepância permanente e laço infinito no MutationObserver da grade.
@@ -227,20 +256,68 @@
   }
   function applyObjective() {
     markTrail(document.querySelectorAll('#subjects > .subject[data-id]'));
+    renderAmcSpecificSubjects();
     renderTopbar();
     renderDisciplineCards();
   }
-  // Nenhuma disciplina é escondida: a trilha escolhida só vem primeiro e recebe a etiqueta "Na sua trilha".
+  // Matérias próprias da AMC usam páginas próprias, sem alterar disciplinas compartilhadas.
+  function renderAmcSpecificSubjects() {
+    const host = document.getElementById('subjects');
+    if (!host) return;
+    host.querySelectorAll(':scope > [data-amc-exam-shortcut]').forEach((item) => item.remove());
+    const current = goal();
+    if (current?.type !== 'exam' || current.onlyExamSubjects !== true) return;
+    const shortcuts = (current.examSubjects || []).filter((entry) => /^amc-(?:etica|transito)$/.test(entry.id));
+    // Keep AMC-specific subjects at the top so they are visible on mobile
+    // without requiring the student to scroll past the shared disciplines.
+    const firstSharedSubject = host.querySelector(':scope > .subject[data-id]:not([data-amc-exam-shortcut])');
+    shortcuts.forEach((entry) => {
+      const section = document.createElement('section');
+      section.className = 'subject';
+      section.dataset.amcExamShortcut = entry.id;
+      section.dataset.id = entry.id;
+      const count = entry.id === 'amc-etica' ? '1 módulo' : '4 módulos';
+      section.innerHTML = `<button type="button" class="subject-head"><span class="bc-row-icon" aria-hidden="true">↗</span><span class="subject-name">${UX.escapeHTML(entry.title)}</span><span class="bc-row-meta">${count}</span><span aria-hidden="true">›</span></button>`;
+      host.insertBefore(section, firstSharedSubject);
+    });
+  }
+  async function ensureAmcCourseReader() {
+    if (global.AMCCourseReader) return global.AMCCourseReader;
+    const script = document.createElement('script');
+    script.src = '/ui/amc-course-reader-v1.js?v=20261129modulepage3';
+    document.head.appendChild(script);
+    await new Promise((resolve, reject) => { script.onload = resolve; script.onerror = reject; });
+    if (!global.AMCCourseReader) throw new Error('Leitor AMC não inicializado.');
+    return global.AMCCourseReader;
+  }
+  async function openAmcCourse(moduleId, mode='review') {
+    if (!/^(?:ethics-m0[12]|traffic-m0[1-4])$/.test(String(moduleId)) || goal()?.type !== 'exam' || goal()?.onlyExamSubjects !== true) return false;
+    try {
+      const reader=await ensureAmcCourseReader();
+      return await reader.open(moduleId, mode || (moduleId==='ethics-m02'?'complete':'review')) || false;
+    } catch (error) { console.error('[AMC] Não foi possível abrir o conteúdo específico.', error); return false; }
+  }
+  async function openAmcQuestions(moduleId, mode='review') {
+    if (!/^(?:ethics-m0[12]|traffic-m0[1-4])$/.test(String(moduleId)) || goal()?.type !== 'exam' || goal()?.onlyExamSubjects !== true) return false;
+    try { const reader=await ensureAmcCourseReader(); return reader.openQuestions(moduleId,mode) || false; }
+    catch (error) { console.error('[AMC] Não foi possível abrir as questões do módulo.',error); return false; }
+  }
+  // Editais com lista estrita exibem somente suas matérias na página inicial.
+  // Nos demais objetivos, a biblioteca inteira permanece disponível.
   function markTrail(sections) {
     const trail = trailIds();
+    const restrictToExam = goal()?.type === 'exam' && goal()?.onlyExamSubjects === true;
     // A explicação "Barra verde = disciplinas da sua trilha…" foi removida; limpa a que versões antigas deixaram.
     document.querySelectorAll('.study-trail-legend').forEach((legend) => legend.remove());
     sections.forEach((section) => {
-      section.hidden = false;
-      section.classList.remove('study-objective-hidden');
       // As disciplinas exclusivas do GMF fazem parte da trilha quando esse concurso está escolhido.
       const gmfTrail = global.GmfStudyObjective?.current?.() === 'gmf-fortaleza' && global.GmfStudyObjective.allowsSubject?.(section.dataset.id);
-      if (activeId) section.dataset.studyTrail = (trail.has(section.dataset.id) || gmfTrail) ? '1' : '0';
+      const amcSpecific = restrictToExam && /^amc-(?:etica|transito)$/.test(section.dataset.id);
+      const inTrail = trail.has(section.dataset.id) || gmfTrail || amcSpecific;
+      const hideFromExamHome = restrictToExam && !inTrail;
+      section.hidden = hideFromExamHome;
+      section.classList.toggle('study-objective-hidden', hideFromExamHome);
+      if (activeId) section.dataset.studyTrail = inTrail ? '1' : '0';
       else delete section.dataset.studyTrail;
     });
   }
@@ -504,7 +581,15 @@
     else dispatchChange();
   }
 
-  document.addEventListener('click', (event) => {
+  document.addEventListener('click', async (event) => {
+    const amcCourse = event.target.closest('[data-study-open-amc-course]');
+    if (amcCourse) {
+      event.preventDefault();
+      event.stopPropagation();
+      event.stopImmediatePropagation();
+      await openAmcCourse(amcCourse.dataset.studyOpenAmcCourse);
+      return;
+    }
     const button = event.target.closest('[data-study-open-subject]');
     if (button) (global.centralHardSubject || global.jumpSubject)?.(button.dataset.studyOpenSubject);
   });
@@ -512,12 +597,13 @@
   document.addEventListener('base-completa-auth-ready', () => { if (!loaded) load(); });
 
   global.CentralStudyObjectives = {
-    catalog, open, setActive, selectObjective, toggleContest, toggleCatalogContest, selectedContestIds:()=>selectedContestIds.slice(), getActive:() => activeId,
+    catalog, open, setActive, selectObjective, toggleContest, toggleCatalogContest, selectCatalogContest, selectedContestIds:()=>selectedContestIds.slice(), getActive:() => activeId,
     hasActiveObjective:() => !!activeId,
-    activeSubjectIds, questionDisciplineKeys:activeQuestionKeys,
+    activeSubjectIds, questionDisciplineKeys:activeQuestionKeys, openAmcCourse, openAmcQuestions,
     async activeContest() {
       await loadContestGoals();
-      return examOptions().find(option=>option.id===activeId)?.contest || null;
+      if(global.__BASE_COMPLETA_PREVIEW_GUEST__===true&&activeId.startsWith('exam-catalog-amc-fortaleza-'))await loadPreviewContest('amc-fortaleza');
+      return examOptions().find(option=>option.id===activeId)?.contest || previewContests.find(item=>activeId.startsWith('exam-catalog-'+item.id+'-cargo-')) || null;
     },
     load, get loaded() { return loaded; },
   };

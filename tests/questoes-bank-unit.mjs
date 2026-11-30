@@ -7,11 +7,11 @@ import { fileURLToPath } from 'node:url';
 import { validarTudo, validarModulo, DISCIPLINAS, MODULOS } from '../tools/questoes-lib.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-test('banco de questões: 161 módulos antigos e 30 módulos GMF', () => {
+test('banco de questões: catálogo compartilhado e complementos autorais AMC', () => {
   const { erros, indice, total } = validarTudo(root);
   assert.deepEqual(erros, []);
   for (const d of Object.keys(DISCIPLINAS)) assert.equal(indice[d].length, MODULOS[d], `${d}: faltam módulos publicados`);
-  assert.equal(total, 2240); // RLM tem 20 questões por módulo (M02–M15) desde a retirada das questões internas
+  assert.equal(total, 2380); // 14 módulos AMC novos, 10 questões por módulo; RLM M02–M15 tem 20 cada
 });
 
 test('índice do banco confere com os arquivos (rode "npm run questoes:index" se falhar)', () => {
@@ -42,22 +42,23 @@ test('carregador: enunciados e correção vêm do servidor; sem gabarito no clie
   vm.createContext(ctx);
   vm.runInContext(fs.readFileSync(path.join(root, 'content/questoes/index.js'), 'utf8'), ctx);
   vm.runInContext(fs.readFileSync(path.join(root, 'content/questoes/adm/m03.js'), 'utf8'), ctx);
+  vm.runInContext(fs.readFileSync(path.join(root, 'content/questoes/adm/m21.js'), 'utf8'), ctx);
   const { installFakeQuestoesApi } = await import('./helpers/fake-questoes-api.mjs');
   const api = installFakeQuestoesApi(w, { plan: 'free', limit: 2 });
   ctx.fetch = w.fetch;
   vm.runInContext(fs.readFileSync(path.join(root, 'ui/questoes-bank-v1.js'), 'utf8'), ctx);
   const B = w.BCQuestoes;
   assert.equal(B.has('adm', 3), true);
-  assert.equal(B.has('adm', 21), false);
+  assert.equal(B.has('adm', 21), true);
   assert.equal(B.modulos('rlm').length, 15);
-  assert.equal(B.modulos('info').length, 13);
+  assert.equal(B.modulos('info').length, 15);
   const itens = await B.get('adm', 3);
   assert.equal(itens.length, 10);
   assert.ok(!JSON.stringify(itens).match(/"answer"|"explanation"|"lawRef"/), 'sem gabarito antes de responder');
   assert.equal(B.usage().remaining, 2);
   assert.equal((await B.get('adm', 3)).length, 10);
   assert.equal(api.chamadas.modulo, 1, 'segunda abertura usa o cache do enunciado');
-  assert.equal((await B.get('adm', 21)).length, 0);
+  assert.equal((await B.get('adm', 21)).length, 10);
   const ok = await B.answer('adm', 3, itens[0].id, 0);
   assert.equal(ok.ok, true);
   assert.equal(typeof ok.correct, 'boolean');
