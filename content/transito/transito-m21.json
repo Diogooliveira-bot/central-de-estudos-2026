@@ -8,7 +8,8 @@
   "status": "in_preparation",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
-    "Lei nº 15.153/2025 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15153.htm"
+    "Lei nº 15.153/2025 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15153.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
   ],
   "legalScope": {
     "articles": [
@@ -62,7 +63,15 @@
         "cap-03"
       ]
     ],
-    "note": "Distribuição por faixa conforme inventário granular. Exige conferência jurídica dispositivo a dispositivo antes de marcar módulo como aprovado. Arts. 326-A, 326-B, 326-C e 338-A integram o escopo."
+    "note": "Distribuição por faixa conforme inventário granular. Exige conferência jurídica dispositivo a dispositivo antes de marcar módulo como aprovado. Arts. 326-A, 326-B, 326-C e 338-A integram o escopo.",
+    "resolutionHistory": [
+      {
+        "number": "623/2016",
+        "status": "Revogada pela Res. 1.025/2026; regras de leilão e custódia agora devem ser lidas no ato sucessor e suas transições",
+        "subject": "remoção, custódia e leilão de veículos",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ]
   },
   "review": [
     {
@@ -80,7 +89,7 @@
       "html": "<section><h3>Leilão, registros e deveres de estabelecimentos</h3><p>Veículo removido que não é reclamado pode ser leiloado, mas o órgão deve seguir etapas de avaliação, notificação e edital. O CTB separa veículo conservado, apto a trafegar, de sucata, que não pode voltar à circulação.</p><p>O art. 329 exige certidão criminal dos condutores de transporte escolar e de passageiros nas hipóteses legais, renovada a cada cinco anos. O art. 330 obriga estabelecimentos que reformam, compram, vendem ou desmontam veículos a manter registros de entrada e saída, em papel ou sistema eletrônico regulamentado.</p><p><strong>Compare:</strong> remoção é medida administrativa; leilão é destinação posterior, com rito próprio. Uma não substitui a outra.</p></section>",
       "references": [
         "CTB, arts. 328–330",
-        "Res. CONTRAN 623/2016 no histórico de leilões; sucessora atual conforme índice oficial"
+        "Res. CONTRAN 1.025/2026 (sucessora da 623/2016 para remoção, custódia e leilão)"
       ]
     },
     {
@@ -111,7 +120,7 @@
       "html": "<section><h3>Leilão, registros e deveres de estabelecimentos</h3><p>O art. 328 permite levar a leilão veículo apreendido ou removido e não reclamado em 60 dias, contados do recolhimento. O edital pode ser publicado e a preparação iniciada depois de 30 dias. O bem é classificado como conservado, se seguro para trafegar, ou sucata, se inapto; sucata não pode retornar à circulação. Se o conservado não alcançar avaliação em leilão, pode ir ao seguinte e ser arrematado por pelo menos 50% do valor de avaliação; após duas tentativas sem arremate, passa a sucata.</p><p>As despesas de estada são limitadas a seis meses. O produto paga os custos do leilão e, na ordem do § 6º, remoção/estada, tributos, créditos preferenciais, multas do órgão leiloeiro, demais multas do SNT e outros créditos. Débitos anteriores à alienação administrativa se desvinculam do veículo, sem impedir cobrança contra o antigo proprietário. O saldo remanescente deve ficar disponível ao antigo proprietário; a notificação ocorre em até 30 dias e o levantamento pode ser requerido por cinco anos.</p><p>O art. 329 exige certidão negativa de distribuição criminal para condutores das atividades dos arts. 135 e 136, renovável a cada cinco anos, junto ao órgão que concede ou autoriza o serviço. O art. 330 impõe a estabelecimentos de reforma, recuperação, compra, venda ou desmontagem de veículos registro de entradas e saídas; a fiscalização pode acessar os livros, que podem ser eletrônicos conforme regulamentação. A falta, atraso, fraude ou recusa de exibição sujeitam à multa gravíssima, sem prejuízo de outras consequências.</p></section>",
       "references": [
         "CTB, arts. 328–330",
-        "Resolução CONTRAN 623/2016 e alterações, no que aplicável ao procedimento de leilão",
+        "Res. CONTRAN 1.025/2026 e regime de transição do próprio ato",
         "Planalto — CTB compilado"
       ]
     },
