@@ -64,7 +64,7 @@
  }
  function renderChapter(host,data,mode,id){
   const cs=chapters(data,mode),i=Math.max(0,parseInt(String(id).split('-').at(-1),10)-1),ch=cs[i];if(!ch)return;
-  session={moduleId:data.id,mode,chapterId:chapterId(mode,i)};set(key('last:'+mode),session.chapterId);
+  session={moduleId:data.id,mode,chapterId:chapterId(mode,i)};set(key('last:'+mode+':'+session.moduleId),session.chapterId);
   const progress=updateModeProgress(data,mode);
   host.querySelector('.transito-reading-layout').innerHTML='<aside class="transito-chapter-rail"><h3>Capítulos</h3>'+chapterNav(data,mode,session.chapterId)+'</aside><article class="transito-chapter-content"><div class="transito-progress-line"><span>'+progress.done+' de '+progress.total+' capítulos lidos</span><span>'+progress.pct+'%</span></div><div class="transito-prose">'+ch.html+'</div><div class="transito-reading-actions"><button type="button" class="transito-mark-read" data-mark="'+session.chapterId+'">'+(isRead(mode,session.chapterId)?'Marcar como não lido':'Marcar capítulo como lido')+'</button><div><button type="button" data-prev '+(i===0?'disabled':'')+'>Anterior</button><button type="button" data-next '+(i===cs.length-1?'disabled':'')+'>Próximo</button></div></div>'+noteMarkup(session.chapterId,mode)+(mode==='summary'&&i===cs.length-1?checkMarkup(data):'')+'</article>';
   host.querySelectorAll('[data-chapter]').forEach(b=>b.addEventListener('click',()=>renderChapter(host,data,mode,b.dataset.chapter)));
