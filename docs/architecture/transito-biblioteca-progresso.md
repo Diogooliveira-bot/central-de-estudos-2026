@@ -464,3 +464,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - As fontes oficiais consultadas foram os PDFs das Resoluções 943, 945, 946, 955 e 508 e o índice oficial CONTRAN. O índice atual lista a Res. 943/2022 em vigor; a situação foi conferida na fonte oficial, sem confundir linhas concatenadas do resultado de busca.
 - Fonte canônica e projeção sincronizadas nos campos RG/CC. Não foram alterados checks ou outros conteúdos. A auditoria não percorreu todos os cálculos/ensaios dos anexos técnicos nem todas as regras setoriais de ANTT/DNIT; M26 permanece em preparação, sem aprovação final.
 - **Backups/checkpoints:** fonte `eb7922795845298468cc48cc22af5a89a27ab334`; projeção `8363eb863f2a60a2a6eed4b28011437767d727be`; ajuste de requisito do condutor registrado em commit adicional do mesmo lote. Sem publicação em produção.
+
+
+## Lote M33 — Lei nº 5.970/1973 e encerramento pedagógico (30/11/2026)
+- Fechada a revisão da Revisão Guiada e do Conteúdo Completo, incluindo hipótese legal, boletim circunstanciado, limites da autorização, cenários que não se confundem e art. 2º (vigência e revogação das disposições em contrário).
+- Correção jurídica material identificada na conferência literal da lei: seu preâmbulo exclui expressamente, para os casos tratados, a aplicação do CPP, arts. 6º, I, 64 e 169. Removida a explicação anterior que tratava o art. 6º, I, como obrigação de preservar o local antes da remoção autorizada. Agora o conteúdo separa a exceção legal dos demais meios de apuração/prova.
+- Conferência final: fonte e projeção têm RG/CC idênticos, 3 capítulos em cada modo; revisão final não encontra comando remanescente para preservar o local até a perícia nem contradiz a exceção da lei. Fonte Planalto oficial consultada.
+- Check Final e demais campos foram preservados. M33 tem revisão local concluída, mas fica com status geral de preparação até a homologação do conjunto; não significa que os demais módulos estejam aprovados.
+- Fonte canônica/projeção: commits `dfbea8c959dc8446f991887acc2cce5d44cd8b3c` e `2200f66867230f4d02dc349730511ca3897e36d7`; checkpoints intermediários de correção jurídica também permanecem no histórico do branch. Sem publicação em produção.
