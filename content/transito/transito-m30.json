@@ -1,0 +1,96 @@
+{
+  "id": "ctb-30",
+  "uid": "transito-ctb-30",
+  "title": "Segurança viária e campanhas educativas",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+  ],
+  "legalScope": {
+    "articles": [
+      "74–79",
+      "326"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "740/2018",
+        "status": "Ato de campanhas/calendário histórico; não usar como regra anual vigente",
+        "subject": "campanhas educativas",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "806/2020",
+        "status": "Ato com calendário de campanhas de período determinado; verificar resolução anual sucessora",
+        "subject": "campanhas 2021",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ],
+    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+  },
+  "review": [
+    {
+      "id": "ctb-30-cap-01",
+      "title": "Educação e campanhas permanentes",
+      "html": "<section><h3>Educação e campanhas permanentes</h3><p>Educação para o trânsito não se limita a uma semana comemorativa. O CTB atribui dever de promover educação a órgãos do SNT e prevê campanhas permanentes, com prioridade à preservação da vida.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 74–79 e 326; Política Nacional de Trânsito; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-30-cap-02",
+      "title": "Calendário e vigência dos atos de campanha",
+      "html": "<section><h3>Calendário e vigência dos atos de campanha</h3><p>Resolução de calendário pode organizar tema e ações de determinado período; não deve ser tratada como norma permanente sobre infração. A data da publicação e o ano de aplicação são essenciais.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 74 e 326; índice oficial de Resoluções CONTRAN/SENATRAN; atos anuais de campanhas."
+    },
+    {
+      "id": "ctb-30-cap-03",
+      "title": "Indicadores e atuação integrada",
+      "html": "<section><h3>Indicadores e atuação integrada</h3><p>Campanhas efetivas partem de risco mensurável: velocidade, álcool, uso de capacete, cinto ou sinistros em corredor específico. A fiscalização e a educação se complementam, mas têm instrumentos diferentes.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 74–79, 326 e 326-A; PNATRANS; SENATRAN."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-30-cap-01",
+      "title": "1. Educação e campanhas permanentes",
+      "html": "<section><h3>Educação e campanhas permanentes</h3><p>CTB arts. 74–79 estabelecem coordenação, recursos, campanhas, educação nas escolas e cooperação com órgãos de ensino e saúde. Art. 326 prevê a Semana Nacional de Trânsito anual, entre 18 e 25 de setembro. A campanha temática anual pode ser definida por resolução, mas não substitui o dever permanente nem altera os tipos de infração. A abordagem pedagógica deve observar objetivos nacionais e dados de sinistros, e órgãos municipais podem desenvolver campanhas compatíveis com a política nacional.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 74–79 e 326; Política Nacional de Trânsito; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-30-cap-02",
+      "title": "2. Calendário e vigência dos atos de campanha",
+      "html": "<section><h3>Calendário e vigência dos atos de campanha</h3><p>As Res. 740/18 e 806/20 constam do acervo histórico do planejamento. A Res. 806/20 trata do calendário de campanhas para período específico e não deve ser apresentada como regra atual para anos posteriores sem confirmação de ato sucessor. A 740/18 também é referência histórica de campanhas/temas; a sequência anual deve ser conferida no índice oficial da SENATRAN para o exercício corrente. O módulo ensina a natureza temporária desses calendários e remete à fonte atualizada, sem atribuir conteúdo anual vencido como vigente.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 74 e 326; índice oficial de Resoluções CONTRAN/SENATRAN; atos anuais de campanhas."
+    },
+    {
+      "id": "ctb-30-cap-03",
+      "title": "3. Indicadores e atuação integrada",
+      "html": "<section><h3>Indicadores e atuação integrada</h3><p>O órgão de trânsito deve integrar planejamento, engenharia, educação e fiscalização conforme suas competências e o Plano Nacional de Redução de Mortes e Lesões no Trânsito (PNATRANS), previsto no CTB art. 326-A. Avaliar público, território, indicador de base, intervenção e resultado; distinguir campanha institucional de publicidade comercial. As antigas resoluções anuais não transferem competência de fiscalização nem criam obrigações ao cidadão sem base normativa. Municípios podem adaptar ações a vulnerabilidades locais mantendo os parâmetros nacionais.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 74–79, 326 e 326-A; PNATRANS; SENATRAN."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M30",
+    "items": [
+      {
+        "id": "ctb-30-check-1",
+        "prompt": "Explique com suas palavras a regra central de “Educação e campanhas permanentes” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-30-check-2",
+        "prompt": "Explique com suas palavras a regra central de “Calendário e vigência dos atos de campanha” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-30-check-3",
+        "prompt": "Explique com suas palavras a regra central de “Indicadores e atuação integrada” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      }
+    ]
+  }
+}
