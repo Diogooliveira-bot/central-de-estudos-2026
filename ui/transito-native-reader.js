@@ -44,8 +44,9 @@
  }
  function moduleList(){
   return '<nav class="transito-module-list" aria-label="Módulos da biblioteca">'+MODULES.map(m=>{
-   const active=m.id==='ctb-01'&&m.status==='available';
-   return '<button type="button" class="transito-module '+(active?'is-available':'is-preparing')+'" '+(active?'data-open-module="'+m.id+'"':'disabled')+'><span>'+escape(m.label)+'</span><span>'+escape(m.title)+'</span><small>'+(active?'Disponível':'Em preparação')+'</small></button>';
+   const preview=global.__BASE_COMPLETA_PREVIEW_GUEST__===true;
+   const active=(m.id==='ctb-01'&&m.status==='available')||preview;
+   return '<button type="button" class="transito-module '+(active?'is-available':'is-preparing')+'" '+(active?'data-open-module="'+m.id+'"':'disabled')+'><span>'+escape(m.label)+'</span><span>'+escape(m.title)+'</span><small>'+(preview&&m.status!=='available'?'Prévia privada':active?'Disponível':'Em preparação')+'</small></button>';
   }).join('')+'</nav>';
  }
  function modeTabs(){
@@ -119,5 +120,16 @@
  global.document.addEventListener('central:open-transito-module',e=>{if(e.detail?.moduleId)open(e.detail)});
  global.document.addEventListener('central:open-transito-chapter',e=>{const id=String(e.detail?.chapterId||''),moduleId=id.match(/^ctb-\d{2}/)?.[0];if(moduleId)open({moduleId,chapterId:id,mode:session.mode})});
  global.TransitoNative={open,routeFromUrl,stats,get ready(){return true}};
+ if(global.__BASE_COMPLETA_PREVIEW_GUEST__===true){
+  const addPreviewEntry=()=>{
+   const rail=global.document.querySelector('#centralSidebar .student-nav-scroll');
+   if(!rail||rail.querySelector('[data-student-primary-nav="transito-preview"]'))return;
+   const button=global.document.createElement('button');button.type='button';button.className='student-quick-nav';
+   button.dataset.studentPrimaryNav='transito-preview';button.setAttribute('aria-label','Biblioteca de Trânsito');button.setAttribute('title','Biblioteca de Trânsito');
+   button.innerHTML='<span class="nav-icon" aria-hidden="true">↗</span><span class="nav-text">Trânsito</span>';
+   button.addEventListener('click',()=>open({moduleId:'ctb-01',mode:'summary'}));rail.appendChild(button);
+  };
+  addPreviewEntry();global.document.addEventListener('central:ready',addPreviewEntry,{once:true});
+ }
  global.document.dispatchEvent(new CustomEvent('central:transito-ready'));
 })(window);
