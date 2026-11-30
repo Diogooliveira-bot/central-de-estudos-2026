@@ -1,0 +1,114 @@
+{
+  "id": "ctb-23",
+  "uid": "transito-ctb-23",
+  "title": "Equipamentos obrigatórios, iluminação e tacógrafo",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+  ],
+  "legalScope": {
+    "articles": [
+      "105–106",
+      "230"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "14/1998",
+        "status": "Revogada pela Res. 912/2022; esta revogada pela 993/2023",
+        "subject": "equipamentos obrigatórios",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "36/1998",
+        "status": "Em vigor no índice oficial",
+        "subject": "sinalização de emergência",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "92/1999",
+        "status": "Revogada/substituída pela Res. 938/2022",
+        "subject": "cronotacógrafo",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "227/2007",
+        "status": "Revogada/substituída pela Res. 970/2022",
+        "subject": "iluminação e sinalização luminosa",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "667/2017",
+        "status": "Revogada/substituída pela Res. 970/2022",
+        "subject": "requisitos de sistemas de iluminação",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ],
+    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+  },
+  "review": [
+    {
+      "id": "ctb-23-cap-01",
+      "title": "Equipamentos obrigatórios e segurança veicular",
+      "html": "<section><h3>Equipamentos obrigatórios e segurança veicular</h3><p>Equipamento obrigatório é o item que a lei e o CONTRAN exigem para a espécie e configuração do veículo. A lista pode variar conforme categoria, fabricação e uso. A fiscalização deve identificar qual equipamento falta ou está inoperante; não basta dizer genericamente que o veículo está inseguro.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 105, 106 e 230; Res. 993/2023 e anexos; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-23-cap-02",
+      "title": "Iluminação, sinalização luminosa e uso",
+      "html": "<section><h3>Iluminação, sinalização luminosa e uso</h3><p>Faróis e lanternas permitem ver e ser visto. O dever concreto depende do tipo de via, horário, condições de visibilidade e equipamento do veículo. Lâmpada queimada, cor proibida e uso indevido do farol alto são situações diferentes.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 40, 105 e 250; Res. 970/2022 e atos alteradores; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-23-cap-03",
+      "title": "Registrador instantâneo e inalterável",
+      "html": "<section><h3>Registrador instantâneo e inalterável</h3><p>O tacógrafo registra velocidade, distância e tempo. Ele não é apenas um acessório: é obrigatório para grupos definidos no CTB e seus dados ajudam a reconstituir condução, paradas e velocidade. A ausência do equipamento e a falta de disco/dados são enquadramentos diferentes.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 105, II, e 230; Res. 938/2022; Res. 993/2023; INMETRO e índice oficial CONTRAN."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-23-cap-01",
+      "title": "1. Equipamentos obrigatórios e segurança veicular",
+      "html": "<section><h3>Equipamentos obrigatórios e segurança veicular</h3><p>CTB art. 105 delega ao CONTRAN a especificação de equipamentos. A Res. 993/2023 consolida os equipamentos obrigatórios e revogou a Res. 912/22, que já havia substituído a antiga 14/98. A análise técnica precisa cruzar categoria, data de fabricação, espécie, eventuais dispensas expressas e regras de transição dos anexos. O art. 230 contém tipos distintos para equipamento obrigatório ausente, ineficiente/inoperante ou em desacordo; a capitulação depende da situação observada e do código de enquadramento aplicável.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 105, 106 e 230; Res. 993/2023 e anexos; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-23-cap-02",
+      "title": "2. Iluminação, sinalização luminosa e uso",
+      "html": "<section><h3>Iluminação, sinalização luminosa e uso</h3><p>Aplicam-se CTB arts. 40 e 250 e regulamentação de iluminação e dispositivos luminosos, incluindo Res. 970/22 para componentes de iluminação/sinalização e alterações vigentes. Distinguir defeito de equipamento, alteração de característica, uso inadequado e ofuscamento. Veículos de emergência e de utilidade pública submetem-se a autorizações, cores e condições específicas, sem autorização geral para instalar dispositivo reservado. Em fiscalização rodoviária, registrar equipamento, estado operacional e circunstância de uso; em via urbana, considerar iluminação pública e sinalização local sem afastar a regra nacional.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 40, 105 e 250; Res. 970/2022 e atos alteradores; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-23-cap-03",
+      "title": "3. Registrador instantâneo e inalterável",
+      "html": "<section><h3>Registrador instantâneo e inalterável</h3><p>O art. 105, II, alcança veículos de transporte escolar, de passageiros com mais de dez lugares e de carga com PBT superior a 4.536 kg. O art. 230, XIV, tipifica conduzir veículo com registrador viciado ou defeituoso; outros incisos e normas tratam da ausência e das condições de uso. A Res. 993/23 disciplina equipamento obrigatório; a Res. 938/22 trata do cronotacógrafo e substitui a Res. 92/99. A aferição e os certificados metrológicos devem ser examinados conforme a regulamentação técnica competente, sem extrapolar a presunção além do dado validamente registrado.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 105, II, e 230; Res. 938/2022; Res. 993/2023; INMETRO e índice oficial CONTRAN."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M23",
+    "items": [
+      {
+        "id": "ctb-23-check-1",
+        "prompt": "Explique com suas palavras a regra central de “Equipamentos obrigatórios e segurança veicular” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-23-check-2",
+        "prompt": "Explique com suas palavras a regra central de “Iluminação, sinalização luminosa e uso” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-23-check-3",
+        "prompt": "Explique com suas palavras a regra central de “Registrador instantâneo e inalterável” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      }
+    ]
+  }
+}
