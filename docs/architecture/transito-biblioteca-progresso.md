@@ -344,3 +344,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte canônica e projeção sincronizadas; os 6 capítulos de cada modalidade e os checks foram conferidos estruturalmente. M02 continua em preparação; revisão global dos outros módulos e homologação do runtime permanecem pendentes.
 - Fonte oficial: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
 - **Backup/checkpoint do lote:** commit atômico com pai `0feb800723a7bb09a4fbd23c5328c2f7e80111f5`; fonte, projeção e este relatório ficam recuperáveis na história da branch. Sem publicação em produção.
+
+
+## Lote M03 — ultrapassagens e regras de circulação (30/11/2026)
+- Conferidos os arts. 26–41 do CTB compilado para a Revisão Guiada e o Conteúdo Completo. No capítulo de preferência/ultrapassagem, o CC mencionava arts. 29–31, mas deixava sem explicação os arts. 32 e 33, embora estivessem no escopo. Também resumia de forma insuficiente o dever de quem é ultrapassado e a proteção de pedestres ao passar por transporte coletivo parado.
+- O CC e a RG agora explicam os deveres do art. 30, a cautela específica do art. 31, os locais do art. 32 e a proibição autônoma do art. 33 em interseções e proximidades. As referências foram ajustadas para os arts. 29–33. Removidas do CC do módulo as menções dispersas aos arts. 42 e 43, que pertencem ao M04, e reparados textos editoriais de referência ao Planalto.
+- Fonte e projeção sincronizadas; três capítulos por modalidade preservados. Check Final e demais campos não foram alterados. M03 permanece em preparação.
+- Fonte oficial: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **Backup/checkpoint do lote:** commit atômico com pai `c2fa302a534ae262045236f36c73ecf02d749823`; versões anterior e posterior ficam recuperáveis no histórico da branch. Sem publicação em produção.
