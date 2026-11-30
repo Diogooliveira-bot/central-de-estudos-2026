@@ -1,0 +1,130 @@
+{
+  "id": "ctb-09",
+  "uid": "transito-ctb-09",
+  "title": "Registro e transferência de veículos",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "reader_projection",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-11-30",
+      "scope": "arts. 120 a 129-B"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "126",
+      "127",
+      "128",
+      "129",
+      "129-A",
+      "129-B"
+    ],
+    "coverageMap": [
+      [
+        "120 a 122 e 125",
+        "CC 1"
+      ],
+      [
+        "123 e 124",
+        "CC 2"
+      ],
+      [
+        "124 e 128",
+        "CC 3"
+      ],
+      [
+        "126 a 129-B",
+        "CC 4"
+      ]
+    ]
+  },
+  "review": [
+    {
+      "id": "ctb-09-cap-01",
+      "title": "Onde e para quais veículos há registro?",
+      "html": "<section><h3>Onde e para quais veículos há registro?</h3><p>Veículos automotores, articulados, reboques e semirreboques são registrados pelo órgão executivo estadual/distrital no município de domicílio ou residência do proprietário. O registro identifica o veículo; o CRV pode ser físico ou digital. Veículo oficial deve exibir identificação do órgão, salvo exceções legais; veículo de uso bélico não se submete a essa regra.</p><p><strong>Referências:</strong> Arts. 120 a 122 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 120 a 122."
+      ]
+    },
+    {
+      "id": "ctb-09-cap-02",
+      "title": "Quando atualizar o CRV?",
+      "html": "<section><h3>Quando atualizar o CRV?</h3><p>Há novo certificado por transferência de propriedade, mudança de município, alteração de característica ou mudança de categoria. Na transferência, o comprador tem 30 dias para as providências; nos demais casos, atualização imediata. Mudança de endereço dentro do mesmo município deve ser comunicada em 30 dias.</p><p><strong>Referências:</strong> Art. 123 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Art. 123."
+      ]
+    },
+    {
+      "id": "ctb-09-cap-03",
+      "title": "Transferência, documentos e débitos",
+      "html": "<section><h3>Transferência, documentos e débitos</h3><p>A lei admite transferência eletrônica sob assinaturas qualificadas/avançadas e regras do CONTRAN. Para novo CRV, exigem-se documentos previstos no art. 124; há exceção limitada a leilão, apreensão/confisco judicial ou doação pública. Em regra, débitos vinculados impedem novo registro, mas não a baixa de veículo irrecuperável.</p><p><strong>Referências:</strong> Arts. 123 a 128 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 123 a 128."
+      ]
+    },
+    {
+      "id": "ctb-09-cap-04",
+      "title": "Baixa e competências especiais",
+      "html": "<section><h3>Baixa e competências especiais</h3><p>Veículo irrecuperável ou destinado à desmontagem deve ter registro baixado, sem remontagem no mesmo chassi. Propulsão humana/tração animal seguem lei municipal; tratores agrícolas são registrados pelo MAPA. Contratos de garantia são anotados pelos órgãos estaduais/distrital nos termos legais.</p><p><strong>Referências:</strong> Arts. 126 a 129-B — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 126 a 129-B."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-09-cap-01",
+      "title": "1. Registro, circunscrição e CRV",
+      "html": "<p>O art. 120 impõe registro perante órgão executivo de trânsito estadual/distrital no município do domicílio ou residência do proprietário, para veículo automotor, articulado, reboque ou semirreboque. Veículo oficial da administração direta deve trazer identificação externa do órgão, excetuadas representação e hipóteses do art. 116; veículo de uso bélico fica fora da regra. O CRV, físico e/ou digital à escolha do proprietário, registra características e deve dificultar falsificação/adulteração.</p><p>Para primeiro CRV, o órgão consulta RENAVAM e exige nota fiscal/documento equivalente; importação por integrante de missão diplomática exige documento do Ministério das Relações Exteriores. Dados de chassi, agregados e características originais alimentam RENAVAM antes da comercialização/importação e são repassados ao órgão registrador.</p><p><strong>Referências oficiais:</strong> CTB, 120 a 122 e 125; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 120 a 122 e 125."
+      ]
+    },
+    {
+      "id": "ctb-09-cap-02",
+      "title": "2. Mudanças que exigem novo certificado e meios eletrônicos",
+      "html": "<p>Quatro fatos obrigam novo CRV: transferência da propriedade, mudança de município, alteração de característica e mudança de categoria. O § 1º dá 30 dias para providências na transferência; nos demais casos, são imediatas. Se a mudança de endereço ocorre no mesmo município, comunica-se em 30 dias e atualiza-se o CLA no licenciamento seguinte.</p><p>O § 4º do art. 123 (Lei 15.153/2025) permite transferência integral eletrônica. Contrato digital exige assinatura qualificada ou avançada; contrato assinado perante o órgão máximo executivo federal é válido nacionalmente e deve ser aceito por órgãos estaduais/distrital; assinatura avançada depende de plataforma homologada. Vistoria de transferência pode ser eletrônica a critério do órgão estadual/distrital. Inciso IV está vetado. A via digital altera o meio, não elimina o registro nem seus requisitos.</p><p><strong>Referências oficiais:</strong> CTB, 123 e 124; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 123 e 124."
+      ]
+    },
+    {
+      "id": "ctb-09-cap-03",
+      "title": "3. Documentação, quitação e exceções",
+      "html": "<p>Art. 124 reúne CRV anterior, CLA, prova de transferência, certificados de segurança/emissões quando houver alteração, comprovantes de procedência de componentes, autorização diplomática, consulta de roubo/furto e quitação de débitos vinculados. O inciso IX está revogado. A obrigação de quitar é vinculada ao veículo e, como regra, independe de quem cometeu a infração.</p><p>O parágrafo único excepciona transferência decorrente de apreensão ou confisco judicial, leilão de veículo recolhido em depósito ou doação à Administração: dispensa o inciso VIII e direciona cobrança ao proprietário anterior. Não estenda a exceção a compra e venda comum. O art. 128 impede novo CRV com débitos fiscais e multas vinculadas, considerada a interpretação judicial aplicável indicada na fonte.</p><p><strong>Referências oficiais:</strong> CTB, 124 e 128; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 124 e 128."
+      ]
+    },
+    {
+      "id": "ctb-09-cap-04",
+      "title": "4. Baixa, veículo não automotor e contratos de garantia",
+      "html": "<p>O proprietário de veículo irrecuperável ou destinado à desmontagem requer baixa na forma/prazo do CONTRAN; seguradora ou adquirente assume o dever quando o suceder. Não se pode remontar sobre o mesmo chassi mantendo o registro anterior. Débitos fiscais, de trânsito ou ambientais não impedem a baixa; após consulta ao RENAVAM, o órgão a comunica imediatamente.</p><p>Registro e licenciamento de veículo de propulsão humana ou tração animal seguem legislação municipal. Tratores/aparelhos automotores agrícolas são registrados sem ônus pelo MAPA, diretamente ou por convênio. O art. 129-B disciplina registro de contratos de alienação fiduciária, consórcio, arrendamento, reserva de domínio e penhor nos órgãos estaduais/distrital. Agente em via pública confere identificação e documentação; a alteração cadastral é competência do órgão registrador.</p><p><strong>Referências oficiais:</strong> CTB, 126 a 129-B; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 126 a 129-B."
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Qual critério territorial define o órgão e município do registro?",
+      "Quais quatro fatos obrigam expedir novo CRV e quais prazos se aplicam?",
+      "Quais condições legais devem estar presentes na transferência eletrônica?",
+      "Em que hipóteses os débitos ficam a cargo do proprietário anterior?",
+      "Débitos impedem baixa de veículo irrecuperável?"
+    ],
+    "scope": "Revisão Guiada — M09"
+  }
+}
