@@ -1,0 +1,116 @@
+{
+  "id": "ctb-15",
+  "uid": "transito-ctb-15",
+  "title": "Infrações relacionadas aos veículos",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "221",
+      "222",
+      "223",
+      "224",
+      "225",
+      "226",
+      "227",
+      "228",
+      "229",
+      "230",
+      "231",
+      "232",
+      "233"
+    ],
+    "coverageMap": [
+      [
+        "221–229",
+        "cap-01"
+      ],
+      [
+        "230",
+        "cap-02"
+      ],
+      [
+        "231–233",
+        "cap-03"
+      ]
+    ],
+    "note": "Escopo distribuído conforme inventário granular do CTB. Conteúdo pedagógico do módulo, sem declarar auditoria individual de todos os incisos e redações históricas além dos pontos expressamente identificados."
+  },
+  "review": [
+    {
+      "id": "ctb-15-cap-01",
+      "title": "Sinalização, equipamentos e condições do veículo",
+      "html": "<section><h3>Sinalização, equipamentos e condições do veículo</h3><p>Os arts. 221 a 229 alcançam placas, iluminação e sinalização, equipamento obrigatório, dispositivos de alarme/sonoros, lotação, defeitos de iluminação e uso inadequado de buzina ou som. A tipificação depende do equipamento exigido para aquela classe e circunstância, e de a conduta ser falta, defeito, uso indevido ou alteração. O art. 230 reúne múltiplas hipóteses de condução com veículo não registrado/licenciado, placa irregular, característica alterada, equipamento obrigatório ausente/ineficiente ou conservação comprometida. Cada inciso tem elementos próprios; não se deve agrupar toda irregularidade veicular numa única infração. <strong>Referências:</strong> CTB, arts. 221–230; arts. 96–117.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 221 a 230; CTB, arts. 96 a 117 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 221 a 230",
+        "CTB, arts. 96 a 117"
+      ]
+    },
+    {
+      "id": "ctb-15-cap-02",
+      "title": "Excesso de peso, dimensões e transporte irregular",
+      "html": "<section><h3>Excesso de peso, dimensões e transporte irregular</h3><p>O art. 231 diferencia transitar com excesso de peso, dimensões ou lotação, transportar carga em desacordo com autorização, produzir fumaça/ruído em desacordo e efetuar transporte remunerado sem licença exigida. Nas hipóteses de excesso de peso, a multa é graduada conforme o excesso e há medidas de transbordo/retensão quando previstas; o peso por eixo, PBT, PBTC e capacidade máxima de tração devem ser comparados aos limites aplicáveis e à AET. O art. 232 pune conduzir sem os documentos obrigatórios, com retenção até apresentação quando cabível. A possibilidade de consulta eletrônica afeta a apresentação física, não elimina o dever de licenciamento. <strong>Referências:</strong> CTB, arts. 99–102, 131, 231–232.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 99 a 102, 131 e 231 a 232 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 99 a 102, 131 e 231 a 232"
+      ]
+    },
+    {
+      "id": "ctb-15-cap-03",
+      "title": "Registro, transferência e identificação",
+      "html": "<section><h3>Registro, transferência e identificação</h3><p>O art. 233 pune deixar de registrar o veículo no prazo de 30 dias nas hipóteses do art. 123, com infração média, multa e remoção. Distingua o dever do adquirente de transferir o registro e o dever do antigo proprietário de comunicar a venda no prazo legal. O art. 234 trata de falsificar/adulterar documento de habilitação ou identificação do veículo; além da infração administrativa, a conduta pode configurar crime conforme os fatos. A fiscalização deve comparar placa e sinais identificadores com a documentação e bases oficiais, sem alterar nem danificar o veículo. <strong>Referências:</strong> CTB, arts. 123, 134, 233–234.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 123, 134, 233 e 234 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 123, 134, 233 e 234"
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-15-cap-01",
+      "title": "1. Sinalização, equipamentos e condições do veículo",
+      "html": "<p>Os arts. 221 a 229 alcançam placas, iluminação e sinalização, equipamento obrigatório, dispositivos de alarme/sonoros, lotação, defeitos de iluminação e uso inadequado de buzina ou som. A tipificação depende do equipamento exigido para aquela classe e circunstância, e de a conduta ser falta, defeito, uso indevido ou alteração. O art. 230 reúne múltiplas hipóteses de condução com veículo não registrado/licenciado, placa irregular, característica alterada, equipamento obrigatório ausente/ineficiente ou conservação comprometida. Cada inciso tem elementos próprios; não se deve agrupar toda irregularidade veicular numa única infração. <strong>Referências:</strong> CTB, arts. 221–230; arts. 96–117. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.O art.230 possui vários incisos: sem registro/licenciamento, placa ausente/ilegível/adulterada, característica alterada, cor/elemento identificador, equipamento obrigatório inexistente/ineficiente, conservação, lotação e autorização especial. A classificação geral é gravíssima, mas cada inciso disciplina medida administrativa e há tratamentos específicos. A abordagem deve selecionar o fato correspondente, preservando prova documental e visual.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 221 a 230; CTB, arts. 96 a 117; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 221 a 230",
+        "CTB, arts. 96 a 117"
+      ]
+    },
+    {
+      "id": "ctb-15-cap-02",
+      "title": "2. Excesso de peso, dimensões e transporte irregular",
+      "html": "<p>O art. 231 diferencia transitar com excesso de peso, dimensões ou lotação, transportar carga em desacordo com autorização, produzir fumaça/ruído em desacordo e efetuar transporte remunerado sem licença exigida. Nas hipóteses de excesso de peso, a multa é graduada conforme o excesso e há medidas de transbordo/retensão quando previstas; o peso por eixo, PBT, PBTC e capacidade máxima de tração devem ser comparados aos limites aplicáveis e à AET. O art. 232 pune conduzir sem os documentos obrigatórios, com retenção até apresentação quando cabível. A possibilidade de consulta eletrônica afeta a apresentação física, não elimina o dever de licenciamento. <strong>Referências:</strong> CTB, arts. 99–102, 131, 231–232. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.Art.231 separa excesso de peso/lotação/dimensão, carga sem autorização, emissão de poluentes/ruído e transporte remunerado irregular. Para excesso, a multa observa a tabela por faixa de excesso e pode haver transbordo; a medida se relaciona à segurança e ao limite técnico. AET não apaga limites e condições que nela constem. Art.232 é leve por falta de documento de porte, com retenção até apresentação quando cabível.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 99 a 102, 131 e 231 a 232; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 99 a 102, 131 e 231 a 232"
+      ]
+    },
+    {
+      "id": "ctb-15-cap-03",
+      "title": "3. Registro, transferência e identificação",
+      "html": "<p>O art. 233 pune deixar de registrar o veículo no prazo de 30 dias nas hipóteses do art. 123, com infração média, multa e remoção. Distingua o dever do adquirente de transferir o registro e o dever do antigo proprietário de comunicar a venda no prazo legal. O art. 234 trata de falsificar/adulterar documento de habilitação ou identificação do veículo; além da infração administrativa, a conduta pode configurar crime conforme os fatos. A fiscalização deve comparar placa e sinais identificadores com a documentação e bases oficiais, sem alterar nem danificar o veículo. <strong>Referências:</strong> CTB, arts. 123, 134, 233–234. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.Art.233 prevê não efetuar registro em 30 dias nas hipóteses do art.123: infração média, multa e remoção. O adquirente deve providenciar a transferência; o antigo proprietário comunica a venda para evitar responsabilidade solidária pelas penalidades até comunicação. Art.234 combina multa e apreensão no texto do CTB e pode se relacionar com tipos penais, mas o enquadramento criminal requer prova própria.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 123, 134, 233 e 234; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 123, 134, 233 e 234"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Que diferença existe entre veículo não licenciado (art. 230) e documento de porte não apresentado (art. 232)?",
+      "Como se calcula e demonstra excesso de peso no transporte rodoviário?",
+      "Qual é o prazo de registro referido pelo art. 233?",
+      "Por que o art. 230 exige identificar o inciso específico correspondente à irregularidade?",
+      "Quais cuidados de fiscalização são necessários diante de sinal identificador possivelmente adulterado?"
+    ],
+    "scope": "Revisão Guiada — M15"
+  },
+  "reviewCheckItems": [
+    "Que diferença existe entre veículo não licenciado (art. 230) e documento de porte não apresentado (art. 232)?",
+    "Como se calcula e demonstra excesso de peso no transporte rodoviário?",
+    "Qual é o prazo de registro referido pelo art. 233?",
+    "Por que o art. 230 exige identificar o inciso específico correspondente à irregularidade?",
+    "Quais cuidados de fiscalização são necessários diante de sinal identificador possivelmente adulterado?"
+  ]
+}
