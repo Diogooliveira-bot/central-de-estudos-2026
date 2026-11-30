@@ -1,0 +1,133 @@
+{
+  "id": "ctb-06",
+  "uid": "transito-ctb-06",
+  "title": "Pedestres e direitos do cidadão",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "reader_projection",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-11-30",
+      "scope": "arts. 68 a 73"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73"
+    ],
+    "provisions": [
+      "68, caput e §§ 1º a 6º; § 4º vetado",
+      "69, caput e incisos I a III",
+      "70, caput e parágrafo único",
+      "71",
+      "72",
+      "73 e parágrafo único"
+    ],
+    "coverageMap": [
+      [
+        "68",
+        "RG 1 / CC 1"
+      ],
+      [
+        "69",
+        "RG 2 / CC 2"
+      ],
+      [
+        "70–71",
+        "RG 2 / CC 3"
+      ],
+      [
+        "72–73",
+        "RG 3 / CC 4"
+      ]
+    ]
+  },
+  "review": [
+    {
+      "id": "ctb-06-cap-01",
+      "title": "Onde o pedestre pode circular",
+      "html": "<section>O pedestre usa o passeio ou a passagem apropriada na cidade e o acostamento em via rural. Se não houver espaço adequado, a regra muda conforme o tipo de via: na área urbana, caminha pelo bordo em fila única; na rural, também pelo bordo e em fila única, mas em sentido contrário ao dos veículos.<p>Quem desmonta e empurra a bicicleta é equiparado ao pedestre em direitos e deveres. Se uma obra bloquear a calçada, o órgão responsável deve sinalizar e proteger a passagem.</p><p><strong>Referências:</strong> CTB, arts. 68 a 73.</p></section>",
+      "references": [
+        "CTB, arts. 68 a 73."
+      ]
+    },
+    {
+      "id": "ctb-06-cap-02",
+      "title": "Como atravessar a pista",
+      "html": "<section>Use faixa ou passagem de pedestres quando houver uma a até 50 metros. Sem faixa, atravesse em linha perpendicular à via. Em travessia sem foco de pedestres, aguarde o semáforo ou o agente interromper o fluxo. Atravessando na faixa, o pedestre tem prioridade, mas precisa respeitar o semáforo.<p><strong>Exemplo:</strong> se o sinal abre para veículos enquanto a pessoa ainda termina a travessia, ela mantém a preferência até concluir.</p><p><strong>Referências:</strong> CTB, arts. 68 a 73.</p></section>",
+      "references": [
+        "CTB, arts. 68 a 73."
+      ]
+    },
+    {
+      "id": "ctb-06-cap-03",
+      "title": "Direitos do cidadão",
+      "html": "<section>O cidadão ou uma entidade civil pode pedir por escrito sinalização, fiscalização e equipamentos de segurança, além de sugerir alterações em normas e outros assuntos do CTB. O órgão do SNT deve analisar e responder por escrito, justificar a resposta e, quando for pertinente, informar quando atenderá. O artigo não fixa um prazo numérico: a resposta deve observar os prazos mínimos estabelecidos.<p><strong>Memorize:</strong> direito de solicitar; dever do órgão de analisar e responder.</p><p><strong>Referências:</strong> CTB, arts. 68 a 73.</p></section>",
+      "references": [
+        "CTB, arts. 68 a 73."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-06-cap-01",
+      "title": "Espaços de circulação e equiparação",
+      "html": "<p>O art. 68 assegura ao pedestre passeios ou passagens apropriadas nas vias urbanas e acostamentos nas vias rurais. A autoridade pode permitir uso de parte da calçada para outros fins desde que não prejudique o fluxo de pedestres. O ciclista desmontado que empurra a bicicleta equipara-se ao pedestre, tanto em direitos como em deveres.</p><p>Na área urbana sem passeio ou quando ele não puder ser utilizado, o pedestre pode usar a pista com prioridade sobre veículos, pelos bordos, em fila única, salvo sinalização proibitiva ou risco à segurança. Nas vias rurais, a regra de contingência também prevê bordo e fila única, mas em sentido contrário ao deslocamento dos veículos, ressalvadas sinalização e segurança. Não troque os sentidos urbano/rural.</p><p>O § 5º exige passeio em trechos urbanos de vias rurais e obras de arte a construir; onde essa estrutura existe, pedestres não devem usar o acostamento. O § 6º determina que o órgão com circunscrição assegure sinalização e proteção se calçada ou passagem estiver obstruída. O § 4º está vetado.</p><p><strong>Referências oficiais:</strong> CTB, art. 68, §§ 1º a 6º; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 68 a 68."
+      ]
+    },
+    {
+      "id": "ctb-06-cap-02",
+      "title": "Travessia, distância e conduta do pedestre",
+      "html": "<p>O art. 69 exige precauções considerando visibilidade, distância e velocidade dos veículos. O pedestre deve usar faixa ou passagem a ele destinada quando existir dentro de 50 metros. Sem faixa/passagem, cruza perpendicularmente ao eixo da via.</p><p>Em passagem sinalizada ou delimitada por marcas, se houver foco de pedestres deve obedecer às luzes; sem foco, aguarda o semáforo ou o agente interromper o fluxo. Em interseções sem faixa, atravessa na continuação da calçada, sem entrar na pista sem poder fazê-lo sem obstruir o trânsito; iniciada a travessia, não deve alongar o percurso, demorar ou parar sem necessidade.</p><p><strong>Aplicação:</strong> “até 50 metros” é um critério legal específico para usar a faixa; não significa preferência automática em qualquer lugar. A prudência do pedestre permanece, mas não elimina a preferência conferida pelo art. 70 a quem atravessa na faixa.</p><p><strong>Referências oficiais:</strong> CTB, art. 69, incisos I a III; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 69 a 69."
+      ]
+    },
+    {
+      "id": "ctb-06-cap-03",
+      "title": "Preferência na faixa e sinalização",
+      "html": "<p>O art. 70 dá prioridade de passagem aos pedestres que atravessam sobre faixas delimitadas, exceto onde houver sinalização semafórica, caso em que se observam as regras do Código. Seu parágrafo único preserva a preferência do pedestre que não concluiu a travessia mesmo quando o semáforo passa a liberar veículos.</p><p>O art. 71 impõe ao órgão ou entidade com circunscrição manter faixas e passagens em condições de visibilidade, higiene, segurança e sinalização. A responsabilidade administrativa pela infraestrutura não retira do pedestre os deveres de cautela do art. 69 nem autoriza o condutor a desconsiderar a preferência de quem está na faixa.</p><p><strong>Caso urbano:</strong> veículo recebe sinal verde, mas pessoa continua na faixa. O fluxo liberado não cancela a prioridade de quem ainda não concluiu a travessia.</p><p><strong>Referências oficiais:</strong> CTB, arts. 70 e 71; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 70 a 71."
+      ]
+    },
+    {
+      "id": "ctb-06-cap-04",
+      "title": "Solicitações e participação cidadã",
+      "html": "<p>O art. 72 garante a todo cidadão e entidade civil o direito de solicitar por escrito aos órgãos do SNT sinalização, fiscalização e equipamentos de segurança, e sugerir alterações de normas, legislação e assuntos do Código. A solicitação é mecanismo de participação; não substitui processo de recurso de multa nem obriga atendimento automático do pedido.</p><p>O art. 73 impõe aos órgãos do SNT o dever de analisar e responder por escrito, informando se é possível atender, justificando a análise e, quando pertinente, indicando quando o evento ocorrerá. O artigo fala em prazos mínimos, mas não fixa um número geral de dias no próprio CTB; o prazo aplicável depende da disciplina pertinente. Campanhas devem divulgar as atribuições dos órgãos e como encaminhar solicitações.</p><p><strong>Distinção:</strong> petição cidadã pede providência/propõe mudança; recurso administrativo contesta penalidade em rito próprio. Uma não substitui a outra.</p><p><strong>Referências oficiais:</strong> CTB, arts. 72 e 73; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 72 a 73."
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Quais espaços o art. 68 assegura para pedestres em vias urbanas e rurais?",
+      "Como muda o sentido de circulação do pedestre na pista quando não há passeio/acostamento?",
+      "Em que distância o pedestre deve utilizar faixa ou passagem disponível?",
+      "Que preferência tem o pedestre que ainda está concluindo a travessia quando o semáforo muda?",
+      "Quais condições o órgão responsável deve manter nas faixas e passagens?",
+      "Que conteúdo mínimo deve ter a resposta do órgão a uma solicitação cidadã, e o CTB fixa prazo numérico geral?"
+    ],
+    "scope": "Revisão Guiada — M06"
+  },
+  "reviewCheckItems": [
+    "Quais espaços o art. 68 assegura para pedestres em vias urbanas e rurais?",
+    "Como muda o sentido de circulação do pedestre na pista quando não há passeio/acostamento?",
+    "Em que distância o pedestre deve utilizar faixa ou passagem disponível?",
+    "Que preferência tem o pedestre que ainda está concluindo a travessia quando o semáforo muda?",
+    "Quais condições o órgão responsável deve manter nas faixas e passagens?",
+    "Que conteúdo mínimo deve ter a resposta do órgão a uma solicitação cidadã, e o CTB fixa prazo numérico geral?"
+  ]
+}
