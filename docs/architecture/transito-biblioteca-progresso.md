@@ -264,3 +264,12 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 **Último commit validado antes desta atualização de progresso:** `e3cd6a949814e0dd0a5fc4b4237ee07ce181d991` (head do PR consultado em 30/11/2026). Esta atualização gera novo commit subsequente no mesmo branch.
 
 **Próxima ação:** continuar a auditoria geral pelos itens pendentes, começando pela individualização jurídica e pedagógica de M12–M16; depois concluir revisão de M01–M21 e cotejar, em fonte oficial, o texto integral/anexos/vigências das 34 resoluções. Fazer homologação visual somente quando o serviço estiver disponível; não publicar em produção.
+
+
+## Consolidação final — início da auditoria (30/11/2026)
+
+- Reconfirmado: PR #425 está aberta/em rascunho e o GitHub informa `mergeable: false`. Comparação com `main`: branch atrás por 1 commit; esse commit inclui arquivos recentes de AMC/GMF, alterações em `central-v119.html`, banco offline, Edital Vertical e funcionalidades de questões. A comparação também mostra conflito no arquivo central modificado pela PR. **Não sincronizei nem sobrescrevi arquivos**, pois não há checkout Git local nesta sessão para mesclagem/testes de conflitos; precisa importar o commit de `main` preservando os dois lados e executar suíte antes de atualizar PR.
+- Correções concretas nesta sessão: M22 agora separa Res. 24/1998 (critério de identificação VIN, sucedido pela 968/2022 desde 01/01/2025) de placas (Res. 969/2022). M26 agora distingue a Res. 943/2022 (mototáxi/motofrete em motocicletas/motonetas) da Res. 955/2022 (carga/bicicletas na parte externa de automóveis, caminhonetes, camionetas e utilitários); 955 não é fonte para requisitos de motofrete.
+- Revalidados parse JSON e igualdade entre conteúdo canônico e projeção para M22/M26; ambos continuam `in_preparation`, com 3 capítulos em cada modo e checks presentes. Ainda não são módulos aprovados.
+- Não executados build, testes de browser, segurança, cache, persistência, responsividade, leitor ou Edital Vertical. Integração e homologação continuam pendentes.
+- Auditoria integral solicitada de M01–M33 e revisão técnica continuam em execução; não declarar dispositivos ou resoluções integralmente auditados apenas pela correção de escopo acima.
