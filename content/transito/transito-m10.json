@@ -12,6 +12,12 @@
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
       "checkedAt": "2026-11-30",
       "scope": "arts. 130 a 139-B"
+    },
+    {
+      "title": "Ato Declaratório nº 96/2026 — encerramento da vigência da MP nº 1.360/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/congresso/adc-96-mpv1.360.htm",
+      "checkedAt": "2026-11-30",
+      "scope": "Art. 139-A; encerramento em 15/09/2026"
     }
   ],
   "legalScope": {
@@ -81,7 +87,7 @@
     {
       "id": "ctb-10-cap-04",
       "title": "Motofrete",
-      "html": "<section><h3>Motofrete</h3><p>Motocicletas e motonetas usadas no transporte remunerado de mercadorias precisam observar autorização e condições específicas, proteções e limites para cargas perigosas. Requisitos locais podem complementar a regra. Os efeitos da MP 1.360/2026 sobre incisos do art. 139-A demandam conferência do ato de encerramento antes de apresentar requisitos temporais como vigentes.</p><p><strong>Referências:</strong> Arts. 139-A e 139-B — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "html": "<section><h3>Motofrete</h3><p>Motocicletas e motonetas no transporte remunerado de mercadorias seguem o art. 139-A: autorização estadual/distrital, mata-cachorro fixado ao chassi, antena corta-pipas e inspeção semestral nos termos da lei e do CONTRAN. Dispositivos de carga também devem seguir o CONTRAN. É proibido transportar combustíveis, inflamáveis, produtos tóxicos e galões; a lei abre exceção para gás de cozinha e água mineral em side-car, conforme regulamentação. O art. 139-B preserva competências municipal e estadual.</p><p>Quanto aos incisos I e IV, a compilação registra revogação por MP 1.360/2026, cuja vigência terminou em 15/09/2026. O Congresso informou que, até 14/11/2026, não foi editado decreto legislativo para disciplinar as relações jurídicas do período. Para questões sobre efeito intertemporal, aplique o art. 62, § 11, da Constituição e não confunda perda de eficácia temporária com revogação permanente.</p><p><strong>Referências:</strong> CTB, Arts. 139-A e 139-B. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
         "CTB, Arts. 139-A e 139-B."
       ]
