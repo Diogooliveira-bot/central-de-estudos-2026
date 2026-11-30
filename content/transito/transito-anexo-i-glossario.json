@@ -6,7 +6,7 @@
   "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
   "checkedAt": "2026-11-30",
   "expectedEntries": 126,
-  "entriesProcessed": 100,
+  "entriesProcessed": 126,
   "batches": [
     {
       "number": 1,
@@ -138,6 +138,48 @@
         "SINISTRO DE TRÂNSITO",
         "SONS POR APITO",
         "TARA"
+      ]
+    },
+    {
+      "number": 5,
+      "from": 101,
+      "to": 125,
+      "status": "reviewed",
+      "terms": [
+        "TRAILER",
+        "TRÂNSITO",
+        "TRANSPOSIÇÃO DE FAIXAS",
+        "TRATOR",
+        "TRICICLO",
+        "ULTRAPASSAGEM",
+        "UTILITÁRIO",
+        "VEÍCULO ARTICULADO",
+        "VEÍCULO AUTOMOTOR",
+        "VEÍCULO DE CARGA",
+        "VEÍCULO DE COLEÇÃO",
+        "VEÍCULO CONJUGADO",
+        "VEÍCULO DE GRANDE PORTE",
+        "VEÍCULO DE PASSAGEIROS",
+        "VEÍCULO MISTO",
+        "VEÍCULO EM ESTADO DE ABANDONO",
+        "VEÍCULO ESPECIAL",
+        "VIA",
+        "VIA DE TRÂNSITO RÁPIDO",
+        "VIA ARTERIAL",
+        "VIA COLETORA",
+        "VIA LOCAL",
+        "VIA RURAL",
+        "VIA URBANA",
+        "VIAS E ÁREAS DE PEDESTRES"
+      ]
+    },
+    {
+      "number": 6,
+      "from": 126,
+      "to": 126,
+      "status": "reviewed",
+      "terms": [
+        "VIADUTO"
       ]
     }
   ],
@@ -2460,6 +2502,609 @@
       ],
       "comparisonTerms": [],
       "searchText": "TARA Peso próprio do veículo, acrescido dos pesos da carroçaria e equipamento, do combustível, das ferramentas e acessórios, da roda sobressalente, do extintor de incêndio e do fluido de arrefecimento, expresso em quilogramas. É o peso do veículo equipado com itens especificados na definição, mas sem somar a lotação transportada. dimensoes_e_pesos"
+    },
+    {
+      "id": "anexo-i-trailer",
+      "name": "TRAILER",
+      "legalDefinition": "Reboque ou semirreboque tipo casa, com duas, quatro, ou seis rodas, acoplado ou adaptado à traseira de automóvel ou camionete, utilizado em geral em atividades turísticas como alojamento, ou para atividades comerciais.",
+      "plainExplanation": "É um reboque ou semirreboque com carroçaria tipo casa, usado em geral como alojamento turístico ou em atividade comercial.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-26"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "TRAILER Reboque ou semirreboque tipo casa, com duas, quatro, ou seis rodas, acoplado ou adaptado à traseira de automóvel ou camionete, utilizado em geral em atividades turísticas como alojamento, ou para atividades comerciais. É um reboque ou semirreboque com carroçaria tipo casa, usado em geral como alojamento turístico ou em atividade comercial. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-transito",
+      "name": "TRÂNSITO",
+      "legalDefinition": "Movimentação e imobilização de veículos, pessoas e animais nas vias terrestres.",
+      "plainExplanation": "O conceito jurídico de trânsito inclui tanto movimento quanto imobilização e abrange veículos, pessoas e animais.",
+      "theme": "circulacao_e_movimentos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04",
+        "ctb-06"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "TRÂNSITO Movimentação e imobilização de veículos, pessoas e animais nas vias terrestres. O conceito jurídico de trânsito inclui tanto movimento quanto imobilização e abrange veículos, pessoas e animais. circulacao_e_movimentos"
+    },
+    {
+      "id": "anexo-i-transposicao-de-faixas",
+      "name": "TRANSPOSIÇÃO DE FAIXAS",
+      "legalDefinition": "Passagem de um veículo de uma faixa demarcada para outra.",
+      "plainExplanation": "É a mudança de uma faixa demarcada para outra; integra o conceito legal de deslocamento lateral.",
+      "theme": "circulacao_e_movimentos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "TRANSPOSIÇÃO DE FAIXAS Passagem de um veículo de uma faixa demarcada para outra. É a mudança de uma faixa demarcada para outra; integra o conceito legal de deslocamento lateral. circulacao_e_movimentos"
+    },
+    {
+      "id": "anexo-i-trator",
+      "name": "TRATOR",
+      "legalDefinition": "Veículo automotor construído para realizar trabalho agrícola, de construção e pavimentação e tracionar outros veículos e equipamentos.",
+      "plainExplanation": "É o veículo motorizado projetado para trabalho agrícola, construção ou pavimentação e para tracionar veículos ou equipamentos.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-25"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "TRATOR Veículo automotor construído para realizar trabalho agrícola, de construção e pavimentação e tracionar outros veículos e equipamentos. É o veículo motorizado projetado para trabalho agrícola, construção ou pavimentação e para tracionar veículos ou equipamentos. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-triciclo",
+      "name": "TRICICLO",
+      "legalDefinition": "Veículo automotor de 3 (três) rodas, com ou sem cabine, dirigido por condutor em posição sentada ou montada, que não possui as características de ciclomotor.",
+      "plainExplanation": "É um veículo motorizado de três rodas; a definição afasta a categoria de ciclomotor quando suas características não correspondem a esta.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-11",
+        "ctb-32"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "TRICICLO Veículo automotor de 3 (três) rodas, com ou sem cabine, dirigido por condutor em posição sentada ou montada, que não possui as características de ciclomotor. É um veículo motorizado de três rodas; a definição afasta a categoria de ciclomotor quando suas características não correspondem a esta. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-ultrapassagem",
+      "name": "ULTRAPASSAGEM",
+      "legalDefinition": "Movimento de passar à frente de outro veículo que se desloca no mesmo sentido, em menor velocidade e na mesma faixa de tráfego, necessitando sair e retornar à faixa de origem.",
+      "plainExplanation": "É a manobra em que o veículo mais rápido sai da faixa em que seguia para passar à frente do veículo mais lento e depois retorna à faixa original. Em faixas distintas, o Anexo I define passagem por outro veículo.",
+      "theme": "circulacao_e_movimentos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "ULTRAPASSAGEM Movimento de passar à frente de outro veículo que se desloca no mesmo sentido, em menor velocidade e na mesma faixa de tráfego, necessitando sair e retornar à faixa de origem. É a manobra em que o veículo mais rápido sai da faixa em que seguia para passar à frente do veículo mais lento e depois retorna à faixa original. Em faixas distintas, o Anexo I define passagem por outro veículo. circulacao_e_movimentos"
+    },
+    {
+      "id": "anexo-i-utilitario",
+      "name": "UTILITÁRIO",
+      "legalDefinition": "Veículo misto caracterizado pela versatilidade do seu uso, inclusive fora de estrada.",
+      "plainExplanation": "É um veículo misto reconhecido pela versatilidade, inclusive para uso fora de estrada.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "UTILITÁRIO Veículo misto caracterizado pela versatilidade do seu uso, inclusive fora de estrada. É um veículo misto reconhecido pela versatilidade, inclusive para uso fora de estrada. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-veiculo-articulado",
+      "name": "VEÍCULO ARTICULADO",
+      "legalDefinition": "Combinação de veículos acoplados, sendo um deles automotor.",
+      "plainExplanation": "É uma combinação com veículos acoplados e ao menos um deles automotor; veículo conjugado tem composição definida de forma mais específica.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-25"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VEÍCULO ARTICULADO Combinação de veículos acoplados, sendo um deles automotor. É uma combinação com veículos acoplados e ao menos um deles automotor; veículo conjugado tem composição definida de forma mais específica. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-veiculo-automotor",
+      "name": "VEÍCULO AUTOMOTOR",
+      "legalDefinition": "Veículo a motor de propulsão a combustão, elétrica ou híbrida que circula por seus próprios meios e que serve normalmente para o transporte viário de pessoas e coisas ou para a tração viária de veículos utilizados para o transporte de pessoas e coisas, compreendidos na definição os veículos conectados a uma linha elétrica e que não circulam sobre trilhos (ônibus elétrico).",
+      "plainExplanation": "É veículo que se desloca por motor próprio, inclusive com propulsão elétrica ou híbrida. A definição inclui veículos conectados a linha elétrica quando não circulam sobre trilhos.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-11",
+        "ctb-12"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VEÍCULO AUTOMOTOR Veículo a motor de propulsão a combustão, elétrica ou híbrida que circula por seus próprios meios e que serve normalmente para o transporte viário de pessoas e coisas ou para a tração viária de veículos utilizados para o transporte de pessoas e coisas, compreendidos na definição os veículos conectados a uma linha elétrica e que não circulam sobre trilhos (ônibus elétrico). É veículo que se desloca por motor próprio, inclusive com propulsão elétrica ou híbrida. A definição inclui veículos conectados a linha elétrica quando não circulam sobre trilhos. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-veiculo-de-carga",
+      "name": "VEÍCULO DE CARGA",
+      "legalDefinition": "Veículo destinado ao transporte de carga, podendo transportar dois passageiros, exclusive o condutor.",
+      "plainExplanation": "É destinado a transportar carga e pode levar até dois passageiros além do condutor, conforme a definição legal.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-25",
+        "ctb-26"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VEÍCULO DE CARGA Veículo destinado ao transporte de carga, podendo transportar dois passageiros, exclusive o condutor. É destinado a transportar carga e pode levar até dois passageiros além do condutor, conforme a definição legal. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-veiculo-de-colecao",
+      "name": "VEÍCULO DE COLEÇÃO",
+      "legalDefinition": "Veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio.",
+      "plainExplanation": "Precisa ter mais de 30 anos e valor histórico próprio. A definição admite veículo original ou modificado.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VEÍCULO DE COLEÇÃO Veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio. Precisa ter mais de 30 anos e valor histórico próprio. A definição admite veículo original ou modificado. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-veiculo-conjugado",
+      "name": "VEÍCULO CONJUGADO",
+      "legalDefinition": "Combinação de veículos, sendo o primeiro um veículo automotor e os demais reboques ou equipamentos de trabalho agrícola, construção, terraplenagem ou pavimentação.",
+      "plainExplanation": "É uma composição em que o primeiro veículo é automotor e os seguintes são reboques ou equipamentos de trabalho especificados na definição.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-25"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VEÍCULO CONJUGADO Combinação de veículos, sendo o primeiro um veículo automotor e os demais reboques ou equipamentos de trabalho agrícola, construção, terraplenagem ou pavimentação. É uma composição em que o primeiro veículo é automotor e os seguintes são reboques ou equipamentos de trabalho especificados na definição. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-veiculo-de-grande-porte",
+      "name": "VEÍCULO DE GRANDE PORTE",
+      "legalDefinition": "Veículo automotor destinado ao transporte de carga com peso bruto total máximo superior a dez mil quilogramas e de passageiros, superior a vinte passageiros.",
+      "plainExplanation": "A classificação alcança veículo de carga cujo peso bruto total máximo supera 10.000 kg e veículo de passageiros com capacidade superior a vinte passageiros.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-25",
+        "ctb-26"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VEÍCULO DE GRANDE PORTE Veículo automotor destinado ao transporte de carga com peso bruto total máximo superior a dez mil quilogramas e de passageiros, superior a vinte passageiros. A classificação alcança veículo de carga cujo peso bruto total máximo supera 10.000 kg e veículo de passageiros com capacidade superior a vinte passageiros. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-veiculo-de-passageiros",
+      "name": "VEÍCULO DE PASSAGEIROS",
+      "legalDefinition": "Veículo destinado ao transporte de pessoas e suas bagagens.",
+      "plainExplanation": "Sua destinação é transportar pessoas e as respectivas bagagens.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-26"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VEÍCULO DE PASSAGEIROS Veículo destinado ao transporte de pessoas e suas bagagens. Sua destinação é transportar pessoas e as respectivas bagagens. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-veiculo-misto",
+      "name": "VEÍCULO MISTO",
+      "legalDefinition": "Veículo automotor destinado ao transporte simultâneo de carga e passageiro.",
+      "plainExplanation": "É veículo automotor projetado para transportar carga e passageiro ao mesmo tempo.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VEÍCULO MISTO Veículo automotor destinado ao transporte simultâneo de carga e passageiro. É veículo automotor projetado para transportar carga e passageiro ao mesmo tempo. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-veiculo-em-estado-de-abandono",
+      "name": "VEÍCULO EM ESTADO DE ABANDONO",
+      "legalDefinition": "Veículo estacionado na via ou em estacionamento público, sem capacidade de locomoção por meios próprios e que, devido a seu estado de conservação e processo de deterioração, ofereça risco à saúde pública, à segurança pública ou ao meio ambiente, independentemente de encontrar-se estacionado em local permitido.",
+      "plainExplanation": "A definição exige local público, impossibilidade de locomoção própria e deterioração que ofereça risco à saúde pública, à segurança pública ou ao meio ambiente. Estar em vaga permitida não afasta a definição.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-15",
+        "ctb-18"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VEÍCULO EM ESTADO DE ABANDONO Veículo estacionado na via ou em estacionamento público, sem capacidade de locomoção por meios próprios e que, devido a seu estado de conservação e processo de deterioração, ofereça risco à saúde pública, à segurança pública ou ao meio ambiente, independentemente de encontrar-se estacionado em local permitido. A definição exige local público, impossibilidade de locomoção própria e deterioração que ofereça risco à saúde pública, à segurança pública ou ao meio ambiente. Estar em vaga permitida não afasta a definição. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-veiculo-especial",
+      "name": "VEÍCULO ESPECIAL",
+      "legalDefinition": "Veículo de passageiro, de carga, de tração, de coleção ou misto que possui características diferenciadas para realização de função especial para a qual são necessários arranjos específicos da carroceria e/ou equipamento.",
+      "plainExplanation": "É um veículo de uma das categorias indicadas que recebeu configuração de carroçaria ou equipamento específico para executar função especial.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-23",
+        "ctb-26"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VEÍCULO ESPECIAL Veículo de passageiro, de carga, de tração, de coleção ou misto que possui características diferenciadas para realização de função especial para a qual são necessários arranjos específicos da carroceria e/ou equipamento. É um veículo de uma das categorias indicadas que recebeu configuração de carroçaria ou equipamento específico para executar função especial. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-via",
+      "name": "VIA",
+      "legalDefinition": "Superfície por onde transitam veículos, pessoas e animais, compreendendo a pista, a calçada, o acostamento, ilha e canteiro central.",
+      "plainExplanation": "“Via” é o conjunto mais amplo: inclui a pista e também calçada, acostamento, ilha e canteiro central.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-06",
+        "ctb-07"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VIA Superfície por onde transitam veículos, pessoas e animais, compreendendo a pista, a calçada, o acostamento, ilha e canteiro central. “Via” é o conjunto mais amplo: inclui a pista e também calçada, acostamento, ilha e canteiro central. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-via-de-transito-rapido",
+      "name": "VIA DE TRÂNSITO RÁPIDO",
+      "legalDefinition": "Aquela caracterizada por acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível.",
+      "plainExplanation": "Tem acessos especiais e trânsito livre; não tem cruzamentos no mesmo nível, acesso direto a lotes nem travessia de pedestres em nível.",
+      "theme": "classificacao_vias",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VIA DE TRÂNSITO RÁPIDO Aquela caracterizada por acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível. Tem acessos especiais e trânsito livre; não tem cruzamentos no mesmo nível, acesso direto a lotes nem travessia de pedestres em nível. classificacao_vias"
+    },
+    {
+      "id": "anexo-i-via-arterial",
+      "name": "VIA ARTERIAL",
+      "legalDefinition": "Aquela caracterizada por interseções em nível, geralmente controlada por semáforo, com acessibilidade aos lotes lindeiros e às vias secundárias e locais, possibilitando o trânsito entre as regiões da cidade.",
+      "plainExplanation": "É uma via urbana que conecta regiões da cidade, permite acesso a imóveis e vias secundárias/locais e geralmente tem cruzamentos controlados por semáforo.",
+      "theme": "classificacao_vias",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VIA ARTERIAL Aquela caracterizada por interseções em nível, geralmente controlada por semáforo, com acessibilidade aos lotes lindeiros e às vias secundárias e locais, possibilitando o trânsito entre as regiões da cidade. É uma via urbana que conecta regiões da cidade, permite acesso a imóveis e vias secundárias/locais e geralmente tem cruzamentos controlados por semáforo. classificacao_vias"
+    },
+    {
+      "id": "anexo-i-via-coletora",
+      "name": "VIA COLETORA",
+      "legalDefinition": "Aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade.",
+      "plainExplanation": "Reúne e distribui o tráfego entre vias locais e vias arteriais ou de trânsito rápido, apoiando deslocamentos dentro das regiões urbanas.",
+      "theme": "classificacao_vias",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VIA COLETORA Aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade. Reúne e distribui o tráfego entre vias locais e vias arteriais ou de trânsito rápido, apoiando deslocamentos dentro das regiões urbanas. classificacao_vias"
+    },
+    {
+      "id": "anexo-i-via-local",
+      "name": "VIA LOCAL",
+      "legalDefinition": "Aquela caracterizada por interseções em nível não semaforizadas, destinada apenas ao acesso local ou a áreas restritas.",
+      "plainExplanation": "É voltada ao acesso local ou a áreas restritas e tem cruzamentos no mesmo nível sem semáforo, conforme a definição.",
+      "theme": "classificacao_vias",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VIA LOCAL Aquela caracterizada por interseções em nível não semaforizadas, destinada apenas ao acesso local ou a áreas restritas. É voltada ao acesso local ou a áreas restritas e tem cruzamentos no mesmo nível sem semáforo, conforme a definição. classificacao_vias"
+    },
+    {
+      "id": "anexo-i-via-rural",
+      "name": "VIA RURAL",
+      "legalDefinition": "Estradas e rodovias.",
+      "plainExplanation": "O CTB agrupa estradas e rodovias como vias rurais; o Anexo I diferencia as duas pela pavimentação.",
+      "theme": "classificacao_vias",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VIA RURAL Estradas e rodovias. O CTB agrupa estradas e rodovias como vias rurais; o Anexo I diferencia as duas pela pavimentação. classificacao_vias"
+    },
+    {
+      "id": "anexo-i-via-urbana",
+      "name": "VIA URBANA",
+      "legalDefinition": "Ruas, avenidas, vielas, ou caminhos e similares abertos à circulação pública, situados na área urbana, caracterizados principalmente por possuírem imóveis edificados ao longo de sua extensão.",
+      "plainExplanation": "É uma via aberta à circulação pública na área urbana, como rua, avenida ou viela, caracterizada principalmente por imóveis edificados ao longo dela.",
+      "theme": "classificacao_vias",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VIA URBANA Ruas, avenidas, vielas, ou caminhos e similares abertos à circulação pública, situados na área urbana, caracterizados principalmente por possuírem imóveis edificados ao longo de sua extensão. É uma via aberta à circulação pública na área urbana, como rua, avenida ou viela, caracterizada principalmente por imóveis edificados ao longo dela. classificacao_vias"
+    },
+    {
+      "id": "anexo-i-vias-e-areas-de-pedestres",
+      "name": "VIAS E ÁREAS DE PEDESTRES",
+      "legalDefinition": "Vias ou conjunto de vias destinadas à circulação prioritária de pedestres.",
+      "plainExplanation": "São vias ou áreas em que a circulação de pedestres tem prioridade.",
+      "theme": "classificacao_vias",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-06",
+        "ctb-07"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VIAS E ÁREAS DE PEDESTRES Vias ou conjunto de vias destinadas à circulação prioritária de pedestres. São vias ou áreas em que a circulação de pedestres tem prioridade. classificacao_vias"
+    },
+    {
+      "id": "anexo-i-viaduto",
+      "name": "VIADUTO",
+      "legalDefinition": "Obra de construção civil destinada a transpor uma depressão de terreno ou servir de passagem superior.",
+      "plainExplanation": "É uma estrutura elevada que cruza uma depressão do terreno ou permite passagem superior.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-07"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "VIADUTO Obra de construção civil destinada a transpor uma depressão de terreno ou servir de passagem superior. É uma estrutura elevada que cruza uma depressão do terreno ou permite passagem superior. infraestrutura_via"
     }
-  ]
+  ],
+  "status": "all_entries_transcribed_and_explanatory_text_drafted_pending_cross_entry_legal_and_pedagogical_audit_and_runtime_search"
 }
