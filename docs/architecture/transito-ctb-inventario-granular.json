@@ -3,9 +3,9 @@
   "asOf": "2026-11-29",
   "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
   "status": "hierarchical_extraction_corrected_status_audit_progressive",
-  "method": "IDs extraídos do texto compilado. Para dispositivos sem conferência contextual, registra-se ordem de fonte sem inventar pai hierárquico. A estrutura dos arts. 1º e 2º foi conferida individualmente no texto oficial; art. 2º, parágrafo único, incluído.",
+  "method": "IDs extraídos do texto compilado. Para dispositivos sem conferência contextual, registra-se ordem de fonte sem inventar pai hierárquico. A estrutura dos arts. 1º e 2º foi conferida individualmente no texto oficial; art. 2º, parágrafo único, incluído. Arts. 1º–4º cotejados individualmente no texto oficial em 2026-11-30; indicadores de artigos, subdivisões e definições calculados dos arrays.",
   "articleCount": 389,
-  "subprovisionCount": 1116,
+  "subprovisionCount": 1117,
   "annexes": [
     {
       "id": "anexo-I",
@@ -21,876 +21,1169 @@
         "ctb-15",
         "ctb-16"
       ],
-      "status": "terms_individually_indexed_content_teaching_pending",
-      "definitionCount": 124,
+      "status": "126_definitions_indexed_legal_text_audit_in_progress",
+      "definitionCount": 126,
       "definitions": [
         {
           "term": "ACOSTAMENTO",
           "sourceLine": 3484,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "AGENTE DA AUTORIDADE DE TRÂNSITO",
           "sourceLine": 3485,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "AGENTE DE TRÂNSITO",
           "sourceLine": 3487,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "AR ALVEOLAR",
           "sourceLine": 3488,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "ÁREA DE ESPERA",
           "sourceLine": 3490,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "AUTOMÓVEL",
           "sourceLine": 3491,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "AUTORIDADE DE TRÂNSITO",
           "sourceLine": 3493,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "BALANÇO TRASEIRO",
           "sourceLine": 3494,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "BICICLETA",
           "sourceLine": 3496,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "BICICLETÁRIO",
           "sourceLine": 3498,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "BONDE",
           "sourceLine": 3499,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "BORDO DA PISTA",
           "sourceLine": 3501,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CALÇADA",
           "sourceLine": 3503,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CAMINHÃO-TRATOR",
           "sourceLine": 3504,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CAMINHONETE",
           "sourceLine": 3506,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CAMIONETA",
           "sourceLine": 3508,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CAMINHÃO",
           "sourceLine": 3509,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CANTEIRO CENTRAL",
           "sourceLine": 3511,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CAPACIDADE MÁXIMA DE TRAÇÃO",
           "sourceLine": 3512,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CARREATA",
           "sourceLine": 3514,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CARRO DE MÃO",
           "sourceLine": 3515,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CARROÇA",
           "sourceLine": 3517,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CATADIÓPTRICO",
           "sourceLine": 3519,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CHARRETE",
           "sourceLine": 3521,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CICLO",
           "sourceLine": 3523,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CICLOFAIXA",
           "sourceLine": 3524,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CICLOMOTOR",
           "sourceLine": 3525,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CICLOVIA",
           "sourceLine": 3526,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CIRCULAÇÃO",
           "sourceLine": 3528,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CONVERSÃO",
           "sourceLine": 3530,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "CRUZAMENTO",
           "sourceLine": 3532,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "DISPOSITIVO DE SEGURANÇA",
           "sourceLine": 3533,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "ESTACIONAMENTO",
           "sourceLine": 3535,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "ESTRADA",
           "sourceLine": 3537,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "ETILÔMETRO",
           "sourceLine": 3538,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "FAIXAS DE DOMÍNIO",
           "sourceLine": 3540,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "FAIXAS DE TRÂNSITO",
           "sourceLine": 3541,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "FISCALIZAÇÃO",
           "sourceLine": 3542,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "FOCO DE PEDESTRES",
           "sourceLine": 3544,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "FREIO DE ESTACIONAMENTO",
           "sourceLine": 3545,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "FREIO DE SEGURANÇA OU MOTOR",
           "sourceLine": 3547,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "FREIO DE SERVIÇO",
           "sourceLine": 3549,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "GESTOS DE AGENTES",
           "sourceLine": 3550,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "GESTOS DE CONDUTORES",
           "sourceLine": 3551,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "ILHA",
           "sourceLine": 3553,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "INFRAÇÃO",
           "sourceLine": 3554,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "INTERSEÇÃO",
           "sourceLine": 3556,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "INTERRUPÇÃO DE MARCHA",
           "sourceLine": 3558,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "LICENCIAMENTO",
           "sourceLine": 3559,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "LOGRADOURO PÚBLICO",
           "sourceLine": 3561,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "LOTAÇÃO",
           "sourceLine": 3562,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "LOTE LINDEIRO",
           "sourceLine": 3564,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "LUZ ALTA",
           "sourceLine": 3566,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "LUZ BAIXA",
           "sourceLine": 3567,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "LUZ DE FREIO",
           "sourceLine": 3569,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "LUZ DE MARCHA À RÉ",
           "sourceLine": 3572,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
+        },
+        {
+          "term": "LUZ INDICADORA DE DIREÇÃO (PISCA-PISCA)",
+          "sourceLine": 3570,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03",
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30",
+          "legalDefinitionFile": "content/transito/transito-anexo-i-glossario.json",
+          "relatedModuleIds": [
+            "ctb-03",
+            "ctb-04"
+          ],
+          "comparisonIds": [
+            "LUZ ALTA",
+            "LUZ BAIXA",
+            "LUZ DE FREIO",
+            "LUZ DE MARCHA À RÉ",
+            "LUZ DE NEBLINA",
+            "LUZ DE POSIÇÃO (LANTERNA)"
+          ]
         },
         {
           "term": "LUZ DE NEBLINA",
           "sourceLine": 3573,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
+        },
+        {
+          "term": "LUZ DE POSIÇÃO (LANTERNA)",
+          "sourceLine": 3575,
+          "moduleId": "ctb-01",
+          "chapterId": "ctb-01-cap-03",
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30",
+          "legalDefinitionFile": "content/transito/transito-anexo-i-glossario.json",
+          "relatedModuleIds": [
+            "ctb-08",
+            "ctb-23"
+          ],
+          "comparisonIds": [
+            "LUZ INDICADORA DE DIREÇÃO (PISCA-PISCA)",
+            "LUZ DE FREIO",
+            "LUZ DE MARCHA À RÉ",
+            "LUZ ALTA",
+            "LUZ BAIXA",
+            "LUZ DE NEBLINA"
+          ]
         },
         {
           "term": "MANOBRA",
           "sourceLine": 3577,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "MARCAS VIÁRIAS",
           "sourceLine": 3578,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "MICROÔNIBUS",
           "sourceLine": 3580,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "MOTOCICLETA",
           "sourceLine": 3582,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "MOTONETA",
           "sourceLine": 3584,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "MOTOR-CASA (MOTOR-HOME)",
           "sourceLine": 3585,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "NOITE",
           "sourceLine": 3587,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "ÔNIBUS",
           "sourceLine": 3589,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "OPERAÇÃO DE CARGA E DESCARGA",
           "sourceLine": 3590,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "OPERAÇÃO DE TRÂNSITO",
           "sourceLine": 3591,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PARADA",
           "sourceLine": 3592,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PASSAGEM DE NÍVEL",
           "sourceLine": 3594,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PASSAGEM POR OUTRO VEÍCULO",
           "sourceLine": 3596,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PASSAGEM SUBTERRÂNEA",
           "sourceLine": 3597,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PASSARELA",
           "sourceLine": 3599,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PASSEIO",
           "sourceLine": 3601,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PATRULHAMENTO",
           "sourceLine": 3602,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "revogado"
+          "status": "revogado",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30",
+          "historicalNote": "Verbete marcado como revogado pela Lei nº 14.599/2023. A definição histórica anterior deverá ser arquivada com transcrição da lei modificadora."
         },
         {
           "term": "PATRULHAMENTO OSTENSIVO",
           "sourceLine": 3604,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PATRULHAMENTO VIÁRIO",
           "sourceLine": 3605,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PERÍMETRO URBANO",
           "sourceLine": 3607,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PESO BRUTO TOTAL",
           "sourceLine": 3609,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PESO BRUTO TOTAL COMBINADO",
           "sourceLine": 3610,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PISCA-ALERTA",
           "sourceLine": 3612,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PISTA",
           "sourceLine": 3613,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PLACAS",
           "sourceLine": 3615,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "POLICIAMENTO OSTENSIVO DE TRÂNSITO",
           "sourceLine": 3616,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "PONTE",
           "sourceLine": 3618,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "QUADRICICLO",
           "sourceLine": 3619,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "REBOQUE",
           "sourceLine": 3621,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "REGULAMENTAÇÃO DA VIA",
           "sourceLine": 3622,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "REFÚGIO",
           "sourceLine": 3624,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "RENACH",
           "sourceLine": 3626,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "RENAVAM",
           "sourceLine": 3627,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "RETORNO",
           "sourceLine": 3629,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "RODOVIA",
           "sourceLine": 3631,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "SEMI-REBOQUE",
           "sourceLine": 3633,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "SINAIS DE TRÂNSITO",
           "sourceLine": 3634,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "SINALIZAÇÃO",
           "sourceLine": 3635,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "SINISTRO DE TRÂNSITO",
           "sourceLine": 3636,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "SONS POR APITO",
           "sourceLine": 3637,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "TARA",
           "sourceLine": 3638,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "TRAILER",
           "sourceLine": 3640,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "TRÂNSITO",
           "sourceLine": 3641,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "TRANSPOSIÇÃO DE FAIXAS",
           "sourceLine": 3643,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "TRATOR",
           "sourceLine": 3645,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "TRICICLO",
           "sourceLine": 3646,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "ULTRAPASSAGEM",
           "sourceLine": 3648,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "UTILITÁRIO",
           "sourceLine": 3649,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VEÍCULO ARTICULADO",
           "sourceLine": 3651,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VEÍCULO AUTOMOTOR",
           "sourceLine": 3652,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VEÍCULO DE CARGA",
           "sourceLine": 3653,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VEÍCULO DE COLEÇÃO",
           "sourceLine": 3655,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VEÍCULO CONJUGADO",
           "sourceLine": 3656,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VEÍCULO DE GRANDE PORTE",
           "sourceLine": 3658,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VEÍCULO DE PASSAGEIROS",
           "sourceLine": 3660,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VEÍCULO MISTO",
           "sourceLine": 3661,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VEÍCULO EM ESTADO DE ABANDONO",
           "sourceLine": 3663,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VEÍCULO ESPECIAL",
           "sourceLine": 3664,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VIA",
           "sourceLine": 3666,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VIA DE TRÂNSITO RÁPIDO",
           "sourceLine": 3667,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VIA ARTERIAL",
           "sourceLine": 3669,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VIA COLETORA",
           "sourceLine": 3670,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VIA LOCAL",
           "sourceLine": 3672,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VIA RURAL",
           "sourceLine": 3674,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VIA URBANA",
           "sourceLine": 3675,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VIAS E ÁREAS DE PEDESTRES",
           "sourceLine": 3677,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         },
         {
           "term": "VIADUTO",
           "sourceLine": 3679,
           "moduleId": "ctb-01",
           "chapterId": "ctb-01-cap-03",
-          "status": "requires_individual_status_audit"
+          "status": "vigente",
+          "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -1442,19 +1735,19 @@
           "type": "paragrafo",
           "id": "§1",
           "sourceLine": 14,
-          "status": "requires_individual_status_audit"
+          "status": "vigente"
         },
         {
           "type": "paragrafo",
           "id": "§2",
           "sourceLine": 15,
-          "status": "requires_individual_status_audit"
+          "status": "vigente"
         },
         {
           "type": "paragrafo",
           "id": "§3",
           "sourceLine": 16,
-          "status": "requires_individual_status_audit"
+          "status": "vigente"
         },
         {
           "type": "paragrafo",
@@ -1466,7 +1759,7 @@
           "type": "paragrafo",
           "id": "§5",
           "sourceLine": 19,
-          "status": "requires_individual_status_audit"
+          "status": "vigente"
         }
       ],
       "structure": {
@@ -1478,7 +1771,7 @@
             "type": "paragrafo",
             "id": "§1",
             "sourceLine": 14,
-            "status": "requires_individual_status_audit",
+            "status": "vigente",
             "parentId": "caput",
             "children": []
           },
@@ -1486,7 +1779,7 @@
             "type": "paragrafo",
             "id": "§2",
             "sourceLine": 15,
-            "status": "requires_individual_status_audit",
+            "status": "vigente",
             "parentId": "caput",
             "children": []
           },
@@ -1494,7 +1787,7 @@
             "type": "paragrafo",
             "id": "§3",
             "sourceLine": 16,
-            "status": "requires_individual_status_audit",
+            "status": "vigente",
             "parentId": "caput",
             "children": []
           },
@@ -1510,13 +1803,13 @@
             "type": "paragrafo",
             "id": "§5",
             "sourceLine": 19,
-            "status": "requires_individual_status_audit",
+            "status": "vigente",
             "parentId": "caput",
             "children": []
           }
         ]
       },
-      "status": "status_partially_audited",
+      "status": "individually_audited_with_veto",
       "statusVocabulary": [
         "vigente",
         "revogado",
@@ -1524,7 +1817,15 @@
         "redacao_historica",
         "requires_individual_status_audit"
       ],
-      "hierarchyStatus": "hierarchy_verified_for_article"
+      "hierarchyStatus": "hierarchy_verified_for_article",
+      "legalAudit": {
+        "status": "verified_against_official_consolidated_text",
+        "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30",
+        "historicalNotes": [
+          "§ 4º consta como vetado; os demais parágrafos do art. 1º permanecem vigentes no texto compilado."
+        ]
+      }
     },
     {
       "id": "2",
@@ -1556,7 +1857,7 @@
           }
         ]
       },
-      "status": "status_partially_audited",
+      "status": "individually_audited_current_text",
       "statusVocabulary": [
         "vigente",
         "revogado",
@@ -1564,7 +1865,15 @@
         "redacao_historica",
         "requires_individual_status_audit"
       ],
-      "hierarchyStatus": "hierarchy_verified_for_article"
+      "hierarchyStatus": "hierarchy_verified_for_article",
+      "legalAudit": {
+        "status": "verified_against_official_consolidated_text",
+        "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30",
+        "historicalNotes": [
+          "Parágrafo único: redação vigente dada pela Lei nº 13.146/2015, art. 109; inclusão das vias e áreas de estacionamento de estabelecimentos privados de uso coletivo."
+        ]
+      }
     },
     {
       "id": "3",
@@ -1572,7 +1881,7 @@
       "moduleTitle": "Disposições preliminares e conceitos",
       "sourceLine": 23,
       "provisions": [],
-      "status": "requires_individual_status_audit",
+      "status": "individually_audited_current_text",
       "statusVocabulary": [
         "vigente",
         "revogado",
@@ -1580,7 +1889,21 @@
         "redacao_historica",
         "requires_individual_status_audit"
       ],
-      "hierarchyStatus": "source_order_extracted_parentage_unverified"
+      "hierarchyStatus": "hierarchy_verified_for_article",
+      "legalAudit": {
+        "status": "verified_against_official_consolidated_text",
+        "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30",
+        "historicalNotes": [
+          "Art. 3º consultado no texto compilado vigente."
+        ]
+      },
+      "structure": {
+        "id": "caput",
+        "type": "caput",
+        "status": "vigente",
+        "children": []
+      }
     },
     {
       "id": "4",
@@ -1588,7 +1911,7 @@
       "moduleTitle": "Disposições preliminares e conceitos",
       "sourceLine": 25,
       "provisions": [],
-      "status": "requires_individual_status_audit",
+      "status": "individually_audited_current_text",
       "statusVocabulary": [
         "vigente",
         "revogado",
@@ -1596,7 +1919,21 @@
         "redacao_historica",
         "requires_individual_status_audit"
       ],
-      "hierarchyStatus": "source_order_extracted_parentage_unverified"
+      "hierarchyStatus": "hierarchy_verified_for_article",
+      "legalAudit": {
+        "status": "verified_against_official_consolidated_text",
+        "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30",
+        "historicalNotes": [
+          "Art. 4º consultado no texto compilado vigente; remete ao Anexo I."
+        ]
+      },
+      "structure": {
+        "id": "caput",
+        "type": "caput",
+        "status": "vigente",
+        "children": []
+      }
     },
     {
       "id": "5",
@@ -14579,13 +14916,35 @@
     }
   ],
   "provisionCounts": {
-    "paragraphs": 428,
+    "paragraphs": 429,
     "incisos": 604,
     "alineas": 84
   },
   "auditLimitations": [
     "Hierarquia de artigos e subdivisões ainda não foi validada integralmente. A ordem da fonte foi extraída para os demais artigos, mas a relação pai/filho não é inferida como fato sem contexto suficiente.",
     "A situação de vigência/revogação/veto/redação histórica exige cotejo individual; itens não conferidos permanecem pendentes.",
-    "O glossário integral do Anexo I e o inventário sinal a sinal do Anexo II permanecem pendentes."
-  ]
+    "O glossário integral do Anexo I e o inventário sinal a sinal do Anexo II permanecem pendentes.",
+    "Arts. 1º a 4º foram auditados individualmente no Planalto; status e hierarquia dos demais artigos serão verificados progressivamente nos módulos correspondentes."
+  ],
+  "indicators": {
+    "calculatedAt": "2026-11-30",
+    "calculation": "Contagens calculadas sobre arrays articles[].provisions[] e definitions[]; não são uma estimativa manual.",
+    "articles": {
+      "declared": 389,
+      "calculated": 389
+    },
+    "subprovisions": {
+      "declared": 1117,
+      "calculated": 1117,
+      "byType": {
+        "paragraphs": 429,
+        "incisos": 604,
+        "alineas": 84
+      }
+    },
+    "annexI": {
+      "declared": 126,
+      "calculated": 126
+    }
+  }
 }
