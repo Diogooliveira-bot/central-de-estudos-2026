@@ -187,7 +187,8 @@
     ],
     "component": "ui/transito-glossary-search.js",
     "available": true,
-    "integratedInCentral": false
+    "integratedInCentral": true,
+    "themeLabelField": "themeLabels"
   },
   "themes": [
     "infraestrutura_via",
@@ -197,7 +198,19 @@
     "dimensoes_e_pesos",
     "veiculos_nao_motorizados",
     "eventos_e_operacao",
-    "sinalizacao_e_dispositivos"
+    "sinalizacao_e_dispositivos",
+    "infraestrutura_cicloviaria",
+    "circulacao_e_movimentos",
+    "circulacao_e_imobilizacao",
+    "operacao_e_fiscalizacao",
+    "equipamentos_veiculares",
+    "infracoes_e_fiscalizacao",
+    "registros_e_documentacao",
+    "iluminacao_e_sinalizacao",
+    "tempo_e_condicoes",
+    "revogado",
+    "sinistros_e_resposta",
+    "classificacao_vias"
   ],
   "entries": [
     {
@@ -3752,5 +3765,27 @@
         "POLICIAMENTO OSTENSIVO DE TRÂNSITO"
       ]
     }
-  ]
+  ],
+  "themeLabels": {
+    "infraestrutura_via": "Partes e estrutura das vias",
+    "agentes_e_competencias": "Agentes e autoridade de trânsito",
+    "fiscalizacao_e_medicao": "Fiscalização e medição",
+    "classificacao_veiculos": "Tipos e classificação de veículos",
+    "dimensoes_e_pesos": "Dimensões, pesos e capacidade",
+    "veiculos_nao_motorizados": "Veículos não motorizados",
+    "eventos_e_operacao": "Operação e eventos de trânsito",
+    "sinalizacao_e_dispositivos": "Sinalização e dispositivos",
+    "infraestrutura_cicloviaria": "Infraestrutura cicloviária",
+    "circulacao_e_movimentos": "Circulação e movimentos",
+    "circulacao_e_imobilizacao": "Parada, imobilização e estacionamento",
+    "operacao_e_fiscalizacao": "Operação e fiscalização",
+    "equipamentos_veiculares": "Equipamentos veiculares",
+    "infracoes_e_fiscalizacao": "Infrações e fiscalização",
+    "registros_e_documentacao": "Registros e documentação",
+    "iluminacao_e_sinalizacao": "Iluminação e sinalização",
+    "tempo_e_condicoes": "Tempo e condições da via",
+    "revogado": "Conceitos revogados — consulta histórica",
+    "sinistros_e_resposta": "Sinistros e resposta",
+    "classificacao_vias": "Classificação das vias"
+  }
 }
