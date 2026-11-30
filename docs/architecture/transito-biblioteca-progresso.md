@@ -1,6 +1,6 @@
 # Base Completa — relatório da Biblioteca Nacional de Legislação de Trânsito
 
-Data de referência: 29/11/2026 (America/Fortaleza)  
+Data de referência: 30/11/2026 (America/Fortaleza)  
 PR: [#425 — Biblioteca compartilhada de Legislação de Trânsito](https://github.com/Diogooliveira-bot/central-de-estudos-2026/pull/425)  
 Branch: `codex/biblioteca-legislacao-transito-prf`  
 Estado: PR aberto/em rascunho; nenhuma publicação em produção.
@@ -14,11 +14,11 @@ Corrigidos pontos estruturais específicos do inventário e ampliado o M01. O M0
 Arquivo: `docs/architecture/transito-ctb-inventario-granular.json` (schema 3).
 
 - 389 artigos continuam listados e distribuídos entre os módulos do CTB.
-- 1.116 subdivisões extraídas continuam registradas: 428 parágrafos, 604 incisos e 84 alíneas, sujeitos à validação contextual.
+- 1.117 subdivisões extraídas estão registradas: 429 parágrafos, 604 incisos e 84 alíneas. Os indicadores foram recalculados a partir dos arrays.
 - O art. 2º, parágrafo único, foi inserido no inventário granular com linha 22 da fonte oficial e hierarquia conferida.
-- Hierarquia explícita validada nesta sessão: arts. 1º e 2º. Para os outros 387 artigos, o arquivo agora declara que a ordem da fonte foi extraída, mas a relação pai/filho permanece sem validação. Não se presume estrutura.
+- Hierarquia e situação textual validadas nos arts. 1º a 4º. Para os outros 385 artigos, o arquivo agora declara que a ordem da fonte foi extraída, mas a relação pai/filho permanece sem validação. Não se presume estrutura.
 - O art. 1º, § 4º, está marcado como vetado. Situação por dispositivo nos outros artigos permanece pendente, sem presumir vigência.
-- Todos os 124 rótulos detectados do Anexo I foram corrigidos para UTF-8 limpo. O termo “PATRULHAMENTO” está marcado como revogado conforme nota no texto compilado; os demais status continuam pendentes de cotejo individual.
+- Os 126 rótulos do Anexo I estão em UTF-8 limpo. Conferência direta do texto oficial encontrou 126 verbetes: 125 definições vigentes e PATRULHAMENTO revogado. O glossário ainda não contém texto legal nas entradas: 0/126 definições integrais ou explicações didáticas aprovadas.
 - A matriz de módulos é estrutural e não comprova cobertura integral do texto dos dispositivos. Anexo II ainda não foi inventariado sinal a sinal.
 - Testes de leitura dos quatro arquivos legais consultados: inventário granular, matriz, planejamento e auditoria histórica das resoluções não contêm caractere U+FFFD.
 
@@ -43,10 +43,10 @@ Arquivos: `content/transito/transito-m01.json`, `content/transito/artes/m01-camp
 - Conteúdo Completo: 4 capítulos; foram acrescentadas relações entre os parágrafos do art. 1º, implicações do art. 2º e roteiro sistemático para resolver casos. Ainda precisa de aprofundamento substancial compatível com a PRF e cotejo completo dos dispositivos ensinados.
 - Lei em Dia: 3 entradas com transcrição explicativa dos arts. 1º a 4º, status do § 4º vetado, redação histórica do art. 2º, fonte Planalto e conferência em 29/11/2026.
 - Check Final da Revisão Guiada: 4 itens mantidos; a cobertura pedagógica precisa de auditoria final depois de completar o glossário.
-- Questões: 10 de Revisão Guiada + 10 de Conteúdo Completo. Corrigidos ID inconsistente da questão RG 06, identificadores e capítulos canônicos; reescritas questões da revisão sobre competência e alcance subjetivo; ajustadas dificuldades superestimadas. Auditoria independente final: pendente; **0/20 aprovadas**.
+- Questões: 10 de Revisão Guiada + 10 de Conteúdo Completo. Corrigidos ID inconsistente da questão RG 06, identificadores e capítulos canônicos; reescritas questões da revisão sobre competência e alcance subjetivo; ajustadas dificuldades superestimadas. Auditoria independente final: pendente; **20/20 conferidas internamente em segunda passagem; 0/20 com auditoria externa independente**.
 - Artes: 1 SVG em produção, apenas referenciada pela Revisão Guiada; ainda não aprovada em visualização responsiva.
 - Filtros Qconcursos: 0 validados e 0 inventados; continuam pendentes.
-- Glossário Anexo I com 124 termos e respectivas definições legais atuais + explicações temáticas: pendente. A indexação nominal existente não é o glossário solicitado.
+- Glossário Anexo I com 126 verbetes, textos legais integrais, explicações, busca, temas e comparações: pendente. Indexação nominal não é conclusão do glossário.
 
 ## Prévia isolada e limites de integração
 
@@ -60,7 +60,7 @@ Arquivos: `content/transito/transito-m01.json`, `content/transito/artes/m01-camp
 
 ## Percentuais e denominadores
 
-1. Cobertura estrutural do CTB: 389/389 artigos identificados e distribuídos (100% da lista extraída); 1.116/1.116 subdivisões listadas (100% da extração). Hierarquia validada: 2/389 artigos. Status jurídico por todos os dispositivos: pendente, exceto marcações explícitas parciais. Anexo I: 124/124 rótulos limpos/indexados; 0/124 definições aprovadas no glossário pedagógico.
+1. Cobertura estrutural do CTB: 389/389 artigos identificados e distribuídos (100% da lista extraída); 1.117/1.117 subdivisões listadas (100% da extração). Hierarquia validada: 2/389 artigos. Status jurídico por todos os dispositivos: pendente, exceto marcações explícitas parciais. Anexo I: 126/126 rótulos limpos/indexados; 0/126 definições completas aprovadas.
 2. Cobertura PRF: 36/36 fontes programáticas mapeadas (CTB + Lei nº 5.970/1973 + 34 referências); mapeamento não equivale a cobertura de conteúdo. Auditoria textual das resoluções: 0/34 concluídas.
 3. Produção pedagógica: M01 iniciado de 33; 3 capítulos RG, 4 completos, 3 entradas Lei em Dia, 4 checks e 20 questões produzidas. M01 aprovado: 0/1; módulos completos aprovados: 0/33.
 4. Validação jurídica: arts. 1º a 4º e o texto do Anexo I usado no material de M01 consultados no Planalto, mas o cotejo definição por definição e todos os dispositivos ensinados não foram validados integralmente. Módulos aprovados: 0/33.
@@ -103,7 +103,20 @@ Arquivos: `content/transito/transito-m01.json`, `content/transito/artes/m01-camp
 
 ## Próxima ação
 
-Retomar pelo teste de resposta às questões e por viewport móvel na prévia. Depois concluir o glossário legal temático com cotejo oficial, auditoria das 20 questões e aprofundamento do Conteúdo Completo. Em paralelo, conferir a hierarquia e o status dispositivo a dispositivo; somente então concluir o M01 e integrar o runtime compartilhado da Central. Não iniciar/aprovar M02 até o M01 superar essas validações.
+Concluir o glossário com definições integrais e explicações por tema; aprofundar o Conteúdo Completo e a seção Lei em Dia; fazer auditoria externa das 20 questões. Em seguida implementar reader, banco, navegação, progresso compartilhado e entrada de disciplina na Central real, sem substituir dados AMC. M01 segue reprovado e M02 não iniciado.
 
 Último commit validado de conteúdo: `39af057430348b6f6860ab11c46ca6b69c6f97bc`.  
 Último commit de conteúdo/funcionalidade validado: `39af057430348b6f6860ab11c46ca6b69c6f97bc`. O commit `d648eae8b2cae30dd349381d8ee421a3e721b296` registra este relatório de progresso.
+
+
+## Atualização de execução — 30/11/2026
+
+- Inventário: 389 artigos; 1.117 subdivisões (429 parágrafos, 604 incisos, 84 alíneas); 126 verbetes no Anexo I. Os indicadores conferidos por leitura programática dos arrays correspondem aos totais declarados. Arts. 1º a 4º cotejados no Planalto; demais artigos seguem auditoria progressiva por módulo.
+- M01: 3 capítulos RG, 4 capítulos completos, 3 entradas Lei em Dia, 4 checks; 20 questões (10 RG + 10 completas). A RG foi complementada sobre o art. 1º, § 5º e as distinções parada/interrupção/estacionamento, passagem/ultrapassagem e categorias de agente. O conteúdo completo e as 3 entradas Lei em Dia ainda carecem de auditoria final após completar o glossário.
+- Questões RG: reconstruídas com 5 gabaritos certos e 5 errados; IDs canônicos, fundamentos e segunda passagem interna registrados. Questões completas foram conferidas individualmente em segunda passagem. Auditor independente externo: pendente; não se declara aprovação final.
+- Testes reais executados via leitura dos arquivos do branch: 13/13 verificações estruturais passaram (parse JSON, totais, contagem recalculada, equilíbrio do gabarito, IDs únicos, vínculo de capítulos, referências jurídicas e estados de auditoria). Não são testes de interface ou banco.
+- Leitor real, navegação integrada, resolução com persistência real, sincronização entre editais/alunos e preview integrado: não implementados/testados nesta atualização. Filtros Qconcursos: 0 validados, mantidos indisponíveis. Sem teste mobile/tablet nesta atualização.
+- Commits desta execução: `2deaf450a506501e2eb2b37513cf7c07b833c18c` (inventário) e `842c187de160829001064f0db11332ebae0e4ce5`, `6500cf07f2b25e5a460f2f2e9d0eda8968d13b1f` (questões e registro de segunda passagem). Nenhum deploy de produção.
+- Percentuais: extração estrutural de artigos 389/389 (100%); subdivisões registradas 1.117/1.117 (100%), sem significar validação jurídica geral. Edital PRF mapeado no índice 36/36 fontes estruturais (100%), sem equivaler a conteúdo validado. Produção pedagógica: M01 parcial, 0/33 módulos aprovados (0%). Validação jurídica M01: arts. 1º–4º cotejados; glossário completo 0/126 (0%), M01 não aprovado. Integração técnica 0/33 (0%).
+
+Último commit validado nesta atualização: `6500cf07f2b25e5a460f2f2e9d0eda8968d13b1f`.
