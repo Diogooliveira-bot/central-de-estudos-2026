@@ -5,7 +5,7 @@
  const CATALOG=global.CentralModuleCatalog||{};
  const MODULES=index?.modules||[];
  const APP_URL='/modules/transito/index.html?module=ctb-01';
- const DATA_URL='/content/transito/transito-m01.json?v=20261130m01reader1';
+ const DATA_URL='/content/transito/transito-m01-study-content.json?v=20261130m01study1';
  const ownerKey='central-v6:local-owner';
  let moduleDataPromise=null,moduleDataCache=null,session={moduleId:'ctb-01',mode:'summary',chapterId:null};
  const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
