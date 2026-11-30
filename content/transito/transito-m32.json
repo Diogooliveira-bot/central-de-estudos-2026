@@ -66,18 +66,18 @@
     "items": [
       {
         "id": "ctb-32-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Motocicletas, capacete e equipamentos” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Quando viseira levantada pode gerar infração?",
+        "answer": "Durante deslocamento de motocicleta, a viseira deve proteger os olhos conforme Res. 940/2022; observar condições diurnas/noturnas e regras específicas de óculos."
       },
       {
         "id": "ctb-32-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Crianças e dispositivos de retenção” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Qual conjunto de fatores rege dispositivo infantil?",
+        "answer": "Idade, altura, posição, dispositivo adequado e tipo de veículo, observando CTB art. 64 e exceções da Res. 819/2021."
       },
       {
         "id": "ctb-32-check-3",
-        "prompt": "Explique com suas palavras a regra central de “Estacionamento reservado e mobilidade” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "O que é necessário para autuar ocupação de vaga reservada?",
+        "answer": "Área instituída e sinalizada, ausência de credencial válida vinculada ao beneficiário e descrição do estacionamento conforme CTB art. 181, XX e Res. 965/2022."
       }
     ]
   }
