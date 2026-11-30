@@ -23,14 +23,15 @@
   "legalScope": {
     "articles": [
       "67-A",
+      "67-B",
       "67-C",
       "67-D",
       "67-E"
     ],
     "provisions": [
-      "67-A, caput; §§ 1º–7º revogados; § 8º vetado",
+      "67-A, caput vigente; §§ 1º–7º revogados; § 8º vetado",
       "67-B vetado",
-      "67-C, caput e §§ 1º–9º",
+      "67-C, caput e §§ 1º–9º (com leitura dos efeitos da ADI 5.322)",
       "67-D vetado",
       "67-E, caput e §§ 1º, 1º-A e 2º–4º"
     ],
@@ -52,7 +53,7 @@
         "cap-04"
       ]
     ],
-    "note": "Leitura conjugada com a ADI 5.322 e embargos de declaração."
+    "note": "Escopo por dispositivo; vetos e revogações não são tratados como regras vigentes. O conteúdo do art. 67-C é conjugado com a ADI 5.322 e os embargos de declaração."
   },
   "review": [
     {

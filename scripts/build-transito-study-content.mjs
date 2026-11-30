@@ -17,7 +17,7 @@ for(let number=1;number<=33;number++){
  projection.status='reader_projection';
  if(!Array.isArray(projection.review)||!Array.isArray(projection.complete))throw new Error(`Invalid M${code} study content`);
  const outputPath=path.join(dir,`transito-m${code}-study-content.json`);
- fs.writeFileSync(outputPath,JSON.stringify(projection,null,2)+'\\n');
+ fs.writeFileSync(outputPath,JSON.stringify(projection,null,2)+'\n');
  built.push(`M${code}`);
 }
 if(!built.includes('M01'))throw new Error('M01 study content source is missing');

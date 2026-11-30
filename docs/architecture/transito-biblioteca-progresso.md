@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 10186)
+Total output lines: 291
+
 # Base Completa — relatório da Biblioteca Nacional de Legislação de Trânsito
 
 Data de referência: 30/11/2026 (America/Fortaleza)  
@@ -133,73 +136,7 @@ O estado abaixo substitui os apontamentos anteriores sobre o glossário. As 20 q
 - Lotes: 1–25, 26–50, 51–75, 76–100 e 101–126, todos marcados como revisados no catálogo.
 - Busca: `ui/transito-glossary-search.js`; busca sem acentos e por termos, filtro por tema e situação, e marcação própria para revogados.
 - Verificações reproduzidas nesta sessão: JSON parseável; 126 nomes sem duplicação; 125 vigentes + 1 revogado; campos requeridos presentes; texto legal em todos os vigentes; histórico no revogado; testes da busca para consulta sem acento, consulta AND, filtro temático, filtro de situação e nenhum resultado. Passaram após corrigir as expectativas dos testes.
-- Limite: o componente de busca ainda não está carregado pelo runtime central. A conclusão do artefato canônico não equivale à integração na aplicação.
-- Commits do glossário e pesquisa: `2ebaaabb5a926c12b5d3df31a81b2f3446ef8cb3`, `7c51f027ced7d0b4bb21738d080d8228bb9f361d`, `9dc6d69d5973070d3435dc69dbe8f673f3464a98`, `9a09e6e94ebdf83e1c4acfb6fe7d4834ba725139`, `40781ce72416c18a3ba4d29cdb1320063c5d9395`, `6627c2d60dc25a9e812430fa48f38b0819cb26c0`, `ca51a12af3e57c1b81edd4d4b5df5a44db509bae`, `6bb9c480dd12a7f8a6831abaf8c132abb3f9d4b4`.
-
-### Estado do M01 e integração
-
-- Conteúdo M01: 3 capítulos de Revisão Guiada, 4 de Conteúdo Completo, 3 registros de Lei em Dia, check final e 20 questões existentes. A quantidade não atesta profundidade nem aprovação. O conteúdo e as referências de cada capítulo ainda requerem auditoria final; não houve alteração das questões nesta sessão.
-- Central: a inspeção do runtime encontrou disciplinas e carregamento sob demanda apenas para CF, Penal, CPC, CPP, Civil e Administrativo. Trânsito ainda não tem curso na lista estática, grupo do carregador, IDs no gerador de progresso nem leitor integrado. Portanto o M01 segue **não integrado e reprovado para homologação**.
-- Compartilhamento entre editais, persistência autenticada, isolamento de alunos, leitor responsivo, compatibilidade com outras disciplinas e prévia integrada: não testados, pois o caminho do M01 ainda não está conectado ao runtime.
-- Dispositivo de preview sem login: não forneço URL antiga de HTML isolado como prévia integrada; nenhuma prévia integrada foi validada nesta execução. Produção permanece inalterada.
-- M02: não iniciado; aguarda aprovação jurídica, pedagógica e funcional do M01.
-- Filtros Qconcursos: não validados, permanecem indisponíveis. Questões internas suspensas por instrução do usuário.
-- Percentuais honestos: inventário estrutural CTB 389/389 artigos e 1.117/1.117 subdivisões registrados; glossário 126/126 tratado; cobertura pedagógica M01 parcial e 0/33 módulos aprovados; validação jurídica integral dos dispositivos ensinados ainda pendente; integração técnica 0/33.
-
-### Próxima ação
-
-Auditar e completar o conteúdo e as referências do M01, depois integrar o módulo e o glossário ao carregamento/leitor real da Central, sem tocar nos materiais ou progresso da AMC. Só então testar os dispositivos e aprovar ou registrar falhas. Não iniciar M02 enquanto essas validações não passarem.
-
-
-
-## Atualização de execução — 29/11/2026 (escopo definitivo)
-
-Esta seção substitui os estados anteriores que descreviam o leitor e a integração como inexistentes. O escopo vigente limita a produção pedagógica à Revisão Guiada e ao Conteúdo Completo; Lei em Dia e questões permanecem fora do payload público e são exibidas como “Em produção”. Nenhum deploy em produção foi feito.
-
-### Lote 1 — estado verificável
-
-- **M01:** preservado e conectado ao leitor nativo. A projeção pública contém 3 capítulos de Revisão Guiada, 4 de Conteúdo Completo e Check Final com 4 itens. As 20 questões e os registros de Lei em Dia continuam preservados somente no arquivo-fonte e não são incluídos no leitor.
-- **M02–M05:** conteúdo inicial produzido para cada módulo, com 3 capítulos de Revisão Guiada e 3 de Conteúdo Completo por módulo (12+12 capítulos). Foram criadas projeções separadas sem payload de questões ou Lei em Dia. Permanecem **em preparação**, aguardando revisão jurídica/pedagógica integral antes de aparecerem como disponíveis.
-- **M05:** conferência oficial do art. 67-C detectou redação incorreta sobre períodos de direção; o texto foi corrigido conforme CTB compilado. O conteúdo também diferencia intervalos para carga e passageiros e registra a decisão na ADI 5.322. Revisão jurídica integral do módulo ainda pendente.
-- **Catálogo:** 33 IDs canônicos preservados; M02–M05 receberam títulos de capítulo no índice, ainda marcados como “Em preparação”.
-- **Glossário:** 126 verbetes preservados. Interface já declara 20 grupos com rótulos, filtros de vigência, comparação entre conceitos e links para o M01; o conteúdo legal dos verbetes foi mantido.
-- **Arquitetura:** leitor generalizado para buscar projeção por módulo, mantendo progresso por conta + ID canônico + modo (Revisão/Completo). O gerador de projeções foi ampliado para M01–M33 e permite construir payload pedagógico sem Lei em Dia ou questões.
-- **AMC:** nenhum arquivo de conteúdo da AMC foi alterado nesta execução.
-
-### Verificações desta sessão
-
-- Sintaxe JavaScript do leitor nativo: passou (new Function).
-- JSON do índice, módulos M02–M05 e projeções M01–M05: parseado sem erros.
-- Projeções M01–M05: todas têm arrays de Revisão Guiada e Conteúdo Completo; nenhuma contém perguntas internas ou Lei em Dia.
-- Catálogo: 33 módulos; M01 é o único marcado disponível; M02–M05 permanecem em preparação.
-- Contagem confirmada: M01 3/4 capítulos; M02–M05 cada um 3/3.
-- Teste visual em navegador, responsividade real e persistência ponta a ponta: **pendentes**. A implantação Preview da Vercel foi bloqueada pelo limite diário de 100 implantações (HTTP 402; janela indicada de 24 h). O URL antigo não corresponde ao head atual e não é apresentado como prévia válida.
-- Sem URL de prévia funcional disponível nesta sessão. Produção permanece inalterada.
-
-### Percentuais desta execução
-
-- Inventário estrutural do CTB: 389/389 artigos e 1.117/1.117 subdivisões registrados (não equivale à cobertura pedagógica).
-- Glossário: 126/126 entradas preservadas e estruturadas.
-- Módulos com algum conteúdo pedagógico no lote 1: 5/5 (M01 anterior + rascunhos M02–M05); módulos aprovados integralmente: 0/33 nesta sessão.
-- Cobertura pedagógica comprovada por capítulos produzidos: M01 3 RG + 4 CC; M02–M05 12 RG + 12 CC. Estes números não significam auditoria jurídica integral ou disponibilidade ao aluno.
-- Homologação integrada em browser: pendente.
-
-### Próxima ação
-
-Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no leitor integrado quando estiver disponível uma implantação Preview, então avançar ao lote 2 (M06–M10). Não produzir artes, Lei em Dia ou questões; não alterar conteúdos AMC nem publicar em produção.
-
-
-## Execução pedagógica corretiva — 30/11/2026
-
-- **Lote atual:** 2 (M06–M10). Os módulos M02–M10 têm conteúdo de trabalho, mas continuam em preparação. M01 segue sem aprovação final.
-- **Revisão Guiada / Conteúdo Completo:** M02 5/5 capítulos; M03 4/4; M04 6/6; M05 4/4; M06 3/4; M07 5/6; M08 4/4; M09 4/4; M10 4/5. Totais do M02–M10: 39 capítulos RG e 42 CC. M01 existente: 3 RG e 4 CC. Não contar esses números como aprovação jurídica integral.
-- **Correções pedagógicas:** aprofundados CC M02–M05 para não reproduzir RG acrescida de parágrafo genérico; checks ligados ao conteúdo ensinado; M03 RG agora ensina a conversão à direita em vermelho quando sinalizada (art. 44-A); M07 RG reescrita em linguagem de primeiro contato e HTML de parágrafos aninhados corrigido; checks M08–M10 cotejados com a explicação RG e complementados quando faltava informação.
-- **Escopo legal dos novos módulos:** M06 arts. 68–73; M07 arts. 74–95; M08 arts. 96–117; M09 arts. 120–129-B; M10 arts. 130–139-B. Cobertura foi distribuída em capítulos CC, sem aprovação integral artigo a artigo.
-- **Atualização de M10:** adicionada referência oficial ao Ato Declaratório nº 96/2026 sobre encerramento da MP nº 1.360 em 15/09/2026; a consequência para redação temporal do art. 139-A permanece marcada para revisão jurídica antes de liberar o módulo. Consulta oficial da página do Congresso indicou ausência de decreto legislativo até 14/11/2026.
-- **Índice:** capítulos RG de M02–M10 listados para navegação, todos permanecem em preparação/rascunho. O campo do próprio índice registra que a metadata ainda não está conectada ao leitor oficial e progresso compartilhado como não implementado; portanto não declarar integração de runtime concluída.
-- **Funcionalidades suspensas:** não foram produzidas questões, filtros, artes ou Lei em Dia. Os dados prévios e o glossário não foram alterados. Nenhum arquivo AMC foi modificado.
-- **Testes executados nesta sessão:** JSON parse e vínculo de capítulos para os nove módulos; verificações de projeção ainda pendentes. Não houve deployment, preview atual, browser, testes responsivos, banco autenticado ou runtime integrado. Nenhuma publicação de produção.
-- **Commits de conteúdo/estrutura nesta sessão:** 88998886bd62e555e06243ea684263929ae4f8b3, d64fdf94b0d3541dc52e9418146f25eb9a2756f0, a749defb8d7842a4a00fea9e51a3f9a0dc26ecd5, 205ca856dc1257a0274a15e5cc30d7ec9e558262, 1ed9c2447e7c10a6453a4ce1690e9808531ff9dc, 08c7413c24398f78514159909cae82be11a95639, e1a013ce19e21f67b88ecbf777de5e38c2bd53e4, c256d71e2b069be9112edc76cb7dd2e540f8568d, ec361a0221c7f970cf78de93fb95fb60b0d7c27c, 4e37211a0f01c34967db698523283f546965769e, d35b088e82363eda860999124c339e4635e3e31e, a16d2d4e19ea915449155402b1ab56601a999993, d9d3df489619a9e7f994e95c376b55737a9bba97, f046a4b6b0bdac49a00445fc50f270d9db7ffa30, 64c6304e6353ee1c07518725ad6770f364b37345, 22006faf13129a81cb184e957057927081316055, 2d3915a267c931d1232ce1f2d467dd5db0b853f1, b14fb222b0b48f1f80c187a82fa6ea32d3e86136, ddd055ebdb5bb2f421734b683150812b92502c45, cae440e2130386319bc6f42fd7b34b4c763c2904, 4bec74c7c167ed70d93244ace9868a58e775d438, f1e18c522903a4f95ead28e83bb784ad9bab0c2c, c44149e882cd0a40ca0e967b0a2f8c9c6e7024f5, 9f0564b76c87edd06d8b7d2240a7aca8ace92165, d2d95f2e359d59d6e9af5b510f6ee0168c8035d7, 327fff83fc311bac1f543c703434657dce7c2b40 plus the native-index and progress commits from this update.
+- Limite: o componen…2186 tokens truncated… 88998886bd62e555e06243ea684263929ae4f8b3, d64fdf94b0d3541dc52e9418146f25eb9a2756f0, a749defb8d7842a4a00fea9e51a3f9a0dc26ecd5, 205ca856dc1257a0274a15e5cc30d7ec9e558262, 1ed9c2447e7c10a6453a4ce1690e9808531ff9dc, 08c7413c24398f78514159909cae82be11a95639, e1a013ce19e21f67b88ecbf777de5e38c2bd53e4, c256d71e2b069be9112edc76cb7dd2e540f8568d, ec361a0221c7f970cf78de93fb95fb60b0d7c27c, 4e37211a0f01c34967db698523283f546965769e, d35b088e82363eda860999124c339e4635e3e31e, a16d2d4e19ea915449155402b1ab56601a999993, d9d3df489619a9e7f994e95c376b55737a9bba97, f046a4b6b0bdac49a00445fc50f270d9db7ffa30, 64c6304e6353ee1c07518725ad6770f364b37345, 22006faf13129a81cb184e957057927081316055, 2d3915a267c931d1232ce1f2d467dd5db0b853f1, b14fb222b0b48f1f80c187a82fa6ea32d3e86136, ddd055ebdb5bb2f421734b683150812b92502c45, cae440e2130386319bc6f42fd7b34b4c763c2904, 4bec74c7c167ed70d93244ace9868a58e775d438, f1e18c522903a4f95ead28e83bb784ad9bab0c2c, c44149e882cd0a40ca0e967b0a2f8c9c6e7024f5, 9f0564b76c87edd06d8b7d2240a7aca8ace92165, d2d95f2e359d59d6e9af5b510f6ee0168c8035d7, 327fff83fc311bac1f543c703434657dce7c2b40 plus the native-index and progress commits from this update.
 - **Próxima ação:** executar verificações estruturais complementares, revisar juridicamente por artigo os módulos M06–M10 e continuar conteúdo do M11. Manter M02–M10 indisponíveis até aprovação; não interromper produção por cota Vercel.
 
 
@@ -273,3 +210,19 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Revalidados parse JSON e igualdade entre conteúdo canônico e projeção para M22/M26; ambos continuam `in_preparation`, com 3 capítulos em cada modo e checks presentes. Ainda não são módulos aprovados.
 - Não executados build, testes de browser, segurança, cache, persistência, responsividade, leitor ou Edital Vertical. Integração e homologação continuam pendentes.
 - Auditoria integral solicitada de M01–M33 e revisão técnica continuam em execução; não declarar dispositivos ou resoluções integralmente auditados apenas pela correção de escopo acima.
+
+## Retomada de produção pedagógica — 30/11/2026
+
+- PR #425 e branch `codex/biblioteca-legislacao-transito-prf`; nenhuma publicação ou implantação foi realizada.
+- Tabelas individualizadas de infrações verificadas e atualizadas: M12 (74 linhas de dispositivo/enquadramento), M14 (34), M15 (56) e M16 (61). Linhas incluem dispositivos revogados/vetados identificados como históricos, sem tratá-los como regra vigente. No M15, arts. 231, V e X foram corrigidos para explicitar cálculo por bloco de 200 kg ou fração e faixas de natureza, valores e pontuação; valores conferidos no CTB oficial e MBFT/SENATRAN.
+- M20 aprofundado: quadros dos arts. 291–301 e individualização dos tipos e penas dos arts. 302–312-B; diferenciados perigo concreto/abstrato, dolo/culpa, requisitos, majorantes e jurisprudência do STF (Tema 907) e STJ (Súmula 575). Corrigida a leitura do art. 312-B: afastamento do requisito do art. 44, I, do CP nos dois tipos ali indicados, sem dispensar os demais requisitos da substituição.
+- M21 ampliado com quadro dispositivo a dispositivo dos arts. 313–341, separando regras vigentes, transitórias exauridas, revogação e veto. Conferência no CTB compilado do Planalto corrigiu a classificação dos arts. 331–334, 337–339 e detalhou §§ 11–18 do art. 328, art. 330 e os indicadores do Pnatrans.
+- M33 ampliado na Revisão Guiada, com sequência de decisão, exemplo de via bloqueada/desobstruída e limites da autorização da Lei nº 5.970/1973. Referências oficiais preservadas.
+- A limpeza pedagógica removeu 19 fragmentos genéricos repetidos de capítulos M11–M15. Nenhum conteúdo de questões, Lei em Dia, artes ou filtros foi produzido ou alterado; campos existentes protegidos foram comparados com o head anterior.
+- Projeções atualizadas para os módulos-fonte alterados. Corrigido no gerador um sufixo literal `\\n` que tornava inválidos os JSONs gerados.
+- Validação executada: 33 fontes e 33 projeções parseadas; 33/33 pares sincronizados; 225 linhas nas tabelas M12/M14/M15/M16; totais estruturais do inventário ainda 389 artigos/1.117 subdivisões; questões, Lei em Dia e filtros inalterados; `git diff --check` sem erros.
+- Limite jurídico: os textos do CTB consultados e os enquadramentos enumerados acima foram cotejados com fonte oficial, mas a auditoria integral de todos os artigos/parágrafos/incisos/alíneas de M01–M21 não está concluída. O inventário permanece como fonte de cobertura estrutural, não certificação global; módulos e dispositivos não explicitamente conferidos continuam pendentes. Não se declara nenhum módulo aprovado nesta retomada.
+- CONTRAN: foram mantidos os aprofundamentos pedagógicos já adicionados a M22–M30 e M32, mas as cadeias históricas, textos integrais e anexos técnicos de M22–M32 ainda exigem cotejo oficial módulo a módulo. M31 não recebeu alteração de conteúdo nesta retomada.
+- Cópia de segurança do worktree anterior preservada em `pr425-backups` antes desta retomada. O worktree recuperado estava na base remota `745fea6`; dois commits exclusivamente locais da sessão anterior (`883209f` e `5307a6f`) não estavam presentes no armazenamento recuperado. Os materiais de AMC permanecem no worktree original sem edição. A nova cópia da branch será gerada após o commit desta retomada.
+
+**Próxima ação:** continuar a auditoria jurídica M01–M21 pelos dispositivos ainda marcados como pendentes no inventário; depois cotejar integralmente as resoluções e anexos de M22–M32 e concluir a revisão de M33. Não aprovar nem publicar módulo sem conferência integral do conteúdo ensinado.
