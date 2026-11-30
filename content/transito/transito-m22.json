@@ -96,18 +96,18 @@
     "items": [
       {
         "id": "ctb-22-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Registro, identificação e procedência” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Diferencie CRV e CRLV e indique qual mudança exige atualização registral.",
+        "answer": "CRV registra a propriedade; CRLV comprova o licenciamento anual. Venda/transferência, mudança de município ou característica exige providência registral conforme CTB arts. 123–129."
       },
       {
         "id": "ctb-22-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Placas, lacres e sinais identificadores” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Por que placa ilegível e sinal identificador adulterado não devem ser tratados como o mesmo fato?",
+        "answer": "A ilegibilidade prejudica leitura e tem tipo administrativo próprio; adulteração envolve alteração fraudulenta do sinal e pode exigir apuração penal. O agente descreve a situação constatada."
       },
       {
         "id": "ctb-22-check-3",
-        "prompt": "Explique com suas palavras a regra central de “CRV, CRLV e transferência digital” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Qual regime atual deve orientar CRV, CRLV e transferência após agosto de 2026?",
+        "answer": "Resolução CONTRAN 1.027/2026, que substituiu a 809/2020, com modalidades convencional, eletrônica ou eletrônica custodiada e seus requisitos."
       }
     ]
   }
