@@ -6,7 +6,7 @@
   "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
   "checkedAt": "2026-11-30",
   "expectedEntries": 126,
-  "entriesProcessed": 25,
+  "entriesProcessed": 50,
   "batches": [
     {
       "number": 1,
@@ -39,6 +39,39 @@
         "CATADIÓPTRICO",
         "CHARRETE",
         "CICLO"
+      ]
+    },
+    {
+      "number": 2,
+      "from": 26,
+      "to": 50,
+      "status": "reviewed",
+      "terms": [
+        "LOTAÇÃO",
+        "LOTE LINDEIRO",
+        "LUZ ALTA",
+        "LUZ BAIXA",
+        "LUZ DE FREIO",
+        "LUZ INDICADORA DE DIREÇÃO (PISCA-PISCA)",
+        "LUZ DE MARCHA À RÉ",
+        "LUZ DE NEBLINA",
+        "LUZ DE POSIÇÃO (LANTERNA)",
+        "MANOBRA",
+        "MARCAS VIÁRIAS",
+        "MICROÔNIBUS",
+        "MOTOCICLETA",
+        "MOTONETA",
+        "MOTOR-CASA (MOTOR-HOME)",
+        "NOITE",
+        "ÔNIBUS",
+        "OPERAÇÃO DE CARGA E DESCARGA",
+        "OPERAÇÃO DE TRÂNSITO",
+        "PARADA",
+        "PASSAGEM DE NÍVEL",
+        "PASSAGEM POR OUTRO VEÍCULO",
+        "PASSAGEM SUBTERRÂNEA",
+        "PASSARELA",
+        "PASSEIO"
       ]
     }
   ],
@@ -635,6 +668,608 @@
       ],
       "comparisonTerms": [],
       "searchText": "CICLO Veículo de pelo menos duas rodas a propulsão humana. É um veículo de duas ou mais rodas movido por força humana; a bicicleta é uma categoria específica com duas rodas. veiculos_nao_motorizados"
+    },
+    {
+      "id": "anexo-i-lotacao",
+      "name": "LOTAÇÃO",
+      "legalDefinition": "Carga útil máxima, incluindo condutor e passageiros, que o veículo transporta, expressa em quilogramas para os veículos de carga, ou número de pessoas, para os veículos de passageiros.",
+      "plainExplanation": "É a capacidade de carga ou de pessoas transportadas. Para carga, mede-se em quilogramas; para passageiros, pelo número de pessoas.",
+      "theme": "dimensoes_e_pesos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-08",
+        "ctb-25"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "LOTAÇÃO Carga útil máxima, incluindo condutor e passageiros, que o veículo transporta, expressa em quilogramas para os veículos de carga, ou número de pessoas, para os veículos de passageiros. É a capacidade de carga ou de pessoas transportadas. Para carga, mede-se em quilogramas; para passageiros, pelo número de pessoas. dimensoes_e_pesos"
+    },
+    {
+      "id": "anexo-i-lote-lindeiro",
+      "name": "LOTE LINDEIRO",
+      "legalDefinition": "Aquele situado ao longo das vias urbanas ou rurais e que com elas se limita.",
+      "plainExplanation": "É o terreno que fica ao lado da via e faz limite com ela.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "LOTE LINDEIRO Aquele situado ao longo das vias urbanas ou rurais e que com elas se limita. É o terreno que fica ao lado da via e faz limite com ela. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-luz-alta",
+      "name": "LUZ ALTA",
+      "legalDefinition": "Facho de luz do veículo destinado a iluminar a via até uma grande distância do veículo.",
+      "plainExplanation": "É o facho destinado a iluminar a via a longa distância; pode ofuscar quem trafega em sentido contrário.",
+      "theme": "iluminacao_e_sinalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-04",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "LUZ ALTA Facho de luz do veículo destinado a iluminar a via até uma grande distância do veículo. É o facho destinado a iluminar a via a longa distância; pode ofuscar quem trafega em sentido contrário. iluminacao_e_sinalizacao"
+    },
+    {
+      "id": "anexo-i-luz-baixa",
+      "name": "LUZ BAIXA",
+      "legalDefinition": "Facho de luz do veículo destinada a iluminar a via diante do veículo, sem ocasionar ofuscamento ou incômodo injustificáveis aos condutores e outros usuários da via que venham em sentido contrário.",
+      "plainExplanation": "Ilumina a via à frente sem causar ofuscamento injustificável aos demais usuários.",
+      "theme": "iluminacao_e_sinalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-04",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "LUZ BAIXA Facho de luz do veículo destinada a iluminar a via diante do veículo, sem ocasionar ofuscamento ou incômodo injustificáveis aos condutores e outros usuários da via que venham em sentido contrário. Ilumina a via à frente sem causar ofuscamento injustificável aos demais usuários. iluminacao_e_sinalizacao"
+    },
+    {
+      "id": "anexo-i-luz-de-freio",
+      "name": "LUZ DE FREIO",
+      "legalDefinition": "Luz do veículo destinada a indicar aos demais usuários da via, que se encontram atrás do veículo, que o condutor está aplicando o freio de serviço.",
+      "plainExplanation": "Avisa quem vem atrás que o condutor está usando o freio de serviço.",
+      "theme": "iluminacao_e_sinalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "LUZ DE FREIO Luz do veículo destinada a indicar aos demais usuários da via, que se encontram atrás do veículo, que o condutor está aplicando o freio de serviço. Avisa quem vem atrás que o condutor está usando o freio de serviço. iluminacao_e_sinalizacao"
+    },
+    {
+      "id": "anexo-i-luz-indicadora-de-direcao-pisca-pisca",
+      "name": "LUZ INDICADORA DE DIREÇÃO (PISCA-PISCA)",
+      "legalDefinition": "Luz do veículo destinada a indicar aos demais usuários da via que o condutor tem o propósito de mudar de direção para a direita ou para a esquerda.",
+      "plainExplanation": "Comunica a intenção de virar à direita ou à esquerda. Não é a luz de freio nem a luz de posição.",
+      "theme": "iluminacao_e_sinalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [
+        "LUZ DE POSIÇÃO (LANTERNA)",
+        "LUZ DE FREIO"
+      ],
+      "searchText": "LUZ INDICADORA DE DIREÇÃO (PISCA-PISCA) Luz do veículo destinada a indicar aos demais usuários da via que o condutor tem o propósito de mudar de direção para a direita ou para a esquerda. Comunica a intenção de virar à direita ou à esquerda. Não é a luz de freio nem a luz de posição. iluminacao_e_sinalizacao"
+    },
+    {
+      "id": "anexo-i-luz-de-marcha-a-re",
+      "name": "LUZ DE MARCHA À RÉ",
+      "legalDefinition": "Luz do veículo destinada a iluminar atrás do veículo e advertir aos demais usuários da via que o veículo está efetuando ou a ponto de efetuar uma manobra de marcha à ré.",
+      "plainExplanation": "Ilumina a área atrás e avisa que a marcha à ré está sendo feita ou prestes a começar.",
+      "theme": "iluminacao_e_sinalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "LUZ DE MARCHA À RÉ Luz do veículo destinada a iluminar atrás do veículo e advertir aos demais usuários da via que o veículo está efetuando ou a ponto de efetuar uma manobra de marcha à ré. Ilumina a área atrás e avisa que a marcha à ré está sendo feita ou prestes a começar. iluminacao_e_sinalizacao"
+    },
+    {
+      "id": "anexo-i-luz-de-neblina",
+      "name": "LUZ DE NEBLINA",
+      "legalDefinition": "Luz do veículo destinada a aumentar a iluminação da via em caso de neblina, chuva forte ou nuvens de pó.",
+      "plainExplanation": "Ajuda a iluminar a via em condições de visibilidade reduzida, como neblina, chuva forte ou poeira.",
+      "theme": "iluminacao_e_sinalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "LUZ DE NEBLINA Luz do veículo destinada a aumentar a iluminação da via em caso de neblina, chuva forte ou nuvens de pó. Ajuda a iluminar a via em condições de visibilidade reduzida, como neblina, chuva forte ou poeira. iluminacao_e_sinalizacao"
+    },
+    {
+      "id": "anexo-i-luz-de-posicao-lanterna",
+      "name": "LUZ DE POSIÇÃO (LANTERNA)",
+      "legalDefinition": "Luz do veículo destinada a indicar a presença e a largura do veículo.",
+      "plainExplanation": "Permite que os demais percebam a presença e a largura do veículo; não indica uma mudança de direção.",
+      "theme": "iluminacao_e_sinalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [
+        "LUZ INDICADORA DE DIREÇÃO (PISCA-PISCA)",
+        "LUZ DE FREIO"
+      ],
+      "searchText": "LUZ DE POSIÇÃO (LANTERNA) Luz do veículo destinada a indicar a presença e a largura do veículo. Permite que os demais percebam a presença e a largura do veículo; não indica uma mudança de direção. iluminacao_e_sinalizacao"
+    },
+    {
+      "id": "anexo-i-manobra",
+      "name": "MANOBRA",
+      "legalDefinition": "Movimento executado pelo condutor para alterar a posição em que o veículo está no momento em relação à via.",
+      "plainExplanation": "É uma ação que muda a posição do veículo em relação à via, como conversão, retorno ou deslocamento lateral.",
+      "theme": "circulacao_e_movimentos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "MANOBRA Movimento executado pelo condutor para alterar a posição em que o veículo está no momento em relação à via. É uma ação que muda a posição do veículo em relação à via, como conversão, retorno ou deslocamento lateral. circulacao_e_movimentos"
+    },
+    {
+      "id": "anexo-i-marcas-viarias",
+      "name": "MARCAS VIÁRIAS",
+      "legalDefinition": "Conjunto de sinais constituídos de linhas, marcações, símbolos ou legendas, em tipos e cores diversas, apostos ao pavimento da via.",
+      "plainExplanation": "São sinais pintados ou aplicados no pavimento, como linhas, símbolos e legendas.",
+      "theme": "sinalizacao_e_dispositivos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-07",
+        "ctb-24"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "MARCAS VIÁRIAS Conjunto de sinais constituídos de linhas, marcações, símbolos ou legendas, em tipos e cores diversas, apostos ao pavimento da via. São sinais pintados ou aplicados no pavimento, como linhas, símbolos e legendas. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-microonibus",
+      "name": "MICROÔNIBUS",
+      "legalDefinition": "Veículo automotor de transporte coletivo com capacidade para até vinte passageiros.",
+      "plainExplanation": "É veículo automotor de transporte coletivo com lotação de até vinte passageiros.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-26"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "MICROÔNIBUS Veículo automotor de transporte coletivo com capacidade para até vinte passageiros. É veículo automotor de transporte coletivo com lotação de até vinte passageiros. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-motocicleta",
+      "name": "MOTOCICLETA",
+      "legalDefinition": "Veículo automotor de duas rodas, com ou sem side-car, dirigido por condutor em posição montada.",
+      "plainExplanation": "É um veículo motorizado de duas rodas conduzido em posição montada; pode ter side-car.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-11",
+        "ctb-32"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [
+        "MOTONETA",
+        "CICLOMOTOR"
+      ],
+      "searchText": "MOTOCICLETA Veículo automotor de duas rodas, com ou sem side-car, dirigido por condutor em posição montada. É um veículo motorizado de duas rodas conduzido em posição montada; pode ter side-car. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-motoneta",
+      "name": "MOTONETA",
+      "legalDefinition": "Veículo automotor de duas rodas, dirigido por condutor em posição sentada.",
+      "plainExplanation": "É motorizada e tem duas rodas, mas o condutor viaja sentado; isso a diferencia da motocicleta, conduzida em posição montada.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-11",
+        "ctb-32"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [
+        "MOTOCICLETA",
+        "CICLOMOTOR"
+      ],
+      "searchText": "MOTONETA Veículo automotor de duas rodas, dirigido por condutor em posição sentada. É motorizada e tem duas rodas, mas o condutor viaja sentado; isso a diferencia da motocicleta, conduzida em posição montada. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-motor-casa-motor-home",
+      "name": "MOTOR-CASA (MOTOR-HOME)",
+      "legalDefinition": "Veículo automotor cuja carroçaria seja fechada e destinada a alojamento, escritório, comércio ou finalidades análogas.",
+      "plainExplanation": "É um veículo motorizado com carroçaria fechada voltada a alojamento, escritório, comércio ou finalidade semelhante.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-26"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "MOTOR-CASA (MOTOR-HOME) Veículo automotor cuja carroçaria seja fechada e destinada a alojamento, escritório, comércio ou finalidades análogas. É um veículo motorizado com carroçaria fechada voltada a alojamento, escritório, comércio ou finalidade semelhante. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-noite",
+      "name": "NOITE",
+      "legalDefinition": "Período do dia compreendido entre o pôr-do-sol e o nascer do sol.",
+      "plainExplanation": "Para o Anexo I, noite é definida pelo período entre o pôr do sol e o nascer do sol.",
+      "theme": "tempo_e_condicoes",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-04",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "NOITE Período do dia compreendido entre o pôr-do-sol e o nascer do sol. Para o Anexo I, noite é definida pelo período entre o pôr do sol e o nascer do sol. tempo_e_condicoes"
+    },
+    {
+      "id": "anexo-i-onibus",
+      "name": "ÔNIBUS",
+      "legalDefinition": "Veículo automotor de transporte coletivo com capacidade para mais de vinte passageiros, ainda que, em virtude de adaptações com vista à maior comodidade destes, transporte número menor.",
+      "plainExplanation": "É projetado para transporte coletivo acima de vinte passageiros. Adaptações que reduzam a quantidade transportada não mudam a definição legal.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-26"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [
+        "MICROÔNIBUS"
+      ],
+      "searchText": "ÔNIBUS Veículo automotor de transporte coletivo com capacidade para mais de vinte passageiros, ainda que, em virtude de adaptações com vista à maior comodidade destes, transporte número menor. É projetado para transporte coletivo acima de vinte passageiros. Adaptações que reduzam a quantidade transportada não mudam a definição legal. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-operacao-de-carga-e-descarga",
+      "name": "OPERAÇÃO DE CARGA E DESCARGA",
+      "legalDefinition": "Imobilização do veículo, pelo tempo estritamente necessário ao carregamento ou descarregamento de animais ou carga, na forma disciplinada pelo órgão ou entidade executivo de trânsito competente com circunscrição sobre a via.",
+      "plainExplanation": "É a imobilização pelo tempo necessário para carregar ou descarregar carga ou animais, conforme disciplina do órgão com circunscrição sobre a via.",
+      "theme": "circulacao_e_imobilizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-13",
+        "ctb-26"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "OPERAÇÃO DE CARGA E DESCARGA Imobilização do veículo, pelo tempo estritamente necessário ao carregamento ou descarregamento de animais ou carga, na forma disciplinada pelo órgão ou entidade executivo de trânsito competente com circunscrição sobre a via. É a imobilização pelo tempo necessário para carregar ou descarregar carga ou animais, conforme disciplina do órgão com circunscrição sobre a via. circulacao_e_imobilizacao"
+    },
+    {
+      "id": "anexo-i-operacao-de-transito",
+      "name": "OPERAÇÃO DE TRÂNSITO",
+      "legalDefinition": "Monitoramento técnico, baseado nos conceitos de engenharia de tráfego, das condições de fluidez, de estacionamento e de parada na via, de forma a reduzir as interferências, tais como veículos quebrados, sinistrados, estacionados irregularmente atrapalhando o trânsito, prestando socorros imediatos e informações aos pedestres e condutores.",
+      "plainExplanation": "É o acompanhamento técnico do fluxo e das imobilizações, com medidas para reduzir interferências e prestar socorro e informação aos usuários.",
+      "theme": "operacao_e_fiscalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-02",
+        "ctb-07",
+        "ctb-31"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "OPERAÇÃO DE TRÂNSITO Monitoramento técnico, baseado nos conceitos de engenharia de tráfego, das condições de fluidez, de estacionamento e de parada na via, de forma a reduzir as interferências, tais como veículos quebrados, sinistrados, estacionados irregularmente atrapalhando o trânsito, prestando socorros imediatos e informações aos pedestres e condutores. É o acompanhamento técnico do fluxo e das imobilizações, com medidas para reduzir interferências e prestar socorro e informação aos usuários. operacao_e_fiscalizacao"
+    },
+    {
+      "id": "anexo-i-parada",
+      "name": "PARADA",
+      "legalDefinition": "Imobilização do veículo com a finalidade e pelo tempo estritamente necessário para efetuar embarque ou desembarque de passageiros.",
+      "plainExplanation": "É a imobilização breve para embarcar ou desembarcar passageiros. Diferencia-se do estacionamento, que excede esse tempo, e da interrupção de marcha, motivada pelo trânsito.",
+      "theme": "circulacao_e_imobilizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04",
+        "ctb-13"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [
+        "ESTACIONAMENTO",
+        "INTERRUPÇÃO DE MARCHA"
+      ],
+      "searchText": "PARADA Imobilização do veículo com a finalidade e pelo tempo estritamente necessário para efetuar embarque ou desembarque de passageiros. É a imobilização breve para embarcar ou desembarcar passageiros. Diferencia-se do estacionamento, que excede esse tempo, e da interrupção de marcha, motivada pelo trânsito. circulacao_e_imobilizacao"
+    },
+    {
+      "id": "anexo-i-passagem-de-nivel",
+      "name": "PASSAGEM DE NÍVEL",
+      "legalDefinition": "Todo cruzamento de nível entre uma via e uma linha férrea ou trilho de bonde com pista própria.",
+      "plainExplanation": "É o cruzamento no mesmo nível entre uma via e uma ferrovia ou trilho de bonde com pista própria.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PASSAGEM DE NÍVEL Todo cruzamento de nível entre uma via e uma linha férrea ou trilho de bonde com pista própria. É o cruzamento no mesmo nível entre uma via e uma ferrovia ou trilho de bonde com pista própria. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-passagem-por-outro-veiculo",
+      "name": "PASSAGEM POR OUTRO VEÍCULO",
+      "legalDefinition": "Movimento de passagem à frente de outro veículo que se desloca no mesmo sentido, em menor velocidade, mas em faixas distintas da via.",
+      "plainExplanation": "O veículo que passa está em faixa distinta da do veículo mais lento. Na ultrapassagem, os veículos estão na mesma faixa e o condutor sai e retorna à faixa de origem.",
+      "theme": "circulacao_e_movimentos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [
+        "ULTRAPASSAGEM"
+      ],
+      "searchText": "PASSAGEM POR OUTRO VEÍCULO Movimento de passagem à frente de outro veículo que se desloca no mesmo sentido, em menor velocidade, mas em faixas distintas da via. O veículo que passa está em faixa distinta da do veículo mais lento. Na ultrapassagem, os veículos estão na mesma faixa e o condutor sai e retorna à faixa de origem. circulacao_e_movimentos"
+    },
+    {
+      "id": "anexo-i-passagem-subterranea",
+      "name": "PASSAGEM SUBTERRÂNEA",
+      "legalDefinition": "Obra de arte destinada à transposição de vias, em desnível subterrâneo, e ao uso de pedestres ou veículos.",
+      "plainExplanation": "É uma estrutura abaixo do nível da via que permite a travessia de pedestres ou veículos.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-07"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PASSAGEM SUBTERRÂNEA Obra de arte destinada à transposição de vias, em desnível subterrâneo, e ao uso de pedestres ou veículos. É uma estrutura abaixo do nível da via que permite a travessia de pedestres ou veículos. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-passarela",
+      "name": "PASSARELA",
+      "legalDefinition": "Obra de arte destinada à transposição de vias, em desnível aéreo, e ao uso de pedestres.",
+      "plainExplanation": "É uma estrutura elevada para pedestres atravessarem por cima de uma via.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-06",
+        "ctb-07"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PASSARELA Obra de arte destinada à transposição de vias, em desnível aéreo, e ao uso de pedestres. É uma estrutura elevada para pedestres atravessarem por cima de uma via. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-passeio",
+      "name": "PASSEIO",
+      "legalDefinition": "Parte da calçada ou da pista de rolamento, neste último caso, separada por pintura ou elemento físico separador, livre de interferências, destinada à circulação exclusiva de pedestres e, excepcionalmente, de ciclistas.",
+      "plainExplanation": "É o espaço para pedestres; excepcionalmente pode admitir ciclistas. Pode integrar a calçada ou parte da pista separada por marca ou elemento físico.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-06",
+        "ctb-13"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [
+        "CALÇADA"
+      ],
+      "searchText": "PASSEIO Parte da calçada ou da pista de rolamento, neste último caso, separada por pintura ou elemento físico separador, livre de interferências, destinada à circulação exclusiva de pedestres e, excepcionalmente, de ciclistas. É o espaço para pedestres; excepcionalmente pode admitir ciclistas. Pode integrar a calçada ou parte da pista separada por marca ou elemento físico. infraestrutura_via"
     }
   ]
 }
