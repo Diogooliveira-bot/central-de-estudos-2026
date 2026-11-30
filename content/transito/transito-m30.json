@@ -78,18 +78,18 @@
     "items": [
       {
         "id": "ctb-30-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Educação e campanhas permanentes” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "A Semana Nacional de Trânsito substitui campanhas permanentes?",
+        "answer": "Não. O art. 326 fixa a semana de 18 a 25 de setembro; os arts. 74–79 exigem política e educação contínuas."
       },
       {
         "id": "ctb-30-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Calendário e vigência dos atos de campanha” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Uma resolução anual de campanha cria por si só uma infração?",
+        "answer": "Não. Calendário define temas/ações; infrações dependem de previsão legal e não se prolonga automaticamente além do período regulado."
       },
       {
         "id": "ctb-30-check-3",
-        "prompt": "Explique com suas palavras a regra central de “Indicadores e atuação integrada” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Que elementos permitem avaliar uma campanha viária?",
+        "answer": "Indicador inicial, público e risco-alvo, intervenção realizada e resultado mensurável, articulando educação, engenharia e fiscalização dentro da competência."
       }
     ]
   }
