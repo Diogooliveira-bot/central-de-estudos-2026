@@ -369,3 +369,12 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte canônica e projeção sincronizadas. Checks, questões, Lei em Dia, imagens e filtros não foram alterados. M07 continua em preparação.
 - Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; LC 211/2024 — https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm
 - **Backup/checkpoint:** commits sequenciais no branch do PR #425 para os arquivos de M07 e este relatório. Sem publicação em produção.
+
+
+## Lote M10 — transporte remunerado, escolar e motofrete (30/11/2026)
+- Conferidos os arts. 130–139-B do CTB; no motofrete, também a MP nº 1.360/2026 e o Ato Declaratório CN nº 96/2026. A Revisão Guiada passou a distinguir a autorização do art. 135 para transporte remunerado de passageiros dos requisitos próprios do transporte escolar dos arts. 136–137.
+- Corrigida no Conteúdo Completo a exceção do art. 139-A, § 2º: o texto permite gás de cozinha e galões com água mineral quando transportados com auxílio de side-car, nos termos do CONTRAN; não se trata de uma exceção geral para pequenas quantidades destinadas a aquecimento/cozinha.
+- A cronologia da MP foi mantida: vigorou de 19/05 a 15/09/2026; para fatos posteriores, a explicação registra a volta prospectiva do texto permanente, com a reserva do art. 62, § 11, da Constituição para relações/atos do período, após o prazo do decreto legislativo terminar sem edição. Fontes oficiais foram adicionadas ao capítulo.
+- Fonte e projeção sincronizadas. Checks e demais campos fora de RG/CC não foram alterados. Nenhuma questão, Lei em Dia, imagem ou filtro foi produzido. M10 segue em preparação.
+- Fontes: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; MP 1.360 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1360impressao.htm ; Ato Declaratório CN 96 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/congresso/adc-96-mpv1.360.htm
+- **Backup/checkpoint:** commits sequenciais no branch existente do PR #425 para fonte, projeção e relatório; sem publicação em produção.
