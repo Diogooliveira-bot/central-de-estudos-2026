@@ -6,7 +6,7 @@
   const normalize=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('pt-BR').replace(/[^a-z0-9]+/g,' ').trim();
   const h=value=>String(value||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function load(){
-    if(!dataPromise)dataPromise=fetch(DATA_URL,{credentials:'same-origin'}).then(r=>{if(!r.ok)throw new Error('Glossário CTB indisponível ('+r.status+')');return r.json()}).then(d=>{if(!Array.isArray(d.entries))throw new Error('Formato do glossário CTB inválido');return d}).catch(e=>{dataPromise=null;throw e});
+    if(!dataPromise)dataPromise=fetch(DATA_URL,{credentials:'same-origin'}).then(r=>{if(!r.ok)throw new Error('Glossário CTB indisponível ('+r.status+')');return r.json()}).then(d=>{global.__transitoGlossaryLabels=d.themeLabels||{};if(!Array.isArray(d.entries))throw new Error('Formato do glossário CTB inválido');return d}).catch(e=>{dataPromise=null;throw e});
     return dataPromise;
   }
   async function search(query,filters){
