@@ -149,7 +149,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 1º, caput e § 1º.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -168,7 +169,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 2º, parágrafo único; Anexo I.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -187,7 +189,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, Anexo I (estacionamento); art. 47.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -206,7 +209,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, Anexo I (interrupção de marcha, parada e estacionamento).",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -225,7 +229,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, Anexo I (passagem por outro veículo e ultrapassagem).",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -244,7 +249,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, Anexo I (passagem por outro veículo e ultrapassagem).",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -263,7 +269,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, Anexo I (rodovia e estrada).",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -282,7 +289,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 4º e Anexo I.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -301,7 +309,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, Anexo I (agente da autoridade); arts. 25 e 25-A.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -320,7 +329,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 2º, parágrafo único; arts. 20 a 25.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       }
     ],
@@ -341,7 +351,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 2º, parágrafo único.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -360,7 +371,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 2º, parágrafo único.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -379,7 +391,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 1º, § 1º.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -398,7 +411,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 1º, § 3º.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -417,7 +431,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 1º, § 3º.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -436,7 +451,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 3º.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -455,7 +471,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 1º, § 2º.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -474,7 +491,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 4º e Anexo I.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -493,7 +511,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 1º, § 5º.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       },
       {
@@ -512,7 +531,8 @@
           "status": "aprovada",
           "legalCheck": "CTB, art. 2º, caput e parágrafo único.",
           "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
-          "independentReview": "Conferidos gabarito, fundamentação, clareza, nível e não duplicidade."
+          "secondPass": "Conferência separada após redação: validada coerência entre enunciado, gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
         }
       }
     ],
@@ -527,7 +547,7 @@
         "approved": 10,
         "reviewedAt": "2026-11-30"
       },
-      "note": "Auditoria individual por questão. Aprovação do módulo continua pendente do glossário integral e da integração no leitor da Central."
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente. Aprovação do módulo também depende do glossário integral e da integração no leitor da Central."
     }
   },
   "filters": [],
