@@ -498,3 +498,10 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - A verificação deste lote não fecha toda a auditoria dos módulos: M01–M02 não demandaram correção textual nesta passada, mas continuam sujeitos ao cotejo granular de todos os incisos, alterações e jurisprudência aplicável; M03 também segue sem homologação integral.
 - Fonte oficial: CTB compilado, arts. 1º–41 — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
 - **Backup/checkpoint:** commits M03 fonte/projeção `35af281f1f363dfb69c0c30ecbe57e5c957a03de` e `6b315ee24670f6c7cf394bb522e7ec377298768b`. Sem publicação em produção.
+
+## Auditoria jurídica/pedagógica — M04–M06 (30/11/2026)
+- Revisados escopo, títulos e textos de Revisão Guiada/Conteúdo Completo do M04 (arts. 42–67 e vetos indicados), M05 (arts. 67-A a 67-E e ADI 5.322) e M06 (arts. 68–73). Esta passada não encontrou correção material adicional a registrar; não equivale a cotejo integral de cada inciso, anexo e precedente.
+- Conferidos especialmente no M04 o limite sinalizado versus velocidade compatível, a regra de parada/carga, dispositivos vetados, classificação de vias/limites sem placa, retenção infantil e conversão à direita no vermelho apenas com sinalização; no M05, a distinção entre condução, descanso, exceções registradas e controle; no M06, as situações urbana/rural do pedestre, preferência na faixa e dever de resposta por escrito sem inventar prazo numérico não contido no CTB.
+- O CTB compilado confirma a exceção expressa do art. 32 (sinalização permissiva) e a redação aberta do art. 73 (“dentro de prazos mínimos”), sem indicar quantidade geral de dias no próprio artigo. Permanecem necessários cotejo granular de legislação superveniente e decisões nos módulos M04–M06; todos seguem sem homologação integral.
+- Fonte oficial: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; STF, ADI 5.322 e embargos — https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925
+- **Backup/checkpoint:** conteúdo analisado já está nos commits canônicos do branch; checkpoint desta auditoria registrado neste commit. Sem publicação em produção.
