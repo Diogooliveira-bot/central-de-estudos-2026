@@ -1,0 +1,9 @@
+/* Ajustes de conteúdo AMC; o leitor e a identidade visual vêm da sessão compartilhada. */
+.amc-reading-chapter{scroll-margin-top:20px;margin:0 0 24px}
+.amc-reading-chapter h2{scroll-margin-top:20px}
+.amc-reading-law{margin:24px 0;padding:12px 14px;border:1px solid var(--bc-reading-line,#c9d4dc);border-radius:9px;background:var(--bc-reading-paper,#fff);color:var(--bc-reading-text,#243447)}
+.amc-reading-law>summary{cursor:pointer;font-weight:750;color:var(--bc-reading-accent,#176b8b)}
+.amc-reading-law section{padding-top:10px}
+.amc-reading-law h4{margin:10px 0 4px}
+.amc-native-content .study-callout{border-left:3px solid var(--bc-reading-accent,#176b8b);padding:12px 14px;background:var(--bc-reading-inset,#f4f6f7);border-radius:8px;margin:14px 0}
+.amc-native-content .study-table-wrap{max-width:100%;overflow:auto}

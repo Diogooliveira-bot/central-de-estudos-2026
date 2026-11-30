@@ -188,3 +188,14 @@ Object.assign(window.BC_QUESTOES_TITULOS,{
   legesp: {'1':'Estatuto Geral das Guardas Municipais — Lei 13.022/2014','2':'Lei de Drogas — Lei 11.343/2006','3':'Crimes de preconceito — Lei 7.716/1989','4':'Estatuto da Criança e do Adolescente — Lei 8.069/1990','5':'Crimes ambientais — Lei 9.605/1998','6':'Código de Trânsito Brasileiro — Lei 9.503/1997','7':'Estatuto do Desarmamento — Lei 10.826/2003','8':'Lei Maria da Penha — Lei 11.340/2006','9':'Lei de Abuso de Autoridade — Lei 13.869/2019','10':'Lei Orgânica do Município de Fortaleza','11':'Estatuto dos Servidores de Fortaleza — Lei Municipal 6.794/1990'},
   dh: {'1':'Conceito de direitos humanos','2':'Características dos direitos humanos','3':'Categorias de direitos humanos','4':'Gerações ou dimensões dos direitos humanos'}
 });
+
+Object.assign(window.BC_QUESTOES_TITULOS,{etica:{1:"Ética Pública — Revisão Guiada",2:"Ética Pública — Conteúdo Completo"}});
+Object.assign(window.BC_QUESTOES_TITULOS,{transito:{1:"AMC Legislação de Trânsito M01 — Revisão Guiada",2:"AMC Legislação de Trânsito M01 — Conteúdo Completo",3:"AMC Legislação de Trânsito M02 — Revisão Guiada",4:"AMC Legislação de Trânsito M02 — Conteúdo Completo"}});
+
+Object.assign(window.BC_QUESTOES_TITULOS,{transito:{...window.BC_QUESTOES_TITULOS.transito,5:"AMC Legislação de Trânsito M03 — Revisão Guiada",6:"AMC Legislação de Trânsito M03 — Conteúdo Completo"}});
+
+Object.assign(window.BC_QUESTOES_TITULOS,{transito:{...window.BC_QUESTOES_TITULOS.transito,7:"AMC CTB M04 — Revisão Guiada",8:"AMC CTB M04 — Conteúdo Completo"}});
+
+Object.assign(window.BC_QUESTOES_TITULOS,{adm:{...window.BC_QUESTOES_TITULOS.adm,21:"AMC — Regime funcional municipal (Revisão Guiada)",22:"AMC — Regime funcional municipal (Conteúdo Completo)"}});
+
+Object.assign(window.BC_QUESTOES_TITULOS,{info:{...window.BC_QUESTOES_TITULOS.info,14:"AMC — Grupos digitais e dispositivos móveis (Revisão Guiada)",15:"AMC — Grupos digitais e dispositivos móveis (Conteúdo Completo)"}});

@@ -25,5 +25,6 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npx playwright install chromium
+      - run: node tests/tablet-menu-browser.mjs
       # Conta e API fictícias; nenhum dado de aluno.
       - run: node tests/gmf-standard-browser.mjs

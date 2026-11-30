@@ -1,0 +1,72 @@
+{
+  "id": "admin-m01",
+  "title": "AMC — Regime funcional municipal: movimentação e vacância",
+  "discipline": "Direito Administrativo",
+  "verifiedAt": "2026-11-28",
+  "sources": [
+    {
+      "title": "Estatuto dos Servidores do Município de Fortaleza — Lei nº 6.794/1990, texto oficial PGM",
+      "url": "https://legislacao.pgm.fortaleza.ce.gov.br/index.php/Estatuto_do_Servidor"
+    },
+    {
+      "title": "Lei nº 6.794/1990 — texto compilado no SAPL da Câmara Municipal",
+      "url": "https://sapl.fortaleza.ce.leg.br/ta/2330/text"
+    },
+    {
+      "title": "Lei Municipal nº 6.901/1991 — alterações no Estatuto",
+      "url": "https://legislacao.pgm.fortaleza.ce.gov.br/index.php/Estatuto_do_Servidor"
+    },
+    {
+      "title": "Lei Federal nº 8.112/1990 — comparação do regime federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm"
+    }
+  ],
+  "review": [
+    {
+      "title": "1. Mudanças no trabalho do servidor: onde ele trabalha",
+      "html": "<p><strong>O que significa mudar o servidor de lugar?</strong> A Prefeitura pode organizar onde o servidor trabalha, mas precisa seguir a lei e respeitar o interesse público.</p><p>A Lei Municipal 6.794/1990 usa três palavras importantes. <strong>Lotação</strong> indica quantos cargos existem em cada órgão. <strong>Relotação</strong> leva o servidor junto com o cargo para outro órgão do mesmo Poder; depende de vaga e de ato do Chefe do Executivo. <strong>Remoção</strong> desloca o servidor entre órgãos ou unidades; pode acontecer por decisão administrativa ou a pedido, respeitada a lotação.</p><p><strong>Exemplo:</strong> se o servidor muda de unidade, mas seu cargo permanece no quadro original, pense em remoção. Se o servidor e o cargo mudam juntos de órgão, a lei chama de relotação.</p><p>A palavra <strong>redistribuição</strong> aparece em estatutos de outros entes, como a Lei Federal 8.112/1990. Não aplique automaticamente uma regra federal ao servidor municipal de Fortaleza. Consulte a lei do vínculo.</p><p><strong>Pegadinha:</strong> remoção e relotação não são sinônimos no Estatuto de Fortaleza.</p><details><summary>Check rápido</summary><p>Na relotação, o servidor vai junto com o cargo?</p><p><strong>Resposta:</strong> Sim. A Lei 6.794/1990 define o deslocamento do servidor com o respectivo cargo.</p></details>"
+    },
+    {
+      "title": "2. Vacância e substituição no Estatuto de Fortaleza",
+      "html": "<p><strong>Vacância</strong> é quando um cargo fica vago. Isso pode ocorrer por motivos previstos no Estatuto, como exoneração, demissão, promoção, readaptação, aposentadoria, falecimento ou transferência, conforme a redação vigente da lei.</p><p><strong>Exoneração</strong> não é sempre punição. Pode ser pedida pelo servidor ou ocorrer nas situações legais. <strong>Demissão</strong> é penalidade disciplinar. Essa diferença é importante.</p><p><strong>Substituição</strong> acontece quando outra pessoa assume temporariamente as tarefas de um titular afastado ou impedido, nos casos previstos. A lei local disciplina exercício e pagamento conforme os dias de substituição.</p><p><strong>Exemplo:</strong> uma chefia se afasta por alguns dias e servidor designado assume suas funções. Isso é diferente de preencher definitivamente um cargo que ficou vago.</p><p><strong>Pegadinha:</strong> vacância trata do cargo desocupado; substituição cobre temporariamente uma ausência.</p><details><summary>Check rápido</summary><p>Substituição sempre significa preenchimento definitivo do cargo?</p><p><strong>Resposta:</strong> Não. É uma assunção temporária nos casos previstos.</p></details>"
+    },
+    {
+      "title": "3. Como estudar a regra municipal sem importar outra lei",
+      "html": "<p>O edital da AMC cita expressões que também aparecem em estatutos federais. Isso não significa que todas as regras federais valem para o servidor de Fortaleza.</p><p>Para resolver uma questão, identifique primeiro o vínculo. Depois, localize a lei aplicável. Para o servidor municipal abrangido, a referência é o Estatuto de Fortaleza e as leis que o alteraram. O material compartilhado M11 explica direitos, vantagens, deveres e responsabilidade; este complemento foca lotação, relotação, remoção, vacância e substituição.</p><p><strong>Exemplo:</strong> se uma alternativa define remoção usando o conceito da Lei 8.112/1990, compare com o texto municipal antes de marcar.</p><p><strong>Pegadinha:</strong> palavras parecidas podem ter requisitos diferentes em leis diferentes. A lei do Município prevalece para seu próprio quadro quando a questão cobra o regime local.</p><details><summary>Check rápido</summary><p>Qual a primeira pergunta ao analisar regra funcional municipal?</p><p><strong>Resposta:</strong> qual é o vínculo e qual lei rege o servidor.</p></details>"
+    }
+  ],
+  "complete": [
+    {
+      "title": "Lotação, relotação e remoção no Estatuto municipal",
+      "html": "<p>A Lei Municipal nº 6.794/1990 disciplina o regime jurídico dos servidores de Fortaleza. Os arts. 21 a 23 tratam de lotação, relotação e remoção, com redações alteradas pela Lei nº 6.901/1991.</p><p>O art. 21 define lotação a partir do número de cargos existentes em cada órgão da Administração Direta e nos quadros das entidades municipais. O art. 22 denomina relotação o deslocamento do servidor, com o respectivo cargo, de um órgão para outro do mesmo Poder, conforme o interesse da Administração. O parágrafo único exige vaga e ato do Chefe do Poder Executivo. O art. 23 trata da remoção como deslocamento do servidor entre órgãos ou unidades administrativas, de ofício ou a pedido, respeitada a lotação da Secretaria ou entidade.</p><table><thead><tr><th>Instituto local</th><th>O que se desloca</th><th>Condição destacada</th></tr></thead><tbody><tr><td>Lotação</td><td>Define quantitativo e distribuição dos cargos no quadro</td><td>Estrutura de cargos do órgão/entidade</td></tr><tr><td>Relotação</td><td>Servidor e respectivo cargo</td><td>Mesmo Poder, interesse administrativo, vaga e ato executivo</td></tr><tr><td>Remoção</td><td>Servidor</td><td>De ofício ou a pedido, respeitada a lotação</td></tr></tbody></table><p>O edital também menciona redistribuição. A Lei Federal 8.112/1990 usa essa figura para deslocamento de cargo, com ou sem ocupante, no âmbito federal. Não se deve transportar automaticamente o regime federal para o quadro municipal. Para Fortaleza, priorize as categorias e definições expressas na Lei 6.794/1990.</p><p><strong>Referências:</strong> Lei Municipal 6.794/1990, arts. 21 a 23; Lei Municipal 6.901/1991; Lei Federal 8.112/1990, art. 37, apenas para comparação quando pertinente.</p>"
+    },
+    {
+      "title": "Vacância, exoneração, demissão e substituição",
+      "html": "<p>O Título III da Lei 6.794/1990 trata da vacância e da substituição. O art. 39 enumera causas de vacância, entre elas exoneração, demissão, promoção ou readaptação, aposentadoria, falecimento e transferência, observada a redação vigente e alterações posteriores.</p><p>Exoneração pode ocorrer a pedido ou de ofício nas hipóteses legais (arts. 40 e 41). Demissão é penalidade disciplinar, aplicada em processo próprio. Não se deve equiparar exoneração a punição. Vacância é o efeito jurídico de desocupação do cargo, enquanto o ato ou fato que a causa pode variar.</p><p>O Estatuto também prevê substituição. O substituto assume o exercício durante afastamento ou impedimento do titular nos casos e condições legais, com remuneração proporcional aos dias de efetiva substituição conforme art. 43 e parágrafo único. Isso não transforma a substituição em provimento definitivo do cargo.</p><p>O estudo deve ser feito na versão compilada oficial. Dispositivos antigos podem ter sido modificados ou revogados. Se a prova mencionar um instituto não previsto pelo Estatuto local, verifique se ela cobra conceito geral, comparação federal ou aplicação municipal específica.</p><p><strong>Referências:</strong> Lei Municipal 6.794/1990, arts. 39 a 43; Lei 6.901/1991 e alterações posteriores; Constituição Federal, art. 37.</p>"
+    },
+    {
+      "title": "Provimento e comparação com o regime federal",
+      "html": "<p>Provimento é o preenchimento de um cargo público, por formas previstas na lei aplicável. No regime municipal, a Lei 6.794/1990 trata de nomeação e demais formas locais nos arts. 8º e seguintes. O ingresso em cargo efetivo depende de concurso, observadas a Constituição e a lei. Os módulos gerais de Direito Administrativo M05 e o material municipal M11 complementam esse conteúdo.</p><p>Os institutos variam conforme o estatuto. A Lei Federal 8.112/1990 prevê categorias como redistribuição, mas a Lei de Fortaleza usa relotação e remoção com definições próprias. A semelhança de nomes ou finalidade não autoriza presumir identidade de requisitos.</p><p>Ao resolver questão, siga este roteiro: (1) identifique se se trata do Município de Fortaleza ou da União; (2) confira qual estatuto é aplicável; (3) localize a definição e os requisitos; (4) diferencie mudança do servidor, mudança do cargo e vacância; (5) examine o ato competente.</p><p><strong>Referências:</strong> Lei Municipal 6.794/1990, arts. 8º a 23 e 39 a 43; Lei Municipal 6.901/1991; Lei Federal 8.112/1990, arts. 8º, 33 e 36–37, em caráter comparativo.</p>"
+    }
+  ],
+  "reviewCheck": "<ol><li>Qual a diferença entre relotação e remoção na lei municipal?</li><li>Vacância é o mesmo que substituição?</li><li>Por que não se deve aplicar automaticamente a Lei 8.112 ao servidor municipal?</li></ol>",
+  "leiEmDia": [
+    {
+      "article": "Lei Municipal 6.794/1990, arts. 21–23",
+      "text": "Lotação, relotação e remoção na redação municipal vigente."
+    },
+    {
+      "article": "Lei Municipal 6.794/1990, arts. 39–43",
+      "text": "Vacância, exoneração, demissão e substituição; conferir alterações na compilação oficial."
+    }
+  ],
+  "filters": [
+    {
+      "title": "Qconcursos — servidores públicos: movimentação e regime funcional",
+      "url": "https://www.qconcursos.com/questoes-de-concursos/disciplinas/direito-direito-administrativo/servidores-publicos/questoes",
+      "quantity": null,
+      "validated": false,
+      "note": "Contagem e recorte da legislação municipal ainda precisam ser verificados antes de disponibilizar."
+    }
+  ]
+}

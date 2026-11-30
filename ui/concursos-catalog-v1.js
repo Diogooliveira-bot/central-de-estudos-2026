@@ -174,10 +174,11 @@
     title.append(titleInfo,badgeBar(item));
     article.append(title);
     if(offlineCopy)article.append(notice());
-    if(!offlineCopy&&item.active!==false&&item.status==='publicado') {
+    if(!offlineCopy&&item.active!==false) {
       const bar=node('div','contest-admin-bar');
-      bar.append(control('Adicionar/remover dos meus editais','contest-admin-button','data-contest-follow',item.id),
-        node('small','','O histórico dos capítulos é compartilhado; os checklists de cada edital continuam separados.'));
+      if(item.status!=='encerrado')bar.append(control('Adicionar/remover dos meus editais','contest-admin-button','data-contest-follow',item.id));
+      bar.append(control('Abrir Edital Vertical','contest-admin-button','data-contest-verticalized',item.id),
+        node('small','','O progresso do edital é individual; programa pré-edital segue identificado como referência.'));
       article.append(bar);
     }
     if(payload.canManage) {
@@ -269,6 +270,7 @@
     if(event.target.closest('[data-contest-prf-verticalized]')){const objectives=global.CentralStudyObjectives;const goal='exam-catalog-prf-2021-policial-rodoviario-federal-cargo-1';if(!objectives)return;const selecting=objectives.selectObjective(goal);if(objectives.getActive()!==goal){toast('Não foi possível selecionar o edital.');return;}close();global.CentralPRFVerticalized?.open();void selecting;return;}
     const goal=event.target.closest('[data-contest-objective]');if(goal){close();global.GmfStudyObjective?.choose(goal.dataset.contestObjective,{navigate:true});return;}
     const follow=event.target.closest('[data-contest-follow]');if(follow){global.CentralStudyObjectives?.toggleCatalogContest?.(follow.dataset.contestFollow).then((ok)=>toast(ok?'Seleção de editais atualizada.':'Não foi possível alterar a seleção.'));return;}
+    const verticalized=event.target.closest('[data-contest-verticalized]');if(verticalized){const id=verticalized.dataset.contestVerticalized;const objectives=global.CentralStudyObjectives;if(!objectives?.selectCatalogContest)return toast('Edital Vertical indisponível.');void objectives.selectCatalogContest(id).then(ok=>{if(!ok)return toast('Não foi possível selecionar este edital.');close();global.CentralUnifiedVertical?.open();});return;}
     const study=event.target.closest('[data-contest-study]');if(study){close();global.CentralStudyNavigation?.openContext?.({subject:study.dataset.contestStudy,module:study.dataset.contestModule||undefined});}
   }
   async function open() { ensureOverlay();overlay.hidden=false;document.documentElement.style.overflow='hidden';overlay.innerHTML='<main class="contest-catalog-shell"><div class="contest-empty">Carregando catálogo oficial…</div></main>';try{await load();home();}catch(error){overlay.innerHTML='<main class="contest-catalog-shell"><button class="contest-close" data-contest-close>Fechar</button><div class="contest-empty"></div></main>';overlay.querySelector('.contest-empty').textContent=error.message;}return true; }
