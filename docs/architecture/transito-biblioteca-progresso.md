@@ -378,3 +378,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte e projeção sincronizadas. Checks e demais campos fora de RG/CC não foram alterados. Nenhuma questão, Lei em Dia, imagem ou filtro foi produzido. M10 segue em preparação.
 - Fontes: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; MP 1.360 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1360impressao.htm ; Ato Declaratório CN 96 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/congresso/adc-96-mpv1.360.htm
 - **Backup/checkpoint:** commits sequenciais no branch existente do PR #425 para fonte, projeção e relatório; sem publicação em produção.
+
+
+## Lote M11 — atualização de categorias e renovação no RNPC (30/11/2026)
+- Cotejados os capítulos de habilitação do M11 com o CTB compilado e as Leis nº 15.428/2026 e nº 15.503/2026. A categoria B agora explica a autorização específica do art. 143, § 2º-A: veículo elétrico ou híbrido de tração predominantemente elétrica, PBT até 4.250 kg e eventuais critérios adicionais do CONTRAN.
+- O Conteúdo Completo passou a explicitar a renovação automática prevista no art. 268-A, § 7º, para CNH/ACC vencendo enquanto o condutor está cadastrado no RNPC; permanece obrigatória a avaliação de aptidão física e mental. As alterações da Lei nº 15.428/2026 a arts. 148 e 159 e a revogação do art. 147, §§ 6º–7º já estavam refletidas e foram mantidas.
+- Fonte canônica e projeção sincronizadas. Check, materiais fora de RG/CC e status de preparação mantidos; M11 continua sem aprovação final.
+- Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Lei 15.428/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15428.htm ; Lei 15.503/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm
+- **Backup/checkpoint:** commits sequenciais na branch do PR #425 para fonte, projeção e este registro. Sem publicação em produção.
