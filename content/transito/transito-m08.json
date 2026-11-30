@@ -55,6 +55,10 @@
       [
         "110 a 113",
         "CC 4"
+      ],
+      [
+        "114–117",
+        "cap-05"
       ]
     ]
   },
@@ -90,6 +94,14 @@
       "references": [
         "CTB, Arts. 111 a 117."
       ]
+    },
+    {
+      "id": "ctb-08-cap-05",
+      "title": "Identificação, placas e dados de capacidade",
+      "html": "<section><h3>Identificação e placas</h3><p>O número de chassi ou monobloco é identificação individual do veículo. Sua regravação depende de autorização prévia e deve preservar a identificação original e o ano de fabricação; alterar marcas identificadoras sem permissão é irregular (art. 114).</p><p>Em regra, veículos usam placas dianteira e traseira. A placa é vinculada ao veículo e não pode ser reutilizada após a baixa. Há exceções legais, como veículos de duas ou três rodas quanto à placa dianteira, além de placas especiais e regras de identificação eletrônica regulamentadas pelo CONTRAN (art. 115).</p><p>Veículo de segurança pública pode usar placa particular apenas nas condições estritas do art. 116. Veículos de carga e os de transporte coletivo devem exibir, em local visível, dados de peso e lotação (art. 117).</p><p><strong>Referências:</strong> CTB, arts. 114 a 117 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 114 a 117."
+      ]
     }
   ],
   "complete": [
@@ -124,6 +136,14 @@
       "references": [
         "CTB, 110 a 113."
       ]
+    },
+    {
+      "id": "ctb-08-cap-05",
+      "title": "Identificação veicular, placas, exceções e informação de capacidade",
+      "html": "<p><strong>Art. 114 — chassi/monobloco.</strong> O veículo é identificado por gravação do número de identificação, reproduzida em outras partes conforme especificação do CONTRAN. Fabricante ou montadora registra características, ano de fabricação e dados na forma regulamentar. A regravação depende de prévia autorização da autoridade executiva estadual/distrital e execução por estabelecimento credenciado, com prova de propriedade e preservação da identificação anterior e do ano de fabricação. O proprietário não pode alterar identificação sem autorização.</p><p><strong>Art. 115 — placas.</strong> Identificação externa obedece ao modelo e às especificações do CONTRAN, com placas dianteira e traseira; a traseira pode receber lacre quando a regulamentação exigir. A combinação é única e vinculada ao veículo até a baixa, sem reutilização. O Código prevê placas de representação e especiais para certas autoridades; a leitura deve distinguir a autorização legal da regulamentação de formato. Máquinas agrícolas e veículos especiais têm regimes próprios de registro, e veículos bélicos são excepcionados nos termos legais. Para veículos de duas ou três rodas, não se exige placa dianteira. O CONTRAN pode regulamentar sistemas de identificação eletrônica e dispensar lacre físico, além de estabelecer tecnologia de identificação em vias abertas e pedágios de livre passagem.</p><p><strong>Art. 116 — segurança pública.</strong> Veículos de propriedade da União, Estados e DF, ou sob posse de órgãos de segurança pública nas hipóteses do artigo, podem usar placas particulares apenas quando estritamente utilizados em serviço reservado de caráter policial, conforme legislação própria. A placa depende de requerimento do órgão e identificação vinculada ao respectivo órgão de segurança; não é autorização geral para veículo oficial.</p><p><strong>Art. 117 — peso e lotação.</strong> Veículos de transporte de carga e coletivos de passageiros exibem, em local facilmente visível, tara, peso bruto total, peso bruto total combinado e capacidade máxima de tração, além da lotação, conforme a classe e o regulamento. A informação permite fiscalização sem inferência informal e o veículo não pode operar fora da classificação registrada.</p><p><strong>Referências oficiais:</strong> CTB, arts. 114 a 117; regulamentação do CONTRAN aplicável; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 114 a 117."
+      ]
     }
   ],
   "reviewCheck": {
@@ -132,8 +152,20 @@
       "Como distinguir tração, espécie e categoria ao classificar um automóvel?",
       "Que documento pode autorizar excepcionalmente transporte de carga fora dos limites ordinários e quais deveres ele não afasta?",
       "Qual é a diferença entre os prazos de isenção de inspeção previstos para veículos novos?",
-      "Quais equipamentos específicos do art. 105 se aplicam às bicicletas?"
+      "Quais equipamentos específicos do art. 105 se aplicam às bicicletas?",
+      "Quando a regravação do chassi é permitida e quais dados devem ser preservados?",
+      "Quais condições limitam o uso de placas particulares por veículos de segurança pública?",
+      "Que dados de peso e lotação devem estar visíveis nos veículos indicados pelo art. 117?"
     ],
     "scope": "Revisão Guiada — M08"
-  }
+  },
+  "reviewCheckItems": [
+    "Como distinguir tração, espécie e categoria ao classificar um automóvel?",
+    "Que documento pode autorizar excepcionalmente transporte de carga fora dos limites ordinários e quais deveres ele não afasta?",
+    "Qual é a diferença entre os prazos de isenção de inspeção previstos para veículos novos?",
+    "Quais equipamentos específicos do art. 105 se aplicam às bicicletas?",
+    "Quando a regravação do chassi é permitida e quais dados devem ser preservados?",
+    "Quais condições limitam o uso de placas particulares por veículos de segurança pública?",
+    "Que dados de peso e lotação devem estar visíveis nos veículos indicados pelo art. 117?"
+  ]
 }
