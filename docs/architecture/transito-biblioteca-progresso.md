@@ -336,3 +336,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte canônica e projeção foram sincronizadas. Os demais capítulos, o Check Final, o conteúdo do glossário existente e qualquer material fora de RG/CC permaneceram intactos. M01 não foi marcado como aprovado: os outros módulos M02–M21 ainda aguardam revisão, e a validação integrada do reader continua pendente.
 - Conferência estrutural remota antes do commit: JSONs válidos; capítulos sincronizados; Check Final idêntico; campos de questões e Lei em Dia não foram alterados. Fonte oficial: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
 - **Backup/checkpoint do lote:** commit único após backup versionado no GitHub, pai `undefined`; as versões anterior e posterior dos dois JSONs e deste relatório permanecem recuperáveis no histórico da branch. Nenhuma publicação em produção.
+
+
+## Lote M02 — competências municipais e convênios (30/11/2026)
+- Revisados os seis capítulos de RG e CC (CTB, arts. 5º–25-A) contra o texto compilado do Planalto. Foi corrigida uma referência jurídica na RG que atribuía ao art. 25-A a integração municipal ao SNT: essa integração consta do art. 24, § 2º; o convênio direto pela Prefeitura, inclusive em consórcio quando não há órgão municipal executivo, está no art. 25, § 2º; o art. 25-A é hipótese distinta para agentes policiais da Câmara e do Senado, com condições próprias.
+- O CC do capítulo municipal agora separa integração, delegação por convênio, competências concorrentes/privativas e hipótese das Casas Legislativas. Também foram corrigidos fragmentos editoriais de referência à fonte oficial. Não houve alteração dos Checks, questões preexistentes, Lei em Dia, imagens ou filtros.
+- Fonte canônica e projeção sincronizadas; os 6 capítulos de cada modalidade e os checks foram conferidos estruturalmente. M02 continua em preparação; revisão global dos outros módulos e homologação do runtime permanecem pendentes.
+- Fonte oficial: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **Backup/checkpoint do lote:** commit atômico com pai `0feb800723a7bb09a4fbd23c5328c2f7e80111f5`; fonte, projeção e este relatório ficam recuperáveis na história da branch. Sem publicação em produção.
