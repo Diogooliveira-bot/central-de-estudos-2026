@@ -6,7 +6,7 @@
   "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
   "checkedAt": "2026-11-30",
   "expectedEntries": 126,
-  "entriesProcessed": 75,
+  "entriesProcessed": 100,
   "batches": [
     {
       "number": 1,
@@ -47,13 +47,46 @@
       "to": 50,
       "status": "reviewed",
       "terms": [
+        "CICLOFAIXA",
+        "CICLOMOTOR",
+        "CICLOVIA",
+        "CIRCULAÇÃO",
+        "CONVERSÃO",
+        "CRUZAMENTO",
+        "DISPOSITIVO DE SEGURANÇA",
+        "ESTACIONAMENTO",
+        "ESTRADA",
+        "ETILÔMETRO",
+        "FAIXAS DE DOMÍNIO",
+        "FAIXAS DE TRÂNSITO",
+        "FISCALIZAÇÃO",
+        "FOCO DE PEDESTRES",
+        "FREIO DE ESTACIONAMENTO",
+        "FREIO DE SEGURANÇA OU MOTOR",
+        "FREIO DE SERVIÇO",
+        "GESTOS DE AGENTES",
+        "GESTOS DE CONDUTORES",
+        "ILHA",
+        "INFRAÇÃO",
+        "INTERSEÇÃO",
+        "INTERRUPÇÃO DE MARCHA",
+        "LICENCIAMENTO",
+        "LOGRADOURO PÚBLICO"
+      ]
+    },
+    {
+      "number": 3,
+      "from": 51,
+      "to": 75,
+      "status": "reviewed",
+      "terms": [
         "LOTAÇÃO",
         "LOTE LINDEIRO",
         "LUZ ALTA",
         "LUZ BAIXA",
         "LUZ DE FREIO",
-        "LUZ INDICADORA DE DIREÇÃO (PISCA-PISCA)",
         "LUZ DE MARCHA À RÉ",
+        "LUZ INDICADORA DE DIREÇÃO (PISCA-PISCA)",
         "LUZ DE NEBLINA",
         "LUZ DE POSIÇÃO (LANTERNA)",
         "MANOBRA",
@@ -75,9 +108,9 @@
       ]
     },
     {
-      "number": 3,
-      "from": 51,
-      "to": 75,
+      "number": 4,
+      "from": 76,
+      "to": 100,
       "status": "reviewed",
       "terms": [
         "PATRULHAMENTO",
@@ -105,8 +138,7 @@
         "SINISTRO DE TRÂNSITO",
         "SONS POR APITO",
         "TARA"
-      ],
-      "note": "Verbete revogado separado do glossário vigente e com redação histórica identificada."
+      ]
     }
   ],
   "search": {
@@ -704,6 +736,593 @@
       "searchText": "CICLO Veículo de pelo menos duas rodas a propulsão humana. É um veículo de duas ou mais rodas movido por força humana; a bicicleta é uma categoria específica com duas rodas. veiculos_nao_motorizados"
     },
     {
+      "id": "anexo-i-ciclofaixa",
+      "name": "CICLOFAIXA",
+      "legalDefinition": "Parte da pista de rolamento destinada à circulação exclusiva de ciclos, delimitada por sinalização específica.",
+      "plainExplanation": "É uma parte da pista demarcada para circulação exclusiva de ciclos; diferentemente da ciclovia, não tem separação física do tráfego comum.",
+      "theme": "infraestrutura_cicloviaria",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-06",
+        "ctb-32"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CICLOFAIXA Parte da pista de rolamento destinada à circulação exclusiva de ciclos, delimitada por sinalização específica. É uma parte da pista demarcada para circulação exclusiva de ciclos; diferentemente da ciclovia, não tem separação física do tráfego comum. infraestrutura_cicloviaria"
+    },
+    {
+      "id": "anexo-i-ciclomotor",
+      "name": "CICLOMOTOR",
+      "legalDefinition": "Veículo de 2 (duas) ou 3 (três) rodas, provido de motor de combustão interna, cuja cilindrada não exceda a 50 cm³ (cinquenta centímetros cúbicos), equivalente a 3,05 pol³ (três polegadas cúbicas e cinco centésimos), ou de motor de propulsão elétrica com potência máxima de 4 kW (quatro quilowatts), e cuja velocidade máxima de fabricação não exceda a 50 km/h (cinquenta quilômetros por hora).",
+      "plainExplanation": "É um veículo de duas ou três rodas com limites legais de cilindrada ou potência elétrica e de velocidade máxima de fabricação. É distinto de bicicleta, motocicleta e motoneta.",
+      "theme": "classificacao_veiculos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-11",
+        "ctb-32"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CICLOMOTOR Veículo de 2 (duas) ou 3 (três) rodas, provido de motor de combustão interna, cuja cilindrada não exceda a 50 cm³ (cinquenta centímetros cúbicos), equivalente a 3,05 pol³ (três polegadas cúbicas e cinco centésimos), ou de motor de propulsão elétrica com potência máxima de 4 kW (quatro quilowatts), e cuja velocidade máxima de fabricação não exceda a 50 km/h (cinquenta quilômetros por hora). É um veículo de duas ou três rodas com limites legais de cilindrada ou potência elétrica e de velocidade máxima de fabricação. É distinto de bicicleta, motocicleta e motoneta. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-ciclovia",
+      "name": "CICLOVIA",
+      "legalDefinition": "Pista própria destinada à circulação de ciclos, separada fisicamente do tráfego comum.",
+      "plainExplanation": "É uma pista exclusiva para ciclos com separação física do tráfego comum; a ciclofaixa é demarcada por sinalização, sem essa separação física definida.",
+      "theme": "infraestrutura_cicloviaria",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-06",
+        "ctb-32"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CICLOVIA Pista própria destinada à circulação de ciclos, separada fisicamente do tráfego comum. É uma pista exclusiva para ciclos com separação física do tráfego comum; a ciclofaixa é demarcada por sinalização, sem essa separação física definida. infraestrutura_cicloviaria"
+    },
+    {
+      "id": "anexo-i-circulacao",
+      "name": "CIRCULAÇÃO",
+      "legalDefinition": "Movimentação de pessoas, animais e veículos em deslocamento, conduzidos ou não, em vias públicas ou privadas abertas ao público e de uso coletivo.",
+      "plainExplanation": "Descreve a movimentação de pessoas, animais e veículos em deslocamento em vias públicas ou em vias privadas abertas ao público e de uso coletivo.",
+      "theme": "circulacao_e_movimentos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CIRCULAÇÃO Movimentação de pessoas, animais e veículos em deslocamento, conduzidos ou não, em vias públicas ou privadas abertas ao público e de uso coletivo. Descreve a movimentação de pessoas, animais e veículos em deslocamento em vias públicas ou em vias privadas abertas ao público e de uso coletivo. circulacao_e_movimentos"
+    },
+    {
+      "id": "anexo-i-conversao",
+      "name": "CONVERSÃO",
+      "legalDefinition": "Movimento em ângulo, à esquerda ou à direita, de mudança da direção original do veículo.",
+      "plainExplanation": "É a mudança angular de direção para a esquerda ou direita; retorno, por sua vez, inverte totalmente o sentido original.",
+      "theme": "circulacao_e_movimentos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CONVERSÃO Movimento em ângulo, à esquerda ou à direita, de mudança da direção original do veículo. É a mudança angular de direção para a esquerda ou direita; retorno, por sua vez, inverte totalmente o sentido original. circulacao_e_movimentos"
+    },
+    {
+      "id": "anexo-i-cruzamento",
+      "name": "CRUZAMENTO",
+      "legalDefinition": "Interseção de duas vias em nível.",
+      "plainExplanation": "É o encontro de duas vias no mesmo nível. A definição de interseção é mais ampla e também abrange entroncamento ou bifurcação.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "CRUZAMENTO Interseção de duas vias em nível. É o encontro de duas vias no mesmo nível. A definição de interseção é mais ampla e também abrange entroncamento ou bifurcação. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-dispositivo-de-seguranca",
+      "name": "DISPOSITIVO DE SEGURANÇA",
+      "legalDefinition": "Qualquer elemento que tenha a função específica de proporcionar maior segurança ao usuário da via, alertando-o sobre situações de perigo que possam colocar em risco sua integridade física e dos demais usuários da via, ou danificar seriamente o veículo.",
+      "plainExplanation": "É um elemento voltado a aumentar a segurança, alertando sobre perigo à integridade dos usuários ou risco de dano sério ao veículo.",
+      "theme": "sinalizacao_e_dispositivos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-07",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "DISPOSITIVO DE SEGURANÇA Qualquer elemento que tenha a função específica de proporcionar maior segurança ao usuário da via, alertando-o sobre situações de perigo que possam colocar em risco sua integridade física e dos demais usuários da via, ou danificar seriamente o veículo. É um elemento voltado a aumentar a segurança, alertando sobre perigo à integridade dos usuários ou risco de dano sério ao veículo. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-estacionamento",
+      "name": "ESTACIONAMENTO",
+      "legalDefinition": "Imobilização de veículos por tempo superior ao necessário para embarque ou desembarque de passageiros.",
+      "plainExplanation": "É a imobilização que ultrapassa o tempo estritamente necessário para embarcar ou desembarcar passageiros. Não depende, pela definição, de o condutor sair do veículo.",
+      "theme": "circulacao_e_imobilizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-13",
+        "ctb-32"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "ESTACIONAMENTO Imobilização de veículos por tempo superior ao necessário para embarque ou desembarque de passageiros. É a imobilização que ultrapassa o tempo estritamente necessário para embarcar ou desembarcar passageiros. Não depende, pela definição, de o condutor sair do veículo. circulacao_e_imobilizacao"
+    },
+    {
+      "id": "anexo-i-estrada",
+      "name": "ESTRADA",
+      "legalDefinition": "Via rural não pavimentada.",
+      "plainExplanation": "É uma via rural sem pavimentação; a rodovia é a via rural pavimentada.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "ESTRADA Via rural não pavimentada. É uma via rural sem pavimentação; a rodovia é a via rural pavimentada. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-etilometro",
+      "name": "ETILÔMETRO",
+      "legalDefinition": "Aparelho destinado à medição do teor alcoólico no ar alveolar.",
+      "plainExplanation": "É o aparelho usado para medir o teor alcoólico no ar alveolar, isto é, no ar expirado proveniente dos alvéolos pulmonares.",
+      "theme": "fiscalizacao_e_medicao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-14",
+        "ctb-28"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "ETILÔMETRO Aparelho destinado à medição do teor alcoólico no ar alveolar. É o aparelho usado para medir o teor alcoólico no ar alveolar, isto é, no ar expirado proveniente dos alvéolos pulmonares. fiscalizacao_e_medicao"
+    },
+    {
+      "id": "anexo-i-faixas-de-dominio",
+      "name": "FAIXAS DE DOMÍNIO",
+      "legalDefinition": "Superfície lindeira às vias rurais, delimitada por lei específica e sob responsabilidade do órgão ou entidade de trânsito competente com circunscrição sobre a via.",
+      "plainExplanation": "É a superfície ao lado de vias rurais cujo limite vem de lei específica e cuja responsabilidade cabe ao órgão competente com circunscrição.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-07",
+        "ctb-25"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "FAIXAS DE DOMÍNIO Superfície lindeira às vias rurais, delimitada por lei específica e sob responsabilidade do órgão ou entidade de trânsito competente com circunscrição sobre a via. É a superfície ao lado de vias rurais cujo limite vem de lei específica e cuja responsabilidade cabe ao órgão competente com circunscrição. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-faixas-de-transito",
+      "name": "FAIXAS DE TRÂNSITO",
+      "legalDefinition": "Qualquer uma das áreas longitudinais em que a pista pode ser subdividida, sinalizada ou não por marcas viárias longitudinais, que tenham uma largura suficiente para permitir a circulação de veículos automotores.",
+      "plainExplanation": "São divisões longitudinais da pista com largura suficiente para veículos automotores; podem ou não estar marcadas no pavimento.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "FAIXAS DE TRÂNSITO Qualquer uma das áreas longitudinais em que a pista pode ser subdividida, sinalizada ou não por marcas viárias longitudinais, que tenham uma largura suficiente para permitir a circulação de veículos automotores. São divisões longitudinais da pista com largura suficiente para veículos automotores; podem ou não estar marcadas no pavimento. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-fiscalizacao",
+      "name": "FISCALIZAÇÃO",
+      "legalDefinition": "Ato de controlar o cumprimento das normas estabelecidas na legislação de trânsito, por meio do poder de polícia administrativa de trânsito, no âmbito de circunscrição dos órgãos e entidades executivos de trânsito e de acordo com as competências definidas neste Código.",
+      "plainExplanation": "É o controle administrativo do cumprimento das normas de trânsito, exercido pelos órgãos competentes e dentro de sua circunscrição.",
+      "theme": "operacao_e_fiscalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-02",
+        "ctb-17",
+        "ctb-18",
+        "ctb-19",
+        "ctb-28"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "FISCALIZAÇÃO Ato de controlar o cumprimento das normas estabelecidas na legislação de trânsito, por meio do poder de polícia administrativa de trânsito, no âmbito de circunscrição dos órgãos e entidades executivos de trânsito e de acordo com as competências definidas neste Código. É o controle administrativo do cumprimento das normas de trânsito, exercido pelos órgãos competentes e dentro de sua circunscrição. operacao_e_fiscalizacao"
+    },
+    {
+      "id": "anexo-i-foco-de-pedestres",
+      "name": "FOCO DE PEDESTRES",
+      "legalDefinition": "Indicação luminosa de permissão ou impedimento de locomoção na faixa apropriada.",
+      "plainExplanation": "É o sinal luminoso que indica se pedestres podem ou não se deslocar pela faixa apropriada.",
+      "theme": "sinalizacao_e_dispositivos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-06",
+        "ctb-07"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "FOCO DE PEDESTRES Indicação luminosa de permissão ou impedimento de locomoção na faixa apropriada. É o sinal luminoso que indica se pedestres podem ou não se deslocar pela faixa apropriada. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-freio-de-estacionamento",
+      "name": "FREIO DE ESTACIONAMENTO",
+      "legalDefinition": "Dispositivo destinado a manter o veículo imóvel na ausência do condutor ou, no caso de um reboque, se este se encontra desengatado.",
+      "plainExplanation": "É o dispositivo que mantém o veículo parado quando o condutor não está presente, ou mantém imóvel o reboque desacoplado.",
+      "theme": "equipamentos_veiculares",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "FREIO DE ESTACIONAMENTO Dispositivo destinado a manter o veículo imóvel na ausência do condutor ou, no caso de um reboque, se este se encontra desengatado. É o dispositivo que mantém o veículo parado quando o condutor não está presente, ou mantém imóvel o reboque desacoplado. equipamentos_veiculares"
+    },
+    {
+      "id": "anexo-i-freio-de-seguranca-ou-motor",
+      "name": "FREIO DE SEGURANÇA OU MOTOR",
+      "legalDefinition": "Dispositivo destinado a diminuir a marcha do veículo no caso de falha do freio de serviço.",
+      "plainExplanation": "É o recurso de segurança para reduzir a marcha se o freio de serviço falhar.",
+      "theme": "equipamentos_veiculares",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "FREIO DE SEGURANÇA OU MOTOR Dispositivo destinado a diminuir a marcha do veículo no caso de falha do freio de serviço. É o recurso de segurança para reduzir a marcha se o freio de serviço falhar. equipamentos_veiculares"
+    },
+    {
+      "id": "anexo-i-freio-de-servico",
+      "name": "FREIO DE SERVIÇO",
+      "legalDefinition": "Dispositivo destinado a provocar a diminuição da marcha do veículo ou pará-lo.",
+      "plainExplanation": "É o freio usado para reduzir a velocidade ou parar o veículo; o freio de segurança/motor atende à hipótese de falha dele.",
+      "theme": "equipamentos_veiculares",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "FREIO DE SERVIÇO Dispositivo destinado a provocar a diminuição da marcha do veículo ou pará-lo. É o freio usado para reduzir a velocidade ou parar o veículo; o freio de segurança/motor atende à hipótese de falha dele. equipamentos_veiculares"
+    },
+    {
+      "id": "anexo-i-gestos-de-agentes",
+      "name": "GESTOS DE AGENTES",
+      "legalDefinition": "Movimentos convencionais de braço, adotados exclusivamente pelos agentes de autoridades de trânsito nas vias, para orientar, indicar o direito de passagem dos veículos ou pedestres ou emitir ordens, sobrepondo-se ou completando outra sinalização ou norma constante deste Código.",
+      "plainExplanation": "São sinais manuais usados por agentes para orientar, indicar passagem ou dar ordens; podem prevalecer sobre ou complementar outros sinais e normas.",
+      "theme": "sinalizacao_e_dispositivos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-02",
+        "ctb-07"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "GESTOS DE AGENTES Movimentos convencionais de braço, adotados exclusivamente pelos agentes de autoridades de trânsito nas vias, para orientar, indicar o direito de passagem dos veículos ou pedestres ou emitir ordens, sobrepondo-se ou completando outra sinalização ou norma constante deste Código. São sinais manuais usados por agentes para orientar, indicar passagem ou dar ordens; podem prevalecer sobre ou complementar outros sinais e normas. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-gestos-de-condutores",
+      "name": "GESTOS DE CONDUTORES",
+      "legalDefinition": "Movimentos convencionais de braço, adotados exclusivamente pelos condutores, para orientar ou indicar que vão efetuar uma manobra de mudança de direção, redução brusca de velocidade ou parada.",
+      "plainExplanation": "São gestos feitos por condutores para sinalizar mudança de direção, redução brusca de velocidade ou parada. Não se confundem com ordens gestuais do agente.",
+      "theme": "sinalizacao_e_dispositivos",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "GESTOS DE CONDUTORES Movimentos convencionais de braço, adotados exclusivamente pelos condutores, para orientar ou indicar que vão efetuar uma manobra de mudança de direção, redução brusca de velocidade ou parada. São gestos feitos por condutores para sinalizar mudança de direção, redução brusca de velocidade ou parada. Não se confundem com ordens gestuais do agente. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-ilha",
+      "name": "ILHA",
+      "legalDefinition": "Obstáculo físico, colocado na pista de rolamento, destinado à ordenação dos fluxos de trânsito em uma interseção.",
+      "plainExplanation": "É uma estrutura física na pista que organiza os fluxos numa interseção.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-07"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "ILHA Obstáculo físico, colocado na pista de rolamento, destinado à ordenação dos fluxos de trânsito em uma interseção. É uma estrutura física na pista que organiza os fluxos numa interseção. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-infracao",
+      "name": "INFRAÇÃO",
+      "legalDefinition": "Inobservância a qualquer preceito da legislação de trânsito, às normas emanadas do Código de Trânsito, do Conselho Nacional de Trânsito e a regulamentação estabelecida pelo órgão ou entidade executiva do trânsito.",
+      "plainExplanation": "É o descumprimento de regra de trânsito proveniente do CTB, de norma do CONTRAN ou de regulamentação válida do órgão competente.",
+      "theme": "infracoes_e_fiscalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-16",
+        "ctb-17",
+        "ctb-18",
+        "ctb-19"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "INFRAÇÃO Inobservância a qualquer preceito da legislação de trânsito, às normas emanadas do Código de Trânsito, do Conselho Nacional de Trânsito e a regulamentação estabelecida pelo órgão ou entidade executiva do trânsito. É o descumprimento de regra de trânsito proveniente do CTB, de norma do CONTRAN ou de regulamentação válida do órgão competente. infracoes_e_fiscalizacao"
+    },
+    {
+      "id": "anexo-i-intersecao",
+      "name": "INTERSEÇÃO",
+      "legalDefinition": "Todo cruzamento em nível, entroncamento ou bifurcação, incluindo as áreas formadas por tais cruzamentos, entroncamentos ou bifurcações.",
+      "plainExplanation": "É o gênero que inclui cruzamentos em nível, entroncamentos, bifurcações e as áreas por eles formadas.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "INTERSEÇÃO Todo cruzamento em nível, entroncamento ou bifurcação, incluindo as áreas formadas por tais cruzamentos, entroncamentos ou bifurcações. É o gênero que inclui cruzamentos em nível, entroncamentos, bifurcações e as áreas por eles formadas. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-interrupcao-de-marcha",
+      "name": "INTERRUPÇÃO DE MARCHA",
+      "legalDefinition": "Imobilização do veículo para atender circunstância momentânea do trânsito.",
+      "plainExplanation": "É quando o trânsito momentaneamente exige que o veículo pare. Não é parada para embarque/desembarque nem estacionamento prolongado.",
+      "theme": "circulacao_e_imobilizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-04",
+        "ctb-13"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "INTERRUPÇÃO DE MARCHA Imobilização do veículo para atender circunstância momentânea do trânsito. É quando o trânsito momentaneamente exige que o veículo pare. Não é parada para embarque/desembarque nem estacionamento prolongado. circulacao_e_imobilizacao"
+    },
+    {
+      "id": "anexo-i-licenciamento",
+      "name": "LICENCIAMENTO",
+      "legalDefinition": "Procedimento anual, relativo a obrigações do proprietário de veículo, comprovado por meio de documento específico (Certificado de Licenciamento Anual).",
+      "plainExplanation": "É o procedimento anual ligado às obrigações do proprietário, comprovado pelo Certificado de Licenciamento Anual.",
+      "theme": "registros_e_documentacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-09",
+        "ctb-10"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "LICENCIAMENTO Procedimento anual, relativo a obrigações do proprietário de veículo, comprovado por meio de documento específico (Certificado de Licenciamento Anual). É o procedimento anual ligado às obrigações do proprietário, comprovado pelo Certificado de Licenciamento Anual. registros_e_documentacao"
+    },
+    {
+      "id": "anexo-i-logradouro-publico",
+      "name": "LOGRADOURO PÚBLICO",
+      "legalDefinition": "Espaço livre destinado pela municipalidade à circulação, parada ou estacionamento de veículos, ou à circulação de pedestres, tais como calçada, parques, áreas de lazer, calçadões.",
+      "plainExplanation": "É um espaço livre destinado pelo município à circulação ou às formas de uso listadas na definição, como calçadas, parques e calçadões.",
+      "theme": "infraestrutura_via",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-03",
+        "ctb-06",
+        "ctb-13"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "LOGRADOURO PÚBLICO Espaço livre destinado pela municipalidade à circulação, parada ou estacionamento de veículos, ou à circulação de pedestres, tais como calçada, parques, áreas de lazer, calçadões. É um espaço livre destinado pelo município à circulação ou às formas de uso listadas na definição, como calçadas, parques e calçadões. infraestrutura_via"
+    },
+    {
       "id": "anexo-i-lotacao",
       "name": "LOTAÇÃO",
       "legalDefinition": "Carga útil máxima, incluindo condutor e passageiros, que o veículo transporta, expressa em quilogramas para os veículos de carga, ou número de pessoas, para os veículos de passageiros.",
@@ -820,6 +1439,29 @@
       "searchText": "LUZ DE FREIO Luz do veículo destinada a indicar aos demais usuários da via, que se encontram atrás do veículo, que o condutor está aplicando o freio de serviço. Avisa quem vem atrás que o condutor está usando o freio de serviço. iluminacao_e_sinalizacao"
     },
     {
+      "id": "anexo-i-luz-de-marcha-a-re",
+      "name": "LUZ DE MARCHA À RÉ",
+      "legalDefinition": "Luz do veículo destinada a iluminar atrás do veículo e advertir aos demais usuários da via que o veículo está efetuando ou a ponto de efetuar uma manobra de marcha à ré.",
+      "plainExplanation": "Ilumina a área atrás e avisa que a marcha à ré está sendo feita ou prestes a começar.",
+      "theme": "iluminacao_e_sinalizacao",
+      "status": "vigente",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01",
+        "ctb-08",
+        "ctb-23"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "LUZ DE MARCHA À RÉ Luz do veículo destinada a iluminar atrás do veículo e advertir aos demais usuários da via que o veículo está efetuando ou a ponto de efetuar uma manobra de marcha à ré. Ilumina a área atrás e avisa que a marcha à ré está sendo feita ou prestes a começar. iluminacao_e_sinalizacao"
+    },
+    {
       "id": "anexo-i-luz-indicadora-de-direcao-pisca-pisca",
       "name": "LUZ INDICADORA DE DIREÇÃO (PISCA-PISCA)",
       "legalDefinition": "Luz do veículo destinada a indicar aos demais usuários da via que o condutor tem o propósito de mudar de direção para a direita ou para a esquerda.",
@@ -845,29 +1487,6 @@
         "LUZ DE FREIO"
       ],
       "searchText": "LUZ INDICADORA DE DIREÇÃO (PISCA-PISCA) Luz do veículo destinada a indicar aos demais usuários da via que o condutor tem o propósito de mudar de direção para a direita ou para a esquerda. Comunica a intenção de virar à direita ou à esquerda. Não é a luz de freio nem a luz de posição. iluminacao_e_sinalizacao"
-    },
-    {
-      "id": "anexo-i-luz-de-marcha-a-re",
-      "name": "LUZ DE MARCHA À RÉ",
-      "legalDefinition": "Luz do veículo destinada a iluminar atrás do veículo e advertir aos demais usuários da via que o veículo está efetuando ou a ponto de efetuar uma manobra de marcha à ré.",
-      "plainExplanation": "Ilumina a área atrás e avisa que a marcha à ré está sendo feita ou prestes a começar.",
-      "theme": "iluminacao_e_sinalizacao",
-      "status": "vigente",
-      "officialReference": {
-        "title": "CTB, Anexo I",
-        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
-        "checkedAt": "2026-11-30"
-      },
-      "moduleIds": [
-        "ctb-01",
-        "ctb-08",
-        "ctb-23"
-      ],
-      "chapterIds": [
-        "ctb-01-cap-03"
-      ],
-      "comparisonTerms": [],
-      "searchText": "LUZ DE MARCHA À RÉ Luz do veículo destinada a iluminar atrás do veículo e advertir aos demais usuários da via que o veículo está efetuando ou a ponto de efetuar uma manobra de marcha à ré. Ilumina a área atrás e avisa que a marcha à ré está sendo feita ou prestes a começar. iluminacao_e_sinalizacao"
     },
     {
       "id": "anexo-i-luz-de-neblina",
