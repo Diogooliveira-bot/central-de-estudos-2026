@@ -72,18 +72,18 @@
     "items": [
       {
         "id": "ctb-29-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Quem se submete e limites de direção” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Qual a regra-base de direção contínua para transporte de carga?",
+        "answer": "Não dirigir por mais de 5h30 ininterruptas; observar descanso dentro do ciclo de 6 horas nos termos do art. 67-C."
       },
       {
         "id": "ctb-29-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Registro, fiscalização e prova” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Que fontes podem comprovar tempo de direção e descanso?",
+        "answer": "Tacógrafo, diário de bordo, papeleta/ficha ou meio eletrônico regulamentado, conforme CTB e Res. 525/2015, com registros aptos a auditoria."
       },
       {
         "id": "ctb-29-check-3",
-        "prompt": "Explique com suas palavras a regra central de “Espera, descanso e situações excepcionais” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Como a ADI 5322 afeta a análise de tempo de espera e repouso?",
+        "answer": "A decisão afastou disposições sobre exclusão do tempo de espera e repouso com veículo em movimento/fracionamentos incompatíveis; aplica-se o acórdão e seus efeitos."
       }
     ]
   }
