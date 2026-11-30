@@ -52,7 +52,26 @@
       "label": "M02",
       "title": "Sistema Nacional de Trânsito e competências",
       "status": "in_preparation",
-      "chapters": []
+      "chapters": [
+        {
+          "id": "ctb-02-cap-01",
+          "number": 1,
+          "title": "Como o SNT se organiza",
+          "status": "in_preparation"
+        },
+        {
+          "id": "ctb-02-cap-02",
+          "number": 2,
+          "title": "Competências e cooperação",
+          "status": "in_preparation"
+        },
+        {
+          "id": "ctb-02-cap-03",
+          "number": 3,
+          "title": "Recursos e coordenação",
+          "status": "in_preparation"
+        }
+      ]
     },
     {
       "id": "ctb-03",
@@ -60,7 +79,26 @@
       "label": "M03",
       "title": "Circulação, preferência e ultrapassagem",
       "status": "in_preparation",
-      "chapters": []
+      "chapters": [
+        {
+          "id": "ctb-03-cap-01",
+          "number": 1,
+          "title": "Deveres gerais de circulação",
+          "status": "in_preparation"
+        },
+        {
+          "id": "ctb-03-cap-02",
+          "number": 2,
+          "title": "Preferência e cruzamentos",
+          "status": "in_preparation"
+        },
+        {
+          "id": "ctb-03-cap-03",
+          "number": 3,
+          "title": "Passagem e ultrapassagem",
+          "status": "in_preparation"
+        }
+      ]
     },
     {
       "id": "ctb-04",
@@ -68,7 +106,26 @@
       "label": "M04",
       "title": "Velocidade, manobras e demais regras de circulação",
       "status": "in_preparation",
-      "chapters": []
+      "chapters": [
+        {
+          "id": "ctb-04-cap-01",
+          "number": 1,
+          "title": "Velocidade compatível e redução",
+          "status": "in_preparation"
+        },
+        {
+          "id": "ctb-04-cap-02",
+          "number": 2,
+          "title": "Manobras, conversões e marcha a ré",
+          "status": "in_preparation"
+        },
+        {
+          "id": "ctb-04-cap-03",
+          "number": 3,
+          "title": "Regras por tipo de usuário e condição",
+          "status": "in_preparation"
+        }
+      ]
     },
     {
       "id": "ctb-05",
@@ -76,7 +133,26 @@
       "label": "M05",
       "title": "Motoristas profissionais",
       "status": "in_preparation",
-      "chapters": []
+      "chapters": [
+        {
+          "id": "ctb-05-cap-01",
+          "number": 1,
+          "title": "A quem se aplicam as regras",
+          "status": "in_preparation"
+        },
+        {
+          "id": "ctb-05-cap-02",
+          "number": 2,
+          "title": "Tempo de direção e descanso",
+          "status": "in_preparation"
+        },
+        {
+          "id": "ctb-05-cap-03",
+          "number": 3,
+          "title": "Controle, responsabilidade e fiscalização",
+          "status": "in_preparation"
+        }
+      ]
     },
     {
       "id": "ctb-06",
