@@ -229,9 +229,18 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 
 | Módulos | Revisão Guiada | Conteúdo Completo | Checks |
 |---|---:|---:|---:|
-| M11–M15 | 19 capítulos | 19 capítulos | 19 itens |
-| M16–M21 | 18 capítulos | 18 capítulos | 18 itens |
+| M11–M15 | 19 capítulos | 19 capítulos | 24 itens de Check |
+| M16–M21 | 18 capítulos | 18 capítulos | 29 itens de Check |
 
 **Testes realizados:** parse JSON de arquivos criados/atualizados; conferência de distribuição de IDs contra inventário; sincronização fonte/projeção; presença de referências por capítulo e Check Final. Testes de interface, responsividade e runtime não executados.
 
 **Pendências reais:** auditoria jurídica individual por dispositivo ainda necessária em M02–M21; auditoria pedagógica detalhada e correções subsequentes; integração do índice/leitor/progresso na Central; homologação visual quando Vercel estiver disponível.
+
+### Verificação final da sessão
+
+- Escopo dos módulos M02–M21 comparado automaticamente aos IDs de artigos do inventário: **20/20 correspondentes**.
+- Conteúdo canônico e projeção comparados em Revisão Guiada, Conteúdo Completo, Check e escopo: **20/20 sincronizados**.
+- Estrutura JSON, referências por capítulo, IDs de capítulos únicos dentro de cada modalidade e contagem de tags HTML básicas: **0 falhas estruturais**.
+- Ajustes jurídicos feitos após a primeira verificação: arts. 201–205 do M12 corrigidos (cruzamento ferroviário está no art. 212); arts. 289-A/290-A e 319-A/320-A/338-A especificados; art. 320 do M21 atualizado conforme Lei nº 15.153/2025, sem reproduzir percentuais históricos como regra vigente.
+- A validação acima é estrutural e de alinhamento de escopo. Não equivale à aprovação jurídica integral de cada dispositivo nem a testes de execução da Central.
+- Check items desta etapa: M11–M15 = **24**; M16–M21 = **29**. IDs/capítulos permanecem reutilizáveis entre concursos.
