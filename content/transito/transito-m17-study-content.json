@@ -1,0 +1,115 @@
+{
+  "id": "ctb-17",
+  "uid": "transito-ctb-17",
+  "title": "Penalidades",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "256",
+      "257",
+      "258",
+      "259",
+      "260",
+      "261",
+      "262",
+      "263",
+      "264",
+      "265",
+      "266",
+      "267",
+      "268",
+      "268-A"
+    ],
+    "coverageMap": [
+      [
+        "256–260",
+        "cap-01"
+      ],
+      [
+        "261–264",
+        "cap-02"
+      ],
+      [
+        "265–268-A",
+        "cap-03"
+      ]
+    ],
+    "note": "Distribuição por faixa conforme inventário granular. Exige conferência jurídica dispositivo a dispositivo antes de marcar módulo como aprovado."
+  },
+  "review": [
+    {
+      "id": "ctb-17-cap-01",
+      "title": "Espécies, responsáveis e valores",
+      "html": "<section><h3>Espécies, responsáveis e valores</h3><p>Art. 256 enumera penalidades: advertência por escrito, multa, suspensão, cassação da CNH/PPD, cassação da Permissão, e frequência obrigatória em curso de reciclagem. Penalidade é consequência sancionatória, diferente de medida administrativa imediata. O art. 257 atribui responsabilidade ao condutor, proprietário, embarcador ou transportador conforme a infração; deveres de conservação/regularização pertencem ao proprietário, e conduta de direção ao condutor. Multa é classificada em quatro níveis no art. 258 e recebe valor atualizado por norma legal; pontos conforme art. 259 e regras de atribuição.</p><p><strong>Na prova:</strong> localize o verbo do tipo, os elementos de fato, sujeito responsável e consequência expressamente prevista.</p><p><strong>Referências:</strong> A responsabilidade não é solidária de modo indistinto: art.257 distribui deveres e prevê comunicação/identificação de condutor. Proprietário responde por regularidade, conservação e características; condutor responde por atos na direção; embarcador/transportador respondem em hipóteses de peso/carga nos termos legais. Art.258 fixa natureza leve, média, grave e gravíssima e valores-base; fatores multiplicadores decorrem de previsão específica. Art.259 prevê pontuação (3,4,5,7) e exceções de pontuação em infrações que geram suspensão específica ou cometidas por pessoa jurídica sem identificação do condutor. Referências: CTB, arts. 256–260. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "A responsabilidade não é solidária de modo indistinto: art.257 distribui deveres e prevê comunicação/identificação de condutor. Proprietário responde por regularidade, conservação e características; condutor responde por atos na direção; embarcador/transportador respondem em hipóteses de peso/carga nos termos legais. Art.258 fixa natureza leve, média, grave e gravíssima e valores-base; fatores multiplicadores decorrem de previsão específica. Art.259 prevê pontuação (3,4,5,7) e exceções de pontuação em infrações que geram suspensão específica ou cometidas por pessoa jurídica sem identificação do condutor. Referências: CTB, arts. 256–260."
+      ]
+    },
+    {
+      "id": "ctb-17-cap-02",
+      "title": "Suspensão e cassação: hipóteses e consequências",
+      "html": "<section><h3>Suspensão e cassação: hipóteses e consequências</h3><p>Art.261 disciplina suspensão do direito de dirigir por pontuação e por infração autossuspensiva. Os limites de pontos dependem da existência de infrações gravíssimas no período de 12 meses: 40 sem gravíssima; 30 com uma; 20 com duas ou mais; para quem exerce atividade remunerada, 40 pontos, com regime legal específico. Infrações com suspensão direta seguem seu tipo próprio. Cassação do art.263 ocorre em hipóteses distintas, inclusive dirigir durante suspensão e reincidência legal; após dois anos, pode haver reabilitação com exames. Não confunda recolhimento material do documento com suspensão válida: exige processo e decisão.</p><p><strong>Na prova:</strong> localize o verbo do tipo, os elementos de fato, sujeito responsável e consequência expressamente prevista.</p><p><strong>Referências:</strong> Conte os pontos no período móvel de 12 meses e exclua infrações cujo regime legal afasta contagem, observando a redação do art.259. Art.261 contém limite geral graduado pelo número de gravíssimas e limite próprio de 40 pontos para atividade remunerada, com curso preventivo nas condições legais. Prazo de suspensão varia conforme fundamento e reincidência; infrações autossuspensivas têm processo concomitante à multa quando a lei determina. Art.263 prevê cassação, não mera suspensão: após dois anos, o condutor pode requerer reabilitação e submeter-se aos exames. Art.264 foi vetado. Referências: CTB, arts. 259, 261–264. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "Conte os pontos no período móvel de 12 meses e exclua infrações cujo regime legal afasta contagem, observando a redação do art.259. Art.261 contém limite geral graduado pelo número de gravíssimas e limite próprio de 40 pontos para atividade remunerada, com curso preventivo nas condições legais. Prazo de suspensão varia conforme fundamento e reincidência; infrações autossuspensivas têm processo concomitante à multa quando a lei determina. Art.263 prevê cassação, não mera suspensão: após dois anos, o condutor pode requerer reabilitação e submeter-se aos exames. Art.264 foi vetado. Referências: CTB, arts. 259, 261–264."
+      ]
+    },
+    {
+      "id": "ctb-17-cap-03",
+      "title": "Processo sancionador, advertência e reciclagem",
+      "html": "<section><h3>Processo sancionador, advertência e reciclagem</h3><p>Arts.265–268 exigem processo administrativo, decisão fundamentada e ampla defesa para suspensão/cassação, disciplinam cumulação de penalidades, advertência por escrito e curso de reciclagem. A advertência deve ser imposta para infração leve ou média passível de multa quando o infrator não cometeu nenhuma outra infração nos 12 meses anteriores, conforme art.267 vigente; não é discricionariedade baseada apenas em conveniência. O curso de reciclagem aparece nas hipóteses legais, inclusive suspensão e situações de risco. Art.268-A estrutura o Registro Nacional Positivo de Condutores e seus efeitos, incluindo hipótese de renovação automática sujeita às condições legais atuais.</p><p><strong>Na prova:</strong> localize o verbo do tipo, os elementos de fato, sujeito responsável e consequência expressamente prevista.</p><p><strong>Referências:</strong> O procedimento de suspensão/cassação exige notificação, defesa e decisão motivada; a penalidade não se confunde com recolhimento cautelar do documento. Infrações simultâneas geram penalidades cumulativas conforme art.266. Art.267 usa antecedente de 12 meses e exige inexistência de outra infração nesse período; a autoridade aplica advertência escrita no tipo abrangido. Art.268 prevê reciclagem nas hipóteses legais. Art.268-A, § 7º, após alteração de 2026, prevê renovação automática para inscrito no RNPC com ressalva de exames físicos e mentais; verificar demais requisitos e exceções do artigo, não extrapolar a regra. Referências: CTB, arts. 265–268-A; Lei nº 15.428/2026. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "O procedimento de suspensão/cassação exige notificação, defesa e decisão motivada; a penalidade não se confunde com recolhimento cautelar do documento. Infrações simultâneas geram penalidades cumulativas conforme art.266. Art.267 usa antecedente de 12 meses e exige inexistência de outra infração nesse período; a autoridade aplica advertência escrita no tipo abrangido. Art.268 prevê reciclagem nas hipóteses legais. Art.268-A, § 7º, após alteração de 2026, prevê renovação automática para inscrito no RNPC com ressalva de exames físicos e mentais; verificar demais requisitos e exceções do artigo, não extrapolar a regra. Referências: CTB, arts. 265–268-A; Lei nº 15.428/2026."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-17-cap-01",
+      "title": "1. Espécies, responsáveis e valores",
+      "html": "<p>A responsabilidade não é solidária de modo indistinto: art.257 distribui deveres e prevê comunicação/identificação de condutor. Proprietário responde por regularidade, conservação e características; condutor responde por atos na direção; embarcador/transportador respondem em hipóteses de peso/carga nos termos legais. Art.258 fixa natureza leve, média, grave e gravíssima e valores-base; fatores multiplicadores decorrem de previsão específica. Art.259 prevê pontuação (3,4,5,7) e exceções de pontuação em infrações que geram suspensão específica ou cometidas por pessoa jurídica sem identificação do condutor. Referências: CTB, arts. 256–260.</p><p><strong>Leitura sistemática:</strong> aplique o texto vigente, distinguindo elementos objetivos, sujeito ativo/responsável, exceções e consequência. O enquadramento deve corresponder ao fato provado e à competência do órgão fiscalizador.</p><p><strong>Referências oficiais:</strong> A responsabilidade não é solidária de modo indistinto: art.257 distribui deveres e prevê comunicação/identificação de condutor. Proprietário responde por regularidade, conservação e características; condutor responde por atos na direção; embarcador/transportador respondem em hipóteses de peso/carga nos termos legais. Art.258 fixa natureza leve, média, grave e gravíssima e valores-base; fatores multiplicadores decorrem de previsão específica. Art.259 prevê pontuação (3,4,5,7) e exceções de pontuação em infrações que geram suspensão específica ou cometidas por pessoa jurídica sem identificação do condutor. Referências: CTB, arts. 256–260.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "A responsabilidade não é solidária de modo indistinto: art.257 distribui deveres e prevê comunicação/identificação de condutor. Proprietário responde por regularidade, conservação e características; condutor responde por atos na direção; embarcador/transportador respondem em hipóteses de peso/carga nos termos legais. Art.258 fixa natureza leve, média, grave e gravíssima e valores-base; fatores multiplicadores decorrem de previsão específica. Art.259 prevê pontuação (3,4,5,7) e exceções de pontuação em infrações que geram suspensão específica ou cometidas por pessoa jurídica sem identificação do condutor. Referências: CTB, arts. 256–260."
+      ]
+    },
+    {
+      "id": "ctb-17-cap-02",
+      "title": "2. Suspensão e cassação: hipóteses e consequências",
+      "html": "<p>Conte os pontos no período móvel de 12 meses e exclua infrações cujo regime legal afasta contagem, observando a redação do art.259. Art.261 contém limite geral graduado pelo número de gravíssimas e limite próprio de 40 pontos para atividade remunerada, com curso preventivo nas condições legais. Prazo de suspensão varia conforme fundamento e reincidência; infrações autossuspensivas têm processo concomitante à multa quando a lei determina. Art.263 prevê cassação, não mera suspensão: após dois anos, o condutor pode requerer reabilitação e submeter-se aos exames. Art.264 foi vetado. Referências: CTB, arts. 259, 261–264.</p><p><strong>Leitura sistemática:</strong> aplique o texto vigente, distinguindo elementos objetivos, sujeito ativo/responsável, exceções e consequência. O enquadramento deve corresponder ao fato provado e à competência do órgão fiscalizador.</p><p><strong>Referências oficiais:</strong> Conte os pontos no período móvel de 12 meses e exclua infrações cujo regime legal afasta contagem, observando a redação do art.259. Art.261 contém limite geral graduado pelo número de gravíssimas e limite próprio de 40 pontos para atividade remunerada, com curso preventivo nas condições legais. Prazo de suspensão varia conforme fundamento e reincidência; infrações autossuspensivas têm processo concomitante à multa quando a lei determina. Art.263 prevê cassação, não mera suspensão: após dois anos, o condutor pode requerer reabilitação e submeter-se aos exames. Art.264 foi vetado. Referências: CTB, arts. 259, 261–264.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "Conte os pontos no período móvel de 12 meses e exclua infrações cujo regime legal afasta contagem, observando a redação do art.259. Art.261 contém limite geral graduado pelo número de gravíssimas e limite próprio de 40 pontos para atividade remunerada, com curso preventivo nas condições legais. Prazo de suspensão varia conforme fundamento e reincidência; infrações autossuspensivas têm processo concomitante à multa quando a lei determina. Art.263 prevê cassação, não mera suspensão: após dois anos, o condutor pode requerer reabilitação e submeter-se aos exames. Art.264 foi vetado. Referências: CTB, arts. 259, 261–264."
+      ]
+    },
+    {
+      "id": "ctb-17-cap-03",
+      "title": "3. Processo sancionador, advertência e reciclagem",
+      "html": "<p>O procedimento de suspensão/cassação exige notificação, defesa e decisão motivada; a penalidade não se confunde com recolhimento cautelar do documento. Infrações simultâneas geram penalidades cumulativas conforme art.266. Art.267 usa antecedente de 12 meses e exige inexistência de outra infração nesse período; a autoridade aplica advertência escrita no tipo abrangido. Art.268 prevê reciclagem nas hipóteses legais. Art.268-A, § 7º, após alteração de 2026, prevê renovação automática para inscrito no RNPC com ressalva de exames físicos e mentais; verificar demais requisitos e exceções do artigo, não extrapolar a regra. Referências: CTB, arts. 265–268-A; Lei nº 15.428/2026.</p><p><strong>Leitura sistemática:</strong> aplique o texto vigente, distinguindo elementos objetivos, sujeito ativo/responsável, exceções e consequência. O enquadramento deve corresponder ao fato provado e à competência do órgão fiscalizador.</p><p><strong>Referências oficiais:</strong> O procedimento de suspensão/cassação exige notificação, defesa e decisão motivada; a penalidade não se confunde com recolhimento cautelar do documento. Infrações simultâneas geram penalidades cumulativas conforme art.266. Art.267 usa antecedente de 12 meses e exige inexistência de outra infração nesse período; a autoridade aplica advertência escrita no tipo abrangido. Art.268 prevê reciclagem nas hipóteses legais. Art.268-A, § 7º, após alteração de 2026, prevê renovação automática para inscrito no RNPC com ressalva de exames físicos e mentais; verificar demais requisitos e exceções do artigo, não extrapolar a regra. Referências: CTB, arts. 265–268-A; Lei nº 15.428/2026.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "O procedimento de suspensão/cassação exige notificação, defesa e decisão motivada; a penalidade não se confunde com recolhimento cautelar do documento. Infrações simultâneas geram penalidades cumulativas conforme art.266. Art.267 usa antecedente de 12 meses e exige inexistência de outra infração nesse período; a autoridade aplica advertência escrita no tipo abrangido. Art.268 prevê reciclagem nas hipóteses legais. Art.268-A, § 7º, após alteração de 2026, prevê renovação automática para inscrito no RNPC com ressalva de exames físicos e mentais; verificar demais requisitos e exceções do artigo, não extrapolar a regra. Referências: CTB, arts. 265–268-A; Lei nº 15.428/2026."
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Como se distribui a responsabilidade do art. 257 entre condutor, proprietário e transportador?",
+      "Quais limites de pontos do art. 261 variam conforme infrações gravíssimas e atividade remunerada?",
+      "Qual diferença jurídica separa suspensão e cassação?",
+      "Quais requisitos legais condicionam advertência por escrito?",
+      "Quais garantias processuais se aplicam à suspensão e cassação?"
+    ],
+    "scope": "Revisão Guiada — M17"
+  },
+  "reviewCheckItems": [
+    "Como se distribui a responsabilidade do art. 257 entre condutor, proprietário e transportador?",
+    "Quais limites de pontos do art. 261 variam conforme infrações gravíssimas e atividade remunerada?",
+    "Qual diferença jurídica separa suspensão e cassação?",
+    "Quais requisitos legais condicionam advertência por escrito?",
+    "Quais garantias processuais se aplicam à suspensão e cassação?"
+  ]
+}
