@@ -214,3 +214,24 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Pendências ao encerrar: revisão jurídica integral artigo a artigo M01–M10; revisão pedagógica final após essa conferência; testes visuais na Central e viewports; conexão do reader/progresso autenticado; homologação preview. Nada foi implantado em produção.
 
 **Próxima ação:** continuar a auditoria integral dos dispositivos de M06–M10 e, com as falhas corrigidas, iniciar produção do M11; não liberar rascunhos ao aluno.
+
+
+## Continuidade — sessão de 30/11/2026
+
+- Corrigidos os conteúdos M02, M03, M04, M08, M09 e M10: art. 7º-A e competências; escopo M03/M04 alinhado ao inventário; arts. 114–119 incluídos; situação temporal do art. 139-A atualizada após perda de eficácia da MP nº 1.360/2026.
+- Lote 3 produzido: M11–M15, com Revisão Guiada, Conteúdo Completo e Check Final. Foram acrescentados arts. 147-A e 148-A ao escopo pedagógico do M11; art. 162, IV vetado e VII vigente foi corrigido no M14.
+- Lote 4 iniciado e conteúdo produzido: M16–M21, nas três modalidades autorizadas. Foram completados os escopos com sufixos (242-A, 289-A/290-A, 310-A, 326-A/B/C e 338-A) diretamente do inventário.
+- As 33 entradas do índice permanecem em preparação, exceto status preexistente; nenhum módulo M11–M21 foi declarado aprovado. Conteúdo de questões internas, Lei em Dia, artes e filtros externos não foi criado nesta etapa.
+- Atualizada a navegação canônica dos capítulos M02–M21. A integração continua sendo metadado: o índice ainda declara que não está conectado ao leitor de produção e que a persistência compartilhada não foi implementada.
+- Não houve deployment nem publicação.
+
+### Contagem desta sessão (arquivos fonte canônicos)
+
+| Módulos | Revisão Guiada | Conteúdo Completo | Checks |
+|---|---:|---:|---:|
+| M11–M15 | 19 capítulos | 19 capítulos | 19 itens |
+| M16–M21 | 18 capítulos | 18 capítulos | 18 itens |
+
+**Testes realizados:** parse JSON de arquivos criados/atualizados; conferência de distribuição de IDs contra inventário; sincronização fonte/projeção; presença de referências por capítulo e Check Final. Testes de interface, responsividade e runtime não executados.
+
+**Pendências reais:** auditoria jurídica individual por dispositivo ainda necessária em M02–M21; auditoria pedagógica detalhada e correções subsequentes; integração do índice/leitor/progresso na Central; homologação visual quando Vercel estiver disponível.
