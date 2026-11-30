@@ -1,0 +1,91 @@
+{
+  "id": "ctb-05",
+  "uid": "transito-ctb-05",
+  "title": "Motoristas profissionais",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "content_in_progress",
+  "sources": [
+    {
+      "title": "Lei nº 9.503/1997 — CTB compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-11-30",
+      "scope": "arts. 67-A a 67-E"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "67-A a 67-E"
+    ],
+    "articleProvisions": [
+      "Arts. 67-A a 67-E"
+    ],
+    "note": "Escopo do módulo organizado pela biblioteca compartilhada; regras específicas de infrações e procedimentos são estudadas nos módulos próprios."
+  },
+  "review": [
+    {
+      "id": "ctb-05-cap-01",
+      "title": "A quem se aplicam as regras",
+      "html": "<section><p>Os arts. 67-A a 67-E estabelecem regras específicas de tempo de direção e descanso para motoristas profissionais no exercício da profissão, conduzindo veículos abrangidos pelo art. 105, II, em transporte rodoviário coletivo de passageiros ou de cargas. O enquadramento exige conferir atividade, veículo e contexto; não basta a pessoa possuir habilitação profissional.<p><strong>Exemplo:</strong> dirigir um caminhão em viagem profissional atrai a análise das regras próprias; dirigir veículo particular fora do exercício profissional não deve ser automaticamente equiparado.</p><p><strong>Referências:</strong> CTB, arts. 67-A a 67-E; art. 105, II.</p></p></section>",
+      "references": [
+        "CTB, 67-A a 67-E."
+      ]
+    },
+    {
+      "id": "ctb-05-cap-02",
+      "title": "Tempo de direção e descanso",
+      "html": "<section><p>O art. 67-C veda ao motorista profissional dirigir por mais de 5 horas e meia ininterruptas nas modalidades abrangidas. Para transporte rodoviário de cargas, há limite de 6 horas de direção, com possibilidade de prorrogação por até 1 hora quando não houver ponto de parada adequado disponível, nos termos legais. Para transporte coletivo de passageiros, o período máximo é de 4 horas de direção, com descanso de 30 minutos, admitido fracionamento nos limites do artigo. O descanso diário e os intervalos devem ser lidos conforme os parágrafos vigentes, inclusive alterações legislativas e decisões judiciais aplicáveis.<p><strong>Importante:</strong> não misture o intervalo de 30 minutos no ciclo de direção com o descanso diário. Também confira a hipótese excepcional do § 8º para cargas, regulamentada pelo CONTRAN, sem transformá-la em dispensa geral.</p><p><strong>Nota de atualização:</strong> o regime foi alterado pela Lei nº 13.103/2015 e teve dispositivos relacionados ao descanso apreciados pelo STF na ADI 5.322; a aplicação deve seguir a redação vigente e os efeitos da decisão, sem reproduzir automaticamente materiais antigos.</p></p></section>",
+      "references": [
+        "CTB, 67-A a 67-E."
+      ]
+    },
+    {
+      "id": "ctb-05-cap-03",
+      "title": "Controle, responsabilidade e fiscalização",
+      "html": "<section><p>O condutor é responsável por controlar o tempo de direção; o empregador ou contratante também deve observar suas obrigações legais. O controle pode usar diário de bordo, papeleta, ficha de trabalho externo ou registrador instantâneo e inalterável de velocidade e tempo, conforme o caso e a regulamentação. A fiscalização verifica registros e condições de descanso segundo o CTB e normas do CONTRAN.<p><strong>Exemplo rodoviário:</strong> numa abordagem da PRF, deve-se examinar o período efetivamente conduzido, os registros disponíveis e se há hipótese legal de prorrogação ou excepcionalidade. O simples atraso de viagem não cria exceção.</p><p><strong>Pegadinha:</strong> separar tempo de direção, jornada de trabalho e período de descanso; são conceitos relacionados, porém não intercambiáveis.</p></p></section>",
+      "references": [
+        "CTB, 67-A a 67-E."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-05-cap-01",
+      "title": "A quem se aplicam as regras",
+      "html": "<section><p>Os arts. 67-A a 67-E estabelecem regras específicas de tempo de direção e descanso para motoristas profissionais no exercício da profissão, conduzindo veículos abrangidos pelo art. 105, II, em transporte rodoviário coletivo de passageiros ou de cargas. O enquadramento exige conferir atividade, veículo e contexto; não basta a pessoa possuir habilitação profissional.<p><strong>Exemplo:</strong> dirigir um caminhão em viagem profissional atrai a análise das regras próprias; dirigir veículo particular fora do exercício profissional não deve ser automaticamente equiparado.</p><p><strong>Referências:</strong> CTB, arts. 67-A a 67-E; art. 105, II.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 67-A a 67-E."
+      ]
+    },
+    {
+      "id": "ctb-05-cap-02",
+      "title": "Tempo de direção e descanso",
+      "html": "<section><p>O art. 67-C veda ao motorista profissional dirigir por mais de 5 horas e meia ininterruptas nas modalidades abrangidas. Para transporte rodoviário de cargas, há limite de 6 horas de direção, com possibilidade de prorrogação por até 1 hora quando não houver ponto de parada adequado disponível, nos termos legais. Para transporte coletivo de passageiros, o período máximo é de 4 horas de direção, com descanso de 30 minutos, admitido fracionamento nos limites do artigo. O descanso diário e os intervalos devem ser lidos conforme os parágrafos vigentes, inclusive alterações legislativas e decisões judiciais aplicáveis.<p><strong>Importante:</strong> não misture o intervalo de 30 minutos no ciclo de direção com o descanso diário. Também confira a hipótese excepcional do § 8º para cargas, regulamentada pelo CONTRAN, sem transformá-la em dispensa geral.</p><p><strong>Nota de atualização:</strong> o regime foi alterado pela Lei nº 13.103/2015 e teve dispositivos relacionados ao descanso apreciados pelo STF na ADI 5.322; a aplicação deve seguir a redação vigente e os efeitos da decisão, sem reproduzir automaticamente materiais antigos.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 67-A a 67-E."
+      ]
+    },
+    {
+      "id": "ctb-05-cap-03",
+      "title": "Controle, responsabilidade e fiscalização",
+      "html": "<section><p>O condutor é responsável por controlar o tempo de direção; o empregador ou contratante também deve observar suas obrigações legais. O controle pode usar diário de bordo, papeleta, ficha de trabalho externo ou registrador instantâneo e inalterável de velocidade e tempo, conforme o caso e a regulamentação. A fiscalização verifica registros e condições de descanso segundo o CTB e normas do CONTRAN.<p><strong>Exemplo rodoviário:</strong> numa abordagem da PRF, deve-se examinar o período efetivamente conduzido, os registros disponíveis e se há hipótese legal de prorrogação ou excepcionalidade. O simples atraso de viagem não cria exceção.</p><p><strong>Pegadinha:</strong> separar tempo de direção, jornada de trabalho e período de descanso; são conceitos relacionados, porém não intercambiáveis.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 67-A a 67-E."
+      ]
+    }
+  ],
+  "reviewCheckItems": [
+    "Explique com suas palavras o núcleo de motoristas profissionais.",
+    "Dê um exemplo prático de aplicação dos arts. 67-A a 67-E.",
+    "Qual exceção ou distinção do módulo exige atenção para não generalizar a regra?"
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Explique com suas palavras o núcleo de motoristas profissionais.",
+      "Dê um exemplo prático de aplicação dos arts. 67-A a 67-E.",
+      "Qual exceção ou distinção do módulo exige atenção para não generalizar a regra?"
+    ]
+  }
+}
