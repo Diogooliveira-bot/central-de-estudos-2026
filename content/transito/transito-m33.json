@@ -7,9 +7,9 @@
   "verifiedAt": "2026-11-30",
   "status": "in_preparation",
   "sources": [
-    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
-    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
-    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    "https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5970.htm",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
   ],
   "legalScope": {
     "articles": [
@@ -17,14 +17,17 @@
       "CTB 176, 178, 279, 279-A"
     ],
     "resolutionHistory": [],
-    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+    "note": "Conteúdo baseado no texto oficial da Lei 5.970/1973: remoção sem exame prévio somente na hipótese do art. 1º, com registro obrigatório no boletim. Preservação pericial relacionada ao CPP, art. 6º, I."
   },
   "review": [
     {
       "id": "ctb-33-cap-01",
       "title": "Finalidade e hipótese de aplicação",
-      "html": "<section><h3>Finalidade e hipótese de aplicação</h3><p>A Lei 5.970/73 trata de sinistro de trânsito com vítima. Ela permite remover veículos do local para segurança e fluidez mesmo antes da perícia, desde que a autoridade preserve elementos necessários à apuração. Não é uma licença para modificar livremente a cena.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
-      "references": "Lei 5.970/1973, texto oficial do Planalto; CTB arts. 176, 178 e 279."
+      "html": "<section><h3>Finalidade e hipótese de aplicação</h3><p>A Lei nº 5.970/1973 permite que a autoridade ou o agente policial que primeiro souber de um acidente autorize a remoção imediata das pessoas lesionadas e dos veículos envolvidos quando estes estiverem no leito da via pública e prejudicarem o tráfego. A remoção pode ocorrer sem exame prévio do local.</p><p>Para autorizar, deve ser lavrado boletim registrando o acidente, as testemunhas e as circunstâncias necessárias ao esclarecimento. A lei concilia atendimento e liberação da via com documentação do fato. A preservação pericial da cena também deve ser lida com o art. 6º, I, do CPP, que manda conservar o estado das coisas até a chegada dos peritos quando a autoridade policial toma conhecimento de infração.</p></section>",
+      "references": [
+        "Lei nº 5.970/1973, art. 1º e parágrafo único",
+        "CPP, art. 6º, I"
+      ]
     },
     {
       "id": "ctb-33-cap-02",
@@ -43,20 +46,31 @@
     {
       "id": "ctb-33-cap-01",
       "title": "1. Finalidade e hipótese de aplicação",
-      "html": "<section><h3>Finalidade e hipótese de aplicação</h3><p>A hipótese legal se refere a acidente de trânsito com vítima, quando a autoridade ou agente responsável pela segurança/fluidez precisa desobstruir a via. O ato de remoção não depende de prévio exame pericial, mas a lei impõe preservação do estado das coisas e vestígios para exame posterior. A regra concilia socorro, segurança viária e investigação. Ela não afasta acionamento da perícia nem dever de documentar posições, marcas, danos e condições ambientais quando isso puder ser feito sem risco ou atraso indevido.</p></section>",
-      "references": "Lei 5.970/1973, texto oficial do Planalto; CTB arts. 176, 178 e 279."
+      "html": "<section><h3>Finalidade e hipótese de aplicação</h3><p>O art. 1º da Lei 5.970/73 descreve os pressupostos: acidente de trânsito; atuação da autoridade ou agente policial que primeiro toma conhecimento; pessoas lesionadas e veículos envolvidos; os veículos devem estar no leito da via pública e prejudicar o tráfego. Nessa situação, a remoção imediata pode ser autorizada sem exame prévio do local. O parágrafo único exige boletim de ocorrência com o fato, testemunhas presenciais e demais circunstâncias necessárias ao esclarecimento da verdade.</p><p>A lei não condiciona a remoção a um exame pericial anterior nem declara, em seu texto, uma autorização irrestrita para alterar a cena. O art. 6º, I, do CPP determina preservação do estado e conservação das coisas até a chegada dos peritos; por isso, a decisão operacional deve documentar as circunstâncias e coordenar-se com a perícia, sempre priorizando socorro e segurança. Se veículos não prejudicam o tráfego, ou não se trata da hipótese descrita, o fundamento especial da Lei 5.970 não pode ser presumido.</p><p><strong>Exemplo:</strong> colisão com feridos bloqueia uma faixa em rodovia. A autoridade pode autorizar retirada das pessoas e veículos para desobstruir a via, registrando previamente, na medida compatível com o atendimento, posições, testemunhas e condições do local e preservando os elementos para perícia conforme o CPP.</p></section>",
+      "references": [
+        "Lei nº 5.970/1973, art. 1º e parágrafo único — https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5970.htm",
+        "CPP, art. 6º, I — https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm"
+      ]
     },
     {
       "id": "ctb-33-cap-02",
       "title": "2. Procedimento do agente e preservação",
-      "html": "<section><h3>Procedimento do agente e preservação</h3><p>A lei atribui a possibilidade de remoção à autoridade policial ou agente da autoridade de trânsito no exercício da função, dentro da hipótese legal. A decisão deve ser necessária e proporcional à segurança/fluidez; em sinistro sem vítima, não se deve invocar automaticamente a Lei 5.970/73. Documentação fotográfica, croqui, identificação dos veículos, posição, vestígios e testemunhas auxiliam a preservação, mas não substituem perícia quando cabível. O CTB, especialmente arts. 176, 178 e 279, complementa os deveres de condutores e a remoção de veículos envolvidos.</p></section>",
-      "references": "Lei 5.970/1973; CTB arts. 176, 178 e 279; protocolos oficiais de atendimento."
+      "html": "<section><h3>Procedimento do agente e preservação</h3><p>Primeiro vêm vida e segurança: sinalizar, acionar socorro e evitar novo sinistro. Se os veículos no leito da via estiverem prejudicando o tráfego, a lei permite autorizar remoção sem exame prévio do local. O boletim precisa consignar o fato, testemunhas e demais circunstâncias para apuração.</p><p>O art. 6º, I, do CPP orienta preservar o estado das coisas até a chegada dos peritos. Em situação de risco, remoção necessária e documentação contemporânea devem ser compatibilizadas com a perícia; fotografias, croqui, identificação, marcas e condições ambientais ajudam a reconstrução, mas não substituem exame pericial quando cabível. A Lei 5.970 não é fundamento automático para sinistro sem prejuízo ao tráfego nem para remover qualquer objeto sem registro.</p></section>",
+      "references": [
+        "Lei nº 5.970/1973, art. 1º, parágrafo único",
+        "CPP, art. 6º, I",
+        "CTB, arts. 176, 178 e 279"
+      ]
     },
     {
       "id": "ctb-33-cap-03",
       "title": "3. Limites, responsabilidades e casos práticos",
-      "html": "<section><h3>Limites, responsabilidades e casos práticos</h3><p>A aplicação exige: (1) sinistro de trânsito com vítima; (2) necessidade de remover para segurança ou fluidez; (3) atuação de autoridade/agente competente; e (4) preservação do estado das coisas para exame posterior. Se houver perigo imediato, a prioridade é proteger pessoas. Se não houver necessidade de liberar e a perícia estiver a caminho, conservar a cena pode ser preferível. O agente não deve confundir remoção de veículo com remoção de cadáver nem alterar vestígios sem razão operacional. Fundamento jurídico deve ser registrado no relatório do atendimento.</p></section>",
-      "references": "Lei 5.970/1973; CTB arts. 176, 178 e 279; fonte oficial Planalto."
+      "html": "<section><h3>Limites, responsabilidades e casos práticos</h3><p>A remoção é medida operacional: não estabelece culpa nem encerra a apuração civil, administrativa ou criminal. O agente precisa verificar os requisitos legais, registrar sua decisão e preservar informações que permitam reconstruir o acidente.</p><p>Em rodovia, se um veículo sinistrado com pessoas lesionadas ocupa a faixa e cria risco de nova colisão, a remoção pode ser autorizada pela autoridade/agente policial que primeiro tomou conhecimento, com boletim detalhado. Se a via está desobstruída e os veículos não prejudicam o tráfego, o pressuposto específico da Lei 5.970 não está presente. Em ambos os cenários, socorro, sinalização e comunicação à perícia devem ser considerados à luz do CTB, CPP e protocolos competentes.</p></section>",
+      "references": [
+        "Lei nº 5.970/1973 — Planalto",
+        "CPP, art. 6º, I",
+        "CTB, arts. 176, 178 e 279"
+      ]
     }
   ],
   "reviewCheck": {
