@@ -26,7 +26,7 @@
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
       }
     ],
-    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis. Lei 5.970/1973 cotejada com texto oficial: hipótese e dever de registro do parágrafo único corrigidos."
   },
   "review": [
     {
@@ -52,8 +52,13 @@
     {
       "id": "ctb-31-cap-01",
       "title": "1. Deveres no sinistro e desobstrução",
-      "html": "<section><h3>Deveres no sinistro e desobstrução</h3><p>CTB arts. 176, 178, 279 e 279-A tratam de deveres e providências. A Lei 5.970/73 permite à autoridade policial ou agente da autoridade de trânsito remover, em sinistro com vítima, veículos do local quando necessário à segurança e fluidez, sem prévio exame pericial, desde que a dinâmica e os vestígios sejam preservados conforme a lei. A norma não autoriza apagar evidências: documentar posição, marcas, imagens e condições; preservar quando possível e comunicar à perícia. Diferenciar infração por deixar de prestar socorro de remoção operacional para restabelecer a circulação.</p></section>",
-      "references": "CTB arts. 176, 178, 279 e 279-A; Lei 5.970/1973 (Planalto)."
+      "html": "<section><h3>Deveres no sinistro e desobstrução</h3><p>CTB arts. 176, 178, 279 e 279-A tratam de deveres e providências. A Lei 5.970/73 permite à autoridade ou agente policial que primeiro tomar conhecimento do acidente autorizar, independentemente de exame do local, a remoção imediata das pessoas lesionadas e dos veículos envolvidos quando estiverem no leito da via pública e prejudicarem o tráfego. O boletim deve registrar o fato, testemunhas e circunstâncias necessárias ao esclarecimento. A preservação pericial deve ser articulada com o art. 6º, I, do CPP e com a segurança operacional; não atribuir essa exigência textual à Lei 5.970/73. A norma não autoriza apagar evidências: documentar posição, marcas, imagens e condições; preservar quando possível e comunicar à perícia. Diferenciar infração por deixar de prestar socorro de remoção operacional para restabelecer a circulação.</p></section>",
+      "references": [
+        "Lei 5.970/1973, art. 1º e parágrafo único",
+        "CPP, art. 6º, I",
+        "CTB arts. 176, 178, 279 e 279-A",
+        "Planalto — Lei 5.970/1973: https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5970.htm"
+      ]
     },
     {
       "id": "ctb-31-cap-02",
