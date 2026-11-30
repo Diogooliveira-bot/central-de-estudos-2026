@@ -103,18 +103,18 @@
     "items": [
       {
         "id": "ctb-25-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Limites de peso e dimensões” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Como se calcula o limite aplicável a uma combinação de carga?",
+        "answer": "Pela configuração de eixos, PBTC/PBT, dimensões e requisitos da Res. 882/2021 consolidada; tolerância metrológica não altera o limite legal."
       },
       {
         "id": "ctb-25-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Combinações de veículos e CVC” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "A Res. 735/2018 vale para qualquer combinação longa?",
+        "answer": "Não. Trata especificamente de CTV/CTVP; é preciso confirmar que composição e finalidade se enquadram em sua hipótese e observar requisitos/anexos."
       },
       {
         "id": "ctb-25-check-3",
-        "prompt": "Explique com suas palavras a regra central de “AET, rota e fiscalização” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "O que conferir numa AET durante abordagem?",
+        "answer": "Validade, veículo/conjunto, dimensões/PBTC, rota, horário, escolta e demais condicionantes; comparar autorização com a operação real."
       }
     ]
   }
