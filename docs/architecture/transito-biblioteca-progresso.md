@@ -472,3 +472,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Conferência final: fonte e projeção têm RG/CC idênticos, 3 capítulos em cada modo; revisão final não encontra comando remanescente para preservar o local até a perícia nem contradiz a exceção da lei. Fonte Planalto oficial consultada.
 - Check Final e demais campos foram preservados. M33 tem revisão local concluída, mas fica com status geral de preparação até a homologação do conjunto; não significa que os demais módulos estejam aprovados.
 - Fonte canônica/projeção: commits `dfbea8c959dc8446f991887acc2cce5d44cd8b3c` e `2200f66867230f4d02dc349730511ca3897e36d7`; checkpoints intermediários de correção jurídica também permanecem no histórico do branch. Sem publicação em produção.
+
+
+## Lote M32 — equipamentos, retenção infantil e estacionamento reservado (30/11/2026)
+- A Revisão Guiada foi reescrita nos três capítulos para explicar capacete e viseira, classificação do veículo, retenção infantil por idade/altura/peso e critérios para vaga/credencial, em linguagem de primeiro contato.
+- Conteúdo Completo refinado com as exceções precisas da Res. 819/2021 para DRC até 7 anos e meio, classificação por Anexo e manual; a Res. 940/2022 (certificação, jugular, viseira/óculos, cabine fechada e limites); e a Res. 965/2022 alterada pela Res. 1.012/2024 (credencial física/digital, vínculo temporário a um veículo, forma de exibição e transporte do beneficiário).
+- Incluída a transição de credenciais antigas sem prazo até 31/05/2027, prevista no MBFT alterado pela Res. 1.012/2024. A explicação não confunde credencial digital consultada on-line com versão impressa no painel.
+- Fonte e projeção sincronizadas em RG/CC. Conferência estrutural confirmou JSON válido, 3 capítulos por modo e igualdade entre fonte e projeção.
+- A auditoria desta sessão não revisou integralmente todos os ensaios dos anexos da Res. 940, todos os modelos do Anexo da Res. 819, nem cada código do MBFT e sinalização. M32 permanece em preparação e sem aprovação final.
+- Fontes oficiais: CTB compilado; Res. 940/2022 e Anexo; Res. 819/2021; Res. 965/2022; Res. 1.012/2024; índice CONTRAN. Sem publicação em produção.
+- **Backups/checkpoints:** fonte `9e1893bc28fb6a8d3dfa2d22031acbab76a775bc`; projeção `c3ed1f3d2a5fc572d3170a7eeb2eacacb6f5b752`.
