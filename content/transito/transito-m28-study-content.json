@@ -92,18 +92,18 @@
     "items": [
       {
         "id": "ctb-28-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Álcool e substâncias psicoativas” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "A recusa ao etilômetro equivale ao crime do art. 306?",
+        "answer": "Não. A recusa pode configurar infração administrativa autônoma do art. 165-A; o crime do art. 306 exige prova de seus elementos próprios."
       },
       {
         "id": "ctb-28-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Velocidade medida e enquadramento” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Como se definem as três faixas do art. 218 do CTB?",
+        "answer": "Até 20%: média; mais de 20% até 50%: grave; acima de 50%: gravíssima, multa x3 e suspensão. Usa-se velocidade considerada após desconto metrológico."
       },
       {
         "id": "ctb-28-check-3",
-        "prompt": "Explique com suas palavras a regra central de “MBFT, enquadramento e abordagem” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "O MBFT pode criar infração sem previsão legal?",
+        "answer": "Não. O manual uniformiza enquadramento e procedimentos, mas a tipificação decorre do CTB e regulamentos válidos; auto deve descrever fato e dados exigidos."
       }
     ]
   }
