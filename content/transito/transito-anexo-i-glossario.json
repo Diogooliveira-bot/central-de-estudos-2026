@@ -6,7 +6,7 @@
   "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
   "checkedAt": "2026-11-30",
   "expectedEntries": 126,
-  "entriesProcessed": 50,
+  "entriesProcessed": 75,
   "batches": [
     {
       "number": 1,
@@ -73,6 +73,40 @@
         "PASSARELA",
         "PASSEIO"
       ]
+    },
+    {
+      "number": 3,
+      "from": 51,
+      "to": 75,
+      "status": "reviewed",
+      "terms": [
+        "PATRULHAMENTO",
+        "PATRULHAMENTO OSTENSIVO",
+        "PATRULHAMENTO VIÁRIO",
+        "PERÍMETRO URBANO",
+        "PESO BRUTO TOTAL",
+        "PESO BRUTO TOTAL COMBINADO",
+        "PISCA-ALERTA",
+        "PISTA",
+        "PLACAS",
+        "POLICIAMENTO OSTENSIVO DE TRÂNSITO",
+        "PONTE",
+        "QUADRICICLO",
+        "REBOQUE",
+        "REGULAMENTAÇÃO DA VIA",
+        "REFÚGIO",
+        "RENACH",
+        "RENAVAM",
+        "RETORNO",
+        "RODOVIA",
+        "SEMI-REBOQUE",
+        "SINAIS DE TRÂNSITO",
+        "SINALIZAÇÃO",
+        "SINISTRO DE TRÂNSITO",
+        "SONS POR APITO",
+        "TARA"
+      ],
+      "note": "Verbete revogado separado do glossário vigente e com redação histórica identificada."
     }
   ],
   "search": {
@@ -1270,6 +1304,543 @@
         "CALÇADA"
       ],
       "searchText": "PASSEIO Parte da calçada ou da pista de rolamento, neste último caso, separada por pintura ou elemento físico separador, livre de interferências, destinada à circulação exclusiva de pedestres e, excepcionalmente, de ciclistas. É o espaço para pedestres; excepcionalmente pode admitir ciclistas. Pode integrar a calçada ou parte da pista separada por marca ou elemento físico. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-patrulhamento",
+      "name": "PATRULHAMENTO",
+      "legalDefinition": null,
+      "plainExplanation": "Este verbete não tem definição vigente. Antes da revogação, a redação definia a função da PRF como garantir obediência às normas de trânsito, assegurar a livre circulação e evitar acidentes. O texto histórico fica apenas para leitura de questões antigas; não deve ser usado como definição atual.",
+      "status": "revogado",
+      "theme": "revogado",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PATRULHAMENTO (Conceito revogado pela Lei nº 14.599, de 19/6/2023). Este verbete não tem definição vigente. Antes da revogação, a redação definia a função da PRF como garantir obediência às normas de trânsito, assegurar a livre circulação e evitar acidentes. O texto histórico fica apenas para leitura de questões antigas; não deve ser usado como definição atual. revogado",
+      "historicalDefinition": "Função exercida pela Polícia Rodoviária Federal com o objetivo de garantir obediência às normas de trânsito, assegurando a livre circulação e evitando acidentes.",
+      "historicalStatus": "redação anterior à revogação",
+      "revocationReference": {
+        "title": "Lei nº 14.599/2023, art. 6º, II",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14599.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "historicalSource": {
+        "title": "Documento legislativo da Câmara dos Deputados que reproduz a redação anterior",
+        "url": "https://www.senado.leg.br/sdleg-getter/documento?disposition=inline&dm=8972121",
+        "note": "Fonte histórica secundária; texto nunca apresentado como vigente."
+      }
+    },
+    {
+      "id": "anexo-i-patrulhamento-ostensivo",
+      "name": "PATRULHAMENTO OSTENSIVO",
+      "legalDefinition": "Função exercida pela Polícia Rodoviária Federal com o objetivo de prevenir e reprimir infrações penais no âmbito de sua competência e de garantir obediência às normas relativas à segurança de trânsito, de forma a assegurar a livre circulação e a prevenir sinistros.",
+      "plainExplanation": "É função da PRF que reúne prevenção e repressão de infrações penais no âmbito de sua competência e atuação para segurança do trânsito e livre circulação.",
+      "status": "vigente",
+      "theme": "operacao_e_fiscalizacao",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PATRULHAMENTO OSTENSIVO Função exercida pela Polícia Rodoviária Federal com o objetivo de prevenir e reprimir infrações penais no âmbito de sua competência e de garantir obediência às normas relativas à segurança de trânsito, de forma a assegurar a livre circulação e a prevenir sinistros. É função da PRF que reúne prevenção e repressão de infrações penais no âmbito de sua competência e atuação para segurança do trânsito e livre circulação. operacao_e_fiscalizacao"
+    },
+    {
+      "id": "anexo-i-patrulhamento-viario",
+      "name": "PATRULHAMENTO VIÁRIO",
+      "legalDefinition": "Função exercida pelos agentes de trânsito dos órgãos e entidades executivos de trânsito e rodoviário, no âmbito de suas competências, com o objetivo de garantir a segurança viária nos termos do § 10 do art. 144 da Constituição Federal.",
+      "plainExplanation": "É a função dos agentes dos órgãos executivos de trânsito e rodoviários, cada qual no limite de suas competências, voltada à segurança viária.",
+      "status": "vigente",
+      "theme": "operacao_e_fiscalizacao",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PATRULHAMENTO VIÁRIO Função exercida pelos agentes de trânsito dos órgãos e entidades executivos de trânsito e rodoviário, no âmbito de suas competências, com o objetivo de garantir a segurança viária nos termos do § 10 do art. 144 da Constituição Federal. É a função dos agentes dos órgãos executivos de trânsito e rodoviários, cada qual no limite de suas competências, voltada à segurança viária. operacao_e_fiscalizacao"
+    },
+    {
+      "id": "anexo-i-perimetro-urbano",
+      "name": "PERÍMETRO URBANO",
+      "legalDefinition": "Limite entre área urbana e área rural.",
+      "plainExplanation": "É a linha ou limite que separa a área urbana da área rural.",
+      "status": "vigente",
+      "theme": "infraestrutura_via",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PERÍMETRO URBANO Limite entre área urbana e área rural. É a linha ou limite que separa a área urbana da área rural. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-peso-bruto-total",
+      "name": "PESO BRUTO TOTAL",
+      "legalDefinition": "Peso máximo que o veículo transmite ao pavimento, constituído da soma da tara mais a lotação.",
+      "plainExplanation": "Calcula-se somando tara e lotação. Representa o peso máximo transmitido pelo veículo ao pavimento.",
+      "status": "vigente",
+      "theme": "dimensoes_e_pesos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PESO BRUTO TOTAL Peso máximo que o veículo transmite ao pavimento, constituído da soma da tara mais a lotação. Calcula-se somando tara e lotação. Representa o peso máximo transmitido pelo veículo ao pavimento. dimensoes_e_pesos"
+    },
+    {
+      "id": "anexo-i-peso-bruto-total-combinado",
+      "name": "PESO BRUTO TOTAL COMBINADO",
+      "legalDefinition": "Peso máximo transmitido ao pavimento pela combinação de um caminhão-trator mais seu semirreboque ou do caminhão mais o seu reboque ou reboques.",
+      "plainExplanation": "É o peso transmitido pela combinação de veículos, como caminhão-trator e semirreboque, ou caminhão e reboque(s).",
+      "status": "vigente",
+      "theme": "dimensoes_e_pesos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PESO BRUTO TOTAL COMBINADO Peso máximo transmitido ao pavimento pela combinação de um caminhão-trator mais seu semirreboque ou do caminhão mais o seu reboque ou reboques. É o peso transmitido pela combinação de veículos, como caminhão-trator e semirreboque, ou caminhão e reboque(s). dimensoes_e_pesos"
+    },
+    {
+      "id": "anexo-i-pisca-alerta",
+      "name": "PISCA-ALERTA",
+      "legalDefinition": "Luz intermitente do veículo, utilizada em caráter de advertência, destinada a indicar aos demais usuários da via que o veículo está imobilizado ou em situação de emergência.",
+      "plainExplanation": "É uma luz intermitente para advertir que o veículo está imobilizado ou em emergência; não substitui a sinalização exigida para cada situação.",
+      "status": "vigente",
+      "theme": "iluminacao_e_sinalizacao",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PISCA-ALERTA Luz intermitente do veículo, utilizada em caráter de advertência, destinada a indicar aos demais usuários da via que o veículo está imobilizado ou em situação de emergência. É uma luz intermitente para advertir que o veículo está imobilizado ou em emergência; não substitui a sinalização exigida para cada situação. iluminacao_e_sinalizacao"
+    },
+    {
+      "id": "anexo-i-pista",
+      "name": "PISTA",
+      "legalDefinition": "Parte da via normalmente utilizada para a circulação de veículos, identificada por elementos separadores ou por diferença de nível em relação às calçadas, ilhas ou aos canteiros centrais.",
+      "plainExplanation": "É a parte da via normalmente usada pelos veículos, separada de calçadas, ilhas ou canteiros por elemento físico ou diferença de nível.",
+      "status": "vigente",
+      "theme": "infraestrutura_via",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PISTA Parte da via normalmente utilizada para a circulação de veículos, identificada por elementos separadores ou por diferença de nível em relação às calçadas, ilhas ou aos canteiros centrais. É a parte da via normalmente usada pelos veículos, separada de calçadas, ilhas ou canteiros por elemento físico ou diferença de nível. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-placas",
+      "name": "PLACAS",
+      "legalDefinition": "Elementos colocados na posição vertical, fixados ao lado ou suspensos sobre a pista, transmitindo mensagens de caráter permanente e, eventualmente, variáveis, mediante símbolo ou legendas pré-reconhecidas e legalmente instituídas como sinais de trânsito.",
+      "plainExplanation": "São sinais verticais que comunicam mensagens por símbolos ou legendas legalmente padronizados.",
+      "status": "vigente",
+      "theme": "sinalizacao_e_dispositivos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PLACAS Elementos colocados na posição vertical, fixados ao lado ou suspensos sobre a pista, transmitindo mensagens de caráter permanente e, eventualmente, variáveis, mediante símbolo ou legendas pré-reconhecidas e legalmente instituídas como sinais de trânsito. São sinais verticais que comunicam mensagens por símbolos ou legendas legalmente padronizados. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-policiamento-ostensivo-de-transito",
+      "name": "POLICIAMENTO OSTENSIVO DE TRÂNSITO",
+      "legalDefinition": "Função exercida pelas Polícias Militares com o objetivo de prevenir e reprimir atos relacionados com a segurança pública e de garantir obediência às normas relativas à segurança de trânsito, assegurando a livre circulação e evitando sinistros.",
+      "plainExplanation": "É função das Polícias Militares voltada a prevenir e reprimir atos ligados à segurança pública e a assegurar o cumprimento das normas de segurança viária.",
+      "status": "vigente",
+      "theme": "operacao_e_fiscalizacao",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "POLICIAMENTO OSTENSIVO DE TRÂNSITO Função exercida pelas Polícias Militares com o objetivo de prevenir e reprimir atos relacionados com a segurança pública e de garantir obediência às normas relativas à segurança de trânsito, assegurando a livre circulação e evitando sinistros. É função das Polícias Militares voltada a prevenir e reprimir atos ligados à segurança pública e a assegurar o cumprimento das normas de segurança viária. operacao_e_fiscalizacao"
+    },
+    {
+      "id": "anexo-i-ponte",
+      "name": "PONTE",
+      "legalDefinition": "Obra de construção civil destinada a ligar margens opostas de uma superfície líquida qualquer.",
+      "plainExplanation": "É uma estrutura que conecta as margens de uma superfície de água.",
+      "status": "vigente",
+      "theme": "infraestrutura_via",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "PONTE Obra de construção civil destinada a ligar margens opostas de uma superfície líquida qualquer. É uma estrutura que conecta as margens de uma superfície de água. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-quadriciclo",
+      "name": "QUADRICICLO",
+      "legalDefinition": "Veículo automotor de 4 (quatro) rodas, com ou sem cabine, com massa em ordem de marcha não superior a 450 kg (quatrocentos e cinquenta quilogramas) para o transporte de passageiros, ou não superior a 600 kg (seiscentos quilogramas) para o transporte de cargas.",
+      "plainExplanation": "É motorizado e tem quatro rodas. A massa máxima muda conforme transporte passageiros (450 kg) ou carga (600 kg).",
+      "status": "vigente",
+      "theme": "classificacao_veiculos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "QUADRICICLO Veículo automotor de 4 (quatro) rodas, com ou sem cabine, com massa em ordem de marcha não superior a 450 kg (quatrocentos e cinquenta quilogramas) para o transporte de passageiros, ou não superior a 600 kg (seiscentos quilogramas) para o transporte de cargas. É motorizado e tem quatro rodas. A massa máxima muda conforme transporte passageiros (450 kg) ou carga (600 kg). classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-reboque",
+      "name": "REBOQUE",
+      "legalDefinition": "Veículo destinado a ser engatado atrás de um veículo automotor.",
+      "plainExplanation": "É um veículo sem propulsão própria destinado a ser engatado atrás de um veículo automotor.",
+      "status": "vigente",
+      "theme": "classificacao_veiculos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "REBOQUE Veículo destinado a ser engatado atrás de um veículo automotor. É um veículo sem propulsão própria destinado a ser engatado atrás de um veículo automotor. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-regulamentacao-da-via",
+      "name": "REGULAMENTAÇÃO DA VIA",
+      "legalDefinition": "Implantação de sinalização de regulamentação pelo órgão ou entidade competente com circunscrição sobre a via, definindo, entre outros, sentido de direção, tipo de estacionamento, horários e dias.",
+      "plainExplanation": "É a definição, por sinalização implantada pelo órgão competente, de regras locais como direção, estacionamento e horários.",
+      "status": "vigente",
+      "theme": "sinalizacao_e_dispositivos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "REGULAMENTAÇÃO DA VIA Implantação de sinalização de regulamentação pelo órgão ou entidade competente com circunscrição sobre a via, definindo, entre outros, sentido de direção, tipo de estacionamento, horários e dias. É a definição, por sinalização implantada pelo órgão competente, de regras locais como direção, estacionamento e horários. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-refugio",
+      "name": "REFÚGIO",
+      "legalDefinition": "Parte da via, devidamente sinalizada e protegida, destinada ao uso de pedestres durante a travessia da mesma.",
+      "plainExplanation": "É uma área protegida e sinalizada onde pedestres podem aguardar durante a travessia.",
+      "status": "vigente",
+      "theme": "infraestrutura_via",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "REFÚGIO Parte da via, devidamente sinalizada e protegida, destinada ao uso de pedestres durante a travessia da mesma. É uma área protegida e sinalizada onde pedestres podem aguardar durante a travessia. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-renach",
+      "name": "RENACH",
+      "legalDefinition": "Registro Nacional de Carteiras de Habilitação.",
+      "plainExplanation": "É o registro nacional relacionado a carteiras de habilitação e dados de condutores.",
+      "status": "vigente",
+      "theme": "registros_e_documentacao",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "RENACH Registro Nacional de Carteiras de Habilitação. É o registro nacional relacionado a carteiras de habilitação e dados de condutores. registros_e_documentacao"
+    },
+    {
+      "id": "anexo-i-renavam",
+      "name": "RENAVAM",
+      "legalDefinition": "Registro Nacional de Veículos Automotores.",
+      "plainExplanation": "É o registro nacional de veículos automotores.",
+      "status": "vigente",
+      "theme": "registros_e_documentacao",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "RENAVAM Registro Nacional de Veículos Automotores. É o registro nacional de veículos automotores. registros_e_documentacao"
+    },
+    {
+      "id": "anexo-i-retorno",
+      "name": "RETORNO",
+      "legalDefinition": "Movimento de inversão total de sentido da direção original de veículos.",
+      "plainExplanation": "É a manobra que inverte totalmente o sentido original de deslocamento do veículo.",
+      "status": "vigente",
+      "theme": "circulacao_e_movimentos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "RETORNO Movimento de inversão total de sentido da direção original de veículos. É a manobra que inverte totalmente o sentido original de deslocamento do veículo. circulacao_e_movimentos"
+    },
+    {
+      "id": "anexo-i-rodovia",
+      "name": "RODOVIA",
+      "legalDefinition": "Via rural pavimentada.",
+      "plainExplanation": "É uma via rural com pavimentação. A estrada, no Anexo I, é via rural não pavimentada.",
+      "status": "vigente",
+      "theme": "infraestrutura_via",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "RODOVIA Via rural pavimentada. É uma via rural com pavimentação. A estrada, no Anexo I, é via rural não pavimentada. infraestrutura_via"
+    },
+    {
+      "id": "anexo-i-semi-reboque",
+      "name": "SEMI-REBOQUE",
+      "legalDefinition": "Veículo de um ou mais eixos que se apoia na sua unidade tratora ou é a ela ligado por meio de articulação.",
+      "plainExplanation": "É um veículo que se apoia no veículo trator ou se conecta a ele por articulação; não se confunde com reboque simples.",
+      "status": "vigente",
+      "theme": "classificacao_veiculos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "SEMI-REBOQUE Veículo de um ou mais eixos que se apoia na sua unidade tratora ou é a ela ligado por meio de articulação. É um veículo que se apoia no veículo trator ou se conecta a ele por articulação; não se confunde com reboque simples. classificacao_veiculos"
+    },
+    {
+      "id": "anexo-i-sinais-de-transito",
+      "name": "SINAIS DE TRÂNSITO",
+      "legalDefinition": "Elementos de sinalização viária que se utilizam de placas, marcas viárias, equipamentos de controle luminosos, dispositivos auxiliares, apitos e gestos, destinados exclusivamente a ordenar ou dirigir o trânsito dos veículos e pedestres.",
+      "plainExplanation": "É o conjunto de meios que orienta ou ordena a circulação, incluindo placas, marcas, sinais luminosos, dispositivos, apitos e gestos.",
+      "status": "vigente",
+      "theme": "sinalizacao_e_dispositivos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "SINAIS DE TRÂNSITO Elementos de sinalização viária que se utilizam de placas, marcas viárias, equipamentos de controle luminosos, dispositivos auxiliares, apitos e gestos, destinados exclusivamente a ordenar ou dirigir o trânsito dos veículos e pedestres. É o conjunto de meios que orienta ou ordena a circulação, incluindo placas, marcas, sinais luminosos, dispositivos, apitos e gestos. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-sinalizacao",
+      "name": "SINALIZAÇÃO",
+      "legalDefinition": "Conjunto de sinais de trânsito e dispositivos de segurança colocados na via pública com o objetivo de garantir sua utilização adequada, possibilitando melhor fluidez no trânsito e maior segurança dos veículos e pedestres que nela circulam.",
+      "plainExplanation": "É o sistema composto por sinais e dispositivos de segurança colocado na via para orientar o uso, melhorar a fluidez e aumentar a segurança.",
+      "status": "vigente",
+      "theme": "sinalizacao_e_dispositivos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "SINALIZAÇÃO Conjunto de sinais de trânsito e dispositivos de segurança colocados na via pública com o objetivo de garantir sua utilização adequada, possibilitando melhor fluidez no trânsito e maior segurança dos veículos e pedestres que nela circulam. É o sistema composto por sinais e dispositivos de segurança colocado na via para orientar o uso, melhorar a fluidez e aumentar a segurança. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-sinistro-de-transito",
+      "name": "SINISTRO DE TRÂNSITO",
+      "legalDefinition": "Evento que resulta em dano ao veículo ou à sua carga e/ou em lesões a pessoas ou animais e que pode trazer dano material ou prejuízo ao trânsito, à via ou ao meio ambiente, em que pelo menos uma das partes está em movimento nas vias terrestres ou em áreas abertas ao público.",
+      "plainExplanation": "É um evento com veículo/carga danificados e/ou lesões, envolvendo ao menos uma parte em movimento em via terrestre ou área aberta ao público; pode gerar danos adicionais ao trânsito, à via ou ao meio ambiente.",
+      "status": "vigente",
+      "theme": "sinistros_e_resposta",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "SINISTRO DE TRÂNSITO Evento que resulta em dano ao veículo ou à sua carga e/ou em lesões a pessoas ou animais e que pode trazer dano material ou prejuízo ao trânsito, à via ou ao meio ambiente, em que pelo menos uma das partes está em movimento nas vias terrestres ou em áreas abertas ao público. É um evento com veículo/carga danificados e/ou lesões, envolvendo ao menos uma parte em movimento em via terrestre ou área aberta ao público; pode gerar danos adicionais ao trânsito, à via ou ao meio ambiente. sinistros_e_resposta"
+    },
+    {
+      "id": "anexo-i-sons-por-apito",
+      "name": "SONS POR APITO",
+      "legalDefinition": "Sinais sonoros, emitidos exclusivamente pelos agentes da autoridade de trânsito nas vias, para orientar ou indicar o direito de passagem dos veículos ou pedestres, sobrepondo-se ou completando sinalização existente no local ou norma estabelecida neste Código.",
+      "plainExplanation": "São sinais sonoros emitidos por agentes da autoridade de trânsito para orientar ou indicar passagem, complementando ou prevalecendo conforme a regra legal.",
+      "status": "vigente",
+      "theme": "sinalizacao_e_dispositivos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "SONS POR APITO Sinais sonoros, emitidos exclusivamente pelos agentes da autoridade de trânsito nas vias, para orientar ou indicar o direito de passagem dos veículos ou pedestres, sobrepondo-se ou completando sinalização existente no local ou norma estabelecida neste Código. São sinais sonoros emitidos por agentes da autoridade de trânsito para orientar ou indicar passagem, complementando ou prevalecendo conforme a regra legal. sinalizacao_e_dispositivos"
+    },
+    {
+      "id": "anexo-i-tara",
+      "name": "TARA",
+      "legalDefinition": "Peso próprio do veículo, acrescido dos pesos da carroçaria e equipamento, do combustível, das ferramentas e acessórios, da roda sobressalente, do extintor de incêndio e do fluido de arrefecimento, expresso em quilogramas.",
+      "plainExplanation": "É o peso do veículo equipado com itens especificados na definição, mas sem somar a lotação transportada.",
+      "status": "vigente",
+      "theme": "dimensoes_e_pesos",
+      "officialReference": {
+        "title": "CTB, Anexo I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+        "checkedAt": "2026-11-30"
+      },
+      "moduleIds": [
+        "ctb-01"
+      ],
+      "chapterIds": [
+        "ctb-01-cap-03"
+      ],
+      "comparisonTerms": [],
+      "searchText": "TARA Peso próprio do veículo, acrescido dos pesos da carroçaria e equipamento, do combustível, das ferramentas e acessórios, da roda sobressalente, do extintor de incêndio e do fluido de arrefecimento, expresso em quilogramas. É o peso do veículo equipado com itens especificados na definição, mas sem somar a lotação transportada. dimensoes_e_pesos"
     }
   ]
 }
