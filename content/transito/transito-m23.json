@@ -96,18 +96,18 @@
     "items": [
       {
         "id": "ctb-23-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Equipamentos obrigatórios e segurança veicular” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "O que deve ser individualizado ao autuar por equipamento obrigatório?",
+        "answer": "Qual equipamento se exige para aquela espécie/configuração, sua ausência ou inoperância e eventual exceção por ano/modelo, aplicando CTB art. 105 e Res. 993/2023."
       },
       {
         "id": "ctb-23-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Iluminação, sinalização luminosa e uso” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Como distinguir infração por defeito de iluminação de uso indevido de luz?",
+        "answer": "Defeito descreve equipamento que não funciona; uso indevido descreve conduta do condutor com sistema operacional. Conferem-se CTB arts. 40/250 e norma técnica."
       },
       {
         "id": "ctb-23-check-3",
-        "prompt": "Explique com suas palavras a regra central de “Registrador instantâneo e inalterável” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Quais veículos estão sujeitos ao tacógrafo pelo CTB?",
+        "answer": "Transporte escolar, transporte de passageiros com mais de dez lugares e carga com PBT superior a 4.536 kg, conforme art. 105, II; verificar equipamento e registros."
       }
     ]
   }
