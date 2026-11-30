@@ -1,0 +1,189 @@
+{
+  "id": "ctb-12",
+  "uid": "transito-ctb-12",
+  "title": "Infrações de circulação e velocidade",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "184",
+      "185",
+      "186",
+      "187",
+      "188",
+      "189",
+      "190",
+      "191",
+      "192",
+      "193",
+      "194",
+      "195",
+      "196",
+      "197",
+      "198",
+      "199",
+      "200",
+      "201",
+      "202",
+      "203",
+      "204",
+      "205",
+      "206",
+      "207",
+      "208",
+      "209",
+      "209-A",
+      "210",
+      "211",
+      "212",
+      "213",
+      "214",
+      "215",
+      "216",
+      "217",
+      "218",
+      "219",
+      "220"
+    ],
+    "coverageMap": [
+      [
+        "184–190",
+        "cap-01"
+      ],
+      [
+        "191–200",
+        "cap-02"
+      ],
+      [
+        "201–205",
+        "cap-03"
+      ],
+      [
+        "206–211",
+        "cap-04"
+      ],
+      [
+        "212–220",
+        "cap-05"
+      ]
+    ],
+    "note": "Escopo distribuído conforme inventário granular do CTB. Conteúdo pedagógico do módulo, sem declarar auditoria individual de todos os incisos e redações históricas além dos pontos expressamente identificados."
+  },
+  "review": [
+    {
+      "id": "ctb-12-cap-01",
+      "title": "Faixas, circulação e obediência à sinalização",
+      "html": "<section><h3>Faixas, circulação e obediência à sinalização</h3><p>O capítulo de infrações de circulação converte regras de comportamento em tipos administrativos. Infrações dos arts. 184 a 190 tratam, entre outros pontos, de circulação em faixa/área exclusiva, fila, sentido proibido, restrição de circulação, marcha a ré e prioridade de veículos de emergência. A tipificação depende de elementos concretos: local, sinalização, modalidade de circulação e exceção legal. A faixa exclusiva pode ter circulação autorizada por sinalização ou regra específica; não se presume que qualquer faixa seja exclusiva. <strong>Fiscalização:</strong> registre o trecho, a sinalização visível, o veículo e o sentido/horário, sobretudo quando houver restrição temporal. <strong>Referências:</strong> CTB, arts. 184–190 e Anexo II.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 184 a 190; CTB, Anexo II — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 184 a 190",
+        "CTB, Anexo II"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-02",
+      "title": "Condutas perigosas, distâncias e manobras",
+      "html": "<section><h3>Condutas perigosas, distâncias e manobras</h3><p>Os arts. 191 a 200 abrangem disputas e ultrapassagens perigosas, distância de segurança, circulação sobre calçada/passeio/ciclovia, contramão em situações específicas, transposição e ultrapassagem sem cautela. A natureza e a gravidade variam por tipo. O art. 191 pune forçar passagem entre veículos em sentidos opostos que ultrapassam em local sem permissão; há suspensão do direito de dirigir e multa agravada em reincidência no período legal. O art. 192 pune deixar de guardar distância lateral/frontal. O art. 193 alcança passeio, calçada e ciclovia/ciclofaixa fora de acesso permitido, com gravidade elevada e multiplicador. Diferencie “passar por” de “ultrapassar” pelo Anexo I e pelo deslocamento lateral. <strong>Referências:</strong> CTB, arts. 191–200; Anexo I.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 191 a 200; CTB, Anexo I — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 191 a 200",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-03",
+      "title": "Ultrapassagem e preferência",
+      "html": "<section><h3>Ultrapassagem e preferência</h3><p>Os arts. 201 a 205 estabelecem deveres para ultrapassagem e preferência: distância lateral ao ultrapassar bicicleta, ultrapassagem pelo acostamento ou em locais proibidos, deixar de parar em cruzamento ferroviário e desobedecer preferência. A regra geral de ultrapassagem é pela esquerda, salvo exceções legais, com segurança e visibilidade; acostamento não é faixa ordinária de ultrapassagem. A infração do art. 203 é gravíssima e prevê fator multiplicador, com agravamento em reincidência conforme o texto vigente. Em prova, a presença de linha contínua ou placa deve ser associada ao ponto exato e à manobra executada. <strong>Referências:</strong> CTB, arts. 201–205; arts. 29–35.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 201 a 205; CTB, arts. 29 a 35 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 201 a 205",
+        "CTB, arts. 29 a 35"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-04",
+      "title": "Conversões, retorno e circulação em locais proibidos",
+      "html": "<section><h3>Conversões, retorno e circulação em locais proibidos</h3><p>Os arts. 206 a 211 punem retorno e conversões em locais proibidos, ultrapassagem de fila parada junto a semáforo/cancelas e passagem por bloqueio viário. O art. 208 pune avançar sinal vermelho ou parada obrigatória, ressalvada conversão à direita autorizada por sinalização (art. 44-A). O art. 209 trata de transpor bloqueio viário sem autorização e de evadir cobrança de pedágio/controle, nos termos atuais. A conduta deve ser descrita com precisão: avançar a linha de retenção, realizar conversão autorizada ou transpor bloqueio são fatos distintos. <strong>Referências:</strong> CTB, arts. 206–211; art. 44-A.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 206 a 211; CTB, art. 44-A — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 206 a 211",
+        "CTB, art. 44-A"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-05",
+      "title": "Velocidade, prudência e deveres em circulação",
+      "html": "<section><h3>Velocidade, prudência e deveres em circulação</h3><p>O art. 218 classifica excesso de velocidade conforme a proporção acima do limite: até 20% (média); mais de 20% até 50% (grave); mais de 50% (gravíssima, multa multiplicada por três e suspensão). Considera-se a velocidade considerada após a margem metrológica aplicável, não simplesmente a velocidade medida. O art. 219 pune transitar abaixo da metade da máxima quando isso prejudica o trânsito, salvo condições de tráfego/tempo. O art. 220 prevê infrações por deixar de reduzir velocidade em circunstâncias de risco, como aproximação de escolas, hospitais, cruzamentos e locais de grande movimento; a classificação varia conforme o inciso. Arts. 212–217 cobrem passagem, conversões e movimentação de pedestres e veículos. <strong>Exemplo:</strong> em fiscalização rodoviária, primeiro se identifica limite regulamentado e velocidade considerada; só então se classifica a faixa percentual. <strong>Referências:</strong> CTB, arts. 212–220; regulamentação do CONTRAN sobre fiscalização de velocidade.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 212 a 220; Resolução CONTRAN vigente sobre fiscalização de velocidade — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 212 a 220",
+        "Resolução CONTRAN vigente sobre fiscalização de velocidade"
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-12-cap-01",
+      "title": "1. Faixas, circulação e obediência à sinalização",
+      "html": "<p>O capítulo de infrações de circulação converte regras de comportamento em tipos administrativos. Infrações dos arts. 184 a 190 tratam, entre outros pontos, de circulação em faixa/área exclusiva, fila, sentido proibido, restrição de circulação, marcha a ré e prioridade de veículos de emergência. A tipificação depende de elementos concretos: local, sinalização, modalidade de circulação e exceção legal. A faixa exclusiva pode ter circulação autorizada por sinalização ou regra específica; não se presume que qualquer faixa seja exclusiva. <strong>Fiscalização:</strong> registre o trecho, a sinalização visível, o veículo e o sentido/horário, sobretudo quando houver restrição temporal. <strong>Referências:</strong> CTB, arts. 184–190 e Anexo II. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.A leitura deve separar modalidade de circulação, via e sinalização. Art.184 tem faixas de penalidade distintas conforme a espécie de faixa/trânsito e competência normativa, incluindo faixa exclusiva de transporte coletivo quando prevista. Arts.185–190 não compartilham um único enquadramento; fila, contramão, restrição e prioridade exigem elementos próprios. O art.189 protege a passagem de veículos de emergência em serviço e com dispositivos acionados conforme o CTB.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 184 a 190; CTB, Anexo II; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 184 a 190",
+        "CTB, Anexo II"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-02",
+      "title": "2. Condutas perigosas, distâncias e manobras",
+      "html": "<p>Os arts. 191 a 200 abrangem disputas e ultrapassagens perigosas, distância de segurança, circulação sobre calçada/passeio/ciclovia, contramão em situações específicas, transposição e ultrapassagem sem cautela. A natureza e a gravidade variam por tipo. O art. 191 pune forçar passagem entre veículos em sentidos opostos que ultrapassam em local sem permissão; há suspensão do direito de dirigir e multa agravada em reincidência no período legal. O art. 192 pune deixar de guardar distância lateral/frontal. O art. 193 alcança passeio, calçada e ciclovia/ciclofaixa fora de acesso permitido, com gravidade elevada e multiplicador. Diferencie “passar por” de “ultrapassar” pelo Anexo I e pelo deslocamento lateral. <strong>Referências:</strong> CTB, arts. 191–200; Anexo I. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.O art.191 tem gravíssima, multiplicador dez e suspensão; reincidência em 12 meses implica multa em dobro. Art.192 é grave e tutela distância. Arts.193 e 194 alcançam calçada/passeio e contramão em condições específicas. Arts.195–200 tratam ordens do agente, sinalização, conversões, posicionamento e passagem/ultrapassagem; cada um tem gravidade e medida própria. Não inferir fator multiplicador de regra geral: consulte tipo e parágrafo.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 191 a 200; CTB, Anexo I; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 191 a 200",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-03",
+      "title": "3. Ultrapassagem e preferência",
+      "html": "<p>Os arts. 201 a 205 estabelecem deveres para ultrapassagem e preferência: distância lateral ao ultrapassar bicicleta, ultrapassagem pelo acostamento ou em locais proibidos, deixar de parar em cruzamento ferroviário e desobedecer preferência. A regra geral de ultrapassagem é pela esquerda, salvo exceções legais, com segurança e visibilidade; acostamento não é faixa ordinária de ultrapassagem. A infração do art. 203 é gravíssima e prevê fator multiplicador, com agravamento em reincidência conforme o texto vigente. Em prova, a presença de linha contínua ou placa deve ser associada ao ponto exato e à manobra executada. <strong>Referências:</strong> CTB, arts. 201–205; arts. 29–35. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.Arts.201–205: distância lateral ao ultrapassar bicicleta, ultrapassagem pelo acostamento/interseção, descumprir parada ferroviária, preferência e sinalização. Art.203 contém hipóteses de ultrapassagem em local proibido e fator multiplicador legal. Em fiscalização rodoviária, a delimitação do trecho e da marca viária e o sentido das correntes são essenciais.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 201 a 205; CTB, arts. 29 a 35; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 201 a 205",
+        "CTB, arts. 29 a 35"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-04",
+      "title": "4. Conversões, retorno e circulação em locais proibidos",
+      "html": "<p>Os arts. 206 a 211 punem retorno e conversões em locais proibidos, ultrapassagem de fila parada junto a semáforo/cancelas e passagem por bloqueio viário. O art. 208 pune avançar sinal vermelho ou parada obrigatória, ressalvada conversão à direita autorizada por sinalização (art. 44-A). O art. 209 trata de transpor bloqueio viário sem autorização e de evadir cobrança de pedágio/controle, nos termos atuais. A conduta deve ser descrita com precisão: avançar a linha de retenção, realizar conversão autorizada ou transpor bloqueio são fatos distintos. <strong>Referências:</strong> CTB, arts. 206–211; art. 44-A. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.Arts.206–211 abrangem retorno proibido, conversão proibida, fila, sinal vermelho, bloqueio e passagem por veículo em fila. Art.208 possui exceção para conversão à direita autorizada pelo art.44-A; não se estende a seguir em frente ou virar à esquerda. A manobra deve ser descrita com posição, sinal e sentido.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 206 a 211; CTB, art. 44-A; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 206 a 211",
+        "CTB, art. 44-A"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-05",
+      "title": "5. Velocidade, prudência e deveres em circulação",
+      "html": "<p>O art. 218 classifica excesso de velocidade conforme a proporção acima do limite: até 20% (média); mais de 20% até 50% (grave); mais de 50% (gravíssima, multa multiplicada por três e suspensão). Considera-se a velocidade considerada após a margem metrológica aplicável, não simplesmente a velocidade medida. O art. 219 pune transitar abaixo da metade da máxima quando isso prejudica o trânsito, salvo condições de tráfego/tempo. O art. 220 prevê infrações por deixar de reduzir velocidade em circunstâncias de risco, como aproximação de escolas, hospitais, cruzamentos e locais de grande movimento; a classificação varia conforme o inciso. Arts. 212–217 cobrem passagem, conversões e movimentação de pedestres e veículos. <strong>Exemplo:</strong> em fiscalização rodoviária, primeiro se identifica limite regulamentado e velocidade considerada; só então se classifica a faixa percentual. <strong>Referências:</strong> CTB, arts. 212–220; regulamentação do CONTRAN sobre fiscalização de velocidade. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.Art.218: até 20% acima do limite é média; superior a 20% e até 50% é grave; superior a 50% é gravíssima, multa triplicada e suspensão. A fiscalização aplica equipamento aprovado/metrologicamente verificado e deduz o erro máximo admissível para obter velocidade considerada. Art.219 exige simultaneamente velocidade inferior à metade e prejuízo ao trânsito; há exceção por condições de tráfego/tempo. Art.220 tem gradações por cenário e potencial de risco.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 212 a 220; Resolução CONTRAN vigente sobre fiscalização de velocidade; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 212 a 220",
+        "Resolução CONTRAN vigente sobre fiscalização de velocidade"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Como diferenciar circulação em faixa exclusiva de uso irregular de acostamento?",
+      "Que elementos integram a infração de forçar passagem do art. 191?",
+      "Quais faixas de excesso de velocidade constam do art. 218 e quais efeitos podem acompanhar a faixa superior?",
+      "Quando avançar sinal vermelho deixa de ser infração diante da regra de conversão à direita?",
+      "Por que a velocidade medida e a velocidade considerada não são necessariamente iguais?"
+    ],
+    "scope": "Revisão Guiada — M12"
+  },
+  "reviewCheckItems": [
+    "Como diferenciar circulação em faixa exclusiva de uso irregular de acostamento?",
+    "Que elementos integram a infração de forçar passagem do art. 191?",
+    "Quais faixas de excesso de velocidade constam do art. 218 e quais efeitos podem acompanhar a faixa superior?",
+    "Quando avançar sinal vermelho deixa de ser infração diante da regra de conversão à direita?",
+    "Por que a velocidade medida e a velocidade considerada não são necessariamente iguais?"
+  ]
+}
