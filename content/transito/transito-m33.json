@@ -79,8 +79,8 @@
     "items": [
       {
         "id": "ctb-33-check-1",
-        "prompt": "Quais requisitos justificam remoção com fundamento na Lei 5.970/1973?",
-        "answer": "Acidente com vítima, necessidade para segurança/fluidez e atuação competente, preservando estado das coisas e vestígios para exame posterior."
+        "prompt": "Quais são os pressupostos legais para remover pessoas lesionadas e veículos sem exame prévio do local, e o que deve constar no boletim?",
+        "answer": "Acidente de trânsito; autoridade ou agente policial que primeiro souber do fato; pessoas lesionadas e veículos envolvidos no leito da via pública, prejudicando o tráfego. O boletim registra o fato, testemunhas e circunstâncias necessárias ao esclarecimento."
       },
       {
         "id": "ctb-33-check-2",
