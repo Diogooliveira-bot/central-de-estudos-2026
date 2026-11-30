@@ -34,7 +34,8 @@
       "41",
       "42",
       "44",
-      "45"
+      "45",
+      "44-A"
     ],
     "coverageMap": [
       [
@@ -50,7 +51,7 @@
         "cap-03"
       ],
       [
-        "44–45",
+        "44, 44-A e 45",
         "cap-04"
       ]
     ],
@@ -118,9 +119,9 @@
     {
       "id": "ctb-03-cap-04",
       "title": "Passagem, ultrapassagem e interseções",
-      "html": "<p>O Anexo I define passagem por outro veículo como passar à frente de veículo mais lento em faixa distinta; ultrapassagem é passar à frente de outro veículo que transita no mesmo sentido, deslocando-se da faixa de origem e retornando a ela. O art. 29, IX, estabelece regra de ultrapassagem pela esquerda, com exceção para o veículo à frente que sinaliza conversão à esquerda, desde que haja segurança.</p><p>Os arts. 30 e 31 determinam como o condutor alcançado deve facilitar a manobra e vedam acelerar para impedir passagem. O art. 32 proíbe ultrapassar em via de duplo sentido e pista única nos trechos de curva e aclive sem visibilidade, passagem de nível, ponte, viaduto e travessia de pedestres, exceto quando a sinalização permitir nos casos legais. O art. 33 proíbe ultrapassar em interseções e proximidades. Os arts. 34 e 35 adicionam verificação de distância/visibilidade, ausência de manobra iniciada por veículo atrás e sinalização prévia.</p><p>O art. 44 manda aproximar-se de cruzamento com prudência especial, velocidade moderada e capacidade de parar com segurança. O art. 45 veda parar o veículo sobre área de cruzamento quando bloquear a circulação transversal, mesmo que a sinalização permita avançar e o tráfego à frente impeça a saída completa.</p><p><strong>Auditoria de uma ultrapassagem:</strong> identificar tipo de via, marca/sinalização, visibilidade do trecho, tráfego em sentido contrário, distância necessária, veículo atrás e local proibido. Não é necessário ocorrer colisão para que a manobra seja irregular, mas a infração exige constatação do fato previsto.</p><p><strong>Referências oficiais:</strong> CTB, arts. 29 a 35 e 44 a 45; Anexo I; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "html": "<p>O Anexo I define passagem por outro veículo como passar à frente de veículo mais lento em faixa distinta; ultrapassagem é passar à frente de outro veículo que transita no mesmo sentido, deslocando-se da faixa de origem e retornando a ela. O art. 29, IX, estabelece regra de ultrapassagem pela esquerda, com exceção para o veículo à frente que sinaliza conversão à esquerda, desde que haja segurança.</p><p>Os arts. 30 e 31 determinam como o condutor alcançado deve facilitar a manobra e vedam acelerar para impedir passagem. O art. 32 proíbe ultrapassar em via de duplo sentido e pista única nos trechos de curva e aclive sem visibilidade, passagem de nível, ponte, viaduto e travessia de pedestres, exceto quando a sinalização permitir nos casos legais. O art. 33 proíbe ultrapassar em interseções e proximidades. Os arts. 34 e 35 adicionam verificação de distância/visibilidade, ausência de manobra iniciada por veículo atrás e sinalização prévia.</p><p>O art. 44-A permite conversão à direita diante de sinal vermelho somente onde houver sinalização indicativa autorizando, sempre observados os arts. 44, 45 e 70. Não é uma autorização geral para avançar no vermelho. O art. 44 manda aproximar-se de cruzamento com prudência especial, velocidade moderada e capacidade de parar com segurança. O art. 45 veda parar o veículo sobre área de cruzamento quando bloquear a circulação transversal, mesmo que a sinalização permita avançar e o tráfego à frente impeça a saída completa.</p><p><strong>Auditoria de uma ultrapassagem:</strong> identificar tipo de via, marca/sinalização, visibilidade do trecho, tráfego em sentido contrário, distância necessária, veículo atrás e local proibido. Não é necessário ocorrer colisão para que a manobra seja irregular, mas a infração exige constatação do fato previsto.</p><p><strong>Referências oficiais:</strong> CTB, arts. 29 a 35 e 44 a 45; Anexo I; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
       "references": [
-        "CTB, arts. 29 a 35 e 44 a 45; Anexo I."
+        "CTB, arts. 29 a 35, 44, 44-A e 45; Anexo I."
       ]
     }
   ],
@@ -130,7 +131,8 @@
     "O que o condutor deve fazer antes de iniciar e durante uma manobra?",
     "Como o Anexo I diferencia passagem por outro veículo de ultrapassagem?",
     "Quais circunstâncias dos arts. 32 e 33 proíbem ultrapassagem?",
-    "O que o art. 45 busca evitar em cruzamento bloqueado?"
+    "O que o art. 45 busca evitar em cruzamento bloqueado?",
+    "Quando a conversão à direita diante de sinal vermelho é permitida pelo art. 44-A?"
   ],
   "reviewCheck": {
     "title": "Check Final de Compreensão",
@@ -140,7 +142,8 @@
       "O que o condutor deve fazer antes de iniciar e durante uma manobra?",
       "Como o Anexo I diferencia passagem por outro veículo de ultrapassagem?",
       "Quais circunstâncias dos arts. 32 e 33 proíbem ultrapassagem?",
-      "O que o art. 45 busca evitar em cruzamento bloqueado?"
+      "O que o art. 45 busca evitar em cruzamento bloqueado?",
+      "Quando a conversão à direita diante de sinal vermelho é permitida pelo art. 44-A?"
     ],
     "scope": "Revisão Guiada — M03"
   }
