@@ -394,3 +394,10 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte e projeção sincronizadas; demais capítulos e campos fora de RG/CC preservados. M17 permanece em preparação, sem aprovação final.
 - Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Lei nº 15.428/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15428.htm
 - **Backup/checkpoint:** commits sequenciais no branch do PR #425. Sem publicação em produção.
+
+
+## Lote M19 — correção do art. 289-A (30/11/2026)
+- Cotejados os arts. 280–290-A com o CTB compilado no Planalto. Foi removida uma afirmação contraditória no Conteúdo Completo: o art. 289-A não trata de publicidade de dados; ele prevê prescrição da pretensão punitiva se os recursos não forem julgados nos prazos do art. 285, § 6º, e do art. 289.
+- A referência correta já aparecia no início do mesmo capítulo e foi mantida; a redação repetida ao final foi alinhada ao texto legal. Revisão Guiada, demais capítulos, Check Final e campos fora de RG/CC não foram modificados. M19 permanece em preparação.
+- Fonte oficial: CTB compilado, arts. 285–290-A — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **Backup/checkpoint:** commits sequenciais da fonte, projeção e relatório no branch do PR #425. Sem publicação em produção.
