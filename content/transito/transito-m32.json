@@ -1,0 +1,84 @@
+{
+  "id": "ctb-32",
+  "uid": "transito-ctb-32",
+  "title": "Capacetes, crianças, estacionamento e mobilidade",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+  ],
+  "legalScope": {
+    "articles": [
+      "55–67",
+      "181–182",
+      "244"
+    ],
+    "resolutionHistory": [],
+    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+  },
+  "review": [
+    {
+      "id": "ctb-32-cap-01",
+      "title": "Motocicletas, capacete e equipamentos",
+      "html": "<section><h3>Motocicletas, capacete e equipamentos</h3><p>Condutor e passageiro de motocicleta devem usar capacete adequado e equipamento de proteção exigido. A viseira deve estar em posição que proteja os olhos durante o deslocamento; viseira levantada pode ser infração mesmo que o capacete esteja afivelado.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 54, 55 e 244; Res. 940/2022; Res. 996/2023; índice CONTRAN."
+    },
+    {
+      "id": "ctb-32-cap-02",
+      "title": "Crianças e dispositivos de retenção",
+      "html": "<section><h3>Crianças e dispositivos de retenção</h3><p>A criança deve viajar no assento traseiro e em dispositivo adequado à idade, altura e peso, salvo exceções regulamentares. Cadeirinha não é exigência idêntica para todo transporte e todo veículo.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 64 e 168; Res. 819/2021 e alterações; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-32-cap-03",
+      "title": "Estacionamento reservado e mobilidade",
+      "html": "<section><h3>Estacionamento reservado e mobilidade</h3><p>Vaga reservada depende de sinalização e credencial válida, não apenas de um símbolo pintado no chão. A parada para embarque e o estacionamento prolongado podem ter tratamentos diferentes.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 181–182; Res. 965/2022 e alterações; Estatuto da Pessoa Idosa e Lei 13.146/2015."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-32-cap-01",
+      "title": "1. Motocicletas, capacete e equipamentos",
+      "html": "<section><h3>Motocicletas, capacete e equipamentos</h3><p>CTB arts. 54, 55 e 244 disciplinam conduta e infrações. A Res. 940/22 estabelece requisitos de capacete, certificação, viseira/óculos, viseira cristal no período noturno, uso durante deslocamento e proíbe película na viseira. Distinguir capacete sem certificação, sem retenção, viseira danificada/ausente e transporte sem capacete: descrição e enquadramentos diferem. Para ciclomotor, bicicleta elétrica e equipamento autopropelido, verificar definição legal e Res. 996/23; não aplicar automaticamente regra de motocicleta a bicicleta elétrica que se mantenha dentro dos parâmetros.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 54, 55 e 244; Res. 940/2022; Res. 996/2023; índice CONTRAN."
+    },
+    {
+      "id": "ctb-32-cap-02",
+      "title": "2. Crianças e dispositivos de retenção",
+      "html": "<section><h3>Crianças e dispositivos de retenção</h3><p>CTB art. 64 estabelece regra etária e remete ao CONTRAN; art. 168 prevê infração. A Res. 819/21 regula transporte de crianças em automóveis e exceções, incluindo situações previstas para veículos de transporte coletivo, táxi/aplicativos e veículos com características especiais, conforme a redação vigente. Para prova, separar idade inferior a dez anos, altura inferior a 1,45 m, dispositivo apropriado, posição no veículo e exceções do ato. Fiscalização deve verificar veículo, sistema de retenção e hipótese normativa; não resumir a regra a “até 10 anos sempre na cadeirinha”.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 64 e 168; Res. 819/2021 e alterações; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-32-cap-03",
+      "title": "3. Estacionamento reservado e mobilidade",
+      "html": "<section><h3>Estacionamento reservado e mobilidade</h3><p>CTB arts. 181 e 182 tipificam estacionamento e parada em locais proibidos; art. 181, XX, alcança vagas reservadas a pessoas com deficiência ou idosos sem credencial. A Res. 965/22 define áreas de estacionamento específico e sinalização, com alterações vigentes. A vaga deve estar instituída e sinalizada segundo o padrão; credencial deve ser vinculada ao beneficiário e exposta/disponível conforme regulamentação. Em fiscalização, identificar tipo de área, placa/marca viária, permanência, credencial e enquadramento. Mobilidade ativa também exige observar direitos de pedestres e ciclistas, sem converter calçada em área livre de estacionamento.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 181–182; Res. 965/2022 e alterações; Estatuto da Pessoa Idosa e Lei 13.146/2015."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M32",
+    "items": [
+      {
+        "id": "ctb-32-check-1",
+        "prompt": "Explique com suas palavras a regra central de “Motocicletas, capacete e equipamentos” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-32-check-2",
+        "prompt": "Explique com suas palavras a regra central de “Crianças e dispositivos de retenção” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-32-check-3",
+        "prompt": "Explique com suas palavras a regra central de “Estacionamento reservado e mobilidade” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      }
+    ]
+  }
+}
