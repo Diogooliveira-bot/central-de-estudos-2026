@@ -48,7 +48,7 @@
   }).join('')+'</nav>';
  }
  function modeTabs(){
-  return '<div class="transito-tabs" role="tablist" aria-label="Conteúdos do módulo"><button type="button" role="tab" data-mode="summary">Revisão Guiada</button><button type="button" role="tab" data-mode="complete">Conteúdo Completo</button><button type="button" role="tab" data-feature>Lei em Dia <small>Em produção</small></button><button type="button" role="tab" data-feature>Questões <small>Em produção</small></button></div>';
+  return '<div class="transito-tabs" role="tablist" aria-label="Conteúdos do módulo"><button type="button" role="tab" data-mode="summary">Revisão Guiada</button><button type="button" role="tab" data-mode="complete">Conteúdo Completo</button><button type="button" role="tab" data-mode="glossary">Glossário</button><button type="button" role="tab" data-feature>Lei em Dia <small>Em produção</small></button><button type="button" role="tab" data-feature>Questões internas <small>Em produção</small></button><button type="button" role="tab" data-feature>Questões externas <small>Em produção</small></button></div>';
  }
  function chapterNav(data,mode,selected){
   const cs=chapters(data,mode);
@@ -63,13 +63,14 @@
  }
  function renderChapter(host,data,mode,id){
   const cs=chapters(data,mode),i=Math.max(0,parseInt(String(id).split('-').at(-1),10)-1),ch=cs[i];if(!ch)return;
-  session={moduleId:'ctb-01',mode,chapterId:chapterId(mode,i)};
+  session={moduleId:'ctb-01',mode,chapterId:chapterId(mode,i)};set(key('last:'+mode),session.chapterId);
   const progress=updateModeProgress(data,mode);
   host.querySelector('.transito-reading-layout').innerHTML='<aside class="transito-chapter-rail"><h3>Capítulos</h3>'+chapterNav(data,mode,session.chapterId)+'</aside><article class="transito-chapter-content"><div class="transito-progress-line"><span>'+progress.done+' de '+progress.total+' capítulos lidos</span><span>'+progress.pct+'%</span></div><div class="transito-prose">'+ch.html+'</div><div class="transito-reading-actions"><button type="button" class="transito-mark-read" data-mark="'+session.chapterId+'">'+(isRead(mode,session.chapterId)?'Marcar como não lido':'Marcar capítulo como lido')+'</button><div><button type="button" data-prev '+(i===0?'disabled':'')+'>Anterior</button><button type="button" data-next '+(i===cs.length-1?'disabled':'')+'>Próximo</button></div></div>'+noteMarkup(session.chapterId,mode)+(mode==='summary'&&i===cs.length-1?checkMarkup(data):'')+'</article>';
   host.querySelectorAll('[data-chapter]').forEach(b=>b.addEventListener('click',()=>renderChapter(host,data,mode,b.dataset.chapter)));
   host.querySelector('[data-mark]')?.addEventListener('click',e=>{const k=markKey(mode,e.currentTarget.dataset.mark),next=!isRead(mode,session.chapterId);set(k,next?'1':'0');renderChapter(host,data,mode,session.chapterId)});
   host.querySelector('[data-prev]')?.addEventListener('click',()=>renderChapter(host,data,mode,chapterId(mode,i-1)));
   host.querySelector('[data-next]')?.addEventListener('click',()=>renderChapter(host,data,mode,chapterId(mode,i+1)));
+  host.querySelector('[data-mark]')?.addEventListener('click',()=>global.renderAll?.());
   const note=host.querySelector('#transito-note');note?.addEventListener('input',()=>set(key('note:'+mode+':'+session.chapterId),note.value));
   host.querySelectorAll('[data-check]').forEach(box=>box.addEventListener('change',()=>set(key('check:'+box.dataset.check),box.checked?'1':'0')));
  }
@@ -99,17 +100,15 @@
    tab.querySelectorAll('[data-mode]').forEach(x=>{x.setAttribute('aria-selected',String(x===b));x.classList.toggle('is-active',x===b)});
    if(mode==='glossary'){await renderGlossary(host);return}
    if(mode==='law'){renderLaw(host,data);return}
-   const id=get(key('last:'+mode),chapterId(mode,0));renderChapter(host,data,mode,id);
+   const id=args.chapterId||get(key('last:'+mode),chapterId(mode,0));renderChapter(host,data,mode,id);
   };
   host.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>setTab(b)));
-  // In the simplified phase only the two approved reading modes are live.
-  tab.querySelector('[data-mode="summary"]').click();
-  global.document.addEventListener('central:open-transito-module',e=>{if(e.detail?.moduleId==='ctb-01')global.TransitoNative.open(e.detail)});
-  global.document.addEventListener('central:open-transito-chapter',e=>{if(e.detail?.chapterId?.startsWith('ctb-01-')){const n=Number(e.detail.chapterId.slice(-2));global.TransitoNative.open({moduleId:'ctb-01',chapterId:e.detail.chapterId,mode:session.mode})}});
-  global.document.addEventListener('central:transito-ready',()=>{});
+  const firstTab=tab.querySelector('[data-mode="'+(args.mode||'summary')+'"]')||tab.querySelector('[data-mode="summary"]');
+  firstTab.click();
   global.document.getElementById('crumb').textContent='Legislação de Trânsito · M01';
   return true;
  }
+ function stats(){const data=index?.modules?.find(m=>m.id==='ctb-01');if(!data)return null;const total=index.modules.length,summary=data.reviewChapterIds||[],complete=data.completeChapterIds||[];const done=[...summary.map(id=>isRead('summary',id)),...complete.map(id=>isRead('complete',id))].filter(Boolean).length;const count=summary.length+complete.length;return {total:1,done:count&&done===count?1:0,pct:count?Math.round(done/count*100):0,unit:'módulos'}}
  function routeFromUrl(url){
   const parsed=new URL(String(url||APP_URL),location.origin);
   return open({moduleId:parsed.searchParams.get('module')||'ctb-01',chapterId:parsed.searchParams.get('chapter')||null,mode:parsed.searchParams.get('mode')||'summary'});
@@ -117,6 +116,6 @@
  const style=document.createElement('style');style.textContent='.transito-reader{max-width:1440px;margin:0 auto;padding:clamp(12px,2.4vw,28px);color:var(--text,#302b28);font:inherit}.transito-reader-top{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap}.transito-reader button{font:inherit;cursor:pointer}.transito-reader-top button,.transito-reading-actions button{min-height:42px;padding:.55rem .8rem;border:1px solid #d8d2cb;border-radius:.55rem;background:var(--surface,#fff);color:inherit}.transito-reader-top p{margin:.3rem 0;color:var(--muted,#766d67)}.transito-module-header h1{margin:.65rem 0 .2rem;font-size:clamp(1.45rem,3vw,2rem)}.transito-module-header p,.transito-account-state{color:var(--muted,#766d67)}.transito-module-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin:1rem 0}.transito-module{display:grid;gap:.25rem;text-align:left;padding:.85rem;border:1px solid #ddd7d1;border-radius:.7rem;background:#fff;color:inherit}.transito-module span:first-child{font-weight:700;color:#6d5b88}.transito-module small{color:#2f7048}.transito-module.is-preparing{opacity:.68;cursor:not-allowed}.transito-production-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}.transito-production-cards article,.transito-production{padding:1rem;border:1px dashed #cfc7bf;border-radius:.65rem}.transito-tabs{display:flex;gap:.45rem;flex-wrap:wrap;border-bottom:1px solid #ddd7d1;margin:.7rem 0 1rem}.transito-tabs button{border:0;background:transparent;padding:.7rem;color:inherit;border-bottom:2px solid transparent}.transito-tabs button.is-active{border-color:#6d5b88;font-weight:700}.transito-tabs small{display:block;color:#896732}.transito-reading-layout{display:grid;grid-template-columns:minmax(210px,280px) minmax(0,1fr);gap:1rem}.transito-chapter-rail,.transito-chapter-content{min-width:0}.transito-chapters{display:grid;gap:.35rem}.transito-chapter{text-align:left;border:1px solid #e4dfd9;background:#fff;border-radius:.55rem;padding:.65rem;line-height:1.35}.transito-chapter.is-selected{border-color:#6d5b88}.transito-chapter.is-read{background:#edf5ef}.transito-chapter-content{padding:clamp(.8rem,2vw,1.35rem);border:1px solid #e4dfd9;border-radius:.75rem;background:#fff}.transito-prose{font-size:1rem;line-height:1.68;overflow-wrap:anywhere}.transito-prose h2,.transito-prose h3{line-height:1.3}.transito-prose img{max-width:100%;height:auto}.transito-progress-line,.transito-reading-actions{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap;margin-bottom:.8rem}.transito-reading-actions{margin:1.25rem 0}.transito-notes textarea{box-sizing:border-box;width:100%;resize:vertical;padding:.7rem;border:1px solid #d8d2cb;border-radius:.55rem;font:inherit}.transito-check{margin-top:1.25rem;padding:1rem;background:#f7f4f0;border-radius:.65rem}.transito-check li{margin:.6rem 0}.transito-check label{display:flex;gap:.55rem;align-items:flex-start}.transito-account-state{font-size:.85rem;margin:.4rem 0}.transito-module-list button:disabled{color:inherit}@media(max-width:900px){.transito-module-list{grid-template-columns:repeat(2,minmax(0,1fr))}.transito-reading-layout{grid-template-columns:1fr}.transito-chapter-rail{order:2}.transito-production-cards{grid-template-columns:1fr}}@media(max-width:520px){.transito-module-list{grid-template-columns:1fr}.transito-reader{padding:12px}.transito-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.transito-tabs button{min-height:48px}.transito-reading-actions>div{display:flex;gap:.4rem}}
 ';
  document.head.appendChild(style);
- global.TransitoNative={open,routeFromUrl,get ready(){return true}};
+ global.TransitoNative={open,routeFromUrl,stats,get ready(){return true}};
  global.document.dispatchEvent(new CustomEvent('central:transito-ready'));
 })(window);
