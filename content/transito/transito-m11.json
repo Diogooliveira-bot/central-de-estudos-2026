@@ -1,0 +1,149 @@
+{
+  "id": "ctb-11",
+  "uid": "transito-ctb-11",
+  "title": "Habilitação",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15428.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "140",
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "145-A",
+      "146",
+      "147",
+      "148",
+      "149",
+      "150",
+      "151",
+      "152",
+      "153",
+      "154",
+      "155",
+      "156",
+      "157",
+      "158",
+      "159",
+      "160"
+    ],
+    "coverageMap": [
+      [
+        "140–145-A",
+        "cap-01"
+      ],
+      [
+        "146–148",
+        "cap-02"
+      ],
+      [
+        "149–154",
+        "cap-03"
+      ],
+      [
+        "155–160",
+        "cap-04"
+      ]
+    ],
+    "note": "Escopo distribuído conforme inventário granular do CTB. Conteúdo pedagógico do módulo, sem declarar auditoria individual de todos os incisos e redações históricas além dos pontos expressamente identificados."
+  },
+  "review": [
+    {
+      "id": "ctb-11-cap-01",
+      "title": "Quem pode dirigir e como se classificam as categorias",
+      "html": "<section><h3>Quem pode dirigir e como se classificam as categorias</h3><p>O CTB exige habilitação para conduzir veículo automotor, conforme categoria compatível. A categoria A abrange veículo motorizado de duas ou três rodas; B, veículo não abrangido por A, com peso bruto total até 3.500 kg e até oito lugares além do motorista; C inclui veículo da categoria B destinado a carga com PBT superior a 3.500 kg; D, veículo de transporte de passageiros com mais de oito lugares; E, combinação com unidade acoplada nos limites do art. 143. A regra tem ressalvas específicas: motor-casa, combinação e veículos elétricos/híbridos seguem os critérios legais próprios. AACC é para ciclomotor, não categoria de CNH. <strong>Exemplo:</strong> van com nove lugares além do motorista pede categoria D; caminhão rígido com PBT acima de 3.500 kg pede C. <strong>Compare:</strong> a categoria do veículo registrado não se confunde com a categoria de habilitação do condutor. <strong>Referências:</strong> CTB, arts. 140–145-A; Lei nº 15.503/2026 (art. 143, § 2º-A); Planalto.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 140 a 145-A; Lei nº 15.503/2026 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 140 a 145-A",
+        "Lei nº 15.503/2026"
+      ]
+    },
+    {
+      "id": "ctb-11-cap-02",
+      "title": "Exames, validade e atividade remunerada",
+      "html": "<section><h3>Exames, validade e atividade remunerada</h3><p>O processo envolve avaliação de aptidão física e mental, avaliação psicológica quando exigida, prova escrita de legislação e direção veicular, na sequência regulamentada pelo CONTRAN. A CNH/ACC vale, em regra, dez anos para menores de 50; cinco anos entre 50 e 69; três anos a partir de 70. O médico pode reduzir o prazo diante de condição progressiva com impacto potencial na condução. A avaliação psicológica é exigida ao candidato à primeira habilitação e ao condutor que exerce atividade remunerada. Para fins de validade, não confunda prazo do documento com aptidão para conduzir: a habilitação vencida há mais de 30 dias caracteriza infração própria. Exames recentes em 2026: médicos e psicólogos peritos examinadores autorizados, com titulação pertinente, conforme lei e regulação do CONTRAN. <strong>Referências:</strong> CTB, arts. 147–148; Lei nº 15.428/2026.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 147 e 148; Lei nº 15.428/2026 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 147 e 148",
+        "Lei nº 15.428/2026"
+      ]
+    },
+    {
+      "id": "ctb-11-cap-03",
+      "title": "Permissão, aprendizagem e requisitos especiais",
+      "html": "<section><h3>Permissão, aprendizagem e requisitos especiais</h3><p>A Permissão para Dirigir é concedida por um ano após aprovação; a CNH definitiva depende de o permissionário não cometer infração grave ou gravíssima nem reincidir em infração média no período. Se descumprir, reinicia o processo de habilitação. A licença de aprendizagem tem alcance e condições definidos pelo CONTRAN; o aprendiz somente conduz acompanhado pelo instrutor autorizado, nos termos legais. Para categorias C, D e E, os arts. 143 e 145 fixam idade, tempo mínimo na categoria anterior, histórico de infrações e curso especializado: C requer ao menos um ano na B e limite de gravíssimas; D, 21 anos e dois anos na B ou um na C; E, 21 anos e um ano na C, além dos requisitos aplicáveis. Há regime próprio para transporte de emergência (145-A). Art. 149 foi vetado; art. 151 está revogado. <strong>Referências:</strong> CTB, arts. 143, 145, 145-A, 148–154.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 143, 145, 145-A, 148–154 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 143, 145, 145-A, 148–154"
+      ]
+    },
+    {
+      "id": "ctb-11-cap-04",
+      "title": "Documento, condução e perda do direito de dirigir",
+      "html": "<section><h3>Documento, condução e perda do direito de dirigir</h3><p>A CNH pode ser física ou digital, à escolha do condutor, e tem fé pública como documento de identidade. A condução exige documento válido e categoria adequada, mas a apresentação física pode ser dispensada quando a fiscalização consulta sistema oficial, conforme a disciplina legal. O condutor deve portar a habilitação nos termos do art. 159 e pode perder o direito por suspensão ou cassação, hipóteses com efeitos distintos: suspensão impede temporariamente dirigir e exige cumprimento do prazo/curso de reciclagem; cassação extingue o documento e, após dois anos, permite requerer reabilitação com os exames necessários. As infrações do art. 162 tratam de falta de habilitação, categoria incompatível, validade expirada e outras condições. Não presuma cassação pela simples suspensão. <strong>Referências:</strong> CTB, arts. 155–160, 162, 263–268.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 155 a 160, 162 e 263 a 268 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 155 a 160, 162 e 263 a 268"
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-11-cap-01",
+      "title": "1. Quem pode dirigir e como se classificam as categorias",
+      "html": "<p>O CTB exige habilitação para conduzir veículo automotor, conforme categoria compatível. A categoria A abrange veículo motorizado de duas ou três rodas; B, veículo não abrangido por A, com peso bruto total até 3.500 kg e até oito lugares além do motorista; C inclui veículo da categoria B destinado a carga com PBT superior a 3.500 kg; D, veículo de transporte de passageiros com mais de oito lugares; E, combinação com unidade acoplada nos limites do art. 143. A regra tem ressalvas específicas: motor-casa, combinação e veículos elétricos/híbridos seguem os critérios legais próprios. AACC é para ciclomotor, não categoria de CNH. <strong>Exemplo:</strong> van com nove lugares além do motorista pede categoria D; caminhão rígido com PBT acima de 3.500 kg pede C. <strong>Compare:</strong> a categoria do veículo registrado não se confunde com a categoria de habilitação do condutor. <strong>Referências:</strong> CTB, arts. 140–145-A; Lei nº 15.503/2026 (art. 143, § 2º-A); Planalto. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.A categoria A não se confunde com ACC. O art. 140 exige penalmente imputável, saber ler e escrever e documento de identidade; art. 141 remete a forma e expedição à regulamentação. Art. 142 permite reconhecimento de habilitação estrangeira conforme tratados e reciprocidade. Art. 144 trata tratores e equipamentos automotores conforme espécie e categoria. O art. 145-A exige curso especializado para condutores de ambulâncias e reciclagem periódica quinquenal.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 140 a 145-A; Lei nº 15.503/2026; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 140 a 145-A",
+        "Lei nº 15.503/2026"
+      ]
+    },
+    {
+      "id": "ctb-11-cap-02",
+      "title": "2. Exames, validade e atividade remunerada",
+      "html": "<p>O processo envolve avaliação de aptidão física e mental, avaliação psicológica quando exigida, prova escrita de legislação e direção veicular, na sequência regulamentada pelo CONTRAN. A CNH/ACC vale, em regra, dez anos para menores de 50; cinco anos entre 50 e 69; três anos a partir de 70. O médico pode reduzir o prazo diante de condição progressiva com impacto potencial na condução. A avaliação psicológica é exigida ao candidato à primeira habilitação e ao condutor que exerce atividade remunerada. Para fins de validade, não confunda prazo do documento com aptidão para conduzir: a habilitação vencida há mais de 30 dias caracteriza infração própria. Exames recentes em 2026: médicos e psicólogos peritos examinadores autorizados, com titulação pertinente, conforme lei e regulação do CONTRAN. <strong>Referências:</strong> CTB, arts. 147–148; Lei nº 15.428/2026. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.Os exames são eliminatórios e a aptidão deve permanecer durante a validade. O § 2º do art. 147 prevê 10/5/3 anos por idade, com redução médica excepcional. Em 2026, Lei 15.428 alterou o art. 148, §§ 6º–7º, e revogou art.147 §§6º–7º; materiais antigos que atribuam renovação automática ampla devem ser atualizados conforme a lei e as condições atuais do RNPC no art.268-A.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 147 e 148; Lei nº 15.428/2026; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 147 e 148",
+        "Lei nº 15.428/2026"
+      ]
+    },
+    {
+      "id": "ctb-11-cap-03",
+      "title": "3. Permissão, aprendizagem e requisitos especiais",
+      "html": "<p>A Permissão para Dirigir é concedida por um ano após aprovação; a CNH definitiva depende de o permissionário não cometer infração grave ou gravíssima nem reincidir em infração média no período. Se descumprir, reinicia o processo de habilitação. A licença de aprendizagem tem alcance e condições definidos pelo CONTRAN; o aprendiz somente conduz acompanhado pelo instrutor autorizado, nos termos legais. Para categorias C, D e E, os arts. 143 e 145 fixam idade, tempo mínimo na categoria anterior, histórico de infrações e curso especializado: C requer ao menos um ano na B e limite de gravíssimas; D, 21 anos e dois anos na B ou um na C; E, 21 anos e um ano na C, além dos requisitos aplicáveis. Há regime próprio para transporte de emergência (145-A). Art. 149 foi vetado; art. 151 está revogado. <strong>Referências:</strong> CTB, arts. 143, 145, 145-A, 148–154. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.Na categoria C: requisito mínimo de um ano na categoria B, sem mais de uma gravíssima nos últimos 12 meses, além de exame toxicológico e curso especializado nos termos da lei. D e E têm exigência de 21 anos, tempos prévios distintos e restrições por infração; leia separadamente o inciso e a exceção aplicável. O art. 145-A adiciona curso para ambulância, sem criar categoria autônoma.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 143, 145, 145-A, 148–154; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 143, 145, 145-A, 148–154"
+      ]
+    },
+    {
+      "id": "ctb-11-cap-04",
+      "title": "4. Documento, condução e perda do direito de dirigir",
+      "html": "<p>A CNH pode ser física ou digital, à escolha do condutor, e tem fé pública como documento de identidade. A condução exige documento válido e categoria adequada, mas a apresentação física pode ser dispensada quando a fiscalização consulta sistema oficial, conforme a disciplina legal. O condutor deve portar a habilitação nos termos do art. 159 e pode perder o direito por suspensão ou cassação, hipóteses com efeitos distintos: suspensão impede temporariamente dirigir e exige cumprimento do prazo/curso de reciclagem; cassação extingue o documento e, após dois anos, permite requerer reabilitação com os exames necessários. As infrações do art. 162 tratam de falta de habilitação, categoria incompatível, validade expirada e outras condições. Não presuma cassação pela simples suspensão. <strong>Referências:</strong> CTB, arts. 155–160, 162, 263–268. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.A PPD dura um ano. Infração grave ou gravíssima, ou reincidência em média, impede a CNH definitiva. Arts.149 (exame em pessoa com deficiência) e 151 (prazo de exame) não podem ser apresentados como regras vigentes: o primeiro foi vetado, o segundo revogado. Art.152 prevê examinadores e exame compatível com categoria; art.154 disciplina veículos de aprendizagem e limites de idade.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 155 a 160, 162 e 263 a 268; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 155 a 160, 162 e 263 a 268"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Que habilitação é necessária para veículo com mais de oito lugares para passageiros, excluído o motorista?",
+      "Quais são os prazos gerais de validade por faixa etária e quando podem ser reduzidos?",
+      "Quais requisitos distinguem as categorias C, D e E?",
+      "Quais infrações impedem a CNH definitiva ao fim da PPD?",
+      "Como diferem suspensão e cassação do direito de dirigir?"
+    ],
+    "scope": "Revisão Guiada — M11"
+  },
+  "reviewCheckItems": [
+    "Que habilitação é necessária para veículo com mais de oito lugares para passageiros, excluído o motorista?",
+    "Quais são os prazos gerais de validade por faixa etária e quando podem ser reduzidos?",
+    "Quais requisitos distinguem as categorias C, D e E?",
+    "Quais infrações impedem a CNH definitiva ao fim da PPD?",
+    "Como diferem suspensão e cassação do direito de dirigir?"
+  ]
+}
