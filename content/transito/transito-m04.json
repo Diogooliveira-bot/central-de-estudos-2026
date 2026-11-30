@@ -1,0 +1,93 @@
+{
+  "id": "ctb-04",
+  "uid": "transito-ctb-04",
+  "title": "Velocidade, manobras e demais regras de circulação",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "content_in_progress",
+  "sources": [
+    {
+      "title": "Lei nº 9.503/1997 — CTB compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-11-30",
+      "scope": "arts. 43, 46 a 67"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "43",
+      "46 a 67"
+    ],
+    "articleProvisions": [
+      "Arts. 43",
+      "Arts. 46 a 67"
+    ],
+    "note": "Escopo do módulo organizado pela biblioteca compartilhada; regras específicas de infrações e procedimentos são estudadas nos módulos próprios."
+  },
+  "review": [
+    {
+      "id": "ctb-04-cap-01",
+      "title": "Velocidade compatível e redução",
+      "html": "<section><p>A velocidade deve ser compatível com as condições da via, do veículo, do clima, da circulação e da visibilidade. Mesmo dentro do limite indicado, o condutor pode precisar reduzir ou parar para preservar a segurança. O limite máximo não é uma meta obrigatória de velocidade.<p><strong>Exemplo rodoviário:</strong> chuva intensa, baixa visibilidade ou fluxo congestionado pode exigir velocidade inferior ao máximo regulamentado.</p><p>Ao aproximar-se de interseção, o condutor deve demonstrar prudência especial, transitando em velocidade moderada para poder parar com segurança.</p></p></section>",
+      "references": [
+        "CTB, 43; 46 a 67."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-02",
+      "title": "Manobras, conversões e marcha a ré",
+      "html": "<section><p>Toda manobra deve ser precedida de verificação e sinalização clara, feita com antecedência. Mudança de direção, conversão, retorno e deslocamento lateral obedecem a regras próprias de posição, sinalização e segurança. A marcha a ré só pode ser usada na distância necessária a pequenas manobras, sem causar risco à segurança.<p><strong>Exemplo:</strong> para converter à direita, o condutor deve aproximar-se do bordo adequado e sinalizar; se houver ciclista ou pedestre, a manobra deve preservar a segurança deles.</p><p><strong>Pegadinha:</strong> sinalizar não torna lícita uma manobra que não possa ser feita com segurança.</p></p></section>",
+      "references": [
+        "CTB, 43; 46 a 67."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-03",
+      "title": "Regras por tipo de usuário e condição",
+      "html": "<section><p>O CTB disciplina circulação de pedestres, ciclistas, motocicletas, veículos de tração animal e transporte coletivo, além de condutas em túneis, pontes, acostamentos e situações de emergência. O condutor deve manter distância de segurança lateral e frontal e observar a preferência legal dos usuários vulneráveis. O acostamento não é faixa regular de circulação; seu uso depende das situações previstas no Código.<p><strong>Fiscalização:</strong> numa abordagem, distinguir a regra de circulação violada dos requisitos de sinalização, competência e enquadramento. O estudo deste módulo cobre conduta e regras gerais; tipificação e penalidades são tratadas nos módulos de infrações.</p></p></section>",
+      "references": [
+        "CTB, 43; 46 a 67."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-04-cap-01",
+      "title": "Velocidade compatível e redução",
+      "html": "<section><p>A velocidade deve ser compatível com as condições da via, do veículo, do clima, da circulação e da visibilidade. Mesmo dentro do limite indicado, o condutor pode precisar reduzir ou parar para preservar a segurança. O limite máximo não é uma meta obrigatória de velocidade.<p><strong>Exemplo rodoviário:</strong> chuva intensa, baixa visibilidade ou fluxo congestionado pode exigir velocidade inferior ao máximo regulamentado.</p><p>Ao aproximar-se de interseção, o condutor deve demonstrar prudência especial, transitando em velocidade moderada para poder parar com segurança.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 43; 46 a 67."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-02",
+      "title": "Manobras, conversões e marcha a ré",
+      "html": "<section><p>Toda manobra deve ser precedida de verificação e sinalização clara, feita com antecedência. Mudança de direção, conversão, retorno e deslocamento lateral obedecem a regras próprias de posição, sinalização e segurança. A marcha a ré só pode ser usada na distância necessária a pequenas manobras, sem causar risco à segurança.<p><strong>Exemplo:</strong> para converter à direita, o condutor deve aproximar-se do bordo adequado e sinalizar; se houver ciclista ou pedestre, a manobra deve preservar a segurança deles.</p><p><strong>Pegadinha:</strong> sinalizar não torna lícita uma manobra que não possa ser feita com segurança.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 43; 46 a 67."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-03",
+      "title": "Regras por tipo de usuário e condição",
+      "html": "<section><p>O CTB disciplina circulação de pedestres, ciclistas, motocicletas, veículos de tração animal e transporte coletivo, além de condutas em túneis, pontes, acostamentos e situações de emergência. O condutor deve manter distância de segurança lateral e frontal e observar a preferência legal dos usuários vulneráveis. O acostamento não é faixa regular de circulação; seu uso depende das situações previstas no Código.<p><strong>Fiscalização:</strong> numa abordagem, distinguir a regra de circulação violada dos requisitos de sinalização, competência e enquadramento. O estudo deste módulo cobre conduta e regras gerais; tipificação e penalidades são tratadas nos módulos de infrações.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 43; 46 a 67."
+      ]
+    }
+  ],
+  "reviewCheckItems": [
+    "Explique com suas palavras o núcleo de velocidade, manobras e demais regras de circulação.",
+    "Dê um exemplo prático de aplicação dos arts. 43 e 46 a 67.",
+    "Qual exceção ou distinção do módulo exige atenção para não generalizar a regra?"
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Explique com suas palavras o núcleo de velocidade, manobras e demais regras de circulação.",
+      "Dê um exemplo prático de aplicação dos arts. 43 e 46 a 67.",
+      "Qual exceção ou distinção do módulo exige atenção para não generalizar a regra?"
+    ]
+  }
+}
