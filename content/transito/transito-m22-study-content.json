@@ -1,0 +1,114 @@
+{
+  "id": "ctb-22",
+  "uid": "transito-ctb-22",
+  "title": "Identificação, placas e documentação",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+  ],
+  "legalScope": {
+    "articles": [
+      "116–119",
+      "120–129"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "04/1998",
+        "status": "Revogada; substituída pela Res. 911/2022",
+        "subject": "placas de experiência/fabricantes; conferir hipótese no ato sucessor",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "24/1998",
+        "status": "Revogada/substituída no regime atual de placas; Res. 911/2022",
+        "subject": "placas de experiência; confirmar escopo no consolidado",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "110/2000",
+        "status": "Em vigor segundo índice oficial consultado",
+        "subject": "calendário de licenciamento; conferir tabela anual do órgão local",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "780/2019",
+        "status": "Revogada pela Res. 969/2022",
+        "subject": "identificação veicular",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "809/2020",
+        "status": "Revogada pela Res. 1.027/2026, vigente desde 18/08/2026",
+        "subject": "CRV/CRLV digitais e transferência",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ],
+    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+  },
+  "review": [
+    {
+      "id": "ctb-22-cap-01",
+      "title": "Registro, identificação e procedência",
+      "html": "<section><h3>Registro, identificação e procedência</h3><p>Antes de circular, o veículo precisa estar registrado e identificável. O registro vincula o veículo ao proprietário e gera o CRV; a placa permite a identificação externa. Mudança de município, proprietário ou característica exige atualização no órgão executivo estadual. Exemplo: venda não transfere por si só o cadastro; vendedor e comprador têm deveres e prazos próprios.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 114, 115, 120–129 e 233; Resoluções CONTRAN vigentes disponíveis no índice oficial."
+    },
+    {
+      "id": "ctb-22-cap-02",
+      "title": "Placas, lacres e sinais identificadores",
+      "html": "<section><h3>Placas, lacres e sinais identificadores</h3><p>A placa deve ser legível, visível e corresponder ao cadastro. Uma placa coberta, danificada ou com caracteres alterados dificulta a fiscalização e pode configurar infração própria. Não confunda falta de licenciamento com adulteração de sinal identificador: são fatos diferentes.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 115 e 230; Res. CONTRAN 969/2022 e alterações; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-22-cap-03",
+      "title": "CRV, CRLV e transferência digital",
+      "html": "<section><h3>CRV, CRLV e transferência digital</h3><p>CRV registra propriedade; CRLV comprova licenciamento anual. Hoje podem ser emitidos digitalmente. No atendimento de rua, a fiscalização consulta bases oficiais; uma imagem isolada não substitui a validação do documento. A transferência também pode ocorrer por meio eletrônico conforme o procedimento escolhido.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 120–131 e 230, V; Res. CONTRAN 1.027/2026; índice oficial CONTRAN."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-22-cap-01",
+      "title": "1. Registro, identificação e procedência",
+      "html": "<section><h3>Registro, identificação e procedência</h3><p>O registro inicial e as alterações seguem CTB arts. 120–129 e a regulamentação vigente. O art. 123 define hipóteses de expedição de novo CRV; no caso de transferência, o adquirente deve adotar as providências no prazo legal, sob consequência do art. 233. Alteração de característica requer autorização prévia, inspeção/certificação quando prevista e atualização cadastral. A fiscalização verifica identidade física, sinais identificadores, compatibilidade com cadastro e documentação eletrônica. A placa Mercosul e o sistema de estampagem são tratados pela regulamentação atual; não se presume que toda irregularidade documental seja falsidade criminal: a subsunção depende da conduta e prova.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 114, 115, 120–129 e 233; Resoluções CONTRAN vigentes disponíveis no índice oficial."
+    },
+    {
+      "id": "ctb-22-cap-02",
+      "title": "2. Placas, lacres e sinais identificadores",
+      "html": "<section><h3>Placas, lacres e sinais identificadores</h3><p>O art. 115 disciplina placas dianteira/traseira e hipóteses específicas; art. 230 tipifica condução sem placa, com placa ilegível/sem condições de legibilidade ou com sinal identificador adulterado. A apuração criminal de adulteração exige análise dos elementos do tipo penal e não decorre automaticamente de qualquer desconformidade administrativa. A Res. 969/22 disciplina placas de identificação veicular e substituiu a Res. 780/19; atos posteriores e anexos devem ser cotejados no índice oficial antes da aplicação de especificação técnica particular.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 115 e 230; Res. CONTRAN 969/2022 e alterações; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-22-cap-03",
+      "title": "3. CRV, CRLV e transferência digital",
+      "html": "<section><h3>CRV, CRLV e transferência digital</h3><p>A distinção funcional entre registro e licenciamento decorre dos arts. 120–131 do CTB. A Res. 1.027/2026 regula registro, licenciamento e transferência, revogando 809/20, 817/21 e 999/23, com vigência indicada no ato. A Res. 809/20, histórica, deixou de ser base vigente. Devem ser observadas modalidades convencional, eletrônica e eletrônica custodiada, requisitos de identificação/autenticação, integração ao Renavam e vistoria quando exigida. A infração do art. 230, V, diz respeito a veículo não registrado/devidamente licenciado; portar documento em papel não é requisito geral se o agente consegue consultar a situação nos sistemas autorizados.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 120–131 e 230, V; Res. CONTRAN 1.027/2026; índice oficial CONTRAN."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M22",
+    "items": [
+      {
+        "id": "ctb-22-check-1",
+        "prompt": "Explique com suas palavras a regra central de “Registro, identificação e procedência” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-22-check-2",
+        "prompt": "Explique com suas palavras a regra central de “Placas, lacres e sinais identificadores” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-22-check-3",
+        "prompt": "Explique com suas palavras a regra central de “CRV, CRLV e transferência digital” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      }
+    ]
+  }
+}
