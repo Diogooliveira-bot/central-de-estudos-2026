@@ -120,3 +120,32 @@ Concluir o glossário com definições integrais e explicações por tema; aprof
 - Percentuais: extração estrutural de artigos 389/389 (100%); subdivisões registradas 1.117/1.117 (100%), sem significar validação jurídica geral. Edital PRF mapeado no índice 36/36 fontes estruturais (100%), sem equivaler a conteúdo validado. Produção pedagógica: M01 parcial, 0/33 módulos aprovados (0%). Validação jurídica M01: arts. 1º–4º cotejados; glossário completo 0/126 (0%), M01 não aprovado. Integração técnica 0/33 (0%).
 
 Último commit validado nesta atualização: `6500cf07f2b25e5a460f2f2e9d0eda8968d13b1f`.
+
+
+## Retomada e evidências — execução corretiva nº 4 (30/11/2026)
+
+O estado abaixo substitui os apontamentos anteriores sobre o glossário. As 20 questões existentes foram preservadas, não alteradas nesta sessão e **não estão aprovadas**.
+
+### Glossário do Anexo I
+
+- Fonte canônica: `content/transito/transito-anexo-i-glossario.json`.
+- Tratamento concluído: 126/126 entradas. Cada registro contém ID permanente, nome, explicação simples, grupo temático, situação, fonte oficial, módulos/capítulos relacionados e estado de revisão. Os 125 verbetes vigentes têm texto legal; PATRULHAMENTO está separado como revogado, sem definição vigente. Foram incluídas referências históricas e grupos de comparação.
+- Lotes: 1–25, 26–50, 51–75, 76–100 e 101–126, todos marcados como revisados no catálogo.
+- Busca: `ui/transito-glossary-search.js`; busca sem acentos e por termos, filtro por tema e situação, e marcação própria para revogados.
+- Verificações reproduzidas nesta sessão: JSON parseável; 126 nomes sem duplicação; 125 vigentes + 1 revogado; campos requeridos presentes; texto legal em todos os vigentes; histórico no revogado; testes da busca para consulta sem acento, consulta AND, filtro temático, filtro de situação e nenhum resultado. Passaram após corrigir as expectativas dos testes.
+- Limite: o componente de busca ainda não está carregado pelo runtime central. A conclusão do artefato canônico não equivale à integração na aplicação.
+- Commits do glossário e pesquisa: `2ebaaabb5a926c12b5d3df31a81b2f3446ef8cb3`, `7c51f027ced7d0b4bb21738d080d8228bb9f361d`, `9dc6d69d5973070d3435dc69dbe8f673f3464a98`, `9a09e6e94ebdf83e1c4acfb6fe7d4834ba725139`, `40781ce72416c18a3ba4d29cdb1320063c5d9395`, `6627c2d60dc25a9e812430fa48f38b0819cb26c0`, `ca51a12af3e57c1b81edd4d4b5df5a44db509bae`, `6bb9c480dd12a7f8a6831abaf8c132abb3f9d4b4`.
+
+### Estado do M01 e integração
+
+- Conteúdo M01: 3 capítulos de Revisão Guiada, 4 de Conteúdo Completo, 3 registros de Lei em Dia, check final e 20 questões existentes. A quantidade não atesta profundidade nem aprovação. O conteúdo e as referências de cada capítulo ainda requerem auditoria final; não houve alteração das questões nesta sessão.
+- Central: a inspeção do runtime encontrou disciplinas e carregamento sob demanda apenas para CF, Penal, CPC, CPP, Civil e Administrativo. Trânsito ainda não tem curso na lista estática, grupo do carregador, IDs no gerador de progresso nem leitor integrado. Portanto o M01 segue **não integrado e reprovado para homologação**.
+- Compartilhamento entre editais, persistência autenticada, isolamento de alunos, leitor responsivo, compatibilidade com outras disciplinas e prévia integrada: não testados, pois o caminho do M01 ainda não está conectado ao runtime.
+- Dispositivo de preview sem login: não forneço URL antiga de HTML isolado como prévia integrada; nenhuma prévia integrada foi validada nesta execução. Produção permanece inalterada.
+- M02: não iniciado; aguarda aprovação jurídica, pedagógica e funcional do M01.
+- Filtros Qconcursos: não validados, permanecem indisponíveis. Questões internas suspensas por instrução do usuário.
+- Percentuais honestos: inventário estrutural CTB 389/389 artigos e 1.117/1.117 subdivisões registrados; glossário 126/126 tratado; cobertura pedagógica M01 parcial e 0/33 módulos aprovados; validação jurídica integral dos dispositivos ensinados ainda pendente; integração técnica 0/33.
+
+### Próxima ação
+
+Auditar e completar o conteúdo e as referências do M01, depois integrar o módulo e o glossário ao carregamento/leitor real da Central, sem tocar nos materiais ou progresso da AMC. Só então testar os dispositivos e aprovar ou registrar falhas. Não iniciar M02 enquanto essas validações não passarem.
