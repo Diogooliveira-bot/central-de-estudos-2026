@@ -31,11 +31,7 @@
       "38",
       "39",
       "40",
-      "41",
-      "42",
-      "44",
-      "45",
-      "44-A"
+      "41"
     ],
     "coverageMap": [
       [
@@ -47,15 +43,11 @@
         "cap-02"
       ],
       [
-        "34–42",
+        "34–41",
         "cap-03"
-      ],
-      [
-        "44, 44-A e 45",
-        "cap-04"
       ]
     ],
-    "note": "Art. 43 pertence ao M04. O Anexo I é consultado para distinguir passagem de ultrapassagem."
+    "note": "O módulo corresponde aos arts. 26 a 41 do inventário. Arts. 42 a 45, inclusive preferência em cruzamentos, conversão diante de sinal vermelho e cruzamento bloqueado, pertencem ao M04. Anexo I auxilia a distinguir passagem de ultrapassagem."
   },
   "review": [
     {
@@ -77,17 +69,9 @@
     {
       "id": "ctb-03-cap-03",
       "title": "Manobras, conversões e segurança de usuários vulneráveis",
-      "html": "Toda mudança de faixa ou direção precisa ser segura e comunicada com antecedência. Para entrar na via, converter ou retornar, observe os demais e use a posição correta. A marcha a ré serve apenas para pequena manobra e não pode oferecer risco.<p><strong>Exemplo urbano:</strong> ao converter, o motorista precisa verificar a passagem de pedestres e ciclistas que cruzam a rua.</p><p><strong>Pegadinha:</strong> usar a seta informa a intenção, mas não dá preferência nem torna a manobra automaticamente segura.</p><p><strong>Referências:</strong> CTB, arts. 34 a 42.</p>",
+      "html": "Toda mudança de faixa ou direção precisa ser segura e comunicada com antecedência. Para entrar na via, converter ou retornar, observe os demais e use a posição correta. A marcha a ré serve apenas para pequena manobra e não pode oferecer risco.<p><strong>Exemplo urbano:</strong> ao converter, o motorista precisa verificar a passagem de pedestres e ciclistas que cruzam a rua.</p><p><strong>Pegadinha:</strong> usar a seta informa a intenção, mas não dá preferência nem torna a manobra automaticamente segura.</p><p><strong>Referências:</strong> CTB, arts. 34 a 41.</p>",
       "references": [
-        "CTB, arts. 34 a 42."
-      ]
-    },
-    {
-      "id": "ctb-03-cap-04",
-      "title": "Passagem, ultrapassagem e interseções",
-      "html": "Passagem por outro veículo e ultrapassagem não são a mesma coisa. A ultrapassagem normalmente exige sair da faixa, passar e voltar; deve ser feita pela esquerda, com visibilidade e distância suficientes. Há locais em que é proibida por risco, como cruzamentos e trechos sem visão adequada.<p><strong>Exemplo rodoviário:</strong> não comece a ultrapassar apenas porque o trecho parece livre; precisa enxergar espaço para completar a manobra.</p><p><strong>Virar à direita no vermelho:</strong> o art. 44-A admite a conversão somente onde houver sinalização que a permita; o condutor ainda deve respeitar a preferência dos pedestres e ciclistas e as regras dos arts. 44, 45 e 70. Sem autorização sinalizada, o vermelho mantém sua função de parada.</p><p><strong>Referências:</strong> CTB, arts. 29 a 35 e 44 a 45; Anexo I.</p>",
-      "references": [
-        "CTB, arts. 29 a 35 e 44 a 45; Anexo I."
+        "CTB, arts. 34 a 41."
       ]
     }
   ],
@@ -111,17 +95,9 @@
     {
       "id": "ctb-03-cap-03",
       "title": "Manobras, conversões e segurança de usuários vulneráveis",
-      "html": "<p>O art. 34 exige que, antes de iniciar qualquer manobra, o condutor se certifique de que pode realizá-la sem perigo aos demais usuários. O art. 35 exige sinalização clara e feita com antecedência. Os arts. 36 a 38 disciplinam ingresso e conversões: quem sai de lote lindeiro dá preferência a veículos e pedestres que já transitam na via; a posição para virar depende da direção pretendida e da sinalização; conversões devem preservar pedestres e ciclistas.</p><p>O art. 39 permite retorno em locais apropriados ou onde a manobra não ofereça risco nem prejudique a circulação. O art. 40 define o uso das luzes e situações de uso obrigatório; o art. 41 restringe buzina a toque breve em hipóteses legais de advertência; o art. 42 veda freada brusca, salvo por razão de segurança. Esses comandos não autorizam escolher manobra insegura: os deveres de domínio e prudência permanecem.</p><p>O art. 43, embora esteja no módulo seguinte, reforça redução de velocidade compatível ao aproximar-se de cruzamentos. Aqui, nos arts. 34 a 42, a análise concentra-se em segurança, posicionamento, sinalização, retorno, iluminação e buzina.</p><p><strong>Exemplo de fiscalização:</strong> numa conversão à direita que cruza ciclovia, registre a posição e a conduta do veículo e a circulação de bicicletas. A seta não elimina o dever de ceder passagem quando a regra aplicável assim exigir.</p><p><strong>Referências oficiais:</strong> CTB, arts. 34 a 42; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "html": "<p>O art. 34 exige que, antes de iniciar qualquer manobra, o condutor se certifique de que pode realizá-la sem perigo aos demais usuários. O art. 35 exige sinalização clara e feita com antecedência. Os arts. 36 a 38 disciplinam ingresso e conversões: quem sai de lote lindeiro dá preferência a veículos e pedestres que já transitam na via; a posição para virar depende da direção pretendida e da sinalização; conversões devem preservar pedestres e ciclistas.</p><p>O art. 39 permite retorno em locais apropriados ou onde a manobra não ofereça risco nem prejudique a circulação. O art. 40 define o uso das luzes e situações de uso obrigatório; o art. 41 restringe buzina a toque breve em hipóteses legais de advertência; o  veda freada brusca, salvo por razão de segurança. Esses comandos não autorizam escolher manobra insegura: os deveres de domínio e prudência permanecem.</p><p>O art. 43, embora esteja no módulo seguinte, reforça redução de velocidade compatível ao aproximar-se de cruzamentos. Aqui, nos arts. 34 a 41, a análise concentra-se em segurança, posicionamento, sinalização, retorno, iluminação e buzina.</p><p><strong>Exemplo de fiscalização:</strong> numa conversão à direita que cruza ciclovia, registre a posição e a conduta do veículo e a circulação de bicicletas. A seta não elimina o dever de ceder passagem quando a regra aplicável assim exigir.</p><p><strong>Referências oficiais:</strong> CTB, arts. 34 a 41; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
       "references": [
-        "CTB, arts. 34 a 42."
-      ]
-    },
-    {
-      "id": "ctb-03-cap-04",
-      "title": "Passagem, ultrapassagem e interseções",
-      "html": "<p>O Anexo I define passagem por outro veículo como passar à frente de veículo mais lento em faixa distinta; ultrapassagem é passar à frente de outro veículo que transita no mesmo sentido, deslocando-se da faixa de origem e retornando a ela. O art. 29, IX, estabelece regra de ultrapassagem pela esquerda, com exceção para o veículo à frente que sinaliza conversão à esquerda, desde que haja segurança.</p><p>Os arts. 30 e 31 determinam como o condutor alcançado deve facilitar a manobra e vedam acelerar para impedir passagem. O art. 32 proíbe ultrapassar em via de duplo sentido e pista única nos trechos de curva e aclive sem visibilidade, passagem de nível, ponte, viaduto e travessia de pedestres, exceto quando a sinalização permitir nos casos legais. O art. 33 proíbe ultrapassar em interseções e proximidades. Os arts. 34 e 35 adicionam verificação de distância/visibilidade, ausência de manobra iniciada por veículo atrás e sinalização prévia.</p><p>O art. 44-A permite conversão à direita diante de sinal vermelho somente onde houver sinalização indicativa autorizando, sempre observados os arts. 44, 45 e 70. Não é uma autorização geral para avançar no vermelho. O art. 44 manda aproximar-se de cruzamento com prudência especial, velocidade moderada e capacidade de parar com segurança. O art. 45 veda parar o veículo sobre área de cruzamento quando bloquear a circulação transversal, mesmo que a sinalização permita avançar e o tráfego à frente impeça a saída completa.</p><p><strong>Auditoria de uma ultrapassagem:</strong> identificar tipo de via, marca/sinalização, visibilidade do trecho, tráfego em sentido contrário, distância necessária, veículo atrás e local proibido. Não é necessário ocorrer colisão para que a manobra seja irregular, mas a infração exige constatação do fato previsto.</p><p><strong>Referências oficiais:</strong> CTB, arts. 29 a 35 e 44 a 45; Anexo I; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
-      "references": [
-        "CTB, arts. 29 a 35, 44, 44-A e 45; Anexo I."
+        "CTB, arts. 34 a 41."
       ]
     }
   ],
@@ -130,9 +106,7 @@
     "Quais são os critérios de preferência em cruzamento sem sinalização e qual a ordem de análise?",
     "O que o condutor deve fazer antes de iniciar e durante uma manobra?",
     "Como o Anexo I diferencia passagem por outro veículo de ultrapassagem?",
-    "Quais circunstâncias dos arts. 32 e 33 proíbem ultrapassagem?",
-    "O que o art. 45 busca evitar em cruzamento bloqueado?",
-    "Quando a conversão à direita diante de sinal vermelho é permitida pelo art. 44-A?"
+    "Quais circunstâncias dos arts. 32 e 33 proíbem ultrapassagem?"
   ],
   "reviewCheck": {
     "title": "Check Final de Compreensão",
@@ -141,9 +115,7 @@
       "Quais são os critérios de preferência em cruzamento sem sinalização e qual a ordem de análise?",
       "O que o condutor deve fazer antes de iniciar e durante uma manobra?",
       "Como o Anexo I diferencia passagem por outro veículo de ultrapassagem?",
-      "Quais circunstâncias dos arts. 32 e 33 proíbem ultrapassagem?",
-      "O que o art. 45 busca evitar em cruzamento bloqueado?",
-      "Quando a conversão à direita diante de sinal vermelho é permitida pelo art. 44-A?"
+      "Quais circunstâncias dos arts. 32 e 33 proíbem ultrapassagem?"
     ],
     "scope": "Revisão Guiada — M03"
   }
