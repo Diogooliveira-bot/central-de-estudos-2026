@@ -1,0 +1,143 @@
+{
+  "id": "ctb-10",
+  "uid": "transito-ctb-10",
+  "title": "Licenciamento, transporte escolar e motofrete",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "pedagogical_content_expanded_legal_review_in_progress",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-11-30",
+      "scope": "arts. 130 a 139-B"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "134-A",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139",
+      "139-A",
+      "139-B"
+    ],
+    "coverageMap": [
+      [
+        "130 a 134-A",
+        "CC 1"
+      ],
+      [
+        "135",
+        "CC 2"
+      ],
+      [
+        "136 e 137",
+        "CC 3"
+      ],
+      [
+        "138 e 139",
+        "CC 4"
+      ],
+      [
+        "139-A e 139-B",
+        "CC 5"
+      ]
+    ]
+  },
+  "review": [
+    {
+      "id": "ctb-10-cap-01",
+      "title": "Licenciamento e documento de porte",
+      "html": "<section><h3>Licenciamento e documento de porte</h3><p>Registro e licenciamento são atos diferentes. O licenciamento anual autoriza circulação após requisitos e quitação de débitos. O CLA deve ser portado, mas a apresentação física é dispensada quando o agente consegue verificar o licenciamento no sistema. Isso não dispensa licenciar o veículo.</p><p><strong>Referências:</strong> Arts. 130 a 135 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 130 a 135."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-02",
+      "title": "Veículo escolar: autorização e itens",
+      "html": "<section><h3>Veículo escolar: autorização e itens</h3><p>Transporte escolar coletivo depende de autorização estadual/distrital, registro de passageiros, inspeção semestral, faixa amarela de 40 cm com ESCOLAR, registrador de velocidade/tempo, lanternas exigidas, cintos em número igual à lotação e itens do CONTRAN. A autorização fica visível e informa a lotação; não se pode exceder a capacidade do fabricante.</p><p><strong>Referências:</strong> Arts. 136 e 137 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 136 e 137."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-03",
+      "title": "Condutor escolar e norma local",
+      "html": "<section><h3>Condutor escolar e norma local</h3><p>Condutor deve ter mais de 21 anos, categoria D, não ter cometido mais de uma infração gravíssima nos últimos 12 meses e concluir curso especializado. O inciso III do art. 138 é vetado. Município pode impor requisitos adicionais pelo art. 139.</p><p><strong>Referências:</strong> Arts. 138 e 139 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 138 e 139."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-04",
+      "title": "Motofrete",
+      "html": "<section><h3>Motofrete</h3><p>Motocicletas e motonetas usadas no transporte remunerado de mercadorias precisam observar autorização e condições específicas, proteções e limites para cargas perigosas. Requisitos locais podem complementar a regra. Os efeitos da MP 1.360/2026 sobre incisos do art. 139-A demandam conferência do ato de encerramento antes de apresentar requisitos temporais como vigentes.</p><p><strong>Referências:</strong> Arts. 139-A e 139-B — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 139-A e 139-B."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-10-cap-01",
+      "title": "1. Licenciamento anual, recall e porte do CLA",
+      "html": "<p>Art. 130 exige licenciamento anual perante órgão executivo estadual/distrital para veículo automotor, articulado, reboque ou semirreboque. O CLA comprova o licenciamento (art. 131); a emissão depende das condições legais e quitação de débitos vinculados. Informações de recall não atendido no prazo legal devem constar do CLA e podem impedir licenciamento até cumprimento; o CONTRAN pode prorrogar excepcionalmente por falta de peças ou escalonamento necessário à segurança.</p><p>Veículo novo não se licencia no trajeto fábrica/alfândega ao destino, mas sua circulação é regulada pelo CONTRAN (art. 132). O CLA deve ser portado; a fiscalização dispensa a via física se puder consultar sistema oficial no momento. Essa exceção é apenas documental. O antigo proprietário comunica transferência em 60 dias após expirado o prazo do comprador, sob possível responsabilidade solidária por penalidades até a comunicação. O art. 134-A entrega ao CONTRAN a especificação de bicicletas motorizadas e equiparados que não exigem registro/licenciamento/placa.</p><p><strong>Referências oficiais:</strong> CTB, 130 a 134-A; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 130 a 134-A."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-02",
+      "title": "2. Veículos de aluguel e serviços remunerados",
+      "html": "<p>Veículos de aluguel empregados no transporte individual/coletivo de passageiros em linhas regulares ou em qualquer serviço remunerado precisam de autorização do poder público concedente para registro, licenciamento e emplacamento com característica comercial. A autorização setorial do serviço e a regularidade de trânsito são exigências relacionadas, mas distintas. Na fiscalização, confira o tipo de serviço, a autorização do poder concedente e o cadastro/licenciamento correspondente, além de regras locais válidas.</p><p><strong>Referências oficiais:</strong> CTB, 135; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 135."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-03",
+      "title": "3. Transporte escolar: veículo e vistoria",
+      "html": "<p>Autorização estadual/distrital é requisito para veículo destinado ao transporte coletivo escolar. O art. 136 exige: registro como passageiro; inspeção semestral de itens obrigatórios e segurança; faixa amarela horizontal de 40 cm à meia altura nas laterais e traseira, com ESCOLAR em preto (cores invertidas se carroçaria amarela); registrador inalterável de velocidade/tempo; lanternas superiores dianteiras brancas, foscas ou amarelas e traseiras vermelhas; cintos em número igual à lotação; e requisitos adicionais do CONTRAN.</p><p>O art. 137 exige autorização afixada em local interno visível, indicando lotação. A lotação permitida não pode superar a capacidade fixada pelo fabricante. Inspeção semestral não substitui licenciamento anual. Fiscalização municipal pode aplicar exigências adicionais pelo art. 139.</p><p><strong>Referências oficiais:</strong> CTB, 136 e 137; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 136 e 137."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-04",
+      "title": "4. Condutor escolar: requisitos e fiscalização",
+      "html": "<p>O art. 138 exige idade superior a 21 anos, habilitação categoria D, ausência de mais de uma infração gravíssima nos 12 meses anteriores e curso especializado aprovado pelo CONTRAN. Portanto, uma infração gravíssima no período ainda atende ao requisito; duas ou mais não. O inciso III está vetado e não é requisito vigente. O município pode estabelecer exigências suplementares, mas deve distingui-las das condições nacionais do CTB.</p><p>Na abordagem, a autoridade competente confere categoria e validade da habilitação, autorização, lotação e requisitos veiculares. A análise deve considerar normas municipais do local do serviço sem atribuir automaticamente seu conteúdo ao CTB.</p><p><strong>Referências oficiais:</strong> CTB, 138 e 139; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 138 e 139."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-05",
+      "title": "5. Motofrete e situação temporal dos incisos",
+      "html": "<p>Art. 139-A abrange motocicletas e motonetas usadas em transporte remunerado de mercadorias. Prevê autorização estadual/distrital, protetor de motor e perna (mata-cachorro), antena corta-pipas, inspeção semestral e dispositivos de carga conformes ao CONTRAN. Veda transporte de combustíveis, inflamáveis, tóxicos e galões, exceto gás de cozinha e água mineral em side-car, na forma regulamentar. Art. 139-B preserva competências municipal e estadual para requisitos próprios da atividade.</p><p>A compilação oficial consultada informa que os incisos I e IV foram revogados por MP 1.360/2026 e assinala encerramento de vigência. Como o efeito jurídico após perda de eficácia depende do ato oficial de encerramento e da disciplina constitucional/transitória, este ponto segue pendente de validação específica. O material não declara esses requisitos vigentes nem revogados em definitivo até essa conferência.</p><p><strong>Referências oficiais:</strong> CTB, 139-A e 139-B; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 139-A e 139-B."
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Qual condição permite dispensar a apresentação física do CLA durante a abordagem?",
+      "Quais são os requisitos cumulativos do art. 136 para veículo escolar?",
+      "Uma infração gravíssima nos últimos doze meses impede automaticamente conduzir transporte escolar?",
+      "Que competências locais permanecem para transporte escolar e motofrete?",
+      "Qual situação temporal do art. 139-A não deve ser tratada como definitivamente resolvida sem conferência adicional?"
+    ],
+    "scope": "Revisão Guiada — M10"
+  }
+}
