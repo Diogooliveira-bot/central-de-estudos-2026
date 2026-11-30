@@ -2,8 +2,8 @@
 (function(global){
 'use strict';
 const groups=global.__centralDisciplineFiles||{},states={},executed=new Set();
-const pending=new Set(['cf','penal','cpc','cpp','civil','adm']);
-const names={cf:'Direito Constitucional',penal:'Direito Penal',cpc:'Direito Processual Civil',cpp:'Direito Processual Penal',civil:'Direito Civil',adm:'Direito Administrativo'};
+const pending=new Set(['cf','penal','cpc','cpp','civil','adm','transito']);
+const names={cf:'Direito Constitucional',penal:'Direito Penal',cpc:'Direito Processual Civil',cpp:'Direito Processual Penal',civil:'Direito Civil',adm:'Direito Administrativo',transito:'Legislação de Trânsito'};
 const data=global.CentralHomeProgressData||{};
 const json=key=>{try{return JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(_){return {}}};
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -46,6 +46,12 @@ function savedProgress(subject){
    }
    percentages.push(total?Math.round(done/total*100):0);
   }
+ }else if(subject.id==='transito'){
+  const uid=encodeURIComponent(localStorage.getItem('central-v6:local-owner')||'anonymous'),info=data.transito?.m01,prefix='central-v6:transito:'+uid+':chapter:';
+  if(!info)return null;
+  const ids=[...(info.chapters?.summary||[]).map(id=>['summary',id]),...(info.chapters?.complete||[]).map(id=>['complete',id])];
+  const done=ids.filter(([mode,id])=>localStorage.getItem(prefix+mode+':'+id)==='1').length;
+  percentages.push(ids.length?Math.round(done/ids.length*100):0);
  }else if(subject.id==='adm'){
   for(const uid of data.admModuleIds||[]){
    const prefix='central-v6:adm-native:'+uid+':';
@@ -123,6 +129,7 @@ function download(files,id){
 }
 function nativeReady(id){
  if(id==='cf')return !!global.CfNativeStudy;
+ if(id==='transito')return !!global.TransitoNative?.ready;
  if(id==='penal')return !!global.__centralCurrentPenal;
  if(id==='cpp')return !!global.CppNative;
  if(id==='adm')return !!global.AdmNative;
