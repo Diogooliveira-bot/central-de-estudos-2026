@@ -1,0 +1,139 @@
+{
+  "id": "ctb-08",
+  "uid": "transito-ctb-08",
+  "title": "Classificação, segurança e identificação dos veículos",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "reader_projection",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-11-30",
+      "scope": "arts. 96 a 117"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117"
+    ],
+    "coverageMap": [
+      [
+        "96 a 98",
+        "CC 1"
+      ],
+      [
+        "99 a 102",
+        "CC 2"
+      ],
+      [
+        "103 a 109",
+        "CC 3"
+      ],
+      [
+        "110 a 113",
+        "CC 4"
+      ]
+    ]
+  },
+  "review": [
+    {
+      "id": "ctb-08-cap-01",
+      "title": "Classificação: três perguntas diferentes",
+      "html": "<section><h3>Classificação: três perguntas diferentes</h3><p>O art. 96 classifica o veículo por <strong>tração</strong> (como se move), <strong>espécie</strong> (destinação/tipo) e <strong>categoria</strong> (regime de uso). Um automóvel pode ser automotor, de passageiros e particular ao mesmo tempo. Não confunda categoria de habilitação do condutor com categoria do veículo. A alínea revogada do inciso I não integra a lista vigente.</p><p><strong>Referências:</strong> Art. 96 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Art. 96."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-02",
+      "title": "Modificações, peso e dimensões",
+      "html": "<section><h3>Modificações, peso e dimensões</h3><p>Alterar característica de fábrica exige autorização prévia. Veículo modificado continua sujeito a requisitos de emissão e ruído. Peso, dimensões, lotação e capacidade de tração limitam a circulação. Na pesagem, aplicam-se tolerâncias técnicas regulamentadas e equipamentos aferidos. Carga que exceda os limites pode depender de Autorização Especial de Trânsito (AET), com percurso e medidas de segurança definidos.</p><p><strong>Referências:</strong> Arts. 98 a 102 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 98 a 102."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-03",
+      "title": "Segurança e equipamentos",
+      "html": "<section><h3>Segurança e equipamentos</h3><p>O veículo deve atender às condições de segurança. Inspeção, itens obrigatórios e especificações dependem do CTB e do CONTRAN; veículo reprovado pode ser retido. O art. 105 lista equipamentos gerais e específicos: por exemplo, registrador de velocidade/tempo para certas classes e itens próprios de bicicleta. O inciso IV está vetado.</p><p><strong>Referências:</strong> Arts. 103 a 110 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 103 a 110."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-04",
+      "title": "Identificação e informações visíveis",
+      "html": "<section><h3>Identificação e informações visíveis</h3><p>Chassi/monobloco e placas permitem identificar o veículo. Regravação exige autorização e procedimento credenciado. Veículos de carga e coletivos mostram tara, pesos e lotação. Uso de placa particular por veículo de segurança é excepcional e vinculado ao serviço reservado previsto em lei.</p><p><strong>Referências:</strong> Arts. 111 a 117 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 111 a 117."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-08-cap-01",
+      "title": "1. Classificação e alteração de características",
+      "html": "<p>O art. 96 separa três eixos: tração (automotor, propulsão humana, animal, reboque/semirreboque), espécie (passageiros, carga, misto, competição, tração, especial e coleção) e categoria (oficial, representação, particular, aluguel, aprendizagem). O texto tem itens expressamente revogados, que não devem ser tratados como classe atual. A classificação registral orienta requisitos do veículo e não se infere apenas pelo aspecto externo.</p><p>O art. 97 entrega ao CONTRAN a definição das características, especificações e condições técnicas conforme a aplicação. O art. 98 exige autorização prévia para mudança de características de fábrica; seu § 1º mantém exigências de emissões e ruído e responsabiliza tanto quem executa a alteração quanto o proprietário. O § 2º trata especificamente do utilitário com carroçaria jipe e mudança do diâmetro externo do conjunto roda/pneu, observadas restrições do fabricante e regras do CONTRAN.</p><p><strong>Referências oficiais:</strong> CTB, 96 a 98; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 96 a 98."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-02",
+      "title": "2. Peso, dimensão, lotação e AET",
+      "html": "<p>O art. 99 sujeita peso e dimensões aos limites do CONTRAN. O excesso pode ser verificado por instrumento de pesagem ou documento fiscal. A tolerância é técnica e normatizada; balanças fixas ou móveis seguem metodologia e periodicidade regulamentadas, ouvida a metrologia legal. A autuação na pesagem ocorre quando ultrapassados o limite e a tolerância aplicável. O art. 100 ainda proíbe exceder lotação, PBT, combinação de peso bruto e eixo ou capacidade máxima de tração do veículo trator.</p><p>O art. 101 permite AET à carga fora dos limites, expedida pela autoridade com circunscrição, para viagem ou período e com condições de segurança. O requerimento especifica veículo/conjunto, carga, percurso e data/horário inicial. A autorização não transfere ao poder público a responsabilidade por danos. Para guindastes autopropelidos ou sobre caminhão a lei admite prazo de seis meses. O art. 102 exige equipamento que evite derramamento, com proteção adequada à natureza da carga.</p><p><strong>Referências oficiais:</strong> CTB, 99 a 102; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 99 a 102."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-03",
+      "title": "3. Segurança veicular, inspeção e itens obrigatórios",
+      "html": "<p>O art. 103 exige condições de segurança e certificado dos fabricantes/importadores/montadores/encarroçadores para cadastramento no RENAVAM. O CONTRAN define ensaios e pode autorizar circulação experimental por prazo prefixado. Pelo art. 104, inspeções de segurança seguem CONTRAN e as de emissões/ruído, CONAMA; reprovação sujeita a retenção. Veículos novos são temporariamente isentos: três anos para particular até sete passageiros e dois anos para os demais, desde que conservem as características de fábrica e não sofram sinistro com dano de média/grande monta.</p><p>O art. 105 inclui, entre outros, cinto (com exceção legal para veículo que admite passageiros em pé), registrador instantâneo para escolares, coletivos com mais de dez lugares e carga com PBT acima de 4.536 kg, encosto de cabeça, controle de emissões, equipamentos de bicicleta, airbag frontal e luzes de rodagem diurna. O CONTRAN fixa especificações e pode determinar outros itens; acessório proibido não pode ser usado. Arts. 106 a 109 tratam de certificação em fabricação/modificação, blindagem, veículos de aluguel e transporte excepcional de passageiros em veículo de carga onde não haja linha regular, com prazo máximo de doze meses para implantação de serviço regular.</p><p><strong>Referências oficiais:</strong> CTB, 103 a 109; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 103 a 109."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-04",
+      "title": "4. Vidros, competição e responsabilidades",
+      "html": "<p>Veículo alterado para competição só circula em via pública com licença especial, itinerário e horário fixados (art. 110). No art. 111, inciso I vetado; cortinas/persianas fechadas em movimento são vedadas salvo retrovisores externos em ambos os lados; películas, inscrições e painéis são proibidos quando comprometerem segurança, conforme CONTRAN. O parágrafo único limita inscrições/publicidade que desviem a atenção no para-brisa e vidro traseiro. Art. 112 está revogado.</p><p>O art. 113 estabelece responsabilidade civil e criminal de importadores, montadoras, encarroçadoras e fabricantes de veículos/autopeças por danos decorrentes de falhas de projeto ou qualidade dos materiais e equipamentos, a usuários, terceiros e meio ambiente. O nexo da falha com o dano precisa ser demonstrado.</p><p><strong>Referências oficiais:</strong> CTB, 110 a 113; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 110 a 113."
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Como distinguir tração, espécie e categoria ao classificar um automóvel?",
+      "Que informações e condições devem constar de uma AET para transporte fora dos limites?",
+      "Qual é a diferença entre os prazos de isenção de inspeção previstos para veículos novos?",
+      "Quais equipamentos específicos do art. 105 se aplicam às bicicletas?"
+    ],
+    "scope": "Revisão Guiada — M08"
+  }
+}
