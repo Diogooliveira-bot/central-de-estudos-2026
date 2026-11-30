@@ -91,18 +91,18 @@
     "items": [
       {
         "id": "ctb-26-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Acondicionamento, amarração e excesso de carga” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Peso dentro do limite dispensa amarração correta?",
+        "answer": "Não. Limite de peso e acondicionamento/amarração são deveres distintos; a carga deve permanecer segura, conforme CTB e Res. 945/2022."
       },
       {
         "id": "ctb-26-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Transporte escolar e coletivo” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Quais exigências centrais do transporte escolar o fiscal deve conferir?",
+        "answer": "Autorização, inspeção semestral, identificação, equipamentos e cintos compatíveis com lotação, além dos requisitos do condutor (CTB arts. 136–138)."
       },
       {
         "id": "ctb-26-check-3",
-        "prompt": "Explique com suas palavras a regra central de “Transporte remunerado, frete e carga especial” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Uma autorização de transporte especial substitui todas as demais licenças?",
+        "answer": "Não. AET, autorização do serviço, requisitos da carga e regras setoriais podem incidir simultaneamente; cada autorização tem objeto e autoridade próprios."
       }
     ]
   }
