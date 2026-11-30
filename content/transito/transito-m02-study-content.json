@@ -1,0 +1,91 @@
+{
+  "id": "ctb-02",
+  "uid": "transito-ctb-02",
+  "title": "Sistema Nacional de Trânsito e competências",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "reader_projection_pending_legal_review",
+  "sources": [
+    {
+      "title": "Lei nº 9.503/1997 — CTB compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-11-30",
+      "scope": "arts. 5º a 25-A"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "5º a 25-A"
+    ],
+    "articleProvisions": [
+      "Arts. 5º a 25-A"
+    ],
+    "note": "Escopo do módulo organizado pela biblioteca compartilhada; regras específicas de infrações e procedimentos são estudadas nos módulos próprios."
+  },
+  "review": [
+    {
+      "id": "ctb-02-cap-01",
+      "title": "Como o SNT se organiza",
+      "html": "<section><p>O Sistema Nacional de Trânsito (SNT) reúne órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios. Ele não é uma única repartição: é uma rede com funções normativas, executivas, rodoviárias e de fiscalização. O CTB divide tarefas para que planejamento, educação, engenharia, fiscalização, julgamento de recursos e aplicação de penalidades se articulem.<p><strong>Exemplo:</strong> o CONTRAN expede normas nacionais; um órgão municipal pode planejar e operar o trânsito na sua circunscrição, desde que o Município esteja integrado ao SNT nos termos do Código.</p><p><strong>Para memorizar:</strong> SNT é o conjunto; CONTRAN coordena e normatiza; órgãos executivos executam as atribuições que a lei distribui.</p></p></section>",
+      "references": [
+        "CTB, 5º a 25-A."
+      ]
+    },
+    {
+      "id": "ctb-02-cap-02",
+      "title": "Competências e cooperação",
+      "html": "<section><p>A competência depende do órgão, da matéria e da circunscrição. A PRF atua no âmbito das rodovias e estradas federais, com atribuições de patrulhamento ostensivo e fiscalização previstas no art. 20. Órgãos executivos rodoviários atuam na sua circunscrição; órgãos executivos de trânsito estaduais e municipais exercem atribuições próprias dos arts. 22 e 24.<p><strong>Exemplo:</strong> para analisar uma autuação em rodovia federal, não basta saber que a pessoa é agente: identifique o órgão, a atribuição legal e eventual delegação ou convênio aplicável.</p><p><strong>Pegadinha:</strong> integrar o SNT não torna todos os órgãos competentes para todos os assuntos. O art. 25 permite convênios para delegação de atividades, dentro dos limites legais.</p></p></section>",
+      "references": [
+        "CTB, 5º a 25-A."
+      ]
+    },
+    {
+      "id": "ctb-02-cap-03",
+      "title": "Recursos e coordenação",
+      "html": "<section><p>O CONTRAN exerce coordenação nacional e competências normativas; CETRAN e CONTRANDIFE têm funções normativas, consultivas e coordenadoras no respectivo âmbito e julgam recursos nos casos previstos. JARI atua no julgamento de recursos contra penalidades aplicadas pelo órgão ou entidade a que se vincula. Essas instâncias não devem ser confundidas com o órgão que fiscaliza e aplica a penalidade.<p><strong>Roteiro de prova:</strong> separar (1) quem normatiza; (2) quem executa ou fiscaliza; (3) quem aplica a penalidade; e (4) quem julga o recurso.</p></p></section>",
+      "references": [
+        "CTB, 5º a 25-A."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-02-cap-01",
+      "title": "Como o SNT se organiza",
+      "html": "<section><p>O Sistema Nacional de Trânsito (SNT) reúne órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios. Ele não é uma única repartição: é uma rede com funções normativas, executivas, rodoviárias e de fiscalização. O CTB divide tarefas para que planejamento, educação, engenharia, fiscalização, julgamento de recursos e aplicação de penalidades se articulem.<p><strong>Exemplo:</strong> o CONTRAN expede normas nacionais; um órgão municipal pode planejar e operar o trânsito na sua circunscrição, desde que o Município esteja integrado ao SNT nos termos do Código.</p><p><strong>Para memorizar:</strong> SNT é o conjunto; CONTRAN coordena e normatiza; órgãos executivos executam as atribuições que a lei distribui.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 5º a 25-A."
+      ]
+    },
+    {
+      "id": "ctb-02-cap-02",
+      "title": "Competências e cooperação",
+      "html": "<section><p>A competência depende do órgão, da matéria e da circunscrição. A PRF atua no âmbito das rodovias e estradas federais, com atribuições de patrulhamento ostensivo e fiscalização previstas no art. 20. Órgãos executivos rodoviários atuam na sua circunscrição; órgãos executivos de trânsito estaduais e municipais exercem atribuições próprias dos arts. 22 e 24.<p><strong>Exemplo:</strong> para analisar uma autuação em rodovia federal, não basta saber que a pessoa é agente: identifique o órgão, a atribuição legal e eventual delegação ou convênio aplicável.</p><p><strong>Pegadinha:</strong> integrar o SNT não torna todos os órgãos competentes para todos os assuntos. O art. 25 permite convênios para delegação de atividades, dentro dos limites legais.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 5º a 25-A."
+      ]
+    },
+    {
+      "id": "ctb-02-cap-03",
+      "title": "Recursos e coordenação",
+      "html": "<section><p>O CONTRAN exerce coordenação nacional e competências normativas; CETRAN e CONTRANDIFE têm funções normativas, consultivas e coordenadoras no respectivo âmbito e julgam recursos nos casos previstos. JARI atua no julgamento de recursos contra penalidades aplicadas pelo órgão ou entidade a que se vincula. Essas instâncias não devem ser confundidas com o órgão que fiscaliza e aplica a penalidade.<p><strong>Roteiro de prova:</strong> separar (1) quem normatiza; (2) quem executa ou fiscaliza; (3) quem aplica a penalidade; e (4) quem julga o recurso.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "references": [
+        "CTB, 5º a 25-A."
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Explique com suas palavras o núcleo de sistema nacional de trânsito e competências.",
+      "Dê um exemplo prático de aplicação dos arts. 5º a 25-A.",
+      "Qual exceção ou distinção do módulo exige atenção para não generalizar a regra?"
+    ]
+  },
+  "reviewCheckItems": [
+    "Explique com suas palavras o núcleo de sistema nacional de trânsito e competências.",
+    "Dê um exemplo prático de aplicação dos arts. 5º a 25-A.",
+    "Qual exceção ou distinção do módulo exige atenção para não generalizar a regra?"
+  ]
+}
