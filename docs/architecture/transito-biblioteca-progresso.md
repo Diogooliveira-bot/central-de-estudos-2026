@@ -361,3 +361,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte canônica e projeção sincronizadas, com sete capítulos em cada modalidade. Check Final e os demais campos protegidos não foram alterados; sem questões, Lei em Dia, imagens ou filtros. M04 permanece em preparação; a revisão dos outros módulos e a homologação final seguem pendentes.
 - Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Resolução CONTRAN 819/2021 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf
 - **Backup/checkpoint:** alterações registradas na branch do PR #425 em commits sequenciais da fonte, projeção e relatório. Nenhuma publicação em produção.
+
+
+## Lote M07 — atualização do art. 78 e referência ao SPVAT (30/11/2026)
+- Na leitura dos arts. 74–95 do CTB, a Revisão Guiada e o Conteúdo Completo do M07 foram conferidos contra a compilação oficial. No capítulo dos arts. 74–79, foi acrescentada a ressalva de que a redação compilada do parágrafo único do art. 78 menciona o SPVAT, enquanto a LC nº 211/2024 revogou expressamente a LC nº 207/2024.
+- A explicação evita inferir cobrança ou repasse operacional atual apenas da menção na compilação. O art. 78 caput e os demais capítulos não foram alterados nesta correção.
+- Fonte canônica e projeção sincronizadas. Checks, questões, Lei em Dia, imagens e filtros não foram alterados. M07 continua em preparação.
+- Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; LC 211/2024 — https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm
+- **Backup/checkpoint:** commits sequenciais no branch do PR #425 para os arquivos de M07 e este relatório. Sem publicação em produção.
