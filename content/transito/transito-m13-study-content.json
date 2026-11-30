@@ -1,0 +1,106 @@
+{
+  "id": "ctb-13",
+  "uid": "transito-ctb-13",
+  "title": "Infrações de parada e estacionamento",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "181",
+      "182",
+      "183"
+    ],
+    "coverageMap": [
+      [
+        "181",
+        "cap-01"
+      ],
+      [
+        "182",
+        "cap-02"
+      ],
+      [
+        "183",
+        "cap-03"
+      ]
+    ],
+    "note": "Escopo distribuído conforme inventário granular do CTB. Conteúdo pedagógico do módulo, sem declarar auditoria individual de todos os incisos e redações históricas além dos pontos expressamente identificados."
+  },
+  "review": [
+    {
+      "id": "ctb-13-cap-01",
+      "title": "Estacionamento: local, posição e gravidade",
+      "html": "<section><h3>Estacionamento: local, posição e gravidade</h3><p>O art. 181 reúne hipóteses de estacionamento proibido, com diferenças de gravidade e medida administrativa. Entre elas: esquina e distância inferior a cinco metros da transversal; afastamento inadequado do meio-fio; posição contrária à regulamentada; pista de rodovia/via de trânsito rápido; fila dupla; calçada, faixa de pedestre, ciclovia, ponto de ônibus, guia rebaixada, área de cruzamento e vaga reservada. A penalidade pode ser acompanhada de remoção, conforme cada inciso. A fiscalização precisa identificar onde o veículo estava, a distância/posição e a sinalização quando exigida. Não confunda estacionamento com parada breve para embarque/desembarque; o conceito depende da finalidade e do tempo necessário à operação. <strong>Referências:</strong> CTB, art. 181 e Anexo I.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, art. 181; CTB, Anexo I — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, art. 181",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-13-cap-02",
+      "title": "Parada: distinção e condutas proibidas",
+      "html": "<section><h3>Parada: distinção e condutas proibidas</h3><p>O art. 182 tipifica parar em locais/condições proibidos, como afastado do meio-fio, sobre passeio, faixa de pedestres, ciclovia, esquinas e locais com sinalização. A classificação varia conforme o inciso e a posição. Parada é imobilização apenas pelo tempo necessário ao embarque/desembarque; espera e carga/descarga têm tratamento próprio e podem caracterizar estacionamento segundo o CTB e regulamentação. Em abordagem, determine a finalidade observável, o tempo e o local. Veículo imobilizado por semáforo, congestionamento ou ordem do agente não constitui parada voluntária para fins do tipo. <strong>Referências:</strong> CTB, arts. 47–48, 182 e Anexo I.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 47–48 e 182; CTB, Anexo I — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 47–48 e 182",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-13-cap-03",
+      "title": "Faixa de pedestres e cruzamento",
+      "html": "<section><h3>Faixa de pedestres e cruzamento</h3><p>O art. 183 pune parar sobre faixa de pedestres na mudança de sinal luminoso, preservando a travessia. É tipo específico: a constatação depende de o veículo permanecer sobre a faixa em razão da mudança do sinal, e não de qualquer parada próxima. Relacione a regra ao dever de não entrar em cruzamento sem espaço para sair (art. 45), que evita bloqueio do fluxo. Na via urbana, fotografia ou anotação deve mostrar a posição do veículo, a faixa e o sinal/ciclo pertinente, conforme meios de fiscalização admitidos. <strong>Referências:</strong> CTB, arts. 45 e 183.</p><p><strong>Ponto de prova:</strong> identifique primeiro o fato e a regra específica; só depois associe a consequência jurídica. Exceções e requisitos devem ser aplicados ao caso concreto.</p><p><strong>Referências:</strong> CTB, arts. 45 e 183 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 45 e 183"
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-13-cap-01",
+      "title": "1. Estacionamento: local, posição e gravidade",
+      "html": "<p>O art. 181 reúne hipóteses de estacionamento proibido, com diferenças de gravidade e medida administrativa. Entre elas: esquina e distância inferior a cinco metros da transversal; afastamento inadequado do meio-fio; posição contrária à regulamentada; pista de rodovia/via de trânsito rápido; fila dupla; calçada, faixa de pedestre, ciclovia, ponto de ônibus, guia rebaixada, área de cruzamento e vaga reservada. A penalidade pode ser acompanhada de remoção, conforme cada inciso. A fiscalização precisa identificar onde o veículo estava, a distância/posição e a sinalização quando exigida. Não confunda estacionamento com parada breve para embarque/desembarque; o conceito depende da finalidade e do tempo necessário à operação. <strong>Referências:</strong> CTB, art. 181 e Anexo I. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.O art.181 classifica por posição e local: proximidade de esquina, afastamento do meio-fio, contramão, faixa, calçada, ciclovia, ponto de ônibus, guia rebaixada, cruzamento, ponte/túnel, fila dupla, rodovia e vaga reservada. Multa pode ser leve, média, grave ou gravíssima; remoção é prevista em diversos incisos. A tipificação deve usar o inciso, porque a descrição genérica “estacionamento irregular” não define a gravidade.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, art. 181; CTB, Anexo I; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, art. 181",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-13-cap-02",
+      "title": "2. Parada: distinção e condutas proibidas",
+      "html": "<p>O art. 182 tipifica parar em locais/condições proibidos, como afastado do meio-fio, sobre passeio, faixa de pedestres, ciclovia, esquinas e locais com sinalização. A classificação varia conforme o inciso e a posição. Parada é imobilização apenas pelo tempo necessário ao embarque/desembarque; espera e carga/descarga têm tratamento próprio e podem caracterizar estacionamento segundo o CTB e regulamentação. Em abordagem, determine a finalidade observável, o tempo e o local. Veículo imobilizado por semáforo, congestionamento ou ordem do agente não constitui parada voluntária para fins do tipo. <strong>Referências:</strong> CTB, arts. 47–48, 182 e Anexo I. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.O art.182 classifica parada irregular em níveis diferentes, inclusive parar afastado do meio-fio, sobre passeio/faixa/ciclovia ou em local proibido. A operação de embarque/desembarque só é parada se limitada ao tempo indispensável; veículo aguardando passageiro ou carga não recebe automaticamente esse tratamento. Semáforo, congestionamento e ordem do agente são imobilizações impostas pela situação, não escolha de parar.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 47–48 e 182; CTB, Anexo I; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 47–48 e 182",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-13-cap-03",
+      "title": "3. Faixa de pedestres e cruzamento",
+      "html": "<p>O art. 183 pune parar sobre faixa de pedestres na mudança de sinal luminoso, preservando a travessia. É tipo específico: a constatação depende de o veículo permanecer sobre a faixa em razão da mudança do sinal, e não de qualquer parada próxima. Relacione a regra ao dever de não entrar em cruzamento sem espaço para sair (art. 45), que evita bloqueio do fluxo. Na via urbana, fotografia ou anotação deve mostrar a posição do veículo, a faixa e o sinal/ciclo pertinente, conforme meios de fiscalização admitidos. <strong>Referências:</strong> CTB, arts. 45 e 183. Os dispositivos do capítulo devem ser lidos inciso a inciso: a descrição resumida não substitui o texto legal, a classificação específica nem as medidas expressamente previstas.O art.183 pune parar sobre a faixa na mudança de sinal. Ele é distinto do art.181 por estacionamento sobre a faixa e do art.208 por avanço do sinal. A posição do veículo e o evento que provocou a imobilização são decisivos. Em caso concreto, use a descrição normativa e sinalização efetivamente existente.</p><p><strong>Aplicação para PRF e fiscalização municipal:</strong> a autoridade deve verificar circunscrição, elementos objetivos do tipo e eventual exceção legal, registrando os fatos que sustentam o enquadramento. Normas regulamentares do CONTRAN complementam os dispositivos sem afastar a lei.</p><p><strong>Referências oficiais:</strong> CTB, arts. 45 e 183; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 45 e 183"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Quais dados objetivos ajudam a distinguir parada de estacionamento?",
+      "Qual é a distância proibida do art. 181, I, em relação ao alinhamento da via transversal?",
+      "Como se diferencia o tipo específico do art. 183 de estacionar sobre a faixa?",
+      "Em que casos a medida administrativa de remoção aparece junto à infração de estacionamento?"
+    ],
+    "scope": "Revisão Guiada — M13"
+  },
+  "reviewCheckItems": [
+    "Quais dados objetivos ajudam a distinguir parada de estacionamento?",
+    "Qual é a distância proibida do art. 181, I, em relação ao alinhamento da via transversal?",
+    "Como se diferencia o tipo específico do art. 183 de estacionar sobre a faixa?",
+    "Em que casos a medida administrativa de remoção aparece junto à infração de estacionamento?"
+  ]
+}
