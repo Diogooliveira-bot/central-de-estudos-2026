@@ -1,0 +1,95 @@
+{
+  "id": "ctb-27",
+  "uid": "transito-ctb-27",
+  "title": "Formação e habilitação de condutores",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+  ],
+  "legalScope": {
+    "articles": [
+      "140–160"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "360/2010",
+        "status": "Revogada/substituída; regime atual consolidado na Res. 1.020/2025",
+        "subject": "habilitação de condutor estrangeiro",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "789/2020",
+        "status": "Revogada/substituída pela Res. 1.020/2025",
+        "subject": "formação e habilitação",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ],
+    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+  },
+  "review": [
+    {
+      "id": "ctb-27-cap-01",
+      "title": "Formação inicial e categorias",
+      "html": "<section><h3>Formação inicial e categorias</h3><p>A habilitação começa com requisitos de idade e imputabilidade, exames, curso, prova e aprendizagem. A categoria deve corresponder ao veículo; ACC e categoria A não são equivalentes.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 140–160; Res. 1.020/2025 e anexos; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-27-cap-02",
+      "title": "Exames, aprendizagem e Permissão para Dirigir",
+      "html": "<section><h3>Exames, aprendizagem e Permissão para Dirigir</h3><p>O candidato aprovado recebe Permissão para Dirigir por um ano. A CNH definitiva depende de não cometer infração grave ou gravíssima nem ser reincidente em média durante esse período. Assim, aprovação no exame não encerra o regime probatório.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 147–148; Res. 1.020/2025; Lei 9.503/1997."
+    },
+    {
+      "id": "ctb-27-cap-03",
+      "title": "Condutores estrangeiros e reconhecimento documental",
+      "html": "<section><h3>Condutores estrangeiros e reconhecimento documental</h3><p>Documento estrangeiro pode permitir condução no Brasil por prazo e condições definidos em tratado e regulamentação. Não se presume validade ilimitada nem equivalência automática para qualquer categoria.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB art. 142; Res. 1.020/2025; Convenção de Viena sobre Trânsito Viário; índice oficial CONTRAN."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-27-cap-01",
+      "title": "1. Formação inicial e categorias",
+      "html": "<section><h3>Formação inicial e categorias</h3><p>CTB arts. 140–160 estabelecem processo e categorias. A Res. 1.020/2025 atualiza formação, aprendizagem, exames e expedição de documentos, substituindo o regime das Res. 360/10 e 789/20 por sucessão normativa. É essencial aplicar suas disposições de vigência e transição sem tratar regras anteriores como atuais. Categoria A abrange veículos motorizados de duas ou três rodas; B até 3.500 kg e oito lugares além do motorista, observadas exceções legais; C, D e E seguem requisitos de carga, passageiros e combinações descritos no art. 143. O enquadramento deve considerar PBT, lotação e unidade acoplada.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 140–160; Res. 1.020/2025 e anexos; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-27-cap-02",
+      "title": "2. Exames, aprendizagem e Permissão para Dirigir",
+      "html": "<section><h3>Exames, aprendizagem e Permissão para Dirigir</h3><p>Arts. 147, 148 e 148, §§ 2º–4º, regulam exames, validade e PPD. A formação e o exame seguem Res. 1.020/25, seus anexos e regras de transição; os passos operacionais podem variar em sistemas estaduais, mas não podem contrariar requisitos nacionais. A Res. 1.020/25 tem vigências específicas para comandos ou anexos se assim estabelecer; registrar no conteúdo a data efetiva do dispositivo antes de cobrar a regra. Reprovação, reteste, frequência e aprendizagem precisam ser explicados com a redação atual, evitando reproduzir limites de normas revogadas.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 147–148; Res. 1.020/2025; Lei 9.503/1997."
+    },
+    {
+      "id": "ctb-27-cap-03",
+      "title": "3. Condutores estrangeiros e reconhecimento documental",
+      "html": "<section><h3>Condutores estrangeiros e reconhecimento documental</h3><p>Art. 142 e regras de reconhecimento internacional são complementados pela Res. 1.020/25, que consolida procedimentos para habilitação e condutores estrangeiros e substitui atos anteriores, inclusive Res. 933/22 no âmbito por ela tratado. Conferir país de origem, convenção aplicável, prazo de permanência, validade do documento, categoria e eventual necessidade de tradução/registro. A fiscalização deve verificar autenticidade e correspondência, sem exigir conversão quando o regime de reconhecimento ainda permite condução.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB art. 142; Res. 1.020/2025; Convenção de Viena sobre Trânsito Viário; índice oficial CONTRAN."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M27",
+    "items": [
+      {
+        "id": "ctb-27-check-1",
+        "prompt": "Explique com suas palavras a regra central de “Formação inicial e categorias” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-27-check-2",
+        "prompt": "Explique com suas palavras a regra central de “Exames, aprendizagem e Permissão para Dirigir” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-27-check-3",
+        "prompt": "Explique com suas palavras a regra central de “Condutores estrangeiros e reconhecimento documental” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      }
+    ]
+  }
+}
