@@ -77,18 +77,18 @@
     "items": [
       {
         "id": "ctb-27-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Formação inicial e categorias” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Por que ACC não equivale à categoria A?",
+        "answer": "ACC habilita condução de ciclomotor; categoria A abrange veículo motorizado de duas ou três rodas conforme CTB. Classificação técnica determina documento."
       },
       {
         "id": "ctb-27-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Exames, aprendizagem e Permissão para Dirigir” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Quais fatos impedem a CNH definitiva após a PPD?",
+        "answer": "Cometer infração grave ou gravíssima, ou reincidir em infração média durante o período probatório de um ano, conforme art. 148, §3º."
       },
       {
         "id": "ctb-27-check-3",
-        "prompt": "Explique com suas palavras a regra central de “Condutores estrangeiros e reconhecimento documental” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "O que verificar ao fiscalizar habilitação estrangeira?",
+        "answer": "País/regime internacional aplicável, validade, prazo de permanência, categoria e requisitos de reconhecimento ou conversão do CTB e Res. 1.020/2025."
       }
     ]
   }
