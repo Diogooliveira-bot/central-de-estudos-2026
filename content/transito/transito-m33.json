@@ -65,18 +65,18 @@
     "items": [
       {
         "id": "ctb-33-check-1",
-        "prompt": "Explique com suas palavras a regra central de “Finalidade e hipótese de aplicação” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "Quais requisitos justificam remoção com fundamento na Lei 5.970/1973?",
+        "answer": "Acidente com vítima, necessidade para segurança/fluidez e atuação competente, preservando estado das coisas e vestígios para exame posterior."
       },
       {
         "id": "ctb-33-check-2",
-        "prompt": "Explique com suas palavras a regra central de “Procedimento do agente e preservação” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "O que deve ser priorizado antes de liberar a via após sinistro?",
+        "answer": "Proteger vida, sinalizar e acionar socorro; documentar posição e vestígios quando possível sem risco, e coordenar a remoção com autoridade/perícia."
       },
       {
         "id": "ctb-33-check-3",
-        "prompt": "Explique com suas palavras a regra central de “Limites, responsabilidades e casos práticos” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
-        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+        "prompt": "A remoção do veículo determina culpa no sinistro?",
+        "answer": "Não. É medida operacional para segurança e fluidez; responsabilidade administrativa, civil e criminal depende de apuração própria."
       }
     ]
   }
