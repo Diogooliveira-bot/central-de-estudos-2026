@@ -19,13 +19,13 @@
     "resolutionHistory": [
       {
         "number": "740/2018",
-        "status": "Ato de campanhas/calendário histórico; não usar como regra anual vigente",
+        "status": "Revogada pela Res. 870/2021; esta foi revogada pela Res. 1.004/2023 a partir de 02/01/2024",
         "subject": "campanhas educativas",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
       },
       {
         "number": "806/2020",
-        "status": "Ato com calendário de campanhas de período determinado; verificar resolução anual sucessora",
+        "status": "Campanha de 2021; revogada a partir de 01/01/2022 pela Res. 871/2021, depois revogada a partir de 01/01/2023 pela Res. 980/2022",
         "subject": "campanhas 2021",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
       }
@@ -62,8 +62,13 @@
     {
       "id": "ctb-30-cap-02",
       "title": "2. Calendário e vigência dos atos de campanha",
-      "html": "<section><h3>Calendário e vigência dos atos de campanha</h3><p>As Res. 740/18 e 806/20 constam do acervo histórico do planejamento. A Res. 806/20 trata do calendário de campanhas para período específico e não deve ser apresentada como regra atual para anos posteriores sem confirmação de ato sucessor. A 740/18 também é referência histórica de campanhas/temas; a sequência anual deve ser conferida no índice oficial da SENATRAN para o exercício corrente. O módulo ensina a natureza temporária desses calendários e remete à fonte atualizada, sem atribuir conteúdo anual vencido como vigente.</p></section>",
-      "references": "CTB arts. 74 e 326; índice oficial de Resoluções CONTRAN/SENATRAN; atos anuais de campanhas."
+      "html": "<section><h3>Calendário e vigência dos atos de campanha</h3><p>As Res. 740/18 e 806/20 constam do acervo histórico do planejamento. A Res. 740/18 tratava das metas do PNATRANS e foi revogada pela Res. 870/21; esta, por sua vez, foi revogada pela Res. 1.004/23 desde 2/1/2024. A Res. 806/20 estabeleceu a campanha de 2021; foi substituída pela Res. 871/21, revogada desde 1/1/2023 pela Res. 980/22. Para calendário e metas atuais, consultar os atos sucessores listados no índice oficial da SENATRAN. O módulo ensina a natureza temporária desses calendários e remete à fonte atualizada, sem atribuir conteúdo anual vencido como vigente.</p></section>",
+      "references": [
+        "CTB arts. 74 e 326–326-A",
+        "Res. 740/2018 → 870/2021 → 1.004/2023 (PNATRANS)",
+        "Res. 806/2020 → 871/2021 → 980/2022 (campanhas)",
+        "Índice oficial CONTRAN/SENATRAN"
+      ]
     },
     {
       "id": "ctb-30-cap-03",
