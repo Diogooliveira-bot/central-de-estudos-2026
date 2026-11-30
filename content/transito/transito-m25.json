@@ -1,0 +1,121 @@
+{
+  "id": "ctb-25",
+  "uid": "transito-ctb-25",
+  "title": "Pesos, dimensões, CVC e AET",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+  ],
+  "legalScope": {
+    "articles": [
+      "99–101",
+      "231",
+      "278"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "210/2006",
+        "status": "Revogada pela Res. 882/2021 (vigência 03/01/2022)",
+        "subject": "dimensões e limites",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "211/2006",
+        "status": "Revogada pela Res. 882/2021",
+        "subject": "CVC e AET",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "290/2008",
+        "status": "Revogada pela Res. 882/2021",
+        "subject": "PBT/PBTC",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "520/2015",
+        "status": "Revogada pela Res. 882/2021",
+        "subject": "sinalização de cargas indivisíveis",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "735/2018",
+        "status": "Em vigor no catálogo oficial consultado",
+        "subject": "CTV/CTVP",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "803/2020",
+        "status": "Revogada pela Res. 882/2021",
+        "subject": "AET",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ],
+    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+  },
+  "review": [
+    {
+      "id": "ctb-25-cap-01",
+      "title": "Limites de peso e dimensões",
+      "html": "<section><h3>Limites de peso e dimensões</h3><p>Cada veículo e conjunto tem limites de peso bruto, peso por eixo, largura, altura, comprimento e balanço. Exceder um limite pode danificar pavimento, pontes e freios; a análise precisa identificar a medida excedida e o grupo de eixos, não apenas o peso total.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 99–101 e 231; Res. 882/2021, alterações 994/2023 e 1.015/2024; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-25-cap-02",
+      "title": "Combinações de veículos e CVC",
+      "html": "<section><h3>Combinações de veículos e CVC</h3><p>CVC é combinação de veículos de carga. Nem toda composição longa exige AET, mas a dispensa depende de dimensões, PBTC, configuração, requisitos técnicos e rota. A exceção precisa ser demonstrada pelos parâmetros normativos.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 99–101; Res. 882/2021 e alterações; Res. 735/2018; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-25-cap-03",
+      "title": "AET, rota e fiscalização",
+      "html": "<section><h3>AET, rota e fiscalização</h3><p>AET autoriza trânsito excepcional para veículo/conjunto que não atende ao padrão comum, sob condições definidas. Ela não é autorização para ignorar segurança: rota, horário, escolta, velocidade e validade podem ser condicionantes.</p><p><strong>Para guardar:</strong> confira primeiro o fato concreto, depois o dispositivo e a regra técnica aplicável.</p></section>",
+      "references": "CTB arts. 101 e 231; Res. 882/2021, Res. 735/2018 quando aplicável e anexos; DNIT/SENATRAN."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-25-cap-01",
+      "title": "1. Limites de peso e dimensões",
+      "html": "<section><h3>Limites de peso e dimensões</h3><p>CTB arts. 99–101 condicionam trânsito de veículos e cargas aos limites fixados pelo CONTRAN e, quando cabível, à autorização especial. A Res. 882/21 consolidou limites de pesos e dimensões e substituiu, entre outras, as Res. 210/06, 211/06, 290/08, 520/15 e 803/20; sofreu alterações posteriores (994/23 e 1.015/24). Os anexos e a configuração dos eixos determinam limites. A fiscalização deve registrar método de pesagem, equipamento, tolerância metrológica aplicável e valor considerado; tolerância técnica não altera o limite legal.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 99–101 e 231; Res. 882/2021, alterações 994/2023 e 1.015/2024; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-25-cap-02",
+      "title": "2. Combinações de veículos e CVC",
+      "html": "<section><h3>Combinações de veículos e CVC</h3><p>A Res. 882/21 traz parâmetros gerais e a Res. 735/18 disciplina requisitos para combinações de transporte de veículos (CTV) e combinações de transporte de veículos e cargas paletizadas (CTVP), com limites e requisitos próprios. Res. 735/18 não pode ser aplicada a qualquer CVC; sua hipótese é especializada. Conferir número de unidades, comprimento, PBTC, distribuição de carga, desempenho, sistema de freios, dispositivos de acoplamento e restrições de circulação constantes dos anexos. As alterações da 882/21 devem ser lidas no consolidado para a data do fato.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 99–101; Res. 882/2021 e alterações; Res. 735/2018; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-25-cap-03",
+      "title": "3. AET, rota e fiscalização",
+      "html": "<section><h3>AET, rota e fiscalização</h3><p>O art. 101 admite autorização especial de trânsito em caráter e prazo determinados, nos termos regulamentares. A Res. 882/21 e atos específicos definem requisitos, limites e competências para AET. A autorização deve corresponder à configuração e percurso, estar válida e acompanhada das condições impostas. Para fiscalização, comparar placa/chassi, composição, dimensões e PBTC reais com o documento; desvio de rota ou condição pode tornar a autorização inaplicável. Infrações do art. 231 variam por excesso e modalidade de transporte, e não se confundem com a simples inexistência de AET quando a configuração está dispensada.</p><p><strong>Aplicação em prova e fiscalização:</strong> descreva o fato com seus elementos verificáveis, consulte a redação vigente na data do evento e distinga regra geral, exceção e norma técnica complementar.</p></section>",
+      "references": "CTB arts. 101 e 231; Res. 882/2021, Res. 735/2018 quando aplicável e anexos; DNIT/SENATRAN."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M25",
+    "items": [
+      {
+        "id": "ctb-25-check-1",
+        "prompt": "Explique com suas palavras a regra central de “Limites de peso e dimensões” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-25-check-2",
+        "prompt": "Explique com suas palavras a regra central de “Combinações de veículos e CVC” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      },
+      {
+        "id": "ctb-25-check-3",
+        "prompt": "Explique com suas palavras a regra central de “AET, rota e fiscalização” e indique qual dado do caso concreto precisa ser conferido antes da fiscalização.",
+        "answer": "Aplicar a regra específica resumida no capítulo, identificando veículo/usuário, circunstância, documento ou parâmetro técnico pertinente e exceção expressa; consultar a fonte vigente."
+      }
+    ]
+  }
+}
