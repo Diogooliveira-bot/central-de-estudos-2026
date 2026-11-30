@@ -352,3 +352,12 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte e projeção sincronizadas; três capítulos por modalidade preservados. Check Final e demais campos não foram alterados. M03 permanece em preparação.
 - Fonte oficial: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
 - **Backup/checkpoint do lote:** commit atômico com pai `c2fa302a534ae262045236f36c73ecf02d749823`; versões anterior e posterior ficam recuperáveis no histórico da branch. Sem publicação em produção.
+
+
+## Lote M04 — retenção infantil e regras de circulação (30/11/2026)
+- Conferidos os arts. 42–67 do CTB no texto compilado oficial e o capítulo de retenção infantil com a Resolução CONTRAN nº 819/2021 e seu Anexo, em fonte oficial do Ministério dos Transportes.
+- A RG foi ajustada para separar a regra central dos arts. 64, 65 e 67 e incluir o mapa básico dos dispositivos infantis. O CC agora explica categorias e faixas do Anexo, limites do fabricante, exceções para tipos de veículo, hipóteses de banco dianteiro, cintos traseiros de dois pontos e cuidados com airbag.
+- A norma distingue a dispensa das exigências de retenção (para as categorias enumeradas no art. 2º, § 2º) da regra geral do art. 64; em transporte remunerado individual, essa dispensa vale durante a prestação efetiva do serviço. O texto foi redigido com essa delimitação.
+- Fonte canônica e projeção sincronizadas, com sete capítulos em cada modalidade. Check Final e os demais campos protegidos não foram alterados; sem questões, Lei em Dia, imagens ou filtros. M04 permanece em preparação; a revisão dos outros módulos e a homologação final seguem pendentes.
+- Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Resolução CONTRAN 819/2021 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf
+- **Backup/checkpoint:** alterações registradas na branch do PR #425 em commits sequenciais da fonte, projeção e relatório. Nenhuma publicação em produção.
