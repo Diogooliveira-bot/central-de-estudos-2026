@@ -4,13 +4,13 @@
   "title": "Legislação de Trânsito",
   "canonical": true,
   "asOf": "2026-11-29",
-  "integrationStatus": "metadata_not_yet_wired_to_production_reader",
+  "integrationStatus": "native_reader_wired_pending_browser_homologation",
   "progressModel": {
-    "contentProgressKey": "canonical chapter id + content mode + student identity",
-    "examProgressKey": "exam id + syllabus item",
+    "contentProgressKey": "student account owner + canonical chapter ID + reading mode",
+    "examProgressKey": "exam ID + syllabus item",
     "crossExamReadingShared": true,
     "examCompletionSeparate": true,
-    "implemented": false
+    "implemented": true
   },
   "modules": [
     {
@@ -18,31 +18,31 @@
       "number": 1,
       "label": "M01",
       "title": "Disposições preliminares e conceitos",
-      "status": "content_draft_legal_review_required",
+      "status": "available",
       "chapters": [
         {
           "id": "ctb-01-cap-01",
           "number": 1,
           "title": "Campo de incidência e conceito de trânsito",
-          "status": "draft"
+          "status": "available"
         },
         {
           "id": "ctb-01-cap-02",
           "number": 2,
           "title": "Vias, segurança e competências",
-          "status": "draft"
+          "status": "available"
         },
         {
           "id": "ctb-01-cap-03",
           "number": 3,
           "title": "Alcance subjetivo e Anexo I",
-          "status": "draft"
+          "status": "available"
         },
         {
           "id": "ctb-01-cap-04",
           "number": 4,
           "title": "Leitura sistemática dos arts. 1º a 4º",
-          "status": "draft"
+          "status": "available"
         }
       ]
     },
@@ -308,5 +308,6 @@
     "IDs permanentes candidatos definidos; nenhum capítulo futuro é declarado produzido.",
     "CTB article-to-module inventory is in docs/architecture/transito-ctb-inventario-granular.json.",
     "Resolved progress semantics require runtime changes; current AMC key is edital/module local and is not shared across exam selections."
-  ]
+  ],
+  "lastReviewedAt": "2026-11-30"
 }
