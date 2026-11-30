@@ -5,49 +5,122 @@
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
   "verifiedAt": "2026-11-30",
-  "status": "content_draft_legal_review_pending",
+  "status": "pedagogical_content_expanded_legal_review_in_progress",
   "sources": [
     {
-      "title": "Lei nº 9.503/1997 — CTB compilado",
+      "title": "CTB compilado — Lei nº 9.503/1997",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
       "checkedAt": "2026-11-30",
-      "scope": "arts. 43, 46 a 67"
+      "scope": "arts. 43 e 46 a 67, Anexo I"
     }
   ],
   "legalScope": {
     "articles": [
       "43",
-      "46 a 67"
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "56-A",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67"
     ],
-    "articleProvisions": [
-      "Arts. 43",
-      "Arts. 46 a 67"
+    "coverageMap": [
+      [
+        "43",
+        "cap-01"
+      ],
+      [
+        "46–50",
+        "cap-02"
+      ],
+      [
+        "51–53",
+        "cap-03"
+      ],
+      [
+        "54–57",
+        "cap-04"
+      ],
+      [
+        "58–62",
+        "cap-05"
+      ],
+      [
+        "63–67",
+        "cap-06"
+      ]
     ],
-    "note": "Escopo do módulo organizado pela biblioteca compartilhada; regras específicas de infrações e procedimentos são estudadas nos módulos próprios."
+    "statusNotes": [
+      "56 e 56-A vetados",
+      "63 vetado",
+      "66 vetado"
+    ],
+    "note": "Art. 44-A é tratado no M03; redações vetadas são identificadas, não ensinadas como vigentes."
   },
   "review": [
     {
       "id": "ctb-04-cap-01",
       "title": "Velocidade compatível e redução",
-      "html": "<section><p>A velocidade deve ser compatível com as condições da via, do veículo, do clima, da circulação e da visibilidade. Mesmo dentro do limite indicado, o condutor pode precisar reduzir ou parar para preservar a segurança. O limite máximo não é uma meta obrigatória de velocidade.<p><strong>Exemplo rodoviário:</strong> chuva intensa, baixa visibilidade ou fluxo congestionado pode exigir velocidade inferior ao máximo regulamentado.</p><p>Ao aproximar-se de interseção, o condutor deve demonstrar prudência especial, transitando em velocidade moderada para poder parar com segurança.</p></p></section>",
+      "html": "O limite máximo da via é um teto, não uma velocidade obrigatória. Chuva, visibilidade, carga e movimento podem exigir redução. Antes de frear, confira se a redução não surpreende quem vem atrás, salvo perigo iminente.<p><strong>Exemplo:</strong> numa aproximação de trecho alagado, a velocidade segura pode ficar abaixo da placa.</p><p><strong>Referências oficiais:</strong> CTB, Art. 43.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
       "references": [
-        "CTB, 43; 46 a 67."
+        "Art. 43."
       ]
     },
     {
       "id": "ctb-04-cap-02",
-      "title": "Manobras, conversões e marcha a ré",
-      "html": "<section><p>Toda manobra deve ser precedida de verificação e sinalização clara, feita com antecedência. Mudança de direção, conversão, retorno e deslocamento lateral obedecem a regras próprias de posição, sinalização e segurança. A marcha a ré só pode ser usada na distância necessária a pequenas manobras, sem causar risco à segurança.<p><strong>Exemplo:</strong> para converter à direita, o condutor deve aproximar-se do bordo adequado e sinalizar; se houver ciclista ou pedestre, a manobra deve preservar a segurança deles.</p><p><strong>Pegadinha:</strong> sinalizar não torna lícita uma manobra que não possa ser feita com segurança.</p></p></section>",
+      "title": "Imobilização, parada, carga e estacionamento",
+      "html": "Emergência exige sinalização imediata. Parada e estacionamento são diferentes: quando estacionamento é proibido, a parada só dura o embarque ou desembarque e não pode interromper o fluxo. Carga e descarga é considerada estacionamento.<p><strong>Exemplo:</strong> caminhão parado para descarregar fica sujeito à regulamentação de estacionamento e ao posicionamento exigido.</p><p><strong>Referências oficiais:</strong> CTB, Arts. 46 a 50.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
       "references": [
-        "CTB, 43; 46 a 67."
+        "Arts. 46 a 50."
       ]
     },
     {
       "id": "ctb-04-cap-03",
-      "title": "Regras por tipo de usuário e condição",
-      "html": "<section><p>O CTB disciplina circulação de pedestres, ciclistas, motocicletas, veículos de tração animal e transporte coletivo, além de condutas em túneis, pontes, acostamentos e situações de emergência. O condutor deve manter distância de segurança lateral e frontal e observar a preferência legal dos usuários vulneráveis. O acostamento não é faixa regular de circulação; seu uso depende das situações previstas no Código.<p><strong>Fiscalização:</strong> numa abordagem, distinguir a regra de circulação violada dos requisitos de sinalização, competência e enquadramento. O estudo deste módulo cobre conduta e regras gerais; tipificação e penalidades são tratadas nos módulos de infrações.</p></p></section>",
+      "title": "Condomínios, tração animal e condução de animais",
+      "html": "Em vias internas de condomínios autônomos, o condomínio custeia a implantação e manutenção da sinalização, mas o projeto precisa ser aprovado pelo órgão com circunscrição. Veículos de tração animal e animais conduzidos têm regras de posicionamento para não obstruir a via.<p><strong>Pegadinha:</strong> a administração do condomínio não substitui a aprovação do órgão de trânsito.</p><p><strong>Referências oficiais:</strong> CTB, Arts. 51 a 53.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
       "references": [
-        "CTB, 43; 46 a 67."
+        "Arts. 51 a 53."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-04",
+      "title": "Motocicletas, ciclomotores e dispositivos vetados",
+      "html": "Condutores e passageiros de motocicletas devem usar capacete e proteção; o passageiro ocupa carro lateral ou assento suplementar. Ciclomotores seguem pela direita e não podem circular em via de trânsito rápido nem em calçada urbana.<p><strong>Importante:</strong> arts. 56 e 56-A estão vetados; não ensinam uma proibição vigente de circular entre faixas.</p><p><strong>Referências oficiais:</strong> CTB, Arts. 54 a 57.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "Arts. 54 a 57."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-05",
+      "title": "Bicicletas, classificação viária e limites de velocidade",
+      "html": "A bicicleta deve usar ciclovia, ciclofaixa ou acostamento quando disponíveis e utilizáveis. Sem alternativa, em vias urbanas e rurais de pista dupla, segue no bordo no mesmo sentido, com preferência sobre automotores. Os limites sem placa dependem da classificação da via.<p><strong>Memorize:</strong> primeiro identifique a via; depois o veículo; então aplique o limite.</p><p><strong>Referências oficiais:</strong> CTB, Arts. 58 a 62 e Anexo I.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "Arts. 58 a 62 e Anexo I."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-06",
+      "title": "Crianças, cinto e competições em via aberta",
+      "html": "Crianças com menos de dez anos e menos de 1,45 m devem viajar no banco traseiro em dispositivo adequado, ressalvadas exceções do CONTRAN. O cinto é obrigatório em todas as vias. Competição esportiva em via aberta exige autorização prévia e garantias.<p><strong>Vigência:</strong> art. 63 é vetado; art. 66 também. Não há regra vigente nesses artigos para memorizar.</p><p><strong>Referências oficiais:</strong> CTB, Arts. 63 a 67.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "Arts. 63 a 67."
       ]
     }
   ],
@@ -55,39 +128,70 @@
     {
       "id": "ctb-04-cap-01",
       "title": "Velocidade compatível e redução",
-      "html": "<section><p>A velocidade deve ser compatível com as condições da via, do veículo, do clima, da circulação e da visibilidade. Mesmo dentro do limite indicado, o condutor pode precisar reduzir ou parar para preservar a segurança. O limite máximo não é uma meta obrigatória de velocidade.<p><strong>Exemplo rodoviário:</strong> chuva intensa, baixa visibilidade ou fluxo congestionado pode exigir velocidade inferior ao máximo regulamentado.</p><p>Ao aproximar-se de interseção, o condutor deve demonstrar prudência especial, transitando em velocidade moderada para poder parar com segurança.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "html": "<p>O art. 43 exige observação constante das condições físicas da via, do veículo e da carga, do clima e da intensidade do trânsito, sempre obedecendo ao limite máximo. O condutor não deve obstruir a marcha normal sem justificativa por velocidade anormalmente reduzida; antes de reduzir, deve certificar-se de que pode fazê-lo sem risco ou inconveniente, salvo perigo iminente, e sinalizar a manobra de forma clara e antecipada.</p><p>A norma concilia dois deveres: não exceder o máximo e escolher velocidade compatível com as circunstâncias. Cumprir a placa não exonera o condutor quando o contexto impõe redução adicional. Por outro lado, circular muito abaixo do fluxo sem causa justificada pode criar risco e obstrução.</p><p><strong>Cenário PRF:</strong> ao analisar condução em neblina, não basta comparar o velocímetro com a placa. Registre visibilidade, aderência, volume de tráfego, carga e manobra de redução. A exceção de perigo iminente explica frenagem súbita apenas quando o risco a exige.</p><p><strong>Referências oficiais:</strong> CTB, art. 43.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
       "references": [
-        "CTB, 43; 46 a 67."
+        "Art. 43."
       ]
     },
     {
       "id": "ctb-04-cap-02",
-      "title": "Manobras, conversões e marcha a ré",
-      "html": "<section><p>Toda manobra deve ser precedida de verificação e sinalização clara, feita com antecedência. Mudança de direção, conversão, retorno e deslocamento lateral obedecem a regras próprias de posição, sinalização e segurança. A marcha a ré só pode ser usada na distância necessária a pequenas manobras, sem causar risco à segurança.<p><strong>Exemplo:</strong> para converter à direita, o condutor deve aproximar-se do bordo adequado e sinalizar; se houver ciclista ou pedestre, a manobra deve preservar a segurança deles.</p><p><strong>Pegadinha:</strong> sinalizar não torna lícita uma manobra que não possa ser feita com segurança.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "title": "Imobilização, parada, carga e estacionamento",
+      "html": "<p>O art. 46 trata da imobilização temporária no leito viário em emergência: deve haver sinalização de advertência imediata na forma do CONTRAN. O art. 47 permite, onde o estacionamento é proibido, apenas parada pelo tempo indispensável ao embarque/desembarque, desde que não interrompa ou perturbe fluxo veicular ou circulação de pedestres; seu parágrafo único qualifica carga/descarga como estacionamento, sujeita à regulamentação do órgão com circunscrição.</p><p>O art. 48 exige que paradas, operações de carga/descarga e estacionamentos se posicionem no sentido do fluxo, paralelamente ao bordo e junto à guia, salvo exceções sinalizadas. Em via com acostamento, devem ficar fora da pista. Veículo motorizado de duas rodas estaciona perpendicularmente à guia, salvo sinalização diversa. Estacionamento sem abandono do condutor só ocorre nos locais previstos ou regulamentados por sinalização específica.</p><p>O art. 49 impede abrir/deixar aberta a porta ou desembarcar sem verificar perigo; embarque/desembarque ocorre do lado da calçada, exceto para o condutor. O art. 50 submete faixas laterais de domínio e áreas adjacentes a estradas/rodovias às condições de segurança estabelecidas pelo órgão competente.</p><p><strong>Comparação:</strong> emergência involuntária (art. 46) demanda sinalização; parada permitida (art. 47) limita tempo e exige não perturbar; carga/descarga conta como estacionamento; posição e local dependem dos arts. 48 e 50.</p><p><strong>Referências oficiais:</strong> CTB, arts. 46 a 50.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
       "references": [
-        "CTB, 43; 46 a 67."
+        "Arts. 46 a 50."
       ]
     },
     {
       "id": "ctb-04-cap-03",
-      "title": "Regras por tipo de usuário e condição",
-      "html": "<section><p>O CTB disciplina circulação de pedestres, ciclistas, motocicletas, veículos de tração animal e transporte coletivo, além de condutas em túneis, pontes, acostamentos e situações de emergência. O condutor deve manter distância de segurança lateral e frontal e observar a preferência legal dos usuários vulneráveis. O acostamento não é faixa regular de circulação; seu uso depende das situações previstas no Código.<p><strong>Fiscalização:</strong> numa abordagem, distinguir a regra de circulação violada dos requisitos de sinalização, competência e enquadramento. O estudo deste módulo cobre conduta e regras gerais; tipificação e penalidades são tratadas nos módulos de infrações.</p></p><p><strong>Enfoque PRF:</strong> em situação de fiscalização, identifique primeiro o dispositivo de conduta, depois o órgão competente e a circunscrição; aplique eventuais exceções somente quando seus requisitos estiverem presentes.</p></section>",
+      "title": "Condomínios, tração animal e condução de animais",
+      "html": "<p>O art. 51 disciplina a sinalização regulamentadora em vias internas de condomínios constituídos por unidades autônomas: implantação e manutenção correm às expensas do condomínio, após aprovação do projeto pelo órgão ou entidade com circunscrição sobre a via. Assim, a responsabilidade financeira do condomínio não lhe dá competência para aprovar por conta própria a sinalização regulamentadora.</p><p>O art. 52 manda conduzir veículos de tração animal pela direita, junto à guia ou acostamento se não houver faixa especial, obedecendo no que couber às normas de circulação e às regras do órgão com circunscrição. O art. 53 exige que animais isolados ou em grupo circulem conduzidos por guia; rebanhos devem ser divididos em grupos moderados, separados para não obstruir o trânsito, e animais na pista devem permanecer junto ao bordo.</p><p><strong>Aplicação municipal:</strong> o órgão com circunscrição aprova projeto de sinalização interna e pode estabelecer regras complementares. O agente distingue a obrigação do condomínio, a conduta do condutor/guia e a competência administrativa do órgão.</p><p><strong>Referências oficiais:</strong> CTB, arts. 51 a 53.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
       "references": [
-        "CTB, 43; 46 a 67."
+        "Arts. 51 a 53."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-04",
+      "title": "Motocicletas, ciclomotores e dispositivos vetados",
+      "html": "<p>O art. 54 condiciona a circulação de motocicletas, motonetas e ciclomotores ao uso de capacete com viseira ou óculos protetores, às duas mãos no guidom e a vestuário de proteção nas especificações do CONTRAN. O art. 55 exige do passageiro capacete, transporte em carro lateral ou assento suplementar atrás do condutor e vestuário de proteção regulamentar.</p><p>Os arts. 56 e 56-A estão vetados. É incorreto tratar a redação proposta nesses artigos como norma vigente, inclusive para afirmar uma autorização ou proibição específica de circulação entre filas com base nesses dispositivos. A conduta concreta ainda pode se sujeitar a regras gerais e sinalização.</p><p>O art. 57 determina que ciclomotores circulem pela direita, preferencialmente no centro da faixa mais à direita ou no bordo quando não houver acostamento/faixa própria; proíbe trânsito rápido e calçada urbana. Se a faixa da direita for exclusiva de outro tipo de veículo, o ciclomotor usa a faixa adjacente.</p><p><strong>Fiscalização:</strong> a falta de capacete, a posição do passageiro e a circulação em local proibido são fatos distintos e exigem enquadramentos próprios. Não confundir ciclomotor com motocicleta nem aplicar aos dois uma regra sem verificar a definição legal.</p><p><strong>Referências oficiais:</strong> CTB, arts. 54 a 57.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "Arts. 54 a 57."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-05",
+      "title": "Bicicletas, classificação viária e limites de velocidade",
+      "html": "<p>O art. 58 dá preferência à circulação da bicicleta em ciclovia, ciclofaixa ou acostamento. Se não existirem ou não puderem ser utilizados, nas vias urbanas e rurais de pista dupla a bicicleta pode seguir pelo bordo da pista, no mesmo sentido regulamentado, com preferência sobre os veículos automotores. O parágrafo único permite sentido contrário somente se a autoridade com circunscrição autorizar e o trecho tiver ciclofaixa. O art. 59 permite bicicleta em passeio apenas quando autorizada e devidamente sinalizada.</p><p>O art. 60 classifica vias urbanas como trânsito rápido, arterial, coletora e local; vias rurais como rodovias e estradas. Rodovia é via rural pavimentada; estrada, não pavimentada (Anexo I). A classe importa para a velocidade sem sinalização do art. 61.</p><table><thead><tr><th>Via sem sinalização regulamentadora</th><th>Limite máximo geral</th></tr></thead><tbody><tr><td>Trânsito rápido / arterial / coletora / local</td><td>80 / 60 / 40 / 30 km/h</td></tr><tr><td>Rodovia pista dupla: automóvel, camioneta, caminhonete, motocicleta</td><td>110 km/h</td></tr><tr><td>Rodovia pista dupla: demais veículos</td><td>90 km/h</td></tr><tr><td>Rodovia pista simples: automóvel, camioneta, caminhonete, motocicleta</td><td>100 km/h</td></tr><tr><td>Rodovia pista simples: demais veículos</td><td>90 km/h</td></tr><tr><td>Estrada</td><td>60 km/h</td></tr></tbody></table><p>O art. 61 prioriza o limite sinalizado, que pode ser superior ou inferior ao padrão legal por regulamentação do órgão com circunscrição. O art. 62 fixa velocidade mínima não inferior à metade da máxima, respeitadas as condições operacionais e da via. Art. 43 exige velocidade compatível; não se aplica a mínima mecanicamente quando condições de segurança exigem menor velocidade.</p><p><strong>Fiscalização rodoviária:</strong> sem sinal regulamentadora, confira classificação de rodovia (pista simples ou dupla) e espécie do veículo. A placa válida substitui o padrão subsidiário do art. 61, mas o condutor ainda deve ajustar a velocidade à segurança.</p><p><strong>Referências oficiais:</strong> CTB, arts. 58 a 62 e Anexo I.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "Arts. 58 a 62 e Anexo I."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-06",
+      "title": "Crianças, cinto e competições em via aberta",
+      "html": "<p>Os arts. 63 e 66 estão vetados, sem comando normativo vigente. O art. 64 obriga transportar no banco traseiro crianças com idade inferior a dez anos que não tenham atingido 1,45 m, em dispositivo adequado à idade, peso e altura, salvo exceções para tipos específicos de veículos regulamentadas pelo CONTRAN. O parágrafo único autoriza o Conselho a disciplinar uso excepcional de retenção no banco dianteiro e especificações técnicas.</p><p>O art. 65 torna obrigatório o cinto para condutor e passageiros em todas as vias do território nacional, salvo situações regulamentadas pelo CONTRAN. A obrigação não se restringe a rodovias; a exceção exige previsão regulamentar concreta.</p><p>O art. 67 exige permissão prévia da autoridade com circunscrição para provas e competições desportivas em via aberta, inclusive ensaios. Requisitos cumulativos: autorização expressa da confederação ou entidade estadual filiada; caução ou fiança para danos materiais à via; contrato de seguro contra riscos e sinistros em favor de terceiros; e recolhimento prévio dos custos operacionais. A autoridade arbitra os valores mínimos da garantia e do seguro. A Lei 14.599/2023 atualizou a redação do inciso III.</p><p><strong>Caso prático:</strong> corrida organizada em avenida não se regulariza apenas com autorização de uso do espaço público; é necessária a permissão de trânsito e o atendimento de todos os requisitos do art. 67.</p><p><strong>Referências oficiais:</strong> CTB, arts. 63 a 67.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "Arts. 63 a 67."
       ]
     }
   ],
   "reviewCheckItems": [
-    "Explique com suas palavras o núcleo de velocidade, manobras e demais regras de circulação.",
-    "Dê um exemplo prático de aplicação dos arts. 43 e 46 a 67.",
-    "Qual exceção ou distinção do módulo exige atenção para não generalizar a regra?"
+    "Em quais condições o limite sinalizado pode ser seguro e quando a situação exige velocidade menor?",
+    "Como os arts. 46–49 distinguem emergência, parada, carga/descarga, estacionamento e desembarque?",
+    "Quais regras específicas valem para ciclomotores e quais artigos sobre motocicletas estão vetados?",
+    "Que sequência deve ser usada para calcular o limite sem placa conforme art. 61?",
+    "Quais requisitos de idade, altura, cinto e dispositivo de retenção decorrem dos arts. 64 e 65?",
+    "Quais exigências cumulativas do art. 67 devem ser cumpridas antes de competição em via aberta?"
   ],
   "reviewCheck": {
     "title": "Check Final de Compreensão",
     "items": [
-      "Explique com suas palavras o núcleo de velocidade, manobras e demais regras de circulação.",
-      "Dê um exemplo prático de aplicação dos arts. 43 e 46 a 67.",
-      "Qual exceção ou distinção do módulo exige atenção para não generalizar a regra?"
-    ]
+      "Em quais condições o limite sinalizado pode ser seguro e quando a situação exige velocidade menor?",
+      "Como os arts. 46–49 distinguem emergência, parada, carga/descarga, estacionamento e desembarque?",
+      "Quais regras específicas valem para ciclomotores e quais artigos sobre motocicletas estão vetados?",
+      "Que sequência deve ser usada para calcular o limite sem placa conforme art. 61?",
+      "Quais requisitos de idade, altura, cinto e dispositivo de retenção decorrem dos arts. 64 e 65?",
+      "Quais exigências cumulativas do art. 67 devem ser cumpridas antes de competição em via aberta?"
+    ],
+    "scope": "Revisão Guiada — M04"
   }
 }
