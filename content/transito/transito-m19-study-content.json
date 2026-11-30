@@ -1,0 +1,115 @@
+{
+  "id": "ctb-19",
+  "uid": "transito-ctb-19",
+  "title": "Processo administrativo de trânsito",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "280",
+      "281",
+      "281-A",
+      "282",
+      "282-A",
+      "283",
+      "284",
+      "285",
+      "286",
+      "287",
+      "288",
+      "289",
+      "289-A",
+      "290"
+    ],
+    "coverageMap": [
+      [
+        "280–282-A",
+        "cap-01"
+      ],
+      [
+        "283–287",
+        "cap-02"
+      ],
+      [
+        "288–290",
+        "cap-03"
+      ]
+    ],
+    "note": "Distribuição por faixa conforme inventário granular. Exige conferência jurídica dispositivo a dispositivo antes de marcar módulo como aprovado."
+  },
+  "review": [
+    {
+      "id": "ctb-19-cap-01",
+      "title": "Auto de infração e consistência",
+      "html": "<section><h3>Auto de infração e consistência</h3><p>O art.280 define elementos do auto: tipificação, local, data/hora, identificação do veículo e do agente/equipamento, além de dados do condutor quando possível. A assinatura do infrator não é requisito de validade se ele não puder ou não quiser assinar. O auto pode ser eletrônico conforme regulamentação. A autoridade aprecia consistência e regularidade; auto inconsistente ou irregular deve ser arquivado, e a expedição da notificação de autuação segue prazo decadencial de 30 dias (art.281). A descrição deve permitir entender a conduta e exercer defesa; não basta copiar o código sem circunstâncias exigidas.</p><p><strong>Na prova:</strong> localize o verbo do tipo, os elementos de fato, sujeito responsável e consequência expressamente prevista.</p><p><strong>Referências:</strong> Art.280 separa constatação, lavratura e assinatura. O agente competente pode comprovar infração por declaração, equipamento ou meio tecnológico regulamentado. Art.281 determina análise pela autoridade: consistência e regularidade, arquivamento do auto irregular/inconsistente e prazo de 30 dias para expedir notificação de autuação. Art.281-A estabelece prazo para defesa prévia não inferior a 30 dias. Notificação é expedida, não necessariamente recebida, no prazo legal. Erro essencial que prejudique tipificação/defesa não se confunde com inexatidão material sanável. Referências: CTB, arts. 280–282-A. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "Art.280 separa constatação, lavratura e assinatura. O agente competente pode comprovar infração por declaração, equipamento ou meio tecnológico regulamentado. Art.281 determina análise pela autoridade: consistência e regularidade, arquivamento do auto irregular/inconsistente e prazo de 30 dias para expedir notificação de autuação. Art.281-A estabelece prazo para defesa prévia não inferior a 30 dias. Notificação é expedida, não necessariamente recebida, no prazo legal. Erro essencial que prejudique tipificação/defesa não se confunde com inexatidão material sanável. Referências: CTB, arts. 280–282-A."
+      ]
+    },
+    {
+      "id": "ctb-19-cap-02",
+      "title": "Notificações, defesa e pagamento",
+      "html": "<section><h3>Notificações, defesa e pagamento</h3><p>Arts.282–287 tratam de notificação da penalidade, formas de comunicação, desconto e pagamento, defesa e recurso. A notificação deve ser encaminhada ao proprietário ou condutor responsável conforme a etapa e a infração. O proprietário tem dever de manter endereço atualizado; devolução por desatualização pode produzir efeitos previstos em lei. O pagamento com desconto legal não elimina automaticamente o direito de defesa; opções de reconhecimento e desconto pelo sistema eletrônico seguem condições específicas. Defesa da autuação e recurso contra penalidade são fases diferentes, com prazos e destinatários próprios.</p><p><strong>Na prova:</strong> localize o verbo do tipo, os elementos de fato, sujeito responsável e consequência expressamente prevista.</p><p><strong>Referências:</strong> A notificação da penalidade tem prazo legal de expedição (180 dias, ou 360 quando houver defesa prévia, nos termos do art.282, § 6º). O art.282-A permite notificação eletrônica quando o proprietário adere ao sistema, com regras de ciência e desconto. Art.284 prevê desconto de 20% até vencimento; o sistema de notificação eletrônica pode oferecer 40% se o usuário reconhece a infração e renuncia à defesa/recurso, sob condições legais. Art.285 disciplina efeito e encaminhamento de recurso; arts.286–287 regulam pagamento e recursos por competência. A adesão não deve ser confundida com notificação obrigatória universal por aplicativo. Referências: CTB, arts. 282–287. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "A notificação da penalidade tem prazo legal de expedição (180 dias, ou 360 quando houver defesa prévia, nos termos do art.282, § 6º). O art.282-A permite notificação eletrônica quando o proprietário adere ao sistema, com regras de ciência e desconto. Art.284 prevê desconto de 20% até vencimento; o sistema de notificação eletrônica pode oferecer 40% se o usuário reconhece a infração e renuncia à defesa/recurso, sob condições legais. Art.285 disciplina efeito e encaminhamento de recurso; arts.286–287 regulam pagamento e recursos por competência. A adesão não deve ser confundida com notificação obrigatória universal por aplicativo. Referências: CTB, arts. 282–287."
+      ]
+    },
+    {
+      "id": "ctb-19-cap-03",
+      "title": "Recursos, instâncias e encerramento",
+      "html": "<section><h3>Recursos, instâncias e encerramento</h3><p>A defesa prévia é apreciada antes da penalidade; recurso à JARI contesta penalidade aplicada pelo órgão autuador; recursos subsequentes seguem arts.288–289 conforme órgão e matéria. A legitimidade e instância variam: CONTRAN, CETRAN/CONTRANDIFE ou colegiado federal nos casos previstos. O art.290 define quando se encerra a instância administrativa, inclusive julgamento final e decurso de prazo sem recurso. A administração deve assegurar contraditório e ampla defesa, motivar decisão e evitar duplicação de instâncias fora do Código. O prazo para recurso de multa não pode ser inferior a 30 dias, contado conforme a notificação.</p><p><strong>Na prova:</strong> localize o verbo do tipo, os elementos de fato, sujeito responsável e consequência expressamente prevista.</p><p><strong>Referências:</strong> A JARI não é etapa de defesa prévia: julga recurso contra penalidade, enquanto a defesa prévia é dirigida à autoridade que analisa o auto. Recursos têm efeito suspensivo nas hipóteses legais e julgamento em prazos previstos, mas o atraso não gera automaticamente nulidade salvo previsão legal. O art.289 organiza instância superior de acordo com a autoridade que aplicou a penalidade. Art.289-A exige disponibilização de dados e decisões em sistemas nacionais nos termos legais. O encerramento do processo pelo art.290 permite exigibilidade, respeitados os efeitos de eventual ação judicial. Referências: CTB, arts. 285–290-A. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "A JARI não é etapa de defesa prévia: julga recurso contra penalidade, enquanto a defesa prévia é dirigida à autoridade que analisa o auto. Recursos têm efeito suspensivo nas hipóteses legais e julgamento em prazos previstos, mas o atraso não gera automaticamente nulidade salvo previsão legal. O art.289 organiza instância superior de acordo com a autoridade que aplicou a penalidade. Art.289-A exige disponibilização de dados e decisões em sistemas nacionais nos termos legais. O encerramento do processo pelo art.290 permite exigibilidade, respeitados os efeitos de eventual ação judicial. Referências: CTB, arts. 285–290-A."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-19-cap-01",
+      "title": "1. Auto de infração e consistência",
+      "html": "<p>Art.280 separa constatação, lavratura e assinatura. O agente competente pode comprovar infração por declaração, equipamento ou meio tecnológico regulamentado. Art.281 determina análise pela autoridade: consistência e regularidade, arquivamento do auto irregular/inconsistente e prazo de 30 dias para expedir notificação de autuação. Art.281-A estabelece prazo para defesa prévia não inferior a 30 dias. Notificação é expedida, não necessariamente recebida, no prazo legal. Erro essencial que prejudique tipificação/defesa não se confunde com inexatidão material sanável. Referências: CTB, arts. 280–282-A.</p><p><strong>Leitura sistemática:</strong> aplique o texto vigente, distinguindo elementos objetivos, sujeito ativo/responsável, exceções e consequência. O enquadramento deve corresponder ao fato provado e à competência do órgão fiscalizador.</p><p><strong>Referências oficiais:</strong> Art.280 separa constatação, lavratura e assinatura. O agente competente pode comprovar infração por declaração, equipamento ou meio tecnológico regulamentado. Art.281 determina análise pela autoridade: consistência e regularidade, arquivamento do auto irregular/inconsistente e prazo de 30 dias para expedir notificação de autuação. Art.281-A estabelece prazo para defesa prévia não inferior a 30 dias. Notificação é expedida, não necessariamente recebida, no prazo legal. Erro essencial que prejudique tipificação/defesa não se confunde com inexatidão material sanável. Referências: CTB, arts. 280–282-A.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "Art.280 separa constatação, lavratura e assinatura. O agente competente pode comprovar infração por declaração, equipamento ou meio tecnológico regulamentado. Art.281 determina análise pela autoridade: consistência e regularidade, arquivamento do auto irregular/inconsistente e prazo de 30 dias para expedir notificação de autuação. Art.281-A estabelece prazo para defesa prévia não inferior a 30 dias. Notificação é expedida, não necessariamente recebida, no prazo legal. Erro essencial que prejudique tipificação/defesa não se confunde com inexatidão material sanável. Referências: CTB, arts. 280–282-A."
+      ]
+    },
+    {
+      "id": "ctb-19-cap-02",
+      "title": "2. Notificações, defesa e pagamento",
+      "html": "<p>A notificação da penalidade tem prazo legal de expedição (180 dias, ou 360 quando houver defesa prévia, nos termos do art.282, § 6º). O art.282-A permite notificação eletrônica quando o proprietário adere ao sistema, com regras de ciência e desconto. Art.284 prevê desconto de 20% até vencimento; o sistema de notificação eletrônica pode oferecer 40% se o usuário reconhece a infração e renuncia à defesa/recurso, sob condições legais. Art.285 disciplina efeito e encaminhamento de recurso; arts.286–287 regulam pagamento e recursos por competência. A adesão não deve ser confundida com notificação obrigatória universal por aplicativo. Referências: CTB, arts. 282–287.</p><p><strong>Leitura sistemática:</strong> aplique o texto vigente, distinguindo elementos objetivos, sujeito ativo/responsável, exceções e consequência. O enquadramento deve corresponder ao fato provado e à competência do órgão fiscalizador.</p><p><strong>Referências oficiais:</strong> A notificação da penalidade tem prazo legal de expedição (180 dias, ou 360 quando houver defesa prévia, nos termos do art.282, § 6º). O art.282-A permite notificação eletrônica quando o proprietário adere ao sistema, com regras de ciência e desconto. Art.284 prevê desconto de 20% até vencimento; o sistema de notificação eletrônica pode oferecer 40% se o usuário reconhece a infração e renuncia à defesa/recurso, sob condições legais. Art.285 disciplina efeito e encaminhamento de recurso; arts.286–287 regulam pagamento e recursos por competência. A adesão não deve ser confundida com notificação obrigatória universal por aplicativo. Referências: CTB, arts. 282–287.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "A notificação da penalidade tem prazo legal de expedição (180 dias, ou 360 quando houver defesa prévia, nos termos do art.282, § 6º). O art.282-A permite notificação eletrônica quando o proprietário adere ao sistema, com regras de ciência e desconto. Art.284 prevê desconto de 20% até vencimento; o sistema de notificação eletrônica pode oferecer 40% se o usuário reconhece a infração e renuncia à defesa/recurso, sob condições legais. Art.285 disciplina efeito e encaminhamento de recurso; arts.286–287 regulam pagamento e recursos por competência. A adesão não deve ser confundida com notificação obrigatória universal por aplicativo. Referências: CTB, arts. 282–287."
+      ]
+    },
+    {
+      "id": "ctb-19-cap-03",
+      "title": "3. Recursos, instâncias e encerramento",
+      "html": "<p>A JARI não é etapa de defesa prévia: julga recurso contra penalidade, enquanto a defesa prévia é dirigida à autoridade que analisa o auto. Recursos têm efeito suspensivo nas hipóteses legais e julgamento em prazos previstos, mas o atraso não gera automaticamente nulidade salvo previsão legal. O art.289 organiza instância superior de acordo com a autoridade que aplicou a penalidade. Art.289-A exige disponibilização de dados e decisões em sistemas nacionais nos termos legais. O encerramento do processo pelo art.290 permite exigibilidade, respeitados os efeitos de eventual ação judicial. Referências: CTB, arts. 285–290-A.</p><p><strong>Leitura sistemática:</strong> aplique o texto vigente, distinguindo elementos objetivos, sujeito ativo/responsável, exceções e consequência. O enquadramento deve corresponder ao fato provado e à competência do órgão fiscalizador.</p><p><strong>Referências oficiais:</strong> A JARI não é etapa de defesa prévia: julga recurso contra penalidade, enquanto a defesa prévia é dirigida à autoridade que analisa o auto. Recursos têm efeito suspensivo nas hipóteses legais e julgamento em prazos previstos, mas o atraso não gera automaticamente nulidade salvo previsão legal. O art.289 organiza instância superior de acordo com a autoridade que aplicou a penalidade. Art.289-A exige disponibilização de dados e decisões em sistemas nacionais nos termos legais. O encerramento do processo pelo art.290 permite exigibilidade, respeitados os efeitos de eventual ação judicial. Referências: CTB, arts. 285–290-A.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "A JARI não é etapa de defesa prévia: julga recurso contra penalidade, enquanto a defesa prévia é dirigida à autoridade que analisa o auto. Recursos têm efeito suspensivo nas hipóteses legais e julgamento em prazos previstos, mas o atraso não gera automaticamente nulidade salvo previsão legal. O art.289 organiza instância superior de acordo com a autoridade que aplicou a penalidade. Art.289-A exige disponibilização de dados e decisões em sistemas nacionais nos termos legais. O encerramento do processo pelo art.290 permite exigibilidade, respeitados os efeitos de eventual ação judicial. Referências: CTB, arts. 285–290-A."
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Quais elementos essenciais do auto de infração estão no art. 280?",
+      "Qual o prazo de expedição da notificação de autuação e o prazo mínimo para defesa prévia?",
+      "Como se diferenciam defesa prévia, recurso à JARI e recurso à instância superior?",
+      "Quando a notificação eletrônica depende de adesão do proprietário?",
+      "Quais situações encerram a instância administrativa?"
+    ],
+    "scope": "Revisão Guiada — M19"
+  },
+  "reviewCheckItems": [
+    "Quais elementos essenciais do auto de infração estão no art. 280?",
+    "Qual o prazo de expedição da notificação de autuação e o prazo mínimo para defesa prévia?",
+    "Como se diferenciam defesa prévia, recurso à JARI e recurso à instância superior?",
+    "Quando a notificação eletrônica depende de adesão do proprietário?",
+    "Quais situações encerram a instância administrativa?"
+  ]
+}
