@@ -16,7 +16,11 @@
   ],
   "legalScope": {
     "articles": [
+      "42",
       "43",
+      "44",
+      "44-A",
+      "45",
       "46",
       "47",
       "48",
@@ -42,6 +46,10 @@
       "67"
     ],
     "coverageMap": [
+      [
+        "42–45",
+        "cap-07"
+      ],
       [
         "43",
         "cap-01"
@@ -72,7 +80,7 @@
       "63 vetado",
       "66 vetado"
     ],
-    "note": "Art. 44-A é tratado no M03; redações vetadas são identificadas, não ensinadas como vigentes."
+    "note": "Arts. 42 a 45 tratam de prudência ao aproximar cruzamentos, conversão à direita diante de vermelho quando houver sinalização autorizadora, e proibição de entrar em cruzamento sem espaço de saída. Dispositivos vetados permanecem identificados como não vigentes."
   },
   "review": [
     {
@@ -121,6 +129,14 @@
       "html": "Crianças com menos de dez anos e menos de 1,45 m devem viajar no banco traseiro em dispositivo adequado, ressalvadas exceções do CONTRAN. O cinto é obrigatório em todas as vias. Competição esportiva em via aberta exige autorização prévia e garantias.<p><strong>Vigência:</strong> art. 63 é vetado; art. 66 também. Não há regra vigente nesses artigos para memorizar.</p><p><strong>Referências oficiais:</strong> CTB, Arts. 63 a 67.; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
       "references": [
         "Arts. 63 a 67."
+      ]
+    },
+    {
+      "id": "ctb-04-cap-07",
+      "title": "Aproximação de cruzamentos e conversão",
+      "html": "<section><h3>Aproximação de cruzamentos e conversão</h3><p>Mesmo com sinal verde, o condutor não deve entrar num cruzamento se a fila à frente pode fazê-lo parar no meio e bloquear a passagem transversal (art. 45). Ao aproximar-se de qualquer cruzamento, deve demonstrar prudência especial e reduzir a velocidade para poder parar com segurança (art. 44).</p><p>A conversão à direita diante do vermelho é permitida somente no local sinalizado para essa conversão (art. 44-A). Sem a sinalização autorizadora, o vermelho continua impedindo a passagem. A regra vale mesmo que a via pareça livre.</p><p><strong>Exemplo:</strong> em avenida urbana, o semáforo abre, mas o congestionamento ocupa o cruzamento; aguardar antes da faixa evita bloqueá-lo. Em outra esquina, só se converte à direita no vermelho se houver sinalização que autorize.</p><p><strong>Referências:</strong> CTB, arts. 42 a 45 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 42 a 45."
       ]
     }
   ],
@@ -172,6 +188,14 @@
       "references": [
         "Arts. 63 a 67."
       ]
+    },
+    {
+      "id": "ctb-04-cap-07",
+      "title": "Cruzamentos: cautela, fluxo e exceção da conversão à direita",
+      "html": "<p>O art. 42 proíbe freada brusca, salvo por razões de segurança. O art. 43 exige que a velocidade seja compatível com as condições e que reduções sejam indicadas oportunamente; as duas regras se complementam: reação abrupta é excepcionalmente admissível para evitar perigo, mas a condução deve antecipar riscos.</p><p>O art. 44 impõe prudência especial na aproximação de cruzamento, com velocidade moderada que permita parar com segurança e ceder passagem a pedestres e veículos com preferência. O art. 45 veda ingressar em interseção quando a circulação à frente puder obrigar o veículo a imobilizar-se no interior, ainda que o semáforo esteja verde. O dever protege o fluxo transversal e não depende de o cruzamento já estar completamente bloqueado.</p><p>O art. 44-A excepciona a proibição de seguir no vermelho exclusivamente para conversão à direita quando houver sinalização que permita o movimento. A autorização é local, expressa e restrita à manobra indicada; não transforma o vermelho em sinal facultativo nem afasta o dever de ceder a pedestres e de realizar conversão segura.</p><p><strong>Aplicação em fiscalização:</strong> registre a situação objetiva — fila que impede saída, posição do veículo, sinalização e risco ao fluxo. Para o art. 44-A, a presença da placa/sinal autorizador no ponto é elemento central; a mera inexistência de tráfego não basta.</p><p><strong>Referências oficiais:</strong> CTB, arts. 42 a 45; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 42 a 45."
+      ]
     }
   ],
   "reviewCheck": {
@@ -182,7 +206,9 @@
       "Quais regras específicas valem para ciclomotores e quais artigos sobre motocicletas estão vetados?",
       "Que sequência deve ser usada para calcular o limite sem placa conforme art. 61?",
       "Quais requisitos de idade, altura, cinto e dispositivo de retenção decorrem dos arts. 64 e 65?",
-      "Quais exigências cumulativas do art. 67 devem ser cumpridas antes de competição em via aberta?"
+      "Quais exigências cumulativas do art. 67 devem ser cumpridas antes de competição em via aberta?",
+      "Por que o sinal verde não autoriza entrar em cruzamento sem espaço de saída?",
+      "Qual é a condição espacial e de sinalização para conversão à direita diante de luz vermelha?"
     ],
     "scope": "Revisão Guiada — M04"
   },
@@ -192,6 +218,8 @@
     "Quais regras específicas valem para ciclomotores e quais artigos sobre motocicletas estão vetados?",
     "Que sequência deve ser usada para calcular o limite sem placa conforme art. 61?",
     "Quais requisitos de idade, altura, cinto e dispositivo de retenção decorrem dos arts. 64 e 65?",
-    "Quais exigências cumulativas do art. 67 devem ser cumpridas antes de competição em via aberta?"
+    "Quais exigências cumulativas do art. 67 devem ser cumpridas antes de competição em via aberta?",
+    "Por que o sinal verde não autoriza entrar em cruzamento sem espaço de saída?",
+    "Qual é a condição espacial e de sinalização para conversão à direita diante de luz vermelha?"
   ]
 }
