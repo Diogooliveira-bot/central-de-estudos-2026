@@ -1,5 +1,5 @@
 {
-  "build": "20261129-amc-disciplinas-v1",
+  "build": "20261130-prf-v1",
   "files": [
     "/central-v119.html",
     "/ui/discipline-standard.js?v=20261113orient1",
@@ -65,7 +65,7 @@
     "/central-structural-v66119/cf-weeks-003.js?v=20261118r1",
     "/central-structural-v66119/civil-course-000-init.js?v=66119s2",
     "/central-structural-v66119/civil-course-006-final.js?v=66119s3",
-    "/central-structural-v66119/runtime.js?v=20261121gmfobj2",
+    "/central-structural-v66119/runtime.js?v=20261130-prf-v1-free-visible-20261026-2-20261130fasea1",
     "/portugues-native-v1.js?v=20260921n2",
     "/central-reading-font-v66126.js?v=20261118r1",
     "/central-structural-v66119/cf-final-audit-integration-20260920.js",
@@ -185,7 +185,7 @@
     "/ui/lei-em-dia-v1.css?v=20261118r1",
     "/tools/decorando.html",
     "/ui/tool-header-v1.css?v=20261118r1",
-    "/central-home-progress-data.js?v=20261005-civil-native-v1",
+    "/central-home-progress-data.js?v=20261130-prf-v1",
     "/central-discipline-loader.js?v=20261130transito1",
     "/assets/base-completa-symbol.webp",
     "/study-cycle-planner-v1.js",
@@ -235,7 +235,7 @@
     "/ui/study-objectives-v1.css?v=20261119r1",
     "/content/tjpb-2026-verticalized.js?v=20261020exam1",
     "/content/trt8-2026-verticalized.js?v=20261021multiexam2",
-    "/ui/exam-verticalized-v1.js?v=20261129amcprogress1",
+    "/ui/exam-verticalized-v1.js?v=20261130prfnav1",
     "/ui/exam-verticalized-v1.css?v=20261128vertical2",
     "/ui/available-disciplines-v1.js?v=20261023-remove-labor-disciplines-v1",
     "/ui/home-minimal-a-v1.css?v=20261115responsive1",
