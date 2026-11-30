@@ -149,3 +149,41 @@ O estado abaixo substitui os apontamentos anteriores sobre o glossário. As 20 q
 ### Próxima ação
 
 Auditar e completar o conteúdo e as referências do M01, depois integrar o módulo e o glossário ao carregamento/leitor real da Central, sem tocar nos materiais ou progresso da AMC. Só então testar os dispositivos e aprovar ou registrar falhas. Não iniciar M02 enquanto essas validações não passarem.
+
+
+
+## Atualização de execução — 29/11/2026 (escopo definitivo)
+
+Esta seção substitui os estados anteriores que descreviam o leitor e a integração como inexistentes. O escopo vigente limita a produção pedagógica à Revisão Guiada e ao Conteúdo Completo; Lei em Dia e questões permanecem fora do payload público e são exibidas como “Em produção”. Nenhum deploy em produção foi feito.
+
+### Lote 1 — estado verificável
+
+- **M01:** preservado e conectado ao leitor nativo. A projeção pública contém 3 capítulos de Revisão Guiada, 4 de Conteúdo Completo e Check Final com 4 itens. As 20 questões e os registros de Lei em Dia continuam preservados somente no arquivo-fonte e não são incluídos no leitor.
+- **M02–M05:** conteúdo inicial produzido para cada módulo, com 3 capítulos de Revisão Guiada e 3 de Conteúdo Completo por módulo (12+12 capítulos). Foram criadas projeções separadas sem payload de questões ou Lei em Dia. Permanecem **em preparação**, aguardando revisão jurídica/pedagógica integral antes de aparecerem como disponíveis.
+- **M05:** conferência oficial do art. 67-C detectou redação incorreta sobre períodos de direção; o texto foi corrigido conforme CTB compilado. O conteúdo também diferencia intervalos para carga e passageiros e registra a decisão na ADI 5.322. Revisão jurídica integral do módulo ainda pendente.
+- **Catálogo:** 33 IDs canônicos preservados; M02–M05 receberam títulos de capítulo no índice, ainda marcados como “Em preparação”.
+- **Glossário:** 126 verbetes preservados. Interface já declara 20 grupos com rótulos, filtros de vigência, comparação entre conceitos e links para o M01; o conteúdo legal dos verbetes foi mantido.
+- **Arquitetura:** leitor generalizado para buscar projeção por módulo, mantendo progresso por conta + ID canônico + modo (Revisão/Completo). O gerador de projeções foi ampliado para M01–M33 e permite construir payload pedagógico sem Lei em Dia ou questões.
+- **AMC:** nenhum arquivo de conteúdo da AMC foi alterado nesta execução.
+
+### Verificações desta sessão
+
+- Sintaxe JavaScript do leitor nativo: passou (new Function).
+- JSON do índice, módulos M02–M05 e projeções M01–M05: parseado sem erros.
+- Projeções M01–M05: todas têm arrays de Revisão Guiada e Conteúdo Completo; nenhuma contém perguntas internas ou Lei em Dia.
+- Catálogo: 33 módulos; M01 é o único marcado disponível; M02–M05 permanecem em preparação.
+- Contagem confirmada: M01 3/4 capítulos; M02–M05 cada um 3/3.
+- Teste visual em navegador, responsividade real e persistência ponta a ponta: **pendentes**. A implantação Preview da Vercel foi bloqueada pelo limite diário de 100 implantações (HTTP 402; janela indicada de 24 h). O URL antigo não corresponde ao head atual e não é apresentado como prévia válida.
+- Sem URL de prévia funcional disponível nesta sessão. Produção permanece inalterada.
+
+### Percentuais desta execução
+
+- Inventário estrutural do CTB: 389/389 artigos e 1.117/1.117 subdivisões registrados (não equivale à cobertura pedagógica).
+- Glossário: 126/126 entradas preservadas e estruturadas.
+- Módulos com algum conteúdo pedagógico no lote 1: 5/5 (M01 anterior + rascunhos M02–M05); módulos aprovados integralmente: 0/33 nesta sessão.
+- Cobertura pedagógica comprovada por capítulos produzidos: M01 3 RG + 4 CC; M02–M05 12 RG + 12 CC. Estes números não significam auditoria jurídica integral ou disponibilidade ao aluno.
+- Homologação integrada em browser: pendente.
+
+### Próxima ação
+
+Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no leitor integrado quando estiver disponível uma implantação Preview, então avançar ao lote 2 (M06–M10). Não produzir artes, Lei em Dia ou questões; não alterar conteúdos AMC nem publicar em produção.
