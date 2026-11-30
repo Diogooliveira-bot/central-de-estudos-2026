@@ -386,3 +386,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte canônica e projeção sincronizadas. Check, materiais fora de RG/CC e status de preparação mantidos; M11 continua sem aprovação final.
 - Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Lei 15.428/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15428.htm ; Lei 15.503/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm
 - **Backup/checkpoint:** commits sequenciais na branch do PR #425 para fonte, projeção e este registro. Sem publicação em produção.
+
+
+## Lote M17 — renovação automática no RNPC (30/11/2026)
+- Revisitados os arts. 256–268-A do CTB. A RG e o CC já citavam a alteração de 2026, mas não deixavam explícitos o momento e o limite da hipótese do art. 268-A, § 7º.
+- O texto agora registra as duas condições decisivas: o condutor deve estar cadastrado no RNPC quando a CNH/ACC vence; mesmo com renovação automática, permanecem os exames de aptidão física e mental. A regra não é universal nem afasta todas as exigências do art. 147.
+- Fonte e projeção sincronizadas; demais capítulos e campos fora de RG/CC preservados. M17 permanece em preparação, sem aprovação final.
+- Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Lei nº 15.428/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15428.htm
+- **Backup/checkpoint:** commits sequenciais no branch do PR #425. Sem publicação em produção.
