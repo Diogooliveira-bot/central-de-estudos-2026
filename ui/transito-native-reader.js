@@ -16,10 +16,11 @@
  function loadModule(){if(!moduleDataPromise)moduleDataPromise=fetch(DATA_URL,{credentials:'same-origin',cache:'default'}).then(r=>{if(!r.ok)throw new Error('Não foi possível abrir o M01 ('+r.status+')');return r.json()}).then(d=>(moduleDataCache=d,d)).catch(e=>{moduleDataPromise=null;throw e});return moduleDataPromise}
  function subjectRegistration(){
   if(typeof SUBJECTS==='undefined'||SUBJECTS.some(s=>s.id==='transito'))return;
-  SUBJECTS.push({id:'transito',name:'Legislação de Trânsito',special:'PRF • AMC • Agentes de trânsito',topics:[{uid:'transito-ctb-01',title:'M01 — Disposições preliminares e conceitos',origin:'Biblioteca compartilhada do CTB',type:'Curso',studyUrl:APP_URL,sourceInfo:'M01 disponível. M02–M33 em preparação.',tips:['Revisão Guiada e Conteúdo Completo compartilham o mesmo progresso entre editais.','Lei em Dia e questões estão em produção.']}]});
+  const topic={uid:'ctb-01',title:'M01 — Disposições preliminares e conceitos',origin:'Biblioteca compartilhada do CTB',type:'Curso',studyUrl:APP_URL,sourceInfo:'M01 disponível. M02–M33 em preparação.',tips:['Revisão Guiada e Conteúdo Completo compartilham o mesmo progresso entre editais.','Lei em Dia e questões estão em produção.']};
+  const subject={id:'transito',name:'Legislação de Trânsito',special:'PRF • AMC • Agentes de trânsito',topics:[]};
+  subject.topics.push(topic);SUBJECTS.push(subject);
  }
- subjectRegistration();
- function statusText(){return uid()?'Seu progresso e suas anotações são salvos nesta conta.':'A sessão de leitura está sem identificação de conta; o progresso e as anotações não serão gravados.'}
+ function statusText(){return uid()?'Progresso e anotações ficam associados a esta conta neste aparelho.':'A sessão de leitura está sem identificação de conta; o progresso e as anotações não serão gravados.'}
  function showHost(){
   global.hideViews?.();
   const view=document.getElementById('moduleView');if(!view)throw new Error('Área de leitura da Central não encontrada');
