@@ -613,3 +613,9 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte canônica/projeção sincronizadas; sem alteração em checks, questões, Lei em Dia, filtros ou outros módulos.
 - Fontes oficiais: índice de Resoluções CONTRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran ; Deliberação CONTRAN nº 276/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/deliberacoes/Deliberacao2762025.pdf
 - **Checkpoint:** M08 RG/CC em ambos os arquivos fonte/projeção e este registro neste lote. M08 segue em preparação.
+
+## Atualização normativa complementar — M09 / Resolução CONTRAN 1.027/2026 (30/11/2026)
+- A revisão do capítulo de transferência do M09 foi alinhada à Resolução nº 1.027/2026, que entrou em vigor em agosto de 2026, regulamenta registro/licenciamento/transferência e revogou as Resoluções 809/2020, 817/2021 e 999/2023.
+- Revisão Guiada e Conteúdo Completo agora distinguem transferência convencional, eletrônica e eletrônica custodiada; registram integração ao Renavam, a vistoria de identificação como requisito de conclusão, as hipóteses que aguardam fluxos específicos e que a disponibilidade operacional depende da implantação dos serviços. Fonte canônica e projeção sincronizadas.
+- Fonte oficial: Resolução CONTRAN nº 1.027/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf/@@display-file/file ; notícia oficial de implantação — https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/copy_of_08/contran-regulamenta-transferencia-eletronica-de-veiculos
+- **Checkpoint:** M09 RG/CC em ambos os arquivos fonte/projeção e este registro. M09 segue em preparação.
