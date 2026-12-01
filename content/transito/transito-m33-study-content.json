@@ -4,12 +4,14 @@
   "title": "Lei nº 5.970/1973",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-01",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5970.htm",
     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
-    "https://www.presidencia.gov.br/ccivil_03/leis/1970-1979/l5970.htm"
+    "https://www.presidencia.gov.br/ccivil_03/leis/1970-1979/l5970.htm",
+    "Senado Federal — texto da Lei nº 5.970/1973 e dados de publicação: https://legis.senado.gov.br/norma/547846/publicacao/15644181",
+    "Lei nº 5.970/1973 — publicação original DOU: 13/12/1973, p. 12.777"
   ],
   "legalScope": {
     "articles": [
@@ -17,7 +19,7 @@
       "CTB 176, 178, 279, 279-A"
     ],
     "resolutionHistory": [],
-    "note": "Revisão jurídica e pedagógica concluída para este módulo: Lei 5.970/1973, arts. 1º, parágrafo único, e 2º, conferidos no texto oficial. A própria lei exclui expressamente, nos casos nela tratados, a aplicação do CPP, arts. 6º, I, 64 e 169; o material não usa o art. 6º, I, como dever de preservação prévia do local. O CPP, arts. 158–184, só é referido como regime probatório geral quando aplicável, sem afastar a exceção expressa da lei especial. O módulo continua em preparação até a homologação do conjunto da biblioteca."
+    "note": "Conteúdo da Revisão Guiada e do Conteúdo Completo concluído e cotejado com a Lei nº 5.970/1973, arts. 1º, parágrafo único, e 2º; CTB arts. 176, 178, 279 e 279-A; e a exceção expressa aos CPP arts. 6º, I, 64 e 169. A condição de local e prejuízo ao tráfego é ensinada a partir da redação do art. 1º; não se transforma remoção em automática nem se dispensa o boletim. O módulo continua em preparação apenas para o ciclo global de homologação da biblioteca."
   },
   "review": [
     {
