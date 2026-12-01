@@ -694,3 +694,12 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fontes oficiais: CTB compilado (https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm); Res. 943, 945, 946 e 955/2022 e Res. 508/2014 (URLs registradas no arquivo M26); catálogo CONTRAN (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran).
 - M26 continua em preparação até concluir o cotejo integral dos anexos técnicos e cruzar as tipificações do MBFT correspondentes aos casos ensinados.
 - **Checkpoint M26:** fonte, projeção e relatório de progresso salvos neste lote na PR #425.
+
+
+## Lote M27 — formação, habilitação e documentos de condutores (01/12/2026)
+- Cotejados os arts. 140–160 do CTB e os pontos ensinados da Res. CONTRAN nº 1.020/2025, vigente e sucessora da Res. 789/2020, inclusive curso teórico sem carga mínima predefinida, mínimo de duas horas práticas nas hipóteses aplicáveis, exame teórico com 20 acertos, PPD, decisão administrativa definitiva e reconhecimento de habilitação estrangeira. Os capítulos conferidos mantêm-se coerentes com os textos oficiais consultados.
+- Confirmada a alteração posterior do art. 144 do CTB pela Lei nº 15.503/2026: exceção de categoria B para veículo elétrico ou híbrido de tração predominantemente elétrica com PBT até 4.250 kg, sujeita a eventuais critérios adicionais do CONTRAN. Registrado também que a prorrogação da Res. 1.033/2026 abrange documentos CNH/ACC com vencimento de 05/06 a 08/12/2026, regra excepcional e com janela delimitada.
+- Fonte e projeção sincronizadas, sem alteração dos capítulos pedagógicos existentes; três capítulos RG/CC. Nenhuma questão, Lei em Dia, imagem ou filtro produzido. AMC/GMF e produção não alterados.
+- Fontes oficiais: CTB compilado; Res. 1.020/2025; Lei 15.503/2026; Res. 1.033/2026; índice oficial CONTRAN.
+- M27 segue em preparação enquanto não for completada a conferência de todos os anexos, hipóteses transitórias e dispositivos do MBFT usados em exemplos de fiscalização.
+- **Checkpoint M27:** arquivos de conteúdo e relatório salvos na PR #425.
