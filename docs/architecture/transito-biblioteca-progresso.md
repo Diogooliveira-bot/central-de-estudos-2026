@@ -654,3 +654,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte primária: Resolução CONTRAN nº 1.032/2026, arts. 1º–3º, 35–37 e 67–73 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10322026.pdf/@@display-file/file
 - M22 permanece em preparação; o cotejo integral do Anexo I técnico e dos manuais de operação do SISV ainda é necessário antes de homologação. AMC/GMF e campos fora de RG/CC não foram alterados. Nenhuma publicação em produção.
 - **Checkpoint M22:** atualizado no branch da PR #425 neste lote.
+
+
+
+## Lote M23 — equipamentos de quadriciclos (01/12/2026)
+- Cotejada a Resolução CONTRAN nº 1.022/2026 no texto oficial e integrada ao M23: quadriciclos usam os equipamentos previstos na Res. 993/2023 e também os requisitos adicionais do art. 7º (diferencial, suspensão independente e airbag frontal nos modelos com cabine fechada). Registrada a exceção específica de ABS/CBS para quadriciclo elétrico com cabine fechada.
+- Atualizados RG/CC e histórico normativo, com indicação de que a Res. 1.022/2026 revogou a 573/2015 e alterou o anexo da Res. 985/2022. Texto distingue a exceção técnica das demais categorias e remete à classificação L6/L7.
+- Fonte e projeção sincronizadas; número de capítulos RG/CC preservado; sem questões, Lei em Dia, imagens ou filtros criados. AMC/GMF e produção não foram alterados.
+- Fonte primária: Resolução CONTRAN nº 1.022/2026, arts. 2º, 7º–8º e Anexo I — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file
+- M23 continua em preparação; permanecem necessárias as verificações finais do Anexo I da Res. 993/2023 por tipo de veículo, dos anexos de iluminação e da regulamentação metrológica do cronotacógrafo.
+- **Checkpoint M23:** fonte, projeção e relatório atualizados neste lote.
