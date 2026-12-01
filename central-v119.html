@@ -113,7 +113,7 @@
   groups.transito=['content/transito/transito-native-index.js?v=20261130moduleindex3','ui/transito-glossary-search.js?v=20261130glossary3','ui/transito-native-reader.js?v=20261201standard-subject1'];
   var config='<scr'+'ipt>window.__centralDisciplineFiles='+JSON.stringify(groups)+';</scr'+'ipt>';
   var previewBootstrap=previewGuest?'<scr'+'ipt>document.addEventListener("central:ready",function(){window.CentralDisciplineLoader?.load("transito").catch(function(error){console.error("[Prévia da biblioteca de trânsito]",error)})},{once:true})</scr'+'ipt>':'';
-  return html.replace(/<head\b[^>]*>/i,function(head){return head+config+tag('central-module-catalog.js?v=20261130transito1').replace(' defer','')+tag('central-home-progress-data.js?v='+BUILD).replace(' defer','')+tag('central-discipline-loader.js?v=20261201subjectcard1').replace(' defer','')+previewBootstrap+tag('central-free-disciplines.js?v=20261117premiumcta1').replace(' defer','')});
+  return html.replace(/<head\b[^>]*>/i,function(head){return head+config+tag('central-module-catalog.js?v=20261130transito1').replace(' defer','')+tag('central-home-progress-data.js?v='+BUILD).replace(' defer','')+tag('central-discipline-loader.js?v=20261201studyroute2').replace(' defer','')+previewBootstrap+tag('central-free-disciplines.js?v=20261117premiumcta1').replace(' defer','')});
  }
  // Pedidos independentes saem juntos (antes eram em fila): estrutura da Central e
  // estado local começam a baixar enquanto a conta é conferida. Sem sessão válida,
