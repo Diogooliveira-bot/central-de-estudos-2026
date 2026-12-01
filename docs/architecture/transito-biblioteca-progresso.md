@@ -799,3 +799,5 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Normalizados também os registros bibliográficos anteriormente guardados como texto simples, incluindo a Constituição Federal e a MP nº 1.360/2026.
 - Fonte/projeção sincronizadas; 4 capítulos RG e 5 CC preservados. Fontes primárias: CTB compilado e Resolução CONTRAN nº 1.027/2026, https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf ; catálogo oficial https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran .
 - Checkpoint M10 salvo na PR #425; AMC/GMF preservados; sem questões, Lei em Dia, imagens ou filtros.
+
+- Revisão pós-gravação do M10: corrigida a marcação HTML das inserções para manter parágrafos fechados e a Resolução nº 1.027/2026 visível nas referências dos dois capítulos. Fonte/projeção seguem com paridade exata.
