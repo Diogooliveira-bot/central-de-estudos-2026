@@ -4,10 +4,27 @@
   "title": "Crimes de trânsito e jurisprudência",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-01",
   "status": "in_preparation",
   "sources": [
-    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "arts. 291 a 312-B"
+    },
+    {
+      "title": "STF — Tema 907, RE 971.959, art. 305 do CTB",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4985877&numeroProcesso=971959&numeroTema=907",
+      "checkedAt": "2026-12-01",
+      "scope": "constitucionalidade do art. 305 e ressalvas de tipicidade/antijuridicidade"
+    },
+    {
+      "title": "STJ — Súmula 575, art. 310 do CTB",
+      "url": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&i=1&l=10&livre=575&materia=%22DIREITO+PENAL%22&operador=AND&ordenacao=MAT&p=false",
+      "checkedAt": "2026-12-01",
+      "scope": "crime de perigo abstrato; desnecessidade de lesão ou perigo concreto"
+    }
   ],
   "legalScope": {
     "articles": [
