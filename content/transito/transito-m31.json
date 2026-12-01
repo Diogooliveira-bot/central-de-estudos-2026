@@ -5,14 +5,17 @@
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
   "verifiedAt": "2026-12-01",
-  "status": "in_preparation",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
     "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
     "Resolução CONTRAN nº 810/2020 — DOU/SENATRAN: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf/@@display-file/file",
     "Resolução CONTRAN nº 851/2021 — alteração do art. 14: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8512021.pdf",
-    "Lei nº 5.970/1973 — Planalto: https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5970.htm"
+    "Lei nº 5.970/1973 — Planalto: https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5970.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8512021.pdf",
+    "https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5970.htm"
   ],
   "legalScope": {
     "articles": [
@@ -31,7 +34,7 @@
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
       }
     ],
-    "note": "Cotejados CTB arts. 123, § 1º, 126, 176–178, 230, VIII, 240 e 279-A; Lei nº 5.970/1973; Res. CONTRAN 810/2020 e alteração 851/2021, inclusive os critérios dos Anexos I–IV e os procedimentos de transferência/regularização. O M31 permanece pendente de cotejo integral das fichas operacionais do MBFT e de homologação pedagógica final."
+    "note": "Conferidos CTB arts. 106, 114, 123, §1º, 126, 176–178, 230, VIII, 240 e 279-A; Lei 5.970/1973; Res. 810/2020, arts. 1º–14 e Anexos I–IV; Res. 851/2021 (art. 14 e transição de sistemas). O material não publica códigos do MBFT; trata dos elementos legais e procedimentos da Res. 810 e não atribui enquadramentos além dos descritos no CTB. Revisão jurídica e pedagógica M31 concluída em 01/12/2026."
   },
   "review": [
     {
