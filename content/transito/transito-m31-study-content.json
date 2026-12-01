@@ -4,17 +4,24 @@
   "title": "Sinistros e regularização de veículos",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-01",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
-    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 810/2020 — DOU/SENATRAN: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf/@@display-file/file",
+    "Resolução CONTRAN nº 851/2021 — alteração do art. 14: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8512021.pdf",
+    "Lei nº 5.970/1973 — Planalto: https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5970.htm"
   ],
   "legalScope": {
     "articles": [
-      "176",
-      "178",
-      "279",
+      "67-A–67-E",
+      "74–79",
+      "123, § 1º",
+      "126",
+      "176–178",
+      "230, VIII",
+      "240",
       "279-A"
     ],
     "resolutionHistory": [
@@ -25,7 +32,7 @@
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
       }
     ],
-    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis. Lei 5.970/1973 cotejada com texto oficial: hipótese e dever de registro do parágrafo único corrigidos."
+    "note": "Cotejados CTB arts. 67-A–67-E, 74–79, 123, § 1º, 126, 176–178, 230, VIII, 240 e 279-A; Lei nº 5.970/1973; Res. CONTRAN 810/2020 e alteração 851/2021, inclusive os critérios dos Anexos I–IV e os procedimentos de transferência/regularização. O M31 permanece pendente de cotejo integral das fichas operacionais do MBFT e de homologação pedagógica final."
   },
   "review": [
     {
@@ -62,7 +69,7 @@
     {
       "id": "ctb-31-cap-02",
       "title": "2. Classificação de danos e inspeção",
-      "html": "<section><h3>2. Avaliação, classificação e efeitos cadastrais</h3><p>A Resolução CONTRAN nº 810/2020, alterada pela nº 851/2021, alcança veículo com avaria causada por acidente, dano ou outro evento. A autoridade ou seu agente avalia e classifica dentro da competência prevista no CTB. O relatório deve acompanhar o boletim de acidente de trânsito (BAT); o procedimento de danos não dispensa o registro completo da ocorrência. Combinações de veículos são examinadas unidade por unidade.</p><p><strong>Escolha o anexo pela estrutura e espécie:</strong> Anexo I para automóveis, camionetas, caminhonetes e utilitários monobloco; II para motocicletas, motonetas, ciclomotores, triciclos e quadriciclos; III para reboques, semirreboques, caminhões, caminhões-tratores e veículos listados com estrutura em chassi; IV para ônibus e micro-ônibus. Os anexos não usam um critério único: o I conta itens “SIM” e “NA” (até um = DPM/sem dano; dois a seis = DMM; mais de seis = DGM); o II também conta, mas usa as faixas zero, um a quatro e mais de quatro. O III considera a maior gravidade registrada e separa a análise de cabine/carroçaria da análise do chassi; os critérios do IV são próprios para ônibus e micro-ônibus.</p><p>As vistas obrigatórias para o BAT são frente, traseira e laterais direita e esquerda, salvo impossibilidade justificada. “NA” é item não avaliável por circunstância excepcional: deve ser justificado e computado como danificado para fins de segurança. A avaliação considera o que veio da dinâmica do acidente, do atendimento (resgate, destombamento, remoção) e dano anterior; o anterior recebe anotação separada. As imagens e a avaliação devem ser feitas, preferencialmente, após as operações que permitam examinar o veículo com segurança.</p><p>Quando a classificação for DMM ou DGM, o órgão que lavrou o BAT envia, em até 60 dias, o ofício e os elementos usados ao órgão de registro. Este lança a restrição administrativa em até dez dias úteis depois de receber a documentação e notifica o proprietário. Enquanto a restrição estiver ativa, é proibido circular, sob consequência do art. 230, VIII, do CTB.</p><p><strong>Ponto de prova:</strong> aparência não substitui relatório; um componente NA conta no total; dano anterior é separado; cada veículo de uma combinação é analisado individualmente; e veículo com restrição não circula enquanto ela não for retirada.</p><p><strong>Referências oficiais:</strong> Resolução CONTRAN nº 810/2020, arts. 1º a 6º e Anexos I a IV; Resolução nº 851/2021; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf\" target=\"_blank\" rel=\"noopener\">texto oficial da Resolução nº 810/2020</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8512021.pdf\" target=\"_blank\" rel=\"noopener\">texto oficial da Resolução nº 851/2021</a>.</p></section>",
+      "html": "<section><h3>2. Avaliação, classificação e efeitos cadastrais</h3><p>A Resolução CONTRAN nº 810/2020, alterada pela nº 851/2021, alcança veículo com avaria causada por acidente, dano ou outro evento. A autoridade ou seu agente avalia e classifica dentro da competência prevista no CTB. O relatório deve acompanhar o boletim de acidente de trânsito (BAT); o procedimento de danos não dispensa o registro completo da ocorrência. Combinações de veículos são examinadas unidade por unidade.</p><p><strong>Escolha o anexo pela estrutura e espécie:</strong> Anexo I para automóveis, camionetas, caminhonetes e utilitários monobloco; II para motocicletas, motonetas, ciclomotores, triciclos e quadriciclos; III para reboques, semirreboques, caminhões, caminhões-tratores e veículos listados com estrutura em chassi; IV para ônibus e micro-ônibus. Os anexos não usam um critério único: o I conta itens “SIM” e “NA” (até um = DPM/sem dano; dois a seis = DMM; mais de seis = DGM); o II também conta, mas usa as faixas zero, um a quatro e mais de quatro. O III considera a maior gravidade registrada e separa a análise de cabine/carroçaria da análise do chassi; os critérios do IV são próprios para ônibus e micro-ônibus.</p><p>As vistas obrigatórias para o BAT são frente, traseira e laterais direita e esquerda, salvo impossibilidade justificada. “NA” é item não avaliável por circunstância excepcional: deve ser justificado e computado como danificado para fins de segurança. A avaliação considera o que veio da dinâmica do acidente, do atendimento (resgate, destombamento, remoção) e dano anterior; o anterior recebe anotação separada. As imagens e a avaliação devem ser feitas, preferencialmente, após as operações que permitam examinar o veículo com segurança.</p><p>Quando a classificação for DMM ou DGM, o órgão que lavrou o BAT envia, em até 60 dias, o ofício e os elementos usados ao órgão de registro. Este lança a restrição administrativa em até dez dias úteis depois de receber a documentação e notifica o proprietário. Enquanto a restrição estiver ativa, é proibido circular, sob consequência do art. 230, VIII, do CTB.</p><p>Outras hipóteses também entram no procedimento: a Resolução aplica-se a veículo sinistrado antes do primeiro cadastro (art. 11), a veículo roubado ou furtado que apresente avarias em itens pontuáveis (art. 12, com boletim policial e BAT) e a veículo transportado que se envolva em acidente durante o transporte. Neste último caso, cada veículo transportado recebe relatório próprio, independente do relatório do transportador (art. 13). Em combinações, a avaliação também é individual por veículo registrado (art. 2º, § 7º).</p><p><strong>Ponto de prova:</strong> aparência não substitui relatório; um componente NA conta no total; dano anterior é separado; cada veículo de uma combinação é analisado individualmente; e veículo com restrição não circula enquanto ela não for retirada.</p><p><strong>Referências oficiais:</strong> Resolução CONTRAN nº 810/2020, arts. 1º a 6º, 11–13 e Anexos I a IV; Resolução nº 851/2021; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf\" target=\"_blank\" rel=\"noopener\">texto oficial da Resolução nº 810/2020</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8512021.pdf\" target=\"_blank\" rel=\"noopener\">texto oficial da Resolução nº 851/2021</a>.</p></section>",
       "references": "CTB arts. 106, 123, 124 e 230; Res. 810/2020 e alterações; Res. 1.032/2026; índice oficial."
     },
     {
