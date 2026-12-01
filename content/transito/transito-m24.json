@@ -11,7 +11,10 @@
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
     "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
     "Resolução CONTRAN nº 989/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9892022.pdf",
-    "Resolução CONTRAN nº 804/2020 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    "Resolução CONTRAN nº 804/2020 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 1.013/2024 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10132024.pdf/@@display-file/file",
+    "Resolução CONTRAN nº 1.028/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10282026.pdf/@@display-file/file",
+    "Deliberação CONTRAN nº 277/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/deliberacoes/Deliberacao2772026.pdf"
   ],
   "legalScope": {
     "articles": [
@@ -60,6 +63,18 @@
         "status": "Em vigor com alteração pela Res. 804/2020, segundo índice oficial",
         "subject": "requisitos técnicos e operacionais de fiscalização de velocidade",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.013/2024",
+        "status": "Em vigor; regulamenta free flow, altera as Resoluções 973/2022 e 985/2022, com regime de transição excepcional da Deliberação 277/2026 aprovada pela Res. 1.028/2026 (encerrado em 16/11/2026).",
+        "subject": "sistemas de livre passagem em vias urbanas/rurais e comunicação, registro, pagamento e integração",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10132024.pdf/@@display-file/file"
+      },
+      {
+        "number": "1.028/2026",
+        "status": "Em vigor; aprovou a Deliberação 277/2026. A transição excepcional de 200 dias encerrou-se em 16/11/2026; desde 17/11/2026 voltou a disciplina ordinária, inclusive o prazo de 30 dias contado do processamento confirmado da passagem.",
+        "subject": "regime transitório de regularização do free flow e alteração da regra de pagamento da Res. 1.013/2024",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10282026.pdf/@@display-file/file"
       }
     ],
     "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
@@ -88,8 +103,44 @@
     {
       "id": "ctb-24-cap-01",
       "title": "1. Sinalização viária e hierarquia",
-      "html": "<section><h3>Sinalização viária e hierarquia</h3><p>CTB arts. 80–90 estabelecem responsabilidade pela sinalização, padrões e prevalência: ordens do agente prevalecem sobre semáforo; semáforo, sobre sinais; sinais, sobre regras gerais. A Res. 973/22 institui o Regulamento de Sinalização Viária e revoga a antiga Res. 160/04, integrando manuais e anexos. Para autuação, verificar implantação regular, visibilidade, posicionamento, manutenção e a sinalização específica requerida pelo tipo infracional. A sinalização insuficiente ou incorreta pode impedir a sanção nos termos do art. 90, sem dispensar o órgão de corrigir o risco.</p></section><section data-audit-module=\"24\" data-audit-part=\"0\"><h4>Hierarquia, instalação e responsabilidade pela sinalização</h4><p>A ordem de prevalência do art. 89 é: (1) ordem do agente; (2) semáforo; (3) sinais de trânsito; (4) regras gerais de circulação. A regra não autoriza sinalização contraditória: o órgão com circunscrição deve implantar, manter e tornar visível o sinal (arts. 80, 88 e 90). Se a sinalização é insuficiente ou incorreta, não se aplicam sanções por sua inobservância, e o órgão responde por falta, insuficiência ou colocação incorreta, sem prejuízo do dever de corrigir o risco.</p><p>A Res. 973/2022 institui o Regulamento de Sinalização Viária e incorpora seus volumes/manuais como anexos normativos. Um sinal deve ser lido em conjunto com o padrão de forma, cor, posicionamento, visibilidade e aplicação, e não apenas pela legenda. O agente registra local, sentido, sinal, estado de conservação e a relação entre sinal e conduta.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 80–90</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9732022.pdf\">Res. CONTRAN 973/2022 e anexos</a>.</p></section>",
-      "references": "CTB arts. 80–90; Res. 973/2022 e anexos vigentes; índice oficial CONTRAN."
+      "html": "<section><h3>Sinalização viária e hierarquia</h3><p>CTB arts. 80–90 estabelecem responsabilidade pela sinalização, padrões e prevalência: ordens do agente prevalecem sobre semáforo; semáforo, sobre sinais; sinais, sobre regras gerais. A Res. 973/22 institui o Regulamento de Sinalização Viária e revoga a antiga Res. 160/04, integrando manuais e anexos. Para autuação, verificar implantação regular, visibilidade, posicionamento, manutenção e a sinalização específica requerida pelo tipo infracional. A sinalização insuficiente ou incorreta pode impedir a sanção nos termos do art. 90, sem dispensar o órgão de corrigir o risco.</p></section><section data-audit-module=\"24\" data-audit-part=\"0\"><h4>Hierarquia, instalação e responsabilidade pela sinalização</h4><p>A ordem de prevalência do art. 89 é: (1) ordem do agente; (2) semáforo; (3) sinais de trânsito; (4) regras gerais de circulação. A regra não autoriza sinalização contraditória: o órgão com circunscrição deve implantar, manter e tornar visível o sinal (arts. 80, 88 e 90). Se a sinalização é insuficiente ou incorreta, não se aplicam sanções por sua inobservância, e o órgão responde por falta, insuficiência ou colocação incorreta, sem prejuízo do dever de corrigir o risco.</p><p>A Res. 973/2022 institui o Regulamento de Sinalização Viária e incorpora seus volumes/manuais como anexos normativos. Um sinal deve ser lido em conjunto com o padrão de forma, cor, posicionamento, visibilidade e aplicação, e não apenas pela legenda. O agente registra local, sentido, sinal, estado de conservação e a relação entre sinal e conduta.</p><p><strong>Free flow — atualização temporal:</strong> a Resolução nº 1.013/2024 também alterou o Regulamento de Sinalização da Resolução nº 973/2022. A Resolução nº 1.028/2026 aprovou a Deliberação nº 277/2026 e instituiu uma transição excepcional de 200 dias para regularização de tarifas; o período terminou em 16/11/2026. Desde 17/11/2026, a suspensão temporária de autuações deixou de valer e voltou a disciplina ordinária: o prazo de pagamento é de 30 dias contado da confirmação do processamento da passagem junto à Senatran, conforme o art. 7º da Resolução nº 1.013/2024. O prazo não deve ser contado automaticamente desde o instante da passagem nem tratado como prorrogação permanente da transição.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 80–90</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9732022.pdf\">Res. CONTRAN 973/2022 e anexos</a>.</p></section>",
+      "references": [
+        "C",
+        "T",
+        "B",
+        " ",
+        "a",
+        "r",
+        "t",
+        "s",
+        ".",
+        "8",
+        "0",
+        "–",
+        "9",
+        ";",
+        "R",
+        "e",
+        "7",
+        "3",
+        "/",
+        "2",
+        "n",
+        "x",
+        "o",
+        "v",
+        "i",
+        "g",
+        "í",
+        "d",
+        "c",
+        "f",
+        "l",
+        "O",
+        "N",
+        "A",
+        "Resoluções CONTRAN nº 1.013/2024 e nº 1.028/2026; Deliberação nº 277/2026"
+      ]
     },
     {
       "id": "ctb-24-cap-02",
