@@ -14,13 +14,7 @@
  const get=(k,def='')=>{try{return localStorage.getItem(k)??def}catch(_){return def}};
  const set=(k,v)=>{try{if(uid())localStorage.setItem(k,String(v))}catch(e){console.error('[Trânsito storage]',e)}};
  function loadModule(id='ctb-01'){if(!moduleDataPromises.has(id))moduleDataPromises.set(id,fetch(dataUrl(id),{credentials:'same-origin',cache:'default'}).then(r=>{if(!r.ok)throw new Error('Não foi possível abrir o módulo ('+r.status+')');return r.json()}).then(d=>(moduleDataCache.set(id,d),d)).catch(e=>{moduleDataPromises.delete(id);throw e}));return moduleDataPromises.get(id)}
- function subjectRegistration(){
-  if(typeof SUBJECTS==='undefined'||SUBJECTS.some(s=>s.id==='transito'))return;
-  const topic={uid:'ctb-01',title:'Biblioteca compartilhada do CTB',origin:'Biblioteca compartilhada do CTB',type:'Curso',studyUrl:APP_URL,sourceInfo:'M01–M33 disponíveis no leitor.',tips:['Revisão Guiada e Conteúdo Completo compartilham o mesmo progresso entre editais.','Lei em Dia e questões estão em produção.']};
-  const subject={id:'transito',name:'Legislação de Trânsito',special:'PRF • AMC • Agentes de trânsito',topics:[]};
-  subject.topics.push(topic);SUBJECTS.push(subject);
- }
- function statusText(){return uid()?'Progresso e anotações ficam associados a esta conta neste aparelho.':'A sessão de leitura está sem identificação de conta; o progresso e as anotações não serão gravados.'}
+  function statusText(){return uid()?'Progresso e anotações ficam associados a esta conta neste aparelho.':'A sessão de leitura está sem identificação de conta; o progresso e as anotações não serão gravados.'}
  function showHost(){
   global.hideViews?.();
   const view=document.getElementById('moduleView');if(!view)throw new Error('Área de leitura da Central não encontrada');
@@ -119,16 +113,5 @@
  global.document.addEventListener('central:open-transito-module',e=>{if(e.detail?.moduleId)open(e.detail)});
  global.document.addEventListener('central:open-transito-chapter',e=>{const id=String(e.detail?.chapterId||''),moduleId=id.match(/^ctb-\d{2}/)?.[0];if(moduleId)open({moduleId,chapterId:id,mode:session.mode})});
  global.TransitoNative={open,routeFromUrl,stats,get ready(){return true}};
- if(global.__BASE_COMPLETA_PREVIEW_GUEST__===true){
-  const addPreviewEntry=()=>{
-   const rail=global.document.querySelector('#centralSidebar .student-nav-scroll');
-   if(!rail||rail.querySelector('[data-student-primary-nav="transito-preview"]'))return;
-   const button=global.document.createElement('button');button.type='button';button.className='student-quick-nav';
-   button.dataset.studentPrimaryNav='transito-preview';button.setAttribute('aria-label','Biblioteca de Trânsito');button.setAttribute('title','Biblioteca de Trânsito');
-   button.innerHTML='<span class="nav-icon" aria-hidden="true">↗</span><span class="nav-text">Trânsito</span>';
-   button.addEventListener('click',()=>open({moduleId:'ctb-01',mode:'summary'}));rail.appendChild(button);
-  };
-  addPreviewEntry();global.document.addEventListener('central:ready',addPreviewEntry,{once:true});
- }
  global.document.dispatchEvent(new CustomEvent('central:transito-ready'));
 })(window);
