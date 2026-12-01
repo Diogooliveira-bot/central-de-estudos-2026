@@ -13,7 +13,9 @@ Esta atualização é a referência atual de aprovação e disponibilidade. As s
 - **M22–M32:** permanecem aprovados e liberados; esta continuidade não reabriu nem alterou seus materiais.
 - **M33:** homologado após cotejo da Lei nº 5.970/1973, CTB arts. 176, 178, 279 e 279-A, e da exceção expressa aos CPP arts. 6º, I, 64 e 169.
 - O índice público e a prévia desta branch liberam os 33 módulos; a homologação só abrange o conteúdo e as fontes explicitamente registrados, não substitui acompanhamento de alterações normativas futuras.
-- `cross-spawn` foi atualizado para 7.1.0 somente no lockfile, sem mudança de dependências diretas. CI no commit de segurança passou; os testes finais da revisão e a validação da prévia desta atualização ficam registrados após este checkpoint.
+- `cross-spawn` foi atualizado para 7.1.0 somente no lockfile, sem mudança de dependências diretas; o workflow de Segurança contínua e o CodeQL passaram.
+- **Testes finais no commit de aplicação `1dcf533b9dc1c3bec5b3165894207f56f4e3b23c`:** suíte completa, verificador de conteúdo, regressões de autenticação/acesso, integração controlada, diagnóstico de navegador, cache e comparativo de responsividade/desempenho — todos aprovados.
+- **Prévia Vercel de Preview:** READY para o commit de aplicação acima e aberta sem login em sessão de visitante. O leitor mostrou M01–M33 como disponíveis; M14 e M33 abriram com conteúdo. O visitante não grava progresso/anotações. A atualização deste relatório é somente documental.
 - PR aberta/em rascunho; sem merge e sem publicação em produção. Sem produção de questões, Lei em Dia, imagens novas ou filtros externos; materiais AMC/GMF preservados.
 
 ## Marco desta sessão
