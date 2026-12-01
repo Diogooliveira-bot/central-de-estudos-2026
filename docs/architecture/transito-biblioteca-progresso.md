@@ -756,3 +756,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Metadados de escopo e referências atualizados; fonte/projeção sincronizadas. Nenhuma questão, Lei em Dia, imagem ou filtro criado; AMC/GMF e produção não alterados.
 - M32 continua em preparação até cotejar cada ficha do MBFT dos arts. 168, 181–182 e 244, além do teste global da projeção.
 - **Checkpoint M32:** conteúdo e progresso salvos nesta rodada da PR #425.
+
+
+## Lote M33 — Lei nº 5.970/1973 (01/12/2026)
+- Revisão Guiada e Conteúdo Completo cotejados com o texto oficial da Lei nº 5.970/1973, arts. 1º, parágrafo único, e 2º; CTB arts. 176, 178, 279 e 279-A; e CPP para identificar a exceção que a lei expressamente estabelece.
+- Confirmados competência da autoridade/agente policial que primeiro toma conhecimento, remoção sem exame prévio nos pressupostos legais, conteúdo mínimo do boletim e vigência desde publicação. O material não converte a autorização em remoção automática nem em conclusão de responsabilidade pelo acidente.
+- Mantida a leitura da condição “no leito da via pública e prejudicando o tráfego” conforme a redação da lei; a aplicação a cada cenário deve considerar a situação concreta e os demais deveres do CTB. O art. 178 do CTB para sinistro sem vítima continua como referência própria quando a retirada for necessária à segurança e à fluidez.
+- Fonte e projeção sincronizadas; 3 capítulos RG e 3 CC. Nenhuma questão, Lei em Dia, imagem ou filtro criado. AMC/GMF e produção não alterados.
+- Fontes oficiais: Planalto (Lei 5.970/1973 e CTB), Senado Federal (texto/publicação), CPP compilado.
+- **M33 concluído no plano de conteúdo;** permanece em preparação somente até a revisão global e homologação da biblioteca.
+- **Checkpoint M33:** fonte, projeção e progresso salvos na PR #425.
