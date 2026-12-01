@@ -19,7 +19,7 @@ test('default off; preview requires explicit isolation',()=>{
  assert.equal(communicationEnabled(env),true);
 });
 test('validation rejects external, private and parameterized links',()=>{
- for(const link of ['https://evil.invalid/','https://app.basecompleta.com.br/usuarios.html','https://app.basecompleta.com.br/%61dmin','https://app.basecompleta.com.br/login.html?token=x','https://app.basecompleta.com.br/#token=x','https://evil@app.basecompleta.com.br/']){
+ for(const link of ['https://evil.invalid/','https://app.basecompleta.com.br/usuarios.html','https://app.basecompleta.com.br/%61dmin','https://app.basecompleta.com.br/login.html?token=x','https://app.basecompleta.com.br/#token=x','https://evil@app.basecompleta.com.br/','https://app.basecompleta.com.br/%2561dmin','https://app.basecompleta.com.br/api','https://app.basecompleta.com.br/%61pi%2Fauth']){
   assert.ok(noticePayload({message:'Oi',link}).error);
  }
  assert.equal(noticePayload({message:' oi ',link:'https://app.basecompleta.com.br/'}).message,'oi');
