@@ -742,3 +742,8 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fontes oficiais: CTB compilado; Lei 5.970/1973; Res. 810/2020 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf/@@display-file/file); Res. 851/2021 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8512021.pdf); índice oficial CONTRAN.
 - M31 permanece em preparação até a checagem do MBFT em todos os tipos ensinados, uma revisão pedagógica final da projeção e o ciclo de validação global.
 - **Checkpoint prioritário M31:** fonte, projeção e progresso salvos nesta rodada da PR #425.
+
+
+### Correção de metadados do checkpoint M31
+- Corrigida a lista de artigos no campo `legalScope.articles` e no parágrafo de auditoria: o M31 trata de CTB arts. 123, § 1º, 126, 176–178, 230, VIII, 240 e 279-A; referências aos arts. 67-A–67-E e 74–79 não pertencem a este módulo. O corpo pedagógico permanece inalterado por esta correção.
+- Fonte e projeção M31 sincronizadas novamente; checkpoint corrigido na mesma PR.
