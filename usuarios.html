@@ -36,6 +36,16 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="metric"><small>Com atividade</small><b>—</b><span>já enviaram progresso</span></div>
 </section>
 
+<section class="panel" id="supportCenter" style="margin-bottom:18px" aria-labelledby="supportTitle">
+<h2 id="supportTitle">Central de atendimentos</h2>
+<p class="hint">Conversas internas dos alunos. WhatsApp e controle real do Léo ainda não sincronizados.</p>
+<div class="toolbar"><select id="supportFilter" aria-label="Situação"><option value="open">Abertos</option><option value="closed">Resolvidos</option><option value="">Todos</option></select><button type="button" id="supportRefresh">Carregar atendimentos</button></div>
+<div id="supportStatus" class="status" aria-live="polite"></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px">
+<div id="supportList" class="list" style="align-content:start;max-height:550px;overflow:auto"></div>
+<div id="supportThread" style="min-width:0"><p class="hint">Selecione um atendimento.</p></div>
+</div>
+</section>
 <section class="panel" id="leoCommunication" style="margin-bottom:18px" aria-labelledby="leoTitle">
 <h2 id="leoTitle">Comunicação · Léo</h2>
 <div class="row-actions" style="justify-content:flex-start"><button type="button" id="leoRefresh">Atualizar situação</button></div>
@@ -390,6 +400,98 @@ document.getElementById('inviteCopy').onclick=async function(){
   status(msg,'Link copiado. Envie apenas à pessoa convidada.','ok');
  }catch(e){field.focus();field.select();status(msg,'Não foi possível copiar automaticamente. Selecione o link e copie.','err')}
 };
+(function(){
+ const list=document.getElementById('supportList'),thread=document.getElementById('supportThread'),status=document.getElementById('supportStatus'),filter=document.getElementById('supportFilter');
+ const cats=['geral','acesso','pagamento','material','estudos','tecnico','comercial'];
+ let selected=null,requestSeq=0,listSeq=0,templates=[],busy=false;
+ const el=(tag,text,parent)=>{const x=document.createElement(tag);if(text!=null)x.textContent=text;if(parent)parent.appendChild(x);return x};
+ const btn=(parent,label,fn)=>{const b=el('button',label,parent);b.type='button';b.addEventListener('click',fn);return b};
+ function api(action,body,query=''){return fetchJson('/api/study-communication?action='+action+query,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),cache:'no-store'}:{cache:'no-store'})}
+ function ticketQuery(id){return '&ticketId='+encodeURIComponent(id)}
+ async function refresh(){
+   const seq=++listSeq;status.textContent='Carregando…';
+   try{
+     const data=await api('admin-support-list',null,'&status='+encodeURIComponent(filter.value));
+     if(seq!==listSeq)return;
+     list.replaceChildren();
+     for(const t of data.tickets){
+       const b=btn(list,t.user_name+' · '+t.subject+'\n'+(t.status==='closed'?'Resolvido':t.last_kind==='student'?'Aguardando equipe':'Respondido')+' · '+t.category,()=>openTicket(t.ticket_id));
+       b.style.cssText='text-align:left;white-space:pre-wrap;overflow-wrap:anywhere';
+     }
+     if(!data.tickets.length)el('p','Nenhum atendimento.',list);
+     status.textContent=data.tickets.length+' atendimento(s) exibido(s)';
+   }catch(e){if(seq===listSeq)status.textContent=e.message}
+ }
+ async function openTicket(id){
+   if(busy)return;
+   selected=id;const seq=++requestSeq;
+   thread.textContent='Carregando conversa…';
+   try{
+     const data=await api('admin-support-thread',null,ticketQuery(id));
+     if(seq!==requestSeq)return;
+     try{templates=(await api('admin-support-templates')).templates||[]}catch{templates=[]}
+     if(seq!==requestSeq)return;
+     paint(data);
+   }catch(e){if(seq===requestSeq)thread.textContent=e.message}
+ }
+ function paint(data){
+   const t=data.ticket,id=t.ticket_id;
+   thread.replaceChildren();el('h3',t.user_name+' · '+t.subject,thread);
+   el('p',(t.status==='open'?'Aberto':'Resolvido')+' · '+(t.assigned_to?'Com responsável':'Sem responsável')+' · Preferência: '+(t.preferred_mode==='leo'?'Léo (ainda não conectado)':'Humano'),thread).className='hint';
+   const actions=el('div',null,thread);actions.className='row-actions';actions.style.justifyContent='flex-start';
+   async function mutate(action,payload){
+     if(busy||selected!==id)return false;
+     busy=true;for(const x of thread.querySelectorAll('button,textarea,select,input'))x.disabled=true;
+     let ok=false;
+     try{await api(action,{ticketId:id,...payload});ok=true;status.textContent='Registro salvo.'}
+     catch(e){status.textContent=e.message}
+     finally{busy=false;for(const x of thread.querySelectorAll('button,textarea,select,input'))x.disabled=false}
+     if(ok){await openTicket(id);await refresh()}
+     return ok;
+   }
+   const control=(command,category)=>mutate('admin-support-control',{command,category});
+   btn(actions,'Assumir',()=>control('claim'));
+   btn(actions,'Liberar',()=>control('release'));
+   btn(actions,t.status==='open'?'Resolver':'Reabrir',()=>control(t.status==='open'?'close':'reopen'));
+   btn(actions,'Preferir humano',()=>control('prefer-human'));
+   btn(actions,'Preferir Léo (futuro)',()=>control('prefer-leo'));
+   const cat=el('select',null,thread);cat.setAttribute('aria-label','Categoria');
+   for(const c of cats){const o=el('option',c,cat);o.value=c}cat.value=t.category;
+   cat.addEventListener('change',()=>control('category',cat.value));
+   const messages=el('div',null,thread);messages.style.cssText='display:grid;gap:8px;max-height:420px;overflow:auto;padding:12px 0';
+   function message(kind,text,time){
+     const box=el('article',null,messages);
+     box.style.cssText='border:1px solid var(--line);border-radius:10px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere;background:'+(kind==='note'?'#fff4de':kind==='admin'?'#e8f3ed':'#faf7f2');
+     el('small',(kind==='note'?'Nota privada':kind==='admin'?'Equipe':'Aluno')+' · '+dt(time),box);
+     el('p',text,box).style.margin='5px 0';
+   }
+   message('student',t.message,t.created_at);
+   for(const m of data.messages)message(m.kind,m.message,m.created_at);
+   messages.scrollTop=messages.scrollHeight;
+   const input=el('textarea',null,thread);input.rows=4;input.maxLength=3000;input.placeholder='Digite uma resposta ou observação';input.style.cssText='width:100%;padding:10px';input.setAttribute('aria-label','Mensagem');
+   const quick=el('select',null,thread);quick.setAttribute('aria-label','Resposta rápida');el('option','Selecionar resposta rápida',quick).value='';
+   for(const t of templates)el('option',t.title,quick).value=t.template_id;
+   quick.addEventListener('change',()=>{const t=templates.find(x=>x.template_id===quick.value);if(t){input.value=t.message;input.dispatchEvent(new Event('input'))}});
+   const controls=el('div',null,thread);controls.className='row-actions';controls.style.justifyContent='flex-start';
+   let pendingId=null,pendingKind=null;
+   input.addEventListener('input',()=>{pendingId=null;pendingKind=null});
+   async function post(kind){
+     if(!input.value.trim()||busy)return;
+     if(kind==='reply'&&t.status==='closed'){status.textContent='Reabra o atendimento antes de responder.';return}
+     if(!pendingId||pendingKind!==kind){pendingId=crypto.randomUUID();pendingKind=kind}
+     await mutate('admin-support-'+kind,{messageId:pendingId,message:input.value});
+   }
+   btn(controls,'Responder na Central',()=>post('reply'));
+   btn(controls,'Salvar nota privada',()=>post('note'));
+   btn(controls,'Salvar como resposta rápida',async()=>{
+     if(!input.value.trim()||busy)return;
+     const title=prompt('Título da resposta rápida:');if(!title||!title.trim())return;
+     await mutate('admin-support-template-save',{templateId:crypto.randomUUID(),title,message:input.value});
+   });
+ }
+ document.getElementById('supportRefresh').addEventListener('click',refresh);
+ filter.addEventListener('change',refresh);
+})();
 async function refreshLeoStatus(){
   var host=document.getElementById('leoQueue'),connection=document.getElementById('leoConnection'),button=document.getElementById('leoRefresh');
   button.disabled=true;connection.textContent='Consultando…';host.replaceChildren();
