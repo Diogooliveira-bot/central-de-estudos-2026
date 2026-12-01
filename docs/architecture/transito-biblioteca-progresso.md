@@ -774,3 +774,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Atualizada a data de cotejo do CTB para 01/12/2026. A projeção do leitor continua espelhando os capítulos de Revisão Guiada e Conteúdo Completo; a revisão final M01–M04 segue pendente até conferir cada dispositivo e a pedagogia.
 - Fonte primária de cotejo: CTB compilado no Planalto (arts. 1º–67), acessado em 01/12/2026. Não foi reaberta nenhuma produção de questões, Lei em Dia, imagens ou filtros.
 - Checkpoint gravado na PR #425; sem alterações em AMC/GMF e sem publicação em produção.
+
+
+## Lote de revisão M01–M04 — 01/12/2026
+- Revisão dirigida jurídica e pedagógica dos arts. 1º–67 do CTB (M01–M04), com leitura das seções completas e conferência da projeção entregue ao leitor. M01–M04: títulos, escopos, contagens e referências foram preservados; fonte e projeção têm paridade exata em Revisão Guiada e Conteúdo Completo.
+- Conferidos especialmente: incidência territorial e definições legais (arts. 1º–4º); composição e competências do SNT, circunscrição municipal/rodoviária e convênios (arts. 5º–25-A); regras de preferência, ultrapassagem e manobras (arts. 26–41); velocidade, estacionamento, motocicletas, bicicletas, transporte infantil, cinto e competições (arts. 42–67). O texto vigente do CTB foi consultado no Planalto.
+- Para transporte de crianças, conferidos os arts. 2º–4º e o Anexo da Resolução CONTRAN nº 819/2021 em fonte oficial. Não foi encontrada divergência material nos trechos pedagógicos auditados; não acrescentei conteúdo redundante.
+- Corrigidos os metadados de revisão e data de cotejo dos arquivos-fonte M01–M04. O glossário Anexo I permanece concluído em 126/126; não foi refeito. Nada foi produzido em questões, Lei em Dia, imagens ou filtros.
+- Verificação estrutural remota M01–M21: todos os 21 pares fonte/projeção foram parseáveis; paridade exata das seções RG/CC nos 21; referências em todos os capítulos; nenhum dos modos fora do escopo foi encontrado como campo na projeção pública. Esta verificação estrutural não substitui revisão substantiva dos módulos M05–M21.
+- Fonte primária: CTB compilado, https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Resolução CONTRAN nº 819/2021, https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf .
+- Checkpoint M01–M04 salvo nesta PR; AMC/GMF não tocados; produção não alterada.
