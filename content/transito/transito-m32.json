@@ -4,7 +4,7 @@
   "title": "Capacetes, crianças, estacionamento e mobilidade",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-01",
   "status": "in_preparation",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
@@ -14,11 +14,16 @@
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9402022ANEXO.pdf",
     "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=detalharAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00000819&orgao=CONTRAN%2FMI&seqAto=000&tipo=RES&valorAno=2021",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9652022.pdf",
-    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10122024.pdf"
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10122024.pdf",
+    "Resolução CONTRAN nº 819/2021 (retenção infantil): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf/@@download/file",
+    "Resolução CONTRAN nº 1.022/2026 (quadriciclos): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file",
+    "Resolução CONTRAN nº 996/2023 (bicicleta elétrica e autopropelido): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9962023.pdf"
   ],
   "legalScope": {
     "articles": [
-      "55–67",
+      "54–55",
+      "64",
+      "168",
       "181–182",
       "244"
     ],
@@ -31,7 +36,7 @@
       },
       {
         "number": "819/2021",
-        "status": "Ato consultado; requisitos de retenção infantil e exceções no texto oficial",
+        "status": "Ato listado no índice oficial consultado, sem revogação indicada; regulamenta CTB art. 64 e as exceções de DRC para crianças de até 7 anos e meio",
         "subject": "transporte de crianças com menos de dez anos e menos de 1,45 m em dispositivo adequado",
         "source": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=detalharAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00000819&orgao=CONTRAN%2FMI&seqAto=000&tipo=RES&valorAno=2021"
       },
@@ -46,15 +51,27 @@
         "status": "Em vigor",
         "subject": "credencial física/digital; alterações da Res. 965, do MBFT e de anexos da Res. 973",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10122024.pdf"
+      },
+      {
+        "number": "996/2023",
+        "status": "Em vigor no índice oficial consultado",
+        "subject": "critérios técnicos para classificar ciclomotores, bicicletas elétricas e equipamentos autopropelidos",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.022/2026",
+        "status": "Em vigor; altera o anexo da Res. 985/2022 e revoga Res. 573/2015; não revoga a Res. 940/2022",
+        "subject": "identificação, segurança e circulação de quadriciclos",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
       }
     ],
-    "note": "Revisão jurídica e pedagógica aprofundada dos pontos centrais da Res. 940/2022, Res. 819/2021, Res. 965/2022 e alteração Res. 1.012/2024, com conferência dos textos oficiais e dispositivos do CTB. Ato completo, anexos técnicos e tabela MBFT ainda exigem auditoria integral antes da aprovação final."
+    "note": "Cotejados arts. 54–55, 64, 168, 181–182 e 244 do CTB; Res. 940/2022 (capacetes), 819/2021 (retenção infantil), 965/2022 e 1.012/2024 (vagas/credenciais). Res. 1.022/2026 foi checada como norma atual específica de identificação, segurança e circulação de quadriciclos; não revogou a Res. 940/2022. Categorização de bicicletas elétricas e autopropelidos permanece condicionada aos parâmetros técnicos da Res. 996/2023."
   },
   "review": [
     {
       "id": "ctb-32-cap-01",
       "title": "Motocicletas, capacete e equipamentos",
-      "html": "<section><h3>Motocicletas, capacete e equipamentos</h3><p>Em motocicleta, motoneta, ciclomotor, triciclo ou quadriciclo motorizado, condutor e passageiro usam capacete motociclístico certificado e preso pela cinta jugular. A Resolução CONTRAN nº 940/2022 também trata da viseira ou óculos de proteção, da sinalização retrorrefletiva e da fiscalização do estado do capacete.</p><p>Durante o dia, a viseira deve ficar na posição de uso que proteja os olhos; à noite, use viseira transparente ou óculos de proteção conforme a resolução. Película na viseira é proibida. Óculos de sol, corretivos ou EPI de trabalho, sozinhos, não substituem os óculos de proteção.</p><p>Atenção às categorias: a resolução exclui triciclos e quadriciclos com cabine fechada. Bicicleta elétrica e equipamento autopropelido não viram motocicleta apenas pelo nome; potência, velocidade, pedal assistido e características do veículo determinam a classificação.</p><p><strong>Para guardar:</strong> diferencie falta de capacete, defeito/uso irregular da viseira e categoria do veículo; cada fato tem regra própria.</p></section>",
+      "html": "<section><h3>Motocicletas, capacete e equipamentos</h3><p>Em motocicleta, motoneta, ciclomotor, triciclo ou quadriciclo motorizado, condutor e passageiro usam capacete motociclístico certificado e preso pela cinta jugular. A Resolução CONTRAN nº 940/2022 também trata da viseira ou óculos de proteção, da sinalização retrorrefletiva e da fiscalização do estado do capacete.</p><p>Durante o dia, a viseira deve ficar na posição de uso que proteja os olhos; à noite, use viseira transparente ou óculos de proteção conforme a resolução. Película na viseira é proibida. Óculos de sol, corretivos ou EPI de trabalho, sozinhos, não substituem os óculos de proteção.</p><p>Atenção às categorias: a Resolução nº 940/2022 exclui triciclos e quadriciclos com cabine fechada. A Resolução nº 1.022/2026 regulamenta especificamente a identificação, segurança e circulação de quadriciclos, mas não substitui essa regra de capacete. Bicicleta elétrica e equipamento autopropelido não viram motocicleta apenas pelo nome; potência, velocidade, pedal assistido e características do veículo determinam a classificação.</p><p><strong>Para guardar:</strong> diferencie falta de capacete, defeito/uso irregular da viseira e categoria do veículo; cada fato tem regra própria.</p></section>",
       "references": "CTB arts. 54, 55 e 244; Res. 940/2022; Res. 996/2023; índice CONTRAN."
     },
     {
@@ -74,7 +91,7 @@
     {
       "id": "ctb-32-cap-01",
       "title": "1. Motocicletas, capacete e equipamentos",
-      "html": "<section><h3>Motocicletas, capacete e equipamentos</h3><p>CTB arts. 54, 55 e 244 disciplinam conduta e infrações. A Res. 940/22 estabelece requisitos de capacete, certificação, viseira/óculos, viseira cristal no período noturno, uso durante deslocamento e proíbe película na viseira. Distinguir capacete sem certificação, sem retenção, viseira danificada/ausente e transporte sem capacete: descrição e enquadramentos diferem. Para ciclomotor, bicicleta elétrica e equipamento autopropelido, verificar definição legal e Res. 996/23; não aplicar automaticamente regra de motocicleta a bicicleta elétrica que se mantenha dentro dos parâmetros.</p></section><section data-audit-module=\"32\" data-audit-part=\"0\"><h4>Capacete e equipamento de proteção: conferência objetiva</h4><p>A Res. 940/2022 define requisitos de uso de capacete por condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo e quadriciclo motorizados. Verifique certificação/identificação, estado e fixação pela cinta jugular, viseira ou óculos de proteção e posição de uso. No período noturno, viseira deve permitir visão conforme o ato; viseira fumê/escura não é admitida nessa condição, e película na viseira é vedada. A regra de uso e a infração correspondente devem ser enquadradas segundo o MBFT vigente, sem confundir falta do capacete (art.244, I/II) com viseira irregular (inciso X/XI).</p><p>O passageiro deve usar capacete adequado; não basta o condutor estar equipado. Criança menor de dez anos ou sem condições de cuidar da própria segurança não pode ser transportada em motocicleta (art.244, V). A Res. 996/2023 distingue ciclomotor, bicicleta elétrica e equipamento autopropelido por características técnicas; velocidade, potência, pedal assistido, acelerador e dimensões são decisivos para definir a categoria e o regime de circulação.</p><p><strong>Referências oficiais:</strong> CTB, arts. 54–55 e 244; Res. CONTRAN 940/2022; Res. CONTRAN 996/2023, anexos e alterações.</p></section>",
+      "html": "<section><h3>Motocicletas, capacete e equipamentos</h3><p>CTB arts. 54, 55 e 244 disciplinam conduta e infrações. A Res. 940/22 estabelece requisitos de capacete, certificação, viseira/óculos, viseira cristal no período noturno, uso durante deslocamento e proíbe película na viseira. Distinguir capacete sem certificação, sem retenção, viseira danificada/ausente e transporte sem capacete: descrição e enquadramentos diferem. Para quadriciclos, consultar também a Res. 1.022/2026 sobre identificação, segurança e circulação; a exceção de capacete da Res. 940/2022 para cabine fechada permanece específica. Para ciclomotor, bicicleta elétrica e equipamento autopropelido, verificar definição legal e Res. 996/23; não aplicar automaticamente regra de motocicleta a bicicleta elétrica que se mantenha dentro dos parâmetros.</p></section><section data-audit-module=\"32\" data-audit-part=\"0\"><h4>Capacete e equipamento de proteção: conferência objetiva</h4><p>A Res. 940/2022 define requisitos de uso de capacete por condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo e quadriciclo motorizados. Verifique certificação/identificação, estado e fixação pela cinta jugular, viseira ou óculos de proteção e posição de uso. No período noturno, viseira deve permitir visão conforme o ato; viseira fumê/escura não é admitida nessa condição, e película na viseira é vedada. A regra de uso e a infração correspondente devem ser enquadradas segundo o MBFT vigente, sem confundir falta do capacete (art.244, I/II) com viseira irregular (inciso X/XI).</p><p>O passageiro deve usar capacete adequado; não basta o condutor estar equipado. Criança menor de dez anos ou sem condições de cuidar da própria segurança não pode ser transportada em motocicleta (art.244, V). A Res. 996/2023 distingue ciclomotor, bicicleta elétrica e equipamento autopropelido por características técnicas; velocidade, potência, pedal assistido, acelerador e dimensões são decisivos para definir a categoria e o regime de circulação.</p><p><strong>Referências oficiais:</strong> CTB, arts. 54–55 e 244; Res. CONTRAN 940/2022; Res. CONTRAN 996/2023, anexos e alterações.</p></section>",
       "references": "CTB arts. 54, 55 e 244; Res. 940/2022; Res. 996/2023; índice CONTRAN."
     },
     {
