@@ -25,7 +25,7 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="shell">
 <header class="top">
 <div><h1>Administração de usuários</h1><p>Controle os acessos e acompanhe o progresso dos usuários da Base Completa.</p></div>
-<div class="actions"><a class="btn primary" href="#cadastrosPublicos">Cadastros públicos</a><a class="btn" href="#convites">Convites de alunos</a><a class="btn" href="/vade-admin.html">Controle do Vade</a><a class="btn" href="/planos.html">Gerenciar planos</a><a class="btn" href="/admin-email-ops.html">Histórico de e-mails</a><a class="btn" href="/">← Voltar à Central</a><button id="refresh">Atualizar</button><button id="logout">Sair</button></div>
+<div class="actions"><a class="btn primary" href="#crmCenter">CRM</a><a class="btn" href="#supportCenter">Atendimentos</a><a class="btn" href="#cadastrosPublicos">Cadastros públicos</a><a class="btn" href="#convites">Convites de alunos</a><a class="btn" href="/vade-admin.html">Controle do Vade</a><a class="btn" href="/planos.html">Gerenciar planos</a><a class="btn" href="/admin-email-ops.html">Histórico de e-mails</a><a class="btn" href="/">← Voltar à Central</a><button id="refresh">Atualizar</button><button id="logout">Sair</button></div>
 </header>
 
 <section class="metrics" id="metrics">
@@ -36,6 +36,23 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="metric"><small>Com atividade</small><b>—</b><span>já enviaram progresso</span></div>
 </section>
 
+<section class="panel" id="crmCenter" style="margin-bottom:18px" aria-labelledby="crmTitle">
+<h2 id="crmTitle">CRM · Relacionamento com alunos</h2>
+<p class="hint">Dados de contas e planos efetivos. Interesse comercial é registrado manualmente; não é uma previsão de compra.</p>
+<div class="row-actions" style="justify-content:flex-start"><button id="crmRefresh" type="button">Carregar CRM</button></div>
+<div id="crmMetrics" class="metrics" style="margin-top:12px"></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px">
+<input id="crmSearch" aria-label="Buscar aluno" placeholder="Nome ou e-mail">
+<select id="crmPlan" aria-label="Plano"><option value="">Todos os planos</option><option value="free">Gratuito</option><option value="premium">Premium</option><option value="unassigned">Sem plano</option><option value="inactive">Conta desativada</option></select>
+<select id="crmActivity" aria-label="Último acesso"><option value="">Qualquer acesso</option><option value="recent">Últimos 7 dias</option><option value="inactive">Mais de 7 dias sem login</option><option value="never">Sem login registrado</option></select>
+<select id="crmStage" aria-label="Etapa comercial"><option value="">Todas as etapas</option><option value="unclassified">Não classificado</option><option value="interested">Interesse registrado</option><option value="negotiation">Em negociação</option><option value="follow_up">Acompanhar</option><option value="not_interested">Sem interesse</option></select>
+<select id="crmConsent" aria-label="Autorização comercial"><option value="">Qualquer autorização</option><option value="any">Algum canal autorizado</option><option value="whatsapp">WhatsApp autorizado</option><option value="email">E-mail autorizado</option><option value="none">Sem autorização</option></select>
+<label style="display:flex;align-items:center;gap:6px;margin:0"><input id="crmDue" type="checkbox" style="width:auto"> Retornos para hoje ou atrasados</label>
+</div>
+<p id="crmStatus" class="status" role="status" aria-live="polite"></p>
+<div id="crmList" class="list"></div>
+<div class="row-actions" style="justify-content:flex-start;margin-top:10px"><button id="crmPrev" type="button" disabled>Anterior</button><button id="crmNext" type="button" disabled>Próxima página</button></div>
+</section>
 <section class="panel" id="supportCenter" style="margin-bottom:18px" aria-labelledby="supportTitle">
 <h2 id="supportTitle">Central de atendimentos</h2>
 <p class="hint">Conversas internas dos alunos. WhatsApp e controle real do Léo ainda não sincronizados.</p>
@@ -491,6 +508,68 @@ document.getElementById('inviteCopy').onclick=async function(){
  }
  document.getElementById('supportRefresh').addEventListener('click',refresh);
  filter.addEventListener('change',refresh);
+})();
+(function(){
+ const get=id=>document.getElementById(id),host=get('crmList'),status=get('crmStatus'),metrics=get('crmMetrics');
+ const stages={unclassified:'Não classificado',interested:'Interesse registrado',negotiation:'Em negociação',follow_up:'Acompanhar',not_interested:'Sem interesse'};
+ const plans={free:'Gratuito',premium:'Premium',unassigned:'Sem plano',inactive:'Conta desativada'};
+ let seq=0,stack=[null],next=null,loaded=false,busy=false,searchTimer;
+ function el(tag,text,parent){const x=document.createElement(tag);if(text!=null)x.textContent=text;if(parent)parent.appendChild(x);return x}
+ function button(parent,label,fn){const b=el('button',label,parent);b.type='button';b.addEventListener('click',fn);return b}
+ function api(action,body,params){
+   return fetchJson('/api/study-communication?action='+action+(params?'&'+params.toString():''),body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),cache:'no-store'}:{cache:'no-store'});
+ }
+ async function load(reset=false){
+   if(busy)return;
+   if(reset)stack=[null];loaded=true;const n=++seq;
+   get('crmPrev').disabled=true;get('crmNext').disabled=true;next=null;status.textContent='Consultando dados…';
+   const params=new URLSearchParams({search:get('crmSearch').value,plan:get('crmPlan').value,activity:get('crmActivity').value,stage:get('crmStage').value,consent:get('crmConsent').value,due:get('crmDue').checked?'1':'0'});
+   if(stack.at(-1))params.set('cursor',stack.at(-1));
+   try{
+     const r=await api('admin-crm-list',null,params);if(n!==seq)return;
+     metrics.replaceChildren();host.replaceChildren();const m=r.metrics||{};
+     const items=[['Alunos',m.total],['Gratuito',m.free],['Premium',m.premium],['Sem login > 7 dias',m.inactiveLogin],['Sem login registrado',m.neverLoggedIn],['Histórico Premium / gratuito',m.pastPremium],['Com autorização comercial',m.contactable],['Retornos vencidos ou hoje',m.followUpDue],['Cadastros em 30 dias',m.new30],['Premium atual entre novos',m.new30Premium]];
+     for(const [label,value] of items){const box=el('div',null,metrics);box.className='metric';el('small',label,box);el('b',String(Number(value||0)),box)}
+     const ratio=m.new30?((m.new30Premium/m.new30)*100).toFixed(1).replace('.',',')+'%':'Sem cadastros no período';
+     const box=el('div',null,metrics);box.className='metric';el('small','Proporção Premium entre cadastros recentes',box);el('b',ratio,box);el('span','Não representa vendas confirmadas',box);
+     for(const s of r.students)paint(s);
+     if(!r.students.length)el('p','Nenhum aluno encontrado.',host);
+     next=r.nextCursor;get('crmPrev').disabled=stack.length<2;get('crmNext').disabled=!next;
+     status.textContent=r.totalFiltered+' aluno(s) no filtro · página '+stack.length;
+   }catch(e){if(n===seq){host.replaceChildren();metrics.replaceChildren();status.textContent=e.message}}
+ }
+ function paint(s){
+   const card=el('details',null,host);card.className='user';
+   const summary=el('summary',s.name+' · '+(plans[s.plan]||'Sem plano')+' · '+(stages[s.stage]||'Não classificado'),card);summary.style.cursor='pointer';
+   const info=el('p',s.email+' · Cadastro: '+dt(s.created_at)+' · Último login: '+dt(s.last_login),card);info.className='hint';
+   el('p','Objetivo: '+(s.objective||'Não registrado')+' · Questões registradas: '+(s.questions??'Sem registro')+' · Tempo registrado: '+(s.studySeconds==null?'Sem registro':duration(s.studySeconds)),card).className='hint';
+   el('p','WhatsApp comercial: '+(s.whatsapp_opt_in?'Autorizado':'Não autorizado')+' · E-mail comercial: '+(s.email_opt_in?'Autorizado':'Não autorizado'),card).className='hint';
+   const form=el('form',null,card);
+   const stage=el('select',null,el('label','Etapa comercial',form));stage.setAttribute('aria-label','Etapa comercial');
+   for(const [value,label] of Object.entries(stages))el('option',label,stage).value=value;stage.value=s.stage;
+   const date=el('input',null,el('label','Data de retorno (lembrete no painel)',form));date.type='date';date.min='2000-01-01';date.max='2100-12-31';date.value=s.follow_up_on?String(s.follow_up_on).slice(0,10):'';
+   const note=el('textarea',null,el('label','Observação comercial privada',form));note.maxLength=1000;note.rows=3;note.value=s.note||'';note.style.cssText='width:100%;padding:10px';note.placeholder='Somente informações necessárias ao relacionamento.';
+   const result=el('p','',card);result.className='status';
+   const save=el('button','Salvar ficha',form);save.type='submit';
+   form.addEventListener('submit',async e=>{
+     e.preventDefault();if(busy)return;busy=true;save.disabled=true;
+     try{await api('admin-crm-update',{userId:s.user_id,changeId:crypto.randomUUID(),stage:stage.value,note:note.value,followUpOn:date.value||null});result.textContent='Ficha salva.';summary.textContent=s.name+' · '+(plans[s.plan]||'Sem plano')+' · '+stages[stage.value]}
+     catch(e){result.textContent=e.message}finally{busy=false;save.disabled=false}
+   });
+   const history=el('div',null,card);
+   button(card,'Histórico comercial',async()=>{
+     history.textContent='Consultando…';
+     try{const data=await api('admin-crm-history',null,new URLSearchParams({userId:s.user_id}));history.replaceChildren();
+       for(const item of data.events)el('p',dt(item.created_at)+' · '+(stages[item.stage]||item.stage)+' · Retorno: '+(item.follow_up_on||'—')+' · '+(item.actor_name||'Equipe'),history).className='hint';
+       if(!data.events.length)history.textContent='Sem alterações registradas.';
+     }catch(e){history.textContent=e.message}
+   });
+ }
+ get('crmRefresh').addEventListener('click',()=>load(true));
+ get('crmPrev').addEventListener('click',()=>{if(!busy&&stack.length>1){stack.pop();load()}});
+ get('crmNext').addEventListener('click',()=>{if(!busy&&next){stack.push(next);load()}});
+ for(const id of ['crmPlan','crmActivity','crmStage','crmConsent','crmDue'])get(id).addEventListener('change',()=>{if(loaded)load(true)});
+ get('crmSearch').addEventListener('input',()=>{clearTimeout(searchTimer);if(loaded)searchTimer=setTimeout(()=>load(true),350)});
 })();
 async function refreshLeoStatus(){
   var host=document.getElementById('leoQueue'),connection=document.getElementById('leoConnection'),button=document.getElementById('leoRefresh');
