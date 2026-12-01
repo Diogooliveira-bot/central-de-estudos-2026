@@ -206,27 +206,58 @@ function render(){
       '<form style="padding:12px;display:grid;gap:10px"><label>Mensagem<textarea required maxlength="1500" rows="3" style="width:100%;box-sizing:border-box"></textarea></label>'+
       '<label>Link rápido<select><option value="">Sem link</option><option value="https://app.basecompleta.com.br/">Central de Estudos</option><option value="https://basecompleta.com.br/">Apresentação e planos</option><option value="https://app.basecompleta.com.br/login.html">Acessar conta</option><option value="custom">Outro conteúdo da Base</option></select></label>'+
       '<label class="custom-link" hidden>Link do material<input type="url" maxlength="1000" placeholder="https://app.basecompleta.com.br/..." style="width:100%;box-sizing:border-box"></label>'+
-      '<div class="row-actions"><button type="submit">Preparar WhatsApp</button><a class="btn primary" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" hidden>Abrir WhatsApp</a></div>'+
-      '<p class="hint" role="status" aria-live="polite">O envio é manual e exige autorização do aluno. Confira a conversa antes de enviar.</p></form>';
-    var form=communication.querySelector('form'),msg=form.querySelector('textarea'),choice=form.querySelector('select'),custom=form.querySelector('input'),customLabel=form.querySelector('.custom-link'),open=form.querySelector('a'),note=form.querySelector('[role=status]'),button=form.querySelector('button');
-    var revision=0;
-    msg.value='Olá, '+String(u.name||'estudante').trim().split(/\\s+/)[0]+'! Aqui é da Base Completa.';
-    function invalidateContact(){revision++;open.hidden=true;open.style.display='none';open.removeAttribute('href');note.textContent='O envio é manual e exige autorização do aluno. Confira a conversa antes de enviar.'}
+      '<div class="row-actions"><button type="submit">Preparar WhatsApp</button><button type="button" class="send-notice">Enviar na Central</button><a class="btn primary" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" hidden>Abrir WhatsApp</a></div>'+
+      '<p class="hint" role="status" aria-live="polite">O WhatsApp exige autorização do aluno. O envio na Central é um aviso interno.</p></form>'+
+      '<div style="padding:12px"><button type="button" class="load-history">Histórico de comunicação</button><div class="communication-history" aria-live="polite"></div></div>';
+    var form=communication.querySelector('form'),msg=form.querySelector('textarea'),choice=form.querySelector('select'),custom=form.querySelector('input'),customLabel=form.querySelector('.custom-link'),open=form.querySelector('a'),note=form.querySelector('[role=status]'),button=form.querySelector('button[type=submit]'),noticeButton=form.querySelector('.send-notice'),history=communication.querySelector('.communication-history');
+    var revision=0,noticeId=null,whatsappId=null,busy=false;
+    msg.value='Olá, '+String(u.name||'estudante').trim().split(/\s+/)[0]+'! Aqui é da Base Completa.';
+    function invalidateContact(){revision++;noticeId=null;whatsappId=null;open.hidden=true;open.style.display='none';open.removeAttribute('href');note.textContent='O WhatsApp exige autorização do aluno. O envio na Central é um aviso interno.'}
+    function lock(value){busy=value;button.disabled=value;noticeButton.disabled=value;msg.disabled=value;choice.disabled=value;custom.disabled=value}
+    function payload(eventId){return {userId:u.id,eventId:eventId,message:msg.value,link:choice.value==='custom'?custom.value:choice.value}}
+    function call(action,body){return fetchJson('/api/study-communication?action='+action,{method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})}
+    async function loadHistory(){
+      history.textContent='Carregando histórico…';
+      try{
+        var r=await fetchJson('/api/study-communication?action=admin-communication-history&userId='+encodeURIComponent(u.id),{cache:'no-store'});
+        history.replaceChildren();
+        if(!r.events.length){history.textContent='Nenhum registro.';return}
+        r.events.forEach(function(item){
+          var p=document.createElement('p');
+          p.style.whiteSpace='pre-wrap';
+          p.textContent=dt(item.created_at)+' · '+(item.channel==='whatsapp'?'WhatsApp preparado (envio não confirmado)':'Aviso interno · '+(item.read_at?'Lido em '+dt(item.read_at):'Não lido')+'\n'+item.message+(item.link?'\n'+item.link:''));
+          history.appendChild(p);
+        });
+      }catch(error){history.textContent=error.message||'Histórico indisponível.'}
+    }
+    communication.querySelector('.load-history').addEventListener('click',loadHistory);
     open.style.display='none';
     form.addEventListener('input',invalidateContact);
     choice.addEventListener('change',function(){customLabel.hidden=choice.value!=='custom';custom.required=choice.value==='custom';invalidateContact()});
     form.addEventListener('submit',async function(event){
-      event.preventDefault();invalidateContact();var requested=revision;button.disabled=true;note.textContent='Verificando autorização…';
+      event.preventDefault();if(busy)return;
+      open.hidden=true;open.style.display='none';open.removeAttribute('href');
+      lock(true);note.textContent='Verificando autorização…';
       try{
-        var result=await fetchJson('/api/study-communication?action=admin-whatsapp-prepare',{
-          method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},
-          body:JSON.stringify({userId:u.id,message:msg.value,link:choice.value==='custom'?custom.value:choice.value})
-        });
-        if(requested!==revision)return;
-        if(!/^https:\\/\\/wa\\.me\\/55[0-9]{10,11}\\?text=/.test(result.url||''))throw Error('Link de contato inválido.');
-        open.href=result.url;open.hidden=false;open.style.display='inline-flex';note.textContent='Mensagem preparada. Abra o WhatsApp e confirme o envio.';
-      }catch(error){if(requested===revision)note.textContent=error.message||'Contato indisponível.'}
-      finally{button.disabled=false}
+        whatsappId=whatsappId||crypto.randomUUID();
+        var result=await call('admin-whatsapp-prepare',payload(whatsappId));
+        var url=new URL(result.url);
+        if(url.origin!=='https://wa.me'||!/^\/55[0-9]{10,11}$/.test(url.pathname)||!url.searchParams.has('text'))throw Error('Link de contato inválido.');
+        open.href=url.href;open.hidden=false;open.style.display='inline-flex';note.textContent='Mensagem preparada. Abra o WhatsApp e confirme o envio.';
+      }catch(error){note.textContent=error.message||'Contato indisponível.'}
+      finally{lock(false)}
+    });
+    noticeButton.addEventListener('click',async function(){
+      if(busy||!form.reportValidity()||!confirm('Enviar este aviso interno para '+u.name+'?'))return;
+      lock(true);note.textContent='Registrando aviso…';
+      try{
+        noticeId=noticeId||crypto.randomUUID();
+        await call('admin-send-notice',payload(noticeId));
+        note.textContent='Aviso registrado na Central. Consulte o histórico para verificar a leitura.';
+        noticeButton.disabled=true;
+        await loadHistory();
+      }catch(error){note.textContent=error.message||'Aviso indisponível.'}
+      finally{lock(false)}
     });
     open.addEventListener('click',function(){note.textContent='WhatsApp aberto. O painel não confirma entrega nem envio.'});
     row.appendChild(communication);
