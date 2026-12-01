@@ -801,3 +801,10 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Checkpoint M10 salvo na PR #425; AMC/GMF preservados; sem questões, Lei em Dia, imagens ou filtros.
 
 - Revisão pós-gravação do M10: corrigida a marcação HTML das inserções para manter parágrafos fechados e a Resolução nº 1.027/2026 visível nas referências dos dois capítulos. Fonte/projeção seguem com paridade exata.
+
+
+## Atualização normativa cruzada M14/M18 — 01/12/2026
+- Conferida a Resolução CONTRAN nº 1.031/2026, vigente para os procedimentos de fiscalização de álcool/outras substâncias nos arts. 165, 165-A, 276 e 277; o próprio Ministério informa que não cria infração nem altera penalidades do CTB e que as fichas alteradas do MBFT têm vigência diferida de 60 dias.
+- Incluída referência curta em Revisão Guiada e Conteúdo Completo do M14 e M18. O tratamento detalhado dos procedimentos permanece no M28, evitando repetição.
+- Fonte/projeção atualizadas nos dois módulos. Fonte oficial: https://www.gov.br/transportes/pt-br/assuntos/transito/noticias/2026/copy_of_08/contran-atualiza-regras-da-lei-seca-e-procedimentos-de-fiscalizacao .
+- Checkpoint M14/M18 salvo; nenhuma questão, Lei em Dia, imagem ou filtro criado. AMC/GMF preservados; produção inalterada.
