@@ -13,7 +13,13 @@
       "checkedAt": "2026-11-30",
       "scope": "arts. 120 a 129-B"
     },
-    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf/@@display-file/file"
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf/@@display-file/file",
+    {
+      "title": "Resolução CONTRAN nº 1.026/2026, retificação e Circular SENATRAN nº 2/2026",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+      "checkedAt": "2026-11-30",
+      "scope": "RENAVE, art. 330 do CTB, retificação publicada em 07/07/2026 e cronograma de implantação publicado em 30/09/2026"
+    }
   ],
   "legalScope": {
     "articles": [
@@ -59,9 +65,10 @@
     {
       "id": "ctb-09-cap-01",
       "title": "Onde e para quais veículos há registro?",
-      "html": "<section><h3>Onde e para quais veículos há registro?</h3><p>Veículos automotores, articulados, reboques e semirreboques são registrados pelo órgão executivo estadual/distrital no município de domicílio ou residência do proprietário. O registro identifica o veículo; o CRV pode ser físico ou digital. Veículo oficial deve exibir identificação do órgão, salvo exceções legais; veículo de uso bélico não se submete a essa regra.</p><p><strong>Referências:</strong> Arts. 120 a 122 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "html": "<section><h3>Onde e para quais veículos há registro?</h3><p>Veículos automotores, articulados, reboques e semirreboques são registrados pelo órgão executivo estadual/distrital no município de domicílio ou residência do proprietário. O registro identifica o veículo; o CRV pode ser físico ou digital. Veículo oficial deve exibir identificação do órgão, salvo exceções legais; veículo de uso bélico não se submete a essa regra.</p><p><strong>RENAVE:</strong> para estabelecimentos alcançados pelo art. 330 do CTB, a Resolução CONTRAN nº 1.026/2026 institui o registro eletrônico das entradas e saídas de veículos em estoque e do uso de placas de experiência. A escrituração eletrônica no RENAVE substitui os livros físicos, mas não realiza, por si só, a transferência de propriedade do art. 123: contrato, assinaturas e gravame seguem regulamentação própria. A adesão é obrigatória para estabelecimentos que comercializam veículos novos; a norma também disciplina usados, consignação e outras movimentações. Não confunda anotação de estoque com registro, licenciamento ou transferência para circulação.</p><p>A retificação publicada em 7/7/2026 ajustou o item 1.2.2 do Anexo quanto à atuação nacional das integradoras, remetendo ao art. 9º. A Circular SENATRAN nº 2/2026 estabeleceu etapas de implantação entre outubro e novembro de 2026; o cronograma não deve ser tratado como prova isolada de que cada serviço está efetivamente disponível em todos os órgãos.</p><p><strong>Referências:</strong> Arts. 120 a 122 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran\">Resolução CONTRAN nº 1.026/2026, retificação e Circular SENATRAN nº 2/2026</a>.</p></section>",
       "references": [
-        "CTB, Arts. 120 a 122."
+        "CTB, Arts. 120 a 122.",
+        "Resolução CONTRAN nº 1.026/2026, retificação de 07/07/2026 e Circular SENATRAN nº 2/2026"
       ]
     },
     {
@@ -101,9 +108,10 @@
     {
       "id": "ctb-09-cap-01",
       "title": "1. Registro, circunscrição e CRV",
-      "html": "<p>O art. 120 impõe registro perante órgão executivo de trânsito estadual/distrital no município do domicílio ou residência do proprietário, para veículo automotor, articulado, reboque ou semirreboque. Veículo oficial da administração direta deve trazer identificação externa do órgão, excetuadas representação e hipóteses do art. 116; veículo de uso bélico fica fora da regra. O CRV, físico e/ou digital à escolha do proprietário, registra características e deve dificultar falsificação/adulteração.</p><p>Para primeiro CRV, o órgão consulta RENAVAM e exige nota fiscal/documento equivalente; importação por integrante de missão diplomática exige documento do Ministério das Relações Exteriores. Dados de chassi, agregados e características originais alimentam RENAVAM antes da comercialização/importação e são repassados ao órgão registrador.</p><p><strong>Referências oficiais:</strong> CTB, 120 a 122 e 125; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "html": "<p>O art. 120 impõe registro perante órgão executivo de trânsito estadual/distrital no município do domicílio ou residência do proprietário, para veículo automotor, articulado, reboque ou semirreboque. Veículo oficial da administração direta deve trazer identificação externa do órgão, excetuadas representação e hipóteses do art. 116; veículo de uso bélico fica fora da regra. O CRV, físico e/ou digital à escolha do proprietário, registra características e deve dificultar falsificação/adulteração.</p><p>Para primeiro CRV, o órgão consulta RENAVAM e exige nota fiscal/documento equivalente; importação por integrante de missão diplomática exige documento do Ministério das Relações Exteriores. Dados de chassi, agregados e características originais alimentam RENAVAM antes da comercialização/importação e são repassados ao órgão registrador.</p><p><strong>RENAVE e estoque comercial:</strong> a Resolução CONTRAN nº 1.026/2026 institui escrituração eletrônica das entradas e saídas de veículos novos e usados, inclusive certas operações de consignação, pelos estabelecimentos abrangidos pelo art. 330 do CTB. Para veículos novos, a adesão do estabelecimento comercial é obrigatória, e o registro de entrada deve preceder registro, licenciamento e emplacamento. A escrituração do estoque não equivale à transferência da propriedade: o próprio art. 1º, § 2º, exclui do RENAVE a formalização da compra e venda, as assinaturas e o gravame, sujeitos a regras específicas. A venda de usado no RENAVE também não dispensa o adquirente de providenciar transferência e regularização para circulação. A Resolução prevê período de adequação de 90 dias e preserva temporariamente credenciamentos e procedimentos anteriores; seu art. 33, § 4º, admite prorrogação fundamentada. A Circular SENATRAN nº 2/2026 fixou fases de implantação com etapas previstas até 20/11/2026. A retificação de 07/07/2026 alterou o item 1.2.2 do Anexo, que passou a remeter à regra do art. 9º sobre atuação das integradoras.</p><p><strong>Referências oficiais:</strong> CTB, arts. 120 a 122, 125 e 330; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran\">Resolução CONTRAN nº 1.026/2026, retificação e Circular SENATRAN nº 2/2026</a>.</p>",
       "references": [
-        "CTB, 120 a 122 e 125."
+        "CTB, 120 a 122 e 125.",
+        "Resolução CONTRAN nº 1.026/2026, retificação de 07/07/2026 e Circular SENATRAN nº 2/2026"
       ]
     },
     {
