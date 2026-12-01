@@ -684,3 +684,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fontes oficiais: índice CONTRAN (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran); Res. 882/2021 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf); Res. 1.005/2024 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10052024.pdf/@@download/file); Res. 735/2018 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao7352018.pdf); PRF — restrições 2026 (https://www.gov.br/prf/pt-br/seguranca-viaria/restricao-de-trafego/restricao-de-trafego-2026).
 - M25 permanece em preparação: falta o cotejo integral dos anexos/tabelas de cada configuração de CVC e dos requisitos detalhados de CTV/CTVP e AET/AE antes de homologação.
 - **Checkpoint M25:** fonte, projeção e relatório de progresso salvos neste lote na PR #425.
+
+
+## Lote M26 — carga, transporte escolar e serviços remunerados (01/12/2026)
+- Cotejados no catálogo oficial o status das Resoluções 943/2022, 945/2022, 946/2022, 955/2022 e 508/2014; conferidos trechos oficiais sobre amarração, transporte alternado de passageiros/cargas em mototáxi/motofrete, carga externa, granel e passageiros em compartimento de carga.
+- Confirmada a proibição de usar cordas como dispositivo de amarração, com exceção restrita à lona quando cabível; a regra especial da Res. 946/2022 permite cordas no transporte de cana inteira entre 1,50 m e 3,00 m, e o texto não generaliza essa exceção para outras cargas.
+- Especificada na Revisão Guiada e no Conteúdo Completo a condição geográfica da Res. 508/2014: mesmo município ou municípios limítrofes, sem linha regular de ônibus, além de autorização precária e requisitos técnicos. Art. 107 do CTB integrado como regra geral de segurança do transporte coletivo, sem confundir com autorização escolar.
+- Fonte/projeção sincronizadas; três capítulos RG e três CC preservados. Nenhuma questão, Lei em Dia, imagem ou filtro criado; AMC/GMF e produção não alterados.
+- Fontes oficiais: CTB compilado (https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm); Res. 943, 945, 946 e 955/2022 e Res. 508/2014 (URLs registradas no arquivo M26); catálogo CONTRAN (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran).
+- M26 continua em preparação até concluir o cotejo integral dos anexos técnicos e cruzar as tipificações do MBFT correspondentes aos casos ensinados.
+- **Checkpoint M26:** fonte, projeção e relatório de progresso salvos neste lote na PR #425.
