@@ -583,3 +583,9 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Corrigidos Revisão Guiada e Conteúdo Completo no arquivo canônico e na projeção do leitor; preservadas as demais etapas/exames e o prazo excepcional da Res. 1.033/2026.
 - Fonte primária: Res. CONTRAN nº 1.020/2025, arts. 48–51 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf (art. 50 e 51, especialmente).
 - **Backup/checkpoint:** M27 fonte `8a21794f58a17c35eb43cd2c688acaa3279f0bac`; projeção `86a969e274b078315a06382a9356a3e242ecf641`. Nenhuma questão ou checklist foi alterado.
+
+## Correção complementar — M11 / PPD (30/11/2026)
+- A revisão de M01–M21 encontrou no M11 uma formulação simplificada demais para os efeitos de infração durante a Permissão para Dirigir. Ela podia sugerir que a CNH/ACC não seria emitida ao fim do período enquanto houvesse processo administrativo pendente.
+- Revisão Guiada e Conteúdo Completo foram alinhados ao fluxo dos arts. 48–51 da Resolução CONTRAN nº 1.020/2025: emissão automática após o ano de PPD mesmo sem decisão definitiva; se decisão posterior confirmar infração impeditiva, cancelamento de ofício e reinício integral do processo. Projeção de estudo sincronizada. M05 foi conferido nesta retomada e já traz corretamente o limite de 5h30 para carga e passageiros, com pausas distintas.
+- Fonte: Resolução CONTRAN nº 1.020/2025, arts. 48–51 — https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00001020&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2025 ; CTB, art. 148, §§ 2º–4º — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **Checkpoint:** fonte e projeção M11 neste commit; sem alteração em checks, questões, Lei em Dia ou demais módulos. M11 segue em preparação.
