@@ -664,3 +664,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte primária: Resolução CONTRAN nº 1.022/2026, arts. 2º, 7º–8º e Anexo I — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file
 - M23 continua em preparação; permanecem necessárias as verificações finais do Anexo I da Res. 993/2023 por tipo de veículo, dos anexos de iluminação e da regulamentação metrológica do cronotacógrafo.
 - **Checkpoint M23:** fonte, projeção e relatório atualizados neste lote.
+
+
+
+## Lote M24 — atualização de free flow e cotejo dirigido (01/12/2026)
+- Cotejados os dispositivos relevantes da Res. 960/2022, alteração 989/2022, Res. 973/2022 e alterações 986/2022, 1.012/2024 e 1.013/2024, além das Res. 798/2020 e 804/2020. A revisão dirigida não encontrou contradição material adicional nos trechos de películas, medidores de velocidade e sinalização examinados.
+- Conteúdo Completo e histórico normativo atualizados para o regime free flow: Res. 1.028/2026 aprovou a Deliberação 277/2026; a transição excepcional de 200 dias terminou em 16/11/2026. Desde 17/11/2026, a regra ordinária prevê 30 dias contados da confirmação de processamento da passagem junto à Senatran. O texto não apresenta a transição encerrada como regra atual nem altera a Revisão Guiada.
+- Fonte e projeção atualizadas; 3 capítulos RG/CC preservados. AMC/GMF, checks, questões, Lei em Dia e demais modos não foram alterados.
+- Fontes oficiais: Res. CONTRAN nº 1.028/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10282026.pdf/@@display-file/file; Deliberação nº 277/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/deliberacoes/Deliberacao2772026.pdf; comunicação oficial sobre encerramento do período — https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/11/free-flow-registra-120-milhoes-de-pagamentos-durante-periodo-de-transicao .
+- M24 permanece em preparação enquanto as tabelas integrais dos anexos de sinalização e o MBFT aplicável não forem aprovados.
+- **Checkpoint M24:** fonte, projeção e relatório salvos na branch PR #425 neste lote.
