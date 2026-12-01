@@ -824,3 +824,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Glossário do Anexo I permaneceu íntegro e sem alteração; escopo da checagem: arquivo canônico, não nova produção de verbetes.
 - Esta validação é estrutural e remota. Não substitui a revisão substantiva M05–M08, M12–M13, M15–M17 e M19–M21, nem os anexos pendentes indicados nos checkpoints; testes de runtime e preview integrado ainda serão reavaliados no fechamento.
 - Checkpoint gravado nesta PR; nenhuma publicação em produção.
+
+
+## Revisão complementar — M08 e Resolução CONTRAN nº 1.023/2026 (01/12/2026)
+- Cotejada a Resolução CONTRAN nº 1.023, de 26/06/2026, publicada no DOU em 03/07/2026 e listada como em vigor no índice oficial. O ato define veículos automotores de uso exclusivo fora de estrada para emprego recreativo, esportivo ou turístico; em regra proíbe sua circulação em vias públicas, admitindo exceção somente por autorização do órgão com circunscrição, com estudo técnico e ato normativo, além de requisitos de registro, habilitação, segurança e operação. UTV/ATV dispensam placa dianteira; a resolução exclui o transporte recreativo de passageiros regulado pela Res. 813/2020.
+- Inserida referência didática curta na Revisão Guiada e explicação delimitada no Conteúdo Completo do capítulo de classificação do M08, sem generalizar a regra para qualquer veículo fora de estrada. Check e campos fora de RG/CC preservados; fonte e projeção sincronizadas.
+- Fonte primária: Resolução CONTRAN nº 1.023/2026, especialmente arts. 1º–6º e 8º–10º; índice oficial CONTRAN/SENATRAN.
+- Validação remota: JSON válido; 5 capítulos RG e 5 CC; paridade exata entre fonte e projeção em RG, CC, fontes e Check. Status do módulo permanece em revisão; esta correção pontual não equivale à auditoria completa de todos os atos M08.
+- **Backup/checkpoint:** commits M08 `01cf08cb6246c8859b4f6e2bfde6ced4e696581b` (fonte) e `25baf87ef4e3ca3bb006442df86545f06c13da1f` (projeção). Sem alteração de AMC/GMF e sem publicação em produção.
