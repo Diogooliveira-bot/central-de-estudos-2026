@@ -601,3 +601,9 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Foi explicitado que a notificação prevista para veículo removido (até dez dias se o proprietário/condutor não estiver presente) é distinta da notificação de autuação; a partir de 1º/01/2027 as notificações do procedimento serão exclusivamente pelo SNE, observadas as regras transitórias até então. Arquivos fonte e projeção sincronizados; sem alteração fora de RG/CC e das referências do módulo.
 - Fonte oficial: Resolução CONTRAN nº 1.025/2026, arts. 14–15 e 45 — https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9373&cod_modulo=630&link=S&numeroAto=00001025&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026
 - **Checkpoint:** arquivos M18 e esta anotação neste lote; M18 segue em preparação.
+
+## Ajuste de precisão — M20 / art. 291, § 1º, III (30/11/2026)
+- Na revisão de Conteúdo Completo, a notação “≥50 km/h acima do limite” foi substituída pela formulação do próprio CTB: “velocidade superior à máxima permitida para a via em 50 km/h”. A alteração evita acrescentar uma leitura matemática de limite que o texto legal não expressa dessa forma e mantém a regra ligada às exceções processuais do art. 291, §§ 1º e 2º.
+- Ajustados Revisão Guiada/Conteúdo Completo nas fontes canônica e de projeção. Não foram modificados tipos penais, questões ou outras áreas.
+- Fonte oficial: CTB compilado, art. 291, § 1º, III — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **Checkpoint:** fonte e projeção M20 e este registro no lote; M20 segue em preparação.
