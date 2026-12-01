@@ -69,6 +69,8 @@ test('over-limit audience requires refinement and expired previews cannot send',
  assert.equal(result.status,409);assert.equal(result.eligible,101);
  const small={...payload,campaignId:randomUUID()};
  assert.equal((await call('admin-campaign-preview',small)).status,201);
+ assert.equal((await db.query("SELECT COUNT(*)::int n FROM central_campaign_recipients r JOIN central_campaigns c USING(campaign_id) WHERE c.status IN ('sent','cancelled')")).rows[0].n,0);
+ assert.equal((await db.query('SELECT COUNT(*)::int n FROM central_campaign_deliveries')).rows[0].n,1);
  await db.query("UPDATE central_campaigns SET created_at=NOW()-INTERVAL '16 minutes' WHERE campaign_id=$1",[small.campaignId]);
  assert.equal((await call('admin-campaign-send',{campaignId:small.campaignId,confirm:true})).status,409);
 });
