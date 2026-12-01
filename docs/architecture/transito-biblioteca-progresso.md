@@ -703,3 +703,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fontes oficiais: CTB compilado; Res. 1.020/2025; Lei 15.503/2026; Res. 1.033/2026; índice oficial CONTRAN.
 - M27 segue em preparação enquanto não for completada a conferência de todos os anexos, hipóteses transitórias e dispositivos do MBFT usados em exemplos de fiscalização.
 - **Checkpoint M27:** arquivos de conteúdo e relatório salvos na PR #425.
+
+
+## Lote M28 — álcool, velocidade e fiscalização (01/12/2026)
+- Cotejados os arts. 165, 165-A, 218, 269, 276–277, 280–281 e 306 do CTB; Res. CONTRAN 1.031/2026 e transição do Anexo da Res. 985/2022; e Res. 798/2020 alterada pela 804/2020. O catálogo oficial confirma as vigências examinadas.
+- Confirmadas as regras da Res. 1.031/2026: teste passivo apenas triagem; recusa sem pelo menos dois sinais segue art. 165-A, com pelo menos dois sinais incide art. 165; sem autuações simultâneas na mesma abordagem; etilômetro sujeito a aprovação/verificação metrológica; aparelhos para outras substâncias precisam de certificação SBAC por organismo acreditado pelo Inmetro e dão resultado qualitativo. Anexo atualizado do MBFT está em vigor após o prazo de 60 dias.
+- Conteúdo Completo atualizado para explicitar a certificação do aparelho para outras substâncias; escopo jurídico do módulo ampliado para incluir os arts. 280–281 e 306, já abordados nos capítulos. RG e capítulos existentes mantidos; 3 RG e 3 CC.
+- Fonte/projeção sincronizadas. Nenhuma questão, Lei em Dia, imagem ou filtro criado; AMC/GMF e produção não alterados.
+- Fontes oficiais: CTB compilado; Res. 1.031/2026 e notícia explicativa do Ministério dos Transportes; Res. 798/2020 e 804/2020; catálogo oficial CONTRAN.
+- M28 segue em preparação enquanto a comparação integral da ficha MBFT aplicável e dos anexos técnicos de velocidade for concluída.
+- **Checkpoint M28:** conteúdo e progresso salvos na PR #425.
