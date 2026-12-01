@@ -25,7 +25,7 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="shell">
 <header class="top">
 <div><h1>Administração de usuários</h1><p>Controle os acessos e acompanhe o progresso dos usuários da Base Completa.</p></div>
-<div class="actions"><a class="btn primary" href="#crmCenter">CRM</a><a class="btn" href="#automationCenter">Automações</a><a class="btn" href="#campaignCenter">Campanhas</a><a class="btn" href="#supportCenter">Atendimentos</a><a class="btn" href="#cadastrosPublicos">Cadastros públicos</a><a class="btn" href="#convites">Convites de alunos</a><a class="btn" href="/vade-admin.html">Controle do Vade</a><a class="btn" href="/planos.html">Gerenciar planos</a><a class="btn" href="/admin-email-ops.html">Histórico de e-mails</a><a class="btn" href="/">← Voltar à Central</a><button id="refresh">Atualizar</button><button id="logout">Sair</button></div>
+<div class="actions"><a class="btn primary" href="#crmCenter">CRM</a><a class="btn" href="#automationCenter">Automações</a><a class="btn" href="#campaignCenter">Campanhas</a><a class="btn" href="#reportCenter">Relatórios</a><a class="btn" href="#supportCenter">Atendimentos</a><a class="btn" href="#cadastrosPublicos">Cadastros públicos</a><a class="btn" href="#convites">Convites de alunos</a><a class="btn" href="/vade-admin.html">Controle do Vade</a><a class="btn" href="/planos.html">Gerenciar planos</a><a class="btn" href="/admin-email-ops.html">Histórico de e-mails</a><a class="btn" href="/">← Voltar à Central</a><button id="refresh">Atualizar</button><button id="logout">Sair</button></div>
 </header>
 
 <section class="metrics" id="metrics">
@@ -36,6 +36,13 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="metric"><small>Com atividade</small><b>—</b><span>já enviaram progresso</span></div>
 </section>
 
+<section class="panel" id="reportCenter" style="margin-bottom:18px" aria-labelledby="reportTitle">
+<h2 id="reportTitle">Relatórios de comunicação</h2>
+<p class="hint">Indicadores agregados, sem informações pessoais. Período de Fortaleza; o dia atual ainda está em andamento.</p>
+<div class="toolbar"><select id="reportDays" aria-label="Período do relatório"><option value="7">7 dias</option><option value="30" selected>30 dias</option><option value="90">90 dias</option></select><button id="reportRefresh" type="button">Carregar relatório</button><button id="reportExport" type="button" disabled>Exportar CSV</button></div>
+<p id="reportStatus" class="status" role="status" aria-live="polite"></p>
+<div id="reportContent"></div>
+</section>
 <section class="panel" id="campaignCenter" style="margin-bottom:18px" aria-labelledby="campaignTitle">
 <h2 id="campaignTitle">Campanhas segmentadas</h2>
 <p class="hint">Divulgação dentro da Central para alunos que autorizaram campanhas. Sem envio por WhatsApp ou e-mail. Limite de 100 destinatários por campanha e um aviso de campanha por aluno/dia.</p>
@@ -702,6 +709,73 @@ document.getElementById('inviteCopy').onclick=async function(){
   finally{lock(false)}
  });
  get('campaignRefresh').addEventListener('click',async()=>{resetPreview();await refresh()});
+})();
+(function(){
+ const get=id=>document.getElementById(id),host=get('reportContent'),status=get('reportStatus'),period=get('reportDays'),exportButton=get('reportExport');
+ const nf=new Intl.NumberFormat('pt-BR'),labels={welcome:'Boas-vindas',premium_welcome:'Novo Premium',not_started:'Primeiro acesso',inactive_3:'3 dias sem login',inactive_7:'7 dias sem login',expiry_7:'Vencimento Premium',unclassified:'Não classificado',interested:'Interesse registrado',negotiation:'Em negociação',follow_up:'Acompanhar',not_interested:'Sem interesse',queued:'Pendente',leased:'Reservado',sending:'Em processamento',sent:'Envio reportado',simulated:'Simulado',failed:'Falha antes do envio',unknown:'Resultado incerto',expired:'Expirado'};
+ let busy=false,loaded=false,rows=[],reportRange=null;
+ function el(tag,text,parent){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+ const number=v=>v==null?'Indisponível':nf.format(Number(v));
+ const percent=(n,d)=>d>0?new Intl.NumberFormat('pt-BR',{style:'percent',maximumFractionDigits:1}).format(n/d):'Sem base';
+ function group(title,data,items,note){
+   el('h3',title,host).style.margin='20px 0 8px';
+   if(note)el('p',note,host).className='hint';
+   if(!data){el('p','Fonte de dados ainda indisponível.',host).className='hint';rows.push([title,'Disponibilidade','Indisponível']);return}
+   const grid=el('div',null,host);grid.className='metrics';
+   for(const [label,value] of items){
+     const box=el('div',null,grid);box.className='metric';
+     el('small',label,box);el('b',typeof value==='string'?value:number(value),box).style.overflowWrap='anywhere';
+     rows.push([title,label,value==null?'Indisponível':value]);
+   }
+ }
+ function chart(title,items){
+   el('h3',title,host).style.margin='20px 0 8px';
+   if(!items.length){el('p','Nenhum registro no período.',host);return}
+   const wrap=el('div',null,host);wrap.style.cssText='max-height:300px;overflow:auto;display:grid;gap:6px';
+   const max=Math.max(1,...items.map(x=>Number(x.value)||0));
+   for(const item of items){
+     const row=el('div',null,wrap);row.style.cssText='display:grid;grid-template-columns:minmax(95px,1fr) minmax(70px,2fr) 48px;align-items:center;gap:8px';
+     el('span',item.label,row).style.overflowWrap='anywhere';
+     const bar=el('div',null,row);bar.className='bar';const fill=el('i',null,bar);fill.style.width=(Math.max(0,Number(item.value)||0)/max*100)+'%';
+     el('span',number(item.value),row).style.textAlign='right';
+     rows.push([title,item.label,item.value]);
+   }
+ }
+ function paint(d){
+   host.replaceChildren();rows=[];reportRange=d.range;
+   const a=d.accounts,p=d.plans,n=d.notices,c=d.campaigns,s=d.support,m=d.crm,l=d.leo,t=d.automations;
+   el('p',d.range.start+' a '+d.range.end+' · '+d.range.zone,host).className='hint';
+   group('Alunos',a,[['Total atual',a.total],['Contas ativas',a.active],['Novos cadastros',a.new_accounts],['Último login no período',a.recent_login],['Sem login registrado',a.no_login],['Mais de 7 dias sem login',a.inactive_login]],'Contagens atuais e novos cadastros no período. Contas excluídas não permanecem na série.');
+   chart('Cadastros por dia',d.growth.map(x=>({label:x.day,value:x.count})));
+   group('Planos efetivos',p,p?[['Gratuito atual',p.free],['Premium vigente',p.premium],['Sem plano',p.unassigned],['Novos alunos com Premium vigente',p.new_premium],['Proporção Premium entre novos',percent(p.new_premium,a.new_accounts)]]:[],'Premium pode ser concedido manualmente; não é receita nem conversão financeira.');
+   group('Notificações e WhatsApp',n,n?[['Avisos internos registrados',n.registered],['Marcados como lidos',n.marked_read],['Proporção marcada como lida',percent(n.marked_read,n.registered)],['Alunos destinatários',n.recipients],['WhatsApp preparado manualmente',n.whatsapp_prepared]]:[],'Avisos criados no período, com estado de leitura atual. Preparar WhatsApp não confirma envio.');
+   group('Campanhas',c,c?[['Campanhas publicadas',c.published],['Rascunhos',c.drafts],['Canceladas',c.cancelled],['Avisos registrados',c.totals?.registered],['Marcados como lidos',c.totals?.marked_read],['Proporção marcada como lida',c.totals?percent(c.totals.marked_read,c.totals.registered):'Indisponível']]:[],'Campanhas criadas no período; avisos registrados no período. Leitura é uma ação explícita do aluno.');
+   if(c)chart('Campanhas com mais marcações de leitura (até 10)',c.items.map(x=>({label:x.title,value:x.marked_read})));
+   group('Atendimentos',s,s?[['Total atual',s.total],['Abertos agora',s.open],['Resolvidos agora',s.closed],['Abertos no período',s.opened_period],['Respostas internas da equipe',s.replies],['Tempo médio até primeira resposta (min)',s.avg_first_reply_minutes]]:[],'Tempo médio apenas para chamados abertos no período que receberam resposta interna; não inclui WhatsApp.');
+   group('CRM',m,m?[['Retornos devidos hoje ou atrasados',m.due]]:[],'Classificação manual atual de alunos ativos.');
+   if(m)chart('Etapas comerciais',m.stages.map(x=>({label:labels[x.stage]||x.stage,value:x.count})));
+   group('Automações',t,t?[['Alunos que receberam aviso de inatividade',t.inactivity_recipients],['Login posterior ao aviso',t.later_login]]:[],'Login posterior é associação, não prova de reativação causada pela automação.');
+   if(t)chart('Avisos por regra',t.byRule.map(x=>({label:labels[x.rule_id]||x.rule_id,value:x.registered})));
+   group('Léo',l,l?[['Conexão recente',l.service?l.service.online?'Conectado':'Sem sinal recente':'Sem registro'],['Último sinal',l.service?.last_seen?dt(l.service.last_seen):'Sem registro'],['Transporte informado',l.service?.online&&l.service.transport_ready?'Pronto':'Não confirmado']]:[],'Estados atuais de alertas criados no período. Não indica entrega, leitura ou resolução de atendimentos no WhatsApp.');
+   if(l)chart('Estados da fila Léo',l.counts.map(x=>({label:labels[x.status]||x.status,value:x.count})));
+ }
+ async function load(){
+   if(busy)return;
+   busy=true;period.disabled=true;get('reportRefresh').disabled=true;exportButton.disabled=true;status.textContent='Consultando indicadores…';host.replaceChildren();rows=[];reportRange=null;
+   try{const d=await fetchJson('/api/study-communication?action=admin-communication-report&days='+encodeURIComponent(period.value),{cache:'no-store'});paint(d);loaded=true;status.textContent='Relatório atualizado.';exportButton.disabled=false}
+   catch(e){status.textContent=e.message;host.replaceChildren()}
+   finally{busy=false;period.disabled=false;get('reportRefresh').disabled=false}
+ }
+ get('reportRefresh').addEventListener('click',load);
+ period.addEventListener('change',()=>{if(loaded)load()});
+ exportButton.addEventListener('click',()=>{
+   if(busy||!reportRange)return;
+   // Quote every cell and neutralize spreadsheet formulas (including campaign titles).
+   const cell=v=>{let s=String(v??'');if(/^[\s\uFEFF]*[=+\-@]/.test(s)||/^[\t\r\n]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
+   const data=[['Período inicial',reportRange.start],['Período final',reportRange.end],['Fuso',reportRange.zone],['Grupo','Indicador','Valor'],...rows].map(r=>r.map(cell).join(';')).join('\r\n');
+   const url=URL.createObjectURL(new Blob(['\uFEFF'+data],{type:'text/csv;charset=utf-8'}));
+   const a=document.createElement('a');a.href=url;a.download='base-completa-comunicacao-'+reportRange.end+'.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ });
 })();
 async function refreshLeoStatus(){
   var host=document.getElementById('leoQueue'),connection=document.getElementById('leoConnection'),button=document.getElementById('leoRefresh');
