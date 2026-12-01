@@ -199,7 +199,25 @@ function registerTransitoSubject(){
   return {uid:id,title:'M'+String(number).padStart(2,'0')+' — '+module.title,origin:'Biblioteca compartilhada do CTB',type:'Curso',studyUrl:'/modules/transito/index.html?module='+id,tips:['Estude a Revisão Guiada e o Conteúdo Completo deste módulo.','O progresso de leitura é registrado no leitor nativo.']};
  })});
  global.renderAll?.();global.renderDisciplineGrid?.();
+ installTransitoStudyRoute();
  return true;
+}
+function installTransitoStudyRoute(){
+ const original=global.openInternal;
+ if(typeof original!=='function'||original.__transitoNativeRoute)return false;
+ const wrapped=function(url,title,button){
+  const value=String(url||'');
+  if(/^(?:\.\/)?modules\/transito\/index\.html(?:[?#]|$)/.test(value)){
+   const launch=()=>global.TransitoNative?.routeFromUrl(value)??false;
+   if(!isReady('transito')){
+    load('transito').then(launch).catch(error=>console.error('[Legislação de Trânsito]',error));
+    return false;
+   }
+   if(launch())return false;
+  }
+  return original.apply(this,arguments);
+ };
+ wrapped.__transitoNativeRoute=true;global.openInternal=wrapped;return true;
 }
 if(document.documentElement.dataset.centralReady==='true')setTimeout(registerTransitoSubject,0);
 else document.addEventListener('central:ready',registerTransitoSubject,{once:true});
