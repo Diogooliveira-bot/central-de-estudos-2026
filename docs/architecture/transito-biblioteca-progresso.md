@@ -1,15 +1,28 @@
 # Base Completa — relatório da Biblioteca Nacional de Legislação de Trânsito
 
-Data de referência: 30/11/2026 (America/Fortaleza)  
+Data de referência: 01/12/2026 (America/Fortaleza)  
 PR: [#425 — Biblioteca compartilhada de Legislação de Trânsito](https://github.com/Diogooliveira-bot/central-de-estudos-2026/pull/425)  
 Branch: `codex/biblioteca-legislacao-transito-prf`  
 Estado: PR aberto/em rascunho; nenhuma publicação em produção.
 
+## Status vigente — homologação dos 33 módulos (01/12/2026)
+
+Esta atualização é a referência atual de aprovação e disponibilidade. As seções seguintes registram checkpoints históricos; status antigos nelas ficam superseded por esta consolidação e pelos lotes de revisão posteriores.
+
+- **M01–M21:** homologados jurídica e pedagogicamente no conteúdo efetivamente ensinado, com cotejo de escopo no CTB compilado e conferência das normas regulamentares aplicáveis registradas por módulo. A revisão final do M14 também detalhou na Revisão Guiada as condutas, prazos e penalidades dos arts. 165-B a 165-D, em paridade com o Conteúdo Completo.
+- **M22–M32:** permanecem aprovados e liberados; esta continuidade não reabriu nem alterou seus materiais.
+- **M33:** homologado após cotejo da Lei nº 5.970/1973, CTB arts. 176, 178, 279 e 279-A, e da exceção expressa aos CPP arts. 6º, I, 64 e 169.
+- O índice público e a prévia desta branch liberam os 33 módulos; a homologação só abrange o conteúdo e as fontes explicitamente registrados, não substitui acompanhamento de alterações normativas futuras.
+- `cross-spawn` foi atualizado para 7.1.0 somente no lockfile, sem mudança de dependências diretas. CI no commit de segurança passou; os testes finais da revisão e a validação da prévia desta atualização ficam registrados após este checkpoint.
+- PR aberta/em rascunho; sem merge e sem publicação em produção. Sem produção de questões, Lei em Dia, imagens novas ou filtros externos; materiais AMC/GMF preservados.
+
 ## Marco desta sessão
 
-Corrigidos pontos estruturais específicos do inventário e ampliado o M01. O M01 **continua reprovado para homologação final**: o glossário integral e sua explicação didática não estão concluídos; a hierarquia só foi verificada nos arts. 1º e 2º; os 389 artigos ainda não tiveram status jurídico auditado dispositivo por dispositivo; o runtime oficial ainda não consome a biblioteca.
+Homologação final M01–M21 e M33, mantendo os 11 módulos M22–M32 já aprovados. Ajustado o ponto insuficiente sobre exames toxicológicos na Revisão Guiada do M14; fontes e projeção sincronizadas.
 
 ## Inventário legal
+
+As métricas abaixo descrevem extração e estrutura do CTB; não são o índice de aprovação dos módulos. Para aprovação vigente, prevalece o bloco de status acima e o índice nativo.
 
 Arquivo: `docs/architecture/transito-ctb-inventario-granular.json` (schema 3).
 
