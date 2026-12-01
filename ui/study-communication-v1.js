@@ -74,6 +74,7 @@
     if (tab==='support') loadConfig();
     if (tab==='inbox') loadInbox();
     if (tab==='notices') loadNotices();
+    if (tab==='student-tickets') loadStudentTickets();
   }
   function open(tab='report') {
     if (!layer) return;
@@ -233,6 +234,62 @@
       groups+'<footer>Relatório baseado nos registros da Central. 0% não comprova ausência de estudo fora da plataforma. Para salvar em PDF, selecione “Salvar como PDF” na impressão.</footer></body></html>');
     win.document.close();win.focus();setTimeout(()=>win.print(),250);
   }
+  let studentThreadSeq=0;
+  async function loadStudentTickets(){
+    const host=layer.querySelector('#bcCommStudentTickets');
+    if(!host)return;
+    const seq=++studentThreadSeq;host.textContent='Carregando atendimentos…';
+    try{
+      const data=await request('student-support-list');
+      if(seq!==studentThreadSeq)return;
+      host.replaceChildren();
+      for(const t of data.tickets){
+        const b=document.createElement('button');b.type='button';
+        b.textContent=t.subject+' · '+(t.status==='open'?'Aberto':'Resolvido');
+        b.style.cssText='display:block;width:100%;text-align:left;margin:8px 0;overflow-wrap:anywhere';
+        b.addEventListener('click',()=>loadStudentThread(t.ticket_id));host.appendChild(b);
+      }
+      if(!data.tickets.length)host.textContent='Você ainda não possui atendimentos.';
+    }catch(e){if(seq===studentThreadSeq)host.textContent=e.message}
+  }
+  async function loadStudentThread(id){
+    const host=layer.querySelector('#bcCommStudentTickets');
+    const seq=++studentThreadSeq;host.textContent='Carregando conversa…';
+    try{
+      const response=await fetch('/api/study-communication?action=student-support-thread&ticketId='+encodeURIComponent(id),{credentials:'same-origin',cache:'no-store'});
+      const data=await response.json();if(!response.ok)throw Error(data.error||'Conversa indisponível.');
+      if(seq!==studentThreadSeq)return;
+      host.replaceChildren();
+      const add=(tag,text,parent=host)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;parent.appendChild(e);return e};
+      const back=add('button','Voltar aos atendimentos');back.type='button';back.addEventListener('click',loadStudentTickets);
+      const t=data.ticket;add('h4',t.subject);add('p',t.status==='open'?'Aberto':'Resolvido · uma resposta reabre o atendimento.');
+      const messages=add('div');messages.style.cssText='display:grid;gap:8px;max-height:380px;overflow:auto';
+      const fmt=new Intl.DateTimeFormat('pt-BR',{dateStyle:'short',timeStyle:'short',timeZone:'America/Fortaleza'});
+      function message(kind,text,time){
+        const box=add('article',null,messages);box.className='bc-comm-ticket';
+        add('small',(kind==='admin'?'Equipe Base Completa':'Você')+' · '+fmt.format(new Date(time)),box);
+        add('p',text,box).className='bc-comm-ticket-text';
+      }
+      message('student',t.message,t.created_at);
+      for(const m of data.messages)if(m.kind==='admin'||m.kind==='student')message(m.kind,m.message,m.created_at);
+      messages.scrollTop=messages.scrollHeight;
+      const form=add('form'),input=add('textarea',null,form);
+      input.required=true;input.maxLength=3000;input.placeholder='Sua resposta';input.setAttribute('aria-label','Sua resposta');
+      const send=add('button','Responder',form);send.type='submit';
+      let pendingId=null;
+      input.addEventListener('input',()=>{pendingId=null});
+      form.addEventListener('submit',async e=>{
+        e.preventDefault();if(send.disabled||!input.value.trim())return;
+        send.disabled=true;input.disabled=true;
+        try{
+          pendingId=pendingId||crypto.randomUUID();
+          await request('student-support-reply','POST',{ticketId:id,messageId:pendingId,message:input.value});
+          if(seq===studentThreadSeq)await loadStudentThread(id);
+        }catch(error){setStatus(error.message,true)}
+        finally{send.disabled=false;input.disabled=false}
+      });
+    }catch(e){if(seq===studentThreadSeq){host.textContent=e.message;const b=document.createElement('button');b.type='button';b.textContent='Voltar';b.addEventListener('click',loadStudentTickets);host.appendChild(b)}}
+  }
   async function loadInbox() {
     const target=layer.querySelector('#bcCommInbox');
     target.textContent='Carregando mensagens...';
@@ -295,6 +352,7 @@
       <div class="bc-comm-tabs" role="tablist">
         <button type="button" data-bc-tab="report" aria-selected="true">Meu relatório</button>
         <button type="button" data-bc-tab="support" aria-selected="false">Fale conosco</button>
+        ${user().role==='aluno'?'<button type="button" data-bc-tab="student-tickets" aria-selected="false">Meus atendimentos</button>':''}
         ${user().role==='aluno'?'<button type="button" data-bc-tab="notices" aria-selected="false">Notificações</button>':''}
         ${user().role==='admin'?'<button type="button" data-bc-tab="inbox" aria-selected="false">Mensagens recebidas</button>':''}
       </div>
@@ -323,6 +381,7 @@
           <button type="submit">Enviar mensagem</button>
         </form>
       </div>
+      <div data-bc-panel="student-tickets" hidden><h3>Meus atendimentos</h3><div id="bcCommStudentTickets" aria-live="polite"></div></div>
       <div data-bc-panel="notices" hidden><h3>Notificações da Base Completa</h3><div id="bcCommNotices" aria-live="polite"></div></div>
       <div data-bc-panel="inbox" hidden><h3>Mensagens dos alunos</h3><div id="bcCommInbox"></div></div>
       <p class="bc-comm-status" id="bcCommStatus" role="status" aria-live="polite"></p>
