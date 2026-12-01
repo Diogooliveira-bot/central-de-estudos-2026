@@ -732,3 +732,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fonte/projeção sincronizadas; nenhuma questão, Lei em Dia, imagem ou filtro criado. AMC/GMF e produção não alterados.
 - Fontes oficiais: calendário SENATRAN 2026 (https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026); índice CONTRAN (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran); CTB; LC 211/2024.
 - **Checkpoint M30:** conteúdo e relatório salvos na PR #425.
+
+
+## Lote M31 — sinistros, danos e regularização veicular (01/12/2026)
+- Cotejados CTB arts. 176–178, 230, VIII, 279-A, 123, §1º, 126 e 240; Lei 5.970/1973; Res. CONTRAN 810/2020 e alteração 851/2021. Conferidos os Anexos I–IV: limites DPM/DMM/DGM por categoria, definição de “NA”, registros fotográficos, avaliação de caminhões/chassis e categorias próprias para ônibus/micro-ônibus.
+- Confirmados prazos/documentos: BAT e imagens; envio da restrição em até 60 dias do sinistro; lançamento em até 10 dias úteis após recebimento; desbloqueio de DMM mediante documentos/reparo/CSV/vistoria; recurso com 90 dias, apreciação em 15 dias úteis, atendimento a convocação em 10 dias úteis e aprovação tácita após 60 dias nas condições do art. 9º; transferência conforme art. 14 alterado pela Res. 851/2021 e sistemas estaduais adequados.
+- Revisão Guiada já diferenciava deveres dos arts. 176–178 e a hipótese restrita de remoção da Lei 5.970/1973. Conteúdo Completo aprofundado para incluir veículos sinistrados antes do cadastro, roubados/furtados com avaria e veículos transportados envolvidos em sinistro, nos termos dos arts. 11–13 da Res. 810/2020.
+- Fonte e projeção sincronizadas; capítulos existentes e modos alheios preservados. Nenhuma questão, Lei em Dia, imagem ou filtro criado; AMC/GMF e produção não alterados.
+- Fontes oficiais: CTB compilado; Lei 5.970/1973; Res. 810/2020 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf/@@display-file/file); Res. 851/2021 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8512021.pdf); índice oficial CONTRAN.
+- M31 permanece em preparação até a checagem do MBFT em todos os tipos ensinados, uma revisão pedagógica final da projeção e o ciclo de validação global.
+- **Checkpoint prioritário M31:** fonte, projeção e progresso salvos nesta rodada da PR #425.
