@@ -4,13 +4,16 @@
   "title": "Formação e habilitação de condutores",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-01",
   "status": "in_preparation",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
     "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
-    "Resolução CONTRAN nº 1.033/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf"
+    "Resolução CONTRAN nº 1.033/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf",
+    "Res. CONTRAN nº 1.020/2025 (texto oficial): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
+    "Lei nº 15.503/2026 (texto oficial): https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm",
+    "Res. CONTRAN nº 1.033/2026 (texto oficial): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf/@@display-file/file"
   ],
   "legalScope": {
     "articles": [
@@ -40,6 +43,12 @@
         "status": "Ato excepcional vigente para documentos com vencimento de 05/06/2026 a 08/12/2026",
         "subject": "prorrogação pontual da validade de CNH e ACC; não altera prazos gerais de renovação",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf"
+      },
+      {
+        "number": "15.503/2026",
+        "status": "Em vigor; altera o CTB, incluindo exceção de categoria B para certos veículos elétricos/híbridos de tração predominantemente elétrica até 4.250 kg, sujeita a critérios regulamentares",
+        "subject": "alteração do art. 144 do CTB e financiamento de veículos sustentáveis",
+        "source": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm"
       }
     ],
     "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
