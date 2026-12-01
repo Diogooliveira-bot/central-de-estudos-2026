@@ -644,3 +644,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Recuperado no arquivo-fonte o texto da projeção em RG e CC: CNH/ACC é expedida automaticamente ao fim do prazo da PPD mesmo sem decisão administrativa definitiva; se a decisão posterior confirmar infração impeditiva, o documento é cancelado de ofício e o processo deve ser reiniciado. Mantido o aprofundamento canônico sobre requisitos das categorias C/D/E, exames e validade; fonte e projeção agora coincidem nas 240 seções RG/CC.
 - Não foi necessário recuperar os SHAs informados (não encontrados); esta correção foi reconstruída com segurança a partir da projeção versionada na própria branch e do cotejo normativo já registrado.
 - **Checkpoint:** M11 canônico e este relatório. Validação de paridade: 240/240 seções idênticas entre fonte e projeção; sem alterações AMC/GMF.
+
+
+
+## Lote M22 — vistoria veicular e SISV (30/11/2026)
+- Atualizados Revisão Guiada e Conteúdo Completo com cotejo da Resolução CONTRAN nº 1.032/2026, publicada em 28/10/2026: hipóteses obrigatórias, exceções, instituição do SISV, relação entre vistoria eletrônica e física e diferença para inspeção de segurança/CSV.
+- Registradas a revogação das Resoluções nº 941/2022 e 977/2022, a alteração do art. 7º da Res. nº 1.027/2026 e a transição por Unidade da Federação até operação integrada do SISV ou os prazos regulamentares. O texto distingue vigência normativa de disponibilidade operacional local.
+- Fonte canônica e projeção sincronizadas; 3 capítulos RG e 3 CC preservados. Verificação JSON e igualdade das seções RG/CC entre fonte e projeção passaram localmente antes da indisponibilidade do ambiente de execução.
+- Fonte primária: Resolução CONTRAN nº 1.032/2026, arts. 1º–3º, 35–37 e 67–73 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10322026.pdf/@@display-file/file
+- M22 permanece em preparação; o cotejo integral do Anexo I técnico e dos manuais de operação do SISV ainda é necessário antes de homologação. AMC/GMF e campos fora de RG/CC não foram alterados. Nenhuma publicação em produção.
+- **Checkpoint M22:** atualizado no branch da PR #425 neste lote.
