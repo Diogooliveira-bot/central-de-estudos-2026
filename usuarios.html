@@ -25,7 +25,7 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="shell">
 <header class="top">
 <div><h1>Administração de usuários</h1><p>Controle os acessos e acompanhe o progresso dos usuários da Base Completa.</p></div>
-<div class="actions"><a class="btn primary" href="#crmCenter">CRM</a><a class="btn" href="#supportCenter">Atendimentos</a><a class="btn" href="#cadastrosPublicos">Cadastros públicos</a><a class="btn" href="#convites">Convites de alunos</a><a class="btn" href="/vade-admin.html">Controle do Vade</a><a class="btn" href="/planos.html">Gerenciar planos</a><a class="btn" href="/admin-email-ops.html">Histórico de e-mails</a><a class="btn" href="/">← Voltar à Central</a><button id="refresh">Atualizar</button><button id="logout">Sair</button></div>
+<div class="actions"><a class="btn primary" href="#crmCenter">CRM</a><a class="btn" href="#automationCenter">Automações</a><a class="btn" href="#supportCenter">Atendimentos</a><a class="btn" href="#cadastrosPublicos">Cadastros públicos</a><a class="btn" href="#convites">Convites de alunos</a><a class="btn" href="/vade-admin.html">Controle do Vade</a><a class="btn" href="/planos.html">Gerenciar planos</a><a class="btn" href="/admin-email-ops.html">Histórico de e-mails</a><a class="btn" href="/">← Voltar à Central</a><button id="refresh">Atualizar</button><button id="logout">Sair</button></div>
 </header>
 
 <section class="metrics" id="metrics">
@@ -36,6 +36,13 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="metric"><small>Com atividade</small><b>—</b><span>já enviaram progresso</span></div>
 </section>
 
+<section class="panel" id="automationCenter" style="margin-bottom:18px" aria-labelledby="automationTitle">
+<h2 id="automationTitle">Automações de relacionamento</h2>
+<p class="hint">Avisos internos de estudo e serviço. Regras desligadas por padrão. Execução diária prevista às 9h de Fortaleza, quando o agendamento for habilitado. Não envia WhatsApp ou e-mail.</p>
+<div class="row-actions" style="justify-content:flex-start"><button type="button" id="automationRefresh">Carregar regras</button><button type="button" id="automationPreview" disabled>Simular destinatários</button><button type="button" id="automationRun" disabled>Executar avisos internos</button></div>
+<p id="automationStatus" class="status" aria-live="polite"></p>
+<div id="automationRules" class="list"></div>
+</section>
 <section class="panel" id="crmCenter" style="margin-bottom:18px" aria-labelledby="crmTitle">
 <h2 id="crmTitle">CRM · Relacionamento com alunos</h2>
 <p class="hint">Dados de contas e planos efetivos. Interesse comercial é registrado manualmente; não é uma previsão de compra.</p>
@@ -570,6 +577,55 @@ document.getElementById('inviteCopy').onclick=async function(){
  get('crmNext').addEventListener('click',()=>{if(!busy&&next){stack.push(next);load()}});
  for(const id of ['crmPlan','crmActivity','crmStage','crmConsent','crmDue'])get(id).addEventListener('change',()=>{if(loaded)load(true)});
  get('crmSearch').addEventListener('input',()=>{clearTimeout(searchTimer);if(loaded)searchTimer=setTimeout(()=>load(true),350)});
+})();
+(function(){
+ const get=id=>document.getElementById(id),host=get('automationRules'),status=get('automationStatus');
+ let busy=false,canRun=false,previewed=false;
+ function el(tag,text,parent){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+ function api(action,body){return fetchJson('/api/study-communication?action='+action,body?{method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'})}
+ function controls(){get('automationRefresh').disabled=busy;get('automationPreview').disabled=busy||!host.children.length;get('automationRun').disabled=busy||!canRun||!previewed}
+ async function load(){
+   if(busy)return;busy=true;previewed=false;controls();status.textContent='Carregando…';
+   try{
+     const r=await api('admin-automation-list');host.replaceChildren();canRun=r.executionEnabled===true;
+     el('p','Retornos comerciais vencidos ou para hoje: '+Number(r.followUps||0)+' · Consulte o CRM.',host).className='hint';
+     for(const rule of r.rules){
+       const card=el('details',null,host);card.className='user';
+       const summary=el('summary',rule.title+' · '+(rule.enabled?'Ativada':'Desativada'),card);summary.style.cursor='pointer';
+       el('p','Avisos internos registrados: '+Number(rule.total||0)+' · Último: '+dt(rule.lastRun),card).className='hint';
+       const form=el('form',null,card),label=el('label',' Habilitar regra',form);
+       const enabled=el('input',null,label);enabled.type='checkbox';enabled.checked=rule.enabled;enabled.style.width='auto';
+       const message=el('textarea',null,el('label','Mensagem (orientação de estudo ou serviço)',form));message.value=rule.message;message.required=true;message.rows=3;message.maxLength=1500;message.style.cssText='width:100%;padding:10px';
+       const link=el('input',null,el('label','Link opcional da Base',form));link.type='url';link.maxLength=1000;link.value=rule.link||'';
+       const save=el('button','Salvar regra',form);save.type='submit';
+       form.addEventListener('input',()=>{previewed=false;controls()});
+       form.addEventListener('submit',async e=>{
+         e.preventDefault();if(busy)return;
+         busy=true;save.disabled=true;previewed=false;controls();
+         try{await api('admin-automation-save',{ruleId:rule.id,enabled:enabled.checked,message:message.value,link:link.value});summary.textContent=rule.title+' · '+(enabled.checked?'Ativada':'Desativada');status.textContent='Regra salva. Simule antes de executar.'}
+         catch(error){status.textContent=error.message}
+         finally{busy=false;save.disabled=false;controls()}
+       });
+     }
+     status.textContent=canRun?'Execução interna habilitada neste ambiente.':'Somente configuração e simulação; execução bloqueada.';
+   }catch(e){canRun=false;host.replaceChildren();status.textContent=e.message}
+   finally{busy=false;controls()}
+ }
+ async function evaluate(run){
+   if(busy||run&&(!previewed||!canRun))return;
+   if(run&&!confirm('Registrar avisos internos para os alunos elegíveis? Não haverá envio externo.'))return;
+   busy=true;controls();status.textContent=run?'Registrando avisos…':'Simulando…';
+   try{
+     const r=await api(run?'admin-automation-run':'admin-automation-preview',run?{confirm:true}:{});
+     previewed=!run;
+     const breakdown=Object.entries(r.by_rule||{}).map(([key,value])=>key+': '+value).join(' · ');
+     status.textContent=(run?'Registrados: '+r.posted:'Simulação: nenhum aviso registrado')+' · Elegíveis: '+r.eligible+' · Lote: '+r.selected+' · '+breakdown;
+   }catch(e){previewed=false;status.textContent=e.message}
+   finally{busy=false;controls()}
+ }
+ get('automationRefresh').addEventListener('click',load);
+ get('automationPreview').addEventListener('click',()=>evaluate(false));
+ get('automationRun').addEventListener('click',()=>evaluate(true));
 })();
 async function refreshLeoStatus(){
   var host=document.getElementById('leoQueue'),connection=document.getElementById('leoConnection'),button=document.getElementById('leoRefresh');
