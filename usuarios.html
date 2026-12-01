@@ -36,6 +36,14 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="metric"><small>Com atividade</small><b>—</b><span>já enviaram progresso</span></div>
 </section>
 
+<section class="panel" id="leoCommunication" style="margin-bottom:18px" aria-labelledby="leoTitle">
+<h2 id="leoTitle">Comunicação · Léo</h2>
+<div class="row-actions" style="justify-content:flex-start"><button type="button" id="leoRefresh">Atualizar situação</button></div>
+<p class="status" id="leoConnection" role="status" aria-live="polite">Consulte a situação da integração.</p>
+<div id="leoQueue" class="list"></div>
+<p class="hint">O registro de envio depende do retorno do transporte. Não confirma leitura ou entrega ao destinatário.</p>
+</section>
+
 <div class="grid">
 <section class="panel">
 <h2>Adicionar usuário</h2>
@@ -382,6 +390,30 @@ document.getElementById('inviteCopy').onclick=async function(){
   status(msg,'Link copiado. Envie apenas à pessoa convidada.','ok');
  }catch(e){field.focus();field.select();status(msg,'Não foi possível copiar automaticamente. Selecione o link e copie.','err')}
 };
+async function refreshLeoStatus(){
+  var host=document.getElementById('leoQueue'),connection=document.getElementById('leoConnection'),button=document.getElementById('leoRefresh');
+  button.disabled=true;connection.textContent='Consultando…';host.replaceChildren();
+  try{
+    var data=await fetchJson('/api/study-communication?action=admin-leo-dashboard',{cache:'no-store'});
+    if(!data.configured){connection.textContent='Integração ainda não habilitada.';return}
+    var service=data.service||{};
+    connection.textContent=(service.online?'Léo conectado':'Léo sem conexão recente')+' · '+(service.online&&service.transport_ready?'Transporte pronto':'Transporte não confirmado')+' · '+(data.dryRun?'Modo simulação':'Modo real habilitado')+' · Último sinal: '+dt(service.last_seen);
+    var labels={queued:'Pendente',leased:'Reservada',sending:'Em processamento',sent:'Envio reportado pelo Léo',simulated:'Simulada',failed:'Falhou antes do envio',unknown:'Resultado incerto — verificar manualmente',expired:'Expirada'};
+    var summary=document.createElement('p');
+    summary.textContent=Object.keys(labels).map(function(key){
+      var item=(data.counts||[]).find(function(c){return c.status===key});
+      return labels[key]+': '+Number(item?.count||0)
+    }).join(' · ');
+    host.appendChild(summary);
+    for(var event of (data.events||[])){
+      var row=document.createElement('p');row.className='hint';
+      row.textContent=dt(event.updated_at)+' · '+(labels[event.status]||'Desconhecido')+' · Tentativas: '+Number(event.attempts||0);
+      host.appendChild(row);
+    }
+  }catch(error){connection.textContent=error.message||'Consulta indisponível.'}
+  finally{button.disabled=false}
+}
+document.getElementById('leoRefresh').addEventListener('click',refreshLeoStatus);
 document.getElementById('search').addEventListener('input',render);
 document.getElementById('filter').addEventListener('change',render);
 document.getElementById('refresh').onclick=function(){load();loadPublicSignups();loadExamRequests();loadInvites()};
