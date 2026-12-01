@@ -13,8 +13,10 @@
     "https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/arquivos/copy_of_CalendrioSenatran2026.pdf",
     "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm",
-    "Índice oficial CONTRAN, que identifica Res. 1.014/2024 como calendário de 2025: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
-    "Página oficial SENATRAN — Calendário 2026, com divergência no identificador do ato: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026"
+    "Calendário oficial SENATRAN 2026 (página institucional; cabeçalho atribui Res. 1.014/2025): https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026",
+    "Calendário oficial SENATRAN 2025: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2025",
+    "Resolução CONTRAN nº 1.014/2024, publicação DOU: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/copy_of_Resolucao10142024R.pdf",
+    "Semana Nacional de Trânsito 2026 — SENATRAN: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/semana-nacional-de-transito-2026"
   ],
   "legalScope": {
     "articles": [
@@ -36,12 +38,12 @@
       },
       {
         "number": "Calendário nacional de campanhas — 2026",
-        "status": "Página oficial da SENATRAN apresenta mensagem/cronograma para 2026, mas atribui o ato a 'Res. 1.014/2025', em conflito com o índice oficial que registra Res. 1.014/2024 para 2025; número do ato de 2026 aguarda confirmação no DOU",
-        "subject": "campanhas educativas e mensagem nacional de 2026 — fonte oficial disponível; identificação do ato inconclusiva",
+        "status": "A página oficial do calendário 2026 mostra o cabeçalho “Res. 1.014, de 14/10/2025”; o catálogo oficial e a publicação no DOU identificam a Res. 1.014, de 14/10/2024, para o calendário de 2025. O número do ato do calendário 2026 permanece sem confirmação documental independente; citar o calendário como fonte institucional, sem tratar “1.014/2025” como número validado.",
+        "subject": "campanhas educativas e mensagem nacional de 2026; identificação do ato divergente entre fontes oficiais",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026"
       }
     ],
-    "note": "Cotejo de CTB arts. 74–79, 326 e 326-A, Lei Complementar 211/2024 e calendários anuais. A página oficial da SENATRAN publica conteúdo para o calendário 2026, mas a numeração/datagrafia do ato nela indicada entra em conflito com o índice oficial de resoluções; não tratar o número como validado até cotejo com publicação no DOU."
+    "note": "Cotejo de CTB arts. 74–79, 326 e 326-A, LC 211/2024 e calendários anuais. A página oficial do calendário 2026 reproduz um cabeçalho para “Res. 1.014/2025”, enquanto catálogo oficial e DOU identificam a Res. 1.014/2024 como ato do calendário 2025. Até confirmação documental do ato aplicável a 2026, o material cita o calendário SENATRAN sem ensinar a numeração não corroborada."
   },
   "review": [
     {
@@ -53,8 +55,8 @@
     {
       "id": "ctb-30-cap-02",
       "title": "Calendário e vigência dos atos de campanha",
-      "html": "<section><h3>Calendário e vigência dos atos de campanha</h3><p>O calendário é anual. Para 2026, a página oficial da SENATRAN publica a mensagem nacional: <strong>“Desacelere. Seu bem maior é a vida.”</strong> A página informa que o cronograma e as datas orientativas constam de anexos do ato anual; confirme a identificação do ato no DOU antes de citar seu número. Essa mensagem vale para as ações de 2026 e não altera, por si só, infrações ou limites de velocidade.</p><p>A Semana Nacional de Trânsito ocorre de 18 a 25 de setembro (CTB, art. 326). Resoluções de anos anteriores, como as de calendário de 2021 e 2024, servem para estudo histórico, não como calendário do ano atual.</p><p><strong>Para guardar:</strong> confirme o ano de vigência antes de citar tema ou cronograma de campanha.</p></section>",
-      "references": "CTB arts. 74 e 326; índice oficial de Resoluções CONTRAN/SENATRAN; atos anuais de campanhas."
+      "html": "<section><h3>Calendário e vigência dos atos de campanha</h3><p>O calendário é anual. Para 2026, a página oficial da SENATRAN publica a mensagem nacional: <strong>“Desacelere. Seu bem maior é a vida.”</strong> A página atribui o calendário à “Resolução 1.014/2025”, mas o catálogo oficial e o DOU identificam a Resolução 1.014/2024 para 2025. Até a identificação do ato de 2026 ser corroborada em publicação própria, use o calendário como fonte institucional e não memorize esse número como confirmado. Essa mensagem vale para as ações de 2026 e não altera, por si só, infrações ou limites de velocidade.</p><p>A Semana Nacional de Trânsito ocorre de 18 a 25 de setembro (CTB, art. 326). Resoluções de anos anteriores, como as de calendário de 2021 e 2024, servem para estudo histórico, não como calendário do ano atual.</p><p><strong>Para guardar:</strong> confirme o ano de vigência antes de citar tema ou cronograma de campanha.</p></section>",
+      "references": "CTB arts. 74, 75 e 326; calendário SENATRAN 2026; Resolução CONTRAN nº 1.014/2024 e publicação no DOU (calendário de 2025)."
     },
     {
       "id": "ctb-30-cap-03",
@@ -73,12 +75,11 @@
     {
       "id": "ctb-30-cap-02",
       "title": "2. Calendário e vigência dos atos de campanha",
-      "html": "<section><h3>Calendário e vigência dos atos de campanha</h3><p>A página oficial da SENATRAN publica a mensagem, os temas e o cronograma das campanhas educativas para 2026. Há uma inconsistência na identificação normativa: a página atribui o texto à “Resolução 1.014, de 14 de outubro de 2025”, enquanto o índice oficial do CONTRAN registra a Resolução 1.014 como ato de 14 de outubro de 2024 relativo às campanhas de 2025. Até localizar publicação correspondente no DOU, cite o calendário 2026 como fonte institucional, sem apresentar como confirmada a numeração do ato. O art. 2º mantém a mensagem <strong>“Desacelere. Seu bem maior é a vida.”</strong>; o art. 3º determina ações educativas pelos órgãos e entidades do SNT ao longo do ano e remete aos Anexos I (cronograma) e II (datas orientativas). O art. 4º exige a mensagem em peças publicitárias de produtos da indústria automobilística ou afins.</p><p>A Semana Nacional de Trânsito continua prevista no art. 326 do CTB, anualmente de 18 a 25 de setembro. Diferencie esse marco legal do calendário anual da Resolução 1.014/2025. As Resoluções 740/2018, 806/2020 e outros atos de exercícios passados devem ser lidos como histórico segundo sua cadeia de revogações; não substituem o ato do ano corrente.</p><p>O parágrafo único do art. 78 recebeu redação ligada ao SPVAT pela LC 207/2024, mas essa lei complementar foi revogada pela LC 211/2024. O conteúdo não apresenta a redação transitória de SPVAT como obrigação atualmente operante; consulte o CTB e a legislação posterior em conjunto.</p><p><strong>Fontes oficiais:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026\">calendário 2026/calendário SENATRAN 2026</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 75, 77, 77-A–77-E, 78 e 326</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm\">LC 211/2024</a>.</p></section>",
+      "html": "<section><h3>Calendário e vigência dos atos de campanha</h3><p>A página oficial da SENATRAN publica a mensagem, os temas e o cronograma das campanhas educativas para 2026. Há divergência documental: a página oficial do calendário 2026 traz o cabeçalho “Resolução 1.014, de 14 de outubro de 2025”, mas o catálogo oficial e a publicação no DOU identificam a Resolução 1.014, de 14 de outubro de 2024, como ato das campanhas de 2025. A página oficial da Semana Nacional de Trânsito 2026 confirma a mensagem institucional “Desacelere. Seu bem maior é a vida.”; isso confirma a campanha, mas não resolve a identificação do ato. Até surgir publicação própria do ato de 2026 que corrobore o número, cite o calendário e a página institucional sem apresentar “Res. 1.014/2025” como dado normativo confirmado. O art. 2º mantém a mensagem <strong>“Desacelere. Seu bem maior é a vida.”</strong>; o art. 3º determina ações educativas pelos órgãos e entidades do SNT ao longo do ano e remete aos Anexos I (cronograma) e II (datas orientativas). O art. 4º exige a mensagem em peças publicitárias de produtos da indústria automobilística ou afins.</p><p>A Semana Nacional de Trânsito continua prevista no art. 326 do CTB, anualmente de 18 a 25 de setembro. Diferencie esse marco legal do calendário anual da Resolução 1.014/2025. As Resoluções 740/2018, 806/2020 e outros atos de exercícios passados devem ser lidos como histórico segundo sua cadeia de revogações; não substituem o ato do ano corrente.</p><p>O parágrafo único do art. 78 recebeu redação ligada ao SPVAT pela LC 207/2024, mas essa lei complementar foi revogada pela LC 211/2024. O conteúdo não apresenta a redação transitória de SPVAT como obrigação atualmente operante; consulte o CTB e a legislação posterior em conjunto.</p><p><strong>Fontes oficiais:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026\">calendário SENATRAN 2026</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/copy_of_Resolucao10142024R.pdf\">publicação no DOU da Res. 1.014/2024 (calendário 2025)</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/semana-nacional-de-transito-2026\">Semana Nacional de Trânsito 2026</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 75, 77, 77-A–77-E, 78 e 326</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm\">LC 211/2024</a>.</p></section>",
       "references": [
-        "CTB arts. 74 e 326–326-A",
-        "Res. 740/2018 → 870/2021 → 1.004/2023 (PNATRANS)",
-        "Res. 806/2020 → 871/2021 → 980/2022 (campanhas)",
-        "Índice oficial CONTRAN/SENATRAN"
+        "CTB arts. 75 e 326",
+        "Res. CONTRAN 1.014/2024 (calendário 2025) e publicação no DOU",
+        "Calendário SENATRAN 2026 e página oficial da Semana Nacional de Trânsito 2026"
       ]
     },
     {
