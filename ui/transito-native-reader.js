@@ -16,7 +16,7 @@
  function loadModule(id='ctb-01'){if(!moduleDataPromises.has(id))moduleDataPromises.set(id,fetch(dataUrl(id),{credentials:'same-origin',cache:'default'}).then(r=>{if(!r.ok)throw new Error('Não foi possível abrir o módulo ('+r.status+')');return r.json()}).then(d=>(moduleDataCache.set(id,d),d)).catch(e=>{moduleDataPromises.delete(id);throw e}));return moduleDataPromises.get(id)}
  function subjectRegistration(){
   if(typeof SUBJECTS==='undefined'||SUBJECTS.some(s=>s.id==='transito'))return;
-  const topic={uid:'ctb-01',title:'M01 — Disposições preliminares e conceitos',origin:'Biblioteca compartilhada do CTB',type:'Curso',studyUrl:APP_URL,sourceInfo:'M01 disponível. M02–M33 em preparação.',tips:['Revisão Guiada e Conteúdo Completo compartilham o mesmo progresso entre editais.','Lei em Dia e questões estão em produção.']};
+  const topic={uid:'ctb-01',title:'Biblioteca compartilhada do CTB',origin:'Biblioteca compartilhada do CTB',type:'Curso',studyUrl:APP_URL,sourceInfo:'M22–M32 disponíveis no leitor.',tips:['Revisão Guiada e Conteúdo Completo compartilham o mesmo progresso entre editais.','Lei em Dia e questões estão em produção.']};
   const subject={id:'transito',name:'Legislação de Trânsito',special:'PRF • AMC • Agentes de trânsito',topics:[]};
   subject.topics.push(topic);SUBJECTS.push(subject);
  }
@@ -44,9 +44,8 @@
  }
  function moduleList(){
   return '<nav class="transito-module-list" aria-label="Módulos da biblioteca">'+MODULES.map(m=>{
-   const preview=global.__BASE_COMPLETA_PREVIEW_GUEST__===true;
-   const active=(m.id==='ctb-01'&&m.status==='available')||preview;
-   return '<button type="button" class="transito-module '+(active?'is-available':'is-preparing')+'" '+(active?'data-open-module="'+m.id+'"':'disabled')+'><span>'+escape(m.label)+'</span><span>'+escape(m.title)+'</span><small>'+(preview&&m.status!=='available'?'Prévia privada':active?'Disponível':'Em preparação')+'</small></button>';
+   const active=m.status==='available';
+   return '<button type="button" class="transito-module '+(active?'is-available':'is-preparing')+'" '+(active?'data-open-module="'+m.id+'"':'disabled')+'><span>'+escape(m.label)+'</span><span>'+escape(m.title)+'</span><small>'+(active?'Disponível':'Em preparação')+'</small></button>';
   }).join('')+'</nav>';
  }
  function modeTabs(){
@@ -92,7 +91,7 @@
   const args=typeof argument==='string'?{moduleId:argument}:argument||{},moduleId=args.moduleId||'ctb-01';
   const module=MODULES.find(m=>m.id===moduleId);if(!module||module.status!=='available'){renderModuleList(showHost());return}
   const data=await loadModule(moduleId),host=showHost();
-  const list=MODULES.find(m=>m.id==='ctb-01'),title=list?.title||'Disposições preliminares e conceitos';
+  const title=module.title||module.label;
   session.moduleId=moduleId;host.innerHTML='<div class="transito-reader-top"><button type="button" data-back>← Módulos</button><span>'+escape(module.label)+' · '+escape(title)+'</span><button type="button" data-close aria-label="Fechar leitor">Fechar</button></div><div class="transito-account-state">'+escape(statusText())+'</div>'+modeTabs()+'<div class="transito-reading-layout"></div>';
   host.querySelector('[data-back]')?.addEventListener('click',()=>renderModuleList(host));host.querySelector('[data-close]')?.addEventListener('click',closeHost);
   const tab=host.querySelector('.transito-tabs');let mode='summary';
