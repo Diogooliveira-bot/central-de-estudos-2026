@@ -73,7 +73,7 @@
     if (tab==='report') renderReport();
     if (tab==='support') loadConfig();
     if (tab==='inbox') loadInbox();
-    if (tab==='notices') loadNotices();
+    if (tab==='notices') {loadNotices();loadCampaignPreference();}
     if (tab==='student-tickets') loadStudentTickets();
   }
   function open(tab='report') {
@@ -128,6 +128,28 @@
   async function refreshNoticeCount(){
     if(user().role!=='aluno'||isPreviewDemo())return;
     try{const data=await request('student-notice-count');updateNoticeCount(data.unread)}catch(_){}
+  }
+  async function loadCampaignPreference(){
+    const host=layer.querySelector('#bcCampaignPreference');
+    if(!host)return;
+    host.textContent='Consultando preferências…';
+    try{
+      const data=await request('student-campaign-preference');
+      host.replaceChildren();
+      const label=document.createElement('label'),input=document.createElement('input');
+      input.type='checkbox';input.checked=data.optIn===true;input.style.width='auto';
+      label.append(input,document.createTextNode(' Autorizo avisos internos sobre novos materiais, editais, novidades e ofertas da Base Completa.'));
+      const hint=document.createElement('p');hint.className='bc-comm-note';hint.textContent='Opcional. Você pode retirar a autorização a qualquer momento. Não altera seu plano, os avisos de serviço ou suas preferências de WhatsApp e e-mail.';
+      const save=document.createElement('button');save.type='button';save.textContent='Salvar preferência';
+      const result=document.createElement('p');result.setAttribute('role','status');result.className='bc-comm-note';
+      host.append(label,hint,save,result);
+      save.addEventListener('click',async()=>{
+        save.disabled=true;input.disabled=true;
+        try{const r=await request('student-campaign-preference-save','POST',{optIn:input.checked,version:data.version});input.checked=r.optIn;result.textContent=r.optIn?'Autorização registrada.':'Autorização retirada.'}
+        catch(e){result.textContent=e.message}
+        finally{save.disabled=false;input.disabled=false}
+      });
+    }catch(e){host.textContent='Preferências de campanhas indisponíveis neste ambiente.'}
   }
   async function loadNotices(){
     const host=layer.querySelector('#bcCommNotices');
@@ -382,7 +404,7 @@
         </form>
       </div>
       <div data-bc-panel="student-tickets" hidden><h3>Meus atendimentos</h3><div id="bcCommStudentTickets" aria-live="polite"></div></div>
-      <div data-bc-panel="notices" hidden><h3>Notificações da Base Completa</h3><div id="bcCommNotices" aria-live="polite"></div></div>
+      <div data-bc-panel="notices" hidden><h3>Notificações da Base Completa</h3><div id="bcCommNotices" aria-live="polite"></div><details style="margin-top:16px"><summary>Preferências de campanhas</summary><div id="bcCampaignPreference"></div></details></div>
       <div data-bc-panel="inbox" hidden><h3>Mensagens dos alunos</h3><div id="bcCommInbox"></div></div>
       <p class="bc-comm-status" id="bcCommStatus" role="status" aria-live="polite"></p>
     </section>`;
