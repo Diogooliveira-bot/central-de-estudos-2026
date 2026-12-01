@@ -674,3 +674,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fontes oficiais: Res. CONTRAN nº 1.028/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10282026.pdf/@@display-file/file; Deliberação nº 277/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/deliberacoes/Deliberacao2772026.pdf; comunicação oficial sobre encerramento do período — https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/11/free-flow-registra-120-milhoes-de-pagamentos-durante-periodo-de-transicao .
 - M24 permanece em preparação enquanto as tabelas integrais dos anexos de sinalização e o MBFT aplicável não forem aprovados.
 - **Checkpoint M24:** fonte, projeção e relatório salvos na branch PR #425 neste lote.
+
+
+## Lote M25 — pesos, dimensões, CVC e autorizações (01/12/2026)
+- Cotejo dirigido da Res. CONTRAN nº 882/2021 e alterações relevantes (Deliberações 250/2021 e 270/2023; Resoluções 899/2022, 994/2023, 1.005/2024 e 1.015/2024), além dos regimes especializados de CTV/CTVP (Res. 735/2018) e CVC de cana-de-açúcar (Res. 872/2021, alterada pelas Res. 974/2022 e 990/2023).
+- Corrigida a definição pedagógica da AE: não é uma autorização geral para veículos antigos; aplica-se às hipóteses específicas da Res. 882/2021. Esclarecido que 57 t não é teto geral para toda CVC; o PBTC varia com configuração, limites técnicos e norma aplicável.
+- Revisão Guiada e Conteúdo Completo distinguem CVC, CTV/CTVP, AET e AE; registram a relação entre autorização, conjunto/rota/prazo, responsabilidade por danos e restrições sazonais da PRF.
+- Fonte e projeção sincronizadas; três capítulos RG e três CC preservados. Nenhuma produção de questões, Lei em Dia, imagens ou filtros; AMC/GMF não foram alterados.
+- Fontes oficiais: índice CONTRAN (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran); Res. 882/2021 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf); Res. 1.005/2024 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10052024.pdf/@@download/file); Res. 735/2018 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao7352018.pdf); PRF — restrições 2026 (https://www.gov.br/prf/pt-br/seguranca-viaria/restricao-de-trafego/restricao-de-trafego-2026).
+- M25 permanece em preparação: falta o cotejo integral dos anexos/tabelas de cada configuração de CVC e dos requisitos detalhados de CTV/CTVP e AET/AE antes de homologação.
+- **Checkpoint M25:** fonte, projeção e relatório de progresso salvos neste lote na PR #425.
