@@ -18,7 +18,10 @@
     "Res. CONTRAN 945/2022 (amarração): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9452022.pdf",
     "Res. CONTRAN 946/2022 (sólidos a granel): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9462022.pdf",
     "Res. CONTRAN 955/2022 (cargas externas): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9552022.pdf",
-    "Res. CONTRAN 508/2014 (passageiros no compartimento de carga): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao5082014.pdf"
+    "Res. CONTRAN 508/2014 (passageiros no compartimento de carga): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao5082014.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9432022ANEXO.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9452022ANEXO.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9552022ANEXO.pdf"
   ],
   "legalScope": {
     "articles": [
@@ -56,9 +59,15 @@
         "status": "Revogada pela Res. 943/2022",
         "subject": "requisitos mínimos de segurança para mototáxi e motofrete em motocicleta/motoneta",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "943/2022",
+        "status": "Em vigor no índice oficial consultado; sucedeu à Res. 356/2010; aplicar arts. 1º–20 e anexos",
+        "subject": "segurança de mototáxi e motofrete em motocicleta/motoneta",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9432022.pdf"
       }
     ],
-    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+    "note": "Conferidos CTB arts. 100–102, 105, 107–109, 135, 136–139, 231 e 244; Res. 945/2022 e Anexo (amarração), 946/2022 (sólidos a granel), 955/2022 e Anexo (cargas/bicicletas externas), 943/2022 e Anexos (mototáxi/motofrete), Res. 508/2014 (transporte eventual em compartimento de carga), Res. 993/2023 e Res. 1.020/2025 nos limites do capítulo escolar. Revisão jurídica e pedagógica M26 concluída em 01/12/2026."
   },
   "review": [
     {
