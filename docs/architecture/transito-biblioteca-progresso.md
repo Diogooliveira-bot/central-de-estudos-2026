@@ -723,3 +723,12 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fontes oficiais: CTB compilado; Res. 525/2015 (Ministério dos Transportes); STF, ADI 5.322 e embargos.
 - M29 continua em preparação enquanto o cotejo integral do MBFT aplicável e dos anexos de controle documental não for fechado.
 - **Checkpoint M29:** conteúdo e progresso salvos na PR #425.
+
+
+## Lote M30 — segurança viária e campanhas educativas (01/12/2026)
+- Cotejados CTB arts. 74–79, 326 e 326-A, calendário atual da SENATRAN e cadeia de atos anteriores. Confirmadas a Semana Nacional de Trânsito (18–25 de setembro) e a mensagem publicada pela SENATRAN para 2026: “Desacelere. Seu bem maior é a vida.”
+- Encontrada divergência oficial no identificador do calendário 2026: a página SENATRAN atribui o texto à “Resolução 1.014, de 14/10/2025”, enquanto o índice oficial do CONTRAN registra a Res. 1.014, de 14/10/2024, como calendário de 2025. Não foi localizado, nesta conferência, o ato correspondente no DOU. Conteúdo alterado para não apresentar o número duvidoso como confirmado; pendência jurídica explicitada e M30 continua não homologado até o cotejo no DOU.
+- Revisão Guiada e Conteúdo Completo preservam os capítulos e o calendário oficial; número do ato omitido como fato confirmado. Mantida a correção sobre a revogação da LC 207/2024 pela LC 211/2024.
+- Fonte/projeção sincronizadas; nenhuma questão, Lei em Dia, imagem ou filtro criado. AMC/GMF e produção não alterados.
+- Fontes oficiais: calendário SENATRAN 2026 (https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026); índice CONTRAN (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran); CTB; LC 211/2024.
+- **Checkpoint M30:** conteúdo e relatório salvos na PR #425.
