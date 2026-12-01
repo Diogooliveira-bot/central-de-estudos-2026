@@ -5,7 +5,7 @@
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
   "verifiedAt": "2026-12-01",
-  "status": "in_preparation",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
@@ -17,7 +17,8 @@
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10122024.pdf",
     "Resolução CONTRAN nº 819/2021 (retenção infantil): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf/@@download/file",
     "Resolução CONTRAN nº 1.022/2026 (quadriciclos): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file",
-    "Resolução CONTRAN nº 996/2023 (bicicleta elétrica e autopropelido): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9962023.pdf"
+    "Resolução CONTRAN nº 996/2023 (bicicleta elétrica e autopropelido): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9962023.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf"
   ],
   "legalScope": {
     "articles": [
@@ -65,7 +66,7 @@
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
       }
     ],
-    "note": "Cotejados arts. 54–55, 64, 168, 181–182 e 244 do CTB; Res. 940/2022 (capacetes), 819/2021 (retenção infantil), 965/2022 e 1.012/2024 (vagas/credenciais). Res. 1.022/2026 foi checada como norma atual específica de identificação, segurança e circulação de quadriciclos; não revogou a Res. 940/2022. Categorização de bicicletas elétricas e autopropelidos permanece condicionada aos parâmetros técnicos da Res. 996/2023."
+    "note": "Conferidos CTB arts. 54–55, 64, 168, 181–182 e 244; Res. 940/2022 e Anexo; Res. 819/2021 e Anexo; Res. 965/2022 e alterações pela Res. 1.012/2024; Res. 996/2023 (classificação técnica) e Res. 1.022/2026 (quadriciclos). A exceção de capacete para cabine fechada, os dispositivos infantis e as modalidades de credencial foram limitados aos termos dos atos; o Anexo da Res. 819 foi conferido com faixas e exceções. Revisão jurídica e pedagógica M32 concluída em 01/12/2026."
   },
   "review": [
     {
