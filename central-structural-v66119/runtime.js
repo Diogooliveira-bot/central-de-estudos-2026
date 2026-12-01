@@ -120,7 +120,7 @@ function applyCentralTheme(){
  decorandoThemeBridge(bridgeTheme);vadeThemeBridge(bridgeTheme);
  if(typeof window.bcResolveTheme==='function')window.bcResolveTheme();
 }
-function hideViews(){['homeView','disciplinesView','agendaView','performanceView','tecCadernosView','ankiView','leiSecaView','vadeMecumView','moduleView'].forEach(id=>$(id).classList.add('hidden'))}
+function hideViews(){['homeView','disciplinesView','agendaView','performanceView','tecCadernosView','ankiView','leiSecaView','vadeMecumView','moduleView'].forEach(id=>$(id)?.classList.add('hidden'))}
 function setNav(btn){document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');closeMobileSidebar()}
 const CENTRAL_VIEW_ROUTES={homeView:'home',disciplinesView:'disciplines',agendaView:'agenda',performanceView:'performance',tecCadernosView:'tec-cadernos'};
 let centralApplyingHistory=false;
