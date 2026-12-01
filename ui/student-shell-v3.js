@@ -215,7 +215,7 @@
       const questionTool = questionTools[0] || railQuestions[0];
       if (questionTool && questionTool.parentElement !== moreTools) moreTools.appendChild(questionTool);
       questionTools.slice(1).forEach((button) => button.remove());
-      railQuestions.forEach((button) => button.remove());
+      railQuestions.forEach((button) => { if (button !== questionTool) button.remove(); });
       const selectors = ['[data-student-primary-nav="law"]','[data-student-primary-nav="vade"]','[data-student-primary-nav="edital"]','[data-student-primary-nav="filters"]'];
       for (const selector of selectors) {
         // Prefer the item already grouped in Mais; never move per-module or repeated navigation controls.
