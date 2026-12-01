@@ -4,23 +4,39 @@
   "title": "Licenciamento, transporte escolar e motofrete",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-01",
   "status": "reader_projection",
   "sources": [
     {
       "title": "CTB compilado — Lei nº 9.503/1997",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "scope": "arts. 130 a 139-B"
     },
     {
       "title": "Ato Declaratório nº 96/2026 — encerramento da vigência da MP nº 1.360/2026",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/congresso/adc-96-mpv1.360.htm",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "scope": "Art. 139-A; encerramento em 15/09/2026"
     },
-    "Constituição Federal, art. 62, §§ 3º e 11 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
-    "MP nº 1.360/2026 e Ato Declaratório do Congresso Nacional nº 96/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1360.htm"
+    {
+      "title": "Constituição Federal — art. 62, §§ 3º e 11",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "efeitos da perda de eficácia de medida provisória"
+    },
+    {
+      "title": "MP nº 1.360/2026 — texto oficial",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1360.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "Art. 139-A e regra de transporte remunerado de cargas"
+    },
+    {
+      "title": "Resolução CONTRAN nº 1.027/2026 — registro, licenciamento e transferência",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf",
+      "checkedAt": "2026-12-01",
+      "scope": "normas procedimentais de registro, licenciamento e transferência; revoga Resoluções 809/2020, 817/2021 e 999/2023"
+    }
   ],
   "legalScope": {
     "articles": [
@@ -65,9 +81,10 @@
     {
       "id": "ctb-10-cap-01",
       "title": "Licenciamento e documento de porte",
-      "html": "<section><h3>Licenciamento e documento de porte</h3><p>Registro e licenciamento são atos diferentes. O licenciamento anual autoriza circulação após requisitos e quitação de débitos. O CLA deve ser portado, mas a apresentação física é dispensada quando o agente consegue verificar o licenciamento no sistema. Isso não dispensa licenciar o veículo.</p><p><strong>Referências:</strong> Arts. 130 a 135 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "html": "<section><h3>Licenciamento e documento de porte</h3><p>Registro e licenciamento são atos diferentes. O licenciamento anual autoriza circulação após requisitos e quitação de débitos. O CLA deve ser portado, mas a apresentação física é dispensada quando o agente consegue verificar o licenciamento no sistema. Isso não dispensa licenciar o veículo.<p><strong>Atualização normativa:</strong> os procedimentos de registro e licenciamento também devem ser lidos conforme a Resolução CONTRAN nº 1.027/2026, que revogou as Resoluções nº 809/2020, 817/2021 e 999/2023. Ela regulamenta os procedimentos e não substitui o dever de licenciamento anual do CTB.</p><p><strong>Referências:</strong> Arts. 130 a 135 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
-        "CTB, Arts. 130 a 135."
+        "CTB, Arts. 130 a 135.",
+        "CTB, arts. 130 a 135; Resolução CONTRAN nº 1.027/2026."
       ]
     },
     {
@@ -99,9 +116,10 @@
     {
       "id": "ctb-10-cap-01",
       "title": "1. Licenciamento anual, recall e porte do CLA",
-      "html": "<p>Art. 130 exige licenciamento anual perante órgão executivo estadual/distrital para veículo automotor, articulado, reboque ou semirreboque. O CLA comprova o licenciamento (art. 131); a emissão depende das condições legais e quitação de débitos vinculados. Informações de recall não atendido no prazo legal devem constar do CLA e podem impedir licenciamento até cumprimento; o CONTRAN pode prorrogar excepcionalmente por falta de peças ou escalonamento necessário à segurança.</p><p>Veículo novo não se licencia no trajeto fábrica/alfândega ao destino, mas sua circulação é regulada pelo CONTRAN (art. 132). O CLA deve ser portado; a fiscalização dispensa a via física se puder consultar sistema oficial no momento. Essa exceção é apenas documental. O antigo proprietário comunica transferência em 60 dias após expirado o prazo do comprador, sob possível responsabilidade solidária por penalidades até a comunicação. O art. 134-A entrega ao CONTRAN a especificação de bicicletas motorizadas e equiparados que não exigem registro/licenciamento/placa.</p><p><strong>Referências oficiais:</strong> CTB, 130 a 134-A; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "html": "<p>Art. 130 exige licenciamento anual perante órgão executivo estadual/distrital para veículo automotor, articulado, reboque ou semirreboque. O CLA comprova o licenciamento (art. 131); a emissão depende das condições legais e quitação de débitos vinculados. Informações de recall não atendido no prazo legal devem constar do CLA e podem impedir licenciamento até cumprimento; o CONTRAN pode prorrogar excepcionalmente por falta de peças ou escalonamento necessário à segurança.</p><p>Veículo novo não se licencia no trajeto fábrica/alfândega ao destino, mas sua circulação é regulada pelo CONTRAN (art. 132). O CLA deve ser portado; a fiscalização dispensa a via física se puder consultar sistema oficial no momento. Essa exceção é apenas documental. O antigo proprietário comunica transferência em 60 dias após expirado o prazo do comprador, sob possível responsabilidade solidária por penalidades até a comunicação. O art. 134-A entrega ao CONTRAN a especificação de bicicletas motorizadas e equiparados que não exigem registro/licenciamento/placa.<p><strong>Regulamentação atual:</strong> a Resolução CONTRAN nº 1.027/2026 normatiza os procedimentos de registro, licenciamento e transferência de propriedade e revoga as Resoluções nº 809/2020, 817/2021 e 999/2023. O art. 130 do CTB continua sendo a base legal do dever anual de licenciamento; a resolução disciplina os procedimentos e documentos, sem transformar a mera disponibilidade do documento digital em dispensa de licenciamento.</p><p><strong>Referências oficiais:</strong> CTB, 130 a 134-A; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
       "references": [
-        "CTB, 130 a 134-A."
+        "CTB, 130 a 134-A.",
+        "Resolução CONTRAN nº 1.027/2026 — procedimentos de registro, licenciamento e transferência."
       ]
     },
     {
