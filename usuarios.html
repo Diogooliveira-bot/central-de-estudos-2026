@@ -199,6 +199,38 @@ function render(){
     if(!confirm('O WhatsApp abrirá com um resumo preenchido. Confira o destinatário antes de enviar.'))return;
     window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(adminWhatsappText(u,p)),'_blank','noopener,noreferrer');
   };
+  if(u.role==='aluno'&&u.active){
+    var communication=document.createElement('details');
+    communication.className='progress-box';
+    communication.innerHTML='<summary style="cursor:pointer;font-weight:700;padding:12px">Comunicação com o aluno</summary>'+
+      '<form style="padding:12px;display:grid;gap:10px"><label>Mensagem<textarea required maxlength="1500" rows="3" style="width:100%;box-sizing:border-box"></textarea></label>'+
+      '<label>Link rápido<select><option value="">Sem link</option><option value="https://app.basecompleta.com.br/">Central de Estudos</option><option value="https://basecompleta.com.br/">Apresentação e planos</option><option value="https://app.basecompleta.com.br/login.html">Acessar conta</option><option value="custom">Outro conteúdo da Base</option></select></label>'+
+      '<label class="custom-link" hidden>Link do material<input type="url" maxlength="1000" placeholder="https://app.basecompleta.com.br/..." style="width:100%;box-sizing:border-box"></label>'+
+      '<div class="row-actions"><button type="submit">Preparar WhatsApp</button><a class="btn primary" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" hidden>Abrir WhatsApp</a></div>'+
+      '<p class="hint" role="status" aria-live="polite">O envio é manual e exige autorização do aluno. Confira a conversa antes de enviar.</p></form>';
+    var form=communication.querySelector('form'),msg=form.querySelector('textarea'),choice=form.querySelector('select'),custom=form.querySelector('input'),customLabel=form.querySelector('.custom-link'),open=form.querySelector('a'),note=form.querySelector('[role=status]'),button=form.querySelector('button');
+    var revision=0;
+    msg.value='Olá, '+String(u.name||'estudante').trim().split(/\\s+/)[0]+'! Aqui é da Base Completa.';
+    function invalidateContact(){revision++;open.hidden=true;open.style.display='none';open.removeAttribute('href');note.textContent='O envio é manual e exige autorização do aluno. Confira a conversa antes de enviar.'}
+    open.style.display='none';
+    form.addEventListener('input',invalidateContact);
+    choice.addEventListener('change',function(){customLabel.hidden=choice.value!=='custom';custom.required=choice.value==='custom';invalidateContact()});
+    form.addEventListener('submit',async function(event){
+      event.preventDefault();invalidateContact();var requested=revision;button.disabled=true;note.textContent='Verificando autorização…';
+      try{
+        var result=await fetchJson('/api/study-communication?action=admin-whatsapp-prepare',{
+          method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({userId:u.id,message:msg.value,link:choice.value==='custom'?custom.value:choice.value})
+        });
+        if(requested!==revision)return;
+        if(!/^https:\\/\\/wa\\.me\\/55[0-9]{10,11}\\?text=/.test(result.url||''))throw Error('Link de contato inválido.');
+        open.href=result.url;open.hidden=false;open.style.display='inline-flex';note.textContent='Mensagem preparada. Abra o WhatsApp e confirme o envio.';
+      }catch(error){if(requested===revision)note.textContent=error.message||'Contato indisponível.'}
+      finally{button.disabled=false}
+    });
+    open.addEventListener('click',function(){note.textContent='WhatsApp aberto. O painel não confirma entrega nem envio.'});
+    row.appendChild(communication);
+  }
   row.querySelector('.progress-toggle').onclick=function(){var box=row.querySelector('.progress-detail');box.classList.toggle('open');this.querySelector('b').textContent=Number(p.overallPct||0)+'% '+(box.classList.contains('open')?'▴':'▾')};
   host.appendChild(row);
  })
