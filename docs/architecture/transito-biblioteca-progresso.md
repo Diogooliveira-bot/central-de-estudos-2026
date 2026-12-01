@@ -816,3 +816,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Normalizados título, URL, data e escopo das fontes oficiais e incluída a Res. 1.020/2025 nas referências visíveis de RG/CC. Fonte/projeção sincronizadas; 4 capítulos em cada modo.
 - Fontes oficiais: CTB compilado; Resolução CONTRAN nº 1.020/2025, https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf ; Leis nº 15.428/2026 e 15.503/2026.
 - Checkpoint M11 salvo na PR #425, sem alterações nos modos fora do escopo.
+
+
+## Verificação estrutural integrada — 01/12/2026
+- Releitura remota dos 33 pares de módulos após os últimos lotes: 66 arquivos JSON parseáveis; as seções Revisão Guiada e Conteúdo Completo coincidem exatamente entre fonte e projeção nos 33 módulos; cada capítulo tem referências.
+- Checagem de marcação HTML em todos os capítulos: tags p, section, table, thead, tbody, tr, td, th, div e figure equilibradas; nenhum erro encontrado. A projeção não expõe campos superiores de questões, Lei em Dia ou filtros.
+- Glossário do Anexo I permaneceu íntegro e sem alteração; escopo da checagem: arquivo canônico, não nova produção de verbetes.
+- Esta validação é estrutural e remota. Não substitui a revisão substantiva M05–M08, M12–M13, M15–M17 e M19–M21, nem os anexos pendentes indicados nos checkpoints; testes de runtime e preview integrado ainda serão reavaliados no fechamento.
+- Checkpoint gravado nesta PR; nenhuma publicação em produção.
