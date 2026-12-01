@@ -713,3 +713,13 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fontes oficiais: CTB compilado; Res. 1.031/2026 e notícia explicativa do Ministério dos Transportes; Res. 798/2020 e 804/2020; catálogo oficial CONTRAN.
 - M28 segue em preparação enquanto a comparação integral da ficha MBFT aplicável e dos anexos técnicos de velocidade for concluída.
 - **Checkpoint M28:** conteúdo e progresso salvos na PR #425.
+
+
+## Lote M29 — tempo de direção e descanso (01/12/2026)
+- Cotejados CTB, arts. 67-A a 67-E e 230, XXIII e § 1º, Res. CONTRAN 525/2015 e a decisão/embargos na ADI 5.322. Confirmado o campo da Res. 525/2015, inclusive transporte escolar, passageiros acima de 10 lugares e carga com PBT superior a 4.536 kg; regras de direção contínua e pausas variam conforme carga ou passageiros.
+- Confirmada a classificação do art. 230, XXIII: infração média, multa e retenção para cumprimento do descanso; reincidência da mesma infração em 12 meses converte a penalidade em infração grave. Os efeitos ex nunc das disposições trabalhistas invalidadas pela ADI começam na publicação da ata do mérito em 12/07/2023; foram mantidas separadas as consequências trabalhistas da fiscalização de trânsito.
+- Removida duplicação literal na Revisão Guiada do capítulo 1; os capítulos de Conteúdo Completo já distinguiam direção, descanso e efeitos da ADI. Fonte e projeção sincronizadas; 3 capítulos RG/CC mantidos.
+- Nenhuma questão, Lei em Dia, imagem ou filtro criado; AMC/GMF e produção não alterados.
+- Fontes oficiais: CTB compilado; Res. 525/2015 (Ministério dos Transportes); STF, ADI 5.322 e embargos.
+- M29 continua em preparação enquanto o cotejo integral do MBFT aplicável e dos anexos de controle documental não for fechado.
+- **Checkpoint M29:** conteúdo e progresso salvos na PR #425.
