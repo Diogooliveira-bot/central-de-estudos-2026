@@ -766,3 +766,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fontes oficiais: Planalto (Lei 5.970/1973 e CTB), Senado Federal (texto/publicação), CPP compilado.
 - **M33 concluído no plano de conteúdo;** permanece em preparação somente até a revisão global e homologação da biblioteca.
 - **Checkpoint M33:** fonte, projeção e progresso salvos na PR #425.
+
+
+## Correção de estado — M01 e glossário (01/12/2026)
+- O glossário canônico do Anexo I está concluído: 126/126 entradas, conforme os checkpoints de 30/11; nenhum verbete foi refeito neste lote.
+- Corrigido o status do arquivo-fonte M01, que ainda dizia “pending_complete_glossary”. O estado agora registra revisão jurídica/pedagógica em andamento, glossário concluído e integração ao runtime pendente.
+- Atualizada a data de cotejo do CTB para 01/12/2026. A projeção do leitor continua espelhando os capítulos de Revisão Guiada e Conteúdo Completo; a revisão final M01–M04 segue pendente até conferir cada dispositivo e a pedagogia.
+- Fonte primária de cotejo: CTB compilado no Planalto (arts. 1º–67), acessado em 01/12/2026. Não foi reaberta nenhuma produção de questões, Lei em Dia, imagens ou filtros.
+- Checkpoint gravado na PR #425; sem alterações em AMC/GMF e sem publicação em produção.
