@@ -791,3 +791,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Corrigido o registro bibliográfico que armazenava a URL da Res. 1.027/2026 como texto solto; agora tem título, URL, data de cotejo e escopo estruturados. A fonte do CTB e a Res. 1.026/2026 também foram cotejadas em 01/12/2026.
 - Fonte primária: catálogo oficial CONTRAN e comunicação oficial sobre transferência eletrônica: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran e https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/copy_of_08/contran-regulamenta-transferencia-eletronica-de-veiculos .
 - Fonte M09 e progresso sincronizados na PR #425. Nenhuma outra disciplina foi modificada.
+
+
+## Atualização normativa M10 — 01/12/2026
+- A revisão do módulo de licenciamento identificou norma superveniente relevante ausente: Resolução CONTRAN nº 1.027/2026, que normatiza registro, licenciamento e transferência e revoga as Resoluções nº 809/2020, 817/2021 e 999/2023.
+- Acrescentado o vínculo legal à Revisão Guiada e ao Conteúdo Completo do M10. A distinção permanece clara: o art. 130 do CTB fundamenta o licenciamento anual; a Res. 1.027/2026 disciplina procedimentos e documentos.
+- Normalizados também os registros bibliográficos anteriormente guardados como texto simples, incluindo a Constituição Federal e a MP nº 1.360/2026.
+- Fonte/projeção sincronizadas; 4 capítulos RG e 5 CC preservados. Fontes primárias: CTB compilado e Resolução CONTRAN nº 1.027/2026, https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf ; catálogo oficial https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran .
+- Checkpoint M10 salvo na PR #425; AMC/GMF preservados; sem questões, Lei em Dia, imagens ou filtros.
