@@ -5,7 +5,7 @@
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
   "verifiedAt": "2026-12-01",
-  "status": "in_preparation",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
@@ -16,7 +16,8 @@
     "Calendário oficial SENATRAN 2026 (página institucional; cabeçalho atribui Res. 1.014/2025): https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026",
     "Calendário oficial SENATRAN 2025: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2025",
     "Resolução CONTRAN nº 1.014/2024, publicação DOU: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/copy_of_Resolucao10142024R.pdf",
-    "Semana Nacional de Trânsito 2026 — SENATRAN: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/semana-nacional-de-transito-2026"
+    "Semana Nacional de Trânsito 2026 — SENATRAN: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/semana-nacional-de-transito-2026",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/semana-nacional-de-transito-2026"
   ],
   "legalScope": {
     "articles": [
@@ -38,12 +39,12 @@
       },
       {
         "number": "Calendário nacional de campanhas — 2026",
-        "status": "A página oficial do calendário 2026 mostra o cabeçalho “Res. 1.014, de 14/10/2025”; o catálogo oficial e a publicação no DOU identificam a Res. 1.014, de 14/10/2024, para o calendário de 2025. O número do ato do calendário 2026 permanece sem confirmação documental independente; citar o calendário como fonte institucional, sem tratar “1.014/2025” como número validado.",
+        "status": "Mensagem e cronograma oficialmente publicados pela SENATRAN; número do ato permanece não confirmado por inconsistência do cabeçalho da página.",
         "subject": "campanhas educativas e mensagem nacional de 2026; identificação do ato divergente entre fontes oficiais",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026"
       }
     ],
-    "note": "Cotejo de CTB arts. 74–79, 326 e 326-A, LC 211/2024 e calendários anuais. A página oficial do calendário 2026 reproduz um cabeçalho para “Res. 1.014/2025”, enquanto catálogo oficial e DOU identificam a Res. 1.014/2024 como ato do calendário 2025. Até confirmação documental do ato aplicável a 2026, o material cita o calendário SENATRAN sem ensinar a numeração não corroborada."
+    "note": "Conferidos CTB arts. 74–79, 326 e 326-A; LC 211/2024; atos de campanhas revogados e calendário institucional SENATRAN 2026. O cabeçalho da página anual traz número de resolução conflitante; o módulo ensina a mensagem e cronograma publicados pela SENATRAN sem apresentar a numeração como fato normativo confirmado. A inconsistência documental fica explicitada e não altera o conteúdo legal central. Revisão jurídica e pedagógica M30 concluída em 01/12/2026."
   },
   "review": [
     {
