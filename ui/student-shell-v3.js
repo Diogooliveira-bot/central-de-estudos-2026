@@ -209,10 +209,17 @@
     const moreTools = byId('studentMorePanel')?.querySelector('.student-more-tools');
     if (moreTools) {
       const rail = nav.querySelector('.student-nav-scroll');
-      const selectors = ['[data-bcqa-rail="1"]','[data-student-primary-nav="law"]','[data-student-primary-nav="vade"]','[data-student-primary-nav="edital"]','[data-student-primary-nav="filters"]'];
+      const questionSelector = '[data-bcqa-rail="1"]';
+      const questionTools = Array.from(moreTools.querySelectorAll(questionSelector));
+      const railQuestions = Array.from(rail?.querySelectorAll(':scope > '+questionSelector) || []);
+      const questionTool = questionTools[0] || railQuestions[0];
+      if (questionTool && questionTool.parentElement !== moreTools) moreTools.appendChild(questionTool);
+      questionTools.slice(1).forEach((button) => button.remove());
+      railQuestions.forEach((button) => button.remove());
+      const selectors = ['[data-student-primary-nav="law"]','[data-student-primary-nav="vade"]','[data-student-primary-nav="edital"]','[data-student-primary-nav="filters"]'];
       for (const selector of selectors) {
-        // Reparent only the original top-level quick links, never duplicate per-module question shortcuts.
-        const tool = rail?.querySelector(':scope > '+selector) || moreTools.querySelector(selector);
+        // Prefer the item already grouped in Mais; never move per-module or repeated navigation controls.
+        const tool = moreTools.querySelector(selector) || rail?.querySelector(':scope > '+selector);
         if (tool && tool.parentElement !== moreTools) moreTools.appendChild(tool);
       }
       if (!isAdmin()) moreTools.querySelectorAll('[data-student-primary-nav="filters"]').forEach((button) => button.remove());
