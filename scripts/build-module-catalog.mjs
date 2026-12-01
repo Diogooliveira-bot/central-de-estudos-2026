@@ -13,6 +13,7 @@ for(const kind of ['cf','cpc'])for(const f of fs.readdirSync(path.join(root,'con
  vm.runInContext(src,ctx,{filename:f});
 }
 for(const kind of ['adm','civil','cpp'])run(`content/${kind}/${kind}-native-index.js`);
+const transitoIndex=JSON.parse(read('content/transito/transito-native-index.json'));
 // Metadados dos cursos já carregados pela Central; a teoria continua nos arquivos originais.
 vm.runInContext(read('portugues-site.js'),vm.createContext({window:ctx.window,document:{getElementById:()=>null}}),{filename:'portugues-site.js'});
 run('content/rlm-tjce-2026/estrutura.js');
@@ -28,6 +29,7 @@ const catalog={
  pt:w.CentralPortugueseCourse.modules.map(m=>({number:m.num,title:m.title})),
  rlm:w.RLM_TJCE_STRUCTURE.modulos.map(m=>({number:Number(m.id.slice(1)),title:m.titulo})),
  info:Object.values(w.BC_INFO_CONTENT).map(m=>({number:Number(m.id.slice(1)),title:m.title})),
+ transito:transitoIndex.modules.map(m=>({number:m.number,title:m.title})),
 };
 // Use the current published remap, not the legacy Penal order.
 const penal=read('ui/penal-m01-m17-runtime-remap.js').match(/const meta=(\{[\s\S]*?\n  \});/);

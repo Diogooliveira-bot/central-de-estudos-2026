@@ -1,0 +1,153 @@
+{
+  "id": "ctb-14",
+  "uid": "transito-ctb-14",
+  "title": "Infrações relacionadas aos condutores",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    {
+      "title": "Resolução CONTRAN nº 1.031/2026 — fiscalização de álcool e outras substâncias",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/noticias/2026/copy_of_08/contran-atualiza-regras-da-lei-seca-e-procedimentos-de-fiscalizacao",
+      "checkedAt": "2026-12-01",
+      "scope": "procedimentos de fiscalização dos arts. 165, 165-A, 276 e 277 do CTB; alterações do MBFT com vigência após 60 dias"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "162",
+      "163",
+      "164",
+      "165",
+      "165-A",
+      "165-B",
+      "165-C",
+      "165-D",
+      "166",
+      "167",
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "176",
+      "177",
+      "178",
+      "179",
+      "180"
+    ],
+    "coverageMap": [
+      [
+        "162–164",
+        "cap-01"
+      ],
+      [
+        "165–165-D",
+        "cap-02"
+      ],
+      [
+        "166–170",
+        "cap-03"
+      ],
+      [
+        "171–180",
+        "cap-04"
+      ]
+    ],
+    "note": "Escopo distribuído conforme inventário granular do CTB. Conteúdo pedagógico do módulo, sem declarar auditoria individual de todos os incisos e redações históricas além dos pontos expressamente identificados."
+  },
+  "review": [
+    {
+      "id": "ctb-14-cap-01",
+      "title": "Habilitação, categoria e responsabilidade pela entrega",
+      "html": "<section><h3>Habilitação, categoria e responsabilidade pela entrega</h3><p>O art. 162 diferencia conduzir sem habilitação/ACC, com documento suspenso ou cassado, com categoria incompatível, documento vencido além de 30 dias, sem lentes/adaptações obrigatórias e sem cursos exigidos. A classificação e as consequências variam: podem incluir multa multiplicada, suspensão, retenção do veículo até apresentação de condutor habilitado ou recolhimento do documento. Os arts. 163 e 164 alcançam, respectivamente, entregar e permitir a direção a pessoa em situação irregular, com responsabilidade própria do proprietário/possuidor. Não basta que o veículo esteja irregular: é necessário enquadrar a conduta do agente. <strong>Referências:</strong> CTB, arts. 162–164.</p><p><strong>Para resolver:</strong> identifique a condição de quem conduzia, a categoria exigida e se outra pessoa entregou ou permitiu a direção; os arts. 162, 163 e 164 descrevem condutas distintas.</p><p><strong>Referências:</strong> CTB, arts. 162 a 164 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 162 a 164"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-02",
+      "title": "Álcool, recusa e regras de segurança",
+      "html": "<section><h3>Álcool, recusa e regras de segurança</h3><p>Art. 165: conduzir sob influência de álcool ou substância psicoativa, com infração gravíssima, multa multiplicada por dez e suspensão por 12 meses, além de recolhimento da habilitação e retenção até apresentação de condutor habilitado. Reincidência em 12 meses dobra a multa. Art. 165-A: recusar teste, exame clínico, perícia ou outro procedimento previsto no art. 277 produz consequências administrativas próprias, sem equivaler automaticamente a prova criminal da embriaguez. No âmbito do art. 148-A, aplicável às categorias C, D e E, o art. 165-B pune dirigir sem o exame toxicológico exigido; para o exame periódico do § 2º, a infração se configura ao dirigir após 30 dias do vencimento. O art. 165-C pune dirigir com resultado positivo no exame do caput. Nos arts. 165-B e 165-C, a penalidade é multa cinco vezes; na reincidência em até 12 meses, multa dez vezes e suspensão do direito de dirigir. O art. 165-D pune deixar de realizar o exame periódico após 30 dias do vencimento, com multa cinco vezes, aplicada pelo órgão executivo de trânsito que registra a CNH. A fiscalização deve registrar a oferta/recusa e o procedimento realizado. <strong>Referências:</strong> CTB, arts. 165–165-D e 276–277; Resolução CONTRAN de alcoolemia.</p><p><strong>Para resolver:</strong> separe condução sob influência (art. 165), recusa a procedimento previsto (art. 165-A) e regras documentais/toxicológicas dos arts. 165-B a 165-D.</p><p><strong>Referências:</strong> CTB, arts. 165 a 165-D, 276 e 277 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p><p><strong>Atualização normativa:</strong> A Resolução CONTRAN nº 1.031/2026 disciplina os procedimentos de fiscalização dos arts. 165, 165-A e 277 do CTB; ela não cria nova infração nem altera as penalidades legais. As alterações das fichas do MBFT têm vigência própria, indicada no ato. <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/noticias/2026/copy_of_08/contran-atualiza-regras-da-lei-seca-e-procedimentos-de-fiscalizacao\" target=\"_blank\" rel=\"noopener\">Fonte oficial</a>.</p></section>",
+      "references": [
+        "CTB, arts. 165 a 165-D, 276 e 277",
+        "Resolução CONTRAN nº 1.031/2026.",
+        "CTB, arts. 148-A e 165-B a 165-D"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-03",
+      "title": "Dever de segurança e comportamento do condutor",
+      "html": "<section><h3>Dever de segurança e comportamento do condutor</h3><p>Os arts. 166 a 170 tratam de confiar/entregar direção a pessoa sem condições, falta de cinto, transporte irregular de criança, condução sem atenção e ameaça a pedestres/veículos. A gravidade muda conforme a conduta; o art. 170 prevê sanção elevada e suspensão quando o condutor ameaça usuários vulneráveis. O agente deve descrever os elementos observados — por exemplo, ausência de cinto efetivamente usado, criança sem dispositivo apropriado ou manobra que gere ameaça — evitando inferir um tipo apenas pelo risco abstrato. <strong>Referências:</strong> CTB, arts. 166–170; arts. 64–65.</p><p><strong>Para resolver:</strong> descreva a conduta observável — cinto, retenção infantil, atenção ou ameaça — e só então compare os elementos do artigo aplicável.</p><p><strong>Referências:</strong> CTB, arts. 166 a 170, 64 e 65 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 166 a 170, 64 e 65"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-04",
+      "title": "Condutas diversas, sinistros e socorro",
+      "html": "<section><h3>Condutas diversas, sinistros e socorro</h3><p>Arts. 171–175 envolvem uso de veículo para arremessar água/detritos, ameaça a pedestres, deixar de indicar manobra, disputa e exibição de perícia/manobra perigosa. Arts. 176–178 diferenciam deveres do condutor envolvido em sinistro com vítima — socorro, prevenção de perigo, preservação do local, remoção quando determinada e identificação — de deveres em sinistro sem vítima. Art. 177 pune deixar de prestar socorro quando solicitado pela autoridade/agente; art. 178 trata de não remover veículo quando necessário à segurança e fluidez. Arts. 179–180 regulam reparo na via e veículo imobilizado por falta de combustível. Penalidade administrativa não substitui eventual responsabilidade penal. <strong>Referências:</strong> CTB, arts. 171–180; arts. 302–304.</p><p><strong>Para resolver:</strong> identifique primeiro se houve sinistro com vítima, sem vítima ou veículo imobilizado; cada cenário aciona deveres diferentes de socorro, segurança, remoção e identificação.</p><p><strong>Referências:</strong> CTB, arts. 171 a 180 e 302 a 304 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 171 a 180 e 302 a 304"
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-14-cap-01",
+      "title": "1. Habilitação, categoria e responsabilidade pela entrega",
+      "html": "<p>O art. 162 diferencia conduzir sem habilitação/ACC, com documento suspenso ou cassado, com categoria incompatível, documento vencido além de 30 dias, sem lentes/adaptações obrigatórias e sem cursos exigidos. A classificação e as consequências variam: podem incluir multa multiplicada, suspensão, retenção do veículo até apresentação de condutor habilitado ou recolhimento do documento. Os arts. 163 e 164 alcançam, respectivamente, entregar e permitir a direção a pessoa em situação irregular, com responsabilidade própria do proprietário/possuidor. Não basta que o veículo esteja irregular: é necessário enquadrar a conduta do agente. <strong>Referências:</strong> CTB, arts. 162–164. Art.162: inciso I sem CNH/PPD/ACC (gravíssima com multa multiplicada); II com suspensão/cassação; III categoria diferente; V CNH vencida há mais de 30 dias; VI sem lentes/adaptação/veículo adequado; IV documento de categoria vencida? (consultar redação vigente do inciso). Regra de retenção até condutor habilitado aparece em hipóteses específicas. O art.163 pune entregar a direção; o art.164, permitir que pessoa sem condições conduza.</p><h4>Quadro individualizado das infrações</h4><div class=\"table-responsive\"><table><thead><tr><th>Dispositivo</th><th>Conduta</th><th>Classificação; multa-base e pontos</th><th>Multiplicador / reincidência</th><th>Penalidades</th><th>Medida administrativa e requisitos/exceções</th></tr></thead><tbody><tr><td>162, I</td><td>Conduzir sem CNH, PPD ou ACC.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>3x = R$ 880,41.</td><td>Multa triplicada.</td><td>Retenção até apresentação de condutor habilitado.</td></tr><tr><td>162, II</td><td>Conduzir com CNH/PPD/ACC cassada ou com direito de dirigir suspenso.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>3x = R$ 880,41.</td><td>Multa triplicada.</td><td>Recolhimento do documento de habilitação e retenção até condutor habilitado.</td></tr><tr><td>162, III</td><td>Conduzir categoria diferente da exigida para o veículo.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>2x = R$ 586,94.</td><td>Multa em dobro.</td><td>Retenção até condutor habilitado.</td></tr><tr><td>162, IV</td><td>Inciso vetado.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>—</td><td>Não constitui tipo vigente.</td><td>Registro histórico; não tratar como infração aplicável.</td></tr><tr><td>162, V</td><td>Conduzir com CNH vencida há mais de 30 dias.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador.</td><td>Multa.</td><td>Retenção até apresentação de condutor habilitado. Os 30 dias são prazo de tolerância legal.</td></tr><tr><td>162, VI</td><td>Conduzir sem usar lentes, aparelho auditivo, prótese ou adaptação veicular imposta na habilitação.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador.</td><td>Multa.</td><td>Retenção até sanar a irregularidade ou apresentar condutor habilitado. Exige restrição/adaptação registrada para aquele condutor.</td></tr><tr><td>162, VII</td><td>Conduzir sem curso especializado ou específico obrigatório.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador.</td><td>Multa.</td><td>Retenção até apresentação de condutor habilitado. Inciso incluído pela Lei nº 14.440/2022.</td></tr><tr><td>163</td><td>Entregar a direção a pessoa em alguma das condições vigentes do art. 162.</td><td>Conforme o inciso do art. 162 aplicado.<br>undefined</td><td>Replica o multiplicador do inciso correspondente.</td><td>Mesmas penalidades do inciso correspondente do art. 162.</td><td>A medida remete ao art. 162, III: retenção até apresentação de condutor habilitado. Individualizar a condição real do motorista; não aplicar uma sanção única genérica.</td></tr><tr><td>164</td><td>Permitir que pessoa nas condições do art. 162 tome posse do veículo e passe a conduzi-lo.</td><td>Conforme o inciso do art. 162 aplicado.<br>undefined</td><td>Replica o multiplicador do inciso correspondente.</td><td>Mesmas penalidades do art. 162.</td><td>Medida remete ao art. 162, III. Distinção: art. 163 descreve entrega da direção; art. 164, permissão para tomar posse e conduzir.</td></tr></tbody></table></div><p>Inciso IV do art.162 está vetado; não há tipo vigente nele. O inciso VII trata de conduzir sem curso especializado/específico obrigatório. Inciso I: inexistência de CNH/PPD/ACC; II: documento cassado ou direito suspenso; III: categoria incompatível; V: CNH vencida há mais de 30 dias; VI: ausência de lentes, aparelho, prótese ou adaptação imposta. Os multiplicadores diferem: I três vezes, II três vezes, III duas vezes; V–VII não recebem esses multiplicadores. Medidas administrativas também variam.</p><p><strong>Referências oficiais:</strong> CTB, arts. 162 a 164; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 162 a 164"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-02",
+      "title": "2. Álcool, recusa e regras de segurança",
+      "html": "<p>Art. 165: conduzir sob influência de álcool ou substância psicoativa, com infração gravíssima, multa multiplicada por dez e suspensão por 12 meses, além de recolhimento da habilitação e retenção até apresentação de condutor habilitado. Reincidência em 12 meses dobra a multa. Art. 165-A: recusar teste, exame clínico, perícia ou outro procedimento previsto no art. 277 produz consequências administrativas próprias, sem equivaler automaticamente a prova criminal da embriaguez. Arts. 165-B a 165-D cobrem situações documentais e de exame toxicológico para categorias profissionais, nos termos legais vigentes; os prazos e destinatários devem ser conferidos por inciso e regulamentação atual. A fiscalização deve registrar a oferta/recusa e o procedimento realizado. <strong>Referências:</strong> CTB, arts. 165–165-D e 276–277; Resolução CONTRAN de alcoolemia. Arts.165 e 165-A são infrações autônomas com consequência administrativa correspondente, inclusive multiplicador dez e suspensão por 12 meses. A recusa a procedimento previsto no art.277 aciona consequências administrativas sem, por si, estabelecer crime ou provar concentração de álcool. Arts.165-B–D devem ser aplicados somente às categorias e prazos indicados pelo texto vigente; alterações recentes tornam desatualizados materiais anteriores.</p><h4>Quadro individualizado das infrações</h4><div class=\"table-responsive\"><table><thead><tr><th>Dispositivo</th><th>Conduta</th><th>Classificação; multa-base e pontos</th><th>Multiplicador / reincidência</th><th>Penalidades</th><th>Medida administrativa e requisitos/exceções</th></tr></thead><tbody><tr><td>165</td><td>Dirigir sob influência de álcool ou outra substância psicoativa que determine dependência.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>10x = R$ 2.934,70; reincidência em até 12 meses dobra para R$ 5.869,40.</td><td>Multa e suspensão por 12 meses.</td><td>Recolhimento da habilitação e retenção do veículo conforme art. 270, § 4º. Não exige prova de crime do art. 306 para a infração administrativa.</td></tr><tr><td>165-A</td><td>Recusar teste, exame clínico, perícia ou procedimento do art. 277.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>10x = R$ 2.934,70; reincidência em até 12 meses dobra para R$ 5.869,40.</td><td>Multa e suspensão por 12 meses.</td><td>Recolhimento da habilitação e retenção conforme art. 270, § 4º. Recusa é tipo administrativo próprio; não se confunde com constatação positiva do art. 165.</td></tr><tr><td>165-B</td><td>Dirigir sem realizar o exame toxicológico obrigatório do art. 148-A.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>5x = R$ 1.467,35; reincidência em até 12 meses: 10x = R$ 2.934,70 e suspensão.</td><td>Multa; na reincidência, também suspensão do direito de dirigir.</td><td>O parágrafo único do art. 165-B prevê que, para falta do exame periódico do art. 148-A, § 2º, a infração se configura ao dirigir após o 30º dia do vencimento. Sem medida administrativa específica no artigo.</td></tr><tr><td>165-C</td><td>Dirigir com resultado positivo no exame toxicológico do art. 148-A, caput.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>5x = R$ 1.467,35; reincidência em até 12 meses: 10x = R$ 2.934,70 e suspensão.</td><td>Multa; na reincidência, também suspensão.</td><td>Sem medida administrativa específica no artigo.</td></tr><tr><td>165-D</td><td>Deixar de fazer o exame toxicológico periódico após 30 dias do vencimento do prazo.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>5x = R$ 1.467,35.</td><td>Multa.</td><td>Competência para aplicar a penalidade: órgão executivo de trânsito de registro da CNH do infrator. Não há reincidência especial descrita neste artigo.</td></tr></tbody></table></div><p>Art.165-A sanciona recusa aos procedimentos do art.277: gravíssima, multa dez vezes e suspensão por 12 meses; reincidência em até 12 meses dobra multa. O fato típico é a recusa, não a demonstração de embriaguez. Para crime do art.306, a acusação exige prova por meios legais de alteração psicomotora ou concentração. Arts.165-B/C (dirigir sem exame/resultado positivo) e 165-D (não realizar periódico depois de 30 dias) têm agentes, momento de consumação e reincidência próprios; o exame e os prazos do art.148-A devem ser observados.</p><p><strong>Referências oficiais:</strong> CTB, arts. 165 a 165-D, 276 e 277; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 165 a 165-D, 276 e 277",
+        "Resolução CONTRAN nº 1.031/2026."
+      ]
+    },
+    {
+      "id": "ctb-14-cap-03",
+      "title": "3. Dever de segurança e comportamento do condutor",
+      "html": "<p>Os arts. 166 a 170 tratam de confiar/entregar direção a pessoa sem condições, falta de cinto, transporte irregular de criança, condução sem atenção e ameaça a pedestres/veículos. A gravidade muda conforme a conduta; o art. 170 prevê sanção elevada e suspensão quando o condutor ameaça usuários vulneráveis. O agente deve descrever os elementos observados — por exemplo, ausência de cinto efetivamente usado, criança sem dispositivo apropriado ou manobra que gere ameaça — evitando inferir um tipo apenas pelo risco abstrato. <strong>Referências:</strong> CTB, arts. 166–170; arts. 64–65. Arts.166–170 variam entre permitir condução perigosa, falta de cinto, transporte de criança, desatenção e ameaça. Art.168 é gravíssima, retenção até sanar e apresentação de responsável quando pertinente. Art.170 tem multa, suspensão e retenção. Para criança, aplicar art.64 e regulamentação; exceções regulamentares não podem ser ampliadas por analogia.</p><h4>Quadro individualizado das infrações</h4><div class=\"table-responsive\"><table><thead><tr><th>Dispositivo</th><th>Conduta</th><th>Classificação; multa-base e pontos</th><th>Multiplicador / reincidência</th><th>Penalidades</th><th>Medida administrativa e requisitos/exceções</th></tr></thead><tbody><tr><td>166</td><td>Confiar ou entregar direção a pessoa habilitada que, por condição física ou psíquica, não possa dirigir com segurança.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador.</td><td>Multa.</td><td>O tipo não exige falta de habilitação; deve-se demonstrar a incapacidade concreta para condução segura.</td></tr><tr><td>167</td><td>Condutor ou passageiro deixar de usar cinto conforme art. 65.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador.</td><td>Multa.</td><td>Retenção até que o infrator coloque o cinto.</td></tr><tr><td>168</td><td>Transportar criança sem cumprir as normas especiais de segurança do CTB.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador.</td><td>Multa.</td><td>Retenção até sanar a irregularidade. A regra concreta é complementada pelo art. 64 e regulamentação do CONTRAN.</td></tr><tr><td>169</td><td>Dirigir sem atenção ou sem cuidados indispensáveis à segurança.</td><td>leve<br>R$ 88,38 · 3</td><td>Sem multiplicador.</td><td>Multa.</td><td>Tipo geral: descrever no auto a circunstância observável que caracterize falta de atenção/cuidado.</td></tr><tr><td>170</td><td>Dirigir ameaçando pedestres em travessia ou outros veículos.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador.</td><td>Multa e suspensão do direito de dirigir.</td><td>Retenção do veículo e recolhimento do documento de habilitação. A ameaça durante a condução deve ser descrita concretamente.</td></tr></tbody></table></div><p>Art.167 é infração grave por falta de cinto com retenção até seu uso; art.168 é gravíssima por transporte de criança sem segurança, com retenção até sanar; art.169 é leve por falta de atenção; art.170 é gravíssima com suspensão e retenção por ameaça. Esses tipos não se fundem. No transporte de criança, cruzar idade, altura, assento e regra do CONTRAN é indispensável; no caso de cinto, documentar quem não o usava e como o agente percebeu.</p><p><strong>Referências oficiais:</strong> CTB, arts. 166 a 170, 64 e 65; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 166 a 170, 64 e 65"
+      ]
+    },
+    {
+      "id": "ctb-14-cap-04",
+      "title": "4. Condutas diversas, sinistros e socorro",
+      "html": "<p>Arts. 171–175 envolvem uso de veículo para arremessar água/detritos, ameaça a pedestres, deixar de indicar manobra, disputa e exibição de perícia/manobra perigosa. Arts. 176–178 diferenciam deveres do condutor envolvido em sinistro com vítima — socorro, prevenção de perigo, preservação do local, remoção quando determinada e identificação — de deveres em sinistro sem vítima. Art. 177 pune deixar de prestar socorro quando solicitado pela autoridade/agente; art. 178 trata de não remover veículo quando necessário à segurança e fluidez. Arts. 179–180 regulam reparo na via e veículo imobilizado por falta de combustível. Penalidade administrativa não substitui eventual responsabilidade penal. <strong>Referências:</strong> CTB, arts. 171–180; arts. 302–304. O art.176 tem multa multiplicada e suspensão pelas omissões listadas após sinistro com vítima; art.177 é deixar de prestar socorro quando solicitado; art.178 cuida de remover veículo de sinistro sem vítima quando necessário à segurança e fluidez. Arts.179 e 180 são infrações distintas de reparo em via e falta de combustível. Incidência penal depende de elementos do tipo criminal e não é automática.</p><h4>Quadro individualizado das infrações</h4><div class=\"table-responsive\"><table><thead><tr><th>Dispositivo</th><th>Conduta</th><th>Classificação; multa-base e pontos</th><th>Multiplicador / reincidência</th><th>Penalidades</th><th>Medida administrativa e requisitos/exceções</th></tr></thead><tbody><tr><td>171</td><td>Usar o veículo para arremessar água ou detritos sobre pedestres/veículos.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador.</td><td>Multa.</td><td>O agente deve individualizar o uso do veículo e o lançamento de água/detritos.</td></tr><tr><td>172</td><td>Atirar do veículo ou abandonar na via objeto/substância.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador.</td><td>Multa.</td><td>Não há medida administrativa específica no artigo.</td></tr><tr><td>173</td><td>Disputar corrida em via pública (“racha”).</td><td>gravíssima<br>R$ 293,47 · 7</td><td>10x = R$ 2.934,70; reincidência em 12 meses dobra para R$ 5.869,40.</td><td>Multa e suspensão do direito de dirigir. O texto ainda menciona apreensão, penalidade revogada em 2016.</td><td>Recolhimento da habilitação e remoção do veículo; reincidência específica dobra a multa.</td></tr><tr><td>174</td><td>Promover ou participar, como condutor, de competição/evento/exibição/perícia em manobra sem permissão da autoridade com circunscrição.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>10x = R$ 2.934,70; reincidência em 12 meses dobra para R$ 5.869,40.</td><td>Multa e suspensão; apreensão que consta no texto histórico foi revogada em 2016.</td><td>Recolhimento da habilitação e remoção. § 1º alcança promotores e condutores participantes; § 2º dobra multa na reincidência em 12 meses.</td></tr><tr><td>175</td><td>Usar veículo para demonstrar/exibir manobra perigosa por arrancada brusca, derrapagem ou frenagem com deslizamento/arrastamento de pneus.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>10x = R$ 2.934,70; reincidência em 12 meses dobra para R$ 5.869,40.</td><td>Multa e suspensão; apreensão indicada no texto consolidado é penalidade revogada em 2016.</td><td>Recolhimento da habilitação e remoção do veículo; reincidência específica em 12 meses dobra a multa.</td></tr><tr><td>176, I</td><td>Envolvido em sinistro com vítima, deixar de prestar/providenciar socorro podendo fazê-lo.</td><td>gravissima<br>R$ 293,47 · 7 pontos</td><td>—</td><td>Multa 5x (R$ 1.467,35), suspensão e recolhimento da habilitação.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>176, II</td><td>Deixar de adotar providências possíveis para evitar perigo ao trânsito no local.</td><td>gravissima<br>R$ 293,47 · 7 pontos</td><td>—</td><td>Multa 5x (R$ 1.467,35), suspensão e recolhimento da habilitação.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>176, III</td><td>Deixar de preservar o local para facilitar polícia/perícia.</td><td>gravissima<br>R$ 293,47 · 7 pontos</td><td>—</td><td>Multa 5x (R$ 1.467,35), suspensão e recolhimento da habilitação.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>176, IV</td><td>Deixar de remover veículo quando determinado por policial/agente.</td><td>gravissima<br>R$ 293,47 · 7 pontos</td><td>—</td><td>Multa 5x (R$ 1.467,35), suspensão e recolhimento da habilitação.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>176, V</td><td>Deixar de identificar-se e prestar informações para o boletim.</td><td>gravissima<br>R$ 293,47 · 7 pontos</td><td>—</td><td>Multa 5x (R$ 1.467,35), suspensão e recolhimento da habilitação.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>177</td><td>Deixar de prestar socorro à vítima quando solicitado pela autoridade/agente.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador.</td><td>Multa.</td><td>A solicitação pela autoridade ou agente é elemento do tipo.</td></tr><tr><td>178</td><td>Envolvido em sinistro sem vítima deixar de remover o veículo quando necessário à segurança/fluidez.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador.</td><td>Multa.</td><td>Exige sinistro sem vítima e necessidade para assegurar segurança ou fluidez.</td></tr><tr><td>179, I</td><td>Fazer/permitir reparo na pista de rodovia ou via de trânsito rápido.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador.</td><td>Multa.</td><td>Regra geral proíbe reparo; exceção do caput: impedimento absoluto de remover o veículo e sinalização adequada. Medida: remoção.</td></tr><tr><td>179, II</td><td>Fazer/permitir reparo nas demais vias.</td><td>leve<br>R$ 88,38 · 3</td><td>Sem multiplicador.</td><td>Multa.</td><td>Mesma exceção do caput; o inciso II não prevê medida de remoção.</td></tr><tr><td>180</td><td>Ter veículo imobilizado na via por falta de combustível.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador.</td><td>Multa.</td><td>Medida administrativa: remoção do veículo.</td></tr></tbody></table></div><p>Art.176 descreve cinco deveres do condutor envolvido em sinistro com vítima e prevê gravíssima, multa multiplicada por cinco, suspensão e recolhimento de habilitação. Art.177 pune não prestar socorro quando solicitado pela autoridade/agente, sem multiplicador; art.178 exige remoção após sinistro sem vítima quando necessária à segurança/fluidez. Art.179 diferencia reparo em rodovia/via rápida e demais vias, com medida de remoção na primeira hipótese; art.180 pune imobilização por falta de combustível com remoção.</p><p><strong>Referências oficiais:</strong> CTB, arts. 171 a 180 e 302 a 304; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p><h4>Referências oficiais e notas de vigência</h4><ul><li><a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">CTB compilado, arts. 148-A, 159, 162–180, 257–259, 269–271 e 277</a>.</li><li><a href=\"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13281.htm\" target=\"_blank\" rel=\"noopener\">Lei nº 13.281/2016, revogação da penalidade de apreensão de veículo</a>.</li><li>Conferência do texto vigente em 30/11/2026. A pontuação-base é excepcionada para infrações puníveis especificamente com suspensão (CTB, art. 259, § 4º, III).</li></ul>",
+      "references": [
+        "CTB, arts. 171 a 180 e 302 a 304"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Como se diferenciam conduzir sem habilitação, entregar e permitir a direção?",
+      "Quais consequências administrativas estão associadas ao art. 165 e como a recusa do art. 165-A se distingue?",
+      "Quais deveres específicos recaem sobre o condutor envolvido em sinistro com vítima?",
+      "Que diferença existe entre os arts. 177 e 178?",
+      "Por que a fiscalização deve descrever fatos observáveis ao enquadrar os arts. 166–170?"
+    ],
+    "scope": "Revisão Guiada — M14"
+  },
+  "reviewCheckItems": [
+    "Como se diferenciam conduzir sem habilitação, entregar e permitir a direção?",
+    "Quais consequências administrativas estão associadas ao art. 165 e como a recusa do art. 165-A se distingue?",
+    "Quais deveres específicos recaem sobre o condutor envolvido em sinistro com vítima?",
+    "Que diferença existe entre os arts. 177 e 178?",
+    "Por que a fiscalização deve descrever fatos observáveis ao enquadrar os arts. 166–170?"
+  ]
+}

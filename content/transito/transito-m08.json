@@ -1,0 +1,181 @@
+{
+  "id": "ctb-08",
+  "uid": "transito-ctb-08",
+  "title": "Classificação, segurança e identificação dos veículos",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "pedagogical_content_expanded_legal_review_in_progress",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-11-30",
+      "scope": "arts. 96 a 117"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/deliberacoes/Deliberacao2762025.pdf",
+    {
+      "title": "Resolução CONTRAN nº 1.023/2026 — veículos de uso exclusivo fora de estrada",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10232026c.pdf",
+      "checkedAt": "2026-12-01",
+      "scope": "arts. 1º a 12: definição, identificação, segurança, circulação autorizada e infrações de veículos off-road recreativos, esportivos ou turísticos"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117"
+    ],
+    "coverageMap": [
+      [
+        "96 a 98",
+        "CC 1"
+      ],
+      [
+        "99 a 102",
+        "CC 2"
+      ],
+      [
+        "103 a 109",
+        "CC 3"
+      ],
+      [
+        "110 a 113",
+        "CC 4"
+      ],
+      [
+        "114–117",
+        "cap-05"
+      ]
+    ]
+  },
+  "review": [
+    {
+      "id": "ctb-08-cap-01",
+      "title": "Classificação: três perguntas diferentes",
+      "html": "<section><h3>Classificação: três perguntas diferentes</h3><p>O art. 96 classifica o veículo por <strong>tração</strong> (como se move), <strong>espécie</strong> (destinação/tipo) e <strong>categoria</strong> (regime de uso). Um automóvel pode ser automotor, de passageiros e particular ao mesmo tempo. Não confunda categoria de habilitação do condutor com categoria do veículo. A alínea revogada do inciso I não integra a lista vigente.</p><p><strong>Regra especial:</strong> a Resolução CONTRAN nº 1.023/2026 trata de veículos de uso exclusivo fora de estrada, recreativos, esportivos ou turísticos. Em regra, proíbe sua circulação em vias públicas; a exceção depende de autorização da autoridade com circunscrição sobre a via e dos requisitos próprios da resolução. Isso não transforma todo veículo off-road em veículo apto a circular.</p><p><strong>Referências:</strong> Art. 96 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Art. 96.",
+        "Resolução CONTRAN nº 1.023/2026, arts. 1º–5º."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-02",
+      "title": "Modificações, peso e dimensões",
+      "html": "<section><h3>Modificações, peso e dimensões</h3><p>Alterar característica de fábrica exige autorização prévia. Veículo modificado continua sujeito a requisitos de emissão e ruído. Peso, dimensões, lotação e capacidade de tração limitam a circulação. Na pesagem, aplicam-se tolerâncias técnicas regulamentadas e equipamentos aferidos. Carga que exceda os limites pode depender de Autorização Especial de Trânsito (AET), com percurso e medidas de segurança definidos.</p><p><strong>Referências:</strong> Arts. 98 a 102 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p><p><strong>Atualização:</strong> para caminhões e caminhões-tratores produzidos a partir de 1º/01/2014, a Resolução CONTRAN nº 1.021/2026 aprovou a instalação de motor elétrico auxiliar como modificação sujeita à homologação e ao CAT, segundo os requisitos da Deliberação nº 276/2026 e da Resolução nº 916/2022.</p><p><strong>Fontes:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran\" target=\"_blank\" rel=\"noopener\">Resolução CONTRAN nº 1.021/2026, índice oficial</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/deliberacoes/Deliberacao2762025.pdf\" target=\"_blank\" rel=\"noopener\">Deliberação CONTRAN nº 276/2026</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 98 a 102."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-03",
+      "title": "Segurança e equipamentos",
+      "html": "<section><h3>Segurança e equipamentos</h3><p>O veículo deve atender às condições de segurança. Inspeções de segurança seguem o CONTRAN; emissões e ruído, o CONAMA. Veículo reprovado pode ser retido. O art. 104 isenta temporariamente: por três anos, veículo novo particular com até sete passageiros; por dois anos, os demais novos, desde que conservem as características originais e não sofram sinistro com danos de média ou grande monta.</p><p>O art. 105 lista equipamentos obrigatórios e admite outros por norma do CONTRAN. Exemplos: registrador instantâneo de velocidade/tempo em escolares, coletivos com mais de dez lugares e veículos de carga com PBT superior a 4.536 kg; bicicleta deve ter campainha, sinalização noturna dianteira, traseira, lateral e nos pedais e retrovisor esquerdo. O inciso IV está vetado.</p><p><strong>Referências:</strong> CTB, Arts. 103 a 110. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 103 a 110."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-04",
+      "title": "Identificação e informações visíveis",
+      "html": "<section><h3>Identificação e informações visíveis</h3><p>Chassi/monobloco e placas permitem identificar o veículo. Regravação exige autorização e procedimento credenciado. Veículos de carga e coletivos mostram tara, pesos e lotação. Uso de placa particular por veículo de segurança é excepcional e vinculado ao serviço reservado previsto em lei.</p><p><strong>Referências:</strong> Arts. 111 a 117 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 111 a 117."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-05",
+      "title": "Identificação, placas e dados de capacidade",
+      "html": "<section><h3>Identificação e placas</h3><p>O número de chassi ou monobloco é identificação individual do veículo. Sua regravação depende de autorização prévia e deve preservar a identificação original e o ano de fabricação; alterar marcas identificadoras sem permissão é irregular (art. 114).</p><p>Em regra, veículos usam placas dianteira e traseira. A placa é vinculada ao veículo e não pode ser reutilizada após a baixa. Há exceções legais, como veículos de duas ou três rodas quanto à placa dianteira, além de placas especiais e regras de identificação eletrônica regulamentadas pelo CONTRAN (art. 115).</p><p>Veículo de segurança pública pode usar placa particular apenas nas condições estritas do art. 116. Veículos de carga e os de transporte coletivo devem exibir, em local visível, dados de peso e lotação (art. 117).</p><p><strong>Referências:</strong> CTB, arts. 114 a 117 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 114 a 117."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-08-cap-01",
+      "title": "1. Classificação e alteração de características",
+      "html": "<p>O art. 96 separa três eixos: tração (automotor, propulsão humana, animal, reboque/semirreboque), espécie (passageiros, carga, misto, competição, tração, especial e coleção) e categoria (oficial, representação, particular, aluguel, aprendizagem). O texto tem itens expressamente revogados, que não devem ser tratados como classe atual. A classificação registral orienta requisitos do veículo e não se infere apenas pelo aspecto externo.</p><p>O art. 97 entrega ao CONTRAN a definição das características, especificações e condições técnicas conforme a aplicação. O art. 98 exige autorização prévia para mudança de características de fábrica; seu § 1º mantém exigências de emissões e ruído e responsabiliza tanto quem executa a alteração quanto o proprietário. O § 2º trata especificamente do utilitário com carroçaria jipe e mudança do diâmetro externo do conjunto roda/pneu, observadas restrições do fabricante e regras do CONTRAN.</p><p><strong>Regra específica para caminhões:</strong> a Resolução CONTRAN nº 1.021/2026 aprovou a Deliberação nº 276/2026 e alterou a Resolução nº 916/2022. Caminhões e caminhões-tratores produzidos a partir de 1º/01/2014 podem receber motor elétrico auxiliar; a instalação é modificação veicular sujeita à homologação compulsória e à obtenção de CAT pelo instalador. A instalação deve cumprir os requisitos de segurança do anexo e registrar o veículo como híbrido, com observação correspondente no CRV/CRLV. A regra não autoriza alteração improvisada nem dispensa as demais exigências legais de modificação.</p><p><strong>Fontes oficiais:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran\" target=\"_blank\" rel=\"noopener\">Resolução CONTRAN nº 1.021/2026, índice oficial</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/deliberacoes/Deliberacao2762025.pdf\" target=\"_blank\" rel=\"noopener\">Deliberação CONTRAN nº 276/2026</a>; Resolução CONTRAN nº 916/2022.</p><p><strong>Veículos fora de estrada:</strong> a Resolução CONTRAN nº 1.023/2026 estabelece um regime específico para veículos de uso exclusivo fora de estrada, com finalidade recreativa, esportiva ou turística, inclusive ATV/UTV e os veículos que atendam às definições técnicas da norma. A regra geral é a proibição de circulação em vias públicas, inclusive praias abertas ao público. Excepcionalmente, o órgão com circunscrição pode autorizar trechos por ato normativo, após estudo técnico de engenharia. Para circular quando autorizados, devem cumprir requisitos de registro/identificação, habilitação, equipamentos e condições de circulação; o limite máximo específico é 50 km/h, sem afastar limites locais menores, e há regra de circulação do amanhecer ao pôr do sol, salvo autorização. UTV e ATV não precisam de placa dianteira. A resolução não abrange transporte recreativo de passageiros regido pela Resolução nº 813/2020.</p><p><strong>Referências oficiais:</strong> CTB, 96 a 98; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 96 a 98.",
+        "Resolução CONTRAN nº 1.023/2026, arts. 1º–6º e 8º–10."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-02",
+      "title": "2. Peso, dimensão, lotação e AET",
+      "html": "<p>O art. 99 sujeita peso e dimensões aos limites do CONTRAN. O excesso pode ser verificado por instrumento de pesagem ou documento fiscal. A tolerância é técnica e normatizada; balanças fixas ou móveis seguem metodologia e periodicidade regulamentadas, ouvida a metrologia legal. A autuação na pesagem ocorre quando ultrapassados o limite e a tolerância aplicável. O art. 100 ainda proíbe exceder lotação, PBT, combinação de peso bruto e eixo ou capacidade máxima de tração do veículo trator.</p><p>O art. 101 permite AET à carga fora dos limites, expedida pela autoridade com circunscrição, para viagem ou período e com condições de segurança. O requerimento especifica veículo/conjunto, carga, percurso e data/horário inicial. A autorização não transfere ao poder público a responsabilidade por danos. Para guindastes autopropelidos ou sobre caminhão a lei admite prazo de seis meses. O art. 102 exige equipamento que evite derramamento, com proteção adequada à natureza da carga.</p><p><strong>Referências oficiais:</strong> CTB, 99 a 102; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 99 a 102."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-03",
+      "title": "3. Segurança veicular, inspeção e itens obrigatórios",
+      "html": "<p>O art. 103 exige condições de segurança e certificado dos fabricantes/importadores/montadores/encarroçadores para cadastramento no RENAVAM. O CONTRAN define ensaios e pode autorizar circulação experimental por prazo prefixado. Pelo art. 104, inspeções de segurança seguem CONTRAN e as de emissões/ruído, CONAMA; reprovação sujeita a retenção. Veículos novos são temporariamente isentos: três anos para particular até sete passageiros e dois anos para os demais, desde que conservem as características de fábrica e não sofram sinistro com dano de média/grande monta.</p><p>O art. 105 inclui, entre outros, cinto (com exceção legal para veículo que admite passageiros em pé), registrador instantâneo para escolares, coletivos com mais de dez lugares e carga com PBT acima de 4.536 kg, encosto de cabeça, controle de emissões, equipamentos de bicicleta, airbag frontal e luzes de rodagem diurna. O CONTRAN fixa especificações e pode determinar outros itens; acessório proibido não pode ser usado. Arts. 106 a 109 tratam de certificação em fabricação/modificação, blindagem, veículos de aluguel e transporte excepcional de passageiros em veículo de carga onde não haja linha regular, com prazo máximo de doze meses para implantação de serviço regular.</p><p><strong>Referências oficiais:</strong> CTB, 103 a 109; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 103 a 109."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-04",
+      "title": "4. Vidros, competição e responsabilidades",
+      "html": "<p>Veículo alterado para competição só circula em via pública com licença especial, itinerário e horário fixados (art. 110). No art. 111, inciso I vetado; cortinas/persianas fechadas em movimento são vedadas salvo retrovisores externos em ambos os lados; películas, inscrições e painéis são proibidos quando comprometerem segurança, conforme CONTRAN. O parágrafo único limita inscrições/publicidade que desviem a atenção no para-brisa e vidro traseiro. Art. 112 está revogado.</p><p>O art. 113 estabelece responsabilidade civil e criminal de importadores, montadoras, encarroçadoras e fabricantes de veículos/autopeças por danos decorrentes de falhas de projeto ou qualidade dos materiais e equipamentos, a usuários, terceiros e meio ambiente. O nexo da falha com o dano precisa ser demonstrado.</p><p><strong>Referências oficiais:</strong> CTB, 110 a 113; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 110 a 113."
+      ]
+    },
+    {
+      "id": "ctb-08-cap-05",
+      "title": "Identificação veicular, placas, exceções e informação de capacidade",
+      "html": "<p><strong>Art. 114 — chassi/monobloco.</strong> O veículo é identificado por gravação do número de identificação, reproduzida em outras partes conforme especificação do CONTRAN. Fabricante ou montadora registra características, ano de fabricação e dados na forma regulamentar. A regravação depende de prévia autorização da autoridade executiva estadual/distrital e execução por estabelecimento credenciado, com prova de propriedade e preservação da identificação anterior e do ano de fabricação. O proprietário não pode alterar identificação sem autorização.</p><p><strong>Art. 115 — placas.</strong> Identificação externa obedece ao modelo e às especificações do CONTRAN, com placas dianteira e traseira; a traseira pode receber lacre quando a regulamentação exigir. A combinação é única e vinculada ao veículo até a baixa, sem reutilização. O Código prevê placas de representação e especiais para certas autoridades; a leitura deve distinguir a autorização legal da regulamentação de formato. Máquinas agrícolas e veículos especiais têm regimes próprios de registro, e veículos bélicos são excepcionados nos termos legais. Para veículos de duas ou três rodas, não se exige placa dianteira. O CONTRAN pode regulamentar sistemas de identificação eletrônica e dispensar lacre físico, além de estabelecer tecnologia de identificação em vias abertas e pedágios de livre passagem.</p><p><strong>Art. 116 — segurança pública.</strong> Veículos de propriedade da União, Estados e DF, ou sob posse de órgãos de segurança pública nas hipóteses do artigo, podem usar placas particulares apenas quando estritamente utilizados em serviço reservado de caráter policial, conforme legislação própria. A placa depende de requerimento do órgão e identificação vinculada ao respectivo órgão de segurança; não é autorização geral para veículo oficial.</p><p><strong>Art. 117 — peso e lotação.</strong> Veículos de transporte de carga e coletivos de passageiros exibem, em local facilmente visível, tara, peso bruto total, peso bruto total combinado e capacidade máxima de tração, além da lotação, conforme a classe e o regulamento. A informação permite fiscalização sem inferência informal e o veículo não pode operar fora da classificação registrada.</p><p><strong>Referências oficiais:</strong> CTB, arts. 114 a 117; regulamentação do CONTRAN aplicável; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 114 a 117."
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Como distinguir tração, espécie e categoria ao classificar um automóvel?",
+      "Que documento pode autorizar excepcionalmente transporte de carga fora dos limites ordinários e quais deveres ele não afasta?",
+      "Qual é a diferença entre os prazos de isenção de inspeção previstos para veículos novos?",
+      "Quais equipamentos específicos do art. 105 se aplicam às bicicletas?",
+      "Quando a regravação do chassi é permitida e quais dados devem ser preservados?",
+      "Quais condições limitam o uso de placas particulares por veículos de segurança pública?",
+      "Que dados de peso e lotação devem estar visíveis nos veículos indicados pelo art. 117?"
+    ],
+    "scope": "Revisão Guiada — M08"
+  },
+  "reviewCheckItems": [
+    "Como distinguir tração, espécie e categoria ao classificar um automóvel?",
+    "Que documento pode autorizar excepcionalmente transporte de carga fora dos limites ordinários e quais deveres ele não afasta?",
+    "Qual é a diferença entre os prazos de isenção de inspeção previstos para veículos novos?",
+    "Quais equipamentos específicos do art. 105 se aplicam às bicicletas?",
+    "Quando a regravação do chassi é permitida e quais dados devem ser preservados?",
+    "Quais condições limitam o uso de placas particulares por veículos de segurança pública?",
+    "Que dados de peso e lotação devem estar visíveis nos veículos indicados pelo art. 117?"
+  ]
+}

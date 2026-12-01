@@ -1,0 +1,114 @@
+{
+  "id": "ctb-30",
+  "uid": "transito-ctb-30",
+  "title": "Segurança viária e campanhas educativas",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/arquivos/copy_of_CalendrioSenatran2026.pdf",
+    "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm",
+    "Calendário oficial SENATRAN 2026 (página institucional; cabeçalho atribui Res. 1.014/2025): https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026",
+    "Calendário oficial SENATRAN 2025: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2025",
+    "Resolução CONTRAN nº 1.014/2024, publicação DOU: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/copy_of_Resolucao10142024R.pdf",
+    "Semana Nacional de Trânsito 2026 — SENATRAN: https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/semana-nacional-de-transito-2026",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/semana-nacional-de-transito-2026"
+  ],
+  "legalScope": {
+    "articles": [
+      "74–79",
+      "326"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "740/2018",
+        "status": "Revogada pela Res. 870/2021; esta foi revogada pela Res. 1.004/2023 a partir de 02/01/2024",
+        "subject": "campanhas educativas",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "806/2020",
+        "status": "Campanha de 2021; revogada a partir de 01/01/2022 pela Res. 871/2021, depois revogada a partir de 01/01/2023 pela Res. 980/2022",
+        "subject": "campanhas 2021",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "Calendário nacional de campanhas — 2026",
+        "status": "Mensagem e cronograma oficialmente publicados pela SENATRAN; número do ato permanece não confirmado por inconsistência do cabeçalho da página.",
+        "subject": "campanhas educativas e mensagem nacional de 2026; identificação do ato divergente entre fontes oficiais",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026"
+      }
+    ],
+    "note": "Conferidos CTB arts. 74–79, 326 e 326-A; LC 211/2024; atos de campanhas revogados e calendário institucional SENATRAN 2026. O cabeçalho da página anual traz número de resolução conflitante; o módulo ensina a mensagem e cronograma publicados pela SENATRAN sem apresentar a numeração como fato normativo confirmado. A inconsistência documental fica explicitada e não altera o conteúdo legal central. Revisão jurídica e pedagógica M30 concluída em 01/12/2026."
+  },
+  "review": [
+    {
+      "id": "ctb-30-cap-01",
+      "title": "Educação e campanhas permanentes",
+      "html": "<section><h3>Educação e campanhas permanentes</h3><p>O CTB trata educação como direito de todos e dever prioritário dos órgãos do Sistema Nacional de Trânsito. O CONTRAN define temas e cronogramas nacionais todos os anos; órgãos locais também fazem campanhas conforme as características da sua circunscrição.</p><p>Há regras diferentes no capítulo: art. 76 trata de educação nas escolas; art. 77 prevê campanha nacional de primeiros socorros; arts. 77-A a 77-E regulam mensagens educativas em publicidade; art. 78 trata de programas de prevenção de sinistros; art. 79 permite convênios com órgãos de educação.</p><p><strong>Para guardar:</strong> campanha não é sinônimo de fiscalização, e cada artigo tem um instrumento próprio.</p></section>",
+      "references": "CTB arts. 74–79 e 326; Política Nacional de Trânsito; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-30-cap-02",
+      "title": "Calendário e vigência dos atos de campanha",
+      "html": "<section><h3>Calendário e vigência dos atos de campanha</h3><p>O calendário é anual. Para 2026, a página oficial da SENATRAN publica a mensagem nacional: <strong>“Desacelere. Seu bem maior é a vida.”</strong> A página atribui o calendário à “Resolução 1.014/2025”, mas o catálogo oficial e o DOU identificam a Resolução 1.014/2024 para 2025. Até a identificação do ato de 2026 ser corroborada em publicação própria, use o calendário como fonte institucional e não memorize esse número como confirmado. Essa mensagem vale para as ações de 2026 e não altera, por si só, infrações ou limites de velocidade.</p><p>A Semana Nacional de Trânsito ocorre de 18 a 25 de setembro (CTB, art. 326). Resoluções de anos anteriores, como as de calendário de 2021 e 2024, servem para estudo histórico, não como calendário do ano atual.</p><p><strong>Para guardar:</strong> confirme o ano de vigência antes de citar tema ou cronograma de campanha.</p></section>",
+      "references": "CTB arts. 74, 75 e 326; calendário SENATRAN 2026; Resolução CONTRAN nº 1.014/2024 e publicação no DOU (calendário de 2025)."
+    },
+    {
+      "id": "ctb-30-cap-03",
+      "title": "Indicadores e atuação integrada",
+      "html": "<section><h3>Indicadores e atuação integrada</h3><p>Uma ação educativa bem planejada parte do risco observado, define público e território, escolhe a intervenção e acompanha um indicador comparável. Por exemplo, uma campanha sobre velocidade pode medir exposição, compreensão da mensagem e sinistros antes/depois, sem presumir que a campanha sozinha causou a mudança.</p><p>Educação, engenharia e fiscalização podem atuar juntas, cada uma dentro da competência legal. Uma parceria entre PRF, Município e escola não transfere circunscrição nem substitui a autoridade competente para editar regras ou fiscalizar.</p><p><strong>Para guardar:</strong> tema da campanha, objetivo, responsável e resultado esperado são perguntas diferentes.</p></section>",
+      "references": "CTB arts. 74–79, 326 e 326-A; PNATRANS; SENATRAN."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-30-cap-01",
+      "title": "1. Educação e campanhas permanentes",
+      "html": "<section><h3>Educação e campanhas permanentes</h3><p>CTB arts. 74–79 estabelecem coordenação, recursos, campanhas, educação nas escolas e cooperação com órgãos de ensino e saúde. Art. 326 prevê a Semana Nacional de Trânsito anual, entre 18 e 25 de setembro. A campanha temática anual pode ser definida por resolução, mas não substitui o dever permanente nem altera os tipos de infração. A abordagem pedagógica deve observar objetivos nacionais e dados de sinistros, e órgãos municipais podem desenvolver campanhas compatíveis com a política nacional.</p></section><section data-audit-module=\"30\" data-audit-part=\"0\"><h4>Deveres legais de educação para o trânsito</h4><p>Os arts. 74–79 estruturam educação como direito de todos e dever prioritário dos componentes do SNT. Órgãos devem promover ações coordenadas e permanentes, criar áreas de educação, manter escolas públicas de trânsito e oferecer conteúdos em todos os níveis, respeitadas as competências de cada sistema de ensino. Não é apenas campanha pontual: envolve formação, comportamento, sinalização e prevenção.</p><p>O art. 75 atribui ao CONTRAN a definição anual de temas e cronogramas para campanhas nacionais; os órgãos locais devem executá-las dentro de sua competência e podem acrescentar ações territoriais. O art. 76 vincula educação escolar a cooperação entre órgãos de trânsito e sistemas de ensino/saúde; art. 77 prevê campanha nacional sobre condutas de primeiros socorros em acidentes de trânsito; os arts. 77-A a 77-E tratam de mensagens educativas em publicidade de produtos da indústria automobilística; os arts. 78 e 79 disciplinam campanhas de prevenção e cooperação com órgãos de educação. Campanha não altera tipo infracional nem competência fiscalizatória.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 74–79, 326 e 326-A</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm\">LC 211/2024, art. 4º</a>.</p></section>",
+      "references": "CTB arts. 74–79 e 326; Política Nacional de Trânsito; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-30-cap-02",
+      "title": "2. Calendário e vigência dos atos de campanha",
+      "html": "<section><h3>Calendário e vigência dos atos de campanha</h3><p>A página oficial da SENATRAN publica a mensagem, os temas e o cronograma das campanhas educativas para 2026. Há divergência documental: a página oficial do calendário 2026 traz o cabeçalho “Resolução 1.014, de 14 de outubro de 2025”, mas o catálogo oficial e a publicação no DOU identificam a Resolução 1.014, de 14 de outubro de 2024, como ato das campanhas de 2025. A página oficial da Semana Nacional de Trânsito 2026 confirma a mensagem institucional “Desacelere. Seu bem maior é a vida.”; isso confirma a campanha, mas não resolve a identificação do ato. Até surgir publicação própria do ato de 2026 que corrobore o número, cite o calendário e a página institucional sem apresentar “Res. 1.014/2025” como dado normativo confirmado. O art. 2º mantém a mensagem <strong>“Desacelere. Seu bem maior é a vida.”</strong>; o art. 3º determina ações educativas pelos órgãos e entidades do SNT ao longo do ano e remete aos Anexos I (cronograma) e II (datas orientativas). O art. 4º exige a mensagem em peças publicitárias de produtos da indústria automobilística ou afins.</p><p>A Semana Nacional de Trânsito continua prevista no art. 326 do CTB, anualmente de 18 a 25 de setembro. Diferencie esse marco legal do calendário anual da Resolução 1.014/2025. As Resoluções 740/2018, 806/2020 e outros atos de exercícios passados devem ser lidos como histórico segundo sua cadeia de revogações; não substituem o ato do ano corrente.</p><p>O parágrafo único do art. 78 recebeu redação ligada ao SPVAT pela LC 207/2024, mas essa lei complementar foi revogada pela LC 211/2024. O conteúdo não apresenta a redação transitória de SPVAT como obrigação atualmente operante; consulte o CTB e a legislação posterior em conjunto.</p><p><strong>Fontes oficiais:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026\">calendário SENATRAN 2026</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/copy_of_Resolucao10142024R.pdf\">publicação no DOU da Res. 1.014/2024 (calendário 2025)</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/semana-nacional-de-transito-2026\">Semana Nacional de Trânsito 2026</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 75, 77, 77-A–77-E, 78 e 326</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm\">LC 211/2024</a>.</p></section>",
+      "references": [
+        "CTB arts. 75 e 326",
+        "Res. CONTRAN 1.014/2024 (calendário 2025) e publicação no DOU",
+        "Calendário SENATRAN 2026 e página oficial da Semana Nacional de Trânsito 2026"
+      ]
+    },
+    {
+      "id": "ctb-30-cap-03",
+      "title": "3. Indicadores e atuação integrada",
+      "html": "<section><h3>Indicadores e atuação integrada</h3><p>O órgão de trânsito deve integrar planejamento, engenharia, educação e fiscalização conforme suas competências e o Plano Nacional de Redução de Mortes e Lesões no Trânsito (PNATRANS), previsto no CTB art. 326-A. Avaliar público, território, indicador de base, intervenção e resultado; distinguir campanha institucional de publicidade comercial. As antigas resoluções anuais não transferem competência de fiscalização nem criam obrigações ao cidadão sem base normativa. Municípios podem adaptar ações a vulnerabilidades locais mantendo os parâmetros nacionais.</p></section><section data-audit-module=\"30\" data-audit-part=\"2\"><h4>Planejar uma ação pública com avaliação</h4><p>Uma ação educativa pode ser avaliada por problema observado, público e território, intervenção, indicador e período de comparação. Dados de sinistros antes/depois ajudam a acompanhar resultados, mas não provam isoladamente que uma campanha causou a mudança. Em 2026, o tema nacional prioriza redução de velocidade pela mensagem “Desacelere. Seu bem maior é a vida.”; a aplicação local deve considerar risco e público sem alterar as regras de circulação.</p><p>PRF e órgãos municipais podem atuar em parceria em campanhas e educação, mantendo as competências legais de cada órgão para execução, policiamento, fiscalização e engenharia. O compartilhamento da ação não transfere circunscrição nem substitui as deliberações do SNT.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 5º–6º, 74–79 e 326-A</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/senatran/calendario-de-campanhas-educativas-de-transito-2026\">calendário SENATRAN 2026 e cronograma 2026</a>.</p></section>",
+      "references": "CTB arts. 74–79, 326 e 326-A; PNATRANS; SENATRAN."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M30",
+    "items": [
+      {
+        "id": "ctb-30-check-1",
+        "prompt": "A Semana Nacional de Trânsito substitui campanhas permanentes?",
+        "answer": "Não. O art. 326 fixa a semana de 18 a 25 de setembro; os arts. 74–79 exigem política e educação contínuas."
+      },
+      {
+        "id": "ctb-30-check-2",
+        "prompt": "Uma resolução anual de campanha cria por si só uma infração?",
+        "answer": "Não. Calendário define temas/ações; infrações dependem de previsão legal e não se prolonga automaticamente além do período regulado."
+      },
+      {
+        "id": "ctb-30-check-3",
+        "prompt": "Que elementos permitem avaliar uma campanha viária?",
+        "answer": "Indicador inicial, público e risco-alvo, intervenção realizada e resultado mensurável, articulando educação, engenharia e fiscalização dentro da competência."
+      }
+    ]
+  },
+  "status": "reader_projection"
+}

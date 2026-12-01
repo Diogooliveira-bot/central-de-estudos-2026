@@ -1,0 +1,121 @@
+{
+  "id": "ctb-27",
+  "uid": "transito-ctb-27",
+  "title": "Formação e habilitação de condutores",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 1.033/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf",
+    "Res. CONTRAN nº 1.020/2025 (texto oficial): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
+    "Lei nº 15.503/2026 (texto oficial): https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm",
+    "Res. CONTRAN nº 1.033/2026 (texto oficial): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf/@@display-file/file",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2025/Portaria9232025.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf",
+    "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "140–160"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "360/2010",
+        "status": "Revogada/substituída; regime atual consolidado na Res. 1.020/2025",
+        "subject": "habilitação de condutor estrangeiro",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "789/2020",
+        "status": "Revogada/substituída pela Res. 1.020/2025",
+        "subject": "formação e habilitação",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.020/2025",
+        "status": "Em vigor segundo índice oficial; revogou Res. 789/2020 e demais atos relacionados expressamente listados",
+        "subject": "procedimentos atuais de aprendizagem, habilitação e documentos de condutores",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf"
+      },
+      {
+        "number": "1.033/2026",
+        "status": "Ato excepcional vigente para documentos com vencimento de 05/06/2026 a 08/12/2026",
+        "subject": "prorrogação pontual da validade de CNH e ACC; não altera prazos gerais de renovação",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf"
+      },
+      {
+        "number": "15.503/2026",
+        "status": "Em vigor; altera o CTB, incluindo exceção de categoria B para certos veículos elétricos/híbridos de tração predominantemente elétrica até 4.250 kg, sujeita a critérios regulamentares",
+        "subject": "alteração do art. 144 do CTB e financiamento de veículos sustentáveis",
+        "source": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm"
+      }
+    ],
+    "note": "Conferidos CTB arts. 140–160; Res. 1.020/2025 (vigente desde 09/12/2025, revoga Res. 789/2020 e atos enumerados), seus anexos pertinentes; Portaria SENATRAN 923/2025, Anexo I (conteúdos e cargas horárias, inclusive ausência de mínimo teórico e mínimo prático de duas horas); Lei 15.503/2026 (categoria B para os veículos elétricos/híbridos nos limites legais); Res. 1.033/2026 (prorrogação excepcional com validade até 09/12/2026 para vencimentos originais no intervalo definido); requisitos de documento estrangeiro e janela de 180 dias. Revisão jurídica e pedagógica M27 concluída em 01/12/2026, considerando a situação temporal da norma excepcional."
+  },
+  "review": [
+    {
+      "id": "ctb-27-cap-01",
+      "title": "Formação inicial e categorias",
+      "html": "<section><h3>Primeira habilitação e categoria do veículo</h3><p>Para iniciar a habilitação, o candidato deve cumprir os requisitos do art. 140 do CTB e fazer as etapas previstas para CNH ou Autorização para Conduzir Ciclomotor (ACC). A categoria escolhida precisa corresponder ao veículo: ACC e categoria A não são a mesma coisa; categorias B, C, D e E têm limites e requisitos próprios.</p><p>A Resolução CONTRAN nº 1.020/2025 atualizou a formação e os procedimentos. O CTB também recebeu exceção específica para alguns veículos elétricos ou híbridos na categoria B: depende de predominância da tração elétrica, limite de PBT e critérios do CONTRAN. Não se aplica a qualquer veículo pesado apenas por ser elétrico.</p><p><strong>Para guardar:</strong> conferir requisitos do condutor, categoria e características registradas do veículo, além dos procedimentos atuais da Resolução nº 1.020/2025.</p></section>",
+      "references": "CTB arts. 140–160; Res. 1.020/2025 e anexos; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-27-cap-02",
+      "title": "Exames, aprendizagem e Permissão para Dirigir",
+      "html": "<section><h3>Curso, exames e Permissão para Dirigir</h3><p>A formação é um processo com etapas diferentes: curso teórico, avaliações e, para CNH A ou B, aulas práticas e exame de direção. A Resolução nº 1.020/2025 não fixa carga horária mínima para o curso teórico; exige pelo menos duas horas de prática por categoria A ou B. Para ACC, as aulas práticas são dispensadas, mas o candidato realiza o exame correspondente.</p><p>No exame teórico, a regra da resolução exige ao menos 20 acertos; quem reprova pode tentar novamente sem limite de tentativas, e a segunda tentativa pode ser sem cobrança adicional. A aprovação leva à Permissão para Dirigir por um ano. O CTB impede a CNH definitiva se o permissionário cometer infração grave ou gravíssima, ou reincidir em média. Pela Resolução CONTRAN nº 1.020/2025, porém, o documento é expedido automaticamente ao fim do ano enquanto não houver decisão administrativa definitiva sobre a infração; se ela confirmar uma infração impeditiva, a CNH é cancelada de ofício e o interessado reinicia o processo.</p><p><strong>Exceção temporária de 2026:</strong> a Resolução nº 1.033/2026 aprovou prorrogação excepcional para CNH e ACC com vencimento entre 5 de junho e 8 de dezembro de 2026. É uma medida com janela definida, não uma extensão geral da validade dos documentos.</p><p><strong>Para guardar:</strong> curso não é exame; aprovação não é ainda CNH definitiva; e prazo excepcional não muda a regra permanente.</p></section>",
+      "references": "CTB arts. 147–148; Res. 1.020/2025; Lei 9.503/1997."
+    },
+    {
+      "id": "ctb-27-cap-03",
+      "title": "Condutores estrangeiros e reconhecimento documental",
+      "html": "<section><h3>Condutor estrangeiro e validade do documento</h3><p>Uma habilitação estrangeira pode ser reconhecida no Brasil conforme tratado e regras do CONTRAN. A análise depende do país emissor, validade e categoria do documento, identidade do condutor e prazo de permanência no Brasil. Não há conversão automática para CNH brasileira nem validade ilimitada.</p><p>A Resolução nº 1.020/2025 consolidou também o reconhecimento de documentos estrangeiros. O prazo e as condições precisam ser conferidos pela regra aplicável ao país e ao tipo de documento. Se o documento estiver vencido, suspenso ou não habilitar para a categoria do veículo, ele não autoriza a condução.</p><p><strong>Para guardar:</strong> reconhecer documento para dirigir não é o mesmo que convertê-lo em CNH brasileira.</p></section>",
+      "references": "CTB art. 142; Res. 1.020/2025; Convenção de Viena sobre Trânsito Viário; índice oficial CONTRAN."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-27-cap-01",
+      "title": "1. Formação inicial e categorias",
+      "html": "<section><h3>Formação inicial e categorias</h3><p>CTB arts. 140–160 estabelecem processo e categorias. A Res. 1.020/2025 atualiza formação, aprendizagem, exames e expedição de documentos, substituindo o regime das Res. 360/10 e 789/20 por sucessão normativa. É essencial aplicar suas disposições de vigência e transição sem tratar regras anteriores como atuais. Categoria A abrange veículos motorizados de duas ou três rodas; B, em regra, veículos até 3.500 kg e oito lugares além do motorista; C, D e E seguem requisitos de carga, passageiros e combinações do art. 143. A Lei nº 15.503/2026 criou exceção específica para a categoria B: veículos elétricos ou híbridos de tração predominantemente elétrica até 4.250 kg de PBT, sujeitos aos critérios adicionais que o CONTRAN estabelecer. O enquadramento deve considerar PBT, lotação e unidade acoplada.</p></section><section data-audit-module=\"27\" data-audit-part=\"0\"><h4>Requisitos legais de acesso à habilitação</h4><p>O art. 140 exige que o candidato seja penalmente imputável, saiba ler e escrever, possua documento de identidade ou equivalente e esteja inscrito no CPF. A abertura e tramitação do processo passaram a seguir a Res. CONTRAN 1.020/2025, que substituiu o regime geral da Res. 789/2020; atos antigos sobre cursos e carga horária não podem ser repetidos sem verificar revogações, regras de transição e comandos da nova resolução.</p><p>A Res. 1.020/2025 estrutura aprendizagem e formação, exames, emissão de ACC/CNH, instrutores, modalidades e prontuário. No estudo de prova, separe: requisitos legais do candidato (CTB), opções e procedimentos de formação (resolução), decisão clínica/psicológica e registro sistêmico (Renach). A disponibilidade em plataforma digital não altera os requisitos substantivos que permanecem no CTB.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 140–143, 147–148</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf\">Res. CONTRAN 1.020/2025</a>.</p></section>",
+      "references": "CTB arts. 140–160; Res. 1.020/2025 e anexos; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-27-cap-02",
+      "title": "2. Exames, aprendizagem e Permissão para Dirigir",
+      "html": "<section><h3>Exames, aprendizagem e Permissão para Dirigir</h3><p>Os arts. 147 e 148 do CTB tratam dos exames, validade e Permissão para Dirigir. Na Res. 1.020/2025, o curso teórico não tem carga horária mínima previamente definida; deve seguir conteúdo didático e diretrizes nacionais. O exame teórico exige no mínimo 20 acertos; novas tentativas não têm limite e a segunda tentativa pode ocorrer sem taxa adicional. Para CNH A/B, há pelo menos duas horas de aulas práticas por categoria; para ACC, dispensam-se essas aulas, sem dispensar o exame correspondente. O candidato aprovado recebe PPD por um ano, observadas as condições do CTB para obter a definitiva.</p></section><section data-audit-module=\"27\" data-audit-part=\"1\"><h4>Etapas e documentos do processo</h4><p>O requerente inicia processo para ACC ou categoria de CNH; segue o curso de formação no formato admitido, realiza avaliação teórica, aprendizagem prática e exame de direção conforme a Res. 1.020/2025 e normas complementares. A aprovação gera Permissão para Dirigir por um ano nas categorias A/B/ACC. Não confundir conclusão do curso com aprovação nos exames ou expedição do documento. O candidato deve receber previamente os requisitos de conclusão e as condições da modalidade de formação.</p><p>A regra do CTB para a PPD continua: infração grave ou gravíssima, ou reincidência em infração média, impede a habilitação definitiva. A Resolução CONTRAN nº 1.020/2025 detalha o momento da consequência: ao fim do período, a CNH ou ACC é expedida automaticamente mesmo que ainda não exista decisão administrativa definitiva sobre a infração; se decisão definitiva posterior confirmar a infração impeditiva, o órgão cancela o documento de ofício e o interessado deve reiniciar integralmente o processo. Portanto, notificação ainda em análise não equivale a decisão definitiva, mas também não elimina o efeito se a infração for confirmada. A Res. CONTRAN nº 1.033/2026 aprovou uma prorrogação excepcional de validade para CNH/ACC com vencimento entre 05/06 e 08/12/2026; é regra temporal específica, não prorrogação geral.</p><p><strong>Referências oficiais:</strong> Res. CONTRAN 1.020/2025, arts. 20–21, 31–42; Res. 1.033/2026; CTB, arts. 148 e 148-A; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf\">Res. CONTRAN 1.020/2025 e anexos</a>.</p></section>",
+      "references": "CTB arts. 147–148; Res. 1.020/2025; Lei 9.503/1997."
+    },
+    {
+      "id": "ctb-27-cap-03",
+      "title": "3. Condutores estrangeiros e reconhecimento documental",
+      "html": "<section><h3>Condutores estrangeiros e reconhecimento documental</h3><p>Art. 142 e regras de reconhecimento internacional são complementados pela Res. 1.020/25, que consolida procedimentos para habilitação e condutores estrangeiros e substitui atos anteriores, inclusive Res. 933/22 no âmbito por ela tratado. Conferir país de origem, convenção aplicável, prazo de permanência, validade do documento, categoria e eventual necessidade de tradução/registro. A fiscalização deve verificar autenticidade e correspondência, sem exigir conversão quando o regime de reconhecimento ainda permite condução.</p></section><section data-audit-module=\"27\" data-audit-part=\"2\"><h4>Condutor habilitado no exterior</h4><p>A habilitação estrangeira não se converte automaticamente em CNH brasileira. A análise considera reciprocidade/convenção internacional, país emissor, validade do documento, categoria equivalente, permanência no Brasil e eventual tradução/registro exigido pela norma. A Res. 1.020/2025 substitui a Res. 360/2010 no regime de reconhecimento e procedimentos. A autorização para dirigir no Brasil é limitada às condições e prazos regulamentares; vencida ou incompatível a condição, aplica-se o regime brasileiro de habilitação.</p><p>Na fiscalização, conferir documento original ou formato verificável, identidade do condutor, categoria do veículo e prazo de permanência. Não exigir tradução juramentada de modo automático sem previsão aplicável; também não aceitar documento vencido, suspenso ou que não habilite para a categoria conduzida.</p><p><strong>Referências oficiais:</strong> CTB, arts. 140, 142 e 159; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf\">Res. CONTRAN 1.020/2025</a> e tratados/convenções incorporados ao direito brasileiro.</p></section>",
+      "references": "CTB art. 142; Res. 1.020/2025; Convenção de Viena sobre Trânsito Viário; índice oficial CONTRAN."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M27",
+    "items": [
+      {
+        "id": "ctb-27-check-1",
+        "prompt": "Por que ACC não equivale à categoria A?",
+        "answer": "ACC habilita condução de ciclomotor; categoria A abrange veículo motorizado de duas ou três rodas conforme CTB. Classificação técnica determina documento."
+      },
+      {
+        "id": "ctb-27-check-2",
+        "prompt": "Quais fatos impedem a CNH definitiva após a PPD?",
+        "answer": "Cometer infração grave ou gravíssima, ou reincidir em infração média durante o período probatório de um ano, conforme art. 148, §3º."
+      },
+      {
+        "id": "ctb-27-check-3",
+        "prompt": "O que verificar ao fiscalizar habilitação estrangeira?",
+        "answer": "País/regime internacional aplicável, validade, prazo de permanência, categoria e requisitos de reconhecimento ou conversão do CTB e Res. 1.020/2025."
+      }
+    ]
+  },
+  "status": "reader_projection"
+}

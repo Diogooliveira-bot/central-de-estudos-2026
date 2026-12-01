@@ -45,6 +45,14 @@ html.student-experience-v3.bc-topnav #centralSidebar .student-more-icon {font-si
 .student-more-grid b,.student-more-grid small {display:block;}
 .student-more-grid small {margin-top:2px;color:var(--student-muted);font-size:0.6875rem;}
 .student-more-grid>button:last-child {grid-column:1/-1;}
+.student-more-tools {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:2px 0 14px;}
+.student-more-tools-title {grid-column:1/-1;padding:4px 1px 2px;color:var(--student-muted);font-size:0.6875rem;font-weight:850;letter-spacing:.08em;}
+.student-more-tools>.student-quick-nav {display:flex;align-items:center;justify-content:flex-start;gap:9px;min-width:0;min-height:52px;padding:8px 10px;border:1px solid var(--student-line);border-radius:11px;background:var(--student-soft);color:var(--student-ink);text-align:left;cursor:pointer;font:700 0.8125rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;}
+.student-more-tools>.student-quick-nav:hover {border-color:var(--student-brand);background:#e5f5f8;}
+.student-more-tools>.student-quick-nav .nav-icon {width:23px;height:23px;flex:0 0 23px;color:var(--student-brand-strong);}
+.student-more-tools>.student-quick-nav .nav-icon svg {width:21px;height:21px;}
+.student-more-tools>.student-quick-nav .nav-text {white-space:normal;text-overflow:clip;line-height:1.2;}
+
 
 html.student-experience-v3.bc-topnav #appRoot #homeView {padding-top:18px!important;}
 html.student-experience-v3 #homeView .student-next-step {

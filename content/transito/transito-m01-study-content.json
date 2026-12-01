@@ -1,0 +1,111 @@
+{
+  "id": "ctb-01",
+  "uid": "transito-ctb-01",
+  "title": "Disposições preliminares e conceitos",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "reader_projection",
+  "sources": [
+    {
+      "title": "Lei nº 9.503/1997 — CTB compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-11-29",
+      "scope": "arts. 1º a 4º e Anexo I"
+    },
+    {
+      "title": "Edital verticalizado — PRF 2021",
+      "url": "https://www.gov.br/prf/pt-br/concurso-2021/etapa1/provas/edital-verticalizado-1.pdf",
+      "checkedAt": "2026-11-29",
+      "scope": "conteúdo programático histórico"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "articleProvisions": [
+      "Art. 1º, caput e §§ 1º a 5º",
+      "Art. 2º, caput e parágrafo único",
+      "Art. 3º",
+      "Art. 4º"
+    ],
+    "annexes": [
+      "Anexo I — conceitos e definições"
+    ],
+    "note": "M01 introduz o glossário geral. Definições específicas utilizadas em outros módulos têm vínculo cruzado, sem duplicação da biblioteca canônica."
+  },
+  "review": [
+    {
+      "title": "1. Onde o CTB se aplica e o que é trânsito",
+      "html": "<figure class=\"transito-review-art\"><img src=\"/content/transito/artes/m01-campo-de-incidencia.svg\" alt=\"Mapa do campo de incidência do CTB: vias abrangidas, pessoas, veículos, animais e situações incluídas pelo art. 2º.\"><figcaption>Campo de incidência do CTB — arts. 1º e 2º.</figcaption></figure><p>O Código de Trânsito Brasileiro (CTB) organiza o trânsito nas vias terrestres abertas à circulação em todo o Brasil. Por isso, não pense apenas em rodovias: ruas, avenidas, caminhos, estradas e outras vias também podem estar abrangidos.</p><p>Para o CTB, trânsito é mais do que um veículo andando. A definição inclui pessoas, veículos e animais, conduzidos ou não, e alcança circulação, parada, estacionamento e carga ou descarga.</p><p><strong>Exemplo:</strong> um carro parado para embarque continua em situação relacionada ao trânsito. O mesmo vale para a operação de carga de um caminhão em via abrangida pelo Código.</p><p><strong>Pegadinha:</strong> a palavra “trânsito” não significa somente deslocamento com o veículo em movimento.</p><p><strong>Como ler o art. 1º:</strong> o caput delimita onde o CTB rege o trânsito; o § 1º define o que conta como trânsito; os §§ 2º e 3º cuidam do direito à segurança, do dever dos órgãos e da responsabilidade dentro de suas competências; o § 5º fixa prioridade de ações. O § 4º está vetado e não contém regra vigente.</p><p><strong>Prioridade do § 5º:</strong> as ações dos órgãos do SNT priorizam a defesa da vida, nela incluídas a preservação da saúde e do meio ambiente. Isso orienta políticas e interpretação; não amplia competência nem elimina requisitos de infrações e procedimentos.</p><p><strong>Referências:</strong> CTB, art. 1º, caput e §§ 1º a 5º (com § 4º vetado); art. 2º, caput e parágrafo único.</p>",
+      "id": "ctb-01-cap-01",
+      "references": [
+        "CTB, art. 1º, caput e §§ 1º a 5º (com § 4º vetado); art. 2º, caput e parágrafo único."
+      ],
+      "artwork": [
+        "/content/transito/artes/m01-campo-de-incidencia.svg"
+      ]
+    },
+    {
+      "title": "2. Vias abrangidas e dever de segurança",
+      "html": "<p>O art. 2º lista ruas, avenidas, logradouros, caminhos, passagens, estradas e rodovias. Seu parágrafo único também considera vias terrestres, para o CTB, praias abertas à circulação pública, vias internas de condomínios de unidades autônomas e vias e estacionamentos de estabelecimentos privados de uso coletivo.</p><p>O órgão com circunscrição sobre a via regulamenta seu uso considerando as condições locais. Por isso, identificar que o CTB alcança um lugar não responde sozinho qual órgão pode fiscalizar ali: a competência e a circunscrição devem ser verificadas à parte.</p><p>O art. 1º, § 2º, trata o trânsito seguro como direito de todos e dever dos órgãos do SNT dentro de suas competências. O § 3º prevê responsabilidade objetiva por danos ligados à ação, omissão ou erro na execução e manutenção dos programas, projetos e serviços destinados a garantir esse direito. A ocorrência de um sinistro, sem relação demonstrada com esse serviço, não basta para concluir que houve falha do órgão.</p><p><strong>Exemplo:</strong> um estacionamento privado aberto ao uso coletivo pode estar sujeito ao CTB. Isso não autoriza qualquer agente a adotar qualquer medida; é preciso conferir a atribuição legal e o órgão responsável pela via.</p><p><strong>Memorize:</strong> alcance territorial amplo; atuação dentro da competência; responsabilidade relacionada ao serviço público de trânsito.</p><p><strong>Referências:</strong> CTB, art. 1º, §§ 2º, 3º e 5º; art. 2º e parágrafo único.</p>",
+      "id": "ctb-01-cap-02",
+      "references": [
+        "CTB, art. 1º, §§ 2º, 3º e 5º; art. 2º e parágrafo único."
+      ]
+    },
+    {
+      "title": "3. Quem e quais conceitos o Código alcança",
+      "html": "<p>As regras do CTB podem alcançar qualquer veículo e seus proprietários e condutores, sejam nacionais ou estrangeiros, além das demais pessoas mencionadas no próprio Código.</p><p>Quando o CTB usa um termo técnico, consulte o Anexo I. Ele reúne definições legais, como via, veículo, trânsito e agente da autoridade de trânsito. A definição jurídica pode ser mais específica do que o uso cotidiano da palavra.</p><p><strong>Exemplo:</strong> ao estudar um artigo que diferencia parada e estacionamento, a definição do Anexo I ajuda a evitar que a resposta dependa apenas da linguagem comum.</p><p><strong>Pegadinha:</strong> glossário legal não é material decorativo: o art. 4º determina que as definições do Anexo I valem para os efeitos do Código.</p><p><strong>Distinção útil:</strong> “autoridade de trânsito” é o dirigente máximo do órgão executivo do SNT ou pessoa expressamente credenciada; “agente da autoridade” é a pessoa legalmente habilitada para atuar na fiscalização, controle e operação nos termos do Anexo I. A definição não substitui a análise de competência do órgão e da via.</p><p><strong>Referências:</strong> CTB, arts. 3º e 4º; Anexo I (definições de agente de trânsito, agente da autoridade e autoridade de trânsito).</p><p><strong>Parada, interrupção e estacionamento:</strong> parada é imobilização pelo tempo estritamente necessário ao embarque/desembarque; estacionamento supera esse tempo; interrupção de marcha atende circunstância momentânea do trânsito. Carga e descarga tem definição própria e disciplina específica.</p><p><strong>Passagem e ultrapassagem:</strong> passar à frente de veículo mais lento em faixa distinta é passagem por outro veículo. Ultrapassagem é passar à frente na mesma faixa, saindo e retornando à faixa de origem.</p><p><strong>Espécies de via:</strong> rodovia é via rural pavimentada; estrada, não pavimentada. Via arterial, coletora e local têm funções e características próprias no Anexo I.</p><p><strong>Agentes:</strong> agente de trânsito é servidor civil efetivo de carreira com atribuições legais; agente da autoridade atua na fiscalização, controle e operação, incluindo PRF e, nas condições legais, policial militar ou agente designado por convênio; autoridade é dirigente máximo do órgão executivo ou pessoa expressamente credenciada. Categoria funcional não resolve, por si, a competência para autuar em cada via.</p>",
+      "id": "ctb-01-cap-03",
+      "references": [
+        "CTB, arts. 3º e 4º; Anexo I (definições de agente de trânsito, agente da autoridade e autoridade de trânsito)."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "title": "1. Campo de incidência do CTB",
+      "html": "<p>O art. 1º, caput, fixa o campo geral do Código: trânsito de qualquer natureza nas vias terrestres do território nacional abertas à circulação. A leitura exige observar em conjunto a natureza da via, sua abertura à circulação e as definições complementares do art. 2º. A palavra “qualquer” não transforma o CTB em código aplicável a toda área física do país: o caput continua ligado às vias terrestres abertas à circulação.</p><p>O § 1º define trânsito pela utilização das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para circulação, parada, estacionamento e operação de carga ou descarga. Portanto, o objeto de estudo inclui usuários vulneráveis, animais, veículos imobilizados e operações na via.</p><p>O art. 2º enumera vias urbanas e rurais e determina que seu uso seja regulamentado pelo órgão ou entidade com circunscrição, considerando peculiaridades locais e circunstâncias especiais. Seu parágrafo único considera vias terrestres, para os efeitos do Código, as praias abertas à circulação pública, vias internas pertencentes a condomínios de unidades autônomas e vias e áreas de estacionamento de estabelecimentos privados de uso coletivo.</p><p><strong>Aplicação prática:</strong> em fiscalização urbana ou rodoviária, primeiro identifique a área e a circunscrição; depois verifique a regra de circulação e a competência. Em estacionamento privado de uso coletivo, a propriedade privada não elimina a incidência prevista no parágrafo único, mas não amplia por si só as atribuições de todos os órgãos.</p><p><strong>Texto e status:</strong> o § 4º do art. 1º está vetado; não deve ser citado como regra vigente. O parágrafo único do art. 2º tem redação dada pela Lei nº 13.146/2015 e vigência indicada no texto compilado.</p><p><strong>Referências:</strong> CTB, art. 1º, caput e §§ 1º a 5º (com § 4º vetado); art. 2º, caput e parágrafo único.</p>",
+      "id": "ctb-01-cap-01",
+      "references": [
+        "CTB, art. 1º, caput e §§ 1º a 5º (com § 4º vetado); art. 2º, caput e parágrafo único."
+      ]
+    },
+    {
+      "title": "2. Direito ao trânsito seguro e responsabilidade estatal",
+      "html": "<p>O art. 2º enumera vias terrestres urbanas e rurais e prevê que seu uso seja regulamentado pelo órgão ou entidade com circunscrição, consideradas as peculiaridades locais e as circunstâncias especiais. O parágrafo único estende essa classificação, para os efeitos do CTB, às praias abertas à circulação pública, às vias internas pertencentes a condomínios constituídos por unidades autônomas e às vias e áreas de estacionamento de estabelecimentos privados de uso coletivo. A redação foi dada pela Lei nº 13.146/2015.</p><p>A inclusão de um local no campo de aplicação do CTB e a atribuição para fiscalizar são questões diferentes. O parágrafo único não entrega competência indistinta a todos os órgãos: a atuação depende da competência legal, da circunscrição e, quando exigido, da delegação ou do convênio aplicável.</p><p>O art. 1º, § 2º, reconhece o trânsito seguro como direito de todos e atribui aos órgãos e entidades do SNT o dever de adotar medidas para assegurá-lo dentro das respectivas competências. O § 3º prevê responsabilidade objetiva por danos causados aos cidadãos em virtude de ação, omissão ou erro na execução e manutenção dos programas, projetos e serviços destinados a garantir esse direito. O regime objetivo afasta a exigência de prova de culpa, mas a responsabilização ainda exige dano e nexo com a atuação ou serviço indicado no dispositivo; a simples ocorrência de acidente não demonstra, isoladamente, falha administrativa.</p><p>O § 5º determina que as ações dos órgãos de trânsito priorizem a defesa da vida, incluídas a preservação da saúde e do meio ambiente. Essa diretriz orienta políticas e interpretação, sem substituir requisitos próprios de competência, infração ou procedimento. O § 4º do art. 1º está vetado e não contém norma vigente.</p><p><strong>Distinções para prova:</strong> (a) incidência do CTB no local não é sinônimo de poder de fiscalização de qualquer órgão; (b) dever de promover segurança não significa responsabilidade automática por todo sinistro; (c) responsabilidade objetiva não dispensa dano e nexo causal; e (d) a prioridade do § 5º não elimina os limites legais de atuação.</p><p><strong>Referências:</strong> CTB, art. 1º, §§ 2º, 3º e 5º; art. 2º e parágrafo único.</p>",
+      "id": "ctb-01-cap-02",
+      "references": [
+        "CTB, art. 1º, §§ 2º, 3º e 5º; art. 2º e parágrafo único."
+      ]
+    },
+    {
+      "title": "3. Alcance subjetivo e definições legais",
+      "html": "<p>O art. 3º estabelece aplicação das disposições do Código a qualquer veículo, aos proprietários e condutores de veículos nacionais ou estrangeiros e às pessoas nele expressamente mencionadas. A regra afasta leitura que restrinja o CTB a veículos registrados no Brasil ou a nacionais.</p><p>O art. 4º remete os conceitos e definições usados para os efeitos do Código ao Anexo I. A remissão integra o anexo à interpretação da lei: termos técnicos devem ser lidos conforme o conceito normativo, não apenas conforme o uso coloquial. O Anexo I contém, entre outras, definições úteis sobre via, veículo, trânsito, agente e operações viárias.</p><p>A aplicação didática dos conceitos exige comparar definição e contexto. Um mesmo termo pode aparecer em diferentes artigos com consequências distintas; deve-se usar a definição legal e então verificar os elementos específicos do dispositivo. A remissão do art. 4º não dispensa leitura dos demais artigos nem substitui regulamentação técnica posterior quando o próprio CTB atribui competência normativa ao CONTRAN.</p><p><strong>Exemplo integrado:</strong> ao analisar uma abordagem, diferencie “agente da autoridade de trânsito”, “agente de trânsito” e “autoridade de trânsito” conforme as definições e competências atuais. A identificação de uma pessoa como agente não resolve automaticamente a competência para autuar em qualquer via.</p><p><strong>Precisão terminológica:</strong> o Anexo I diferencia agente de trânsito (servidor civil efetivo de carreira, com atribuições legais) de agente da autoridade de trânsito (categoria funcional para fins de fiscalização, controle e operação, incluindo hipóteses legais de designação por convênio). A autoridade, por sua vez, é o dirigente máximo ou pessoa credenciada. Para concluir quem pode lavrar auto, é necessário combinar essas definições com o artigo de competência aplicável.</p><p><strong>Referências:</strong> CTB, arts. 3º e 4º; Anexo I (definições de agente de trânsito, agente da autoridade e autoridade de trânsito).</p>",
+      "id": "ctb-01-cap-03",
+      "references": [
+        "CTB, arts. 3º e 4º; Anexo I (definições de agente de trânsito, agente da autoridade e autoridade de trânsito)."
+      ]
+    },
+    {
+      "title": "4. Leitura sistemática dos arts. 1º a 4º",
+      "html": "<p>Os quatro primeiros artigos formam a porta de entrada do CTB. O art. 1º define alcance, conceito amplo de trânsito, direito à segurança, responsabilidade dos órgãos e prioridade de ações; o art. 2º identifica vias e circunscrição; o art. 3º define pessoas e veículos alcançados; o art. 4º conduz ao Anexo I.</p><p>Leia esses elementos como sequência. Primeiro, confirme se a situação envolve trânsito em via alcançada. Segundo, identifique os usuários e conceitos técnicos. Terceiro, localize o órgão competente e a circunscrição. Por fim, examine a regra concreta, a regulamentação vigente e os requisitos de fiscalização.</p><p><strong>Relações importantes:</strong> o art. 2º se conecta às competências dos arts. 20 a 25; o direito seguro do art. 1º orienta deveres do SNT; conceitos do Anexo I são utilizados ao longo do Código; e a disciplina regulamentar do CONTRAN não autoriza afastar a lei.</p><p>Esta unidade não esgota as competências dos órgãos, que são estudadas no M02. Também não confunde incidência do CTB em local com autorização irrestrita para qualquer órgão atuar ali.</p><p><strong>Roteiro de resolução:</strong> (1) enquadrar a situação no campo de incidência do art. 1º; (2) classificar a área pelo art. 2º, inclusive o parágrafo único; (3) identificar veículo e pessoas pelos arts. 3º e 4º e pelo Anexo I; (4) verificar circunscrição e competência no M02; (5) aplicar a regra específica sem confundir incidência territorial com poder de fiscalização.</p><p><strong>Referências:</strong> CTB, arts. 1º a 4º; Anexo I.</p>",
+      "id": "ctb-01-cap-04",
+      "references": [
+        "CTB, arts. 1º a 4º; Anexo I."
+      ]
+    }
+  ],
+  "reviewCheck": "<ol><li>O conceito legal de trânsito alcança apenas veículos em movimento?</li><li>Quais três situações especiais o parágrafo único do art. 2º inclui como vias terrestres?</li><li>Como os §§ 2º e 3º do art. 1º delimitam o dever e a responsabilidade dos órgãos do SNT?</li><li>Por que o Anexo I deve ser consultado ao interpretar termos técnicos do CTB?</li></ol>",
+  "reviewCheckItems": [
+    "O conceito legal de trânsito alcança apenas veículos em movimento?",
+    "Quais três situações especiais o parágrafo único do art. 2º inclui como vias terrestres?",
+    "Como os §§ 2º e 3º do art. 1º delimitam o dever e a responsabilidade dos órgãos do SNT?",
+    "Por que o Anexo I deve ser consultado ao interpretar termos técnicos do CTB?"
+  ]
+}
