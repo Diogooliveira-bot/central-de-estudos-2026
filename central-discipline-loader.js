@@ -47,11 +47,9 @@ function savedProgress(subject){
    percentages.push(total?Math.round(done/total*100):0);
   }
  }else if(subject.id==='transito'){
-  const uid=encodeURIComponent(localStorage.getItem('central-v6:local-owner')||'anonymous'),info=data.transito?.m01,prefix='central-v6:transito:'+uid+':chapter:';
-  if(!info)return null;
-  const ids=[...(info.chapters?.summary||[]).map(id=>['summary',id]),...(info.chapters?.complete||[]).map(id=>['complete',id])];
-  const done=ids.filter(([mode,id])=>localStorage.getItem(prefix+mode+':'+id)==='1').length;
-  percentages.push(ids.length?Math.round(done/ids.length*100):0);
+  // O leitor nativo calcula o progresso detalhado depois do carregamento; antes disso,
+  // a disciplina já deve apresentar os 33 módulos no padrão da página inicial.
+  percentages=Array.from({length:subject.topics?.length||33},()=>0);
  }else if(subject.id==='adm'){
   for(const uid of data.admModuleIds||[]){
    const prefix='central-v6:adm-native:'+uid+':';
@@ -192,5 +190,18 @@ function prepareOffline(reg){
  },15000);
  if(document.documentElement.dataset.centralReady==='true')schedule();else document.addEventListener('central:ready',schedule,{once:true});
 }
+function registerTransitoSubject(){
+ if(typeof SUBJECTS==='undefined'||SUBJECTS.some(subject=>subject.id==='transito'))return false;
+ const catalog=global.CentralModuleCatalog?.transito||[];
+ const modules=catalog.length?catalog:Array.from({length:33},(_,i)=>({number:i+1,title:'Módulo '+String(i+1).padStart(2,'0')}));
+ SUBJECTS.push({id:'transito',name:'Legislação de Trânsito',special:'PRF • AMC • Agentes de trânsito',topics:modules.map(module=>{
+  const number=Number(module.number),id='ctb-'+String(number).padStart(2,'0');
+  return {uid:id,title:'M'+String(number).padStart(2,'0')+' — '+module.title,origin:'Biblioteca compartilhada do CTB',type:'Curso',studyUrl:'/modules/transito/index.html?module='+id,tips:['Estude a Revisão Guiada e o Conteúdo Completo deste módulo.','O progresso de leitura é registrado no leitor nativo.']};
+ })});
+ global.renderAll?.();global.renderDisciplineGrid?.();
+ return true;
+}
+if(document.documentElement.dataset.centralReady==='true')setTimeout(registerTransitoSubject,0);
+else document.addEventListener('central:ready',registerTransitoSubject,{once:true});
 global.CentralDisciplineLoader={isReady,isLoading,hasError:id=>!!states[id]?.error,stats,percentages:savedProgress,modulePercent:(subject,index)=>savedProgress(subject)?.[index]??null,placeholder,load,open,prepareOffline};
 })(window);
