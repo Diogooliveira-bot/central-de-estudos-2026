@@ -5,7 +5,7 @@
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
   "verifiedAt": "2026-12-01",
-  "status": "in_preparation",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
@@ -14,7 +14,12 @@
     "Ministério dos Transportes — atualização da fiscalização de álcool/MBFT: https://www.gov.br/transportes/pt-br/assuntos/transito/noticias/2026/copy_of_08/contran-atualiza-regras-da-lei-seca-e-procedimentos-de-fiscalizacao",
     "Resolução CONTRAN nº 1.031/2026 — catálogo oficial: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
     "Resolução CONTRAN nº 798/2020: https://www.gov.br/transportes/pt-br/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao7982020.pdf",
-    "Resolução CONTRAN nº 804/2020: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao8042020.pdf"
+    "Resolução CONTRAN nº 804/2020: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao8042020.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9852022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao7982020.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8042020.pdf"
   ],
   "legalScope": {
     "articles": [
@@ -55,9 +60,15 @@
         "status": "Em vigor como alteração da Res. 798/2020",
         "subject": "requisitos técnicos mínimos para fiscalização de velocidade",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.031/2026",
+        "status": "Em vigor desde 18/08/2026 para os dispositivos principais; alteração do anexo do MBFT efetiva após 60 dias, a partir de 17/10/2026; revogou a Res. 432/2013",
+        "subject": "fiscalização de álcool e substâncias psicoativas; alteração do MBFT",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf"
       }
     ],
-    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+    "note": "Conferidos CTB arts. 165, 165-A, 218, 269, 276–277, 280–281 e 306; Res. 1.031/2026 (arts. 1º–16 e Anexo III), revogação da Res. 432/2013 e termo de vigência do anexo alterador do MBFT; Res. 985/2022 e anexo vigente desde 17/10/2026; Res. 798/2020 e 804/2020 para medidores e anexos técnicos; enquadramentos e procedimento conforme CTB. Revisão jurídica e pedagógica M28 concluída em 01/12/2026."
   },
   "review": [
     {
