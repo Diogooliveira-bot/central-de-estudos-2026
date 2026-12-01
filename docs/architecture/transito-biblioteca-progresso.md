@@ -875,3 +875,10 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - **Backup/checkpoint M30:** commits fonte/projeção `694078504d2984a451576e8c19b6a8192b4a6791` / `210c771d31f3ec72d3d9c01cf5096fd1f4004e69`; blobs atuais `92910b3e90cb309dd3716886f01d14df4c124345` / `8665a5de5c5457b410b5edb5082ee89e60ce9fa0`.
 - **Checkpoint M31:** revisão documental salva no relatório. Conteúdo-fonte e projeção permaneceram inalterados por não haver divergência material; RG/CC cotejados, Check preservado.
 - M22–M32 continuam em revisão normativa global; este lote não equivale a validação integral de todos os anexos, códigos MBFT e prazos operacionais. Sem alterações AMC/GMF; nenhuma questão, Lei em Dia, imagem ou filtro criado; sem publicação em produção.
+
+
+## Correção jurídica — M24, free flow (01/12/2026)
+- No cotejo da Resolução CONTRAN nº 1.028/2026 e da Deliberação nº 277/2026 com a orientação oficial da ANTT, identifiquei uma nuance temporal que faltava no Conteúdo Completo: para passagens feitas durante a transição, aplicava-se o prazo mais favorável entre 16/11/2026 e 30 dias após a confirmação do processamento. A data de 16/11 não era vencimento universal para cada passagem.
+- Acrescentei essa ressalva ao capítulo de fiscalização do M24. Mantive a regra ordinária de 30 dias para o regime após a transição. Revisão Guiada, Check Final, demais módulos e campos fora de RG/CC não foram alterados.
+- Fontes oficiais: Deliberação CONTRAN nº 277/2026 e Resolução nº 1.028/2026; ANTT, “Perdeu o prazo para pagar o Free Flow?”, publicada em 23/11/2026 (https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/perdeu-o-prazo-para-pagar-o-free-flow-saiba-como-regularizar-e-contestar-cobrancas-indevidas); Ministério dos Transportes, encerramento do período de transição (https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/11/free-flow-registra-120-milhoes-de-pagamentos-durante-periodo-de-transicao).
+- JSON parseável; Revisão Guiada e Conteúdo Completo conferidos entre fonte e projeção; Check Final preservado. M22–M32 ainda não estão homologados como lote integral. Sem alterações AMC/GMF e sem publicação em produção.
