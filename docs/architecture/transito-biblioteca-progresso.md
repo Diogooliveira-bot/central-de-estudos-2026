@@ -784,3 +784,10 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Verificação estrutural remota M01–M21: todos os 21 pares fonte/projeção foram parseáveis; paridade exata das seções RG/CC nos 21; referências em todos os capítulos; nenhum dos modos fora do escopo foi encontrado como campo na projeção pública. Esta verificação estrutural não substitui revisão substantiva dos módulos M05–M21.
 - Fonte primária: CTB compilado, https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Resolução CONTRAN nº 819/2021, https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf .
 - Checkpoint M01–M04 salvo nesta PR; AMC/GMF não tocados; produção não alterada.
+
+
+## Ajuste técnico e jurídico M09 — 01/12/2026
+- Conferida a atualização recente da Resolução CONTRAN nº 1.027/2026, incluindo as três modalidades de transferência e a revogação das Resoluções 809/2020, 817/2021 e 999/2023. O conteúdo já distinguia a escrituração RENAVE da transferência e não exigiu reescrita.
+- Corrigido o registro bibliográfico que armazenava a URL da Res. 1.027/2026 como texto solto; agora tem título, URL, data de cotejo e escopo estruturados. A fonte do CTB e a Res. 1.026/2026 também foram cotejadas em 01/12/2026.
+- Fonte primária: catálogo oficial CONTRAN e comunicação oficial sobre transferência eletrônica: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran e https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/copy_of_08/contran-regulamenta-transferencia-eletronica-de-veiculos .
+- Fonte M09 e progresso sincronizados na PR #425. Nenhuma outra disciplina foi modificada.
