@@ -208,10 +208,12 @@
     }
     const moreTools = byId('studentMorePanel')?.querySelector('.student-more-tools');
     if (moreTools) {
+      const rail = nav.querySelector('.student-nav-scroll');
       const selectors = ['[data-bcqa-rail="1"]','[data-student-primary-nav="law"]','[data-student-primary-nav="vade"]','[data-student-primary-nav="edital"]','[data-student-primary-nav="filters"]'];
       for (const selector of selectors) {
-        const tool = nav.querySelector(selector) || moreTools.querySelector(selector);
-        if (tool) moreTools.appendChild(tool);
+        // Reparent only the original top-level quick links, never duplicate per-module question shortcuts.
+        const tool = rail?.querySelector(':scope > '+selector) || moreTools.querySelector(selector);
+        if (tool && tool.parentElement !== moreTools) moreTools.appendChild(tool);
       }
       if (!isAdmin()) moreTools.querySelectorAll('[data-student-primary-nav="filters"]').forEach((button) => button.remove());
     }
