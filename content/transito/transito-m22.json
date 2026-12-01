@@ -5,13 +5,17 @@
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
   "verifiedAt": "2026-11-30",
-  "status": "in_preparation",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
     "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
     "Resolução CONTRAN nº 1.032/2026 — índice oficial de resoluções https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
-    "Resolução CONTRAN nº 1.032/2026 (texto oficial) — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10322026.pdf/@@display-file/file"
+    "Resolução CONTRAN nº 1.032/2026 (texto oficial) — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10322026.pdf/@@display-file/file",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9682022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9692022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9112022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf"
   ],
   "legalScope": {
     "articles": [
@@ -56,7 +60,7 @@
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10322026.pdf/@@display-file/file"
       }
     ],
-    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+    "note": "Conferidos CTB arts. 114–129, 230 e 233; Res. 968/2022 (identificação veicular), 969/2022 (PIV), 911/2022 (placas especiais), 1.027/2026 (registro, licenciamento e transferência) e 1.032/2026 (vistoria de identificação, exceções, transição por UF e SISV). A exceção/transição de vistoria é separada da regra material e não foi generalizada para todos os Detrans. Revisão jurídica e pedagógica M22 concluída em 01/12/2026."
   },
   "review": [
     {
