@@ -10,7 +10,7 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}.shell{max-width:1200px;margin:auto;padding:28px 20px 64px}
 .top{display:flex;gap:14px;align-items:center;justify-content:space-between;margin-bottom:20px}.top h1{margin:0;font:600 30px/1.15 Georgia,serif}.top p{margin:5px 0 0;color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap}
 button,.btn{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:9px;padding:9px 12px;font-weight:750;cursor:pointer;text-decoration:none}.primary{background:var(--purple);border-color:var(--purple);color:#fff}
-.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:18px}.metric{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}.metric small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.06em}.metric b{display:block;font-size:24px;margin-top:3px}.metric span{display:block;color:var(--muted);font-size:10px;margin-top:3px}
+.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:18px}.metric{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}.metric small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.06em}.metric b{display:block;font-size:24px;margin-top:3px;overflow-wrap:anywhere}.metric{min-width:0}.toolbar{flex-wrap:wrap}.metric span{display:block;color:var(--muted);font-size:10px;margin-top:3px}
 .grid{display:grid;grid-template-columns:340px minmax(0,1fr);gap:18px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 12px 30px rgba(69,56,45,.05)}h2{font-size:15px;margin:0 0 14px}
 label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f5751}input,select{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px;background:#fff;color:var(--ink)}.hint{font-size:11px;color:var(--muted);margin-top:8px}.status{min-height:20px;margin-top:10px;font-size:12px;color:var(--muted)}.status.err{color:var(--red)}.status.ok{color:var(--green)}
 .toolbar{display:flex;gap:8px;align-items:center;margin-bottom:12px}.toolbar input{margin:0}.toolbar select{max-width:160px}
@@ -171,7 +171,7 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 var host=document.getElementById('users'),formStatus=document.getElementById('formStatus'),currentUserId='',users=[],activityMap={};
 function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function status(el,text,type){el.textContent=text||'';el.className='status'+(type?' '+type:'')}
-function dt(value){if(!value)return 'Nunca';try{return new Intl.DateTimeFormat('pt-BR',{dateStyle:'short',timeStyle:'short'}).format(new Date(value))}catch(_){return '—'}}
+function dt(value){if(!value)return 'Nunca';try{return new Intl.DateTimeFormat('pt-BR',{dateStyle:'short',timeStyle:'short',timeZone:'America/Fortaleza'}).format(new Date(value))}catch(_){return '—'}}
 function duration(seconds){seconds=Math.max(0,Number(seconds)||0);var h=Math.floor(seconds/3600),m=Math.floor((seconds%3600)/60);if(h)return h+'h '+String(m).padStart(2,'0')+'min';return m+' min'}
 function bytes(n){n=Number(n||0);if(n<1024)return n+' B';if(n<1048576)return (n/1024).toFixed(1)+' KB';return (n/1048576).toFixed(1)+' MB'}
 async function fetchJson(url,opt){var r=await fetch(url,opt||{}),j={};try{j=await r.json()}catch(_){}if(!r.ok){if(r.status===401)location.replace('/login.html?next=/usuarios.html');throw new Error(j.error||('HTTP '+r.status))}return j}
@@ -311,7 +311,7 @@ function render(){
         whatsappId=whatsappId||crypto.randomUUID();
         var result=await call('admin-whatsapp-prepare',payload(whatsappId));
         var url=new URL(result.url);
-        if(url.origin!=='https://wa.me'||!/^\/55[0-9]{10,11}$/.test(url.pathname)||!url.searchParams.has('text'))throw Error('Link de contato inválido.');
+        if(url.origin!=='https://wa.me'||url.username||url.password||url.hash||!/^\/55[0-9]{10,11}$/.test(url.pathname)||!url.searchParams.has('text'))throw Error('Link de contato inválido.');
         open.href=url.href;open.hidden=false;open.style.display='inline-flex';note.textContent='Mensagem preparada. Abra o WhatsApp e confirme o envio.';
       }catch(error){note.textContent=error.message||'Contato indisponível.'}
       finally{lock(false)}
