@@ -4,20 +4,25 @@
   "title": "Registro e transferência de veículos",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
-  "status": "pedagogical_content_expanded_legal_review_in_progress",
+  "verifiedAt": "2026-12-01",
+  "status": "legal_pedagogical_reviewed_pending_global_validation",
   "sources": [
     {
       "title": "CTB compilado — Lei nº 9.503/1997",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "scope": "arts. 120 a 129-B"
     },
-    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf/@@display-file/file",
+    {
+      "title": "Resolução CONTRAN nº 1.027/2026 — texto oficial",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf/@@display-file/file",
+      "checkedAt": "2026-12-01",
+      "scope": "modalidades e requisitos de transferência eletrônica; revoga as Resoluções 809/2020, 817/2021 e 999/2023"
+    },
     {
       "title": "Resolução CONTRAN nº 1.026/2026, retificação e Circular SENATRAN nº 2/2026",
       "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "scope": "RENAVE, art. 330 do CTB, retificação publicada em 07/07/2026 e cronograma de implantação publicado em 30/09/2026"
     }
   ],
