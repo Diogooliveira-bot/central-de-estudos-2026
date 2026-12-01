@@ -4,10 +4,15 @@
   "title": "Infrações relacionadas aos veículos",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-01",
   "status": "in_preparation",
   "sources": [
-    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "arts. 221 a 234"
+    }
   ],
   "legalScope": {
     "articles": [
