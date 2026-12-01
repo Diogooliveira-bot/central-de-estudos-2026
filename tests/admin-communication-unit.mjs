@@ -38,6 +38,7 @@ test('reject foreign or private links',()=>{
 test('alert disabled by default, in preview and with incomplete configuration',async()=>{
   assert.equal(signupAlertConfig({}),null);
   assert.equal(signupAlertConfig({...valid,VERCEL_ENV:'preview'}),null);
+  assert.equal(signupAlertConfig({...valid,BC_LEO_SIGNUP_ALERT_ENABLED:'true'}),null);
   assert.equal(signupAlertConfig({...valid,BC_WHATSAPP_ADMIN_NUMBER:''}),null);
   assert.equal(signupAlertConfig({...valid,BC_WHATSAPP_SIGNUP_ALERT_ENABLED:'false'}),null);
   assert.deepEqual(await notifySignupAdmin({env:{},transport:()=>{throw Error('must not call')}}),{status:'disabled'});
