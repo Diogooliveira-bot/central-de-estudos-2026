@@ -11,7 +11,8 @@
     "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
     "Resolução CONTRAN nº 993/2023 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf",
     "Resolução CONTRAN nº 970/2022, alterada pela Res. 1.024/2026 — índice oficial: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
-    "Resolução CONTRAN nº 938/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9382022.pdf"
+    "Resolução CONTRAN nº 938/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9382022.pdf",
+    "Resolução CONTRAN nº 1.022/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file"
   ],
   "legalScope": {
     "articles": [
@@ -66,6 +67,12 @@
         "status": "Em vigor segundo índice oficial",
         "subject": "requisitos técnicos do cronotacógrafo; revogou Res. 92/1999 e 406/2012",
         "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9382022.pdf"
+      },
+      {
+        "number": "1.022/2026",
+        "status": "Em vigor desde 01/07/2026; revoga a Resolução 573/2015 e altera o Anexo da Resolução 985/2022.",
+        "subject": "requisitos de segurança, equipamentos e circulação de quadriciclos; categorias L6/L7; itens adicionais e exceção ABS/CBS para quadriciclo elétrico com cabine fechada",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file"
       }
     ],
     "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
@@ -74,8 +81,43 @@
     {
       "id": "ctb-23-cap-01",
       "title": "Equipamentos obrigatórios e segurança veicular",
-      "html": "<section><h3>Equipamentos obrigatórios: descubra o que vale para este veículo</h3><p>Não existe uma lista idêntica para todos os veículos. A Resolução CONTRAN nº 993/2023 reúne equipamentos obrigatórios, mas a resposta depende do tipo, configuração e, em alguns casos, do ano do veículo. Primeiro identifique qual veículo está sendo fiscalizado; depois consulte o item correspondente do Anexo I.</p><p>Também é preciso separar três situações: o equipamento não existe, está instalado mas não funciona, ou funciona em desacordo com a regra. O art. 230 do CTB trata essas condutas em incisos diferentes. Um registro claro aponta exatamente qual equipamento faltou ou qual defeito foi observado.</p><p><strong>Para guardar:</strong> veículo + item exigido + condição observada. A lista detalhada e suas regras técnicas estão no Conteúdo Completo e nos anexos oficiais.</p><p><strong>Fontes:</strong> CTB, arts. 105 e 230; Resolução CONTRAN nº 993/2023.</p></section>",
-      "references": "CTB arts. 105, 106 e 230; Res. 993/2023 e anexos; índice oficial CONTRAN."
+      "html": "<section><h3>Equipamentos obrigatórios: descubra o que vale para este veículo</h3><p>Não existe uma lista idêntica para todos os veículos. A Resolução CONTRAN nº 993/2023 reúne equipamentos obrigatórios, mas a resposta depende do tipo, configuração e, em alguns casos, do ano do veículo. Primeiro identifique qual veículo está sendo fiscalizado; depois consulte o item correspondente do Anexo I.</p><p>Também é preciso separar três situações: o equipamento não existe, está instalado mas não funciona, ou funciona em desacordo com a regra. O art. 230 do CTB trata essas condutas em incisos diferentes. Um registro claro aponta exatamente qual equipamento faltou ou qual defeito foi observado.</p><p><strong>Para guardar:</strong> veículo + item exigido + condição observada. Para quadriciclos, além da lista da Resolução 993/2023, confira a regra específica da Resolução 1.022/2026: diferencial, suspensão independente e airbag frontal nos modelos com cabine fechada. Há uma exceção própria de ABS/CBS para quadriciclo elétrico com cabine fechada. A lista completa e as condições técnicas ficam no Conteúdo Completo e nos atos oficiais.</p><p><strong>Fontes:</strong> CTB, arts. 105 e 230; Resolução CONTRAN nº 993/2023.</p></section>",
+      "references": [
+        "C",
+        "T",
+        "B",
+        " ",
+        "a",
+        "r",
+        "t",
+        "s",
+        ".",
+        "1",
+        "0",
+        "5",
+        ",",
+        "6",
+        "e",
+        "2",
+        "3",
+        ";",
+        "R",
+        "9",
+        "/",
+        "n",
+        "x",
+        "o",
+        "í",
+        "d",
+        "i",
+        "c",
+        "f",
+        "l",
+        "O",
+        "N",
+        "A",
+        "Resolução CONTRAN nº 1.022/2026, arts. 7º–8º"
+      ]
     },
     {
       "id": "ctb-23-cap-02",
@@ -94,8 +136,43 @@
     {
       "id": "ctb-23-cap-01",
       "title": "1. Equipamentos obrigatórios e segurança veicular",
-      "html": "<section><h3>Equipamentos obrigatórios e segurança veicular</h3><p>CTB art. 105 delega ao CONTRAN a especificação de equipamentos. A Res. 993/2023 consolida os equipamentos obrigatórios e revogou a Res. 912/22, que já havia substituído a antiga 14/98. A análise técnica precisa cruzar categoria, data de fabricação, espécie, eventuais dispensas expressas e regras de transição dos anexos. O art. 230 contém tipos distintos para equipamento obrigatório ausente, ineficiente/inoperante ou em desacordo; a capitulação depende da situação observada e do código de enquadramento aplicável.</p></section><section data-audit-module=\"23\" data-audit-part=\"0\"><h4>Como aplicar o Anexo I da Resolução 993/2023</h4><p>A lista de equipamentos não é uma lista única indiferente ao veículo. O art. 2º e o Anexo I identificam as espécies alcançadas e os equipamentos obrigatórios para cada caso; o equipamento deve estar presente e em condição de funcionamento quando assim exigido. A fiscalização deve registrar espécie, categoria, ano/configuração e o item faltante ou inoperante. O art. 230, IX, alcança ausência/inoperância; o inciso X trata do equipamento existente em desacordo com a regulamentação. A distinção muda o fato descrito e o enquadramento.</p><div class=\"table-responsive\"><table><thead><tr><th>Checagem</th><th>Pergunta de fiscalização</th><th>Erro de enquadramento a evitar</th></tr></thead><tbody><tr><td>Obrigatoriedade</td><td>O Anexo I exige este item para esta espécie/configuração?</td><td>Exigir em todo veículo um item que a norma restringe a classes ou condições específicas.</td></tr><tr><td>Funcionamento</td><td>O item está instalado, íntegro e opera?</td><td>Confundir ausência, inoperância e desconformidade técnica.</td></tr><tr><td>Transição</td><td>Existe regra de fabricação, ano ou adaptação no anexo?</td><td>Aplicar requisito novo retroativamente sem verificar a regra transitória.</td></tr></tbody></table></div><p><strong>Referências oficiais:</strong> CTB, arts. 105 e 230; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf\">Res. CONTRAN 993/2023</a> e Anexo I.</p></section>",
-      "references": "CTB arts. 105, 106 e 230; Res. 993/2023 e anexos; índice oficial CONTRAN."
+      "html": "<section><h3>Equipamentos obrigatórios e segurança veicular</h3><p>CTB art. 105 delega ao CONTRAN a especificação de equipamentos. A Res. 993/2023 consolida os equipamentos obrigatórios e revogou a Res. 912/22, que já havia substituído a antiga 14/98. A análise técnica precisa cruzar categoria, data de fabricação, espécie, eventuais dispensas expressas e regras de transição dos anexos. O art. 230 contém tipos distintos para equipamento obrigatório ausente, ineficiente/inoperante ou em desacordo; a capitulação depende da situação observada e do código de enquadramento aplicável.</p></section><section data-audit-module=\"23\" data-audit-part=\"0\"><h4>Como aplicar o Anexo I da Resolução 993/2023</h4><p>A lista de equipamentos não é uma lista única indiferente ao veículo. O art. 2º e o Anexo I identificam as espécies alcançadas e os equipamentos obrigatórios para cada caso; o equipamento deve estar presente e em condição de funcionamento quando assim exigido. A fiscalização deve registrar espécie, categoria, ano/configuração e o item faltante ou inoperante. O art. 230, IX, alcança ausência/inoperância; o inciso X trata do equipamento existente em desacordo com a regulamentação. A distinção muda o fato descrito e o enquadramento.</p><div class=\"table-responsive\"><table><thead><tr><th>Checagem</th><th>Pergunta de fiscalização</th><th>Erro de enquadramento a evitar</th></tr></thead><tbody><tr><td>Obrigatoriedade</td><td>O Anexo I exige este item para esta espécie/configuração?</td><td>Exigir em todo veículo um item que a norma restringe a classes ou condições específicas.</td></tr><tr><td>Funcionamento</td><td>O item está instalado, íntegro e opera?</td><td>Confundir ausência, inoperância e desconformidade técnica.</td></tr><tr><td>Transição</td><td>Existe regra de fabricação, ano ou adaptação no anexo?</td><td>Aplicar requisito novo retroativamente sem verificar a regra transitória.</td></tr></tbody></table></div><p><strong>Quadriciclos — atualização de 2026:</strong> a Resolução CONTRAN nº 1.022/2026 revogou a Resolução nº 573/2015 e exige, além dos equipamentos do art. 3º da Resolução nº 993/2023, eixo de tração com dispositivo que permita velocidades angulares diferentes entre as rodas, suspensão independente em cada roda dos eixos dianteiro e traseiro e airbag frontal nos quadriciclos com cabine fechada. O art. 8º dispensa os quadriciclos elétricos com cabine fechada dos requisitos de ABS/CBS do art. 5º da Resolução nº 915/2022. A exceção é delimitada a essa configuração; não deve ser generalizada para outros quadriciclos ou veículos. A classificação L6/L7 precisa ser conferida pelas definições e pelo quadro do Anexo da Resolução nº 1.022/2026.</p><p><strong>Referências oficiais:</strong> CTB, arts. 105 e 230; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf\">Res. CONTRAN 993/2023</a> e Anexo I.</p></section>",
+      "references": [
+        "C",
+        "T",
+        "B",
+        " ",
+        "a",
+        "r",
+        "t",
+        "s",
+        ".",
+        "1",
+        "0",
+        "5",
+        ",",
+        "6",
+        "e",
+        "2",
+        "3",
+        ";",
+        "R",
+        "9",
+        "/",
+        "n",
+        "x",
+        "o",
+        "í",
+        "d",
+        "i",
+        "c",
+        "f",
+        "l",
+        "O",
+        "N",
+        "A",
+        "Resolução CONTRAN nº 1.022/2026, arts. 2º, 7º–8º e Anexo I"
+      ]
     },
     {
       "id": "ctb-23-cap-02",
