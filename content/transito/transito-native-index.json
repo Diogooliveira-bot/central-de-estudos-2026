@@ -3,7 +3,7 @@
   "disciplineId": "transito",
   "title": "Legislação de Trânsito",
   "canonical": true,
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "integrationStatus": "native_reader_wired_pending_browser_homologation",
   "progressModel": {
     "contentProgressKey": "student account owner + canonical chapter ID + reading mode",
@@ -18,31 +18,31 @@
       "number": 1,
       "label": "M01",
       "title": "Disposições preliminares e conceitos",
-      "status": "available",
+      "status": "in_preparation",
       "chapters": [
         {
           "id": "ctb-01-cap-01",
           "number": 1,
           "title": "Campo de incidência e conceito de trânsito",
-          "status": "available"
+          "status": "in_preparation"
         },
         {
           "id": "ctb-01-cap-02",
           "number": 2,
           "title": "Vias, segurança e competências",
-          "status": "available"
+          "status": "in_preparation"
         },
         {
           "id": "ctb-01-cap-03",
           "number": 3,
           "title": "Alcance subjetivo e Anexo I",
-          "status": "available"
+          "status": "in_preparation"
         },
         {
           "id": "ctb-01-cap-04",
           "number": 4,
           "title": "Leitura sistemática dos arts. 1º a 4º",
-          "status": "available"
+          "status": "in_preparation"
         }
       ]
     },
@@ -311,7 +311,7 @@
       "number": 25,
       "label": "M25",
       "title": "Pesos, dimensões, CVC e AET",
-      "status": "in_preparation",
+      "status": "available",
       "chapters": []
     },
     {
