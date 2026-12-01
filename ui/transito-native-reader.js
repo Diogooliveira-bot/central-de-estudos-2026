@@ -5,7 +5,7 @@
  const CATALOG=global.CentralModuleCatalog||{};
  const MODULES=index?.modules||[];
  const APP_URL='/modules/transito/index.html';
- const dataUrl=id=>'/content/transito/transito-m'+String(MODULES.find(m=>m.id===id)?.number||1).padStart(2,'0')+'-study-content.json?v=20261130library2';
+ const dataUrl=id=>'/content/transito/transito-m'+String(MODULES.find(m=>m.id===id)?.number||1).padStart(2,'0')+'-study-content.json?v=20261201homologated33';
  const ownerKey='central-v6:local-owner';
  const moduleDataPromises=new Map(),moduleDataCache=new Map();let session={moduleId:'ctb-01',mode:'summary',chapterId:null};
  const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -16,7 +16,7 @@
  function loadModule(id='ctb-01'){if(!moduleDataPromises.has(id))moduleDataPromises.set(id,fetch(dataUrl(id),{credentials:'same-origin',cache:'default'}).then(r=>{if(!r.ok)throw new Error('Não foi possível abrir o módulo ('+r.status+')');return r.json()}).then(d=>(moduleDataCache.set(id,d),d)).catch(e=>{moduleDataPromises.delete(id);throw e}));return moduleDataPromises.get(id)}
  function subjectRegistration(){
   if(typeof SUBJECTS==='undefined'||SUBJECTS.some(s=>s.id==='transito'))return;
-  const topic={uid:'ctb-01',title:'Biblioteca compartilhada do CTB',origin:'Biblioteca compartilhada do CTB',type:'Curso',studyUrl:APP_URL,sourceInfo:'M22–M32 disponíveis no leitor.',tips:['Revisão Guiada e Conteúdo Completo compartilham o mesmo progresso entre editais.','Lei em Dia e questões estão em produção.']};
+  const topic={uid:'ctb-01',title:'Biblioteca compartilhada do CTB',origin:'Biblioteca compartilhada do CTB',type:'Curso',studyUrl:APP_URL,sourceInfo:'M01–M33 disponíveis no leitor.',tips:['Revisão Guiada e Conteúdo Completo compartilham o mesmo progresso entre editais.','Lei em Dia e questões estão em produção.']};
   const subject={id:'transito',name:'Legislação de Trânsito',special:'PRF • AMC • Agentes de trânsito',topics:[]};
   subject.topics.push(topic);SUBJECTS.push(subject);
  }
