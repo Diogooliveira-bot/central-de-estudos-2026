@@ -5,7 +5,7 @@
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
   "verifiedAt": "2026-12-01",
-  "status": "in_preparation",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
@@ -13,7 +13,11 @@
     "Resolução CONTRAN nº 1.033/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf",
     "Res. CONTRAN nº 1.020/2025 (texto oficial): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
     "Lei nº 15.503/2026 (texto oficial): https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm",
-    "Res. CONTRAN nº 1.033/2026 (texto oficial): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf/@@display-file/file"
+    "Res. CONTRAN nº 1.033/2026 (texto oficial): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf/@@display-file/file",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2025/Portaria9232025.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf",
+    "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm"
   ],
   "legalScope": {
     "articles": [
@@ -51,7 +55,7 @@
         "source": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm"
       }
     ],
-    "note": "Conteúdo pedagógico inicial. O registro histórico individualiza atos e sucessores identificados; a aprovação jurídica depende de cotejo integral dos textos consolidados, anexos e regras de transição aplicáveis."
+    "note": "Conferidos CTB arts. 140–160; Res. 1.020/2025 (vigente desde 09/12/2025, revoga Res. 789/2020 e atos enumerados), seus anexos pertinentes; Portaria SENATRAN 923/2025, Anexo I (conteúdos e cargas horárias, inclusive ausência de mínimo teórico e mínimo prático de duas horas); Lei 15.503/2026 (categoria B para os veículos elétricos/híbridos nos limites legais); Res. 1.033/2026 (prorrogação excepcional com validade até 09/12/2026 para vencimentos originais no intervalo definido); requisitos de documento estrangeiro e janela de 180 dias. Revisão jurídica e pedagógica M27 concluída em 01/12/2026, considerando a situação temporal da norma excepcional."
   },
   "review": [
     {
