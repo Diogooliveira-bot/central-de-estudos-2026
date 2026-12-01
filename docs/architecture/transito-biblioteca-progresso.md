@@ -558,3 +558,10 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Limite registrado: faltam cotejar integralmente anexos de placas/vistoria, equipamentos por espécie, volumes do Regulamento de Sinalização, metrologia e tabelas de eixos/CVC/AET/AE. M22–M25 seguem em preparação; nenhum é homologado por esta amostra.
 - Fontes oficiais: índice de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran ; Res. 969/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9692022.pdf ; Res. 993/2023 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf ; Res. 882/2021 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf
 - **Backup/checkpoint:** registro desta validação complementar neste commit; os conteúdos fonte e projeção desses módulos permanecem nos commits previamente anotados no histórico do PR. Sem publicação em produção.
+
+
+## Correção complementar — M29 (30/11/2026)
+- Corrigido erro material no art. 67-C: o limite máximo de direção ininterrupta de 5h30 vale tanto para transporte de cargas como para transporte rodoviário coletivo de passageiros. O intervalo é que varia: 30 minutos dentro de cada 6 horas para carga e 30 minutos a cada 4 horas para passageiros, com fracionamento conforme o artigo.
+- Corrigidos Revisão Guiada, Conteúdo Completo e quadro comparativo, em ambos os arquivos fonte e projeção; nenhuma questão/checklist foi alterado.
+- Fonte primária: CTB compilado, art. 67-C, Planalto — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm (confirmado em 30/11/2026).
+- **Backup/checkpoint:** fonte M29 `196d25f646141fb0972fc51fb3325113e4e8384e`; projeção M29 `d6e8b53a70c50d50155e2a6161dca24f9ebc5900`. Conteúdo continua em preparação, sem publicação em produção.
