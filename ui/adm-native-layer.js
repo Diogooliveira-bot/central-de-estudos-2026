@@ -133,6 +133,91 @@ function setupCompleteChecks(uid,body){
  checksObserver=new MutationObserver(mutations=>{if(mutations.some(m=>m.target===article&&m.type==='childList'))hydrate()});
  checksObserver.observe(article,{childList:true});
 }
+
+/* Piloto M03: recuperação ativa, sem tocar nas apostilas, questões ou APIs. */
+function mountAdmM03Pilot(body){
+ const article=body.querySelector('.bc-native-article'), original=article?.querySelector('.adm-author-reading');
+ if(!original||article.querySelector('[data-adm-m03-pilot]'))return;
+ const cards=[
+ ['O que é um ato administrativo?','Uma licença e a pintura de uma escola são atos administrativos em sentido estrito?','A licença produz efeitos jurídicos; a pintura é atividade material.','Ato administrativo é manifestação destinada a produzir efeitos jurídicos no exercício da função administrativa.'],
+ ['Os cinco elementos de validade','Quais são os cinco elementos e qual pergunta cada um responde?','Competência: quem? Finalidade: para quê? Forma: como se exterioriza? Motivo: por quê? Objeto: qual efeito jurídico imediato?','Competência · finalidade · forma · motivo · objeto.'],
+ ['Motivo, motivação e teoria dos motivos determinantes','Se a autoridade declara um motivo falso para remover um servidor, qual é a consequência jurídica a examinar?','O motivo é o fundamento de fato e de direito; motivação é sua exposição. A falsidade do motivo declarado pode invalidar o ato pela teoria dos motivos determinantes.','Motivo não é motivação. Os motivos declarados vinculam a validade do ato.'],
+ ['Atributos dos atos administrativos','A Administração pode executar qualquer ato sem autorização judicial prévia?','Não. A autoexecutoriedade depende de previsão legal ou de situação que a justifique. Nem todos os atos têm imperatividade ou autoexecutoriedade.','Presunção de legitimidade relativa; imperatividade, autoexecutoriedade e tipicidade não se confundem.'],
+ ['Atos vinculados, discricionários e mérito','O Judiciário pode controlar um ato discricionário sem escolher a política pública no lugar da Administração?','Sim. Pode controlar a juridicidade, inclusive finalidade, motivos e proporcionalidade, sem substituir a escolha legítima de mérito.','Vinculado: solução prevista em lei. Discricionário: margem legal de escolha.'],
+ ['Principais classificações dos atos','Como distinguir ato simples, complexo e composto pela formação da vontade?','Simples: manifestação de um órgão, ainda que colegiado. Complexo: vontades de órgãos distintos se unem em um ato. Composto: ato principal depende de ato acessório.','Classifique pelo critério: formação da vontade, destinatários ou efeitos.'],
+ ['Perfeição, validade, eficácia e efeitos','Um ato regularmente formado que depende de publicação pode ser perfeito, válido e ainda ineficaz?','Sim. Perfeição é formação concluída, validade é conformidade jurídica e eficácia é aptidão para produzir efeitos.','Perfeito ≠ válido ≠ eficaz.'],
+ ['Anulação, revogação e convalidação','Uma autorização válida deixou de ser conveniente; uma licença foi emitida ilegalmente. Qual medida cabe em cada caso?','Revogação da autorização, se revogável; anulação da licença, observados os limites legais. Vício sanável pode admitir convalidação sem lesão ao interesse público ou prejuízo a terceiros.','Anular: ilegalidade. Revogar: mérito. Convalidar: vício sanável (art. 55 da Lei 9.784/1999).'],
+ ['Um caso completo: da decisão à revisão','Que sequência de análise usar diante de uma decisão administrativa questionada?','Identifique a competência, a finalidade, a forma, o motivo e o objeto; examine validade, eficácia e eventual medida de correção ou extinção.','Na esfera federal, o art. 54 da Lei 9.784/1999 prevê decadência de cinco anos para anular ato favorável, salvo comprovada má-fé.']
+ ];
+ const key='bc:preview:adm-m03:recall:v1',intervals=[1,7,15,30,60];
+ let state={};let storageOK=true;
+ try{state=JSON.parse(localStorage.getItem(key)||'{}')||{};if(typeof state!=='object'||Array.isArray(state))state={}}catch(_){state={};storageOK=false}
+ const save=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch(_){storageOK=false}};
+ const panel=document.createElement('section');panel.dataset.admM03Pilot='1';panel.setAttribute('aria-label','Revisão inteligente — piloto');
+ const style=document.createElement('style');style.textContent=
+ '[data-adm-m03-pilot]{color:inherit;margin:0 0 24px;font-family:inherit;font-size:1rem;line-height:1.5}'+
+ '[data-adm-m03-pilot] .pilot-box{border:1px solid var(--line,#a3bac5);border-radius:14px;padding:clamp(14px,3vw,24px);background:var(--card,transparent)}'+
+ '[data-adm-m03-pilot] .pilot-kicker{font-size:.72rem;font-weight:700;letter-spacing:.09em;color:var(--muted,inherit)}'+
+ '[data-adm-m03-pilot] .pilot-title{font-size:1.35rem;font-weight:750;margin:4px 0 6px}'+
+ '[data-adm-m03-pilot] .pilot-sub{font-size:.9rem;opacity:.85;margin:0 0 12px}'+
+ '[data-adm-m03-pilot] .pilot-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}'+
+ '[data-adm-m03-pilot] button{font:inherit;font-size:.86rem;border:1px solid var(--line,#91a8b3);border-radius:8px;padding:9px 13px;background:transparent;color:inherit;cursor:pointer;min-height:42px}'+
+ '[data-adm-m03-pilot] button[aria-pressed=true], [data-adm-m03-pilot] .pilot-primary{background:#176b8b;color:#fff;border-color:#176b8b}'+
+ '[data-adm-m03-pilot] button:focus-visible{outline:3px solid #19a9b2;outline-offset:2px}'+
+ '[data-adm-m03-pilot] .pilot-card{border-top:1px solid var(--line,#a3bac5);padding-top:16px;margin-top:14px}'+
+ '[data-adm-m03-pilot] .pilot-answer{border-left:3px solid #19a9b2;padding:10px 14px;margin:12px 0;background:color-mix(in srgb,#19a9b2 8%,transparent)}'+
+ '[data-adm-m03-pilot] .pilot-list{display:grid;gap:9px;margin:12px 0}'+
+ '[data-adm-m03-pilot] .pilot-list button{text-align:left;width:100%}'+
+ '[data-adm-m03-pilot] .pilot-count{font-size:.82rem;color:var(--muted,inherit)}'+
+ '[data-adm-m03-pilot] [hidden]{display:none!important}';
+ panel.append(style);
+ const shell=document.createElement('div');shell.className='pilot-box';panel.append(shell);
+ original.before(panel);
+ let mode='learn',index=0,revealed=false,notice='';
+ const due=i=>!state[i]?.due||Number(state[i].due)<=Date.now();
+ const fmt=t=>new Date(t).toLocaleDateString('pt-BR');
+ const assessed=()=>cards.filter((_,i)=>state[i]?.due).length;
+ const hard=()=>cards.filter((_,i)=>state[i]?.rating==='hard'||state[i]?.rating==='unsure').length;
+ function draw(){
+  const c=cards[index],n=cards.length,dueCount=cards.filter((_,i)=>due(i)).length;
+  shell.innerHTML='<div class="pilot-kicker">BASE COMPLETA · PILOTO M03</div><div class="pilot-title">Revisão inteligente</div><p class="pilot-sub">Aprenda, recorde sem consultar e revise no momento certo.</p>'+
+   '<div class="pilot-row" role="group" aria-label="Modo de estudo">'+[['learn','Aprender'],['recall','Revisar'],['due','Pendências'],['eve','Véspera'],['before','Ver antes']].map(([id,title])=>'<button type="button" data-pilot-mode="'+id+'" aria-pressed="'+(mode===id)+'">'+title+'</button>').join('')+'</div>'+
+   (mode==='before'?'<p class="pilot-sub">Visual original abaixo, sem os novos recursos. Selecione Aprender para voltar.</p>':
+   '<div class="pilot-count" role="status">'+assessed()+' de '+n+' capítulos avaliados · '+dueCount+' para revisar · '+hard()+' com dificuldade</div>'+
+   (!storageOK?'<p>Armazenamento indisponível. As avaliações duram apenas nesta abertura.</p>':'')+
+   (mode==='learn'?'<div class="pilot-card"><strong>Comece pelo conteúdo original</strong><p>Leia os capítulos e observe as imagens. Ao terminar um capítulo, teste a memória no modo Revisar. O texto e o check original permanecem abaixo.</p><div class="pilot-row"><button type="button" class="pilot-primary" data-pilot-action="study">Começar recuperação ativa</button><button type="button" data-pilot-action="read">Ir ao conteúdo</button></div></div>':
+   mode==='recall'?'<div class="pilot-card"><div class="pilot-count">Capítulo '+(index+1)+' de '+n+' · '+esc(c[0])+'</div><p><strong>'+esc(c[1])+'</strong></p><p class="pilot-sub">Tente responder com suas palavras antes de revelar.</p><button type="button" class="pilot-primary" data-pilot-action="reveal" aria-expanded="'+revealed+'">'+(revealed?'Ocultar resposta':'Revelar resposta')+'</button>'+
+    (revealed?'<div class="pilot-answer">'+esc(c[2])+'</div><p class="pilot-sub">Como foi sua resposta?</p><div class="pilot-row"><button type="button" data-pilot-rate="hard">Não lembrei</button><button type="button" data-pilot-rate="unsure">Lembrei parcialmente</button><button type="button" data-pilot-rate="good">Lembrei bem</button></div>':'')+
+    '<div class="pilot-row"><button type="button" data-pilot-action="prev" '+(index===0?'disabled':'')+'>Anterior</button><button type="button" data-pilot-action="chapter">Consultar capítulo</button><button type="button" data-pilot-action="next" '+(index===n-1?'disabled':'')+'>Próximo</button></div><div class="pilot-count">'+(state[index]?.due?'Próxima revisão: '+fmt(state[index].due):'Ainda não avaliado')+'</div></div>':
+   mode==='due'?'<div class="pilot-card"><strong>Revisões e dificuldades</strong><p class="pilot-sub">Selecione um capítulo. As datas são sugestões adaptadas à sua autoavaliação.</p><div class="pilot-list">'+cards.map((row,i)=>'<button type="button" data-pilot-index="'+i+'"><strong>'+String(i+1).padStart(2,'0')+' · '+esc(row[0])+'</strong><br><span class="pilot-count">'+(!state[i]?.due?'Primeira prática':due(i)?'Revisar hoje':'Próxima: '+fmt(state[i].due))+(state[i]?.rating==='hard'||state[i]?.rating==='unsure'?' · Reforçar':'')+'</span></button>').join('')+'</div></div>':
+   '<div class="pilot-card"><strong>Pontos essenciais para a prova</strong><div class="pilot-list">'+cards.map((row,i)=>'<div><strong>'+String(i+1).padStart(2,'0')+' · '+esc(row[0])+'</strong><br>'+esc(row[3])+'</div>').join('')+'</div><div class="pilot-answer"><strong>Anulação × revogação × convalidação</strong><br>Ilegalidade × mérito × vício sanável.</div><details><summary>Glossário rápido</summary><p><b>Motivo:</b> fundamento de fato e de direito. <b>Motivação:</b> exposição das razões. <b>Decadência:</b> limite temporal ao exercício de um poder jurídico, nas condições legais.</p></details></div>')+
+   '<p class="pilot-count">Avaliação pessoal, não certificado de domínio. Dados apenas neste navegador de teste.</p>')+
+   '<div class="pilot-count" role="status" aria-live="polite">'+esc(notice)+'</div>';
+ }
+ shell.addEventListener('click',e=>{
+  const btn=e.target.closest('button');if(!btn||!shell.contains(btn)||btn.disabled)return;
+  const d=btn.dataset;notice='';
+  if(d.pilotMode){mode=d.pilotMode;revealed=false}
+  else if(d.pilotIndex!==undefined){index=Number(d.pilotIndex);mode='recall';revealed=false}
+  else if(d.pilotRate&&revealed&&mode==='recall'){
+   const old=state[index]||{},level=d.pilotRate==='good'?Math.min(intervals.length-1,Math.max(-1,Number.isInteger(old.level)?old.level:-1)+1):0;
+   const days=d.pilotRate==='good'?intervals[level]:1;
+   state[index]={rating:d.pilotRate,level:d.pilotRate==='good'?level:-1,due:Date.now()+days*86400000};save();
+   notice='Avaliação registrada. Próxima revisão em '+days+(days===1?' dia.':' dias.');
+   revealed=false;
+  }else if(d.pilotAction==='study'){mode='recall';index=Math.max(0,cards.findIndex((_,i)=>due(i)));revealed=false}
+  else if(d.pilotAction==='read'){original.scrollIntoView({block:'start'});return}
+  else if(d.pilotAction==='chapter'){const h=[...original.querySelectorAll('h2')].find(h=>h.textContent.trim().startsWith(String(index+1).padStart(2,'0')+' '));(h||original).scrollIntoView({block:'start'});return}
+  else if(d.pilotAction==='reveal'){revealed=!revealed}
+  else if(d.pilotAction==='prev'){index=Math.max(0,index-1);revealed=false}
+  else if(d.pilotAction==='next'){index=Math.min(cards.length-1,index+1);revealed=false}
+  draw();
+  const target=d.pilotMode?shell.querySelector('[data-pilot-mode="'+mode+'"]'):d.pilotAction==='reveal'?shell.querySelector('[data-pilot-action="reveal"]'):null;
+  target?.focus({preventScroll:true});
+ });
+ draw();
+}
+
 async function open(uid,kind,jump,sectionNumber){if(g.BCQuestionsRemoved)jump=false;
  if(!INDEX[uid])return;
  close();
@@ -158,6 +243,7 @@ async function open(uid,kind,jump,sectionNumber){if(g.BCQuestionsRemoved)jump=fa
   const body=reader.show(o,content,buildToc,Number(localStorage.getItem(k(uid,kind,'scroll'))||0),onScroll);
   body.querySelector('.bc-native-article').classList.add('adm-apostila');
   if(kind==='complete')setupCompleteChecks(uid,body);
+  if(kind==='summary'&&num(uid)===3)mountAdmM03Pilot(body);
   if(kind==='complete'&&sectionNumber)requestAnimationFrame(()=>requestAnimationFrame(()=>{if(active!==session)return;const h=sessionHeadings(body)[sectionNumber-1];h?.scrollIntoView({block:'start'})}));
   if(jump)requestAnimationFrame(()=>requestAnimationFrame(()=>{if(active!==session)return;const hs=[...body.querySelectorAll('h1,h2,h3')],q=hs.find(h=>/^(?:\d+\s*)?quest(?:ões|ao)\b/i.test(h.textContent.trim()))||hs.find(h=>/questões internas|questões de fixação/i.test(h.textContent))||body.querySelector('details.question');q?.scrollIntoView({block:'start'})}));
   localStorage.setItem('central-v6:last',JSON.stringify({topicUid:uid,title:`Direito Administrativo · Módulo ${d.number} · ${d.title}`,at:Date.now()}));
