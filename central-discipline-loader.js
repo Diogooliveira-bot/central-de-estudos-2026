@@ -203,21 +203,19 @@ function registerTransitoSubject(){
  return true;
 }
 function installTransitoStudyRoute(){
- const original=global.openInternal;
- if(typeof original!=='function'||original.__transitoNativeRoute)return false;
- const wrapped=function(url,title,button){
-  const value=String(url||'');
-  if(/^(?:\.\/)?modules\/transito\/index\.html(?:[?#]|$)/.test(value)){
-   const launch=()=>global.TransitoNative?.routeFromUrl(value)??false;
-   if(!isReady('transito')){
-    load('transito').then(launch).catch(error=>console.error('[Legislação de Trânsito]',error));
-    return false;
-   }
-   if(launch())return false;
-  }
-  return original.apply(this,arguments);
- };
- wrapped.__transitoNativeRoute=true;global.openInternal=wrapped;return true;
+ if(global.__centralTransitoStudyClickRoute)return;
+ global.__centralTransitoStudyClickRoute=true;
+ document.addEventListener('click',event=>{
+  const link=event.target?.closest?.('a[onclick]');
+  const code=link?.getAttribute('onclick')||'';
+  if(!code.includes('modules/transito/index.html'))return;
+  const at=code.indexOf('module='),tail=at<0?'':code.slice(at+7);
+  const moduleId=tail.match(/^[a-z0-9-]+/i)?.[0]||'ctb-01';
+  event.preventDefault();event.stopImmediatePropagation();
+  const open=()=>global.TransitoNative?.open({moduleId})??false;
+  if(!isReady('transito'))load('transito').then(open).catch(error=>console.error('[Legislação de Trânsito]',error));
+  else open();
+ },true);
 }
 if(document.documentElement.dataset.centralReady==='true')setTimeout(registerTransitoSubject,0);
 else document.addEventListener('central:ready',registerTransitoSubject,{once:true});
