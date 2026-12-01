@@ -607,3 +607,9 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Ajustados Revisão Guiada/Conteúdo Completo nas fontes canônica e de projeção. Não foram modificados tipos penais, questões ou outras áreas.
 - Fonte oficial: CTB compilado, art. 291, § 1º, III — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
 - **Checkpoint:** fonte e projeção M20 e este registro no lote; M20 segue em preparação.
+
+## Correção normativa complementar — M08 / motor elétrico auxiliar (30/11/2026)
+- A leitura atualizada da disciplina de modificações veiculares encontrou a Resolução CONTRAN nº 1.021/2026, que aprova a Deliberação nº 276/2026 e altera a Res. 916/2022. M08 agora explica, na Revisão Guiada e no Conteúdo Completo, a hipótese específica de instalação de motor elétrico auxiliar em caminhão/caminhão-trator produzido a partir de 1º/01/2014, sujeita à homologação compulsória e CAT do instalador, com requisitos de segurança e registro como veículo híbrido.
+- Fonte canônica/projeção sincronizadas; sem alteração em checks, questões, Lei em Dia, filtros ou outros módulos.
+- Fontes oficiais: índice de Resoluções CONTRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran ; Deliberação CONTRAN nº 276/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/deliberacoes/Deliberacao2762025.pdf
+- **Checkpoint:** M08 RG/CC em ambos os arquivos fonte/projeção e este registro neste lote. M08 segue em preparação.
