@@ -78,6 +78,55 @@ async function startPreviewDemo(res) {
     { 'Set-Cookie': sessionCookie(token, ttl) });
 }
 
+
+/** One-time sign-in for fixed synthetic fixtures in the isolated communication preview.
+ * Never accepts a user-supplied identity, uses the normal signed session, and never runs on production.
+ */
+function communicationPreviewAccessEnabled(env=process.env){
+  if(env.VERCEL_ENV!=='preview'||env.VERCEL_GIT_COMMIT_REF!=='codex/central-comunicacao-alunos'||
+     env.BC_PREVIEW_NEON_GUARD!=='YES'||env.BC_COMMUNICATION_PREVIEW_ISOLATED!=='YES'||
+     String(env.AUTH_SECRET||'').length<32)return false;
+  try{
+    const url=new URL(env.DATABASE_URL||'');
+    return ['postgres:','postgresql:'].includes(url.protocol)&&
+      url.hostname===String(env.BC_PREVIEW_NEON_EXPECTED_HOST||'')&&url.hostname.endsWith('.neon.tech')&&
+      url.pathname==='/bc_communication_test'&&url.username==='bc_communication_test_app';
+  }catch{return false;}
+}
+async function communicationPreviewAccess(req,res){
+  if(!communicationPreviewAccessEnabled())return send(res,404,{error:'Prévia indisponível'});
+  if(req.method==='GET'){
+    res.statusCode=200;
+    res.setHeader('Content-Type','text/html; charset=utf-8');
+    res.setHeader('Cache-Control','private, no-store');
+    res.setHeader('Referrer-Policy','no-referrer');
+    res.setHeader('X-Robots-Tag','noindex, nofollow');
+    res.end('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Base Completa | Homologação privada</title><body style="font:16px system-ui;background:#f5f7fa;color:#16334d;margin:0;padding:24px"><main style="max-width:460px;margin:12vh auto;background:white;border-radius:16px;padding:24px"><h1 style="font-size:24px">Prévia da Comunicação</h1><p>Ambiente isolado, somente com dados fictícios. Nenhuma mensagem real será enviada.</p><button id="enter" style="padding:12px 16px;background:#173b5d;color:white;border:0;border-radius:9px;font:inherit;cursor:pointer">Abrir a prévia</button><p id="status" role="status"></p></main><script>(function(){const token=new URLSearchParams(location.hash.slice(1)).get("token")||"";history.replaceState(null,"",location.pathname+location.search);const b=document.getElementById("enter"),s=document.getElementById("status");if(!/^[a-f0-9]{64}$/.test(token)){b.disabled=true;s.textContent="Link inválido ou incompleto.";return}b.onclick=async function(){b.disabled=true;s.textContent="Validando link…";try{const r=await fetch(location.pathname+location.search,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({token}),cache:"no-store"});const d=await r.json();if(!r.ok)throw Error(d.error||"Acesso indisponível");location.replace(d.next)}catch(e){s.textContent=e.message;b.disabled=false}}})();</script></body></html>');
+    return;
+  }
+  if(req.method!=='POST')return send(res,405,{error:'Método inválido'});
+  if(!sameOriginRequest(req))return send(res,403,{error:'Origem inválida'});
+  const body=await readJsonBody(req);
+  if(typeof body?.token!=='string'||!/^[a-f0-9]{64}$/.test(body.token))return send(res,400,{error:'Link inválido'});
+  const hash=crypto.createHash('sha256').update(body.token,'utf8').digest('hex');
+  const sql=database();
+  const [identity]=await sql`SELECT current_database() AS db,current_user AS role`;
+  if(identity?.db!=='bc_communication_test'||identity?.role!=='bc_communication_test_app')return send(res,403,{error:'Banco de testes não confirmado'});
+  const rows=await sql`WITH claimed AS (
+    UPDATE public.central_preview_access_tokens t SET used_at=NOW()
+     FROM public.central_users u WHERE t.token_hash=${hash} AND t.used_at IS NULL AND t.expires_at>NOW()
+       AND t.user_id=u.user_id AND u.active=TRUE
+       AND ((u.user_id='00000000-0426-4000-8000-000000000001' AND u.email='admin-pr426@example.invalid' AND u.role='admin')
+         OR (u.user_id='00000000-0426-4000-8000-000000000002' AND u.email='aluno-a-pr426@example.invalid' AND u.role='aluno'))
+     RETURNING t.user_id
+  ) SELECT u.user_id,u.name,u.email,u.role,u.active,u.session_version,u.created_at,u.updated_at,u.last_login
+    FROM claimed JOIN public.central_users u USING(user_id)`;
+  if(!rows.length)return send(res,401,{error:'Link vencido, inválido ou já utilizado'});
+  const ttl=3600,token=createSessionToken(rows[0],ttl);
+  return send(res,200,{ok:true,next:rows[0].role==='admin'?'/usuarios.html':'/central-v119.html'},
+    {'Set-Cookie':sessionCookie(token,ttl),'Referrer-Policy':'no-referrer'});
+}
+
 function send(res, status, body, extraHeaders = {}) {
   res.statusCode = status;
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
@@ -265,6 +314,7 @@ export default async function handler(req, res) {
     const action = String(req.query?.action || '').toLowerCase();
     if (req.method === 'POST' && !sameOriginRequest(req)) return send(res, 403, { error: 'Origem da requisição não permitida' });
 
+    if (action === 'communication-preview-access') return await communicationPreviewAccess(req,res);
     if (action === 'admin-public-signups') return await handleAdminPublicSignups(req, res);
     if (action === 'free-signup' && req.method === 'POST') return await handleFreeSignup(req, res);
     if (action === 'free-signup-contact' && ['GET','POST'].includes(req.method)) return await handleFreeSignupContactPreferences(req, res);
