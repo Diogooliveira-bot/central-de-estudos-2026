@@ -747,3 +747,12 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 ### Correção de metadados do checkpoint M31
 - Corrigida a lista de artigos no campo `legalScope.articles` e no parágrafo de auditoria: o M31 trata de CTB arts. 123, § 1º, 126, 176–178, 230, VIII, 240 e 279-A; referências aos arts. 67-A–67-E e 74–79 não pertencem a este módulo. O corpo pedagógico permanece inalterado por esta correção.
 - Fonte e projeção M31 sincronizadas novamente; checkpoint corrigido na mesma PR.
+
+
+## Lote M32 — capacetes, retenção infantil e vagas especiais (01/12/2026)
+- Conferidos CTB arts. 54–55, 64, 168, 181–182 e 244; Res. 940/2022, 819/2021, 965/2022 e 1.012/2024; parâmetros de classificação da Res. 996/2023; e a Res. 1.022/2026 para quadriciclos. Índice oficial não indica revogação das Resoluções 819/2021 ou 940/2022.
+- Confirmadas as regras de viseira/óculos, viseira cristal à noite, proibição de película e exceção de capacete para triciclo/quadriciclo com cabine fechada. A Res. 1.022/2026 foi acrescentada como referência de segurança/circulação dos quadriciclos, sem confundi-la com capacete ou afirmar que revogou a 940/2022.
+- Validada a faixa de aplicação do art. 64 e da Res. 819, inclusive dispensa das exigências específicas de DRC até 7 anos e meio nos veículos listados; credenciais físicas/digitais para vagas especiais e validade transitória das antigas credenciais sem prazo até 31/05/2027 conforme a Res. 1.012/2024.
+- Metadados de escopo e referências atualizados; fonte/projeção sincronizadas. Nenhuma questão, Lei em Dia, imagem ou filtro criado; AMC/GMF e produção não alterados.
+- M32 continua em preparação até cotejar cada ficha do MBFT dos arts. 168, 181–182 e 244, além do teste global da projeção.
+- **Checkpoint M32:** conteúdo e progresso salvos nesta rodada da PR #425.
