@@ -808,3 +808,11 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Incluída referência curta em Revisão Guiada e Conteúdo Completo do M14 e M18. O tratamento detalhado dos procedimentos permanece no M28, evitando repetição.
 - Fonte/projeção atualizadas nos dois módulos. Fonte oficial: https://www.gov.br/transportes/pt-br/assuntos/transito/noticias/2026/copy_of_08/contran-atualiza-regras-da-lei-seca-e-procedimentos-de-fiscalizacao .
 - Checkpoint M14/M18 salvo; nenhuma questão, Lei em Dia, imagem ou filtro criado. AMC/GMF preservados; produção inalterada.
+
+
+## Revisão M11 — habilitação (01/12/2026)
+- Conferidos os arts. 140–160 do CTB, a Resolução CONTRAN nº 1.020/2025 (arts. 48–51 sobre PPD e expedição automática da CNH/ACC) e as Leis nº 15.428/2026 e 15.503/2026 citadas no módulo.
+- Mantida a correção já recuperada na fonte canônica: CNH/ACC substitui automaticamente a PPD ao final de um ano; eventual confirmação posterior de infração impeditiva gera o tratamento administrativo subsequente previsto na resolução, sem ensinar suspensão obrigatória da expedição enquanto o processo estiver pendente.
+- Normalizados título, URL, data e escopo das fontes oficiais e incluída a Res. 1.020/2025 nas referências visíveis de RG/CC. Fonte/projeção sincronizadas; 4 capítulos em cada modo.
+- Fontes oficiais: CTB compilado; Resolução CONTRAN nº 1.020/2025, https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf ; Leis nº 15.428/2026 e 15.503/2026.
+- Checkpoint M11 salvo na PR #425, sem alterações nos modos fora do escopo.
