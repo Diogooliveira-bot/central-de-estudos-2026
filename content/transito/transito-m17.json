@@ -4,10 +4,21 @@
   "title": "Penalidades",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-01",
   "status": "in_preparation",
   "sources": [
-    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "arts. 256 a 268-A"
+    },
+    {
+      "title": "Lei nº 15.428/2026 — alteração do art. 268-A, § 7º, do CTB",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15428.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "RNPC e renovação automática, nos limites do dispositivo"
+    }
   ],
   "legalScope": {
     "articles": [
@@ -46,7 +57,7 @@
     {
       "id": "ctb-17-cap-01",
       "title": "Espécies, responsáveis e valores",
-      "html": "<section><h3>Espécies, responsáveis e valores</h3><p>Art. 256 enumera penalidades: advertência por escrito, multa, suspensão, cassação da CNH/PPD, cassação da Permissão, e frequência obrigatória em curso de reciclagem. Penalidade é consequência sancionatória, diferente de medida administrativa imediata. O art. 257 atribui responsabilidade ao condutor, proprietário, embarcador ou transportador conforme a infração; deveres de conservação/regularização pertencem ao proprietário, e conduta de direção ao condutor. Multa é classificada em quatro níveis no art. 258 e recebe valor atualizado por norma legal; pontos conforme art. 259 e regras de atribuição.</p><p><strong>Para resolver:</strong> identifique quem tinha o dever legal e separe penalidade, medida administrativa, natureza da infração, valor e pontos.</p><p><strong>Referências:</strong> A responsabilidade não é solidária de modo indistinto: art.257 distribui deveres e prevê comunicação/identificação de condutor. Proprietário responde por regularidade, conservação e características; condutor responde por atos na direção; embarcador/transportador respondem em hipóteses de peso/carga nos termos legais. Art.258 fixa natureza leve, média, grave e gravíssima e valores-base; fatores multiplicadores decorrem de previsão específica. Art.259 prevê pontuação (3,4,5,7) e exceções de pontuação em infrações que geram suspensão específica ou cometidas por pessoa jurídica sem identificação do condutor. Referências: CTB, arts. 256–260. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "html": "<section><h3>Espécies, responsáveis e valores</h3><p>Art. 256 enumera penalidades: advertência por escrito, multa, suspensão, cassação da CNH, cassação da Permissão para Dirigir, e frequência obrigatória em curso de reciclagem. Penalidade é consequência sancionatória, diferente de medida administrativa imediata. O art. 257 atribui responsabilidade ao condutor, proprietário, embarcador ou transportador conforme a infração; deveres de conservação/regularização pertencem ao proprietário, e conduta de direção ao condutor. Multa é classificada em quatro níveis no art. 258 e recebe valor atualizado por norma legal; pontos conforme art. 259 e regras de atribuição.</p><p><strong>Para resolver:</strong> identifique quem tinha o dever legal e separe penalidade, medida administrativa, natureza da infração, valor e pontos.</p><p><strong>Referências:</strong> A responsabilidade não é solidária de modo indistinto: art.257 distribui deveres e prevê comunicação/identificação de condutor. Proprietário responde por regularidade, conservação e características; condutor responde por atos na direção; embarcador/transportador respondem em hipóteses de peso/carga nos termos legais. Art.258 fixa natureza leve, média, grave e gravíssima e valores-base; fatores multiplicadores decorrem de previsão específica. Art.259 prevê pontuação (3,4,5,7) e exceções de pontuação em infrações que geram suspensão específica ou cometidas por pessoa jurídica sem identificação do condutor. Referências: CTB, arts. 256–260. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
         "A responsabilidade não é solidária de modo indistinto: art.257 distribui deveres e prevê comunicação/identificação de condutor. Proprietário responde por regularidade, conservação e características; condutor responde por atos na direção; embarcador/transportador respondem em hipóteses de peso/carga nos termos legais. Art.258 fixa natureza leve, média, grave e gravíssima e valores-base; fatores multiplicadores decorrem de previsão específica. Art.259 prevê pontuação (3,4,5,7) e exceções de pontuação em infrações que geram suspensão específica ou cometidas por pessoa jurídica sem identificação do condutor. Referências: CTB, arts. 256–260."
       ]
