@@ -631,3 +631,10 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Testes após o lote M09: `npm test` — 602 testes, 601 aprovados, 0 falhas, 1 ignorado; `npm run verificar` — aprovado, 1.425 JS, 3 páginas principais e 450 referências; `npm run security:static` — aprovado em 2.783 arquivos; `git diff --check` — aprovado; JSON parse dos 66 arquivos de módulos — aprovado.
 - A API do GitHub confirmou que os SHAs 883209f e 5307a6f não existem no repositório; `git cat-file` também confirmou que não estão nos objetos locais.
 - **Checkpoint:** alterações do M09 e este relatório salvos localmente e sincronizados na branch da PR #425. A PR continua aberta, em rascunho e mergeable; workflows de CI do HEAD ainda aparecem enfileirados. Prévia integrada sem login continua bloqueada pelo limite diário da Vercel. Sem produção.
+
+## Ajuste de precisão e fechamento de conteúdo — M33 (30/11/2026)
+- No cotejo da Lei nº 5.970/1973, ajustado RG e Conteúdo Completo para não sugerir que a existência de feridos seja condição autônoma para a remoção dos veículos. A redação separa a remoção imediata de pessoas lesionadas da condição expressa dos veículos (estar no leito da via pública e prejudicar o tráfego) e lembra que, sem vítima, o art. 178 do CTB também incide quando a retirada for necessária à segurança e à fluidez.
+- Os três capítulos de RG e os três de CC do M33 mantêm os títulos e escopo originais. HTML validado sem aninhamento inválido de parágrafos; arquivo fonte e projeção sincronizados. Checklists/questões existentes não foram criados ou alterados.
+- Fontes primárias conferidas: Lei nº 5.970/1973 — https://legis.senado.leg.br/norma/547846/publicacao/15644181 ; CTB — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; CPP — https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm .
+- M33 RG/CC considerado finalizado quanto ao escopo desta etapa; o módulo segue em preparação para a homologação geral do projeto.
+- **Checkpoint:** M33 fonte, projeção e este registro salvos localmente; sincronização na PR #425 após o commit.
