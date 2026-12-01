@@ -638,3 +638,9 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Fontes primárias conferidas: Lei nº 5.970/1973 — https://legis.senado.leg.br/norma/547846/publicacao/15644181 ; CTB — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; CPP — https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm .
 - M33 RG/CC considerado finalizado quanto ao escopo desta etapa; o módulo segue em preparação para a homologação geral do projeto.
 - **Checkpoint:** M33 fonte, projeção e este registro salvos localmente; sincronização na PR #425 após o commit.
+
+## Correção de sincronização — M11 fonte canônica (30/11/2026)
+- A checagem automatizada de paridade entre os 33 arquivos-fonte e suas projeções encontrou que o Conteúdo Completo e um capítulo de Revisão Guiada do M11 já continham a formulação corrigida da Resolução CONTRAN nº 1.020/2025 na projeção, mas a fonte canônica preservava texto anterior.
+- Recuperado no arquivo-fonte o texto da projeção em RG e CC: CNH/ACC é expedida automaticamente ao fim do prazo da PPD mesmo sem decisão administrativa definitiva; se a decisão posterior confirmar infração impeditiva, o documento é cancelado de ofício e o processo deve ser reiniciado. Mantido o aprofundamento canônico sobre requisitos das categorias C/D/E, exames e validade; fonte e projeção agora coincidem nas 240 seções RG/CC.
+- Não foi necessário recuperar os SHAs informados (não encontrados); esta correção foi reconstruída com segurança a partir da projeção versionada na própria branch e do cotejo normativo já registrado.
+- **Checkpoint:** M11 canônico e este relatório. Validação de paridade: 240/240 seções idênticas entre fonte e projeção; sem alterações AMC/GMF.
