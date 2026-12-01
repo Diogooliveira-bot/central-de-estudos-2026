@@ -35,3 +35,26 @@ O modelo genérico evita transferir nome, e-mail ou dados pedagógicos. A identi
 3. Integração autenticada com o Léo existente: identidade, webhooks verificados, janela de atendimento, templates, handoff humano e caixa de entrada.
 4. Consentimento e descadastro por canal, preferências, CRM, automações e campanhas segmentadas com revisão, limites e relatórios.
 5. Testes ponta a ponta e revisão de segurança, LGPD e custos antes de qualquer ativação real.
+
+
+## Etapa 2 — avisos internos, histórico e base do Léo
+
+### Código
+- Aviso individual de administrador para aluno ativo, texto e link opcional da Base.
+- Notificações no menu Mais/sidebar, lista com não lidas primeiro, contador e confirmação explícita de leitura.
+- Histórico no cartão do aluno: aviso registrado/lido; WhatsApp preparado (não implica enviado).
+- Idempotência por identificador de evento; autorização por papel e destinatário; exclusão em cascata com a conta.
+- Histórico guarda somente metadados do WhatsApp, não número ou texto externo. Avisos internos são texto simples. Até 100 eventos por consulta; paginação e política de retenção ficam pendentes.
+- Links de avisos internos aceitam somente HTTPS nos dois domínios da Base, sem query/hash nem caminhos administrativos ou de autenticação. Catálogo de links profundos será tratado depois.
+- Sem novo endpoint público ou função Vercel. A API existente exige sessão e mesma origem em POST.
+- BC_INTERNAL_COMMUNICATION_ENABLED=true habilita as novas ações em produção. Em preview, exige também BC_COMMUNICATION_PREVIEW_ISOLATED=YES, somente após confirmar banco exclusivo, com contas sintéticas. O modo demo não grava eventos. A DDL é criada sob demanda quando habilitada; não foi executada no Neon de produção.
+- Para testar: node --test tests/admin-communication-unit.mjs tests/communication-events-unit.mjs tests/leo-bridge-auth-unit.mjs. Executar também npm test e testes de navegador com usuários sintéticos.
+
+### Integração real do Léo — descoberta e contrato
+O Léo instalado é um serviço local Windows/Node.js, com WhatsApp Web (whatsapp-web.js/Chromium), conforme documentação anterior; não foi localizado um repositório remoto do serviço e a versão atual precisa ser confirmada no computador. O adaptador Meta da etapa 1 continua opcional, desabilitado; não assumir que é compatível com o transporte existente. Preferir transporte oficial para automações comerciais e validar políticas do provedor antes de ativar qualquer envio.
+
+Arquitetura: conexão HTTPS iniciada pelo Léo, sem expor portas do computador. Central persiste eventos em outbox; serviço local consulta eventos autorizados, adquire lease, confirma resultados e sinaliza disponibilidade. Se offline, fila fica pendente. Não armazenar credenciais da IA no painel nem enviar dados pedagógicos desnecessários.
+
+Base implementada em lib/leo-bridge-auth.js: assinatura HMAC-SHA256 com escopo, timestamp em milissegundos, nonce UUID e SHA-256 do corpo bruto. Canonical: BC-LEO-V1 + quebra de linha + escopo + timestamp + nonce + digest, separados por quebra de linha. Chave aleatória de 32 bytes em hexadecimal somente server-side (BC_LEO_BRIDGE_HMAC_KEY); flag BC_LEO_BRIDGE_ENABLED desativada por padrão. Não montar rota antes da persistência de nonces com unicidade, identidade do serviço, autorização por escopo e limites de requisição; assinatura isolada não impede replay.
+
+Escopos previstos: leo:outbox:claim, leo:outbox:ack e leo:heartbeat. Não há endpoint acessível nem conexão estabelecida. A próxima fase deve implementar outbox transacional, leases atômicos, retries limitados, registro de estado, proteção contra replay, deduplicação local, confirmação sem duplicar envio e tratamento explícito de entrega desconhecida. Só então adaptar o serviço Windows em ambiente de teste. Handoff, caixa de entrada e IA continuam pendentes.
