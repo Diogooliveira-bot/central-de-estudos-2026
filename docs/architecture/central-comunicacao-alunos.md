@@ -58,3 +58,26 @@ Arquitetura: conexão HTTPS iniciada pelo Léo, sem expor portas do computador. 
 Base implementada em lib/leo-bridge-auth.js: assinatura HMAC-SHA256 com escopo, timestamp em milissegundos, nonce UUID e SHA-256 do corpo bruto. Canonical: BC-LEO-V1 + quebra de linha + escopo + timestamp + nonce + digest, separados por quebra de linha. Chave aleatória de 32 bytes em hexadecimal somente server-side (BC_LEO_BRIDGE_HMAC_KEY); flag BC_LEO_BRIDGE_ENABLED desativada por padrão. Não montar rota antes da persistência de nonces com unicidade, identidade do serviço, autorização por escopo e limites de requisição; assinatura isolada não impede replay.
 
 Escopos previstos: leo:outbox:claim, leo:outbox:ack e leo:heartbeat. Não há endpoint acessível nem conexão estabelecida. A próxima fase deve implementar outbox transacional, leases atômicos, retries limitados, registro de estado, proteção contra replay, deduplicação local, confirmação sem duplicar envio e tratamento explícito de entrega desconhecida. Só então adaptar o serviço Windows em ambiente de teste. Handoff, caixa de entrada e IA continuam pendentes.
+
+
+## Etapa 3 — ponte operacional e fila de alertas
+
+Implementada a API de serviço em /api/auth?bc_api=leo-bridge, desabilitada por padrão. Uma identidade local provisionada, chave HMAC exclusiva, assinatura do escopo e do corpo bruto (campo rawBody do envelope JSON), timestamp de dois minutos, nonce persistente por dez minutos, limite de 60 chamadas/minuto. Não cria função adicional Vercel. A autenticação de alunos não dá acesso à ponte.
+
+A fila materializa os eventos de cadastro público já confirmados a partir da auditoria gravada atomicamente com a criação do aluno. Só considera alunos ativos cadastrados a partir do horário de ativação e nas últimas 24h. O ID do evento é determinístico e único. A tabela não contém telefone ou texto do alerta. Não é uma outbox gravada na mesma transação; usa o registro de auditoria como fonte persistente, materializado na consulta do painel ou do worker. Alertas anteriores à ativação ou com mais de 24h são ignorados deliberadamente. A exclusão da conta apaga seus eventos.
+
+Fluxo: claim reserva 60s; begin concede uma única autorização para transportar, com prazo de cinco minutos; ack registra sent (aceitação reportada pelo adaptador), simulated ou unknown. Somente leases que ainda não começaram podem voltar à fila, até três tentativas com atraso. Se begin foi concedido e o envio ou a confirmação falhou, fica unknown e não reenvia automaticamente. Não há comprovação de entrega/leitura, nem reenvio manual nesta etapa. A tela de usuários apresenta conexão (sinal até 90s), transporte pronto, modo simulado/real e últimos resultados.
+
+Configuração futura (não gravar segredos no Git):
+- BC_LEO_BRIDGE_ENABLED=true
+- BC_LEO_SIGNUP_ALERT_ENABLED=true
+- BC_LEO_BRIDGE_HMAC_KEY: 32 bytes aleatórios, hex, exclusivos
+- BC_LEO_ADMIN_NUMBER: DDI+DDD+telefone autorizado do administrador
+- BC_LEO_ALERTS_FROM: instante UTC ISO 8601 explícito da ativação
+- BC_LEO_REAL_SEND_APPROVED=YES somente depois de homologar transporte e número; ausente mantém simulação
+- BC_WHATSAPP_SIGNUP_ALERT_ENABLED deve estar desativada; se ambos os transportes forem habilitados, ambos ficam bloqueados.
+- Preview exige banco Neon isolado já protegido pelo guard do projeto e BC_COMMUNICATION_PREVIEW_ISOLATED=YES. Preview sempre simula e nunca retorna destino nem texto para envio.
+
+tools/leo-bridge-client.mjs é um cliente de referência Node 20+, sem inicialização automática e sem credenciais. Adaptar no computador local depois de verificar código real e transporte aprovado. Chamar tick a cada 20–30 segundos, com tratamento de exceções, primeiro sem callback. Para real, injetar sendApprovedMessage com confirmação explícita de aceitação e allowRealSend; não fazer retentativas dentro do adaptador. Não há instrução ou implementação para contornar restrições do WhatsApp. Usar transporte autorizado. O identificador do evento é o único dado relacionado ao aluno recebido pelo cliente. Nenhuma porta do PC precisa ficar exposta.
+
+Testes: node --test tests/leo-outbox-unit.mjs tests/leo-bridge-auth-unit.mjs tests/communication-events-unit.mjs tests/admin-communication-unit.mjs. Incluídos em npm test. Pendente homologação no Windows e teste ponta a ponta da API, inclusive múltiplas instâncias concorrentes no ambiente isolado. Não ativar nenhum flag ou alterar o banco de produção antes da validação. Handoff humano, recebimento de mensagens, autorização comercial por canal, outras classes de eventos, CRM e campanhas permanecem etapas seguintes.
