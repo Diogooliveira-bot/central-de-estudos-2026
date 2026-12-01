@@ -1,5 +1,5 @@
-// Teste de navegador: no tablet em pé (inclusive "versão para computador" ~1250 px, letra ampliada) todas as
-// ferramentas do menu do topo precisam estar visíveis dentro da tela, sem rolagem lateral. Conta fictícia.
+// Teste de navegador: navegação principal compacta no tablet; ferramentas secundárias ficam em Mais.
+// O painel deve permanecer acessível, sem rolagem lateral. Conta fictícia.
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
@@ -30,7 +30,8 @@ try {
     await page.waitForTimeout(600);
     const m = await page.evaluate(() => [...document.querySelectorAll('#centralSidebar [data-student-primary-nav]')].map((e) => { const r = e.getBoundingClientRect(); return { k: e.dataset.studentPrimaryNav, l: r.left, r: r.right, w: r.width, h: r.height }; }));
     const keys = m.map((x) => x.k);
-    for (const k of ['agenda', 'questoes', 'law', 'vade', 'edital', 'more']) assert.ok(keys.includes(k), `${nome}: falta ${k}`);
+    for (const k of ['home', 'agenda', 'subjects', 'more']) assert.ok(keys.includes(k), `${nome}: falta ${k}`);
+    for (const k of ['questoes', 'law', 'vade', 'edital']) assert.ok(!keys.includes(k), `${nome}: ${k} deve ficar em Mais`);
     assert.ok(!keys.includes('progress'), nome+': Progresso não deve duplicar Edital Vertical');
     assert.equal(await page.locator('[data-student-primary-nav="edital"]').getAttribute('aria-label'),'Edital Vertical');
     for (const x of m) {
@@ -43,6 +44,7 @@ try {
     await page.waitForSelector('#bcStudySupportMore', { state: 'attached', timeout: 8000 });
     await page.click('#studentMoreButton');
     await page.waitForSelector('#studentMorePanel:not([hidden])');
+    for (const k of ['questoes', 'law', 'vade', 'edital']) assert.equal(await page.locator(`#studentMorePanel .student-more-tools [data-student-primary-nav="${k}"]`).count(),1,`${nome}: ${k} disponível em Mais`);
     const painel = await page.evaluate(() => {
       const r = document.querySelector('#studentMorePanel').getBoundingClientRect();
       return {
