@@ -25,7 +25,7 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="shell">
 <header class="top">
 <div><h1>Administração de usuários</h1><p>Controle os acessos e acompanhe o progresso dos usuários da Base Completa.</p></div>
-<div class="actions"><a class="btn primary" href="#crmCenter">CRM</a><a class="btn" href="#automationCenter">Automações</a><a class="btn" href="#supportCenter">Atendimentos</a><a class="btn" href="#cadastrosPublicos">Cadastros públicos</a><a class="btn" href="#convites">Convites de alunos</a><a class="btn" href="/vade-admin.html">Controle do Vade</a><a class="btn" href="/planos.html">Gerenciar planos</a><a class="btn" href="/admin-email-ops.html">Histórico de e-mails</a><a class="btn" href="/">← Voltar à Central</a><button id="refresh">Atualizar</button><button id="logout">Sair</button></div>
+<div class="actions"><a class="btn primary" href="#crmCenter">CRM</a><a class="btn" href="#automationCenter">Automações</a><a class="btn" href="#campaignCenter">Campanhas</a><a class="btn" href="#supportCenter">Atendimentos</a><a class="btn" href="#cadastrosPublicos">Cadastros públicos</a><a class="btn" href="#convites">Convites de alunos</a><a class="btn" href="/vade-admin.html">Controle do Vade</a><a class="btn" href="/planos.html">Gerenciar planos</a><a class="btn" href="/admin-email-ops.html">Histórico de e-mails</a><a class="btn" href="/">← Voltar à Central</a><button id="refresh">Atualizar</button><button id="logout">Sair</button></div>
 </header>
 
 <section class="metrics" id="metrics">
@@ -36,6 +36,26 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="metric"><small>Com atividade</small><b>—</b><span>já enviaram progresso</span></div>
 </section>
 
+<section class="panel" id="campaignCenter" style="margin-bottom:18px" aria-labelledby="campaignTitle">
+<h2 id="campaignTitle">Campanhas segmentadas</h2>
+<p class="hint">Divulgação dentro da Central para alunos que autorizaram campanhas. Sem envio por WhatsApp ou e-mail. Limite de 100 destinatários por campanha e um aviso de campanha por aluno/dia.</p>
+<div class="row-actions" style="justify-content:flex-start"><button type="button" id="campaignRefresh">Carregar campanhas</button></div>
+<form id="campaignForm" hidden>
+<label>Título interno<input id="campaignName" maxlength="100" required placeholder="Ex.: Novos materiais GMF"></label>
+<label>Mensagem<textarea id="campaignMessage" maxlength="1500" required rows="4" style="width:100%;padding:10px" placeholder="Digite o aviso que os alunos receberão"></textarea></label>
+<label>Link da Base (opcional)<input id="campaignLink" type="url" maxlength="1000"></label>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px">
+<label>Objetivo ou edital<select id="campaignObjective"><option value="all">Todos</option></select></label>
+<label>Plano<select id="campaignPlan"><option value="all">Todos</option><option value="free">Gratuito</option><option value="premium">Premium</option><option value="unassigned">Sem plano</option></select></label>
+<label>Último login<select id="campaignActivity"><option value="all">Todos</option><option value="recent">Últimos 7 dias</option><option value="inactive">Mais de 7 dias</option><option value="never">Sem login</option></select></label>
+<label>Interesse registrado<select id="campaignStage"><option value="all">Todos elegíveis</option><option value="unclassified">Não classificado</option><option value="interested">Interesse registrado</option><option value="negotiation">Em negociação</option><option value="follow_up">Acompanhar</option></select></label>
+</div>
+<button type="submit" style="margin-top:10px">Gerar prévia</button>
+</form>
+<div id="campaignPreview" aria-live="polite"></div>
+<p id="campaignStatus" role="status" class="status" aria-live="polite"></p>
+<div id="campaignHistory" class="list"></div>
+</section>
 <section class="panel" id="automationCenter" style="margin-bottom:18px" aria-labelledby="automationTitle">
 <h2 id="automationTitle">Automações de relacionamento</h2>
 <p class="hint">Avisos internos de estudo e serviço. Regras desligadas por padrão. Execução diária prevista às 9h de Fortaleza, quando o agendamento for habilitado. Não envia WhatsApp ou e-mail.</p>
@@ -626,6 +646,62 @@ document.getElementById('inviteCopy').onclick=async function(){
  get('automationRefresh').addEventListener('click',load);
  get('automationPreview').addEventListener('click',()=>evaluate(false));
  get('automationRun').addEventListener('click',()=>evaluate(true));
+})();
+(function(){
+ const get=id=>document.getElementById(id),form=get('campaignForm'),preview=get('campaignPreview'),history=get('campaignHistory'),status=get('campaignStatus');
+ let busy=false,allowed=false,draft=null;
+ function el(tag,text,parent){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+ function api(action,body){return fetchJson('/api/study-communication?action='+action,body?{method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'})}
+ function lock(v){busy=v;get('campaignRefresh').disabled=v;for(const x of form.querySelectorAll('input,select,textarea,button'))x.disabled=v;for(const x of preview.querySelectorAll('button'))x.disabled=v||x.dataset.blocked==='1';for(const x of history.querySelectorAll('button'))x.disabled=v}
+ function resetPreview(){draft=null;preview.replaceChildren()}
+ async function refresh(){
+  if(busy)return;lock(true);
+  try{
+   const data=await api('admin-campaign-list');allowed=data.executionEnabled===true;
+   const select=get('campaignObjective'),previous=select.value;select.replaceChildren();el('option','Todos',select).value='all';
+   for(const id of data.objectives){el('option',id,select).value=id}
+   if([...select.options].some(o=>o.value===previous))select.value=previous;
+   history.replaceChildren();
+   for(const c of data.campaigns){
+    const row=el('article',null,history);row.className='user';
+    el('b',c.title,row);el('p',dt(c.created_at)+' · '+(c.status==='sent'?'Publicada':c.status==='cancelled'?'Cancelada':c.valid_preview?'Prévia aguardando confirmação':'Prévia expirada')+' · Revisados: '+c.reviewed_count+' · Registrados: '+c.posted+' · Marcados como lidos: '+c.read_count,row).className='hint';
+    if(c.status==='draft'&&c.valid_preview){
+     const b=el('button','Cancelar prévia',row);b.type='button';
+     b.addEventListener('click',async()=>{if(busy)return;lock(true);try{await api('admin-campaign-cancel',{campaignId:c.campaign_id});if(draft?.campaignId===c.campaign_id)resetPreview();status.textContent='Prévia cancelada.'}catch(e){status.textContent=e.message}finally{lock(false)}await refresh()});
+    }
+   }
+   form.hidden=false;
+   status.textContent=allowed?'Campanhas internas habilitadas.':'Somente criação de prévias; publicação bloqueada.';
+  }catch(e){allowed=false;form.hidden=true;resetPreview();history.replaceChildren();status.textContent=e.message}
+  finally{lock(false)}
+ }
+ function paint(d){
+  preview.replaceChildren();const box=el('div',null,preview);box.className='user';box.style.marginTop='12px';
+  el('b','Prévia · '+d.reviewed+' aluno(s) autorizados',box);
+  const text=el('p',d.preview.message,box);text.style.whiteSpace='pre-wrap';text.style.overflowWrap='anywhere';
+  if(d.preview.link)el('p',d.preview.link,box).style.overflowWrap='anywhere';
+  el('p','Canal: notificações internas. Prévia válida por 15 minutos. Alterações de elegibilidade podem reduzir o público.',box).className='hint';
+  const b=el('button','Confirmar publicação interna',box);b.type='button';b.dataset.blocked=allowed?'0':'1';b.disabled=!allowed;
+  b.addEventListener('click',async()=>{
+   if(busy||!allowed||draft!==d||!confirm('Publicar esta mensagem para até '+d.reviewed+' alunos autorizados?'))return;
+   lock(true);let sent=false;
+   try{const r=await api('admin-campaign-send',{campaignId:d.campaignId,confirm:true});resetPreview();status.textContent='Avisos registrados: '+r.posted+' · Excluídos na revalidação: '+r.skipped;sent=true}
+   catch(e){status.textContent=e.message}
+   finally{lock(false)}
+   if(sent){const message=status.textContent;await refresh();status.textContent=message}
+  });
+ }
+ form.addEventListener('input',resetPreview);
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();if(busy)return;
+  resetPreview();lock(true);status.textContent='Conferindo público…';
+  try{
+   draft=await api('admin-campaign-preview',{campaignId:crypto.randomUUID(),title:get('campaignName').value,message:get('campaignMessage').value,link:get('campaignLink').value,filters:{objective:get('campaignObjective').value,plan:get('campaignPlan').value,activity:get('campaignActivity').value,stage:get('campaignStage').value}});
+   paint(draft);status.textContent='Prévia criada. Revise antes de confirmar.';
+  }catch(error){status.textContent=error.message}
+  finally{lock(false)}
+ });
+ get('campaignRefresh').addEventListener('click',async()=>{resetPreview();await refresh()});
 })();
 async function refreshLeoStatus(){
   var host=document.getElementById('leoQueue'),connection=document.getElementById('leoConnection'),button=document.getElementById('leoRefresh');
