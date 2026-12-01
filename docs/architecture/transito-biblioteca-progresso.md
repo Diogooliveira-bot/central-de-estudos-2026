@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 27595)
-Total output lines: 627
-
 # Base Completa — relatório da Biblioteca Nacional de Legislação de Trânsito
 
 Data de referência: 30/11/2026 (America/Fortaleza)  
@@ -292,7 +289,159 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 ## Retomada de produção pedagógica — 30/11/2026
 
 - PR #425 e branch `codex/biblioteca-legislacao-transito-prf`; nenhuma publicação ou implantação foi realizada.
-- Tabelas individualizadas de infrações verificadas e atualizadas: M12 (74 linhas de disposi…7595 tokens truncated… a regra permanente.
+- Tabelas individualizadas de infrações verificadas e atualizadas: M12 (74 linhas de dispositivo/enquadramento), M14 (34), M15 (56) e M16 (61). Linhas incluem dispositivos revogados/vetados identificados como históricos, sem tratá-los como regra vigente. No M15, arts. 231, V e X foram corrigidos para explicitar cálculo por bloco de 200 kg ou fração e faixas de natureza, valores e pontuação; valores conferidos no CTB oficial e MBFT/SENATRAN.
+- M20 aprofundado: quadros dos arts. 291–301 e individualização dos tipos e penas dos arts. 302–312-B; diferenciados perigo concreto/abstrato, dolo/culpa, requisitos, majorantes e jurisprudência do STF (Tema 907) e STJ (Súmula 575). Corrigida a leitura do art. 312-B: afastamento do requisito do art. 44, I, do CP nos dois tipos ali indicados, sem dispensar os demais requisitos da substituição.
+- M21 ampliado com quadro dispositivo a dispositivo dos arts. 313–341, separando regras vigentes, transitórias exauridas, revogação e veto. Conferência no CTB compilado do Planalto corrigiu a classificação dos arts. 331–334, 337–339 e detalhou §§ 11–18 do art. 328, art. 330 e os indicadores do Pnatrans.
+- M33 ampliado na Revisão Guiada, com sequência de decisão, exemplo de via bloqueada/desobstruída e limites da autorização da Lei nº 5.970/1973. Referências oficiais preservadas.
+- A limpeza pedagógica removeu 19 fragmentos genéricos repetidos de capítulos M11–M15. Nenhum conteúdo de questões, Lei em Dia, artes ou filtros foi produzido ou alterado; campos existentes protegidos foram comparados com o head anterior.
+- Projeções atualizadas para os módulos-fonte alterados. Corrigido no gerador um sufixo literal `\\n` que tornava inválidos os JSONs gerados.
+- Validação executada: 33 fontes e 33 projeções parseadas; 33/33 pares sincronizados; 225 linhas nas tabelas M12/M14/M15/M16; totais estruturais do inventário ainda 389 artigos/1.117 subdivisões; questões, Lei em Dia e filtros inalterados; `git diff --check` sem erros.
+- Limite jurídico: os textos do CTB consultados e os enquadramentos enumerados acima foram cotejados com fonte oficial, mas a auditoria integral de todos os artigos/parágrafos/incisos/alíneas de M01–M21 não está concluída. O inventário permanece como fonte de cobertura estrutural, não certificação global; módulos e dispositivos não explicitamente conferidos continuam pendentes. Não se declara nenhum módulo aprovado nesta retomada.
+- CONTRAN: foram mantidos os aprofundamentos pedagógicos já adicionados a M22–M30 e M32, mas as cadeias históricas, textos integrais e anexos técnicos de M22–M32 ainda exigem cotejo oficial módulo a módulo. M31 não recebeu alteração de conteúdo nesta retomada.
+- Cópia de segurança do worktree anterior preservada em `pr425-backups` antes desta retomada. O worktree recuperado estava na base remota `745fea6`; dois commits exclusivamente locais da sessão anterior (`883209f` e `5307a6f`) não estavam presentes no armazenamento recuperado. Os materiais de AMC permanecem no worktree original sem edição. Cópia recuperável da branch validada com `git bundle verify` após o commit desta retomada; sidecar SHA-256 criado. O branch remoto foi atualizado pelo conector GitHub, pois o push HTTPS local não tinha credenciais. PR permanece aberta, em rascunho, sem merge ou publicação em produção.
+
+**Próxima ação:** continuar a auditoria jurídica M01–M21 pelos dispositivos ainda marcados como pendentes no inventário; depois cotejar integralmente as resoluções e anexos de M22–M32 e concluir a revisão de M33. Não aprovar nem publicar módulo sem conferência integral do conteúdo ensinado.
+
+
+## Retomada — integração de main e lote M31 (30/11/2026)
+
+- Recuperado o branch remoto exato `53dee122e4542bf28f2d5d17c2fa3dab7b30c56c` e preservado bundle verificável antes da integração. Um segundo bundle foi criado antes do merge.
+- Integrado `main` (`a43659c6d4d4123bc69ce3c22ff095624b4e1642`, AMC Fortaleza #424). Os únicos conflitos foram `central-v119.html` e `ui/exam-verticalized-v1.js`. A resolução manteve scripts/dados/tests de AMC e GMF de `main`, além dos grupos de carregamento, IDs canônicos e leitura de progresso de Trânsito do branch PRF. O cache do manifesto offline foi alinhado aos mesmos arquivos versionados da abertura.
+- Execução solicitada sobre os commits técnicos `883209f` e `5307a6f`: ambos não existem como objetos no checkout/histórico remoto recuperado (`git cat-file`/GitHub retornaram commit inexistente); não há alterações desses SHAs recuperáveis para reaplicar. Não foram inferidas mudanças técnicas a partir dos nomes.
+- **M31:** substituídos os textos genéricos somente em `review` e `complete`, sem criar ou modificar check, questão, Lei em Dia, arte ou filtro. Cotejados CTB compilado, Lei nº 5.970/1973, CPP art. 6º, I, Resolução CONTRAN nº 810/2020 e alteração nº 851/2021. O texto agora distingue os arts. 176/177/178, a hipótese estrita da Lei nº 5.970, os anexos e critérios de dano, efeitos de restrição, regularização de dano médio, reenquadramento de dano grande, transferência e baixa.
+- Projeções de estudo reconstruídas pelo gerador canônico; somente M31 mudou em relação ao conteúdo-fonte. Os 33 módulos permanecem em preparação; esta revisão de M31 não aprova todo o módulo CONTRAN nem substitui auditoria técnica integral dos outros atos.
+- Verificações após o merge: `npm run test:prf-verticalized` 15/15; `npm run test:concursos` 25/25; `npm run test:gmf` 31/31; `npm run security:static` sem segredo de alto risco; `npm run verificar` sem erro e com referências/versões coerentes; `npm test` 601 aprovados, 0 falhas e 1 ignorado. Os testes são automatizados de repositório; ainda falta o teste visual integrado na prévia do branch.
+- Estado da prévia: não reimplantada após merge e M31; URL antiga não deve ser apresentada como integrada ao head atual. Nenhum deployment de produção ou alteração de produção ocorreu. PR #425 segue como o único PR deste trabalho.
+- Próximos lotes pendentes: auditoria jurídica/pedagógica M01–M21; conferência integral das sucessoras, textos e anexos de M22–M30 e M32 (incluindo M31 após consolidação final); fechamento do M33; prévia integrada sem login e teste final após completar os módulos.
+
+
+## Retomada — checkpoint M22 (30/11/2026)
+- **Lote concluído nesta etapa:** revisão pedagógica do M22 em Revisão Guiada e Conteúdo Completo. A RG agora explica, em linguagem de primeiro contato, registro versus identificação, placas versus sinais gravados, diferenças entre CRV/CRLV, transferência e vistoria. O CC registra expressamente a Resolução CONTRAN nº 1.032/2026 para vistoria, além das regras já citadas da Res. 968/2022, 969/2022 e 1.027/2026.
+- Fonte oficial consultada: índice de resoluções do Ministério dos Transportes, que lista a Res. 1.027/2026 para registro/licenciamento/transferência e sua revogação das Res. 809/2020, 817/2021 e 999/2023, e a Res. 1.032/2026 sobre vistoria, revogando 941/2022 e 977/2022. O cotejo integral dos textos e anexos ainda não foi feito.
+- Fonte canônica e projeção do M22 foram sincronizadas. Verificação remota: JSON parseável; 3 capítulos em cada modo; HTML balanceado; referências presentes; Check Final preservado; sem criação de questões, Lei em Dia, imagens ou filtros; status continua `in_preparation`.
+- **Limite:** este checkpoint é aprofundamento pedagógico e atualização de referência, não auditoria jurídica integral do M22 nem aprovação do módulo. A auditoria restante de M01–M21, o cotejo integral das resoluções M22–M32, a conferência técnica e a homologação visual permanecem pendentes.
+- **Backup/checkpoint remoto:** commits sequenciais na branch para fonte/projeção: `9fb81c452ae27db4b410f40bcfdbd609de01c3b9`, `c1cee64e54c1c3cc558a9de38d6c1e1d35535125`, `e896e01025d487e114c193d7c47be187d4caabd8` e `9297f00d61df91372f0b4243db5326454ce2daa4`. A trilha do GitHub mantém cada versão recuperável; PR #425 continua aberta/em rascunho e não foi publicada em produção.
+
+
+## Correção técnica — referências de cache após integração de main (30/11/2026)
+- O workflow `Verificar a Central` executado no commit `89fca1d` falhou porque três arquivos trazidos na integração de `main` estavam com versões de cache antigas: `central-home-progress-data.js`, `central-structural-v66119/runtime.js` e `ui/exam-verticalized-v1.js`. O log também apontou ausência de `@neondatabase/serverless` no ambiente desse workflow, impedindo a conferência das disciplinas extras.
+- Correção técnica aplicada no commit `195bae48922a5b4b7befe4933d9d9187d032f3bd`: versões de referência alinhadas em `central-v119.html`, `index.html`, `sw.js` e `central-offline-files-v66172.json`. Os arquivos funcionais de progresso, runtime GMF e edital vertical foram preservados; apenas as referências de versão/cache e o identificador geral de build mudaram.
+- Checagem remota depois do commit: build geral igual entre shell, service worker e manifesto; três referências atualizadas presentes e alinhadas; fonte/projeção do M22 ainda sincronizadas; PR aberta, draft e mergeable. A execução do workflow para este novo head ainda está pendente, então o conserto não está validado pelo CI até o resultado.
+- **Backup/checkpoint remoto:** commit de árvore única `195bae48922a5b4b7befe4933d9d9187d032f3bd`, recuperável no histórico da branch. Não houve publicação em produção.
+
+
+## Lote M01 — revisão dos arts. 1º a 4º (30/11/2026)
+- Cotejadas as explicações do M01 com o CTB compilado no Planalto: alcance do Código e conceito de trânsito (art. 1º e §§ 1º–5º, com § 4º vetado), classificação de vias e regra de circunscrição (art. 2º e parágrafo único), aplicação subjetiva (art. 3º) e remissão ao Anexo I (art. 4º). As três definições de agentes usadas no módulo foram conferidas no Anexo I.
+- Ajuste pedagógico apenas na RG e no CC do capítulo 2: removidas repetições e reorganizada a explicação de vias privadas de uso coletivo, circunscrição, direito ao trânsito seguro e responsabilidade objetiva, preservando exemplos e limites jurídicos.
+- Fonte canônica e projeção foram sincronizadas. Os demais capítulos, o Check Final, o conteúdo do glossário existente e qualquer material fora de RG/CC permaneceram intactos. M01 não foi marcado como aprovado: os outros módulos M02–M21 ainda aguardam revisão, e a validação integrada do reader continua pendente.
+- Conferência estrutural remota antes do commit: JSONs válidos; capítulos sincronizados; Check Final idêntico; campos de questões e Lei em Dia não foram alterados. Fonte oficial: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **Backup/checkpoint do lote:** commit único após backup versionado no GitHub, pai `undefined`; as versões anterior e posterior dos dois JSONs e deste relatório permanecem recuperáveis no histórico da branch. Nenhuma publicação em produção.
+
+
+## Lote M02 — competências municipais e convênios (30/11/2026)
+- Revisados os seis capítulos de RG e CC (CTB, arts. 5º–25-A) contra o texto compilado do Planalto. Foi corrigida uma referência jurídica na RG que atribuía ao art. 25-A a integração municipal ao SNT: essa integração consta do art. 24, § 2º; o convênio direto pela Prefeitura, inclusive em consórcio quando não há órgão municipal executivo, está no art. 25, § 2º; o art. 25-A é hipótese distinta para agentes policiais da Câmara e do Senado, com condições próprias.
+- O CC do capítulo municipal agora separa integração, delegação por convênio, competências concorrentes/privativas e hipótese das Casas Legislativas. Também foram corrigidos fragmentos editoriais de referência à fonte oficial. Não houve alteração dos Checks, questões preexistentes, Lei em Dia, imagens ou filtros.
+- Fonte canônica e projeção sincronizadas; os 6 capítulos de cada modalidade e os checks foram conferidos estruturalmente. M02 continua em preparação; revisão global dos outros módulos e homologação do runtime permanecem pendentes.
+- Fonte oficial: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **Backup/checkpoint do lote:** commit atômico com pai `0feb800723a7bb09a4fbd23c5328c2f7e80111f5`; fonte, projeção e este relatório ficam recuperáveis na história da branch. Sem publicação em produção.
+
+
+## Lote M03 — ultrapassagens e regras de circulação (30/11/2026)
+- Conferidos os arts. 26–41 do CTB compilado para a Revisão Guiada e o Conteúdo Completo. No capítulo de preferência/ultrapassagem, o CC mencionava arts. 29–31, mas deixava sem explicação os arts. 32 e 33, embora estivessem no escopo. Também resumia de forma insuficiente o dever de quem é ultrapassado e a proteção de pedestres ao passar por transporte coletivo parado.
+- O CC e a RG agora explicam os deveres do art. 30, a cautela específica do art. 31, os locais do art. 32 e a proibição autônoma do art. 33 em interseções e proximidades. As referências foram ajustadas para os arts. 29–33. Removidas do CC do módulo as menções dispersas aos arts. 42 e 43, que pertencem ao M04, e reparados textos editoriais de referência ao Planalto.
+- Fonte e projeção sincronizadas; três capítulos por modalidade preservados. Check Final e demais campos não foram alterados. M03 permanece em preparação.
+- Fonte oficial: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **Backup/checkpoint do lote:** commit atômico com pai `c2fa302a534ae262045236f36c73ecf02d749823`; versões anterior e posterior ficam recuperáveis no histórico da branch. Sem publicação em produção.
+
+
+## Lote M04 — retenção infantil e regras de circulação (30/11/2026)
+- Conferidos os arts. 42–67 do CTB no texto compilado oficial e o capítulo de retenção infantil com a Resolução CONTRAN nº 819/2021 e seu Anexo, em fonte oficial do Ministério dos Transportes.
+- A RG foi ajustada para separar a regra central dos arts. 64, 65 e 67 e incluir o mapa básico dos dispositivos infantis. O CC agora explica categorias e faixas do Anexo, limites do fabricante, exceções para tipos de veículo, hipóteses de banco dianteiro, cintos traseiros de dois pontos e cuidados com airbag.
+- A norma distingue a dispensa das exigências de retenção (para as categorias enumeradas no art. 2º, § 2º) da regra geral do art. 64; em transporte remunerado individual, essa dispensa vale durante a prestação efetiva do serviço. O texto foi redigido com essa delimitação.
+- Fonte canônica e projeção sincronizadas, com sete capítulos em cada modalidade. Check Final e os demais campos protegidos não foram alterados; sem questões, Lei em Dia, imagens ou filtros. M04 permanece em preparação; a revisão dos outros módulos e a homologação final seguem pendentes.
+- Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Resolução CONTRAN 819/2021 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf
+- **Backup/checkpoint:** alterações registradas na branch do PR #425 em commits sequenciais da fonte, projeção e relatório. Nenhuma publicação em produção.
+
+
+## Lote M07 — atualização do art. 78 e referência ao SPVAT (30/11/2026)
+- Na leitura dos arts. 74–95 do CTB, a Revisão Guiada e o Conteúdo Completo do M07 foram conferidos contra a compilação oficial. No capítulo dos arts. 74–79, foi acrescentada a ressalva de que a redação compilada do parágrafo único do art. 78 menciona o SPVAT, enquanto a LC nº 211/2024 revogou expressamente a LC nº 207/2024.
+- A explicação evita inferir cobrança ou repasse operacional atual apenas da menção na compilação. O art. 78 caput e os demais capítulos não foram alterados nesta correção.
+- Fonte canônica e projeção sincronizadas. Checks, questões, Lei em Dia, imagens e filtros não foram alterados. M07 continua em preparação.
+- Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; LC 211/2024 — https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm
+- **Backup/checkpoint:** commits sequenciais no branch do PR #425 para os arquivos de M07 e este relatório. Sem publicação em produção.
+
+
+## Lote M10 — transporte remunerado, escolar e motofrete (30/11/2026)
+- Conferidos os arts. 130–139-B do CTB; no motofrete, também a MP nº 1.360/2026 e o Ato Declaratório CN nº 96/2026. A Revisão Guiada passou a distinguir a autorização do art. 135 para transporte remunerado de passageiros dos requisitos próprios do transporte escolar dos arts. 136–137.
+- Corrigida no Conteúdo Completo a exceção do art. 139-A, § 2º: o texto permite gás de cozinha e galões com água mineral quando transportados com auxílio de side-car, nos termos do CONTRAN; não se trata de uma exceção geral para pequenas quantidades destinadas a aquecimento/cozinha.
+- A cronologia da MP foi mantida: vigorou de 19/05 a 15/09/2026; para fatos posteriores, a explicação registra a volta prospectiva do texto permanente, com a reserva do art. 62, § 11, da Constituição para relações/atos do período, após o prazo do decreto legislativo terminar sem edição. Fontes oficiais foram adicionadas ao capítulo.
+- Fonte e projeção sincronizadas. Checks e demais campos fora de RG/CC não foram alterados. Nenhuma questão, Lei em Dia, imagem ou filtro foi produzido. M10 segue em preparação.
+- Fontes: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; MP 1.360 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1360impressao.htm ; Ato Declaratório CN 96 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/congresso/adc-96-mpv1.360.htm
+- **Backup/checkpoint:** commits sequenciais no branch existente do PR #425 para fonte, projeção e relatório; sem publicação em produção.
+
+
+## Lote M11 — atualização de categorias e renovação no RNPC (30/11/2026)
+- Cotejados os capítulos de habilitação do M11 com o CTB compilado e as Leis nº 15.428/2026 e nº 15.503/2026. A categoria B agora explica a autorização específica do art. 143, § 2º-A: veículo elétrico ou híbrido de tração predominantemente elétrica, PBT até 4.250 kg e eventuais critérios adicionais do CONTRAN.
+- O Conteúdo Completo passou a explicitar a renovação automática prevista no art. 268-A, § 7º, para CNH/ACC vencendo enquanto o condutor está cadastrado no RNPC; permanece obrigatória a avaliação de aptidão física e mental. As alterações da Lei nº 15.428/2026 a arts. 148 e 159 e a revogação do art. 147, §§ 6º–7º já estavam refletidas e foram mantidas.
+- Fonte canônica e projeção sincronizadas. Check, materiais fora de RG/CC e status de preparação mantidos; M11 continua sem aprovação final.
+- Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Lei 15.428/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15428.htm ; Lei 15.503/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm
+- **Backup/checkpoint:** commits sequenciais na branch do PR #425 para fonte, projeção e este registro. Sem publicação em produção.
+
+
+## Lote M17 — renovação automática no RNPC (30/11/2026)
+- Revisitados os arts. 256–268-A do CTB. A RG e o CC já citavam a alteração de 2026, mas não deixavam explícitos o momento e o limite da hipótese do art. 268-A, § 7º.
+- O texto agora registra as duas condições decisivas: o condutor deve estar cadastrado no RNPC quando a CNH/ACC vence; mesmo com renovação automática, permanecem os exames de aptidão física e mental. A regra não é universal nem afasta todas as exigências do art. 147.
+- Fonte e projeção sincronizadas; demais capítulos e campos fora de RG/CC preservados. M17 permanece em preparação, sem aprovação final.
+- Fontes oficiais: CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Lei nº 15.428/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15428.htm
+- **Backup/checkpoint:** commits sequenciais no branch do PR #425. Sem publicação em produção.
+
+
+## Lote M19 — correção do art. 289-A (30/11/2026)
+- Cotejados os arts. 280–290-A com o CTB compilado no Planalto. Foi removida uma afirmação contraditória no Conteúdo Completo: o art. 289-A não trata de publicidade de dados; ele prevê prescrição da pretensão punitiva se os recursos não forem julgados nos prazos do art. 285, § 6º, e do art. 289.
+- A referência correta já aparecia no início do mesmo capítulo e foi mantida; a redação repetida ao final foi alinhada ao texto legal. Revisão Guiada, demais capítulos, Check Final e campos fora de RG/CC não foram modificados. M19 permanece em preparação.
+- Fonte oficial: CTB compilado, arts. 285–290-A — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **Backup/checkpoint:** commits sequenciais da fonte, projeção e relatório no branch do PR #425. Sem publicação em produção.
+
+
+## Lote M31 — Resolução CONTRAN nº 810/2020 e alteração nº 851/2021 (30/11/2026)
+- Conferidos no texto oficial os arts. 1º–14 da Resolução nº 810/2020, inclusive anexos de classificação, e o texto da Resolução nº 851/2021. Revisão Guiada e Conteúdo Completo foram aprofundados; os títulos do capítulo 3 foram alinhados ao conteúdo real.
+- Corrigido o escopo do recurso do art. 9º: ele é facultado tanto para DGM como DMM, visando a categoria imediatamente inferior. O conteúdo agora explicita oito vistas fotográficas, laudo e ART, prazo de 90 dias, prazo ordinário de 15 dias úteis para decisão, interrupção do prazo por requisição de avaliação, apresentação do veículo em 10 dias úteis, aprovação tácita após 60 dias e possível reavaliação de itens NA.
+- Corrigida a descrição do art. 14 após a Resolução nº 851/2021: prazo de transferência conforme CTB, art. 123, § 1º (30 dias); transações sujeitas à adequação dos sistemas; nas transferências interestaduais, sistemas de origem e destino devem estar adequados. O antigo § 3º que vedava comercialização/comunicação de venda antes do art. 7º foi revogado. A vedação de circulação até a regularização do art. 7º permanece.
+- A fonte canônica e a projeção pública foram sincronizadas nos campos de RG e CC; Check Final e campos fora desses modos foram preservados. M31 continua em preparação e sem aprovação jurídica final.
+- Fontes oficiais: Resolução nº 810/2020 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf ; Resolução nº 851/2021 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8512021.pdf ; CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+- **Backup/checkpoint:** commits fonte/projeção: `234c74a0dc0a864b279e3ed0b049d192c35bb3e8`, `7c2ad23f16d9b68cae453eaff4d696e4f0fa6b03`; sincronização anterior: `948c4b8ab622efcb00b89cae2ca5856a85938698`, `963a2ab996cd0cae95cb34d48972e24799404967`. Sem publicação em produção.
+
+
+## Lote M23 — equipamentos, iluminação e cronotacógrafo (30/11/2026)
+- Conferidos os textos oficiais acessíveis das Resoluções CONTRAN nº 993/2023, 970/2022 e 938/2022 e a alteração nº 1.024/2026 no índice oficial. A RG foi reescrita em linguagem introdutória, removendo as três notas genéricas repetidas. Agora separa equipamento ausente/inoperante/de acordo, sistema de iluminação versus sinalização e escopo do tacógrafo.
+- No CC, registrada a atualização de 2026 da Res. 970: veículos usados na operação/manutenção da Rede Hidrometeorológica Nacional foram incluídos entre prestadores de serviço de utilidade pública. O texto delimita luz âmbar, autorização e condições de uso e diferencia essa hipótese dos veículos de emergência. O regime detalhado continua sujeito aos anexos por modelo/categoria.
+- A Res. 938/2022 foi cotejada quanto aos dados mínimos e aos efeitos distintos de equipamento ausente, desconforme ou defeituoso; não se infere excesso de velocidade/jornada apenas de defeito do registrador. O art. 105, II, do CTB foi mantido com seus grupos e limites de lotação/PBT.
+- Fonte canônica e projeção sincronizadas em RG/CC; Check Final e outros campos preservados. Ainda faltam conferir integralmente os anexos técnicos e todas as alterações/cadeias de cada ato do M23; o módulo segue em preparação, não aprovado.
+- Fontes oficiais: Res. 993/2023 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf ; Res. 970/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9702022.pdf ; Res. 938/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9382022.pdf ; índice oficial (Res. 1.024/2026) — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran
+- **Backup/checkpoint:** commits fonte/projeção: `03b7a91d6eee8d12e396d1105ec23bc18e1d8538`, `abb208e4f88f09a16bf9cb6e3135b50cb5b46c9a`. Sem publicação em produção.
+
+
+## Lote M24 — sinalização, películas e fiscalização de velocidade (30/11/2026)
+- Conferidos o CTB e os textos oficiais das Resoluções nº 960/2022 e 989/2022; consultado o índice oficial para a cadeia das Resoluções 973/2022 (alterações 986/2022, 1.012/2024 e 1.013/2024) e 798/2020 (alteração 804/2020).
+- Corrigido erro jurídico material na tabela de transmitância: a Res. 989/2022 alterou o art. 4º, II, da Res. 960/2022. A tabela não apresenta mais 28% como mínimo geral para áreas não indispensáveis à dirigibilidade; diferencia as áreas e registra as condições aplicáveis, inclusive retrovisores externos bilaterais quando pertinente. A RG recebeu a mesma correção em linguagem simples.
+- Os três capítulos da RG foram reescritos, removendo lembretes genéricos repetidos e distinguindo hierarquia/responsabilidade da sinalização, medição de película e fiscalização de velocidade. O CC passou a identificar as alterações relevantes do regulamento de sinalização e a alteração nº 804/2020 para radares.
+- Fonte canônica e projeção sincronizadas; Check Final e conteúdos fora de RG/CC preservados. A conferência não abrange todos os volumes de sinalização nem a revisão técnica completa dos anexos; M24 continua em preparação, sem aprovação integral.
+- Fontes oficiais: Res. 960/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9602022.pdf ; Res. 989/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9892022.pdf ; índice de resoluções (alterações das Res. 973/2022 e 798/2020) — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran
+- **Backup/checkpoint:** commits fonte/projeção: `80d7716e34742318d4f49c4e4ed83c1ec98702ea`, `fd9d1d35ca6ad78c0737de0374ba0ef44200be61`. Sem publicação em produção.
+
+
+## Lote M25 — pesos, dimensões, CVC e AET (30/11/2026)
+- Cotejados os principais limites do art. 4º e art. 6º da Resolução nº 882/2021 com as alterações 994/2023, 1.005/2024 e 1.015/2024. Atualizados na RG e no CC parâmetros dimensionais especiais para tratores, comprimento de caminhão-trator com semirreboque e regra de eixo dianteiro/PBT/PBTC para as propulsões listadas na Res. 1.015.
+- Corrigida a tabela que ainda mantinha 18,60 m para caminhão-trator com semirreboque: a alteração nº 1.005/2024 elevou o limite regulamentar a 19,30 m nas condições aplicáveis. A largura geral passou a distinguir 2,60 m para demais veículos e até 2,80 m para tratores enquadrados; o CC registra também o comprimento próprio dessa categoria e o limite de 7 t por eixo dianteiro isolado com dois pneus mais acréscimo de 1 t ao PBT/PBTC para tecnologias de propulsão cobertas pela Res. 1.015, observando o art. 8º.
+- Reescrita a RG dos três capítulos, removendo os lembretes genéricos repetidos e explicando limites por configuração, distinção CVC/CTV/CTVP, AET/AE e vínculo com rota/documento. Os quadros gerais continuam indicando que o Anexo e a configuração real governam os limites por eixo/PBTC.
+- Fonte e projeção sincronizadas; Check Final e conteúdo não relacionado preservados. AET/AE e tabelas de eixos/anexos ainda requerem conferência integral antes de considerar M25 aprovado; permanece em preparação.
+- Fontes oficiais: Res. 882/2021 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf ; Res. 1.015/2024 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10152024.pdf ; índice oficial das Res. 994/2023 e 1.005/2024 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran ; PRF, restrições de tráfego 2026 — https://www.gov.br/prf/pt-br/seguranca-viaria/restricao-de-trafego/restricao-de-trafego-2026
+- **Backup/checkpoint:** commits fonte/projeção: `89b88bc27e318e4c31fc7e2146c1a68282f8bd79`, `9979aad5e50980e9e4dd73a5f059d993b2b4cf5a`. Sem publicação em produção.
+
+
+## Lote M27 — habilitação e atualização normativa (30/11/2026)
+- Conferidos pontos centrais da Resolução CONTRAN nº 1.020/2025: curso teórico sem carga horária mínima pré-fixada; exame teórico com mínimo de 20 acertos e retentativas sem limite; prática mínima de duas horas por categoria A/B, dispensada para ACC; PPD por um ano. Foram removidos textos genéricos que remetiam ao leitor à checagem futura de vigência.
+- Incluída a exceção da categoria B da Lei nº 15.503/2026 para certos veículos elétricos/híbridos com PBT de até 4.250 kg, sujeita a critérios do CONTRAN. Registrada também a Res. nº 1.033/2026 como prorrogação excepcional, limitada a CNH/ACC com vencimento de 05/06/2026 a 08/12/2026; o material deixa claro que não altera a regra permanente.
 - A RG foi reescrita em linguagem de primeiro contato nos três capítulos. Conteúdo Completo, Resolução nº 1.020/2025 e exceção temporária foram atualizados; campos fora de RG/CC preservados. Fonte e projeção sincronizadas.
 - Fontes oficiais: Res. 1.020/2025 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf ; Res. 1.033/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf ; CTB compilado — https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm ; Lei nº 15.503/2026 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm
 - **Limite:** a Res. 1.020/2025 tem numerosos anexos e comandos operacionais do órgão máximo executivo; a conferência completa deles e dos tratados de habilitação estrangeira ainda está pendente. M27 permanece em preparação, sem aprovação final.
@@ -476,3 +625,9 @@ Completar a revisão jurídica e pedagógica do lote 1, validar M02–M05 no lei
 - Arquivos canônicos e projeção do leitor atualizados; AMC e GMF não foram tocados. O módulo continua em preparação, sem aprovação integral da auditoria M01–M21.
 - Fonte oficial: índice de Resoluções CONTRAN (itens 1.026, retificação e Circular nº 2) — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran ; PDF da Resolução — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resoluo1026.pdf/@@display-file/file ; Circular nº 2/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/circular022026.pdf/@@display-file/file
 - **Checkpoint:** M09 RG/CC, projeção e este registro.
+
+## Verificação e checkpoint — M31 e regressão do lote (30/11/2026)
+- Reconferidos os pontos sensíveis de M31 contra os textos oficiais da Resolução CONTRAN nº 810/2020 e Resolução nº 851/2021 e o índice vigente consultado em 30/11/2026. O índice mantém 810/2020 como alterada pela 851/2021. A Revisão Guiada e o Conteúdo Completo já refletem essa cadeia, os critérios distintos dos anexos, os prazos e efeitos do recurso, a transferência/regularização e a Lei nº 5.970/1973. Nenhuma nova alteração foi necessária nos dois modos. O Check Final continua fora do escopo deste trabalho e permanece como pendência; M31 não está homologado.
+- Testes após o lote M09: `npm test` — 602 testes, 601 aprovados, 0 falhas, 1 ignorado; `npm run verificar` — aprovado, 1.425 JS, 3 páginas principais e 450 referências; `npm run security:static` — aprovado em 2.783 arquivos; `git diff --check` — aprovado; JSON parse dos 66 arquivos de módulos — aprovado.
+- A API do GitHub confirmou que os SHAs 883209f e 5307a6f não existem no repositório; `git cat-file` também confirmou que não estão nos objetos locais.
+- **Checkpoint:** alterações do M09 e este relatório salvos localmente e sincronizados na branch da PR #425. A PR continua aberta, em rascunho e mergeable; workflows de CI do HEAD ainda aparecem enfileirados. Prévia integrada sem login continua bloqueada pelo limite diário da Vercel. Sem produção.
