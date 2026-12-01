@@ -73,6 +73,7 @@
     if (tab==='report') renderReport();
     if (tab==='support') loadConfig();
     if (tab==='inbox') loadInbox();
+    if (tab==='notices') loadNotices();
   }
   function open(tab='report') {
     if (!layer) return;
@@ -114,6 +115,51 @@
     try { data=await response.json(); } catch (_) {}
     if (!response.ok) throw new Error(data.error||'Não foi possível concluir a solicitação.');
     return data;
+  }
+  function updateNoticeCount(unread) {
+    const label=Number(unread)>0?'Notificações ('+Math.min(Number(unread),999)+')':'Notificações';
+    const tab=layer?.querySelector('[data-bc-tab="notices"]');if(tab)tab.textContent=label;
+    for(const id of ['bcStudyNoticesMore','bcStudyNoticesNav']){
+      const button=document.getElementById(id);
+      const text=button?.querySelector('b,.nav-text');if(text)text.textContent=label;
+    }
+  }
+  async function refreshNoticeCount(){
+    if(user().role!=='aluno'||isPreviewDemo())return;
+    try{const data=await request('student-notice-count');updateNoticeCount(data.unread)}catch(_){}
+  }
+  async function loadNotices(){
+    const host=layer.querySelector('#bcCommNotices');
+    host.textContent='Carregando avisos…';
+    try{
+      const data=await request('student-notices');updateNoticeCount(data.unread);
+      host.replaceChildren();
+      if(!data.events.length){host.textContent='Nenhuma notificação.';return}
+      const date=new Intl.DateTimeFormat('pt-BR',{dateStyle:'short',timeStyle:'short',timeZone:'America/Fortaleza'});
+      for(const item of data.events){
+        const card=document.createElement('article');card.className='bc-comm-ticket';
+        const title=document.createElement('p');title.textContent=(item.read_at?'Lido':'Novo aviso')+' · '+date.format(new Date(item.created_at));
+        const text=document.createElement('p');text.className='bc-comm-ticket-text';text.textContent=item.message;
+        card.append(title,text);
+        if(item.link){
+          try{
+            const link=new URL(item.link);
+            if(['https://app.basecompleta.com.br','https://basecompleta.com.br'].includes(link.origin)&&!link.username&&!link.password&&!link.search&&!link.hash){
+              const a=document.createElement('a');a.href=link.href;a.textContent='Abrir conteúdo';a.target='_blank';a.rel='noopener noreferrer';card.appendChild(a);
+            }
+          }catch(_){}
+        }
+        if(!item.read_at){
+          const button=document.createElement('button');button.type='button';button.textContent='Marcar como lida';button.style.marginLeft='8px';
+          button.addEventListener('click',async()=>{
+            button.disabled=true;
+            try{await request('student-notice-read','POST',{eventId:item.event_id});await loadNotices()}
+            catch(e){button.disabled=false;setStatus(e.message,true)}
+          });card.appendChild(button);
+        }
+        host.appendChild(card);
+      }
+    }catch(e){host.textContent=e.message}
   }
   async function loadConfig() {
     try {
@@ -249,6 +295,7 @@
       <div class="bc-comm-tabs" role="tablist">
         <button type="button" data-bc-tab="report" aria-selected="true">Meu relatório</button>
         <button type="button" data-bc-tab="support" aria-selected="false">Fale conosco</button>
+        ${user().role==='aluno'?'<button type="button" data-bc-tab="notices" aria-selected="false">Notificações</button>':''}
         ${user().role==='admin'?'<button type="button" data-bc-tab="inbox" aria-selected="false">Mensagens recebidas</button>':''}
       </div>
       <div data-bc-panel="report">
@@ -276,6 +323,7 @@
           <button type="submit">Enviar mensagem</button>
         </form>
       </div>
+      <div data-bc-panel="notices" hidden><h3>Notificações da Base Completa</h3><div id="bcCommNotices" aria-live="polite"></div></div>
       <div data-bc-panel="inbox" hidden><h3>Mensagens dos alunos</h3><div id="bcCommInbox"></div></div>
       <p class="bc-comm-status" id="bcCommStatus" role="status" aria-live="polite"></p>
     </section>`;
@@ -304,7 +352,8 @@
         document.getElementById('bcStudySupportNav')?.remove();
         for (const [id,title,subtitle,tab,icon] of [
           ['bcStudyReportMore','Meu relatório','Módulos e progresso','report','▤'],
-          ['bcStudySupportMore','Fale conosco','Dúvidas e atendimento','support','✉']
+          ['bcStudySupportMore','Fale conosco','Dúvidas e atendimento','support','✉'],
+          ...(user().role==='aluno'?[['bcStudyNoticesMore','Notificações','Avisos da Base Completa','notices','♢']]:[])
         ]) {
           if (document.getElementById(id)) continue;
           const button=document.createElement('button');
@@ -325,7 +374,8 @@
         if (nav) {
           for (const [id,title,tab,icon] of [
             ['bcStudyReportNav','Meu relatório','report','▤'],
-            ['bcStudySupportNav','Fale conosco','support','✉']
+            ['bcStudySupportNav','Fale conosco','support','✉'],
+            ...(user().role==='aluno'?[['bcStudyNoticesNav','Notificações','notices','♢']]:[])
           ]) {
             if (document.getElementById(id)) continue;
             const button=document.createElement('button');button.id=id;button.type='button';button.className='bc-auth-nav-link';
@@ -346,6 +396,9 @@
       }
     }
     addNavigation();
+    refreshNoticeCount();
+    let lastNoticeRefresh=Date.now();
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastNoticeRefresh>60000){lastNoticeRefresh=Date.now();refreshNoticeCount()}});
     // A Central reconstitui o menu em algumas navegações.
     setInterval(addNavigation,2000);
   }
