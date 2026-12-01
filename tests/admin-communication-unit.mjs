@@ -31,7 +31,7 @@ test('prepare contact only with recorded consent and valid recipient',()=>{
   assert.equal(u.searchParams.get('text'),'Olá & tudo bem?\n\nhttps://app.basecompleta.com.br/');
 });
 test('reject foreign or private links',()=>{
-  for(const link of ['https://evil.invalid/','https://app.basecompleta.com.br.evil.invalid/','http://app.basecompleta.com.br/','https://app.basecompleta.com.br/login.html#token=private','https://user@app.basecompleta.com.br/','javascript:alert(1)']){
+  for(const link of ['https://evil.invalid/','https://app.basecompleta.com.br.evil.invalid/','http://app.basecompleta.com.br/','https://app.basecompleta.com.br/login.html#token=private','https://user@app.basecompleta.com.br/','javascript:alert(1)','https://app.basecompleta.com.br/%61dmin','https://app.basecompleta.com.br/%2561dmin','https://app.basecompleta.com.br/api','https://app.basecompleta.com.br/?x=1','https://app.basecompleta.com.br/usuarios.html']){
     assert.equal(prepareContact({row,message:'Olá',link,env}).status,400);
   }
 });
@@ -64,7 +64,7 @@ test('integration guard and actual signup confirmation ordering',()=>{
   const api=read('lib/study-communication.js');
   const part=api.slice(api.indexOf("if (action==='admin-whatsapp-prepare')"),api.indexOf("if (action==='whatsapp-config')"));
   assert.match(part,/session\.user\.role!=='admin'/);
-  assert.match(part,/VERCEL_ENV!=='production'/);
+  assert.match(part,/VERCEL_ENV!=='production'\|\|!communicationEnabled\(\)/);
   assert.match(part,/u\.role='aluno' AND u\.active=TRUE/);
   assert.match(api,/!sameOriginRequest\(req\)/);
   const signup=read('lib/free-signup-handler.js');
