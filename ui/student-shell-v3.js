@@ -111,14 +111,18 @@
     const nav = document.querySelector('#centralSidebar .nav');
     if (!nav) return;
     if (!nav.querySelector('.student-nav-scroll')) {
+      const home = Array.from(nav.querySelectorAll('button')).find((item) => (item.getAttribute('onclick') || '').includes("centralSidebarAction('home'"));
       const agenda = nav.querySelector('[data-central-agenda]');
+      const disciplines = nav.querySelector('[data-central-native="disciplines"]');
       const progress = Array.from(nav.querySelectorAll('button')).find((item) => (item.getAttribute('onclick') || '').includes('performance'));
       const rail = document.createElement('div');
       rail.className = 'student-nav-scroll';
       rail.setAttribute('role', 'group');
-      rail.setAttribute('aria-label', 'Ferramentas de estudo');
+      rail.setAttribute('aria-label', 'Navegação principal');
       nav.prepend(rail);
-      if (agenda) {renameNavButton(agenda,'Agenda','agenda');rail.appendChild(agenda);}
+      if (home) { renameNavButton(home,'Início','home'); rail.appendChild(home); }
+      if (agenda) { renameNavButton(agenda,'Agenda','agenda'); rail.appendChild(agenda); }
+      if (disciplines) { renameNavButton(disciplines,'Disciplinas','subjects'); rail.appendChild(disciplines); }
       if (progress) { progress.hidden = true; progress.dataset.studentLegacyProgress = '1'; progress.removeAttribute('data-student-primary-nav'); }
       const actions = [
         ['law','Lei em Dia',() => global.openEmbeddedTool?.('decorando', {})],
@@ -174,6 +178,7 @@
       panel.setAttribute('aria-label', 'Mais opções');
       panel.innerHTML = `
         <div class="student-more-head"><div><small>BASE COMPLETA</small><b>Mais opções</b></div><button type="button" data-student-close-more aria-label="Fechar">×</button></div>
+        <div class="student-more-tools" role="group" aria-label="Ferramentas de estudo"><div class="student-more-tools-title">FERRAMENTAS</div></div>
         <div class="student-more-profile" id="studentMoreProfile" aria-live="polite"><span class="student-more-avatar" aria-hidden="true"></span><span class="student-more-who"><b></b><small></small></span></div>
         <div class="student-more-scale" role="group" aria-label="Tamanho da letra">
           <span class="student-more-scale-label">Tamanho da letra</span>
@@ -196,7 +201,28 @@
         if (action) runMoreAction(action);
         if (event.target.closest('[data-student-close-more]')) closeMore(true);
       });
+      panel.addEventListener('click', (event) => {
+        if (event.target.closest('.student-more-tools [data-student-primary-nav],.student-more-tools [data-bcqa-rail]')) closeMore(false);
+      });
       document.body.appendChild(panel);
+    }
+    const moreTools = byId('studentMorePanel')?.querySelector('.student-more-tools');
+    if (moreTools) {
+      const rail = nav.querySelector('.student-nav-scroll');
+      const questionSelector = '[data-bcqa-rail="1"]';
+      const questionTools = Array.from(moreTools.querySelectorAll(questionSelector));
+      const railQuestions = Array.from(rail?.querySelectorAll(':scope > '+questionSelector) || []);
+      const questionTool = questionTools[0] || railQuestions[0];
+      if (questionTool && questionTool.parentElement !== moreTools) moreTools.appendChild(questionTool);
+      questionTools.slice(1).forEach((button) => button.remove());
+      railQuestions.forEach((button) => { if (button !== questionTool) button.remove(); });
+      const selectors = ['[data-student-primary-nav="law"]','[data-student-primary-nav="vade"]','[data-student-primary-nav="edital"]','[data-student-primary-nav="filters"]'];
+      for (const selector of selectors) {
+        // Prefer the item already grouped in Mais; never move per-module or repeated navigation controls.
+        const tool = moreTools.querySelector(selector) || rail?.querySelector(':scope > '+selector);
+        if (tool && tool.parentElement !== moreTools) moreTools.appendChild(tool);
+      }
+      if (!isAdmin()) moreTools.querySelectorAll('[data-student-primary-nav="filters"]').forEach((button) => button.remove());
     }
     ensureAdminEntry();
     syncMoreProfile();
@@ -267,10 +293,10 @@
       const task = input.closest('.agenda-edit-row')?.querySelector('span:nth-child(2)')?.textContent?.trim();
       input.setAttribute('aria-label', `Marcar ${task || 'tarefa'} como concluída`);
     });
-    const visible = Array.from(document.querySelectorAll('#centralSidebar [data-student-primary-nav]'));
+    const visible = Array.from(document.querySelectorAll('#centralSidebar [data-student-primary-nav],#studentMorePanel [data-student-primary-nav]'));
     visible.forEach((button) => button.removeAttribute('aria-current'));
     const map = [
-      ['agendaView', 'agenda'], ['performanceView', 'edital'], ['leiSecaView', 'law'], ['vadeMecumView', 'vade'], ['questionFiltersView', 'filters'],
+      ['homeView', 'home'], ['disciplinesView', 'subjects'], ['agendaView', 'agenda'], ['performanceView', 'edital'], ['leiSecaView', 'law'], ['vadeMecumView', 'vade'], ['questionFiltersView', 'filters'],
     ];
     for (const [viewId, key] of map) {
       if (!byId(viewId)?.classList.contains('hidden')) document.querySelector(`[data-student-primary-nav="${key}"]`)?.setAttribute('aria-current', 'page');

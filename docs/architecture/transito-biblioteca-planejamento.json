@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "disciplineId": "transito",
+  "title": "Legislação de Trânsito",
+  "status": "planning_only",
+  "referenceDate": "2026-11-29",
+  "referenceExam": "PRF 2021 (pré-edital futuro, sem afirmar novo edital)",
+  "sources": {
+    "ctb": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "prf": "https://www.gov.br/prf/pt-br/concurso-2021/etapa1/provas/edital-verticalizado-1.pdf",
+    "contran": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "amcBranch": "codex/amc-fortaleza-implementacao-completa"
+  },
+  "historicalResolutionCount": 34,
+  "modules": [
+    {
+      "id": "ctb-01",
+      "title": "Fundamentos do trânsito e conceitos do Anexo I",
+      "kind": "ctb",
+      "scope": "Cap. I e Anexo I",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-02",
+      "title": "Sistema Nacional de Trânsito e competências",
+      "kind": "ctb",
+      "scope": "Cap. II",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-03",
+      "title": "Circulação e conduta: regras gerais, preferência, ultrapassagem",
+      "kind": "ctb",
+      "scope": "Cap. III",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-04",
+      "title": "Circulação e conduta: velocidades, manobras, iluminação, usuários vulneráveis",
+      "kind": "ctb",
+      "scope": "Cap. III",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-05",
+      "title": "Motorista profissional e tempo de direção",
+      "kind": "ctb",
+      "scope": "Cap. III-A",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-06",
+      "title": "Pedestres, condutores não motorizados e cidadão",
+      "kind": "ctb",
+      "scope": "Cap. IV–V",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-07",
+      "title": "Educação, sinalização e engenharia de tráfego",
+      "kind": "ctb",
+      "scope": "Cap. VI–VIII e Anexo II",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-08",
+      "title": "Veículos: classificação, características, segurança, identificação e equipamentos",
+      "kind": "ctb",
+      "scope": "Cap. IX",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-09",
+      "title": "Veículos em circulação internacional, registro e transferência",
+      "kind": "ctb",
+      "scope": "Cap. X–XI",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-10",
+      "title": "Licenciamento, transporte escolar e motofrete",
+      "kind": "ctb",
+      "scope": "Cap. XII–XIII-A",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-11",
+      "title": "Habilitação, categorias, exames, formação e documentos",
+      "kind": "ctb",
+      "scope": "Cap. XIV",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-12",
+      "title": "Infrações: circulação, velocidade e manobras",
+      "kind": "ctb",
+      "scope": "Cap. XV",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-13",
+      "title": "Infrações: parada, estacionamento e sinalização",
+      "kind": "ctb",
+      "scope": "Cap. XV",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-14",
+      "title": "Infrações: condutor, habilitação, álcool, documentos",
+      "kind": "ctb",
+      "scope": "Cap. XV",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-15",
+      "title": "Infrações: veículos, equipamentos, cargas e transporte",
+      "kind": "ctb",
+      "scope": "Cap. XV",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-16",
+      "title": "Infrações: demais hipóteses e quadro comparativo integral",
+      "kind": "ctb",
+      "scope": "Cap. XV",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-17",
+      "title": "Penalidades, pontos, suspensão, cassação e cursos",
+      "kind": "ctb",
+      "scope": "Cap. XVI",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-18",
+      "title": "Medidas administrativas",
+      "kind": "ctb",
+      "scope": "Cap. XVII",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-19",
+      "title": "Autuação, notificações, defesa, recursos e processo",
+      "kind": "ctb",
+      "scope": "Cap. XVIII",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-20",
+      "title": "Crimes de trânsito e jurisprudência aplicável",
+      "kind": "ctb",
+      "scope": "Cap. XIX",
+      "status": "planned"
+    },
+    {
+      "id": "ctb-21",
+      "title": "Disposições finais, transitórias e consolidação dos anexos",
+      "kind": "ctb",
+      "scope": "Cap. XX e Anexos I–II",
+      "status": "planned"
+    },
+    {
+      "id": "contran-01",
+      "title": "Registro, licenciamento, documentos digitais, identificação e placas",
+      "kind": "contran",
+      "historicalPRF": [
+        "04/1998",
+        "24/1998",
+        "110/2000",
+        "780/2019",
+        "809/2020"
+      ],
+      "reuseCandidates": [
+        "content/amc/traffic-m01.json"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "contran-02",
+      "title": "Equipamentos, sinalização de emergência, iluminação e tacógrafo",
+      "kind": "contran",
+      "historicalPRF": [
+        "14/1998",
+        "36/1998",
+        "92/1999",
+        "227/2007",
+        "667/2017"
+      ],
+      "reuseCandidates": [
+        "content/amc/traffic-m01.json",
+        "content/amc/traffic-m02.json"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "contran-03",
+      "title": "Sinalização viária e segurança nos vidros",
+      "kind": "contran",
+      "historicalPRF": [
+        "160/2004",
+        "216/2006",
+        "253/2007",
+        "254/2007"
+      ],
+      "reuseCandidates": [
+        "content/amc/traffic-m02.json"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "contran-04",
+      "title": "Pesos, dimensões, CVC, CTV/CTVP, AET e excesso de peso",
+      "kind": "contran",
+      "historicalPRF": [
+        "210/2006",
+        "211/2006",
+        "290/2008",
+        "520/2015",
+        "735/2018",
+        "803/2020"
+      ],
+      "reuseCandidates": [],
+      "status": "planned"
+    },
+    {
+      "id": "contran-05",
+      "title": "Transporte de cargas, bicicletas, granel, amarração e passageiros",
+      "kind": "contran",
+      "historicalPRF": [
+        "349/2010",
+        "441/2013",
+        "508/2014",
+        "552/2015"
+      ],
+      "reuseCandidates": [
+        "content/amc/traffic-m02.json"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "contran-06",
+      "title": "Formação e habilitação, condutor estrangeiro",
+      "kind": "contran",
+      "historicalPRF": [
+        "360/2010",
+        "789/2020"
+      ],
+      "reuseCandidates": [
+        "content/amc/traffic-m01.json"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "contran-07",
+      "title": "Fiscalização de álcool, velocidade, videomonitoramento e MBFT",
+      "kind": "contran",
+      "historicalPRF": [
+        "432/2013",
+        "471/2013",
+        "561/2015",
+        "798/2020"
+      ],
+      "reuseCandidates": [
+        "content/amc/traffic-m03.json"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "contran-08",
+      "title": "Fiscalização do tempo de direção",
+      "kind": "contran",
+      "historicalPRF": [
+        "525/2015"
+      ],
+      "reuseCandidates": [],
+      "status": "planned"
+    },
+    {
+      "id": "contran-09",
+      "title": "Política de segurança viária e campanhas educativas",
+      "kind": "contran",
+      "historicalPRF": [
+        "740/2018",
+        "806/2020"
+      ],
+      "reuseCandidates": [],
+      "status": "planned"
+    },
+    {
+      "id": "contran-10",
+      "title": "Sinistros, classificação de danos e regularização",
+      "kind": "contran",
+      "historicalPRF": [
+        "810/2020"
+      ],
+      "reuseCandidates": [],
+      "status": "planned"
+    },
+    {
+      "id": "contran-11",
+      "title": "Mobilidade urbana, crianças, capacetes, estacionamento e normas complementares",
+      "kind": "contran",
+      "historicalPRF": [],
+      "reuseCandidates": [
+        "content/amc/traffic-m02.json",
+        "content/amc/traffic-m03.json"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "transito-complementar-01",
+      "title": "Lei 5.970/1973: remoção de pessoas e veículos em sinistros",
+      "kind": "complementary",
+      "scope": "Lei 5.970/1973 e articulação com CTB",
+      "status": "planned"
+    }
+  ],
+  "policy": {
+    "reuse": "Auditar e migrar por capítulo; preservar IDs existentes de progresso e questões, mapear aliases; não copiar nem sobrescrever AMC",
+    "publication": "Somente após auditoria jurídica, pedagógica, cobertura e testes; nenhum status completo nesta fase",
+    "questions": "20 autorais comentadas por módulo, 10 revisão e 10 completo; C/E prioritário e múltipla escolha quando útil; filtros QC públicos de 20–100 questões somente após validação",
+    "legal": "Conferir revogações, vigência, alterações, regras transitórias e exceções na fonte oficial; preservar referência histórica sem tratá-la como vigente",
+    "reader": "Revisão Guiada introdutória em linguagem simples e Conteúdo Completo aprofundado; Lei em Dia, check final e referências; links por capítulo e progresso compartilhado da leitura, progresso de edital separado"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "ctb-20",
+  "uid": "transito-ctb-20",
+  "title": "Crimes de trânsito e jurisprudência",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "arts. 291 a 312-B"
+    },
+    {
+      "title": "STF — Tema 907, RE 971.959, art. 305 do CTB",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4985877&numeroProcesso=971959&numeroTema=907",
+      "checkedAt": "2026-12-01",
+      "scope": "constitucionalidade do art. 305 e ressalvas de tipicidade/antijuridicidade"
+    },
+    {
+      "title": "STJ — Súmula 575, art. 310 do CTB",
+      "url": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&i=1&l=10&livre=575&materia=%22DIREITO+PENAL%22&operador=AND&ordenacao=MAT&p=false",
+      "checkedAt": "2026-12-01",
+      "scope": "crime de perigo abstrato; desnecessidade de lesão ou perigo concreto"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "291",
+      "292",
+      "293",
+      "294",
+      "295",
+      "296",
+      "297",
+      "298",
+      "299",
+      "300",
+      "301",
+      "302",
+      "303",
+      "304",
+      "305",
+      "306",
+      "307",
+      "308",
+      "309",
+      "310",
+      "310-A",
+      "311",
+      "312",
+      "312-A",
+      "312-B"
+    ],
+    "coverageMap": [
+      [
+        "291–301",
+        "cap-01"
+      ],
+      [
+        "302–307",
+        "cap-02"
+      ],
+      [
+        "308–312-B",
+        "cap-03"
+      ]
+    ],
+    "note": "Distribuição por faixa conforme inventário granular. Exige conferência jurídica dispositivo a dispositivo antes de marcar módulo como aprovado. Art. 310-A está vetado; artigo incluído no inventário somente para controle de status."
+  },
+  "review": [
+    {
+      "id": "ctb-20-cap-01",
+      "title": "Regras gerais e medidas judiciais",
+      "html": "<section><h3>Regras gerais e medidas judiciais</h3><p>Crimes de trânsito são aqueles tipificados no CTB, com aplicação subsidiária do Código Penal, CPP e Lei 9.099/1995 quando compatíveis (art.291). A pena pode incluir detenção/reclusão, multa e suspensão/proibição de obter habilitação (arts.292–293). O juiz pode decretar suspensão cautelar em hipóteses legais, mediante decisão fundamentada (art.294); reincidência específica pode agravar, e multa reparatória destina-se ao dano material comprovado (art.297). Não confunda infração administrativa com crime: dirigir após beber pode configurar art.306 se comprovado o nível/alteração legal, além do art.165; um tipo não substitui automaticamente o outro.</p><p><strong>Roteiro:</strong> confirme se há crime tipificado, elementos subjetivos/objetivos, pena e regra processual especial; infração administrativa não prova automaticamente o crime.</p><p><strong>Referências:</strong> Art.291 aplica normas gerais penais e processuais, com regras especiais para crimes de lesão corporal culposa, embriaguez e competição não autorizada. Arts.292–296 definem penas restritivas, suspensão/proibição de habilitação, duração, suspensão cautelar e agravantes. Art.297 prevê multa reparatória à vítima ou sucessores por dano material, sem prejuízo de responsabilidade civil. Art.301 afasta prisão em flagrante e fiança ao condutor que presta pronto e integral socorro em sinistro com vítima, observados os limites do texto. Incidência penal requer prova dos elementos do crime e dolo/culpa correspondentes. Referências: CTB, arts. 291–301; Código Penal; CPP. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "Art.291 aplica normas gerais penais e processuais, com regras especiais para crimes de lesão corporal culposa, embriaguez e competição não autorizada. Arts.292–296 definem penas restritivas, suspensão/proibição de habilitação, duração, suspensão cautelar e agravantes. Art.297 prevê multa reparatória à vítima ou sucessores por dano material, sem prejuízo de responsabilidade civil. Art.301 afasta prisão em flagrante e fiança ao condutor que presta pronto e integral socorro em sinistro com vítima, observados os limites do texto. Incidência penal requer prova dos elementos do crime e dolo/culpa correspondentes. Referências: CTB, arts. 291–301; Código Penal; CPP."
+      ]
+    },
+    {
+      "id": "ctb-20-cap-02",
+      "title": "Homicídio, lesão e omissão de socorro",
+      "html": "<section><h3>Homicídio, lesão e omissão de socorro</h3><p>Arts.302–305 tipificam homicídio culposo na direção, lesão corporal culposa, omissão de socorro e afastamento do local para fugir à responsabilidade. A pena varia por circunstâncias, qualificadoras e causas de aumento; álcool/droga, faixa de pedestres e condução profissional podem influir conforme texto vigente. Art.304 pune deixar de prestar socorro quando possível sem risco pessoal, ainda que terceiros atuem; art.305 exige afastar-se do local com finalidade específica de fugir à responsabilidade civil ou penal. No art.303, a lesão culposa deve estar provada, e acordo/representação seguem as regras processuais aplicáveis.</p><p><strong>Roteiro:</strong> nos crimes de resultado, procure resultado, nexo e culpa; nos arts. 304 e 305, verifique as condições específicas de socorro ou a finalidade de fuga.</p><p><strong>Referências:</strong> Art.302 requer morte e nexo causal com condução culposa; agravantes/causas de aumento não dispensam prova da culpa e da causalidade. Art.303 exige lesão e culpa, com pena agravada nas hipóteses legais. Art.304 tem elemento de omissão quando o socorro era possível sem risco pessoal; não se confunde com o dever administrativo do art.176. Art.305 exige finalidade de fuga, ponto essencial à análise constitucional/jurisprudencial do tipo. Jurisprudência não autoriza presumir dolo ou culpa apenas pelo resultado. Referências: CTB, arts. 302–305; STF/STJ em precedentes aplicáveis. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "Art.302 requer morte e nexo causal com condução culposa; agravantes/causas de aumento não dispensam prova da culpa e da causalidade. Art.303 exige lesão e culpa, com pena agravada nas hipóteses legais. Art.304 tem elemento de omissão quando o socorro era possível sem risco pessoal; não se confunde com o dever administrativo do art.176. Art.305 exige finalidade de fuga, ponto essencial à análise constitucional/jurisprudencial do tipo. Jurisprudência não autoriza presumir dolo ou culpa apenas pelo resultado. Referências: CTB, arts. 302–305; STF/STJ em precedentes aplicáveis."
+      ]
+    },
+    {
+      "id": "ctb-20-cap-03",
+      "title": "Embriaguez, racha e direção sem habilitação",
+      "html": "<section><h3>Embriaguez, racha e direção sem habilitação</h3><p>Art.306 pune conduzir com capacidade psicomotora alterada por álcool ou outra substância: pode haver prova por concentração em teste ou sinais/elementos admitidos legalmente. Art.307 trata de violar suspensão/proibição imposta judicialmente; art.308, competição/corrida/demonstração não autorizada com risco à segurança, com resultados agravadores; art.309 exige dirigir sem habilitação/cassada gerando perigo de dano. Art.310 pune permitir, confiar ou entregar direção a pessoa não habilitada, com habilitação cassada/suspensa ou sem condições seguras. Art.311 trata de velocidade incompatível em locais protegidos. Arts.312–312-B tratam de fraude processual e execução penal específica, incluindo prestação de serviços relacionados a resgate e atendimento de vítimas conforme condenação.</p><p><strong>Roteiro:</strong> diferencie art. 306 (capacidade psicomotora alterada), art. 309 (perigo de dano), art. 310 (perigo abstrato, Súmula 575) e art. 308 (competição não autorizada com risco).</p><p><strong>Referências:</strong> Art.306 tem limiar legal e alternativa probatória por sinais/elementos, conforme § 2º e regulamentação; recusa administrativa do art.165-A não prova por si só o crime. Art.308 exige disputa/exibição não autorizada em via pública e risco concreto à incolumidade, com resultado de lesão grave ou morte como qualificadores. Súmula 575 do STJ: art.310 é crime de perigo abstrato, dispensando prova de perigo concreto; isso não elimina a necessidade de provar que o agente entregou/permitiu a condução a pessoa nas condições descritas. Art.309, ao contrário, exige perigo de dano. Referências: CTB, arts. 306–312-B; STJ, Súmula 575. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "Art.306 tem limiar legal e alternativa probatória por sinais/elementos, conforme § 2º e regulamentação; recusa administrativa do art.165-A não prova por si só o crime. Art.308 exige disputa/exibição não autorizada em via pública e risco concreto à incolumidade, com resultado de lesão grave ou morte como qualificadores. Súmula 575 do STJ: art.310 é crime de perigo abstrato, dispensando prova de perigo concreto; isso não elimina a necessidade de provar que o agente entregou/permitiu a condução a pessoa nas condições descritas. Art.309, ao contrário, exige perigo de dano. Referências: CTB, arts. 306–312-B; STJ, Súmula 575."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-20-cap-01",
+      "title": "1. Regras gerais e medidas judiciais",
+      "html": "<section><h3>Regras gerais, penas e efeitos judiciais</h3><p>Os crimes do CTB são julgados com aplicação do Código Penal e do Código de Processo Penal, salvo regra especial, e da Lei 9.099/1995 quando cabível (art. 291). Para lesão corporal culposa, composição civil, transação penal e representação aplicam-se nos termos dos arts. 74, 76 e 88 da Lei 9.099, exceto quando há álcool/substância, competição não autorizada ou velocidade superior à máxima permitida para a via em 50 km/h; nessas hipóteses o art. 291, §2º, manda instaurar inquérito. O fato de a pena máxima permitir, em abstrato, um rito mais simples não afasta as exceções expressas do CTB.</p><table><thead><tr><th>Regra</th><th>Conteúdo</th><th>Aplicação</th></tr></thead><tbody><tr><td>Suspensão/proibição de dirigir (arts. 292–293)</td><td>Isolada ou cumulativa; duração de 2 meses a 5 anos</td><td>Decisão judicial; trânsito em julgado aciona entrega da CNH/PPD em 48 horas</td></tr><tr><td>Medida cautelar (art. 294)</td><td>Suspensão/proibição durante investigação ou ação, por decisão fundamentada</td><td>Exige necessidade para garantia da ordem pública</td></tr><tr><td>Agravantes específicas (art. 298)</td><td>I: risco a duas ou mais pessoas ou grave dano patrimonial; II: veículo sem placa, placa falsa/adulterada; III: sem habilitação; IV: categoria diferente; V: atividade que exige cuidado especial com carga ou passageiros; VI: veículo com equipamento/característica de segurança ou funcionamento adulterado; VII: infração sobre faixa destinada a pedestres</td><td>Aplicam-se na dosimetria quando comprovadas; não substituem elementos do tipo</td></tr><tr><td>Multa reparatória (art. 297)</td><td>Destinada à vítima ou sucessores, limitada ao valor do prejuízo material demonstrado</td><td>É descontada da indenização civil</td></tr></tbody></table><p>O art. 301 afasta prisão em flagrante e exigência de fiança ao condutor que presta pronto e integral socorro à vítima, sem imunidade penal. A conduta deve ser analisada com cuidado: colaborar com socorro não elimina investigação do delito principal.</p></section><section data-audit-module=\"20\" data-audit-part=\"crimes-291-301\"><h4>Regras penais dos arts. 291–301, em aplicação</h4><div class=\"table-responsive\"><table><thead><tr><th>Dispositivo</th><th>Regra</th><th>Como aplicar no caso</th></tr></thead><tbody>\n <tr><td>291, caput</td><td>CP e CPP aplicam-se subsidiariamente; Lei 9.099/1995, quando couber.</td><td>Primeiro conferir regra especial do CTB; depois aplicar a norma geral compatível.</td></tr>\n <tr><td>291, §1º, I–III e §2º</td><td>Nos crimes de lesão culposa, os institutos dos arts. 74, 76 e 88 da Lei 9.099 deixam de incidir se houver álcool/substância, competição não autorizada ou velocidade superior à máxima permitida para a via em 50 km/h. Nessas hipóteses instaura-se inquérito policial.</td><td>A exceção depende de um desses fatos; não se estende automaticamente a todo crime de trânsito.</td></tr>\n <tr><td>291, §4º</td><td>Na pena-base, o juiz observa o art. 59 do CP e dá atenção especial à culpabilidade, circunstâncias e consequências.</td><td>É critério de dosimetria; não cria tipo penal nem presunção de culpa.</td></tr>\n <tr><td>292–293</td><td>Suspensão/proibição de obter habilitação pode ser isolada ou cumulativa; duração de 2 meses a 5 anos.</td><td>É pena judicial; diferenciar da suspensão administrativa do direito de dirigir.</td></tr>\n <tr><td>294–296</td><td>Medida cautelar exige decisão fundamentada e necessidade para garantia da ordem pública; condenação comunica-se ao CONTRAN e órgão estadual competente; reincidência em crime do CTB impõe suspensão, além das demais penas.</td><td>Não confundir cautelar durante investigação/ação com pena após condenação.</td></tr>\n <tr><td>297</td><td>Multa reparatória, depositada em favor da vítima/sucessores, exige prejuízo material resultante do crime e não supera o dano demonstrado; é descontada da indenização civil.</td><td>Não equivale à multa penal calculada em dias-multa.</td></tr>\n <tr><td>298</td><td>I–VII do caput: risco a duas ou mais pessoas/grave dano patrimonial; placa ausente/falsa/adulterada; falta de habilitação; categoria incompatível; atividade que exige cuidados especiais no transporte de passageiros/carga; adulteração de equipamento/característica de segurança ou funcionamento; condução sobre faixa destinada a pedestres. Parágrafo único vetado.</td><td>Comprovar a circunstância e aplicar na dosimetria, sem duplicar elemento já integrante do tipo.</td></tr>\n <tr><td>299–300</td><td>Art. 299 vetado. Art. 300 vetado.</td><td>Não atribuir pena nem consequência a texto vetado.</td></tr>\n <tr><td>301</td><td>Condutor que presta pronto e integral socorro à vítima não se impõe prisão em flagrante nem se exige fiança.</td><td>Não é imunidade penal e não extingue investigação ou responsabilidade.</td></tr>\n </tbody></table></div><p><strong>Jurisprudência:</strong> a leitura do art. 291 deve distinguir infração administrativa, tipo penal, condições de procedibilidade e hipóteses legais de inquérito. A resposta depende dos elementos provados no caso, não apenas da ocorrência de sinistro.</p><p><strong>Referências:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado — Planalto</a>; Lei 9.099/1995, arts. 74, 76 e 88; Código Penal, arts. 44, 49–52 e 59.</p></section>",
+      "references": [
+        "CTB, arts. 291–301",
+        "Lei nº 9.099/1995, arts. 74, 76 e 88",
+        "Planalto — CTB compilado",
+        "CTB, arts. 291–301 — Planalto, texto compilado"
+      ]
+    },
+    {
+      "id": "ctb-20-cap-02",
+      "title": "2. Homicídio, lesão e omissão de socorro",
+      "html": "<section><h3>Homicídio, lesão corporal, omissão de socorro e fuga</h3><p>Os crimes de resultado exigem prova do resultado, nexo causal e culpa, salvo tipos dolosos ou regras específicas. A causa de aumento do art. 302, §1º, eleva a pena de um terço à metade, por exemplo, se o motorista não tem habilitação, atua em faixa de pedestres, deixa de socorrer quando podia sem risco pessoal ou conduz profissionalmente transporte de passageiros.</p><table><thead><tr><th>Tipo</th><th>Pena</th><th>Requisito/observação</th></tr></thead><tbody><tr><td>Art. 302, caput — homicídio culposo</td><td>Detenção, 2 a 4 anos, e suspensão/proibição de habilitação</td><td>Morte + culpa na condução; aumento de 1/3 a 1/2 nas hipóteses do §1º</td></tr><tr><td>Art. 302, §3º — homicídio sob influência</td><td>Reclusão, 5 a 8 anos, e suspensão/proibição</td><td>Condução sob influência de álcool/substância e morte culposa</td></tr><tr><td>Art. 303, caput — lesão culposa</td><td>Detenção, 6 meses a 2 anos, e suspensão/proibição</td><td>Lesão + culpa; aumento de 1/3 a 1/2 nas hipóteses do art. 302, §1º</td></tr><tr><td>Art. 303, §2º — lesão grave/gravíssima sob influência</td><td>Reclusão, 2 a 5 anos, além das outras penas</td><td>Capacidade psicomotora alterada e resultado grave ou gravíssimo</td></tr><tr><td>Arts. 304–305</td><td>Detenção, 6 meses a 1 ano, ou multa</td><td>Omissão de socorro; ou afastamento com finalidade de fugir à responsabilidade</td></tr></tbody></table><p>O STF, Tema 907 (RE 971.959), reconheceu a constitucionalidade do art. 305, sem afastar exame de tipicidade e antijuridicidade no caso concreto. A omissão do art. 304 não desaparece porque terceiros socorreram a vítima ou porque ela morreu instantaneamente; o parágrafo único expressamente preserva a incidência. O art. 301, por outro lado, trata da consequência processual ao condutor que presta pronto e integral socorro.</p></section><section data-audit-module=\"20\" data-audit-part=\"crimes-302-312b\"><h4>Tipos penais e penas: quadro artigo por artigo</h4><div class=\"table-responsive\"><table><thead><tr><th>Dispositivo</th><th>Conduta e elementos que precisam ser provados</th><th>Pena do CTB</th><th>Distinção relevante</th></tr></thead><tbody>\n <tr><td>302, caput e §1º</td><td>Matar alguém, culposamente, na direção de veículo; §1º aumenta a pena de 1/3 a 1/2 nas quatro situações legais (falta de habilitação; faixa/calçada; omissão de socorro quando possível sem risco; exercício de atividade profissional de transporte).</td><td>Detenção de 2 a 4 anos e suspensão/proibição; causa de aumento de 1/3 a 1/2.</td><td>Resultado morte exige nexo causal e culpa; a majorante não elimina esses requisitos.</td></tr>\n <tr><td>302, §3º</td><td>Homicídio culposo na direção sob influência de álcool ou substância psicoativa.</td><td>Reclusão de 5 a 8 anos, além de suspensão/proibição.</td><td>O art. 312-B exclui a substituição do art. 44, I, do CP para este crime.</td></tr>\n <tr><td>303, caput e §1º</td><td>Lesionar culposamente alguém na direção; aplica-se aumento de 1/3 a 1/2 nas hipóteses do art. 302, §1º.</td><td>Detenção de 6 meses a 2 anos e suspensão/proibição.</td><td>Exige lesão, nexo e culpa; verificar representação e exceções do art. 291, §1º.</td></tr>\n <tr><td>303, §2º</td><td>Lesão corporal culposa de natureza grave ou gravíssima, com capacidade psicomotora alterada por álcool/substância.</td><td>Reclusão de 2 a 5 anos, sem prejuízo das outras penas.</td><td>312-B exclui a substituição prevista no art. 44, I, do CP.</td></tr>\n <tr><td>304, caput e parágrafo único</td><td>Deixar de prestar imediato socorro, ou de solicitar auxílio quando não puder fazê-lo diretamente, à vítima de sinistro; incide mesmo se terceiro socorreu ou se a vítima morreu instantaneamente.</td><td>Detenção de 6 meses a 1 ano, ou multa, se o fato não constituir elemento de crime mais grave.</td><td>Não há dever de expor-se a risco pessoal; diferenciar o dever administrativo do art. 176.</td></tr>\n <tr><td>305</td><td>Afastar-se do local do sinistro para fugir à responsabilidade penal ou civil que possa ser atribuída.</td><td>Detenção de 6 meses a 1 ano, ou multa.</td><td>O STF, Tema 907 (RE 971.959), reconheceu a constitucionalidade; ainda é necessário provar afastamento e finalidade especial.</td></tr>\n <tr><td>306, caput e §§1º–2º</td><td>Conduzir com capacidade psicomotora alterada por álcool/substância. A alteração pode ser constatada pelos índices legais ou por sinais/elementos admitidos.</td><td>Detenção de 6 meses a 3 anos, multa e suspensão/proibição.</td><td>Recusa ao teste (art. 165-A) é infração administrativa; por si só não substitui prova do crime. Admite-se contraprova.</td></tr>\n <tr><td>307, caput e parágrafo único</td><td>Violar suspensão/proibição imposta com fundamento no CTB; também responde quem, condenado, não entrega CNH/PPD no prazo legal.</td><td>Detenção de 6 meses a 1 ano, multa e nova imposição adicional de idêntico prazo.</td><td>Exige ordem judicial e descumprimento; não confundir com dirigir durante suspensão administrativa.</td></tr>\n <tr><td>308, caput</td><td>Participar, em via pública, de corrida/disputa/competição ou exibição/demonstração não autorizada, gerando situação de risco à incolumidade pública ou privada.</td><td>Detenção de 6 meses a 3 anos, multa e suspensão/proibição.</td><td>Exige competição/exibição não autorizada e risco; mera velocidade elevada não basta.</td></tr>\n <tr><td>308, §1º</td><td>Da conduta do caput resulta lesão corporal grave, e as circunstâncias demonstram que o agente não quis o resultado nem assumiu o risco.</td><td>Reclusão de 3 a 6 anos, sem prejuízo das demais penas.</td><td>Se houver dolo eventual, examina-se o tipo doloso cabível, sem aplicação automática desta forma culposa qualificada.</td></tr>\n <tr><td>308, §2º</td><td>Da conduta do caput resulta morte, com ausência de dolo quanto ao resultado demonstrada pelas circunstâncias.</td><td>Reclusão de 5 a 10 anos, sem prejuízo das demais penas.</td><td>Não confundir a qualificadora pelo resultado com homicídio culposo comum do art. 302.</td></tr>\n <tr><td>309</td><td>Dirigir em via pública sem PPD/CNH, com direito cassado, e gerar perigo de dano.</td><td>Detenção de 6 meses a 1 ano, ou multa.</td><td>É crime de perigo concreto: o perigo deve ser demonstrado; falta de habilitação isolada gera infração administrativa.</td></tr>\n <tr><td>310</td><td>Permitir, confiar ou entregar veículo a pessoa inabilitada, com habilitação cassada/direito suspenso ou sem condição segura por saúde/embriaguez.</td><td>Detenção de 6 meses a 1 ano, ou multa.</td><td>STJ, Súmula 575: perigo abstrato; não se exige lesão nem perigo concreto, mas a entrega/permissão e a condição do destinatário devem ser provadas.</td></tr>\n <tr><td>311</td><td>Transitar em velocidade incompatível, gerando perigo de dano, em proximidades de escolas, hospitais, embarque/desembarque, locais estreitos ou concentração de pessoas.</td><td>Detenção de 6 meses a 1 ano, ou multa.</td><td>Local previsto e perigo de dano são elementos do tipo; o art. 218 administrativo não basta.</td></tr>\n <tr><td>312</td><td>Em sinistro com vítima, inovar artificiosamente o estado de lugar, coisa ou pessoa para induzir a erro agente policial, perito ou juiz; o parágrafo único alcança o período anterior à instauração formal do procedimento.</td><td>Detenção de 6 meses a 1 ano, ou multa.</td><td>Exige alteração artificial e finalidade específica; simples remoção emergencial documentada não configura automaticamente o delito.</td></tr>\n <tr><td>312-A</td><td>Se houver substituição da pena privativa por restritiva nos crimes dos arts. 302–312, a prestação de serviços será direcionada a resgate, atendimento, recuperação de vítimas ou atividade relacionada.</td><td>Modalidade obrigatória da pena substitutiva, quando cabível.</td><td>Não cria novo crime nem torna automática a substituição.</td></tr>\n <tr><td>312-B</td><td>Nos crimes do art. 302, §3º, e 303, §2º, não se aplica o art. 44, I, do CP.</td><td>Afasta, apenas para esses dois crimes, o requisito do art. 44, I, do CP relativo ao limite máximo de pena; os demais requisitos legais para substituição permanecem exigidos.</td><td>Não confundir vedação específica de substituição com aumento de pena.</td></tr>\n </tbody></table></div><p><strong>Revisão de jurisprudência:</strong> (1) STF, Tema 907: constitucionalidade do art. 305; (2) STJ, Súmula 575: art. 310 como perigo abstrato; (3) art. 309 exige perigo de dano, ao contrário do art. 310; (4) a análise de dolo eventual em sinistros depende da prova e não decorre automaticamente da gravidade do resultado. Nas hipóteses de morte/lesão, separar culpa, dolo eventual, nexo causal, majorantes e qualificadoras pelo resultado.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado — Planalto</a>; <a href=\"https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=4972916&amp;numeroProcesso=971959&amp;classeProcesso=RE&amp;numeroTema=907\">STF, RE 971.959, Tema 907</a>; <a href=\"https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&amp;i=1&amp;l=10&amp;livre=575\">STJ, Súmula 575</a>.</p></section>",
+      "references": [
+        "CTB, arts. 301–305",
+        "STF, Tema 907, RE 971.959",
+        "Planalto — CTB compilado",
+        "CTB, arts. 302–312-B — Planalto, texto compilado",
+        "STF, RE 971.959, Tema 907",
+        "STJ, Súmula 575"
+      ]
+    },
+    {
+      "id": "ctb-20-cap-03",
+      "title": "3. Embriaguez, racha e direção sem habilitação",
+      "html": "<section><h3>Embriaguez, competição, habilitação e demais crimes</h3><table><thead><tr><th>Artigo</th><th>Conduta nuclear</th><th>Pena privativa de liberdade</th><th>Elemento que diferencia</th></tr></thead><tbody><tr><td>306</td><td>Dirigir com capacidade psicomotora alterada</td><td>Detenção, 6 meses a 3 anos, multa e suspensão/proibição</td><td>Constatação por concentração legal (0,3 mg/L ar alveolar ou 6 dg/L sangue) ou sinais; outros meios admitidos e contraprova</td></tr><tr><td>307</td><td>Violar suspensão/proibição judicial</td><td>Detenção, 6 meses a 1 ano, multa e novo período idêntico</td><td>Descumprimento de decisão; inclui não entregar CNH/PPD no prazo legal</td></tr><tr><td>308</td><td>Corrida/disputa/exibição não autorizada em via pública com risco</td><td>Detenção, 6 meses a 3 anos, multa e suspensão/proibição</td><td>Lesão grave culposa: reclusão 3–6 anos; morte culposa: reclusão 5–10 anos</td></tr><tr><td>309</td><td>Dirigir sem habilitação/PPD ou com direito cassado</td><td>Detenção, 6 meses a 1 ano, ou multa</td><td>Exige perigo de dano na via pública</td></tr><tr><td>310</td><td>Permitir/confiar/entregar veículo a pessoa inabilitada ou sem condição segura</td><td>Detenção, 6 meses a 1 ano, ou multa</td><td>Perigo abstrato; não exige lesão nem perigo concreto (Súmula 575/STJ)</td></tr><tr><td>311</td><td>Velocidade incompatível em locais sensíveis, gerando perigo de dano</td><td>Detenção, 6 meses a 1 ano, ou multa</td><td>Exige local do tipo e perigo de dano</td></tr><tr><td>312</td><td>Alterar artificialmente local/coisa/pessoa em sinistro com vítima</td><td>Detenção, 6 meses a 1 ano, ou multa</td><td>Finalidade de induzir a erro em procedimento/inquérito/processo</td></tr></tbody></table><p>Não confundir infração administrativa dos arts. 165 e 165-A com crime do art. 306: recusa não prova automaticamente alteração psicomotora penal. Para o art. 306, a lei admite concentração legal ou sinais regulamentados, com múltiplos meios de prova e direito à contraprova. A Súmula 575/STJ estabelece que o crime do art. 310 é de perigo abstrato. O art. 308 exige competição/exibição não autorizada e risco; os resultados graves ou morte elevam a pena somente se demonstrados os requisitos do §1º ou §2º.</p></section>",
+      "references": [
+        "CTB, arts. 306–312-B",
+        "STJ, Súmula 575 e REsp 1.485.830/MG",
+        "Res. CONTRAN 1.031/2026 (fiscalização administrativa de álcool)",
+        "Planalto — CTB compilado"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Qual é a diferença entre infração administrativa do art. 165 e crime do art. 306?",
+      "Quais elementos distinguem os arts. 304 e 305?",
+      "Por que o art. 309 exige perigo de dano e o art. 310 não exige perigo concreto segundo o STJ?",
+      "O que precisa ser demonstrado para configurar o art. 308?",
+      "Quais elementos são indispensáveis para atribuir homicídio culposo do art. 302?"
+    ],
+    "scope": "Revisão Guiada — M20"
+  },
+  "reviewCheckItems": [
+    "Qual é a diferença entre infração administrativa do art. 165 e crime do art. 306?",
+    "Quais elementos distinguem os arts. 304 e 305?",
+    "Por que o art. 309 exige perigo de dano e o art. 310 não exige perigo concreto segundo o STJ?",
+    "O que precisa ser demonstrado para configurar o art. 308?",
+    "Quais elementos são indispensáveis para atribuir homicídio culposo do art. 302?"
+  ],
+  "status": "reader_projection"
+}

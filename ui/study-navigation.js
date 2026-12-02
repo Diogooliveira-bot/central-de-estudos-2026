@@ -46,6 +46,7 @@
         if(module){window.jumpSubject('civil');window.CivilNative.openModule(module.number);if(context.reader)window.CivilNative.openReader(module.number,context.reader);return;}
       }
       if(subject.id==='pt'&&context.module&&typeof window.openPtCurrentModule==='function')return window.openPtCurrentModule(context.module);
+      if(subject.id==='transito'&&context.module&&window.TransitoNative)return window.TransitoNative.open({moduleId:context.module});
       window.jumpSubject(subject.id);
       if (context.module) {
         // Rendering and the subject's native enhancement finish before opening its module.

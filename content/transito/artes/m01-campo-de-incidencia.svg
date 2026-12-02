@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Campo de incidência do CTB</title><desc id="desc">Mapa visual: vias terrestres abertas à circulação no Brasil; trânsito abrange pessoas, veículos e animais, para circulação, parada, estacionamento e carga ou descarga; o artigo 2º inclui situações específicas.</desc>
+<rect width="960" height="600" rx="28" fill="#f8f7fc"/>
+<text x="48" y="64" fill="#33225f" font-family="Arial,sans-serif" font-size="30" font-weight="700">ONDE O CTB SE APLICA?</text>
+<text x="48" y="100" fill="#58536a" font-family="Arial,sans-serif" font-size="18">Arts. 1º e 2º • primeiro identifique a via; depois, a situação de trânsito</text>
+<rect x="48" y="132" width="864" height="110" rx="18" fill="#eee9fa"/>
+<text x="78" y="174" fill="#33225f" font-family="Arial,sans-serif" font-size="23" font-weight="700">ART. 1º • REGRA GERAL</text>
+<text x="78" y="211" fill="#282433" font-family="Arial,sans-serif" font-size="20">Vias terrestres do território nacional abertas à circulação</text>
+<path d="M480 244v26M180 270h600M180 270v20M480 270v20M780 270v20" stroke="#8170b3" stroke-width="3" fill="none"/>
+<g font-family="Arial,sans-serif">
+<rect x="48" y="290" width="264" height="126" rx="18" fill="#fff" stroke="#d8d0ec" stroke-width="2"/>
+<text x="74" y="328" fill="#33225f" font-size="21" font-weight="700">PESSOAS</text><text x="74" y="363" fill="#383344" font-size="18">isoladas ou em grupos</text><text x="74" y="390" fill="#383344" font-size="18">conduzidas ou não</text>
+<rect x="348" y="290" width="264" height="126" rx="18" fill="#fff" stroke="#d8d0ec" stroke-width="2"/>
+<text x="374" y="328" fill="#33225f" font-size="21" font-weight="700">VEÍCULOS</text><text x="374" y="363" fill="#383344" font-size="18">em movimento ou parados</text><text x="374" y="390" fill="#383344" font-size="18">conduzidos ou não</text>
+<rect x="648" y="290" width="264" height="126" rx="18" fill="#fff" stroke="#d8d0ec" stroke-width="2"/>
+<text x="674" y="328" fill="#33225f" font-size="21" font-weight="700">ANIMAIS</text><text x="674" y="363" fill="#383344" font-size="18">isolados ou em grupos</text><text x="674" y="390" fill="#383344" font-size="18">conduzidos ou não</text>
+</g>
+<rect x="48" y="442" width="864" height="110" rx="18" fill="#33225f"/>
+<text x="78" y="478" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">O CONCEITO DE TRÂNSITO TAMBÉM ABRANGE</text>
+<text x="78" y="518" fill="#fff" font-family="Arial,sans-serif" font-size="18">circulação • parada • estacionamento • carga ou descarga</text>
+<text x="48" y="580" fill="#58536a" font-family="Arial,sans-serif" font-size="15">Art. 2º, parágrafo único: praias abertas à circulação pública; vias internas de condomínios de unidades autônomas; estacionamentos privados de uso coletivo.</text>
+</svg>

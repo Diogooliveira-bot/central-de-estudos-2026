@@ -866,7 +866,7 @@ setTimeout(syncInstallButton,1800);
 (function(){
 'use strict';
 var VIEW_IDS=['homeView','disciplinesView','agendaView','performanceView','tecCadernosView','leiSecaView','vadeMecumView','moduleView'];
-var SUBJECTS_STATIC=[['pt','Português','24 módulos • Português Autodidata'],['cf','Direito Constitucional','curso integrado por módulos'],['adm','Direito Administrativo','tópicos do edital'],['civil','Direito Civil','curso integrado por módulos'],['cpc','Direito Processual Civil','curso integrado por módulos'],['penal','Direito Penal','curso integrado por módulos'],['cpp','Direito Processual Penal','tópicos do edital'],['rlm','Raciocínio Lógico-Matemático','9 módulos • cálculo rápido • questões de concursos']];
+var SUBJECTS_STATIC=[["pt","Português","24 módulos • Português Autodidata"],["cf","Direito Constitucional","curso integrado por módulos"],["adm","Direito Administrativo","tópicos do edital"],["civil","Direito Civil","curso integrado por módulos"],["cpc","Direito Processual Civil","curso integrado por módulos"],["penal","Direito Penal","curso integrado por módulos"],["cpp","Direito Processual Penal","tópicos do edital"],["rlm","Raciocínio Lógico-Matemático","9 módulos • cálculo rápido • questões de concursos"],["transito","Legislação de Trânsito","33 módulos • M01 disponível"]];
 function el(id){return document.getElementById(id)}
 function esc(v){return String(v==null?'':v).replace(/[&<>\"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]})}
 function setActive(btn){try{document.querySelectorAll('#centralSidebar .nav button').forEach(function(b){b.classList.remove('active')});if(btn)btn.classList.add('active')}catch(e){}}
@@ -1230,7 +1230,7 @@ window.centralBackupImport=function(inp){
 <script src="/central-structural-v66119/cpc-questions-000-init.js?v=66119s2"></script>
 <script src="/content/cpc/cpc-fixation-questions-v1.js?v=20261010auditfix1"></script>
 <script src="/content/cpc/cpc-fixation-questions-m01-m06-v1.js?v=20261031fix1"></script>
-<script src="/central-structural-v66119/runtime.js?v=20261121gmfobj2"></script>
+<script src="/central-structural-v66119/runtime.js?v=20261130-prf-v1-free-visible-20261026-2-20261201pr425runtime1"></script>
 <script src="/portugues-site.js?v=20261126ptm01v1"></script>
 <script src="/ui/portuguese-activities-v1.js?v=20261118r1"></script>
 <script src="/ui/portuguese-reader.js?v=20261121r2"></script>
@@ -2029,7 +2029,7 @@ window.moduleFrameRetry=function(){
 })();
 </script>
 <script src="/base-completa-home-v3.js?v=20261106nav1"></script>
-<script defer src="ui/study-navigation.js?v=20261126gmf3"></script>
+<script defer src="ui/study-navigation.js?v=20261130transito1"></script>
 <!-- DIREITO CONSTITUCIONAL — NOVO PADRÃO NATIVO M01–M15 -->
 <script src="/content/cf/m01-native-data.js?v=20261022cfm01m05apostila1"></script>
 <script src="/content/cf/m02-native-data.js?v=20261022cfm01m05apostila1"></script>

@@ -1,0 +1,216 @@
+{
+  "id": "ctb-23",
+  "uid": "transito-ctb-23",
+  "title": "Equipamentos obrigatórios, iluminação e tacógrafo",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 993/2023 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf",
+    "Resolução CONTRAN nº 970/2022, alterada pela Res. 1.024/2026 — índice oficial: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 938/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9382022.pdf",
+    "Resolução CONTRAN nº 1.022/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9702022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10242026.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9382022.pdf"
+  ],
+  "legalScope": {
+    "articles": [
+      "105–106",
+      "230"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "14/1998",
+        "status": "Revogada pela Res. 912/2022; esta revogada pela 993/2023",
+        "subject": "equipamentos obrigatórios",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "36/1998",
+        "status": "Em vigor no índice oficial",
+        "subject": "sinalização de emergência",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "92/1999",
+        "status": "Revogada/substituída pela Res. 938/2022",
+        "subject": "cronotacógrafo",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "227/2007",
+        "status": "Revogada/substituída pela Res. 970/2022",
+        "subject": "iluminação e sinalização luminosa",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "667/2017",
+        "status": "Revogada/substituída pela Res. 970/2022",
+        "subject": "requisitos de sistemas de iluminação",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "993/2023",
+        "status": "Em vigor desde 03/07/2023; revogou a Res. 912/2022",
+        "subject": "lista de equipamentos obrigatórios e índice de requisitos de segurança veicular; conferir anexos por categoria",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf"
+      },
+      {
+        "number": "970/2022",
+        "status": "Em vigor com alterações, incluindo Res. 1.024/2026",
+        "subject": "especificações dos sistemas de iluminação/sinalização e lanternas especiais; Res. 1.024/2026 incluiu veículos empregados na operação/manutenção da RHN no art. 6º",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9702022.pdf"
+      },
+      {
+        "number": "938/2022",
+        "status": "Em vigor segundo índice oficial",
+        "subject": "requisitos técnicos do cronotacógrafo; revogou Res. 92/1999 e 406/2012",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9382022.pdf"
+      },
+      {
+        "number": "1.022/2026",
+        "status": "Em vigor desde 01/07/2026; revoga a Resolução 573/2015 e altera o Anexo da Resolução 985/2022.",
+        "subject": "requisitos de segurança, equipamentos e circulação de quadriciclos; categorias L6/L7; itens adicionais e exceção ABS/CBS para quadriciclo elétrico com cabine fechada",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file"
+      }
+    ],
+    "note": "Conferidos CTB arts. 40, 40-A, 105, 230, 238 e 250–251; Res. 993/2023 e Anexo I (equipamentos obrigatórios por espécie e transições); Res. 970/2022 e alterações 1.024/2026 (iluminação e sinalização luminosa); Res. 938/2022 para cronotacógrafo e requisitos técnicos/metrológicos. A atualização de 2026 sobre Rede Hidrometeorológica foi limitada à hipótese normativa expressa. Revisão jurídica e pedagógica M23 concluída em 01/12/2026."
+  },
+  "review": [
+    {
+      "id": "ctb-23-cap-01",
+      "title": "Equipamentos obrigatórios e segurança veicular",
+      "html": "<section><h3>Equipamentos obrigatórios: descubra o que vale para este veículo</h3><p>Não existe uma lista idêntica para todos os veículos. A Resolução CONTRAN nº 993/2023 reúne equipamentos obrigatórios, mas a resposta depende do tipo, configuração e, em alguns casos, do ano do veículo. Primeiro identifique qual veículo está sendo fiscalizado; depois consulte o item correspondente do Anexo I.</p><p>Também é preciso separar três situações: o equipamento não existe, está instalado mas não funciona, ou funciona em desacordo com a regra. O art. 230 do CTB trata essas condutas em incisos diferentes. Um registro claro aponta exatamente qual equipamento faltou ou qual defeito foi observado.</p><p><strong>Para guardar:</strong> veículo + item exigido + condição observada. Para quadriciclos, além da lista da Resolução 993/2023, confira a regra específica da Resolução 1.022/2026: diferencial, suspensão independente e airbag frontal nos modelos com cabine fechada. Há uma exceção própria de ABS/CBS para quadriciclo elétrico com cabine fechada. A lista completa e as condições técnicas ficam no Conteúdo Completo e nos atos oficiais.</p><p><strong>Fontes:</strong> CTB, arts. 105 e 230; Resolução CONTRAN nº 993/2023.</p></section>",
+      "references": [
+        "C",
+        "T",
+        "B",
+        " ",
+        "a",
+        "r",
+        "t",
+        "s",
+        ".",
+        "1",
+        "0",
+        "5",
+        ",",
+        "6",
+        "e",
+        "2",
+        "3",
+        ";",
+        "R",
+        "9",
+        "/",
+        "n",
+        "x",
+        "o",
+        "í",
+        "d",
+        "i",
+        "c",
+        "f",
+        "l",
+        "O",
+        "N",
+        "A",
+        "Resolução CONTRAN nº 1.022/2026, arts. 7º–8º"
+      ]
+    },
+    {
+      "id": "ctb-23-cap-02",
+      "title": "Iluminação, sinalização luminosa e uso",
+      "html": "<section><h3>Luzes: ver, ser visto e sinalizar</h3><p>O sistema de iluminação ajuda o condutor a enxergar; o de sinalização luminosa mostra aos demais o que o veículo está fazendo. Por isso, farol apagado, lanterna defeituosa e luz usada na situação errada não são automaticamente a mesma infração. A Resolução CONTRAN nº 970/2022 define requisitos técnicos e quando cada dispositivo pode ser usado.</p><p>Luzes vermelhas ou azuis especiais são reservadas aos veículos de emergência autorizados e só podem ser acionadas nas situações regulamentares. A luz amarelo-âmbar identifica certos prestadores de serviço de utilidade pública; depende de autorização e de efetiva operação. A Resolução nº 1.024/2026 incluiu nessa lista os veículos que operam e mantêm a Rede Hidrometeorológica Nacional. Essa inclusão específica não transforma qualquer veículo de serviço em veículo de emergência nem cria prioridade geral no trânsito.</p><p><strong>Para guardar:</strong> identifique o dispositivo, sua cor, o veículo autorizado e o contexto de uso antes de concluir pelo enquadramento.</p><p><strong>Fontes:</strong> CTB, arts. 40, 40-A, 230 e 250–251; Resoluções CONTRAN nº 970/2022 e 1.024/2026.</p></section>",
+      "references": "CTB arts. 40, 105 e 250; Res. 970/2022 e atos alteradores; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-23-cap-03",
+      "title": "Registrador instantâneo e inalterável",
+      "html": "<section><h3>Tacógrafo: quem precisa e o que registra</h3><p>O registrador instantâneo e inalterável, conhecido como tacógrafo ou cronotacógrafo, grava dados da operação do veículo. O CTB, art. 105, II, exige o equipamento em veículos de transporte escolar, veículos de transporte de passageiros com mais de dez lugares e veículos de carga com PBT superior a 4.536 kg, observada a regulamentação.</p><p>A Resolução CONTRAN nº 938/2022 trata dos requisitos técnicos. Entre os dados que o aparelho deve disponibilizar estão velocidade, distância percorrida, tempo de movimentação e interrupções, início da operação e identificação do veículo e condutores. O equipamento e o meio de registro devem ser aprovados/certificados conforme as regras técnicas e metrológicas aplicáveis.</p><p>Atenção para não confundir: falta do aparelho, equipamento em desacordo e aparelho viciado ou defeituoso podem levar a enquadramentos diferentes. Uma irregularidade no tacógrafo, sozinha, não prova que houve excesso de velocidade ou de jornada; cada fato precisa de sua própria evidência.</p><p><strong>Fontes:</strong> CTB, arts. 105, II, 230 e 238; Resoluções CONTRAN nº 938/2022 e 993/2023; requisitos técnicos e metrológicos do Inmetro.</p></section>",
+      "references": "CTB arts. 105, II, e 230; Res. 938/2022; Res. 993/2023; INMETRO e índice oficial CONTRAN."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-23-cap-01",
+      "title": "1. Equipamentos obrigatórios e segurança veicular",
+      "html": "<section><h3>Equipamentos obrigatórios e segurança veicular</h3><p>CTB art. 105 delega ao CONTRAN a especificação de equipamentos. A Res. 993/2023 consolida os equipamentos obrigatórios e revogou a Res. 912/22, que já havia substituído a antiga 14/98. A análise técnica precisa cruzar categoria, data de fabricação, espécie, eventuais dispensas expressas e regras de transição dos anexos. O art. 230 contém tipos distintos para equipamento obrigatório ausente, ineficiente/inoperante ou em desacordo; a capitulação depende da situação observada e do código de enquadramento aplicável.</p></section><section data-audit-module=\"23\" data-audit-part=\"0\"><h4>Como aplicar o Anexo I da Resolução 993/2023</h4><p>A lista de equipamentos não é uma lista única indiferente ao veículo. O art. 2º e o Anexo I identificam as espécies alcançadas e os equipamentos obrigatórios para cada caso; o equipamento deve estar presente e em condição de funcionamento quando assim exigido. A fiscalização deve registrar espécie, categoria, ano/configuração e o item faltante ou inoperante. O art. 230, IX, alcança ausência/inoperância; o inciso X trata do equipamento existente em desacordo com a regulamentação. A distinção muda o fato descrito e o enquadramento.</p><div class=\"table-responsive\"><table><thead><tr><th>Checagem</th><th>Pergunta de fiscalização</th><th>Erro de enquadramento a evitar</th></tr></thead><tbody><tr><td>Obrigatoriedade</td><td>O Anexo I exige este item para esta espécie/configuração?</td><td>Exigir em todo veículo um item que a norma restringe a classes ou condições específicas.</td></tr><tr><td>Funcionamento</td><td>O item está instalado, íntegro e opera?</td><td>Confundir ausência, inoperância e desconformidade técnica.</td></tr><tr><td>Transição</td><td>Existe regra de fabricação, ano ou adaptação no anexo?</td><td>Aplicar requisito novo retroativamente sem verificar a regra transitória.</td></tr></tbody></table></div><p><strong>Quadriciclos — atualização de 2026:</strong> a Resolução CONTRAN nº 1.022/2026 revogou a Resolução nº 573/2015 e exige, além dos equipamentos do art. 3º da Resolução nº 993/2023, eixo de tração com dispositivo que permita velocidades angulares diferentes entre as rodas, suspensão independente em cada roda dos eixos dianteiro e traseiro e airbag frontal nos quadriciclos com cabine fechada. O art. 8º dispensa os quadriciclos elétricos com cabine fechada dos requisitos de ABS/CBS do art. 5º da Resolução nº 915/2022. A exceção é delimitada a essa configuração; não deve ser generalizada para outros quadriciclos ou veículos. A classificação L6/L7 precisa ser conferida pelas definições e pelo quadro do Anexo da Resolução nº 1.022/2026.</p><p><strong>Referências oficiais:</strong> CTB, arts. 105 e 230; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf\">Res. CONTRAN 993/2023</a> e Anexo I.</p></section>",
+      "references": [
+        "C",
+        "T",
+        "B",
+        " ",
+        "a",
+        "r",
+        "t",
+        "s",
+        ".",
+        "1",
+        "0",
+        "5",
+        ",",
+        "6",
+        "e",
+        "2",
+        "3",
+        ";",
+        "R",
+        "9",
+        "/",
+        "n",
+        "x",
+        "o",
+        "í",
+        "d",
+        "i",
+        "c",
+        "f",
+        "l",
+        "O",
+        "N",
+        "A",
+        "Resolução CONTRAN nº 1.022/2026, arts. 2º, 7º–8º e Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-23-cap-02",
+      "title": "2. Iluminação, sinalização luminosa e uso",
+      "html": "<section><h3>Iluminação, sinalização luminosa e uso</h3><p>Aplicam-se CTB arts. 40 e 250 e regulamentação de iluminação e dispositivos luminosos, incluindo Res. 970/22 para componentes de iluminação/sinalização e alterações vigentes. Distinguir defeito de equipamento, alteração de característica, uso inadequado e ofuscamento. Veículos de emergência e de utilidade pública submetem-se a autorizações, cores e condições específicas, sem autorização geral para instalar dispositivo reservado. Em fiscalização rodoviária, registrar equipamento, estado operacional e circunstância de uso; em via urbana, considerar iluminação pública e sinalização local sem afastar a regra nacional.</p></section><section data-audit-module=\"23\" data-audit-part=\"1\"><h4>Iluminação: condição do componente e uso</h4><p>A Resolução 970/2022 trata dos sistemas de iluminação e sinalização luminosa e seus requisitos de instalação e funcionamento. O CTB separa defeito/alteração do equipamento (art. 230, XII ou XIII, conforme o fato) do uso incorreto das luzes em circulação (arts. 250–251). Luz baixa diurna é obrigatória para motocicletas, motonetas e ciclomotores; em rodovias de pista simples fora do perímetro urbano, para veículo sem luz de rodagem diurna; em túneis e sob chuva, neblina ou cerração; e nas demais situações do art.250. Veículo com DRL não fica dispensado nos casos em que a lei exige luz baixa.</p><p>Dispositivo luminoso reservado a veículo de emergência ou serviço autorizado depende da hipótese e dos requisitos regulamentares: a instalação de luz intermitente não concede, por si só, prioridade de passagem. Ao autuar, separar existência do dispositivo, autorização, cor/posição, funcionamento e uso em serviço.</p><p><strong>Atualização de 2026:</strong> a Resolução nº 1.024/2026 alterou o art. 6º da Resolução nº 970/2022 para incluir, entre os veículos prestadores de serviço de utilidade pública, os empregados na operação e manutenção da Rede Hidrometeorológica Nacional. A regra exige lanterna amarelo-âmbar não removível e autorização do órgão de registro; o uso e a livre parada/estacionamento dependem dos requisitos de efetiva prestação do serviço e sinalização auxiliar previstos na Resolução 970. Isso não equivale à prioridade dos veículos de emergência.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 40, 40-A, 230 e 250–251</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9702022.pdf\">Res. CONTRAN 970/2022</a>; Res. 1.024/2026 e índice oficial de resoluções.</p></section>",
+      "references": "CTB arts. 40, 105 e 250; Res. 970/2022 e atos alteradores; índice oficial CONTRAN. Res. 1.024/2026 (alteração específica do art. 6º)."
+    },
+    {
+      "id": "ctb-23-cap-03",
+      "title": "3. Registrador instantâneo e inalterável",
+      "html": "<section><h3>Registrador instantâneo e inalterável</h3><p>O art. 105, II, alcança veículos de transporte escolar, de passageiros com mais de dez lugares e de carga com PBT superior a 4.536 kg. O art. 230, XIV, tipifica conduzir veículo com registrador viciado ou defeituoso; outros incisos e normas tratam da ausência e das condições de uso. A Res. 993/23 disciplina equipamento obrigatório; a Res. 938/22 trata do cronotacógrafo e substitui a Res. 92/99. A aferição e os certificados metrológicos devem ser examinados conforme a regulamentação técnica competente, sem extrapolar a presunção além do dado validamente registrado.</p></section><section data-audit-module=\"23\" data-audit-part=\"2\"><h4>Quem deve usar tacógrafo</h4><p>O art. 105, II, do CTB exige registrador instantâneo e inalterável de velocidade e tempo nos veículos de transporte escolar, nos veículos de transporte de passageiros com mais de dez lugares e nos veículos de carga com PBT superior a 4.536 kg, conforme regulamentação. O número de lugares considera o condutor nos termos do documento e da regra aplicável; não confundir “mais de dez lugares” com dez ou mais.</p><p>A Res. 938/2022 dispõe sobre o registrador: deve estar instalado e em condições de funcionamento nos veículos obrigados, e seus registros precisam ser preservados e apresentados na forma regulamentar. Para cronotacógrafo, a fiscalização também verifica aprovação e verificações metrológicas do Inmetro. A infração administrativa por aparelho viciado/defeituoso não prova, sozinha, excesso de velocidade nem excesso de jornada; são fatos distintos.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 105, II, e 230, XIV</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9382022.pdf\">Res. CONTRAN 938/2022</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9932023.pdf\">Res. CONTRAN 993/2023</a>.</p></section>",
+      "references": "CTB arts. 105, II, e 230; Res. 938/2022; Res. 993/2023; INMETRO e índice oficial CONTRAN."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M23",
+    "items": [
+      {
+        "id": "ctb-23-check-1",
+        "prompt": "O que deve ser individualizado ao autuar por equipamento obrigatório?",
+        "answer": "Qual equipamento se exige para aquela espécie/configuração, sua ausência ou inoperância e eventual exceção por ano/modelo, aplicando CTB art. 105 e Res. 993/2023."
+      },
+      {
+        "id": "ctb-23-check-2",
+        "prompt": "Como distinguir infração por defeito de iluminação de uso indevido de luz?",
+        "answer": "Defeito descreve equipamento que não funciona; uso indevido descreve conduta do condutor com sistema operacional. Conferem-se CTB arts. 40/250 e norma técnica."
+      },
+      {
+        "id": "ctb-23-check-3",
+        "prompt": "Quais veículos estão sujeitos ao tacógrafo pelo CTB?",
+        "answer": "Transporte escolar, transporte de passageiros com mais de dez lugares e carga com PBT superior a 4.536 kg, conforme art. 105, II; verificar equipamento e registros."
+      }
+    ]
+  },
+  "status": "reader_projection"
+}
