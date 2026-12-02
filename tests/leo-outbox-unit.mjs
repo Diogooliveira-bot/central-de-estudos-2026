@@ -5,10 +5,15 @@ import {PGlite} from '@electric-sql/pglite';
 import {leoConfig,ensureLeoTables,reserveLeoRequest,leoAction,leoDashboard} from '../lib/leo-outbox.js';
 import {createLeoBridgeHandler} from '../lib/leo-bridge-handler.js';
 import {createLeoBridgeClient} from '../tools/leo-bridge-client.mjs';
+const previewDbUrl=(host,database='bc_communication_test')=>{
+ const url=new URL('postgresql://ep-pr426-isolated.neon.tech');
+ url.username='synthetic';url.password='x';url.hostname=host;url.pathname='/'+database;
+ return url.toString();
+};
 const env={VERCEL_ENV:'preview',VERCEL_GIT_COMMIT_REF:'codex/central-comunicacao-alunos',
  BC_COMMUNICATION_PREVIEW_ISOLATED:'YES',BC_PREVIEW_NEON_GUARD:'YES',
  BC_PREVIEW_NEON_EXPECTED_HOST:'ep-pr426-isolated.neon.tech',BC_PREVIEW_NEON_EXPECTED_DATABASE:'bc_communication_test',
- DATABASE_URL:'postgresql://synthetic:x@ep-pr426-isolated.neon.tech/bc_communication_test?sslmode=require',
+ DATABASE_URL:previewDbUrl('ep-pr426-isolated.neon.tech'),
  BC_LEO_BRIDGE_ENABLED:'true',BC_LEO_SIGNUP_ALERT_ENABLED:'true',BC_LEO_BRIDGE_HMAC_KEY:'ab'.repeat(32),
  BC_LEO_ADMIN_NUMBER:'5585999999999',BC_LEO_ALERTS_FROM:'2020-01-01T00:00:00Z',BC_LEO_REAL_SEND_APPROVED:'NO'};
 const cfg=leoConfig(env),db=new PGlite();
@@ -102,7 +107,7 @@ test.after(async()=>{await db.close()});
 
 test('invalid Neon config disables bridge before queue provider is called',async()=>{
  let accesses=0;
- const handler=createLeoBridgeHandler({env:{...env,DATABASE_URL:'postgresql://synthetic:x@ep-pr426-isolated.neon.tech/neondb'},
+ const handler=createLeoBridgeHandler({env:{...env,DATABASE_URL:previewDbUrl('ep-pr426-isolated.neon.tech','neondb')},
    sqlProvider:()=>{accesses++;return sql},readBody:async r=>r.body});
  const res={setHeader(){},end(x){this.data=JSON.parse(x)}};
  await handler({method:'POST',headers:{},body:{}},res);

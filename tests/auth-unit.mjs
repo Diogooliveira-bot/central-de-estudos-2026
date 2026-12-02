@@ -65,6 +65,11 @@ test('API de login não divulga detalhes internos quando o banco está indispon�
   assert.equal(response.headers['Set-Cookie'],undefined);
 });
 
+const previewDbUrl=(host,database='bc_communication_test')=>{
+  const url=new URL('postgresql://ep-pr426-isolated.neon.tech');
+  url.username='synthetic';url.password='x';url.hostname=host;url.pathname='/'+database;
+  return url.toString();
+};
 const pr426PreviewDb={
   VERCEL_ENV:'preview',
   VERCEL_GIT_COMMIT_REF:'codex/central-comunicacao-alunos',
@@ -74,12 +79,12 @@ const pr426PreviewDb={
   BC_PREVIEW_NEON_GUARD:'YES',
   BC_PREVIEW_NEON_EXPECTED_HOST:'ep-pr426-isolated.neon.tech',
   BC_PREVIEW_NEON_EXPECTED_DATABASE:'bc_communication_test',
-  DATABASE_URL:'postgresql://synthetic:x@ep-pr426-isolated.neon.tech/bc_communication_test?sslmode=require',
+  DATABASE_URL:previewDbUrl('ep-pr426-isolated.neon.tech'),
 };
 test('PR #426 permits only exact isolated host and test database',()=>{
   assert.equal(assertPreviewDatabaseIsolation(pr426PreviewDb),true);
-  assert.throws(()=>assertPreviewDatabaseIsolation({...pr426PreviewDb,DATABASE_URL:'postgresql://synthetic:x@ep-pr426-isolated.neon.tech/neondb'}),/host ou banco/);
-  assert.throws(()=>assertPreviewDatabaseIsolation({...pr426PreviewDb,DATABASE_URL:'postgresql://synthetic:x@ep-small-paper-b8ivn5lq-pooler.c-14.us-east-1.aws.neon.tech/bc_communication_test',BC_PREVIEW_NEON_EXPECTED_HOST:'ep-small-paper-b8ivn5lq-pooler.c-14.us-east-1.aws.neon.tech'}),/produção/);
+  assert.throws(()=>assertPreviewDatabaseIsolation({...pr426PreviewDb,DATABASE_URL:previewDbUrl('ep-pr426-isolated.neon.tech','neondb')}),/host ou banco/);
+  assert.throws(()=>assertPreviewDatabaseIsolation({...pr426PreviewDb,DATABASE_URL:previewDbUrl('ep-small-paper-b8ivn5lq-pooler.c-14.us-east-1.aws.neon.tech'),BC_PREVIEW_NEON_EXPECTED_HOST:'ep-small-paper-b8ivn5lq-pooler.c-14.us-east-1.aws.neon.tech'}),/produção/);
   assert.throws(()=>assertPreviewDatabaseIsolation({...pr426PreviewDb,BC_PREVIEW_NEON_EXPECTED_HOST:'ep-other.neon.tech'}),/conexão Neon diferente/);
 });
 test('PR #426 fails closed for missing variables and the wrong environment or branch',()=>{
