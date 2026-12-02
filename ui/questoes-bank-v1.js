@@ -10,7 +10,7 @@
   const NOMES = {
     adm: 'Direito Administrativo', cpc: 'Direito Processual Civil', pt: 'Português', penal: 'Direito Penal',
     cpp: 'Direito Processual Penal', cf: 'Direito Constitucional', civil: 'Direito Civil', rlm: 'Raciocínio Lógico-Matemático', info: 'Informática',
-    atual: 'Atualidades', fortaleza: 'Conhecimentos sobre Fortaleza', legesp: 'Legislação Extravagante', dh: 'Direitos Humanos'
+    atual: 'Atualidades', fortaleza: 'Conhecimentos sobre Fortaleza', legesp: 'Legislação Extravagante', dh: 'Direitos Humanos', etica: 'Noções de Ética', transito: 'Legislação de Trânsito'
   };
   const API = '/api/questoes';
   const modulosCache = {};          // 'adm:3' → [{id,q,options,origem}]

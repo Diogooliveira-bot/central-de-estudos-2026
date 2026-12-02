@@ -11,6 +11,7 @@ const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
 const catalogSource = read('ui/study-objectives-catalog-v1.js');
 const uxSource = read('ui/student-ux-core-v3.js');
 const objectivesSource = read('ui/study-objectives-v1.js');
+const focusNavigationSource = read('ui/disciplinas-foco-v1.js');
 const ids = ['pt','cf','adm','civil','cpc','penal','cpp','trab','ptra','rlm'];
 
 test('objetivo usa persistência de preferência própria e não entra no snapshot de progresso', () => {
@@ -85,6 +86,128 @@ test('catálogo TJPB possui dez blocos oficiais e sem links fictícios para prep
   dom.window.close();
 });
 
+test('atalho da AMC está na área de trânsito e permanece marcado como pré-edital', () => {
+  const {dom}=setup(),c=dom.window.CentralStudyObjectiveCatalog;
+  const id='exam-catalog-amc-fortaleza-cargo-1',goal=c.goals[id];
+  assert.ok(c.areas.find(area=>area.id==='transito'));
+  assert.ok(c.examShortcuts.some(item=>item.id===id&&item.area==='transito'));
+  assert.equal(goal.type,'exam');
+  assert.match(goal.description,/Pré-edital/);
+  assert.equal(goal.examSubjects.length,8);
+  assert.equal(goal.examSubjects.find(subject=>subject.id==='amc-cf').status,'available');
+  assert.ok(goal.examSubjects.every(subject=>subject.status==='available'));
+  assert.equal(goal.onlyExamSubjects,true);
+  dom.window.close();
+});
+
+test('selecionar AMC mostra apenas as oito disciplinas do edital, sem Civil ou Processo Civil', async()=>{
+  const {dom}=setup(),w=dom.window;
+  await settle(w);
+  w.CentralStudyObjectives.setActive('exam-catalog-amc-fortaleza-cargo-1');
+  const cards=[...w.document.querySelectorAll('#disciplineGrid .study-objective-card')];
+  assert.equal(cards.length,8);
+  const labels=cards.map(card=>card.querySelector('b')?.textContent.trim());
+  assert.deepEqual(labels,Array.from(w.CentralStudyObjectiveCatalog.goals['exam-catalog-amc-fortaleza-cargo-1'].examSubjects,subject=>subject.title));
+  assert.doesNotMatch(labels.join(' '),/Direito Civil|Processual Civil/);
+  await settle(w);
+  w.document.getElementById('disciplineGrid').__studyObjectiveGridObserver?.disconnect();
+  dom.window.close();
+});
+
+test('selecionar AMC mostra suas matérias específicas, oculta as demais e restaura ao trocar de objetivo',async()=>{
+  const {dom}=setup(),w=dom.window;
+  await settle(w);
+  const info=w.document.createElement('article');info.className='subject';info.dataset.id='info';
+  info.innerHTML='<button class="subject-head">Informática</button>';
+  w.document.getElementById('subjects').appendChild(info);
+  await settle(w);
+  const id='exam-catalog-amc-fortaleza-cargo-1';
+  w.CentralStudyObjectives.setActive(id);
+  await settle(w);
+  const visible=[...w.document.querySelectorAll('#subjects > .subject[data-id]')].filter(section=>!section.hidden).map(section=>section.dataset.id);
+  assert.deepEqual(visible,['amc-etica','amc-transito','pt','cf','adm','penal','cpp','rlm','info'],
+    'Ética e Legislação de Trânsito ficam no início da lista, visíveis sem rolagem em telas pequenas');
+  assert.equal(w.document.querySelector('#subjects [data-id="civil"]').hidden,true);
+  assert.equal(w.document.querySelector('#subjects [data-id="cpc"]').hidden,true);
+  const shortcuts=[...w.document.querySelectorAll('#subjects > .subject[data-amc-exam-shortcut]')];
+  assert.deepEqual(shortcuts.map(item=>item.querySelector('.subject-name')?.textContent),['Noções de Ética','Legislação de Trânsito']);
+  assert.deepEqual(shortcuts.map(item=>item.dataset.id),['amc-etica','amc-transito']);
+  const ethicsCard=[...w.document.querySelectorAll('#disciplineGrid [data-study-open-subject]')].find(item=>item.textContent.includes('Noções de Ética'));
+  assert.equal(ethicsCard?.dataset.studyOpenSubject,'amc-etica','Ética é um cartão navegável de disciplina');
+  w.CentralStudyObjectives.setActive('free-study');
+  await settle(w);
+  assert.equal(w.document.querySelectorAll('#subjects > [data-amc-exam-shortcut]').length,0);
+  assert.equal([...w.document.querySelectorAll('#subjects > .subject')].filter(section=>section.hidden).length,0,
+    'trocar para estudo livre restaura todas as disciplinas');
+  w.document.getElementById('disciplineGrid').__studyObjectiveGridObserver?.disconnect();
+  w.document.querySelector('#subjects').__studyObjectiveObserver?.disconnect();
+  dom.window.close();
+});
+
+test('AMC abre módulos de Ética e Trânsito com as ações do padrão nativo',async()=>{
+  const {dom}=setup(),w=dom.window;
+  w.HTMLElement.prototype.scrollIntoView=()=>{};
+  w.requestAnimationFrame=(callback)=>{callback();return 1;};
+  w.eval(focusNavigationSource);
+  w.document.dispatchEvent(new w.Event('DOMContentLoaded'));
+  await settle(w);
+  w.CentralStudyObjectives.setActive('exam-catalog-amc-fortaleza-cargo-1');
+  await settle(w);
+  const calls=[];
+  w.CentralStudyObjectives.openAmcCourse=async(id,mode)=>{calls.push([id,mode]);return true;};
+  w.CentralStudyObjectives.openAmcQuestions=async(id,mode)=>{calls.push([id,'questions',mode]);return true;};
+  const navigation=w.BaseCompletaFocusNavigation;
+  for(const [subject,ids] of [['amc-etica',['ethics-m01']],['amc-transito',['traffic-m01','traffic-m02','traffic-m03','traffic-m04']]]){
+    navigation.backToSubjects();
+    w.document.querySelector('#subjects [data-amc-exam-shortcut="'+subject+'"] .subject-head').click();
+    await settle(w);
+    assert.equal(navigation.state.subject,subject);
+    for(let i=0;i<ids.length;i++){
+      const modules=[...w.document.querySelectorAll('#bcFocusModules .bc-focus-module-card')];
+      assert.equal(modules.length,ids.length);
+      modules[i].click();
+      await settle(w);
+      assert.equal(navigation.state.stage,'reading');
+      assert.equal(navigation.state.moduleKey,ids[i]);
+      const page=w.document.querySelector('#subjects [data-amc-module="'+ids[i]+'"]');
+      assert.ok(page);
+      assert.match(page.textContent,/Como estudar este módulo/);
+      assert.match(page.textContent,/Versão de revisão/);
+      assert.match(page.textContent,/Teoria completa/);
+      assert.match(page.textContent,/Lei em Dia/);
+      assert.match(page.textContent,/Filtros Qconcursos/);
+      assert.match(page.textContent,/ainda está em validação/);
+      for(const action of ['review','complete','law','questions-review']){
+        const button=page.querySelector('[data-amc-page-action="'+action+'"]');
+        assert.ok(button,action);
+        button.click();
+        assert.deepEqual(calls.at(-1),action==='questions-review'?[ids[i],'questions','review']:[ids[i],action]);
+      }
+      await new Promise(resolve=>w.setTimeout(resolve,110));
+      navigation.backToModules();
+      await settle(w);
+    }
+  }
+  assert.equal(calls.length,20);
+  await new Promise(resolve=>w.setTimeout(resolve,110));
+  w.document.getElementById('disciplineGrid').__studyObjectiveGridObserver?.disconnect();
+  w.document.querySelector('#subjects').__studyObjectiveObserver?.disconnect();
+  dom.window.close();
+});
+
+test('prévia convidado carrega o edital AMC do arquivo estático sem consultar APIs', async()=>{
+  const {dom}=setup(),w=dom.window,source=JSON.parse(read('content/amc-fortaleza-verticalized.json'));
+  const requests=[];
+  w.fetch=async url=>{requests.push(String(url));return String(url)==='/content/amc-fortaleza-verticalized.json'?{ok:true,json:async()=>source}:{ok:false};};
+  assert.equal(await w.CentralStudyObjectives.selectCatalogContest('amc-fortaleza'),true);
+  assert.equal(w.CentralStudyObjectives.getActive(),'exam-catalog-amc-fortaleza-cargo-1');
+  const active=await w.CentralStudyObjectives.activeContest();
+  assert.equal(active.id,'amc-fortaleza');
+  assert.equal(active.subjects.reduce((count,subject)=>count+subject.topics.length,0),80);
+  assert.deepEqual(requests,['/content/amc-fortaleza-verticalized.json']);
+  dom.window.close();
+});
+
 test('boas-vindas: três caminhos diretos, carreira e editais em telas separadas',async()=>{
   const storage=makeStorage({'central-v6:done:cf-m01':'1'});
   const {dom}=setup(storage),w=dom.window;
@@ -96,7 +219,7 @@ test('boas-vindas: três caminhos diretos, carreira e editais em telas separadas
   assert.ok(free.compareDocumentPosition(w.document.querySelector('[data-study-careers]')) & 4,'Estudo livre vem primeiro');
   assert.equal(w.document.querySelectorAll('[data-study-area],[data-study-exam]').length,0,'detalhes ficam no caminho escolhido');
   w.document.querySelector('[data-study-exams]').click();
-  assert.equal(w.document.querySelectorAll('[data-study-exam]').length,4,'GMF, PRF, TJPA e TJAL ficam à vista');
+  assert.equal(w.document.querySelectorAll('[data-study-exam]').length,5,'AMC, GMF, PRF, TJPA e TJAL ficam à vista');
   assert.equal(w.document.querySelector('[data-study-exam-request]'),null,'sem pedido ou listagem extra na seleção simplificada');
   w.document.querySelector('[data-study-back]').click();
   w.document.querySelector('[data-study-careers]').click();
@@ -150,6 +273,7 @@ test('editais antigos permanecem carregáveis e novos concursos aparecem na sele
   assert.deepEqual(options.map(x=>x.dataset.studyExam),[
     'exam-catalog-prf-2021-policial-rodoviario-federal-cargo-1',
     'exam-catalog-gmf-fortaleza-monitoramento-cargo-1',
+    'exam-catalog-amc-fortaleza-cargo-1',
     'exam-tjpa-em-preparacao','exam-tjal-em-preparacao',
     'exam-catalog-receita-federal-autorizado-2026-cargo-1',
   ]);
