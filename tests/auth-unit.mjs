@@ -85,7 +85,7 @@ test('PR #426 permits only exact isolated host and test database',()=>{
   assert.equal(assertPreviewDatabaseIsolation(pr426PreviewDb),true);
   assert.throws(()=>assertPreviewDatabaseIsolation({...pr426PreviewDb,DATABASE_URL:previewDbUrl('ep-pr426-isolated.neon.tech','neondb')}),/host ou banco/);
   assert.throws(()=>assertPreviewDatabaseIsolation({...pr426PreviewDb,DATABASE_URL:previewDbUrl('ep-small-paper-b8ivn5lq-pooler.c-14.us-east-1.aws.neon.tech'),BC_PREVIEW_NEON_EXPECTED_HOST:'ep-small-paper-b8ivn5lq-pooler.c-14.us-east-1.aws.neon.tech'}),/produção/);
-  assert.throws(()=>assertPreviewDatabaseIsolation({...pr426PreviewDb,BC_PREVIEW_NEON_EXPECTED_HOST:'ep-other.neon.tech'}),/conexão Neon diferente/);
+  assert.throws(()=>assertPreviewDatabaseIsolation({...pr426PreviewDb,BC_PREVIEW_NEON_EXPECTED_HOST:'ep-other.neon.tech'}),/banco Neon diferente/);
 });
 test('PR #426 fails closed for missing variables and the wrong environment or branch',()=>{
   for(const env of [
