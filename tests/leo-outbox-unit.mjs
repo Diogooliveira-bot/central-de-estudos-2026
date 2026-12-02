@@ -5,9 +5,12 @@ import {PGlite} from '@electric-sql/pglite';
 import {leoConfig,ensureLeoTables,reserveLeoRequest,leoAction,leoDashboard} from '../lib/leo-outbox.js';
 import {createLeoBridgeHandler} from '../lib/leo-bridge-handler.js';
 import {createLeoBridgeClient} from '../tools/leo-bridge-client.mjs';
-const env={VERCEL_ENV:'preview',BC_COMMUNICATION_PREVIEW_ISOLATED:'YES',BC_LEO_BRIDGE_ENABLED:'true',
- BC_LEO_SIGNUP_ALERT_ENABLED:'true',BC_LEO_BRIDGE_HMAC_KEY:'ab'.repeat(32),BC_LEO_ADMIN_NUMBER:'5585999999999',
- BC_LEO_ALERTS_FROM:'2020-01-01T00:00:00Z',BC_LEO_REAL_SEND_APPROVED:'YES'};
+const env={VERCEL_ENV:'preview',VERCEL_GIT_COMMIT_REF:'codex/central-comunicacao-alunos',
+ BC_COMMUNICATION_PREVIEW_ISOLATED:'YES',BC_PREVIEW_NEON_GUARD:'YES',
+ BC_PREVIEW_NEON_EXPECTED_HOST:'ep-pr426-isolated.neon.tech',BC_PREVIEW_NEON_EXPECTED_DATABASE:'bc_communication_test',
+ DATABASE_URL:'postgresql://synthetic:x@ep-pr426-isolated.neon.tech/bc_communication_test?sslmode=require',
+ BC_LEO_BRIDGE_ENABLED:'true',BC_LEO_SIGNUP_ALERT_ENABLED:'true',BC_LEO_BRIDGE_HMAC_KEY:'ab'.repeat(32),
+ BC_LEO_ADMIN_NUMBER:'5585999999999',BC_LEO_ALERTS_FROM:'2020-01-01T00:00:00Z',BC_LEO_REAL_SEND_APPROVED:'NO'};
 const cfg=leoConfig(env),db=new PGlite();
 await db.exec("CREATE TABLE public.central_users(user_id TEXT PRIMARY KEY,role TEXT,active BOOLEAN,created_at TIMESTAMPTZ DEFAULT NOW()); CREATE TABLE public.central_user_plan_audit(user_id TEXT,action TEXT)");
 function sql(strings,...values){return db.query(strings.reduce((acc,part,i)=>acc+'$'+i+part),values).then(r=>r.rows)}
@@ -21,7 +24,7 @@ test('disabled by default, mutually exclusive alert paths and preview never send
  assert.equal(leoConfig({}),null);assert.equal(cfg.dryRun,true);
  assert.equal(leoConfig({...env,BC_WHATSAPP_SIGNUP_ALERT_ENABLED:'true'}),null);
  assert.equal(leoConfig({...env,BC_COMMUNICATION_PREVIEW_ISOLATED:'NO'}),null);
- assert.equal(leoConfig({...env,VERCEL_ENV:'production',BC_LEO_REAL_SEND_APPROVED:'NO'}).dryRun,true);
+ assert.equal(leoConfig({...env,VERCEL_ENV:'production',BC_LEO_REAL_SEND_APPROVED:'NO'}),null);
 });
 test('persistent nonce rejection and signature verified before database access',async()=>{
  await ensureLeoTables(sql);
@@ -96,3 +99,13 @@ test('reference client simulates without transport and never retries transport a
  assert.equal(sent,1);
 });
 test.after(async()=>{await db.close()});
+
+test('invalid Neon config disables bridge before queue provider is called',async()=>{
+ let accesses=0;
+ const handler=createLeoBridgeHandler({env:{...env,DATABASE_URL:'postgresql://synthetic:x@ep-pr426-isolated.neon.tech/neondb'},
+   sqlProvider:()=>{accesses++;return sql},readBody:async r=>r.body});
+ const res={setHeader(){},end(x){this.data=JSON.parse(x)}};
+ await handler({method:'POST',headers:{},body:{}},res);
+ assert.equal(res.statusCode,404);
+ assert.equal(accesses,0);
+});
