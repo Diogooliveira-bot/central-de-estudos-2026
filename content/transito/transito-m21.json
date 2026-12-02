@@ -171,5 +171,482 @@
     "Como os Anexos I e II complementam os artigos do CTB?",
     "Por que materiais antigos sobre DPVAT exigem conferência de legislação superveniente?",
     "Quais cuidados deve ter o candidato ao citar redações históricas de artigos finais?"
+  ],
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m21-rg-01",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-01",
+        "subject": "Destinação da receita de multas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A receita arrecadada com as multas de trânsito é de livre aplicação pelo órgão arrecadador, podendo ser usada em qualquer despesa corrente do ente público, inclusive fora das áreas de trânsito.",
+        "answer": false,
+        "comment": "Errado. O art. 320, caput, determina que a receita das multas seja aplicada exclusivamente em sinalização, engenharia de tráfego, engenharia de campo, policiamento, fiscalização, renovação de frota circulante, educação de trânsito e custeio do processo de habilitação de condutores de baixa renda.",
+        "legalBasis": "CTB, art. 320, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 320, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-rg-02",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-02",
+        "subject": "Certidão criminal dos condutores",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Os condutores de veículos de transporte escolar e de aluguel de passageiros apresentam a certidão negativa de distribuição criminal uma única vez, no início da atividade, sem necessidade de renovação.",
+        "answer": false,
+        "comment": "Errado. O art. 329 exige a certidão negativa do registro de distribuição criminal, previamente ao exercício da atividade, e prevê que ela seja renovável a cada cinco anos, junto ao órgão responsável pela concessão ou autorização.",
+        "legalBasis": "CTB, art. 329.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 329.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-rg-03",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-01",
+        "subject": "Correção monetária das multas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O Contran pode corrigir monetariamente os valores das multas do CTB, respeitado o limite da variação do IPCA no exercício anterior.",
+        "answer": true,
+        "comment": "Certo. O art. 319-A autoriza a correção monetária das multas pelo Contran, limitada à variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA) no exercício anterior, com divulgação dos novos valores com antecedência mínima fixada no parágrafo único.",
+        "legalBasis": "CTB, art. 319-A, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 319-A, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-rg-04",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-01",
+        "subject": "Meta geral do Pnatrans",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O objetivo geral das metas do Plano Nacional de Redução de Mortes e Lesões no Trânsito é reduzir à metade, no mínimo, ao final de 2030, o índice de mortes por grupo de habitantes em relação ao índice apurado em 2020.",
+        "answer": true,
+        "comment": "Certo. É o art. 326-A, § 1º: ao final de 2030, reduzir à metade, no mínimo, o índice de mortes por grupo de habitantes, tomando como base o índice apurado em 2020. As metas anuais são fixadas pelo Contran para cada Estado e para o Distrito Federal.",
+        "legalBasis": "CTB, art. 326-A, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-A, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-rg-05",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-02",
+        "subject": "Veículo leiloado como sucata",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um veículo arrematado em leilão como sucata, depois de regularizado e vistoriado, pode voltar à circulação normalmente, desde que o novo proprietário quite os débitos do veículo.",
+        "answer": false,
+        "comment": "Errado. O art. 328, § 4º, é expresso: é vedado o retorno à circulação do veículo leiloado como sucata, isto é, o que não está apto a trafegar (§ 1º, II). Regularização ou vistoria posterior não afasta a vedação. Já o veículo conservado é o que apresenta condições de segurança para trafegar (§ 1º, I).",
+        "legalBasis": "CTB, art. 328, § 1º e § 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 328, § 1º e § 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-rg-06",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-02",
+        "subject": "Livros de registro de estabelecimentos",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Os estabelecimentos que executam reformas ou recuperação de veículos e os que compram, vendem ou desmontam veículos, usados ou não, são obrigados a possuir livros de registro de seu movimento de entrada e saída.",
+        "answer": true,
+        "comment": "Certo. É a obrigação do art. 330, caput, que também alcança o uso de placas de experiência. O § 6º permite que os livros sejam substituídos por sistema eletrônico, na forma regulamentada pelo Contran.",
+        "legalBasis": "CTB, art. 330, caput e § 6º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 330, caput e § 6º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-rg-07",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-03",
+        "subject": "Dispositivos vetados",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O art. 318 do CTB foi vetado e, por isso, não contém comando vigente a ser aplicado pelos órgãos do Sistema Nacional de Trânsito.",
+        "answer": true,
+        "comment": "Certo. O texto do art. 318 está indicado no texto do Código como (VETADO). Dispositivo vetado não produz comando nem pode ser aplicado como regra vigente, embora o número do artigo permaneça no Código. O mesmo ocorre com os arts. 321, 322, 324 e 335.",
+        "legalBasis": "CTB, arts. 318, 321, 322, 324 e 335.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, arts. 318, 321, 322, 324 e 335.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-rg-08",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-03",
+        "subject": "Transferência de competências",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "As competências do art. 21, XV, e do art. 24, XXII, continuam sendo exercidas pelos órgãos executivos de trânsito dos Estados e do Distrito Federal, porque o período de transição só se encerra em data futura.",
+        "answer": false,
+        "comment": "Errado. O art. 338-A atribuiu essas competências aos órgãos ou entidades descritos nos arts. 21 e 24 a partir de 1º de janeiro de 2024. Até 31 de dezembro de 2023, elas eram exercidas pelos órgãos executivos de trânsito dos Estados e do Distrito Federal.",
+        "legalBasis": "CTB, art. 338-A, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 338-A, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-rg-09",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-03",
+        "subject": "Documentos eletrônicos",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os documentos de habilitação, de registro e licenciamento e os autos de infração podem ser gerados, tramitados e arquivados em meio digital, desde que assegurada a autenticidade, a fidedignidade, a confiabilidade e a segurança das informações.",
+        "answer": true,
+        "comment": "Certo. O art. 325, § 1º, admite essa geração, tramitação e armazenamento em meio digital, com validade para todos os efeitos legais e dispensa de guarda física, desde que assegurados os requisitos indicados. O sistema deve ser certificado digitalmente (§ 3º).",
+        "legalBasis": "CTB, art. 325, §§ 1º e 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 325, §§ 1º e 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-rg-10",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-03",
+        "subject": "Conteúdo dos Anexos",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O Anexo I do CTB trata da sinalização de trânsito, reunindo os sinais verticais e horizontais, enquanto o Anexo II traz os conceitos e definições dos termos usados no Código.",
+        "answer": false,
+        "comment": "Errado. O Anexo I é o dos conceitos e definições (como acostamento, automóvel e agente de trânsito). Os sinais de trânsito constam do Anexo II, a que se refere o art. 336.",
+        "legalBasis": "CTB, Anexo I e Anexo II; art. 336.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I e Anexo II; art. 336.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m21-cc-01",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-01",
+        "subject": "Prazo de divulgação do reajuste",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Os novos valores das multas decorrentes da correção monetária pelo Contran devem ser divulgados com, no mínimo, 30 dias de antecedência de sua aplicação.",
+        "answer": false,
+        "comment": "Errado. O parágrafo único do art. 319-A exige divulgação pelo Contran com, no mínimo, 90 (noventa) dias de antecedência da aplicação dos novos valores, e não de 30 dias.",
+        "legalBasis": "CTB, art. 319-A, parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 319-A, parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-cc-02",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-03",
+        "subject": "Penalidade por falta de escrituração",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A falta de escrituração dos livros de registro dos estabelecimentos de reforma, compra, venda e desmontagem de veículos, bem como a recusa em exibi-los, é punida com a multa prevista para as infrações leves.",
+        "answer": false,
+        "comment": "Errado. O art. 330, § 5º, pune a falta de escrituração, o atraso, a fraude e a recusa de exibição dos livros com a multa prevista para as infrações gravíssimas, independentemente das demais cominações legais cabíveis.",
+        "legalBasis": "CTB, art. 330, § 5º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 330, § 5º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-cc-03",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-01",
+        "subject": "Depósito no fundo nacional",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O percentual de cinco por cento do valor das multas de trânsito arrecadadas será depositado, mensalmente, na conta de fundo de âmbito nacional destinado à segurança e educação de trânsito.",
+        "answer": true,
+        "comment": "Certo. É a regra do art. 320, § 1º: 5% do valor das multas arrecadadas são depositados mensalmente no fundo nacional destinado à segurança e à educação de trânsito. O § 2º exige publicação anual, na internet, da receita arrecadada e de sua destinação.",
+        "legalBasis": "CTB, art. 320, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 320, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-cc-04",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-01",
+        "subject": "Dia em memória das vítimas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O terceiro domingo do mês de novembro de cada ano é reconhecido pelo CTB como o Dia Mundial em Memória das Vítimas do Trânsito.",
+        "answer": true,
+        "comment": "Certo. É o que dispõe o art. 326-C, incluído pela Lei nº 15.452/2026. Já a Semana Nacional de Trânsito é comemorada entre 18 e 25 de setembro (art. 326), e a Semana de Prevenção a Acidentes com Motociclistas, na semana que compreender 27 de julho (art. 326-B).",
+        "legalBasis": "CTB, art. 326-C; arts. 326 e 326-B.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-C; arts. 326 e 326-B.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-cc-05",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-02",
+        "subject": "Lance mínimo no segundo leilão",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Se não houver oferta igual ou superior ao valor da avaliação, o lote será incluído no leilão seguinte, quando será arrematado pelo maior lance, desde que por valor não inferior a trinta por cento do avaliado.",
+        "answer": false,
+        "comment": "Errado. O art. 328, § 2º, fixa o piso do segundo leilão em cinquenta por cento do valor avaliado, e não trinta por cento. Se o veículo conservado não for arrematado em duas vezes, será leiloado como sucata (§ 3º).",
+        "legalBasis": "CTB, art. 328, §§ 2º e 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 328, §§ 2º e 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-cc-06",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-02",
+        "subject": "Prazo para leilão",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O veículo apreendido ou removido a qualquer título e não reclamado por seu proprietário dentro do prazo de sessenta dias, contado da data de recolhimento, será avaliado e levado a leilão.",
+        "answer": true,
+        "comment": "Certo. É a regra do art. 328, caput: não reclamado em sessenta dias, contados do recolhimento, o veículo é avaliado e levado a leilão, preferencialmente eletrônico. A preparação do leilão pode começar após trinta dias do recolhimento (§ 1º).",
+        "legalBasis": "CTB, art. 328, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 328, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-cc-07",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-02",
+        "subject": "Conservado que vira sucata",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Mesmo classificado como conservado, o veículo que for levado a leilão por duas vezes e não for arrematado será leiloado como sucata.",
+        "answer": true,
+        "comment": "Certo. É o art. 328, § 3º: o veículo conservado levado a duas tentativas de leilão sem arrematação passa a ser leiloado como sucata, e o § 4º veda o retorno à circulação do veículo leiloado como sucata.",
+        "legalBasis": "CTB, art. 328, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 328, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-cc-08",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-01",
+        "subject": "Baixa renda e CadÚnico",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O candidato de baixa renda cujo processo de habilitação pode ser custeado com a receita de multas é caracterizado pela inscrição no cadastro do programa de transferência de renda estadual do seu domicílio.",
+        "answer": false,
+        "comment": "Errado. O art. 320, § 5º, incluído pela Lei nº 15.153/2025, caracteriza o candidato de baixa renda pela sua inclusão no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico), e não em cadastro estadual.",
+        "legalBasis": "CTB, art. 320, §§ 4º e 5º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 320, §§ 4º e 5º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-cc-09",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-03",
+        "subject": "Guarda de documentos",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "As repartições de trânsito conservarão por, no mínimo, cinco anos os documentos relativos à habilitação de condutores, ao registro e ao licenciamento de veículos e aos autos de infração de trânsito.",
+        "answer": true,
+        "comment": "Certo. É a regra do art. 325, caput. O prazo é de, no mínimo, 5 anos e abrange documentos de habilitação, de registro e licenciamento e os autos de infração. O Contran regulamenta a eliminação de documentos eletrônicos e físicos (§ 2º).",
+        "legalBasis": "CTB, art. 325, caput e § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 325, caput e § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m21-cc-10",
+        "moduleId": "ctb-21",
+        "chapterId": "ctb-21-cap-03",
+        "subject": "Manual do veículo (art. 338)",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Montadoras, importadores e fabricantes só precisam fornecer o manual com normas de circulação, infrações, penalidades, direção defensiva e primeiros socorros quando o comprador o solicitar depois da compra do veículo.",
+        "answer": false,
+        "comment": "Errado. O art. 338 obriga montadoras, encarroçadoras, importadores e fabricantes, ao comerciarem veículos automotores de qualquer categoria e ciclos, a fornecer o manual no ato da comercialização do respectivo veículo, e não apenas mediante pedido posterior. O manual contém normas de circulação, infrações, penalidades, direção defensiva, primeiros socorros e os Anexos do CTB.",
+        "legalBasis": "CTB, art. 338.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 338.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 319-A, 320 e 320-A (multas: correção, receita e integração)",
+      "text": "Art. 319-A. Os valores de multas constantes deste Código poderão ser corrigidos monetariamente pelo Contran, respeitado o limite da variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA) no exercício anterior. (Incluído pela Lei nº 13.281, de 2016) Parágrafo único. Os novos valores decorrentes do disposto no caput serão divulgados pelo Contran com, no mínimo, 90 (noventa) dias de antecedência de sua aplicação. (Incluído pela Lei nº 13.281, de 2016) Art. 320. A receita arrecadada com a cobrança das multas de trânsito será aplicada, exclusivamente, em sinalização, em engenharia de tráfego, em engenharia de campo, em policiamento, em fiscalização, em renovação de frota circulante, em educação de trânsito e em custeio do processo de habilitação de condutores de baixa renda. (Redação dada pela Lei nº 15.153, de 2025) § 1º O percentual de cinco por cento do valor das multas de trânsito arrecadadas será depositado, mensalmente, na conta de fundo de âmbito nacional destinado à segurança e educação de trânsito. (Redação dada pela Lei nº 13.281, de 2016) § 2º O órgão responsável deverá publicar, anualmente, na rede mundial de computadores (internet), dados sobre a receita arrecadada com a cobrança de multas de trânsito e sua destinação. (Incluído pela Lei nº 13.281, de 2016) § 3º O valor total destinado à recomposição das perdas de receita das concessionárias de rodovias e vias urbanas, em decorrência do não pagamento de pedágio por usuários da via, não poderá ultrapassar o montante total arrecadado por meio das multas aplicadas com fundamento no art. 209-A deste Código, ressalvado o previsto em regulamento do Poder Executivo. (Incluído pela Lei nº 14.157, de 2021) § 4º O custeio do processo de habilitação de condutores a que se refere o caput deste artigo contemplará as taxas e demais despesas relativas ao processo de formação de condutores e de concessão do documento de habilitação para candidatos de baixa renda. (Incluído pela Lei nº 15.153, de 2025) § 5º O candidato de baixa renda de que trata o § 4º deste artigo será caracterizado pela sua inclusão no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico). (Incluído pela Lei nº 15.153, de 2025) Art. 320-A. Os órgãos e as entidades do Sistema Nacional de Trânsito poderão integrar-se para a ampliação e o aprimoramento da fiscalização de trânsito, inclusive por meio do compartilhamento da receita arrecadada com a cobrança das multas de trânsito. (Incluído pela Lei nº 13.281, de 2016)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 320, §§ 4º e 5º, incluídos pela Lei nº 15.153/2025; art. 320-A incluído pela Lei nº 13.281/2016."
+      ]
+    },
+    {
+      "article": "CTB, arts. 325 e 326 (guarda de documentos e Semana Nacional de Trânsito)",
+      "text": "Art. 325. As repartições de trânsito conservarão por, no mínimo, 5 (cinco) anos os documentos relativos à habilitação de condutores, ao registro e ao licenciamento de veículos e aos autos de infração de trânsito. (Redação dada pela Lei nº 13.281, de 2016) § 1º Os documentos previstos no caput poderão ser gerados e tramitados eletronicamente, bem como arquivados e armazenados em meio digital, desde que assegurada a autenticidade, a fidedignidade, a confiabilidade e a segurança das informações, e serão válidos para todos os efeitos legais, sendo dispensada, nesse caso, a sua guarda física. (Incluído pela Lei nº 13.281, de 2016) § 2º O Contran regulamentará a geração, a tramitação, o arquivamento, o armazenamento e a eliminação de documentos eletrônicos e físicos gerados em decorrência da aplicação das disposições deste Código. (Incluído pela Lei nº 13.281, de 2016) § 3º Na hipótese prevista nos §§ 1º e 2 º, o sistema deverá ser certificado digitalmente, atendidos os requisitos de autenticidade, integridade, validade jurídica e interoperabilidade da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil). (Incluído pela Lei nº 13.281, de 2016) Art. 326. A Semana Nacional de Trânsito será comemorada anualmente no período compreendido entre 18 e 25 de setembro.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 326-A, 326-B e 326-C (Pnatrans e datas comemorativas)",
+      "text": "Art. 326-A. A atuação dos integrantes do Sistema Nacional de Trânsito, no que se refere ao Plano Nacional de Redução de Mortes e Lesões no Trânsito (Pnatrans), deverá ser direcionada prioritariamente para o cumprimento da meta anual de redução do índice de mortes por grupo de habitantes, apurado anualmente por Estado e pelo Distrito Federal, detalhando-se os dados levantados e as ações realizadas em vias federais, estaduais, distritais e municipais, na forma regulamentada pelo Contran. (Redação dada pela Lei nº 14.599, de 2023) § 1º O objetivo geral do estabelecimento de metas é, ao final de 2030, reduzir à metade, no mínimo, o índice de mortes por grupo de habitantes, relativamente ao índice apurado em 2020. (Redação dada pela Lei nº 14.599, de 2023) § 2º As metas expressam a diferença a menor, em base percentual, entre os índices mais recentes, oficialmente apurados, e os índices que se pretende alcançar. (Incluído pela Lei nº 13.614, de 2018) § 3º A decisão que fixar as metas anuais estabelecerá as respectivas margens de tolerância. (Incluído pela Lei nº 13.614, de 2018) § 4º As metas serão fixadas pelo Contran para os Estados e para o Distrito Federal, mediante propostas fundamentadas dos Cetran, do Contrandife e da Polícia Rodoviária Federal, no âmbito das respectivas circunscrições. (Redação dada pela Lei nº 14.599, de 2023) § 5º Antes de submeterem as propostas ao Contran, os Cetran, o Contrandife e a Polícia Rodoviária Federal realizarão consulta ou audiência pública para manifestação da sociedade sobre as metas a serem propostas. (Redação dada pela Lei nº 14.599, de 2023) § 6º As propostas dos Cetran, do Contrandife e da Polícia Rodoviária Federal serão encaminhadas ao Contran até o dia 1º de agosto de cada ano, conforme regulamentação do Contran. (Redação dada pela Lei nº 14.599, de 2023) § 7º As metas fixadas serão divulgadas em setembro, durante a Semana Nacional de Trânsito, assim como o desempenho, absoluto e relativo, de cada Estado e do Distrito Federal no cumprimento das metas vigentes no ano anterior, detalhados os dados levantados e as ações realizadas por vias federais, estaduais e municipais, devendo tais informações permanecer à disposição do público na rede mundial de computadores, em sítio eletrônico do órgão máximo executivo de trânsito da União. (Incluído pela Lei nº 13.614, de 2018) § 8º O Contran, ouvidos os Cetran, o Contrandife, a Polícia Rodoviária Federal e os demais órgãos do Sistema Nacional de Trânsito, definirá as fórmulas para apuração do índice de que trata este artigo, assim como a metodologia para a coleta e o tratamento dos dados estatísticos necessários para a composição dos termos das fórmulas. (Redação dada pela Lei nº 14.599, de 2023) § 9º Os dados estatísticos coletados em cada Estado e no Distrito Federal serão tratados e consolidados pelos respectivos órgãos ou entidades executivos de trânsito, que os repassarão ao órgão máximo executivo de trânsito da União, conforme regulamentação do Contran. (Redação dada pela Lei nº 14.599, de 2023) § 10. Os dados estatísticos sujeitos à consolidação pelo órgão ou entidade executivos de trânsito do Estado ou do Distrito Federal compreendem os coletados naquela circunscrição: (Incluído pela Lei nº 13.614, de 2018) I - pela Polícia Rodoviária Federal e pelo órgão executivo rodoviário da União; (Incluído pela Lei nº 13.614, de 2018) II - pela Polícia Militar e pelo órgão ou entidade executivos rodoviários do Estado ou do Distrito Federal; (Incluído pela Lei nº 13.614, de 2018) III - pelos órgãos ou entidades executivos rodoviários e pelos órgãos ou entidades executivos de trânsito dos Municípios. (Incluído pela Lei nº 13.614, de 2018) § 11. O cálculo do índice, para cada Estado e para o Distrito Federal, será feito pelo órgão máximo executivo de trânsito da União, ouvidos os Cetran, o Contrandife, a Polícia Rodoviária Federal e os demais órgãos do Sistema Nacional de Trânsito. (Redação dada pela Lei nº 14.599, de 2023) § 12. Os índices serão divulgados oficialmente até o dia 30 de abril de cada ano. (Redação dada pela Lei nº 14.599, de 2023) § 13. Com base em índices parciais, apurados no decorrer do ano, o Contran, os Cetran e o Contrandife poderão recomendar aos integrantes do Sistema Nacional de Trânsito alterações nas ações, projetos e programas em desenvolvimento ou previstos, com o fim de atingir as metas fixadas para cada um dos Estados e para o Distrito Federal. (Incluído pela Lei nº 13.614, de 2018) § 14. A partir da análise de desempenho a que se refere o § 7º deste artigo, o Contran elaborará e divulgará, também durante a Semana Nacional de Trânsito: (Incluído pela Lei nº 13.614, de 2018) I - duas classificações ordenadas dos Estados e do Distrito Federal, uma referente ao ano analisado e outra que considere a evolução do desempenho dos Estados e do Distrito Federal desde o início das análises; (Incluído pela Lei nº 13.614, de 2018) II - relatório a respeito do cumprimento do objetivo geral do estabelecimento de metas previsto no § 1º deste artigo. (Incluído pela Lei nº 13.614, de 2018) Art. 326-B. É instituída a Semana Nacional de Prevenção a Acidentes com Motociclistas, a ser realizada, anualmente, na semana que compreender o dia 27 do mês de julho, o qual é instituído como o Dia Nacional do Motociclista. (Incluído pela Lei nº 15.006, de 2024) Art. 326-C. Fica reconhecido o terceiro domingo do mês de novembro de cada ano como o Dia Mundial em Memória das Vítimas do Trânsito. (Incluído pela Lei nº 15.452, de 2026)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 326-B incluído pela Lei nº 15.006/2024; art. 326-C incluído pela Lei nº 15.452/2026."
+      ]
+    },
+    {
+      "article": "CTB, art. 328 (leilão de veículos removidos)",
+      "text": "Art. 328. O veículo apreendido ou removido a qualquer título e não reclamado por seu proprietário dentro do prazo de sessenta dias, contado da data de recolhimento, será avaliado e levado a leilão, a ser realizado preferencialmente por meio eletrônico. (Redação dada pela Lei nº 13.160, de 2015) § 1º Publicado o edital do leilão, a preparação poderá ser iniciada após trinta dias, contados da data de recolhimento do veículo, o qual será classificado em duas categorias: (Incluído pela Lei nº 13.160, de 2015) I - conservado, quando apresenta condições de segurança para trafegar; e (Incluído pela Lei nº 13.160, de 2015) II - sucata, quando não está apto a trafegar. (Incluído pela Lei nº 13.160, de 2015) § 2º Se não houver oferta igual ou superior ao valor da avaliação, o lote será incluído no leilão seguinte, quando será arrematado pelo maior lance, desde que por valor não inferior a cinquenta por cento do avaliado. (Incluído pela Lei nº 13.160, de 2015) § 3º Mesmo classificado como conservado, o veículo que for levado a leilão por duas vezes e não for arrematado será leiloado como sucata. (Incluído pela Lei nº 13.160, de 2015) § 4º É vedado o retorno do veículo leiloado como sucata à circulação. (Incluído pela Lei nº 13.160, de 2015) § 5º A cobrança das despesas com estada no depósito será limitada ao prazo de seis meses. (Incluído pela Lei nº 13.160, de 2015) § 6º Os valores arrecadados em leilão deverão ser utilizados para custeio da realização do leilão, dividindo-se os custos entre os veículos arrematados, proporcionalmente ao valor da arrematação, e destinando-se os valores remanescentes, na seguinte ordem, para: (Incluído pela Lei nº 13.160, de 2015) I - as despesas com remoção e estada; (Incluído pela Lei nº 13.160, de 2015) II - os tributos vinculados ao veículo, na forma do § 10; (Incluído pela Lei nº 13.160, de 2015) III - os credores trabalhistas, tributários e titulares de crédito com garantia real, segundo a ordem de preferência estabelecida no art. 186 da Lei n o 5.172, de 25 de outubro de 1966 (Código Tributário Nacional); (Incluído pela Lei nº 13.160, de 2015) IV - as multas devidas ao órgão ou à entidade responsável pelo leilão; (Incluído pela Lei nº 13.160, de 2015) V - as demais multas devidas aos órgãos integrantes do Sistema Nacional de Trânsito, segundo a ordem cronológica; e (Incluído pela Lei nº 13.160, de 2015) VI - os demais créditos, segundo a ordem de preferência legal. (Incluído pela Lei nº 13.160, de 2015) § 7º Sendo insuficiente o valor arrecadado para quitar os débitos incidentes sobre o veículo, a situação será comunicada aos credores. (Incluído pela Lei nº 13.160, de 2015) § 8º Os órgãos públicos responsáveis serão comunicados do leilão previamente para que formalizem a desvinculação dos ônus incidentes sobre o veículo no prazo máximo de dez dias. (Incluído pela Lei nº 13.160, de 2015) § 9º Os débitos incidentes sobre o veículo antes da alienação administrativa ficam dele automaticamente desvinculados, sem prejuízo da cobrança contra o proprietário anterior. (Incluído pela Lei nº 13.160, de 2015) § 10. Aplica-se o disposto no § 9º inclusive ao débito relativo a tributo cujo fato gerador seja a propriedade, o domínio útil, a posse, a circulação ou o licenciamento de veículo. (Incluído pela Lei nº 13.160, de 2015) § 11. Na hipótese de o antigo proprietário reaver o veículo, por qualquer meio, os débitos serão novamente vinculados ao bem, aplicando-se, nesse caso, o disposto nos §§ 1º, 2 o e 3 o do art. 271. (Incluído pela Lei nº 13.160, de 2015) § 12. Quitados os débitos, o saldo remanescente será depositado em conta específica do órgão responsável pela realização do leilão e ficará à disposição do antigo proprietário, devendo ser expedida notificação a ele, no máximo em trinta dias após a realização do leilão, para o levantamento do valor no prazo de cinco anos, após os quais o valor será transferido, definitivamente, para o fundo a que se refere o parágrafo único do art. 320. (Incluído pela Lei nº 13.160, de 2015) § 13. Aplica-se o disposto neste artigo, no que couber, ao animal recolhido, a qualquer título, e não reclamado por seu proprietário no prazo de sessenta dias, a contar da data de recolhimento, conforme regulamentação do CONTRAN. (Incluído pela Lei nº 13.160, de 2015) § 14. Se identificada a existência de restrição policial ou judicial sobre o prontuário do veículo, a autoridade responsável pela restrição será notificada para a retirada do bem do depósito, mediante a quitação das despesas com remoção e estada, ou para a autorização do leilão nos termos deste artigo. (Redação dada pela Lei nº 13.281, de 2016) § 15. Se no prazo de 60 (sessenta) dias, a contar da notificação de que trata o § 14, não houver manifestação da autoridade responsável pela restrição judicial ou policial, estará o órgão de trânsito autorizado a promover o leilão do veículo nos termos deste artigo. (Incluído pela Lei nº 13.281, de 2016) § 16. Os veículos, sucatas e materiais inservíveis de bens automotores que se encontrarem nos depósitos há mais de 1 (um) ano poderão ser destinados à reciclagem, independentemente da existência de restrições sobre o veículo. (Incluído pela Lei nº 13.281, de 2016) § 17. O procedimento de hasta pública na hipótese do § 16 será realizado por lote de tonelagem de material ferroso, observando-se, no que couber, o disposto neste artigo, condicionando-se a entrega do material arrematado aos procedimentos necessários à descaracterização total do bem e à destinação exclusiva, ambientalmente adequada, à reciclagem siderúrgica, vedado qualquer aproveitamento de peças e partes. (Incluído pela Lei nº 13.281, de 2016) § 18. Os veículos sinistrados irrecuperáveis queimados, adulterados ou estrangeiros, bem como aqueles sem possibilidade de regularização perante o órgão de trânsito, serão destinados à reciclagem, independentemente do período em que estejam em depósito, respeitado o prazo previsto no caput deste artigo, sempre que a autoridade responsável pelo leilão julgar ser essa a medida apropriada. (Incluído pela Lei nº 13.281, de 2016)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Texto integral do art. 328 conferido no compilado, incluindo os §§ 16 a 18."
+      ]
+    },
+    {
+      "article": "CTB, arts. 329 e 330 (certidão criminal e livros de registro)",
+      "text": "Art. 329. Os condutores dos veículos de que tratam os arts. 135 e 136, para exercerem suas atividades, deverão apresentar, previamente, certidão negativa do registro de distribuição criminal relativamente aos crimes de homicídio, roubo, estupro e corrupção de menores, renovável a cada cinco anos, junto ao órgão responsável pela respectiva concessão ou autorização. Art. 330. Os estabelecimentos onde se executem reformas ou recuperação de veículos e os que comprem, vendam ou desmontem veículos, usados ou não, são obrigados a possuir livros de registro de seu movimento de entrada e saída e de uso de placas de experiência, conforme modelos aprovados e rubricados pelos órgãos de trânsito. § 1º Os livros indicarão: I - data de entrada do veículo no estabelecimento; II - nome, endereço e identidade do proprietário ou vendedor; III - data da saída ou baixa, nos casos de desmontagem; IV - nome, endereço e identidade do comprador; V - características do veículo constantes do seu certificado de registro; VI - número da placa de experiência. § 2º Os livros terão suas páginas numeradas tipograficamente e serão encadernados ou em folhas soltas, sendo que, no primeiro caso, conterão termo de abertura e encerramento lavrados pelo proprietário e rubricados pela repartição de trânsito, enquanto, no segundo, todas as folhas serão autenticadas pela repartição de trânsito. § 3º A entrada e a saída de veículos nos estabelecimentos referidos neste artigo registrar-se-ão no mesmo dia em que se verificarem assinaladas, inclusive, as horas a elas correspondentes, podendo os veículos irregulares lá encontrados ou suas sucatas ser apreendidos ou retidos para sua completa regularização. § 4º As autoridades de trânsito e as autoridades policiais terão acesso aos livros sempre que o solicitarem, não podendo, entretanto, retirá-los do estabelecimento. § 5º A falta de escrituração dos livros, o atraso, a fraude ao realizá-lo e a recusa de sua exibição serão punidas com a multa prevista para as infrações gravíssimas, independente das demais cominações legais cabíveis. § 6º Os livros previstos neste artigo poderão ser substituídos por sistema eletrônico, na forma regulamentada pelo Contran. (Incluído pela Lei nº 13.154, de 2015)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 318, 321 a 324, 335 e 338-A (vetados, revogado e transferência de competências)",
+      "text": "Art. 318. (VETADO) Art. 321. (VETADO) Art. 322. (VETADO) Art. 323. O CONTRAN, em cento e oitenta dias, fixará a metodologia de aferição de peso de veículos, estabelecendo percentuais de tolerância, sendo durante este período suspensa a vigência das penalidades previstas no inciso V do art. 231, aplicando-se a penalidade de vinte UFIR por duzentos quilogramas ou fração de excesso. Parágrafo único. (Revogado pela Lei nº 14.599, de 2023) Art. 324. (VETADO) Art. 335. (VETADO) Art. 338-A. As competências previstas no inciso XV do caput do art. 21 e no inciso XXII do caput do art. 24 deste Código serão atribuídas aos órgãos ou entidades descritos no caput dos referidos artigos a partir de 1º de janeiro de 2024. (Incluído pela Lei nº 14.229, de 2021) Parágrafo único. Até 31 de dezembro de 2023, as competências a que se refere o caput deste artigo serão exercidas pelos órgãos e entidades executivos de trânsito dos Estados e do Distrito Federal. (Incluído pela Lei nº 14.229, de 2021)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Arts. 318, 321, 322, 324 e 335 vetados; art. 323, parágrafo único, revogado pela Lei nº 14.599/2023."
+      ]
+    }
   ]
 }

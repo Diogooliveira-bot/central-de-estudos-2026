@@ -125,5 +125,475 @@
     "Como diferenciar adulteração documental, falta de porte e atraso de registro?",
     "Quais dimensões devem ser separadas ao analisar infrações do art. 244?",
     "Como se distinguem os arts. 253 e 253-A?"
+  ],
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m16-rg-01",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-01",
+        "subject": "Infração de trânsito em geral",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A inobservância de qualquer preceito do CTB ou da legislação complementar constitui infração de trânsito, e o infrator sujeita-se às penalidades e medidas administrativas indicadas em cada artigo do capítulo das infrações.",
+        "answer": true,
+        "comment": "Certo. O art. 161 dispõe que constitui infração de trânsito a inobservância de qualquer preceito do Código ou da legislação complementar. O infrator sujeita-se às penalidades e medidas administrativas indicadas em cada artigo do capítulo e às punições do Capítulo XIX.",
+        "legalBasis": "CTB, art. 161.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 161.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-rg-02",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-01",
+        "subject": "Reboque com corda",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Rebocar outro veículo com cabo flexível ou corda é infração de trânsito em qualquer situação, inclusive nos casos de emergência.",
+        "answer": false,
+        "comment": "Errado. O art. 236 pune rebocar outro veículo com cabo flexível ou corda, salvo em casos de emergência. A emergência é a ressalva expressa que afasta a infração, que é de natureza média e punida com multa.",
+        "legalBasis": "CTB, art. 236.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 236.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-rg-03",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-01",
+        "subject": "Falsificação de documentos",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Falsificar ou adulterar documento de habilitação ou de identificação do veículo é infração gravíssima, e o dispositivo prevê a remoção do veículo como medida administrativa.",
+        "answer": true,
+        "comment": "Certo. O art. 234 pune falsificar ou adulterar documento de habilitação e de identificação do veículo como infração gravíssima. A penalidade é multa e apreensão do veículo, e a medida administrativa é a remoção do veículo.",
+        "legalBasis": "CTB, art. 234.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 234.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-rg-04",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-02",
+        "subject": "Luz baixa de dia em motocicletas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um motociclista circula de dia, em via urbana, sem manter acesa a luz baixa do veículo em movimento. Essa conduta é infração do art. 250, inciso I, alínea d.",
+        "answer": true,
+        "comment": "Certo. O art. 250, I, d, pune, com o veículo em movimento, deixar de manter acesa a luz baixa, de dia, no caso de motocicletas, motonetas e ciclomotores. A infração é média, punida com multa.",
+        "legalBasis": "CTB, art. 250, I, d.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 250, I, d.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-rg-05",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-02",
+        "subject": "Guidom e indicação de manobra",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Conduzir motocicleta sem segurar o guidom com ambas as mãos é infração em qualquer hipótese, inclusive quando o condutor tira a mão eventualmente para indicar manobras.",
+        "answer": false,
+        "comment": "Errado. O art. 244, VII, pune conduzir motocicleta, motoneta ou ciclomotor sem segurar o guidom com ambas as mãos, salvo eventualmente para indicação de manobras. A indicação eventual de manobra é a ressalva expressa e afasta a infração.",
+        "legalBasis": "CTB, art. 244, VII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 244, VII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-rg-06",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-02",
+        "subject": "Obstáculo na via",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A penalidade do art. 246, aplicada a quem deixa de sinalizar obstáculo à livre circulação ou obstaculiza a via indevidamente, recai sempre sobre o condutor do veículo, nunca sobre pessoa jurídica.",
+        "answer": false,
+        "comment": "Errado. O parágrafo único do art. 246 determina que a penalidade será aplicada à pessoa física ou jurídica responsável pela obstrução. A autoridade com circunscrição sobre a via providencia a sinalização de emergência às expensas do responsável ou, se possível, promove a desobstrução.",
+        "legalBasis": "CTB, art. 246, parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 246, parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-rg-07",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Interrupção deliberada da circulação",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Usar qualquer veículo para, deliberadamente, interromper, restringir ou perturbar a circulação na via sem autorização do órgão de trânsito é infração gravíssima, com suspensão do direito de dirigir por 12 meses e remoção do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 253-A pune usar qualquer veículo para, deliberadamente, interromper, restringir ou perturbar a circulação na via sem autorização do órgão ou entidade de trânsito com circunscrição sobre ela. A infração é gravíssima, com suspensão do direito de dirigir por 12 meses e remoção do veículo.",
+        "legalBasis": "CTB, art. 253-A, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 253-A, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-rg-08",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Celular e direção com uma só mão",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Dirigir com apenas uma das mãos é infração média, mas passa a ser gravíssima se o condutor estiver segurando ou manuseando telefone celular.",
+        "answer": true,
+        "comment": "Certo. O art. 252, V, pune dirigir o veículo com apenas uma das mãos, exceto para fazer sinais regulamentares de braço, mudar a marcha ou acionar equipamentos e acessórios. O parágrafo único eleva a infração a gravíssima se o condutor estiver segurando ou manuseando telefone celular.",
+        "legalBasis": "CTB, art. 252, V e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 252, V e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-rg-09",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Pedestre e áreas de cruzamento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "É proibido ao pedestre atravessar a via dentro das áreas de cruzamento, mesmo quando houver sinalização que o autorize a fazê-lo.",
+        "answer": false,
+        "comment": "Errado. O art. 254, III, proíbe ao pedestre atravessar a via dentro das áreas de cruzamento, salvo quando houver sinalização para esse fim. Com sinalização que autorize a travessia, a conduta não é infração.",
+        "legalBasis": "CTB, art. 254, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 254, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-rg-10",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Bicicleta em passeios",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Conduzir bicicleta em passeio é infração mesmo nos locais em que a circulação de bicicletas é permitida, conforme o art. 255.",
+        "answer": false,
+        "comment": "Errado. O art. 255 pune conduzir bicicleta em passeios onde não seja permitida a circulação dela, ou de forma agressiva, em desacordo com o parágrafo único do art. 59. Nos locais em que a circulação é permitida, e se for conduzida sem agressividade, não há infração.",
+        "legalBasis": "CTB, art. 255; art. 59, parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 255; art. 59, parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m16-cc-01",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-01",
+        "subject": "Baixa de registro de veículo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Deixar o responsável de promover a baixa do registro de veículo irrecuperável ou definitivamente desmontado é infração grave, com recolhimento do Certificado de Registro e do Certificado de Licenciamento Anual.",
+        "answer": true,
+        "comment": "Certo. O art. 240 pune deixar o responsável de promover a baixa do registro de veículo irrecuperável ou definitivamente desmontado. A infração é grave, com multa, e a medida administrativa é o recolhimento do Certificado de Registro e do Certificado de Licenciamento Anual.",
+        "legalBasis": "CTB, art. 240.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 240.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-cc-02",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-01",
+        "subject": "Atualização de cadastro",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Deixar de atualizar o cadastro de registro do veículo ou de habilitação do condutor é infração de natureza média, conforme o art. 241.",
+        "answer": false,
+        "comment": "Errado. O art. 241 classifica deixar de atualizar o cadastro de registro do veículo ou de habilitação do condutor como infração leve, punida com multa. A natureza média indicada na afirmativa não consta do dispositivo.",
+        "legalBasis": "CTB, art. 241; art. 258, IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 241; art. 258, IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-cc-03",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-01",
+        "subject": "Recusa de entrega de documentos",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Recusar-se a entregar à autoridade de trânsito, mediante recibo, os documentos de habilitação, de registro e de licenciamento, para averiguação de autenticidade, é infração gravíssima, com remoção do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 238 pune recusar-se a entregar à autoridade de trânsito ou a seus agentes, mediante recibo, documentos de habilitação, de registro, de licenciamento e outros exigidos por lei, para averiguação de sua autenticidade. É infração gravíssima, com multa e apreensão do veículo, e a medida administrativa é a remoção do veículo.",
+        "legalBasis": "CTB, art. 238.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 238.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-cc-04",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-02",
+        "subject": "Capacete e vestuário",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Conduzir motocicleta, motoneta ou ciclomotor sem usar capacete de segurança conforme as normas do CONTRAN é infração gravíssima, punida com multa e suspensão do direito de dirigir.",
+        "answer": true,
+        "comment": "Certo. O art. 244, I, pune conduzir motocicleta, motoneta ou ciclomotor sem usar capacete de segurança ou vestuário de acordo com as normas aprovadas pelo Contran. A infração é gravíssima, com multa e suspensão do direito de dirigir.",
+        "legalBasis": "CTB, art. 244, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 244, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-cc-05",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-02",
+        "subject": "Rebocar outro veículo com motocicleta",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Conduzir motocicleta rebocando outro veículo é infração gravíssima, punida com multa e suspensão do direito de dirigir, conforme o art. 244, inciso VI.",
+        "answer": false,
+        "comment": "Errado. O art. 244, VI, está entre os incisos classificados como infração grave, com multa e medida administrativa de apreensão do veículo para regularização, e não gravíssima com suspensão. O § 3º ressalva, ainda, as motocicletas e motonetas que tracionem semirreboques especialmente projetados e devidamente homologados.",
+        "legalBasis": "CTB, art. 244, VI e § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 244, VI e § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-cc-06",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-02",
+        "subject": "Porta aberta no transporte coletivo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Deixar o veículo de transporte público coletivo de passageiros ou de escolares de manter a porta fechada, com o veículo em movimento, é infração gravíssima, com retenção do veículo até a regularização.",
+        "answer": true,
+        "comment": "Certo. O art. 250, IV, incluído pela Lei nº 14.440/2022, pune, com o veículo em movimento, deixar o veículo de transporte público coletivo de passageiros ou de escolares de manter a porta fechada. A infração é gravíssima, com multa e retenção até a regularização.",
+        "legalBasis": "CTB, art. 250, IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 250, IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-cc-07",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Multa do art. 253-A",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A infração de usar veículo para, deliberadamente, interromper a circulação sem autorização é punida com multa de vinte vezes e suspensão do direito de dirigir por 6 meses.",
+        "answer": false,
+        "comment": "Errado. O art. 253-A prevê multa de vinte vezes e suspensão do direito de dirigir por 12 (doze) meses, e não por seis. A multa está certa; o prazo da suspensão, não. A medida administrativa é a remoção do veículo.",
+        "legalBasis": "CTB, art. 253-A, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 253-A, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-cc-08",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Organizadores da interrupção da via",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "No art. 253-A, aos organizadores da conduta de interromper, restringir ou perturbar deliberadamente a circulação aplica-se a multa agravada em sessenta vezes, e a reincidência em 12 meses dobra a multa.",
+        "answer": true,
+        "comment": "Certo. O § 1º do art. 253-A aplica multa agravada em 60 vezes aos organizadores da conduta do caput, e o § 2º aplica em dobro a multa em caso de reincidência no período de 12 meses.",
+        "legalBasis": "CTB, art. 253-A, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 253-A, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-cc-09",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Multa do pedestre",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A infração do pedestre que permanece ou anda nas pistas de rolamento onde não é permitido é leve, e a multa tem o mesmo valor da infração leve aplicável aos condutores.",
+        "answer": false,
+        "comment": "Errado. O art. 254 prevê, para o pedestre, multa em 50% do valor da infração de natureza leve. Como a multa leve é de R$ 88,38, o valor para o pedestre é de R$ 44,19.",
+        "legalBasis": "CTB, art. 254; art. 258, IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 254; art. 258, IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-cc-10",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Bloquear a via com veículo",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Bloquear a via com veículo é infração de natureza grave, punida apenas com multa, conforme o art. 253.",
+        "answer": false,
+        "comment": "Errado. O art. 253 classifica como gravíssima a infração de bloquear a via com veículo. A penalidade é multa e apreensão do veículo, e a medida administrativa é a remoção do veículo. Não é grave nem se limita à multa.",
+        "legalBasis": "CTB, art. 253.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 253.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 161 e 234 a 241",
+      "text": "Art. 161. Constitui infração de trânsito a inobservância de qualquer preceito deste Código ou da legislação complementar, e o infrator sujeita-se às penalidades e às medidas administrativas indicadas em cada artigo deste Capítulo e às punições previstas no Capítulo XIX deste Código. (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Parágrafo único. (Revogado). (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Art. 234. Falsificar ou adulterar documento de habilitação e de identificação do veículo: Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo. Art. 235. Conduzir pessoas, animais ou carga nas partes externas do veículo, salvo nos casos devidamente autorizados: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para transbordo. Art. 236. Rebocar outro veículo com cabo flexível ou corda, salvo em casos de emergência: Infração - média; Penalidade - multa. Art. 237. Transitar com o veículo em desacordo com as especificações, e com falta de inscrição e simbologia necessárias à sua identificação, quando exigidas pela legislação: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização. Art. 238. Recusar-se a entregar à autoridade de trânsito ou a seus agentes, mediante recibo, os documentos de habilitação, de registro, de licenciamento de veículo e outros exigidos por lei, para averiguação de sua autenticidade: Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo. Art. 239. Retirar do local veículo legalmente retido para regularização, sem permissão da autoridade competente ou de seus agentes: Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo. Art. 240. Deixar o responsável de promover a baixa do registro de veículo irrecuperável ou definitivamente desmontado: Infração - grave; Penalidade - multa; Medida administrativa - Recolhimento do Certificado de Registro e do Certificado de Licenciamento Anual. Art. 241. Deixar de atualizar o cadastro de registro do veículo ou de habilitação do condutor: Infração - leve; Penalidade - multa.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 161, parágrafo único: revogado. O compilado mantém a menção a 'apreensão do veículo' nos arts. 234, 238 e 239."
+      ]
+    },
+    {
+      "article": "CTB, art. 244",
+      "text": "Art. 244. Conduzir motocicleta, motoneta ou ciclomotor: (Redação dada pela Lei nº 14.071, de 2020) (Vigência) I - sem usar capacete de segurança ou vestuário de acordo com as normas e as especificações aprovadas pelo Contran; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) II - transportando passageiro sem o capacete de segurança, na forma estabelecida no inciso anterior, ou fora do assento suplementar colocado atrás do condutor ou em carro lateral; III - fazendo malabarismo ou equilibrando-se apenas em uma roda; IV - (revogado); (Redação dada pela Lei nº 14.071, de 2020) (Vigência) V - transportando criança menor de 10 (dez) anos de idade ou que não tenha, nas circunstâncias, condições de cuidar da própria segurança: (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Infração - gravíssima; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Penalidade - multa e suspensão do direito de dirigir; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Medida administrativa - retenção do veículo até regularização e recolhimento do documento de habilitação; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) VI - rebocando outro veículo; VII - sem segurar o guidom com ambas as mãos, salvo eventualmente para indicação de manobras; VIII  transportando carga incompatível com suas especificações ou em desacordo com o previsto no § 2 o do art. 139-A desta Lei; (Incluído pela Lei nº 12.009, de 2009) IX  efetuando transporte remunerado de mercadorias em desacordo com o previsto no art. 139-A desta Lei ou com as normas que regem a atividade profissional dos mototaxistas: (Incluído pela Lei nº 12.009, de 2009) Infração  grave; (Incluído pela Lei nº 12.009, de 2009) Penalidade  multa; (Incluído pela Lei nº 12.009, de 2009) Medida administrativa  apreensão do veículo para regularização. (Incluído pela Lei nº 12.009, de 2009) X - com a utilização de capacete de segurança sem viseira ou óculos de proteção ou com viseira ou óculos de proteção em desacordo com a regulamentação do Contran; (Incluído pela Lei nº 14.071, de 2020) (Vigência) XI - transportando passageiro com o capacete de segurança utilizado na forma prevista no inciso X do caput deste artigo: (Incluído pela Lei nº 14.071, de 2020) (Vigência) Infração - média; (Incluído pela Lei nº 14.071, de 2020) (Vigência) Penalidade - multa; (Incluído pela Lei nº 14.071, de 2020) (Vigência) Medida administrativa - retenção do veículo até regularização; (Incluído pela Lei nº 14.071, de 2020) (Vigência) XII  (VETADO). (Incluído pela Lei nº 14.071, de 2020) (Vigência) § 1º Para ciclos aplica-se o disposto nos incisos III, VII e VIII, além de: a) conduzir passageiro fora da garupa ou do assento especial a ele destinado; b) transitar em vias de trânsito rápido ou rodovias, salvo onde houver acostamento ou faixas de rolamento próprias; c) transportar crianças que não tenham, nas circunstâncias, condições de cuidar de sua própria segurança. § 2º Aplica-se aos ciclomotores o disposto na alínea b do parágrafo anterior: Infração - média; Penalidade - multa. § 3 o A restrição imposta pelo inciso VI do caput deste artigo não se aplica às motocicletas e motonetas que tracionem semi-reboques especialmente projetados para esse fim e devidamente homologados pelo órgão competente. (Incluído pela Lei nº 10.517, de 2002)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Caput e incisos I, IV e V: redação da Lei nº 14.071/2020 (inciso IV revogado); incisos VIII e IX: Lei nº 12.009/2009; incisos X a XII: Lei nº 14.071/2020 (XII vetado); § 3º: Lei nº 10.517/2002."
+      ]
+    },
+    {
+      "article": "CTB, arts. 245 a 250",
+      "text": "Art. 245. Utilizar a via para depósito de mercadorias, materiais ou equipamentos, sem autorização do órgão ou entidade de trânsito com circunscrição sobre a via: Infração - grave; Penalidade - multa; Medida administrativa - remoção da mercadoria ou do material. Parágrafo único. A penalidade e a medida administrativa incidirão sobre a pessoa física ou jurídica responsável. Art. 246. Deixar de sinalizar qualquer obstáculo à livre circulação, à segurança de veículo e pedestres, tanto no leito da via terrestre como na calçada, ou obstaculizar a via indevidamente: Infração - gravíssima; Penalidade - multa, agravada em até cinco vezes, a critério da autoridade de trânsito, conforme o risco à segurança. Parágrafo único. A penalidade será aplicada à pessoa física ou jurídica responsável pela obstrução, devendo a autoridade com circunscrição sobre a via providenciar a sinalização de emergência, às expensas do responsável, ou, se possível, promover a desobstrução. Art. 247. Deixar de conduzir pelo bordo da pista de rolamento, em fila única, os veículos de tração ou propulsão humana e os de tração animal, sempre que não houver acostamento ou faixa a eles destinados: Infração - média; Penalidade - multa. Art. 248. Transportar em veículo destinado ao transporte de passageiros carga excedente em desacordo com o estabelecido no art. 109: Infração - grave; Penalidade - multa; Medida administrativa - retenção para o transbordo. Art. 249. Deixar de manter acesas, à noite, as luzes de posição, quando o veículo estiver parado, para fins de embarque ou desembarque de passageiros e carga ou descarga de mercadorias: Infração - média; Penalidade - multa. Art. 250. Quando o veículo estiver em movimento: I - deixar de manter acesa a luz baixa: a) durante a noite; b) de dia, em túneis e sob chuva, neblina ou cerração; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) c) de dia, no caso de veículos de transporte coletivo de passageiros em circulação em faixas ou pistas a eles destinadas; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) d) de dia, no caso de motocicletas, motonetas e ciclomotores; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) e) de dia, em rodovias de pista simples situadas fora dos perímetros urbanos, no caso de veículos desprovidos de luzes de rodagem diurna; (Incluído pela Lei nº 14.071, de 2020) (Vigência) II - (revogado); (Redação dada pela Lei nº 14.071, de 2020) (Vigência) III - deixar de manter a placa traseira iluminada, à noite; Infração - média; Penalidade - multa. IV - deixar o veículo de transporte público coletivo de passageiros ou de escolares de manter a porta fechada: (Incluído pela Lei nº 14.440, de 2022) Infração - gravíssima; (Incluído pela Lei nº 14.440, de 2022) Penalidade - multa; (Incluído pela Lei nº 14.440, de 2022) Medida administrativa - retenção do veículo até a regularização. (Incluído pela Lei nº 14.440, de 2022)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 250: inciso II revogado; incisos I, b, c, d, e: Lei nº 14.071/2020; inciso IV incluído pela Lei nº 14.440/2022."
+      ]
+    },
+    {
+      "article": "CTB, arts. 251 a 253-A",
+      "text": "Art. 251. Utilizar as luzes do veículo: I - o pisca-alerta, exceto em imobilizações ou situações de emergência; II - baixa e alta de forma intermitente, exceto nas seguintes situações: a) a curtos intervalos, quando for conveniente advertir a outro condutor que se tem o propósito de ultrapassá-lo; b) em imobilizações ou situação de emergência, como advertência, utilizando pisca-alerta; c) quando a sinalização de regulamentação da via determinar o uso do pisca-alerta: Infração - média; Penalidade - multa. Art. 252. Dirigir o veículo: I - com o braço do lado de fora; II - transportando pessoas, animais ou volume à sua esquerda ou entre os braços e pernas; III - com incapacidade física ou mental temporária que comprometa a segurança do trânsito; IV - usando calçado que não se firme nos pés ou que comprometa a utilização dos pedais; V - com apenas uma das mãos, exceto quando deva fazer sinais regulamentares de braço, mudar a marcha do veículo, ou acionar equipamentos e acessórios do veículo; VI - utilizando-se de fones nos ouvidos conectados a aparelhagem sonora ou de telefone celular; Infração - média; Penalidade - multa. VII - realizando a cobrança de tarifa com o veículo em movimento: (Incluído pela Lei nº 13.154, de 2015) Infração - média; (Incluído pela Lei nº 13.154, de 2015) Penalidade - multa. (Incluído pela Lei nº 13.154, de 2015) Parágrafo único. A hipótese prevista no inciso V caracterizar-se-á como infração gravíssima no caso de o condutor estar segurando ou manuseando telefone celular. (Incluído pela Lei nº 13.281, de 2016) (Vigência) Art. 253. Bloquear a via com veículo: Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo. Art. 253-A. Usar qualquer veículo para, deliberadamente, interromper, restringir ou perturbar a circulação na via sem autorização do órgão ou entidade de trânsito com circunscrição sobre ela: (Incluído pela Lei nº 13. 281, de 2016) Infração - gravíssima; (Incluído pela Lei nº 13.281, de 2016) Penalidade - multa (vinte vezes) e suspensão do direito de dirigir por 12 (doze) meses; (Incluído pela Lei nº 13.281, de 2016) Medida administrativa - remoção do veículo. (Incluído pela Lei nº 13.281, de 2016) § 1 º Aplica-se a multa agravada em 60 (sessenta) vezes aos organizadores da conduta prevista no caput . (Incluído pela Lei nº 13.281, de 2016) § 2 º Aplica-se em dobro a multa em caso de reincidência no período de 12 (doze) meses. (Incluído pela Lei nº 13.281, de 2016) § 3 º As penalidades são aplicáveis a pessoas físicas ou jurídicas que incorram na infração, devendo a autoridade com circunscrição sobre a via restabelecer de imediato, se possível, as condições de normalidade para a circulação na via. (Incluído pela Lei nº 13.281, de 2016)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 252, VII: Lei nº 13.154/2015; parágrafo único: Lei nº 13.281/2016. Art. 253-A: incluído pela Lei nº 13.281/2016."
+      ]
+    },
+    {
+      "article": "CTB, arts. 254 e 255",
+      "text": "Art. 254. É proibido ao pedestre: I - permanecer ou andar nas pistas de rolamento, exceto para cruzá-las onde for permitido; II - cruzar pistas de rolamento nos viadutos, pontes, ou túneis, salvo onde exista permissão; III - atravessar a via dentro das áreas de cruzamento, salvo quando houver sinalização para esse fim; IV - utilizar-se da via em agrupamentos capazes de perturbar o trânsito, ou para a prática de qualquer folguedo, esporte, desfiles e similares, salvo em casos especiais e com a devida licença da autoridade competente; V - andar fora da faixa própria, passarela, passagem aérea ou subterrânea; VI - desobedecer à sinalização de trânsito específica; Infração - leve; Penalidade - multa, em 50% (cinqüenta por cento) do valor da infração de natureza leve. VII - (VETADO). (Incluído pela Lei nº 13.281, de 2016) § 1 º (VETADO). (Incluído pela Lei nº 13.281, de 2016) § 2 º (VETADO). (Incluído pela Lei nº 13.281, de 2016) § 3 º (VETADO). (Incluído pela Lei nº 13.281, de 2016) Art. 255. Conduzir bicicleta em passeios onde não seja permitida a circulação desta, ou de forma agressiva, em desacordo com o disposto no parágrafo único do art. 59: Infração - média; Penalidade - multa; Medida administrativa - remoção da bicicleta, mediante recibo para o pagamento da multa.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    }
   ]
 }

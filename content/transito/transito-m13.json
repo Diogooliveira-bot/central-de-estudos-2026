@@ -102,5 +102,455 @@
     "Qual é a distância proibida do art. 181, I, em relação ao alinhamento da via transversal?",
     "Como se diferencia o tipo específico do art. 183 de estacionar sobre a faixa?",
     "Em que casos a medida administrativa de remoção aparece junto à infração de estacionamento?"
+  ],
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m13-rg-01",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Estacionamento em esquinas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um motorista deixa o carro estacionado na esquina, a menos de cinco metros do bordo do alinhamento da via transversal. A conduta se enquadra no art. 181, inciso I, e autoriza a remoção do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 181, I, pune estacionar nas esquinas e a menos de cinco metros do bordo do alinhamento da via transversal. A infração é média, punida com multa, e o dispositivo prevê como medida administrativa a remoção do veículo.",
+        "legalBasis": "CTB, art. 181, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-rg-02",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Vaga reservada sem credencial",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um condutor estaciona em vaga reservada a pessoas com deficiência ou idosos sem exibir credencial que comprove a condição. A infração é gravíssima e o veículo pode ser removido.",
+        "answer": true,
+        "comment": "Certo. O inciso XX do art. 181, incluído pela Lei nº 13.281/2016, pune estacionar nas vagas reservadas às pessoas com deficiência ou idosos sem credencial. A infração é gravíssima, com multa e medida administrativa de remoção do veículo.",
+        "legalBasis": "CTB, art. 181, XX.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, XX.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-rg-03",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Momento da penalidade nas hipóteses de estacionamento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Nos casos de estacionamento irregular do art. 181, a autoridade de trânsito aplica a penalidade preferencialmente antes da remoção do veículo, para só então decidir pelo reboque.",
+        "answer": false,
+        "comment": "Errado. O § 1º do art. 181 determina que a autoridade de trânsito aplicará a penalidade preferencialmente após a remoção do veículo, e não antes. A remoção é medida administrativa prevista na maioria dos incisos do artigo.",
+        "legalBasis": "CTB, art. 181, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-rg-04",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-02",
+        "subject": "Parada involuntária",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um veículo fica imobilizado no semáforo vermelho e em congestionamento, sem que o condutor pretenda embarcar ou desembarcar passageiros. Esse veículo comete a infração de parada em local proibido do art. 182 pelo simples fato de estar imobilizado.",
+        "answer": false,
+        "comment": "Errado. O art. 182 pune parar o veículo em locais e condições proibidos, e o Anexo I define parada como a imobilização com a finalidade e pelo tempo estritamente necessários ao embarque ou desembarque de passageiros. A imobilização imposta pelo semáforo ou pelo congestionamento decorre do fluxo do trânsito, e não de uma parada voluntária do condutor.",
+        "legalBasis": "CTB, art. 182 e Anexo I (conceito de parada).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 182 e Anexo I (conceito de parada).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-rg-05",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-02",
+        "subject": "Parada e estacionamento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Segundo as definições do CTB, a imobilização do veículo por tempo superior ao necessário para embarque ou desembarque de passageiros continua sendo parada, e não estacionamento.",
+        "answer": false,
+        "comment": "Errado. O Anexo I define parada como a imobilização do veículo com a finalidade e pelo tempo estritamente necessário para embarque ou desembarque de passageiros. Imobilização por tempo superior ao necessário é estacionamento, o que atrai o art. 181.",
+        "legalBasis": "CTB, Anexo I (conceitos de parada e estacionamento); art. 181; art. 182.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (conceitos de parada e estacionamento); art. 181; art. 182.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-rg-06",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-02",
+        "subject": "Parada sobre ciclovia",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Parar o veículo sobre ciclovia ou ciclofaixa configura infração prevista no art. 182, inciso XI, incluído pela Lei nº 14.071/2020, de natureza grave, punida com multa.",
+        "answer": true,
+        "comment": "Certo. O inciso XI do art. 182 foi incluído pela Lei nº 14.071/2020 e pune parar o veículo sobre ciclovia ou ciclofaixa. A infração é grave, com penalidade de multa; o dispositivo não prevê remoção como medida administrativa.",
+        "legalBasis": "CTB, art. 182, XI.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 182, XI.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-rg-07",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-03",
+        "subject": "Parar sobre a faixa na mudança do sinal",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um condutor para sobre a faixa de pedestres justamente no momento em que o sinal luminoso muda. A conduta está tipificada no art. 183.",
+        "answer": true,
+        "comment": "Certo. O art. 183 pune parar o veículo sobre a faixa de pedestres na mudança de sinal luminoso. A infração é de natureza média, punida com multa. O núcleo da infração é o veículo permanecer sobre a faixa quando o sinal muda.",
+        "legalBasis": "CTB, art. 183.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 183.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-rg-08",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-03",
+        "subject": "Proximidade da faixa de pedestres",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Para configurar a infração do art. 183, basta que o veículo pare nas proximidades da faixa de pedestres no momento em que o sinal luminoso muda, ainda que não esteja sobre a faixa.",
+        "answer": false,
+        "comment": "Errado. O art. 183 exige que o veículo pare sobre a faixa de pedestres na mudança de sinal luminoso. Parar antes da faixa, nas proximidades, não preenche o tipo, que depende da posição exata do veículo e do evento da mudança do sinal.",
+        "legalBasis": "CTB, art. 183.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 183.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-rg-09",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-03",
+        "subject": "Estacionar sobre a faixa de pedestres",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Quem deixa o veículo estacionado sobre a faixa destinada a pedestres não responde pelo art. 183, mas pela hipótese de estacionamento do art. 181, inciso VIII.",
+        "answer": true,
+        "comment": "Certo. O art. 183 trata de parar sobre a faixa de pedestres na mudança do sinal luminoso. Quem estaciona sobre a faixa se enquadra no art. 181, VIII (no passeio ou sobre faixa destinada a pedestre), infração grave com remoção do veículo.",
+        "legalBasis": "CTB, art. 181, VIII; art. 183.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, VIII; art. 183.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-rg-10",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-03",
+        "subject": "Entrada em cruzamento com semáforo favorável",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Com o semáforo aberto a seu favor, o condutor pode entrar na interseção ainda que haja possibilidade de ficar obrigado a imobilizar o veículo na área do cruzamento, pois a indicação luminosa favorável afasta qualquer restrição.",
+        "answer": false,
+        "comment": "Errado. O art. 45 determina que, mesmo que a indicação luminosa do semáforo lhe seja favorável, nenhum condutor pode entrar em uma interseção se houver possibilidade de ser obrigado a imobilizar o veículo na área do cruzamento, obstruindo ou impedindo a passagem do trânsito transversal. O sinal verde não afasta esse dever.",
+        "legalBasis": "CTB, art. 45.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 45.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m13-cc-01",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Afastamento do meio-fio de 50 cm a 1 m",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Estacionar o veículo afastado da guia da calçada (meio-fio) de cinquenta centímetros a um metro é infração média, punida com multa e remoção do veículo.",
+        "answer": false,
+        "comment": "Errado. O art. 181, II, classifica estacionar afastado da guia de cinquenta centímetros a um metro como infração leve (R$ 88,38). Já o afastamento a mais de um metro, previsto no inciso III, é infração grave.",
+        "legalBasis": "CTB, art. 181, II e III; art. 258, IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, II e III; art. 258, IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-cc-02",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Aclive ou declive sem freio e calço",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Estacionar em aclive ou declive um veículo de peso bruto total superior a 3.500 kg, sem freio e sem calço de segurança, é infração grave, e é proibido abandonar o calço de segurança na via.",
+        "answer": true,
+        "comment": "Certo. O art. 181, XVI, pune estacionar em aclive ou declive, não estando devidamente freado e sem calço de segurança, veículo com peso bruto total superior a três mil e quinhentos quilogramas. O § 2º proíbe abandonar o calço de segurança na via.",
+        "legalBasis": "CTB, art. 181, XVI e § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, XVI e § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-cc-03",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Estacionar na contramão",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Estacionar na contramão de direção é infração média, punida com multa, mas o inciso correspondente do art. 181 não prevê a medida administrativa de remoção do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 181, XV, prevê para estacionar na contramão de direção infração média e penalidade de multa, sem indicar a medida administrativa de remoção, que consta na maior parte dos demais incisos do artigo.",
+        "legalBasis": "CTB, art. 181, XV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, XV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-cc-04",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Placa Proibido Estacionar",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Estacionar em local e horário proibidos pela placa Proibido Estacionar é infração grave, enquanto estacionar onde a placa proíbe parar e estacionar é infração média.",
+        "answer": false,
+        "comment": "Errado. O art. 181, XVIII, classifica como média a infração de estacionar onde a placa Proibido Estacionar veda, e o inciso XIX classifica como grave a de estacionar onde a placa Proibido Parar e Estacionar veda. A afirmativa inverte as gravidades.",
+        "legalBasis": "CTB, art. 181, XVIII e XIX.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, XVIII e XIX.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-cc-05",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-02",
+        "subject": "Parada afastada do meio-fio a mais de 1 m",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Parar o veículo afastado da guia da calçada a mais de um metro é infração grave (art. 182, inciso III), punida com multa de R$ 195,23.",
+        "answer": false,
+        "comment": "Errado. O art. 182, III, classifica parar afastado da guia a mais de um metro como infração média, com multa de R$ 130,16. A infração grave é a do estacionamento nessa mesma situação (art. 181, III).",
+        "legalBasis": "CTB, art. 182, III; art. 181, III; art. 258, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 182, III; art. 181, III; art. 258, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-cc-06",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-02",
+        "subject": "Parada em rodovia",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Parar o veículo na pista de rolamento de rodovia ou de via dotada de acostamento é infração de natureza grave, punida com multa, conforme o art. 182, inciso V.",
+        "answer": true,
+        "comment": "Certo. O art. 182, V, pune parar o veículo na pista de rolamento das estradas, das rodovias, das vias de trânsito rápido e das demais vias dotadas de acostamento. A infração é grave, punida com multa de R$ 195,23.",
+        "legalBasis": "CTB, art. 182, V; art. 258, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 182, V; art. 258, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-cc-07",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-02",
+        "subject": "Parada na área de cruzamento",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Parar o veículo na área de cruzamento de vias, prejudicando a circulação de veículos e pedestres, é infração média, punida com multa (art. 182, inciso VII).",
+        "answer": true,
+        "comment": "Certo. O art. 182, VII, tipifica parar na área de cruzamento de vias, prejudicando a circulação de veículos e pedestres, como infração média, com penalidade de multa. O estacionamento na mesma hipótese (art. 181, XII) é grave.",
+        "legalBasis": "CTB, art. 182, VII; art. 181, XII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 182, VII; art. 181, XII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-cc-08",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-03",
+        "subject": "Remoção na parada sobre a faixa",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Parar sobre a faixa de pedestres na mudança de sinal luminoso (art. 183) sujeita o veículo à remoção como medida administrativa prevista no próprio dispositivo.",
+        "answer": false,
+        "comment": "Errado. O art. 183 prevê apenas infração média e penalidade de multa. Ao contrário de vários incisos do art. 181, não há medida administrativa de remoção do veículo prevista no texto do art. 183.",
+        "legalBasis": "CTB, art. 183.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 183.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-cc-09",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-03",
+        "subject": "Valor e pontos do art. 183",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A infração do art. 183, de parar sobre a faixa de pedestres na mudança de sinal luminoso, é de natureza média: multa de R$ 130,16 e quatro pontos na habilitação.",
+        "answer": true,
+        "comment": "Certo. O art. 183 classifica a infração como média. Pelo art. 258, III, a multa é de R$ 130,16 e, pelo art. 259, III, são computados quatro pontos na pontuação do condutor.",
+        "legalBasis": "CTB, art. 183; art. 258, III; art. 259, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 183; art. 258, III; art. 259, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-cc-10",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Estacionar junto ao ponto de transporte coletivo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Estacionar o veículo no intervalo de dez metros antes e depois do marco do ponto de embarque de transporte coletivo, onde não houver sinalização horizontal delimitadora, é infração grave, conforme o art. 181, inciso XIII.",
+        "answer": false,
+        "comment": "Errado. O art. 181, XIII, pune estacionar onde houver sinalização horizontal delimitadora do ponto de embarque ou desembarque de passageiros de transporte coletivo ou, na inexistência dela, no intervalo de dez metros antes e depois do marco do ponto. A infração é média, com multa de R$ 130,16 e remoção do veículo, e não grave.",
+        "legalBasis": "CTB, art. 181, XIII; art. 258, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, XIII; art. 258, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, art. 181, incisos I a XX e §§ 1º e 2º",
+      "text": "Art. 181. Estacionar o veículo: I - nas esquinas e a menos de cinco metros do bordo do alinhamento da via transversal: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo; II - afastado da guia da calçada (meio-fio) de cinqüenta centímetros a um metro: Infração - leve; Penalidade - multa; Medida administrativa - remoção do veículo; III - afastado da guia da calçada (meio-fio) a mais de um metro: Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo; IV - em desacordo com as posições estabelecidas neste Código: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo; V - na pista de rolamento das estradas, das rodovias, das vias de trânsito rápido e das vias dotadas de acostamento: Infração - gravíssima; Penalidade - multa; Medida administrativa - remoção do veículo; VI - junto ou sobre hidrantes de incêndio, registro de água ou tampas de poços de visita de galerias subterrâneas, desde que devidamente identificados, conforme especificação do CONTRAN: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo; VII - nos acostamentos, salvo motivo de força maior: Infração - leve; Penalidade - multa; Medida administrativa - remoção do veículo; VIII - no passeio ou sobre faixa destinada a pedestre, sobre ciclovia ou ciclofaixa, bem como nas ilhas, refúgios, ao lado ou sobre canteiros centrais, divisores de pista de rolamento, marcas de canalização, gramados ou jardim público: Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo; IX - onde houver guia de calçada (meio-fio) rebaixada destinada à entrada ou saída de veículos: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo; X - impedindo a movimentação de outro veículo: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo; XI - ao lado de outro veículo em fila dupla: Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo; XII - na área de cruzamento de vias, prejudicando a circulação de veículos e pedestres: Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo; XIII - onde houver sinalização horizontal delimitadora de ponto de embarque ou desembarque de passageiros de transporte coletivo ou, na inexistência desta sinalização, no intervalo compreendido entre dez metros antes e depois do marco do ponto: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo; XIV - nos viadutos, pontes e túneis: Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo; XV - na contramão de direção: Infração - média; Penalidade - multa; XVI - em aclive ou declive, não estando devidamente freado e sem calço de segurança, quando se tratar de veículo com peso bruto total superior a três mil e quinhentos quilogramas: Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo; XVII - em desacordo com as condições regulamentadas especificamente pela sinalização (placa - Estacionamento Regulamentado): Infração - grave; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) Penalidade - multa; Medida administrativa - remoção do veículo; XVIII - em locais e horários proibidos especificamente pela sinalização (placa - Proibido Estacionar): Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo; XIX - em locais e horários de estacionamento e parada proibidos pela sinalização (placa - Proibido Parar e Estacionar): Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo. XX - nas vagas reservadas às pessoas com deficiência ou idosos, sem credencial que comprove tal condição: (Incluído pela Lei nº 13.281, de 2016) (Vigência) Infração - gravíssima; (Incluído pela Lei nº 13.281, de 2016) (Vigência) Penalidade - multa; (Incluído pela Lei nº 13.281, de 2016) (Vigência) Medida administrativa - remoção do veículo. (Incluído pela Lei nº 13.281, de 2016) (Vigência) § 1º Nos casos previstos neste artigo, a autoridade de trânsito aplicará a penalidade preferencialmente após a remoção do veículo. § 2º No caso previsto no inciso XVI é proibido abandonar o calço de segurança na via.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Inciso XVII: redação da Lei nº 13.146/2015; inciso XX: incluído pela Lei nº 13.281/2016."
+      ]
+    },
+    {
+      "article": "CTB, art. 182",
+      "text": "Art. 182. Parar o veículo: I - nas esquinas e a menos de cinco metros do bordo do alinhamento da via transversal: Infração - média; Penalidade - multa; II - afastado da guia da calçada (meio-fio) de cinqüenta centímetros a um metro: Infração - leve; Penalidade - multa; III - afastado da guia da calçada (meio-fio) a mais de um metro: Infração - média; Penalidade - multa; IV - em desacordo com as posições estabelecidas neste Código: Infração - leve; Penalidade - multa; V - na pista de rolamento das estradas, das rodovias, das vias de trânsito rápido e das demais vias dotadas de acostamento: Infração - grave; Penalidade - multa; VI - no passeio ou sobre faixa destinada a pedestres, nas ilhas, refúgios, canteiros centrais e divisores de pista de rolamento e marcas de canalização: Infração - leve; Penalidade - multa; VII - na área de cruzamento de vias, prejudicando a circulação de veículos e pedestres: Infração - média; Penalidade - multa; VIII - nos viadutos, pontes e túneis: Infração - média; Penalidade - multa; IX - na contramão de direção: Infração - média; Penalidade - multa; X - em local e horário proibidos especificamente pela sinalização (placa - Proibido Parar): Infração - média; Penalidade - multa. XI - sobre ciclovia ou ciclofaixa: (Incluído pela Lei nº 14.071, de 2020) (Vigência) Infração - grave; (Incluído pela Lei nº 14.071, de 2020) (Vigência) Penalidade - multa. (Incluído pela Lei nº 14.071, de 2020) (Vigência)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Inciso XI incluído pela Lei nº 14.071/2020."
+      ]
+    },
+    {
+      "article": "CTB, arts. 45 e 183",
+      "text": "Art. 45. Mesmo que a indicação luminosa do semáforo lhe seja favorável, nenhum condutor pode entrar em uma interseção se houver possibilidade de ser obrigado a imobilizar o veículo na área do cruzamento, obstruindo ou impedindo a passagem do trânsito transversal. Art. 183. Parar o veículo sobre a faixa de pedestres na mudança de sinal luminoso: Infração - média; Penalidade - multa.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    }
   ]
 }

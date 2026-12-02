@@ -149,5 +149,475 @@
     "Quais deveres específicos recaem sobre o condutor envolvido em sinistro com vítima?",
     "Que diferença existe entre os arts. 177 e 178?",
     "Por que a fiscalização deve descrever fatos observáveis ao enquadrar os arts. 166–170?"
+  ],
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m14-rg-01",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-01",
+        "subject": "Dirigir sem habilitação",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um motorista conduz automóvel sem possuir Carteira Nacional de Habilitação, Permissão para Dirigir ou Autorização para Conduzir Ciclomotor. A conduta é infração gravíssima, e o veículo fica retido até a apresentação de condutor habilitado.",
+        "answer": true,
+        "comment": "Certo. O art. 162, I, pune dirigir veículo sem possuir CNH, Permissão para Dirigir ou Autorização para Conduzir Ciclomotor. A infração é gravíssima, com multa de três vezes e medida administrativa de retenção do veículo até a apresentação de condutor habilitado.",
+        "legalBasis": "CTB, art. 162, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 162, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-rg-02",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-01",
+        "subject": "Entregar a direção e permitir a posse",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O art. 163 pune permitir que pessoa nas condições do art. 162 tome posse do veículo e passe a conduzi-lo, enquanto o art. 164 pune entregar a direção do veículo a essa pessoa.",
+        "answer": false,
+        "comment": "Errado. As condutas estão trocadas. O art. 163 pune entregar a direção do veículo a pessoa nas condições do art. 162, e o art. 164 pune permitir que essa pessoa tome posse do veículo automotor e passe a conduzi-lo na via. Ambos repetem as penalidades do art. 162.",
+        "legalBasis": "CTB, arts. 163 e 164.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, arts. 163 e 164.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-rg-03",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-02",
+        "subject": "Recusa ao teste de alcoolemia",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O condutor abordado se recusa a fazer o teste do etilômetro. Como não houve constatação de álcool, a recusa não gera infração nem penalidade administrativa, que dependem de prova da embriaguez.",
+        "answer": false,
+        "comment": "Errado. O art. 165-A pune, como infração autônoma, recusar-se a ser submetido a teste, exame clínico, perícia ou outro procedimento que permita certificar influência de álcool, na forma do art. 277. É gravíssima, com multa de dez vezes e suspensão do direito de dirigir por 12 meses, sem depender de prova da embriaguez.",
+        "legalBasis": "CTB, art. 165-A; art. 277, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 165-A; art. 277, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-rg-04",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-02",
+        "subject": "Dirigir sob influência de álcool",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Dirigir sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência é infração gravíssima, que prevê como medida administrativa o recolhimento do documento de habilitação e a retenção do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 165 tipifica dirigir sob a influência de álcool ou outra substância psicoativa que determine dependência como infração gravíssima. Entre as consequências estão multa, suspensão do direito de dirigir por 12 meses e, como medida administrativa, recolhimento da habilitação e retenção do veículo.",
+        "legalBasis": "CTB, art. 165.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 165.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-rg-05",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-02",
+        "subject": "Natureza da infração do exame toxicológico",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Dirigir veículo sem realizar o exame toxicológico previsto no art. 148-A do CTB é infração de natureza grave, punida com multa de cinco vezes o valor-base da infração.",
+        "answer": false,
+        "comment": "Errado. O art. 165-B classifica como gravíssima a infração de dirigir veículo sem realizar o exame toxicológico previsto no art. 148-A. A penalidade é multa de cinco vezes e, em caso de reincidência no período de até 12 meses, multa de dez vezes e suspensão do direito de dirigir. O multiplicador está certo; a natureza, não.",
+        "legalBasis": "CTB, art. 165-B, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 165-B, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-rg-06",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-03",
+        "subject": "Cinto de segurança",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A infração de deixar de usar o cinto de segurança, prevista no art. 167, atinge apenas o condutor do veículo, e não os passageiros.",
+        "answer": false,
+        "comment": "Errado. O art. 167 pune deixar o condutor ou passageiro de usar o cinto de segurança, conforme o art. 65. A infração é grave, com multa e medida administrativa de retenção do veículo até a colocação do cinto pelo infrator.",
+        "legalBasis": "CTB, art. 167; art. 65.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 167; art. 65.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-rg-07",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-03",
+        "subject": "Ameaça a pedestres e veículos",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um condutor dirige ameaçando pedestres que atravessam a via e outros veículos. A conduta é infração gravíssima, com suspensão do direito de dirigir, e permite retenção do veículo e recolhimento da habilitação.",
+        "answer": true,
+        "comment": "Certo. O art. 170 pune dirigir ameaçando os pedestres que estejam atravessando a via pública, ou os demais veículos, com infração gravíssima, multa e suspensão do direito de dirigir. A medida administrativa é a retenção do veículo e o recolhimento do documento de habilitação.",
+        "legalBasis": "CTB, art. 170.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 170.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-rg-08",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-04",
+        "subject": "Sinistro com vítima",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O condutor envolvido em sinistro com vítima que, podendo fazê-lo, deixa de prestar ou providenciar socorro à vítima comete a infração prevista no art. 176, inciso I.",
+        "answer": true,
+        "comment": "Certo. O art. 176, I, pune o condutor envolvido em sinistro com vítima que deixa de prestar ou providenciar socorro à vítima, podendo fazê-lo. A infração é gravíssima, com multa de cinco vezes, suspensão do direito de dirigir e recolhimento do documento de habilitação.",
+        "legalBasis": "CTB, art. 176, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 176, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-rg-09",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-04",
+        "subject": "Veículo sem combustível",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Ter o veículo imobilizado na via por falta de combustível é infração de natureza média, punida com multa, e a lei prevê a remoção do veículo como medida administrativa.",
+        "answer": true,
+        "comment": "Certo. O art. 180 classifica como média a infração de ter o veículo imobilizado na via por falta de combustível. Além da multa, o dispositivo prevê a medida administrativa de remoção do veículo.",
+        "legalBasis": "CTB, art. 180.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 180.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-rg-10",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-04",
+        "subject": "Reparo de veículo na via",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Fazer ou deixar que se faça reparo em veículo na via pública é vedado em qualquer circunstância, sem nenhuma exceção prevista no art. 179.",
+        "answer": false,
+        "comment": "Errado. O caput do art. 179 ressalva os casos de impedimento absoluto de remoção do veículo em que ele esteja devidamente sinalizado. Fora dessa exceção, o reparo na via é infração: grave, com remoção, na pista de rodovias e vias de trânsito rápido, e leve nas demais vias.",
+        "legalBasis": "CTB, art. 179, caput, I e II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 179, caput, I e II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m14-cc-01",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-01",
+        "subject": "Categoria diferente da exigida",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Quem dirige com CNH de categoria diferente da do veículo que conduz comete infração gravíssima punida com multa de duas vezes, com retenção do veículo até a apresentação de condutor habilitado.",
+        "answer": true,
+        "comment": "Certo. O art. 162, III, pune dirigir com CNH ou Permissão para Dirigir de categoria diferente da do veículo conduzido. A infração é gravíssima, com multa de duas vezes e medida administrativa de retenção do veículo até a apresentação de condutor habilitado.",
+        "legalBasis": "CTB, art. 162, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 162, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-cc-02",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-01",
+        "subject": "CNH vencida",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Pelo art. 162, V, só configura a infração dirigir com CNH vencida há mais de 60 dias; quem dirige com a habilitação vencida há 40 dias não incide nessa infração.",
+        "answer": false,
+        "comment": "Errado. O art. 162, V, pune dirigir com CNH vencida há mais de 30 (trinta) dias, e não 60. Com a habilitação vencida há 40 dias, a infração já se configura: gravíssima, com multa e retenção do veículo até a apresentação de condutor habilitado.",
+        "legalBasis": "CTB, art. 162, V.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 162, V.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-cc-03",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-02",
+        "subject": "Suspensão do direito de dirigir no art. 165",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A penalidade do art. 165 (dirigir sob influência de álcool) inclui multa de dez vezes e suspensão do direito de dirigir por 6 meses.",
+        "answer": false,
+        "comment": "Errado. O art. 165 prevê multa de dez vezes e suspensão do direito de dirigir por 12 (doze) meses, não por seis. O parágrafo único aplica a multa em dobro em caso de reincidência no período de até 12 meses.",
+        "legalBasis": "CTB, art. 165, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 165, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-cc-04",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-02",
+        "subject": "Exame toxicológico periódico",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Deixar de realizar o exame toxicológico periódico do art. 148-A, § 2º, após 30 dias do vencimento do prazo, é infração gravíssima punida com multa de cinco vezes, aplicada pelo órgão que registra a CNH do infrator.",
+        "answer": true,
+        "comment": "Certo. O art. 165-D pune deixar de realizar o exame toxicológico do § 2º do art. 148-A após 30 dias do vencimento do prazo, com multa de cinco vezes. O parágrafo único atribui a competência ao órgão ou entidade executivos de trânsito de registro da CNH do infrator.",
+        "legalBasis": "CTB, art. 165-D e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 165-D e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-cc-05",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-02",
+        "subject": "Reincidência no exame toxicológico",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Dirigir com resultado positivo no exame toxicológico do art. 148-A (art. 165-C) e reincidir em até 12 meses leva a multa de dez vezes e a suspensão do direito de dirigir.",
+        "answer": true,
+        "comment": "Certo. O art. 165-C prevê multa de cinco vezes e, em caso de reincidência no período de até 12 meses, multa de dez vezes e suspensão do direito de dirigir. A mesma regra de reincidência consta do art. 165-B.",
+        "legalBasis": "CTB, art. 165-C; art. 165-B.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 165-C; art. 165-B.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-cc-06",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-03",
+        "subject": "Transporte de criança",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Transportar crianças em veículo automotor sem observar as normas de segurança especiais do CTB é infração gravíssima, com retenção do veículo até que a irregularidade seja sanada.",
+        "answer": true,
+        "comment": "Certo. O art. 168 pune transportar crianças em veículo automotor sem observância das normas de segurança especiais do Código. A infração é gravíssima, com multa e medida administrativa de retenção do veículo até que a irregularidade seja sanada.",
+        "legalBasis": "CTB, art. 168.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 168.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-cc-07",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-03",
+        "subject": "Falta de atenção",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança é infração de natureza média, conforme o art. 169.",
+        "answer": false,
+        "comment": "Errado. O art. 169 classifica dirigir sem atenção ou sem os cuidados indispensáveis à segurança como infração leve, punida com multa de R$ 88,38 e três pontos, e não como média.",
+        "legalBasis": "CTB, art. 169; art. 258, IV; art. 259, IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 169; art. 258, IV; art. 259, IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-cc-08",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-04",
+        "subject": "Disputar corrida",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Quem disputa corrida em via pública e reincide no período de 12 meses da infração anterior tem a multa do art. 173 aplicada em dobro.",
+        "answer": true,
+        "comment": "Certo. O art. 173 pune disputar corrida com infração gravíssima, multa de dez vezes, suspensão do direito de dirigir e apreensão do veículo. O parágrafo único determina aplicar em dobro a multa do caput em caso de reincidência no período de 12 meses da infração anterior.",
+        "legalBasis": "CTB, art. 173, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 173, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-cc-09",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-04",
+        "subject": "Penalidade do sinistro com vítima",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O condutor envolvido em sinistro com vítima que deixa de preservar o local sofre apenas multa de três vezes, sem suspensão do direito de dirigir nem recolhimento da habilitação.",
+        "answer": false,
+        "comment": "Errado. O art. 176, III, pune deixar de preservar o local para facilitar o trabalho da polícia e da perícia, com infração gravíssima, multa de cinco vezes e suspensão do direito de dirigir. A medida administrativa é o recolhimento do documento de habilitação.",
+        "legalBasis": "CTB, art. 176, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 176, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m14-cc-10",
+        "moduleId": "ctb-14",
+        "chapterId": "ctb-14-cap-04",
+        "subject": "Socorro solicitado pela autoridade",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O condutor que deixa de prestar socorro à vítima de sinistro de trânsito quando solicitado pela autoridade e seus agentes comete infração gravíssima, punida com multa e suspensão do direito de dirigir, conforme o art. 177.",
+        "answer": false,
+        "comment": "Errado. O art. 177 pune deixar o condutor de prestar socorro à vítima de sinistro de trânsito quando solicitado pela autoridade e seus agentes como infração grave, com penalidade apenas de multa. A gravíssima, com multa de cinco vezes e suspensão do direito de dirigir, é a do art. 176 (condutor envolvido em sinistro com vítima).",
+        "legalBasis": "CTB, art. 177.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 177.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 162 a 164",
+      "text": "Art. 162. Dirigir veículo: I - sem possuir Carteira Nacional de Habilitação, Permissão para Dirigir ou Autorização para Conduzir Ciclomotor: (Redação dada pela Lei nº 13.281, de 2016) (Vigência) Infração - gravíssima; (Redação dada pela Lei nº 13.281, de 2016) (Vigência) Penalidade - multa (três vezes); (Redação dada pela Lei nº 13.281, de 2016) (Vigência) Medida administrativa - retenção do veículo até a apresentação de condutor habilitado; (Incluído pela Lei nº 13.281, de 2016) (Vigência) II - com Carteira Nacional de Habilitação, Permissão para Dirigir ou Autorização para Conduzir Ciclomotor cassada ou com suspensão do direito de dirigir: (Redação dada pela Lei nº 13.281, de 2016) (Vigência) Infração - gravíssima; (Redação dada pela Lei nº 13.281, de 2016) (Vigência) Penalidade - multa (três vezes); (Redação dada pela Lei nº 13.281, de 2016) (Vigência) Medida administrativa - recolhimento do documento de habilitação e retenção do veículo até a apresentação de condutor habilitado; (Incluído pela Lei nº 13.281, de 2016) (Vigência) III - com Carteira Nacional de Habilitação ou Permissão para Dirigir de categoria diferente da do veículo que esteja conduzindo: (Redação dada pela Lei nº 13.281, de 2016) (Vigência) Infração - gravíssima; (Redação dada pela Lei nº 13.281, de 2016) (Vigência) Penalidade - multa (duas vezes); (Redação dada pela Lei nº 13.281, de 2016) (Vigência) Medida administrativa - retenção do veículo até a apresentação de condutor habilitado; (Redação dada pela Lei nº 13.281, de 2016) (Vigência) IV - (VETADO) V - com Carteira Nacional de Habilitação vencida há mais de 30 (trinta) dias: (Redação dada pela Lei nº 14.440, de 2022) Infração - gravíssima; (Redação dada pela Lei nº 14.440, de 2022) Penalidade - multa; (Redação dada pela Lei nº 14.440, de 2022) Medida administrativa - retenção do veículo até a apresentação de condutor habilitado; (Redação dada pela Lei nº 14.440, de 2022) VI - sem usar lentes corretoras de visão, aparelho auxiliar de audição, de prótese física ou as adaptações do veículo impostas por ocasião da concessão ou da renovação da licença para conduzir: Infração - gravíssima; Penalidade - multa; Medida administrativa - retenção do veículo até o saneamento da irregularidade ou apresentação de condutor habilitado. VII - sem possuir os cursos especializados ou específicos obrigatórios: (Incluído pela Lei nº 14.440, de 2022) Infração - gravíssima; (Incluído pela Lei nº 14.440, de 2022) Penalidade - multa; (Incluído pela Lei nº 14.440, de 2022) Medida administrativa - retenção do veículo até a apresentação de condutor habilitado. (Incluído pela Lei nº 14.440, de 2022) Art. 163. Entregar a direção do veículo a pessoa nas condições previstas no artigo anterior: Infração - as mesmas previstas no artigo anterior; Penalidade - as mesmas previstas no artigo anterior; Medida administrativa - a mesma prevista no inciso III do artigo anterior. Art. 164. Permitir que pessoa nas condições referidas nos incisos do art. 162 tome posse do veículo automotor e passe a conduzi-lo na via: Infração - as mesmas previstas nos incisos do art. 162; Penalidade - as mesmas previstas no art. 162; Medida administrativa - a mesma prevista no inciso III do art. 162.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 162, incisos I a III: redação da Lei nº 13.281/2016; incisos V e VII: Lei nº 14.440/2022; inciso IV: vetado."
+      ]
+    },
+    {
+      "article": "CTB, arts. 165 a 165-D",
+      "text": "Art. 165. Dirigir sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência: (Redação dada pela Lei nº 11.705, de 2008) Infração - gravíssima; (Redação dada pela Lei nº 11.705, de 2008) Penalidade - multa (dez vezes) e suspensão do direito de dirigir por 12 (doze) meses. (Redação dada pela Lei nº 12.760, de 2012) Medida administrativa - recolhimento do documento de habilitação e retenção do veículo, observado o disposto no § 4 o do art. 270 da Lei n o 9.503, de 23 de setembro de 1997 - do Código de Trânsito Brasileiro. (Redação dada pela Lei nº 12.760, de 2012) Parágrafo único. Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de até 12 (doze) meses. (Redação dada pela Lei nº 12.760, de 2012) Art. 165-A. Recusar-se a ser submetido a teste, exame clínico, perícia ou outro procedimento que permita certificar influência de álcool ou outra substância psicoativa, na forma estabelecida pelo art. 277: (Incluído pela Lei nº 13.281, de 2016) (Vigência) Infração - gravíssima; (Incluído pela Lei nº 13.281, de 2016) (Vigência) Penalidade - multa (dez vezes) e suspensão do direito de dirigir por 12 (doze) meses; (Incluído pela Lei nº 13.281, de 2016) (Vigência) Medida administrativa - recolhimento do documento de habilitação e retenção do veículo, observado o disposto no § 4 º do art. 270. (Incluído pela Lei nº 13.281, de 2016) (Vigência) Parágrafo único. Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de até 12 (doze) meses. (Incluído pela Lei nº 13.281, de 2016) (Vigência) Art. 165-B. Dirigir veículo sem realizar o exame toxicológico previsto no art. 148-A deste Código: (Redação dada pela Lei nº 14.599, de 2023) Produção de efeitos Infração - gravíssima; (Incluído pela Lei nº 14.071, de 2020) (Vigência) Penalidade - multa (cinco vezes) e, em caso de reincidência no período de até 12 (doze) meses, multa (dez vezes) e suspensão do direito de dirigir. (Redação dada pela Lei nº 14.599, de 2023) Produção de efeitos Parágrafo único. No caso de não cumprimento do disposto no § 2º do art. 148-A deste Código, configurar-se-á a infração quando o condutor dirigir veículo após o trigésimo dia do vencimento do prazo estabelecido. (Redação dada pela Lei nº 14.599, de 2023) Produção de efeitos Art. 165-C. Dirigir veículo tendo obtido resultado positivo no exame toxicológico previsto no caput do art. 148-A deste Código: (Incluído pela Lei nº 14.599, de 2023) Produção de efeitos Infração - gravíssima; (Incluído pela Lei nº 14.599, de 2023) Produção de efeitos Penalidade - multa (cinco vezes) e, em caso de reincidência no período de até 12 (doze) meses, multa (dez vezes) e suspensão do direito de dirigir. (Incluído pela Lei nº 14.599, de 2023) Produção de efeitos Art. 165-D. Deixar de realizar o exame toxicológico previsto no § 2º do art. 148-A deste Código, após 30 (trinta) dias do vencimento do prazo estabelecido: (Incluído pela Lei nº 14.599, de 2023) Produção de efeitos Infração - gravíssima; (Incluído pela Lei nº 14.599, de 2023) Produção de efeitos Penalidade - multa (cinco vezes). (Incluído pela Lei nº 14.599, de 2023) Produção de efeitos Parágrafo único. A competência para aplicação da penalidade de que trata este artigo será do órgão ou entidade executivos de trânsito de registro da Carteira Nacional de Habilitação do infrator. (Incluído pela Lei nº 14.599, de 2023) Produção de efeitos",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 165: redação das Leis nº 11.705/2008 e 12.760/2012; art. 165-A incluído pela Lei nº 13.281/2016; art. 165-B incluído pela Lei nº 14.071/2020 e alterado pela Lei nº 14.599/2023; arts. 165-C e 165-D incluídos pela Lei nº 14.599/2023."
+      ]
+    },
+    {
+      "article": "CTB, arts. 166 a 170",
+      "text": "Art. 166. Confiar ou entregar a direção de veículo a pessoa que, mesmo habilitada, por seu estado físico ou psíquico, não estiver em condições de dirigi-lo com segurança: Infração - gravíssima; Penalidade - multa. Art. 167. Deixar o condutor ou passageiro de usar o cinto de segurança, conforme previsto no art. 65: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo até colocação do cinto pelo infrator. Art. 168. Transportar crianças em veículo automotor sem observância das normas de segurança especiais estabelecidas neste Código: Infração - gravíssima; Penalidade - multa; Medida administrativa - retenção do veículo até que a irregularidade seja sanada. Art. 169. Dirigir sem atenção ou sem os cuidados indispensáveis à segurança: Infração - leve; Penalidade - multa. Art. 170. Dirigir ameaçando os pedestres que estejam atravessando a via pública, ou os demais veículos: Infração - gravíssima; Penalidade - multa e suspensão do direito de dirigir; Medida administrativa - retenção do veículo e recolhimento do documento de habilitação.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 173 a 175",
+      "text": "Art. 173. Disputar corrida: (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Infração - gravíssima; Penalidade - multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo; (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Medida administrativa - recolhimento do documento de habilitação e remoção do veículo. Parágrafo único. Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de 12 (doze) meses da infração anterior. (Incluído pela Lei nº 12.971, de 2014) (Vigência) Art. 174. Promover, na via, competição, eventos organizados, exibição e demonstração de perícia em manobra de veículo, ou deles participar, como condutor, sem permissão da autoridade de trânsito com circunscrição sobre a via: (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Infração - gravíssima; Penalidade - multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo; (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Medida administrativa - recolhimento do documento de habilitação e remoção do veículo. § 1 o As penalidades são aplicáveis aos promotores e aos condutores participantes. (Incluído pela Lei nº 12.971, de 2014) (Vigência) § 2 o Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de 12 (doze) meses da infração anterior. (Incluído pela Lei nº 12.971, de 2014) (Vigência) Art. 175. Utilizar-se de veículo para demonstrar ou exibir manobra perigosa, mediante arrancada brusca, derrapagem ou frenagem com deslizamento ou arrastamento de pneus: (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Infração - gravíssima; Penalidade - multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo; (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Medida administrativa - recolhimento do documento de habilitação e remoção do veículo. Parágrafo único. Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de 12 (doze) meses da infração anterior. (Incluído pela Lei nº 12.971, de 2014) (Vigência)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Redação dada pela Lei nº 12.971/2014; o compilado mantém a menção a 'apreensão do veículo' na penalidade."
+      ]
+    },
+    {
+      "article": "CTB, arts. 176 a 180",
+      "text": "Art. 176. Deixar o condutor envolvido em sinistro com vítima: (Redação dada pela Lei nº 14.599, de 2023) I - de prestar ou providenciar socorro à vítima, podendo fazê-lo; II - de adotar providências, podendo fazê-lo, no sentido de evitar perigo para o trânsito no local; III - de preservar o local, de forma a facilitar os trabalhos da polícia e da perícia; IV - de adotar providências para remover o veículo do local, quando determinadas por policial ou agente da autoridade de trânsito; V - de identificar-se ao policial e de lhe prestar informações necessárias à confecção do boletim de ocorrência: Infração - gravíssima; Penalidade - multa (cinco vezes) e suspensão do direito de dirigir; Medida administrativa - recolhimento do documento de habilitação. Art. 177. Deixar o condutor de prestar socorro à vítima de sinistro de trânsito quando solicitado pela autoridade e seus agentes: (Redação dada pela Lei nº 14.599, de 2023) Infração - grave; Penalidade - multa. Art. 178. Deixar o condutor envolvido em sinistro sem vítima de adotar providências para remover o veículo do local, quando necessária tal medida para assegurar a segurança e a fluidez do trânsito: (Redação dada pela Lei nº 14.599, de 2023) Infração - média; Penalidade - multa. Art. 179. Fazer ou deixar que se faça reparo em veículo na via pública, salvo nos casos de impedimento absoluto de sua remoção e em que o veículo esteja devidamente sinalizado: I - em pista de rolamento de rodovias e vias de trânsito rápido: Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo; II - nas demais vias: Infração - leve; Penalidade - multa. Art. 180. Ter seu veículo imobilizado na via por falta de combustível: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Arts. 176, 177 e 178: redação dada pela Lei nº 14.599/2023."
+      ]
+    }
   ]
 }

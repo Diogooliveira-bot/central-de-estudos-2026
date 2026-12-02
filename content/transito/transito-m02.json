@@ -191,5 +191,474 @@
       "Quem pode celebrar o convênio do art. 7º-A, quais entes intervêm e quais áreas portuárias estão abrangidas?"
     ],
     "scope": "Revisão Guiada — M02"
-  }
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m02-rg-01",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-01",
+        "subject": "Composição do SNT",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A Polícia Rodoviária Federal, as Polícias Militares dos Estados e do Distrito Federal e as Juntas Administrativas de Recursos de Infrações (JARI) estão entre os órgãos e entidades que compõem o Sistema Nacional de Trânsito.",
+        "answer": true,
+        "comment": "Certo. O art. 7º lista como integrantes do SNT o CONTRAN, os CETRAN e o CONTRANDIFE, os órgãos executivos de trânsito e rodoviários, a PRF (inciso V), as Polícias Militares dos Estados e do DF (inciso VI) e as JARI (inciso VII).",
+        "legalBasis": "CTB, art. 7º, V a VII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 7º, V a VII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-rg-02",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-01",
+        "subject": "Organização dos órgãos estaduais e municipais",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Compete à União estabelecer os limites circunscricionais de atuação dos órgãos executivos de trânsito e rodoviários dos Estados, do Distrito Federal e dos Municípios.",
+        "answer": false,
+        "comment": "Errado. O art. 8º atribui aos próprios Estados, ao Distrito Federal e aos Municípios a organização de seus órgãos e entidades executivos de trânsito e executivos rodoviários, bem como o estabelecimento dos limites circunscricionais de suas atuações.",
+        "legalBasis": "CTB, art. 8º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 8º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-rg-03",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-02",
+        "subject": "Competências normativas do CONTRAN",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Compete ao CONTRAN estabelecer as normas regulamentares referidas no CTB e as diretrizes da Política Nacional de Trânsito, além de coordenar os órgãos do SNT para a integração de suas atividades.",
+        "answer": true,
+        "comment": "Certo. O art. 12, I e II, atribui ao CONTRAN estabelecer as normas regulamentares do Código e as diretrizes da Política Nacional de Trânsito, além de coordenar os órgãos do SNT, objetivando a integração de suas atividades.",
+        "legalBasis": "CTB, art. 12, I e II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 12, I e II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-rg-04",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-02",
+        "subject": "Vinculação da JARI",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A JARI funciona junto ao CONTRAN e julga os recursos contra as penalidades aplicadas por qualquer órgão do SNT, em todo o território nacional.",
+        "answer": false,
+        "comment": "Errado. O art. 16 prevê que as JARI funcionam junto a cada órgão ou entidade executivos de trânsito ou rodoviário, julgando os recursos interpostos contra as penalidades impostas por eles. Não há uma JARI única nacional junto ao CONTRAN.",
+        "legalBasis": "CTB, arts. 16 e 17.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, arts. 16 e 17.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-rg-05",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-03",
+        "subject": "Competência territorial da PRF",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A Polícia Rodoviária Federal exerce o patrulhamento ostensivo e a fiscalização de trânsito, com aplicação de multa e de medidas administrativas, no âmbito das rodovias e estradas federais.",
+        "answer": true,
+        "comment": "Certo. O art. 20, caput, delimita a competência da PRF ao âmbito das rodovias e estradas federais. Dentro desse espaço, o art. 20 lhe atribui o patrulhamento ostensivo (II) e a fiscalização, a aplicação de penalidades e de medidas administrativas (III).",
+        "legalBasis": "CTB, art. 20, II e III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 20, II e III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-rg-06",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-03",
+        "subject": "Expedição de documentos pelo órgão máximo da União",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A Carteira Nacional de Habilitação e os Certificados de Registro e de Licenciamento Anual são expedidos diretamente pelo órgão máximo executivo de trânsito da União, sendo vedada a delegação dessa tarefa aos órgãos executivos dos Estados e do Distrito Federal.",
+        "answer": false,
+        "comment": "Errado. O art. 19, VII, atribui ao órgão máximo executivo de trânsito da União expedir a Permissão para Dirigir, a CNH, os Certificados de Registro e o de Licenciamento Anual justamente mediante delegação aos órgãos executivos dos Estados e do Distrito Federal. A delegação não é vedada: é o modo previsto na lei para a expedição.",
+        "legalBasis": "CTB, art. 19, VII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 19, VII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-rg-07",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-04",
+        "subject": "Polícia Militar e fiscalização de trânsito",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A Polícia Militar pode executar a fiscalização de trânsito por iniciativa própria em qualquer via, sem convênio, bastando sua condição de força policial ostensiva.",
+        "answer": false,
+        "comment": "Errado. O art. 23, III, atribui às Polícias Militares a execução da fiscalização de trânsito quando e conforme convênio firmado, como agente do órgão ou entidade executivos de trânsito ou rodoviários, concomitantemente com os demais agentes credenciados.",
+        "legalBasis": "CTB, art. 23, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 23, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-rg-08",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-05",
+        "subject": "Integração do Município ao SNT",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Para exercer as competências do art. 24, o Município deve integrar-se ao SNT, o que pode ocorrer por órgão ou entidade executivos de trânsito ou diretamente por meio da prefeitura municipal.",
+        "answer": true,
+        "comment": "Certo. O art. 24, § 2º, exige que os Municípios, para exercer as competências do art. 24, integrem-se ao SNT por meio de órgão ou entidade executivos de trânsito ou diretamente por meio da prefeitura municipal, conforme o art. 333.",
+        "legalBasis": "CTB, art. 24, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 24, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-rg-09",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-05",
+        "subject": "Convênio quando não há órgão municipal",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Se o Município não tem órgão ou entidade executivos de trânsito, o convênio do art. 25 só pode ser celebrado pelo Estado, sendo vedado à prefeitura firmá-lo diretamente.",
+        "answer": false,
+        "comment": "Errado. O art. 25, § 2º, permite que, quando não houver órgão ou entidade executivos de trânsito no Município, o convênio seja celebrado diretamente pela prefeitura municipal com órgão ou entidade do SNT, permitido, inclusive, o consórcio com outro ente federativo.",
+        "legalBasis": "CTB, art. 25, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 25, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-rg-10",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-06",
+        "subject": "Convênios em porto organizado",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A autoridade portuária ou a concessionária de porto organizado pode celebrar convênio com os órgãos do art. 7º, com interveniência dos Municípios e Estados juridicamente interessados, para facilitar a autuação por descumprimento da legislação de trânsito.",
+        "answer": true,
+        "comment": "Certo. O art. 7º-A autoriza a autoridade portuária ou a entidade concessionária de porto organizado a celebrar convênios com os órgãos do art. 7º, com a interveniência dos Municípios e Estados juridicamente interessados, para o fim específico de facilitar a autuação.",
+        "legalBasis": "CTB, art. 7º-A, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 7º-A, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m02-cc-01",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-01",
+        "subject": "Vinculação do CONTRAN e do órgão máximo executivo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Segundo o art. 9º, o ministério ou órgão da Presidência responsável pela coordenação máxima do SNT é aquele ao qual estará subordinado o CONTRAN e vinculado o órgão máximo executivo de trânsito da União.",
+        "answer": false,
+        "comment": "Errado. O art. 9º diz que o ministério ou órgão da Presidência designado pelo Presidente da República é aquele ao qual estará vinculado o CONTRAN e subordinado o órgão máximo executivo de trânsito da União. Os termos foram trocados na afirmativa.",
+        "legalBasis": "CTB, art. 9º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 9º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-cc-02",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-02",
+        "subject": "Consulta pública sobre normas do CONTRAN",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "As propostas de normas regulamentares do CONTRAN, referidas no inciso I do art. 12, serão submetidas a prévia consulta pública, pela internet, por período mínimo de trinta dias, antes do exame pelo Conselho.",
+        "answer": true,
+        "comment": "Certo. O art. 12, § 1º, determina que as propostas de normas regulamentares do inciso I sejam submetidas a prévia consulta pública, por meio da rede mundial de computadores, por período mínimo de 30 dias, antes do exame da matéria pelo CONTRAN.",
+        "legalBasis": "CTB, art. 12, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 12, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-cc-03",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-02",
+        "subject": "Quórum do CONTRAN",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Em reunião do CONTRAN, uma norma só é aprovada se obtiver o voto favorável da maioria absoluta, pois o quórum de votação e de aprovação no Conselho é o de maioria absoluta.",
+        "answer": true,
+        "comment": "Certo. O art. 10, § 6º, estabelece que o quórum de votação e de aprovação no Contran é o de maioria absoluta. Não se exige maioria qualificada, como dois terços, para as deliberações do Conselho.",
+        "legalBasis": "CTB, art. 10, § 6º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 10, § 6º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-cc-04",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-03",
+        "subject": "Registros nacionais do órgão máximo executivo",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Compete ao órgão máximo executivo de trânsito da União organizar e manter o Registro Nacional de Carteiras de Habilitação (RENACH) e o Registro Nacional de Veículos Automotores (RENAVAM).",
+        "answer": true,
+        "comment": "Certo. O art. 19, VIII e IX, atribui ao órgão máximo executivo de trânsito da União organizar e manter o RENACH e o RENAVAM, além de outros registros nacionais previstos nos demais incisos.",
+        "legalBasis": "CTB, art. 19, VIII e IX.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 19, VIII e IX.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-cc-05",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-03",
+        "subject": "Suspensão do direito de dirigir pela PRF",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A PRF pode aplicar a penalidade de suspensão do direito de dirigir em qualquer infração que constate nas rodovias federais, ainda que o CTB não a preveja de forma específica para a conduta.",
+        "answer": false,
+        "comment": "Errado. O art. 20, XII, autoriza a PRF a aplicar a suspensão do direito de dirigir quando prevista de forma específica para a infração cometida, comunicando a aplicação ao órgão máximo executivo de trânsito da União. Sem previsão específica, não há essa competência.",
+        "legalBasis": "CTB, art. 20, XII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 20, XII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-cc-06",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-04",
+        "subject": "Órgãos rodoviários e excesso de peso",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Os órgãos executivos rodoviários não têm competência para fiscalizar excesso de peso, dimensões e lotação dos veículos, atribuição exclusiva da Polícia Rodoviária Federal.",
+        "answer": false,
+        "comment": "Errado. O art. 21, VIII, atribui aos órgãos e entidades executivos rodoviários da União, dos Estados, do DF e dos Municípios, no âmbito de sua circunscrição, fiscalizar, autuar e aplicar penalidades por excesso de peso, dimensões e lotação. A atribuição não é exclusiva da PRF.",
+        "legalBasis": "CTB, art. 21, VIII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 21, VIII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-cc-07",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-04",
+        "subject": "Competência privativa estadual",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A fiscalização e a autuação das infrações dos arts. 233, 240, 241, 242 e 243 do CTB são de competência privativa dos órgãos executivos de trânsito dos Municípios.",
+        "answer": false,
+        "comment": "Errado. O art. 22, § 2º, reserva privativamente aos órgãos executivos de trânsito dos Estados e do DF a fiscalização e a autuação das infrações dos arts. 165-D, 233, 240, 241, 242 e 243 e do art. 330, § 5º. As infrações privativas dos Municípios estão no art. 24, § 4º.",
+        "legalBasis": "CTB, art. 22, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 22, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-cc-08",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-05",
+        "subject": "Fiscalização em estacionamentos privados",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "No âmbito de edificações privadas de uso coletivo, a fiscalização exercida pelos órgãos municipais de trânsito somente se aplica às infrações de uso de vagas reservadas em estacionamentos.",
+        "answer": true,
+        "comment": "Certo. O art. 24, § 3º, estabelece que o exercício das atribuições do inciso VI no âmbito de edificações privadas de uso coletivo, como shoppings, somente se aplica a infrações de uso de vagas reservadas em estacionamentos.",
+        "legalBasis": "CTB, art. 24, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 24, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-cc-09",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-05",
+        "subject": "Agentes policiais do Congresso e infrações de trânsito",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os agentes policiais da Câmara dos Deputados e do Senado Federal podem lavrar auto de infração de trânsito em qualquer via do país, sem necessidade de convênio.",
+        "answer": false,
+        "comment": "Errado. O art. 25-A permite que esses agentes lavrem auto de infração e o remetam ao órgão competente, mediante convênio com o órgão de trânsito com circunscrição sobre a via, nas infrações cometidas nas adjacências do Congresso ou nos locais sob responsabilidade das Casas, e com treinamento específico.",
+        "legalBasis": "CTB, art. 25-A, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 25-A, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-cc-10",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-06",
+        "subject": "Alcance espacial do convênio portuário",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O convênio do art. 7º-A vale para toda a área física do porto organizado, inclusive terminais alfandegados, estações de transbordo, instalações portuárias públicas de pequeno porte e respectivos estacionamentos ou vias internas.",
+        "answer": true,
+        "comment": "Certo. O art. 7º-A, § 1º, define que o convênio valerá para toda a área física do porto organizado, inclusive nas áreas dos terminais alfandegados, estações de transbordo, instalações portuárias públicas de pequeno porte e respectivos estacionamentos ou vias de trânsito internas.",
+        "legalBasis": "CTB, art. 7º-A, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 7º-A, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 5º a 7º",
+      "text": "Art. 5º O Sistema Nacional de Trânsito é o conjunto de órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios que tem por finalidade o exercício das atividades de planejamento, administração, normatização, pesquisa, registro e licenciamento de veículos, formação, habilitação e reciclagem de condutores, educação, engenharia, operação do sistema viário, policiamento, fiscalização, julgamento de infrações e de recursos e aplicação de penalidades. Art. 6º São objetivos básicos do Sistema Nacional de Trânsito: I - estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento; II - fixar, mediante normas e procedimentos, a padronização de critérios técnicos, financeiros e administrativos para a execução das atividades de trânsito; III - estabelecer a sistemática de fluxos permanentes de informações entre os seus diversos órgãos e entidades, a fim de facilitar o processo decisório e a integração do Sistema. Art. 7º Compõem o Sistema Nacional de Trânsito os seguintes órgãos e entidades: I - o Conselho Nacional de Trânsito - CONTRAN, coordenador do Sistema e órgão máximo normativo e consultivo; II - os Conselhos Estaduais de Trânsito - CETRAN e o Conselho de Trânsito do Distrito Federal - CONTRANDIFE, órgãos normativos, consultivos e coordenadores; III - os órgãos e entidades executivos de trânsito da União, dos Estados, do Distrito Federal e dos Municípios; IV - os órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios; V - a Polícia Rodoviária Federal; VI - as Polícias Militares dos Estados e do Distrito Federal; e VII - as Juntas Administrativas de Recursos de Infrações - JARI.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, art. 7º-A",
+      "text": "Art. 7º-A. A autoridade portuária ou a entidade concessionária de porto organizado poderá celebrar convênios com os órgãos previstos no art. 7º, com a interveniência dos Municípios e Estados, juridicamente interessados, para o fim específico de facilitar a autuação por descumprimento da legislação de trânsito. (Incluído pela Lei nº 12.058, de 2009) § 1º O convênio valerá para toda a área física do porto organizado, inclusive, nas áreas dos terminais alfandegados, nas estações de transbordo, nas instalações portuárias públicas de pequeno porte e nos respectivos estacionamentos ou vias de trânsito internas. (Incluído pela Lei nº 12.058, de 2009) § 2º (VETADO) (Incluído pela Lei nº 12.058, de 2009) § 3º (VETADO) (Incluído pela Lei nº 12.058, de 2009)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Art. 7º-A incluído pela Lei nº 12.058/2009; §§ 2º e 3º vetados."
+    },
+    {
+      "article": "CTB, art. 12",
+      "text": "Art. 12. Compete ao CONTRAN: I - estabelecer as normas regulamentares referidas neste Código e as diretrizes da Política Nacional de Trânsito; II - coordenar os órgãos do Sistema Nacional de Trânsito, objetivando a integração de suas atividades; III - (VETADO) IV - criar Câmaras Temáticas; V - estabelecer seu regimento interno e as diretrizes para o funcionamento dos CETRAN e CONTRANDIFE; VI - estabelecer as diretrizes do regimento das JARI; VII - zelar pela uniformidade e cumprimento das normas contidas neste Código e nas resoluções complementares; VIII - estabelecer e normatizar os procedimentos para o enquadramento das condutas expressamente referidas neste Código, para a fiscalização e a aplicação das medidas administrativas e das penalidades por infrações e para a arrecadação das multas aplicadas e o repasse dos valores arrecadados; (Redação dada pela Lei nº 14.071, de 2020) IX - responder às consultas que lhe forem formuladas, relativas à aplicação da legislação de trânsito; X - normatizar os procedimentos sobre a aprendizagem, habilitação, expedição de documentos de condutores, e registro e licenciamento de veículos; XI - aprovar, complementar ou alterar os dispositivos de sinalização e os dispositivos e equipamentos de trânsito; XII - (revogado); (Redação dada pela Lei nº 14.071, de 2020) XIII - avocar, para análise e soluções, processos sobre conflitos de competência ou circunscrição, ou, quando necessário, unificar as decisões administrativas; e XIV - dirimir conflitos sobre circunscrição e competência de trânsito no âmbito da União, dos Estados e do Distrito Federal. XV - normatizar o processo de formação do candidato à obtenção da Carteira Nacional de Habilitação, estabelecendo seu conteúdo didático-pedagógico, carga horária, avaliações, exames, execução e fiscalização. (Incluído pela Lei nº 13.281, de 2016) § 1º As propostas de normas regulamentares de que trata o inciso I do caput deste artigo serão submetidas a prévia consulta pública, por meio da rede mundial de computadores, pelo período mínimo de 30 (trinta) dias, antes do exame da matéria pelo Contran. (Incluído pela Lei nº 14.071, de 2020) § 2º As contribuições recebidas na consulta pública de que trata o § 1º deste artigo ficarão à disposição do público pelo prazo de 2 (dois) anos, contado da data de encerramento da consulta pública. (Incluído pela Lei nº 14.071, de 2020) § 3º Em caso de urgência e de relevante interesse público, o presidente do Contran poderá editar deliberação, ad referendum do Plenário, para fins do disposto no inciso I do caput deste artigo. (Redação dada pela Lei nº 14.599, de 2023) § 4º A deliberação de que trata o § 3º deste artigo: (Redação dada pela Lei nº 14.599, de 2023) I - na hipótese de não ser aprovada pelo Plenário do Contran no prazo de 120 (cento e vinte) dias, perderá sua eficácia, com manutenção dos efeitos dela decorrentes; e (Incluído pela Lei nº 14.599, de 2023) II - não está sujeita ao disposto nos §§ 1º e 2º deste artigo, vedada sua reedição. (Incluído pela Lei nº 14.599, de 2023) § 5º Norma do Contran poderá dispor sobre o uso de sinalização horizontal ou vertical que utilize técnicas de estímulos comportamentais para a redução de sinistros de trânsito. (Redação dada pela Lei nº 14.599, de 2023)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Inciso III vetado; inciso XII revogado; inciso VIII com a redação da Lei nº 14.071/2020; §§ 1º e 2º incluídos pela Lei nº 14.071/2020; §§ 3º a 5º com a redação da Lei nº 14.599/2023."
+    },
+    {
+      "article": "CTB, art. 20",
+      "text": "Art. 20. Compete à Polícia Rodoviária Federal, no âmbito das rodovias e estradas federais: I - cumprir e fazer cumprir a legislação e as normas de trânsito, no âmbito de suas atribuições; II - realizar o patrulhamento ostensivo, executando operações relacionadas com a segurança pública, com o objetivo de preservar a ordem, incolumidade das pessoas, o patrimônio da União e o de terceiros; III - executar a fiscalização de trânsito, aplicar as penalidades de advertência por escrito e multa e as medidas administrativas cabíveis, com a notificação dos infratores e a arrecadação das multas aplicadas e dos valores provenientes de estadia e remoção de veículos, objetos e animais e de escolta de veículos de cargas superdimensionadas ou perigosas; (Redação dada pela Lei nº 14.071, de 2020) IV - efetuar levantamento dos locais de sinistros de trânsito e dos serviços de atendimento, socorro e salvamento de vítimas; (Redação dada pela Lei nº 14.599, de 2023) V - credenciar os serviços de escolta, fiscalizar e adotar medidas de segurança relativas aos serviços de remoção de veículos, escolta e transporte de carga indivisível; VI - assegurar a livre circulação nas rodovias federais, podendo solicitar ao órgão rodoviário a adoção de medidas emergenciais, e zelar pelo cumprimento das normas legais relativas ao direito de vizinhança, promovendo a interdição de construções e instalações não autorizadas; VII - coletar dados estatísticos e elaborar estudos sobre sinistros de trânsito e suas causas, adotando ou indicando medidas operacionais preventivas e encaminhando-os ao órgão rodoviário federal; (Redação dada pela Lei nº 14.599, de 2023) VIII - implementar as medidas da Política Nacional de Segurança e Educação de Trânsito; IX - promover e participar de projetos e programas de educação e segurança, de acordo com as diretrizes estabelecidas pelo CONTRAN; X - integrar-se a outros órgãos e entidades do Sistema Nacional de Trânsito para fins de arrecadação e compensação de multas impostas na área de sua competência, com vistas à unificação do licenciamento, à simplificação e à celeridade das transferências de veículos e de prontuários de condutores de uma para outra unidade da Federação; XI - fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga, de acordo com o estabelecido no art. 66, além de dar apoio, quando solicitado, às ações específicas dos órgãos ambientais. XII - aplicar a penalidade de suspensão do direito de dirigir, quando prevista de forma específica para a infração cometida, e comunicar a aplicação da penalidade ao órgão máximo executivo de trânsito da União. (Incluído pela Lei nº 14.071, de 2020) XIII - realizar perícia administrativa nos locais de sinistros de trânsito. (Redação dada pela Lei nº 14.599, de 2023)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Incisos III e XII (Lei nº 14.071/2020); incisos IV, VII e XIII com a redação da Lei nº 14.599/2023."
+    },
+    {
+      "article": "CTB, arts. 22, § 2º, e 23",
+      "text": "§ 2º Compete privativamente aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas e penalidades previstas nos arts. 165-D, 233, 240, 241, 242 e 243 e no § 5º do art. 330 deste Código. (Incluído pela Lei nº 14.599, de 2023) Art. 23. Compete às Polícias Militares dos Estados e do Distrito Federal: I - (VETADO) II - (VETADO) III - executar a fiscalização de trânsito, quando e conforme convênio firmado, como agente do órgão ou entidade executivos de trânsito ou executivos rodoviários, concomitantemente com os demais agentes credenciados; IV - (VETADO) V - (VETADO) VI - (VETADO) VII - (VETADO) VIII - (VETADO). (Incluído pela Lei nº 14.599, de 2023) Parágrafo único. (VETADO)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Art. 22, § 2º, incluído pela Lei nº 14.599/2023. Art. 23: incisos I, II, IV a VII e parágrafo único vetados; inciso VIII (vetado) incluído pela Lei nº 14.599/2023."
+    },
+    {
+      "article": "CTB, arts. 24, §§ 2º a 4º, 24-A, 25 e 25-A",
+      "text": "§ 2º Para exercer as competências estabelecidas neste artigo, os Municípios deverão integrar-se ao Sistema Nacional de Trânsito, por meio de órgão ou entidade executivos de trânsito ou diretamente por meio da prefeitura municipal, conforme previsto no art. 333 deste Código. (Redação dada pela Lei nº 14.071, de 2020) § 3º O exercício das atribuições previstas no inciso VI do caput deste artigo no âmbito de edificações privadas de uso coletivo somente se aplica para infrações de uso de vagas reservadas em estacionamentos. (Incluído pela Lei nº 14.599, de 2023) § 4º Compete privativamente aos órgãos e entidades executivos de trânsito dos Municípios, no âmbito de sua circunscrição, executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas e penalidades previstas nos arts. 95, 181, 182, 183, 218 e 219, nos incisos V e X do caput do art. 231 e nos arts. 245, 246 e 279-A deste Código. (Incluído pela Lei nº 14.599, de 2023) Art. 24-A. Compete concorrentemente aos órgãos e entidades executivos de trânsito dos Estados, do Distrito Federal e dos Municípios executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas e penalidades previstas neste Código, observado o disposto no § 2º do art. 22 e no § 4º do art. 24 deste Código. (Incluído pela Lei nº 14.599, de 2023) Parágrafo único. As competências privativas previstas no § 2º do art. 22 e no § 4º do art. 24 podem ser delegadas por meio do convênio de que trata o art. 25 deste Código. (Incluído pela Lei nº 14.599, de 2023) Art. 25. Os órgãos e entidades executivos do Sistema Nacional de Trânsito poderão celebrar convênio delegando as atividades previstas neste Código, com vistas à maior eficiência e à segurança para os usuários da via. § 1º. Os órgãos e entidades de trânsito poderão prestar serviços de capacitação técnica, assessoria e monitoramento das atividades relativas ao trânsito durante prazo a ser estabelecido entre as partes, com ressarcimento dos custos apropriados. (Redação dada pela Lei nº 14.071, de 2020) § 2º Quando não houver órgão ou entidade executivos de trânsito no respectivo Município, o convênio de que trata o caput deste artigo poderá ser celebrado diretamente pela prefeitura municipal com órgão ou entidade que integre o Sistema Nacional de Trânsito, permitido, inclusive, o consórcio com outro ente federativo. (Incluído pela Lei nº 14.071, de 2020) Art. 25-A. Os agentes dos órgãos policiais da Câmara dos Deputados e do Senado Federal, a que se referem o inciso IV do caput do art. 51 e o inciso XIII do caput do art. 52 da Constituição Federal, respectivamente, mediante convênio com o órgão ou entidade de trânsito com circunscrição sobre a via, poderão lavrar auto de infração de trânsito e remetê-lo ao órgão competente, nos casos em que a infração cometida nas adjacências do Congresso Nacional ou nos locais sob sua responsabilidade comprometer objetivamente os serviços ou colocar em risco a incolumidade das pessoas ou o patrimônio das respectivas Casas Legislativas. (Incluído pela Lei nº 14.071, de 2020) Parágrafo único. Para atuarem na fiscalização de trânsito, os agentes mencionados no caput deste artigo deverão receber treinamento específico para o exercício das atividades, conforme regulamentação do Contran. (Incluído pela Lei nº 14.071, de 2020)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    }
+  ]
 }

@@ -117,5 +117,462 @@
     "Qual é o prazo de registro referido pelo art. 233?",
     "Por que o art. 230 exige identificar o inciso específico correspondente à irregularidade?",
     "Quais cuidados de fiscalização são necessários diante de sinal identificador possivelmente adulterado?"
+  ],
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m15-rg-01",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-01",
+        "subject": "Uso da buzina",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um motorista usa a buzina em situação que não seja o simples toque breve como advertência ao pedestre ou a condutores de outros veículos. A conduta configura infração do art. 227, inciso I.",
+        "answer": true,
+        "comment": "Certo. O art. 227, I, pune usar buzina em situação que não a de simples toque breve como advertência a pedestre ou a condutores de outros veículos. A infração é leve, com penalidade de multa.",
+        "legalBasis": "CTB, art. 227, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 227, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-rg-02",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-01",
+        "subject": "Farol alto em via iluminada",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Usar o facho de luz alta dos faróis em via provida de iluminação pública só é infração quando perturba a visão de outro condutor; sem essa perturbação, a conduta é permitida.",
+        "answer": false,
+        "comment": "Errado. O art. 224 pune fazer uso do facho de luz alta dos faróis em vias providas de iluminação pública, sem exigir perturbação a outro condutor. A infração é leve. A perturbação da visão de outro condutor é elemento do art. 223, que trata de farol desregulado ou facho alto.",
+        "legalBasis": "CTB, art. 224; art. 223.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 224; art. 223.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-rg-03",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-01",
+        "subject": "Placas de identificação irregulares",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Quem confecciona, distribui ou coloca em veículo, próprio ou de terceiros, placas de identificação não autorizadas pela regulamentação incide na mesma penalidade de quem porta placa em desacordo com as especificações do CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 221 pune portar placas de identificação em desacordo com as especificações e modelos do CONTRAN. O parágrafo único estende a mesma penalidade a quem confecciona, distribui ou coloca, em veículo próprio ou de terceiros, placas não autorizadas pela regulamentação.",
+        "legalBasis": "CTB, art. 221, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 221, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-rg-04",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-02",
+        "subject": "Dispositivo anti-radar",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A infração de conduzir veículo com dispositivo anti-radar, prevista no art. 230, inciso III, só se configura se o aparelho estiver ligado no momento da abordagem.",
+        "answer": false,
+        "comment": "Errado. O art. 230, III, pune conduzir o veículo com dispositivo anti-radar, sem exigir que o aparelho esteja ligado ou em funcionamento. A infração é gravíssima, com multa e apreensão do veículo, e a medida administrativa é a remoção do veículo.",
+        "legalBasis": "CTB, art. 230, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 230, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-rg-05",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-02",
+        "subject": "Veículo sem registro e licenciamento",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Conduzir veículo que não esteja registrado e devidamente licenciado é infração de natureza média, conforme o art. 230, inciso V.",
+        "answer": false,
+        "comment": "Errado. O art. 230, V, classifica como gravíssima a infração de conduzir veículo que não esteja registrado e devidamente licenciado, com multa de R$ 293,47, apreensão do veículo e medida administrativa de remoção. Média é a classificação de outros incisos do mesmo artigo.",
+        "legalBasis": "CTB, art. 230, V; art. 258, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 230, V; art. 258, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-rg-06",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-02",
+        "subject": "Passageiros em compartimento de carga",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Conduzir veículo transportando passageiros em compartimento de carga é infração do art. 230, salvo por motivo de força maior, com permissão da autoridade competente e na forma estabelecida pelo CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 230, II, pune conduzir o veículo transportando passageiros em compartimento de carga, ressalvado o motivo de força maior, com permissão da autoridade competente e na forma estabelecida pelo CONTRAN. É infração gravíssima, com multa, apreensão e medida administrativa de remoção do veículo.",
+        "legalBasis": "CTB, art. 230, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 230, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-rg-07",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-03",
+        "subject": "Documentos de porte obrigatório",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Conduzir veículo sem os documentos de porte obrigatório referidos no CTB é infração leve, com retenção do veículo até a apresentação do documento.",
+        "answer": true,
+        "comment": "Certo. O art. 232 classifica como leve a infração de conduzir veículo sem os documentos de porte obrigatório referidos no Código. A medida administrativa prevista é a retenção do veículo até a apresentação do documento.",
+        "legalBasis": "CTB, art. 232.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 232.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-rg-08",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-03",
+        "subject": "Registro do veículo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O art. 233 pune deixar de efetuar o registro do veículo junto ao órgão executivo de trânsito, ocorridas as hipóteses previstas no art. 123, e prevê a remoção do veículo como medida administrativa.",
+        "answer": true,
+        "comment": "Certo. O art. 233 pune deixar de efetuar o registro de veículo no prazo de trinta dias, junto ao órgão executivo de trânsito, ocorridas as hipóteses do art. 123. A infração é média, com multa e medida administrativa de remoção do veículo.",
+        "legalBasis": "CTB, art. 233; art. 123.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 233; art. 123.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-rg-09",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-03",
+        "subject": "Excesso de peso e continuidade da viagem",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O veículo que transita com excesso de peso, além da tolerância legal, pode continuar a viagem após o pagamento da multa, sem necessidade de descarregar o que exceder.",
+        "answer": false,
+        "comment": "Errado. O parágrafo único do art. 231 determina que, sem prejuízo das multas dos incisos V e X, o veículo com excesso de peso ou que exceda a capacidade máxima de tração somente poderá continuar viagem após descarregar o que exceder. A medida administrativa é a retenção e o transbordo.",
+        "legalBasis": "CTB, art. 231, V, X e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 231, V, X e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-rg-10",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-03",
+        "subject": "Transporte remunerado sem licenciamento",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Efetuar transporte remunerado de pessoas ou bens sem estar licenciado para esse fim é infração do art. 231, VIII, mesmo nos casos de força maior ou com permissão da autoridade competente.",
+        "answer": false,
+        "comment": "Errado. O art. 231, VIII, ressalva expressamente os casos de força maior ou de permissão da autoridade competente. Fora dessas hipóteses, efetuar transporte remunerado de pessoas ou bens sem licenciamento para esse fim é infração gravíssima, com multa e remoção do veículo.",
+        "legalBasis": "CTB, art. 231, VIII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 231, VIII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m15-cc-01",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-01",
+        "subject": "Horário da buzina",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Usar a buzina entre as vinte e três horas e as cinco horas é a hipótese de infração prevista no art. 227, inciso III.",
+        "answer": false,
+        "comment": "Errado. O art. 227, III, pune usar buzina entre as vinte e duas e as seis horas, e não entre 23h e 5h. A infração é leve, punida com multa de R$ 88,38, assim como as demais hipóteses de uso indevido da buzina listadas nesse artigo.",
+        "legalBasis": "CTB, art. 227, III; art. 258, IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 227, III; art. 258, IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-cc-02",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-01",
+        "subject": "Farol desregulado ou facho alto perturbador",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Transitar com o farol desregulado ou com o facho de luz alta de forma a perturbar a visão de outro condutor é infração grave, punida com multa e com retenção do veículo para regularização, conforme o art. 223.",
+        "answer": true,
+        "comment": "Certo. O art. 223 pune transitar com o farol desregulado ou com o facho de luz alta de forma a perturbar a visão de outro condutor. A infração é grave, com penalidade de multa e medida administrativa de retenção do veículo para regularização, conforme o art. 258, II (R$ 195,23).",
+        "legalBasis": "CTB, art. 223; art. 258, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 223; art. 258, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-cc-03",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-01",
+        "subject": "Iluminação intermitente em emergência",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Deixar de manter ligado o sistema de iluminação intermitente de ambulância ou viatura em atendimento de emergência, ainda que parada, é infração grave pelo art. 222.",
+        "answer": false,
+        "comment": "Errado. O art. 222 pune deixar de manter ligado, nas situações de atendimento de emergência, o sistema de iluminação intermitente dos veículos de polícia, de socorro de incêndio e salvamento, de fiscalização de trânsito e das ambulâncias, ainda que parados. A infração é média, e não grave.",
+        "legalBasis": "CTB, art. 222.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 222.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-cc-04",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-02",
+        "subject": "Autorização para condução de escolares",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Conduzir veículo sem portar a autorização para condução de escolares, exigida pelo art. 136, é infração gravíssima com multa de cinco vezes e remoção do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 230, XX, incluído pela Lei nº 13.855/2019, pune conduzir veículo sem portar a autorização para condução de escolares, na forma do art. 136. A infração é gravíssima, com multa de cinco vezes e medida administrativa de remoção do veículo.",
+        "legalBasis": "CTB, art. 230, XX; art. 136.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 230, XX; art. 136.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-cc-05",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-02",
+        "subject": "Tempo ao volante e reincidência",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Conduzir em desacordo com o tempo de permanência ao volante e os intervalos de descanso (art. 230, XXIII) se converte automaticamente em infração grave se houver infração igual nos últimos 6 meses.",
+        "answer": false,
+        "comment": "Errado. O § 1º do art. 230 converte automaticamente a infração do inciso XXIII em grave se o condutor cometeu infração igual nos últimos 12 (doze) meses, e não 6. O inciso XXIII é média, com retenção do veículo para cumprimento do tempo de descanso.",
+        "legalBasis": "CTB, art. 230, XXIII e § 1º; art. 67-C.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 230, XXIII e § 1º; art. 67-C.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-cc-06",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-02",
+        "subject": "Inspeção de segurança veicular",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Conduzir o veículo sem ter sido submetido à inspeção de segurança veicular, quando obrigatória, é infração grave, com retenção do veículo para regularização.",
+        "answer": true,
+        "comment": "Certo. O art. 230, VIII, pune conduzir veículo sem ter sido submetido à inspeção de segurança veicular, quando obrigatória. Pelos incisos VII a XIX, a infração é grave, com multa e retenção do veículo para regularização.",
+        "legalBasis": "CTB, art. 230, VIII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 230, VIII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-cc-07",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-03",
+        "subject": "Valor do excesso de peso",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Na infração de excesso de peso do art. 231, V, a multa é acrescida a cada duzentos quilogramas ou fração do excesso apurado; para excesso de até 600 kg, o acréscimo é de R$ 5,32.",
+        "answer": true,
+        "comment": "Certo. O art. 231, V, classifica o excesso de peso como infração média e acrescenta à multa valor por cada duzentos quilogramas ou fração de excesso, conforme tabela. Para excesso de até 600 kg, a alínea a prevê R$ 5,32.",
+        "legalBasis": "CTB, art. 231, V, a.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 231, V, a.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-cc-08",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-03",
+        "subject": "Medida administrativa do excesso de peso",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A medida administrativa prevista para o excesso de peso no art. 231, inciso V, é a remoção do veículo, e não a retenção com transbordo da carga excedente.",
+        "answer": false,
+        "comment": "Errado. O art. 231, V, prevê como medida administrativa a retenção do veículo e o transbordo da carga excedente. A remoção do veículo aparece em outros incisos, como o VI e o VIII do mesmo artigo.",
+        "legalBasis": "CTB, art. 231, V, VI e VIII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 231, V, VI e VIII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-cc-09",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-03",
+        "subject": "Prazo para registro",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A infração do art. 233 se configura quando o proprietário deixa de efetuar o registro do veículo no prazo de sessenta dias, ocorridas as hipóteses do art. 123.",
+        "answer": false,
+        "comment": "Errado. O art. 233 fixa o prazo de trinta dias, e não sessenta, para efetuar o registro do veículo junto ao órgão executivo de trânsito, ocorridas as hipóteses do art. 123. A infração é média, com multa de R$ 130,16 e remoção do veículo.",
+        "legalBasis": "CTB, art. 233; art. 258, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 233; art. 258, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m15-cc-10",
+        "moduleId": "ctb-15",
+        "chapterId": "ctb-15-cap-03",
+        "subject": "Capacidade máxima de tração",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Transitar excedendo a capacidade máxima de tração é infração cuja natureza varia de média a gravíssima, conforme a relação entre o excesso de peso e a capacidade, a ser regulamentada pelo CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 231, X, prevê infração de média a gravíssima, a depender da relação entre o excesso de peso apurado e a capacidade máxima de tração, regulamentada pelo CONTRAN. A medida administrativa é a retenção do veículo e o transbordo da carga excedente.",
+        "legalBasis": "CTB, art. 231, X.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 231, X.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 221 a 224",
+      "text": "Art. 221. Portar no veículo placas de identificação em desacordo com as especificações e modelos estabelecidos pelo CONTRAN: Infração - média; Penalidade - multa; Medida administrativa - retenção do veículo para regularização e apreensão das placas irregulares. Parágrafo único. Incide na mesma penalidade aquele que confecciona, distribui ou coloca, em veículo próprio ou de terceiros, placas de identificação não autorizadas pela regulamentação. Art. 222. Deixar de manter ligado, nas situações de atendimento de emergência, o sistema de iluminação intermitente dos veículos de polícia, de socorro de incêndio e salvamento, de fiscalização de trânsito e das ambulâncias, ainda que parados: (Redação dada pela Lei nº 14.440, de 2022) Infração - média; Penalidade - multa. Art. 223. Transitar com o farol desregulado ou com o facho de luz alta de forma a perturbar a visão de outro condutor: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização. Art. 224. Fazer uso do facho de luz alta dos faróis em vias providas de iluminação pública: Infração - leve; Penalidade - multa.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 227 a 229",
+      "text": "Art. 227. Usar buzina: I - em situação que não a de simples toque breve como advertência ao pedestre ou a condutores de outros veículos; II - prolongada e sucessivamente a qualquer pretexto; III - entre as vinte e duas e as seis horas; IV - em locais e horários proibidos pela sinalização; V - em desacordo com os padrões e freqüências estabelecidas pelo CONTRAN: Infração - leve; Penalidade - multa. Art. 228. Usar no veículo equipamento com som em volume ou freqüência que não sejam autorizados pelo CONTRAN: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização. Art. 229. Usar indevidamente no veículo aparelho de alarme ou que produza sons e ruído que perturbem o sossego público, em desacordo com normas fixadas pelo CONTRAN: Infração - média; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 229: o compilado mantém a menção a 'apreensão do veículo' na penalidade."
+      ]
+    },
+    {
+      "article": "CTB, art. 230",
+      "text": "Art. 230. Conduzir o veículo: I - com o lacre, a inscrição do chassi, o selo, a placa ou qualquer outro elemento de identificação do veículo violado ou falsificado; II - transportando passageiros em compartimento de carga, salvo por motivo de força maior, com permissão da autoridade competente e na forma estabelecida pelo CONTRAN; III - com dispositivo anti-radar; IV - sem qualquer uma das placas de identificação; V - que não esteja registrado e devidamente licenciado; VI - com qualquer uma das placas de identificação sem condições de legibilidade e visibilidade: Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo; VII - com a cor ou característica alterada; VIII - sem ter sido submetido à inspeção de segurança veicular, quando obrigatória; IX - sem equipamento obrigatório ou estando este ineficiente ou inoperante; X - com equipamento obrigatório em desacordo com o estabelecido pelo CONTRAN; XI - com descarga livre ou silenciador de motor de explosão defeituoso, deficiente ou inoperante; XII - com equipamento ou acessório proibido; XIII - com o equipamento do sistema de iluminação e de sinalização alterados; XIV - com registrador instantâneo inalterável de velocidade e tempo viciado ou defeituoso, quando houver exigência desse aparelho; XV - com inscrições, adesivos, legendas e símbolos de caráter publicitário afixados ou pintados no pára-brisa e em toda a extensão da parte traseira do veículo, excetuadas as hipóteses previstas neste Código; XVI - com vidros total ou parcialmente cobertos por películas refletivas ou não, painéis decorativos ou pinturas; XVII - com cortinas ou persianas fechadas, não autorizadas pela legislação; XVIII - em mau estado de conservação, comprometendo a segurança, ou reprovado na avaliação de inspeção de segurança e de emissão de poluentes e ruído, prevista no art. 104; XIX - sem acionar o limpador de pára-brisa sob chuva: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização; XX - sem portar a autorização para condução de escolares, na forma estabelecida no art. 136: Infração  gravíssima; (Redação dada pela Lei nº 13.855, de 2019) (Vigência) Penalidade  multa (cinco vezes); (Redação dada pela Lei nº 13.855, de 2019) (Vigência) Medida administrativa  remoção do veículo; (Incluído pela Lei nº 13.855, de 2019) (Vigência) XXI - de carga, com falta de inscrição da tara e demais inscrições previstas neste Código; XXII - com defeito no sistema de iluminação, de sinalização ou com lâmpadas queimadas: Infração - média; Penalidade - multa. XXIII - em desacordo com as condições estabelecidas no art. 67-C, relativamente ao tempo de permanência do condutor ao volante e aos intervalos para descanso, quando se tratar de veículo de transporte de carga ou coletivo de passageiros: (Redação dada pela Lei nº 13.103, de 2015) (Vigência) Infração - média; (Redação dada pela Lei nº 13.103, de 2015) (Vigência) Penalidade - multa; (Redação dada pela Lei nº 13.103, de 2015) (Vigência) Medida administrativa - retenção do veículo para cumprimento do tempo de descanso aplicável. (Redação dada pela Lei nº 13.103, de 2015) (Vigência) XXIV- ( VETADO ). (Incluído pela Lei nº 12.619, de 2012) (Vigência) § 1 o Se o condutor cometeu infração igual nos últimos 12 (doze) meses, será convertida, automaticamente, a penalidade disposta no inciso XXIII em infração grave. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 2 o Em se tratando de condutor estrangeiro, a liberação do veículo fica condicionada ao pagamento ou ao depósito, judicial ou administrativo, da multa. (Incluído pela Lei nº 13.103, de 2015) (Vigência)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Inciso XX incluído pela Lei nº 13.855/2019; inciso XXIII com redação da Lei nº 13.103/2015; inciso XXIV vetado; §§ 1º e 2º incluídos pela Lei nº 13.103/2015."
+      ]
+    },
+    {
+      "article": "CTB, arts. 231 a 233",
+      "text": "Art. 231. Transitar com o veículo: I - danificando a via, suas instalações e equipamentos; II - derramando, lançando ou arrastando sobre a via: a) carga que esteja transportando; b) combustível ou lubrificante que esteja utilizando; c) qualquer objeto que possa acarretar risco de sinistro: (Redação dada pela Lei nº 14.599, de 2023) Infração - gravíssima; Penalidade - multa; Medida administrativa - retenção do veículo para regularização; III - produzindo fumaça, gases ou partículas em níveis superiores aos fixados pelo CONTRAN; IV - com suas dimensões ou de sua carga superiores aos limites estabelecidos legalmente ou pela sinalização, sem autorização: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização; V - com excesso de peso, admitido percentual de tolerância quando aferido por equipamento, na forma a ser estabelecida pelo CONTRAN: Infração - média; Penalidade - multa acrescida a cada duzentos quilogramas ou fração de excesso de peso apurado, constante na seguinte tabela: a) até 600 kg (seiscentos quilogramas) - R$ 5,32 (cinco reais e trinta e dois centavos); (Redação dada pela Lei nº 13.281, de 2016) (Vigência) b) de 601 (seiscentos e um) a 800 kg (oitocentos quilogramas) - R$ 10,64 (dez reais e sessenta e quatro centavos); (Redação dada pela Lei nº 13.281, de 2016) (Vigência) c) de 801 (oitocentos e um) a 1.000 kg (mil quilogramas) - R$ 21,28 (vinte e um reais e vinte e oito centavos); (Redação dada pela Lei nº 13.281, de 2016) (Vigência) d) de 1.001 (mil e um) a 3.000 kg (três mil quilogramas) - R$ 31,92 (trinta e um reais e noventa e dois centavos); (Redação dada pela Lei nº 13.281, de 2016) (Vigência) e) de 3.001 (três mil e um) a 5.000 kg (cinco mil quilogramas) - R$ 42,56 (quarenta e dois reais e cinquenta e seis centavos); (Redação dada pela Lei nº 13.281, de 2016) (Vigência) f) acima de 5.001 kg (cinco mil e um quilogramas) - R$ 53,20 (cinquenta e três reais e vinte centavos); (Redação dada pela Lei nº 13.281, de 2016) (Vigência) Medida administrativa - retenção do veículo e transbordo da carga excedente; VI - em desacordo com a autorização especial, expedida pela autoridade competente para transitar com dimensões excedentes, ou quando a mesma estiver vencida: Infração - grave; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo; VII - com lotação excedente; VIII - efetuando transporte remunerado de pessoas ou bens, quando não for licenciado para esse fim, salvo casos de força maior ou com permissão da autoridade competente: Infração  gravíssima; (Redação dada pela Lei nº 13.855, de 2019) (Vigência) Penalidade  multa; (Redação dada pela Lei nº 13.855, de 2019) (Vigência) Medida administrativa  remoção do veículo; (Redação dada pela Lei nº 13.855, de 2019) (Vigência) IX - desligado ou desengrenado, em declive: Infração - média; Penalidade - multa; Medida administrativa - retenção do veículo; X - excedendo a capacidade máxima de tração: Infração - de média a gravíssima, a depender da relação entre o excesso de peso apurado e a capacidade máxima de tração, a ser regulamentada pelo CONTRAN; Penalidade - multa; Medida Administrativa - retenção do veículo e transbordo de carga excedente. Parágrafo único. Sem prejuízo das multas previstas nos incisos V e X, o veículo que transitar com excesso de peso ou excedendo à capacidade máxima de tração, não computado o percentual tolerado na forma do disposto na legislação, somente poderá continuar viagem após descarregar o que exceder, segundo critérios estabelecidos na referida legislação complementar. Art. 232. Conduzir veículo sem os documentos de porte obrigatório referidos neste Código: Infração - leve; Penalidade - multa; Medida administrativa - retenção do veículo até a apresentação do documento. Art. 233. Deixar de efetuar o registro de veículo no prazo de trinta dias, junto ao órgão executivo de trânsito, ocorridas as hipóteses previstas no art. 123: Infração - média; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Penalidade - multa; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Medida administrativa - remoção do veículo. (Redação dada pela Lei nº 14.071, de 2020) (Vigência)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    }
   ]
 }

@@ -179,5 +179,469 @@
     "Uma infração gravíssima nos últimos doze meses impede automaticamente conduzir transporte escolar?",
     "Que competências locais permanecem para transporte escolar e motofrete?",
     "Como se distinguem os efeitos da MP nº 1.360/2026 durante sua vigência e os requisitos do art. 139-A para fatos posteriores a 15/9/2026?"
+  ],
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m10-rg-01",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "Licenciamento anual",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um automóvel registrado em determinado Estado precisa, para transitar na via, ser licenciado anualmente pelo órgão executivo de trânsito do Estado ou do Distrito Federal onde estiver registrado.",
+        "answer": true,
+        "comment": "Certo. O art. 130, caput, exige que todo veículo automotor, articulado, reboque ou semirreboque seja licenciado anualmente pelo órgão executivo de trânsito do Estado ou do DF em que estiver registrado. O licenciamento é ato distinto do registro.",
+        "legalBasis": "CTB, art. 130, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 130, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-rg-02",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "Porte do CLA",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O porte do Certificado de Licenciamento Anual é sempre obrigatório, mesmo que o agente de trânsito consiga consultar, no momento da fiscalização, o sistema informatizado e verificar que o veículo está licenciado.",
+        "answer": false,
+        "comment": "Errado. O art. 133 torna obrigatório o porte do CLA, mas seu parágrafo único dispensa o porte quando, no momento da fiscalização, for possível acessar o sistema informatizado para verificar se o veículo está licenciado.",
+        "legalBasis": "CTB, art. 133, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 133, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-rg-03",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "Veículo novo",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Veículo novo não está sujeito a licenciamento durante o trajeto entre a fábrica e o município de destino, e sua circulação nesse percurso é regulada pelo CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 132, caput, afasta o licenciamento dos veículos novos no trajeto entre a fábrica e o município de destino, sob regulação do CONTRAN. O § 1º estende a regra aos importados, entre a alfândega ou entreposto e o município de destino.",
+        "legalBasis": "CTB, art. 132, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 132, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-rg-04",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-02",
+        "subject": "Faixa do veículo escolar",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O veículo destinado à condução coletiva de escolares deve exibir faixa horizontal amarela de vinte centímetros de largura, à meia altura, nas laterais e na traseira, com o dístico ESCOLAR em preto.",
+        "answer": false,
+        "comment": "Errado. O art. 136, III, exige faixa amarela com quarenta centímetros de largura, à meia altura, em toda a extensão das partes laterais e traseira, com ESCOLAR em preto. Se a carroçaria for amarela, as cores se invertem.",
+        "legalBasis": "CTB, art. 136, inciso III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 136, inciso III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-rg-05",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-02",
+        "subject": "Lotação em escolar",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A autorização do veículo escolar deve ficar afixada na parte interna, em local visível, com a lotação permitida, e é vedado conduzir escolares em número superior à capacidade estabelecida pelo fabricante.",
+        "answer": true,
+        "comment": "Certo. O art. 137 manda afixar a autorização na parte interna do veículo, em local visível, com a inscrição da lotação permitida, e veda a condução de escolares acima da capacidade estabelecida pelo fabricante.",
+        "legalBasis": "CTB, art. 137.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 137.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-rg-06",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-03",
+        "subject": "Habilitação do condutor escolar",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Para conduzir veículo destinado ao transporte de escolares, o condutor deve ser habilitado na categoria D, além de cumprir os demais requisitos do art. 138.",
+        "answer": true,
+        "comment": "Certo. O art. 138, II, exige que o condutor de veículo destinado à condução de escolares seja habilitado na categoria D. Os demais requisitos incluem idade superior a 21 anos, curso especializado e conduta quanto às infrações gravíssimas.",
+        "legalBasis": "CTB, art. 138, inciso II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 138, inciso II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-rg-07",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-03",
+        "subject": "Infrações do condutor escolar",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O condutor de escolares não pode ter cometido nenhuma infração gravíssima nos doze últimos meses, bastando uma única infração gravíssima nesse período para que deixe de atender ao requisito.",
+        "answer": false,
+        "comment": "Errado. O art. 138, IV, exige apenas que o condutor não tenha cometido mais de uma infração gravíssima nos 12 últimos meses. Portanto, uma única infração gravíssima ainda atende ao requisito, e duas ou mais, não.",
+        "legalBasis": "CTB, art. 138, inciso IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 138, inciso IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-rg-08",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-03",
+        "subject": "Competência municipal",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "As regras do capítulo sobre condução de escolares excluem a competência municipal de aplicar exigências previstas em seus regulamentos para o transporte de escolares.",
+        "answer": false,
+        "comment": "Errado. O art. 139 diz o oposto: o disposto no capítulo não exclui a competência municipal de aplicar as exigências previstas em seus regulamentos para o transporte de escolares.",
+        "legalBasis": "CTB, art. 139.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 139.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-rg-09",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-04",
+        "subject": "Equipamentos do moto-frete",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Motocicleta destinada ao transporte remunerado de mercadorias deve ter protetor de motor tipo mata-cachorro, fixado no chassi, e aparador de linha, nos termos da regulamentação do CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 139-A, II e III, exige a instalação do protetor de motor (mata-cachorro), fixado no chassi e destinado a proteger o motor e a perna do condutor, e do aparador de linha (antena corta-pipas), conforme regulamentação do CONTRAN.",
+        "legalBasis": "CTB, art. 139-A, incisos II e III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 139-A, incisos II e III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-rg-10",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-04",
+        "subject": "Cargas proibidas no moto-frete",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "É permitido transportar combustíveis e produtos inflamáveis em motocicleta de moto-frete, desde que o veículo possua protetor de motor e aparador de linha.",
+        "answer": false,
+        "comment": "Errado. O art. 139-A, § 2º, proíbe o transporte de combustíveis, produtos inflamáveis ou tóxicos e de galões nesses veículos, com a exceção do gás de cozinha e de galões de água mineral nas condições da regulamentação.",
+        "legalBasis": "CTB, art. 139-A, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 139-A, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m10-cc-01",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "Débitos e licenciamento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O veículo somente é considerado licenciado quando estão quitados os débitos de tributos, encargos e multas de trânsito e ambientais vinculados a ele, independentemente da responsabilidade pelas infrações.",
+        "answer": true,
+        "comment": "Certo. O art. 131, § 2º, condiciona o licenciamento à quitação dos débitos relativos a tributos, encargos e multas de trânsito e ambientais vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas.",
+        "legalBasis": "CTB, art. 131, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 131, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-cc-02",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "Comunicação do antigo proprietário",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Expirado o prazo do comprador para as providências do novo CRV, o antigo proprietário deve encaminhar ao órgão de trânsito a cópia autenticada do comprovante de transferência em trinta dias, sob pena de responsabilidade solidária.",
+        "answer": false,
+        "comment": "Errado. O art. 134 concede ao antigo proprietário o prazo de 60 dias, contados após expirado o prazo do § 1º do art. 123, sob pena de responder solidariamente pelas penalidades e reincidências até a data da comunicação.",
+        "legalBasis": "CTB, art. 134, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 134, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-cc-03",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "Campanhas de chamamento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "As informações sobre campanhas de chamamento para reparo ou substituição, não atendidas no prazo de seis meses da comunicação, devem constar do CLA, e o veículo só será licenciado após comprovado o atendimento.",
+        "answer": false,
+        "comment": "Errado. O art. 131, § 4º, fixa o prazo de 1 (um) ano, contado da comunicação, para as informações constarem do CLA. Depois disso, o § 5º exige comprovar o atendimento à campanha para licenciar, salvo prorrogação excepcional do CONTRAN (§ 7º).",
+        "legalBasis": "CTB, art. 131, §§ 4º, 5º e 7º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 131, §§ 4º, 5º e 7º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-cc-04",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-02",
+        "subject": "Veículos de aluguel",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Os veículos de aluguel de linhas regulares ou empregados em qualquer serviço remunerado precisam de autorização do poder público concedente para registro, licenciamento e emplacamento de característica comercial.",
+        "answer": true,
+        "comment": "Certo. O art. 135 exige autorização do poder público concedente para o registro, o licenciamento e o respectivo emplacamento de característica comercial dos veículos de aluguel de passageiros em linhas regulares ou em qualquer serviço remunerado.",
+        "legalBasis": "CTB, art. 135.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 135.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-cc-05",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-03",
+        "subject": "Inspeção do escolar",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Para circular, o veículo destinado à condução coletiva de escolares precisa passar por inspeção semestral para verificação dos equipamentos obrigatórios e de segurança.",
+        "answer": true,
+        "comment": "Certo. O art. 136, II, exige a inspeção semestral para verificar os equipamentos obrigatórios e de segurança do veículo escolar, além de registro como veículo de passageiros e dos demais itens do artigo.",
+        "legalBasis": "CTB, art. 136, inciso II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 136, inciso II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-cc-06",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-03",
+        "subject": "Autorização do escolar",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A autorização para circulação de veículo destinado à condução coletiva de escolares é emitida pelo órgão executivo de trânsito do Município, que também fiscaliza o serviço.",
+        "answer": false,
+        "comment": "Errado. Segundo o art. 136, caput, a autorização é emitida pelo órgão ou entidade executivos de trânsito dos Estados e do Distrito Federal. O art. 139 apenas preserva a competência municipal para exigências em regulamentos próprios.",
+        "legalBasis": "CTB, art. 136, caput, e art. 139.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 136, caput, e art. 139.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-cc-07",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-04",
+        "subject": "Curso do condutor escolar",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Entre os requisitos para o condutor de veículo de escolares está ser aprovado em curso especializado, nos termos da regulamentação do CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 138, V, exige a aprovação em curso especializado, nos termos da regulamentação do CONTRAN. É requisito cumulativo com idade superior a 21 anos, categoria D e limite de infrações gravíssimas.",
+        "legalBasis": "CTB, art. 138, inciso V.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 138, inciso V.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-cc-08",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-04",
+        "subject": "Idade do condutor escolar",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Uma condutora que tenha exatamente vinte e um anos completos atende ao requisito de idade para conduzir veículo destinado ao transporte de escolares, pois o limite é de vinte e um anos.",
+        "answer": false,
+        "comment": "Errado. O art. 138, I, exige idade superior a vinte e um anos, e não idade igual. Quem tem exatamente 21 anos ainda não cumpre o requisito, mesmo que tenha categoria D.",
+        "legalBasis": "CTB, art. 138, inciso I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 138, inciso I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-cc-09",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-05",
+        "subject": "Competência no moto-frete",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "As regras do capítulo do moto-frete não excluem a competência municipal ou estadual de aplicar as exigências de seus regulamentos para as atividades de moto-frete em suas circunscrições.",
+        "answer": true,
+        "comment": "Certo. O art. 139-B preserva a competência municipal ou estadual para aplicar as exigências previstas em seus regulamentos para as atividades de moto-frete no âmbito de suas circunscrições.",
+        "legalBasis": "CTB, art. 139-B.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 139-B.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-cc-10",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-05",
+        "subject": "Autorização do moto-frete",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "As motocicletas destinadas ao transporte remunerado de mercadorias só podem circular com autorização emitida pelos órgãos municipais de trânsito, que também credenciam as empresas do serviço.",
+        "answer": false,
+        "comment": "Errado. O art. 139-A, caput, exige autorização emitida pelo órgão ou entidade executivo de trânsito dos Estados e do Distrito Federal. A competência municipal aparece apenas de forma complementar, no art. 139-B.",
+        "legalBasis": "CTB, art. 139-A, caput, e art. 139-B.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 139-A, caput, e art. 139-B.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 130 e 131 (licenciamento anual e CLA)",
+      "text": "Art. 130. Todo veículo automotor, articulado, reboque ou semirreboque, para transitar na via, deverá ser licenciado anualmente pelo órgão executivo de trânsito do Estado, ou do Distrito Federal, onde estiver registrado o veículo. (Redação dada pela Lei nº 14.599, de 2023) § 1º O disposto neste artigo não se aplica a veículo de uso bélico. § 2º No caso de transferência de residência ou domicílio, é válido, durante o exercício, o licenciamento de origem. Art. 131. O Certificado de Licenciamento Anual será expedido ao veículo licenciado, vinculado ao Certificado de Registro de Veículo, em meio físico e/ou digital, à escolha do proprietário, de acordo com o modelo e com as especificações estabelecidos pelo Contran. (Redação dada pela Lei nº 14.071, de 2020) (Vigência) § 1º O primeiro licenciamento será feito simultaneamente ao registro. § 2º O veículo somente será considerado licenciado estando quitados os débitos relativos a tributos, encargos e multas de trânsito e ambientais, vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas. (Vide ADIN 2998) § 3º Ao licenciar o veículo, o proprietário deverá comprovar sua aprovação nas inspeções de segurança veicular e de controle de emissões de gases poluentes e de ruído, conforme disposto no art. 104. § 4º As informações referentes às campanhas de chamamento de consumidores para substituição ou reparo de veículos realizadas a partir de 1º de outubro de 2019 e não atendidas no prazo de 1 (um) ano, contado da data de sua comunicação, deverão constar do Certificado de Licenciamento Anual. (Redação dada pela Lei nº 14.229, de 2021) § 5º Após a inclusão das informações de que trata o § 4º deste artigo no Certificado de Licenciamento Anual, o veículo somente será licenciado mediante comprovação do atendimento às campanhas de chamamento de consumidores para substituição ou reparo de veículos. (Incluído pela Lei nº 14.071, de 2020) (Vigência) § 6º O Contran regulamentará a inserção dos dados no Certificado de Licenciamento Anual referentes às campanhas de chamamento de consumidores para substituição ou reparo de veículos realizadas antes da data prevista no § 4º deste artigo. (Incluído pela Lei nº 14.229, de 2021) § 7º O Contran, excepcionalmente, poderá prorrogar a exigência do disposto no § 5º deste artigo diante da comprovada falta de peças ou da necessidade de escalonamento para o atendimento ao chamamento dos consumidores, avaliadas as questões de segurança viária. (Incluído pela Lei nº 14.599, de 2023)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 133 a 135 (porte do CLA, transferência e aluguel)",
+      "text": "Art. 133. É obrigatório o porte do Certificado de Licenciamento Anual. Parágrafo único. O porte será dispensado quando, no momento da fiscalização, for possível ter acesso ao devido sistema informatizado para verificar se o veículo está licenciado. (Incluído pela Lei nº 13.281, de 2016) (Vigência) Art. 134. No caso de transferência de propriedade, expirado o prazo previsto no § 1º do art. 123 deste Código sem que o novo proprietário tenha tomado as providências necessárias à efetivação da expedição do novo Certificado de Registro de Veículo, o antigo proprietário deverá encaminhar ao órgão executivo de trânsito do Estado ou do Distrito Federal, no prazo de 60 (sessenta) dias, cópia autenticada do comprovante de transferência de propriedade, devidamente assinado e datado, sob pena de ter que se responsabilizar solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação. (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Parágrafo único. O comprovante de transferência de propriedade de que trata o caput deste artigo poderá ser substituído por documento eletrônico com assinatura eletrônica válida, na forma regulamentada pelo Contran. (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Art. 135. Os veículos de aluguel, destinados ao transporte individual ou coletivo de passageiros de linhas regulares ou empregados em qualquer serviço remunerado, para registro, licenciamento e respectivo emplacamento de característica comercial, deverão estar devidamente autorizados pelo poder público concedente.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 136 e 137 (veículo escolar)",
+      "text": "Art. 136. Os veículos especialmente destinados à condução coletiva de escolares somente poderão circular nas vias com autorização emitida pelo órgão ou entidade executivos de trânsito dos Estados e do Distrito Federal, exigindo-se, para tanto: I - registro como veículo de passageiros; II - inspeção semestral para verificação dos equipamentos obrigatórios e de segurança; III - pintura de faixa horizontal na cor amarela, com quarenta centímetros de largura, à meia altura, em toda a extensão das partes laterais e traseira da carroçaria, com o dístico ESCOLAR, em preto, sendo que, em caso de veículo de carroçaria pintada na cor amarela, as cores aqui indicadas devem ser invertidas; IV - equipamento registrador instantâneo inalterável de velocidade e tempo; V - lanternas de luz branca, fosca ou amarela dispostas nas extremidades da parte superior dianteira e lanternas de luz vermelha dispostas na extremidade superior da parte traseira; VI - cintos de segurança em número igual à lotação; VII - outros requisitos e equipamentos obrigatórios estabelecidos pelo CONTRAN. Art. 137. A autorização a que se refere o artigo anterior deverá ser afixada na parte interna do veículo, em local visível, com inscrição da lotação permitida, sendo vedada a condução de escolares em número superior à capacidade estabelecida pelo fabricante.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 138 e 139 (condutor escolar)",
+      "text": "Art. 138. O condutor de veículo destinado à condução de escolares deve satisfazer os seguintes requisitos: I - ter idade superior a vinte e um anos; II - ser habilitado na categoria D; III - (VETADO) IV - não ter cometido mais de uma infração gravíssima nos 12 (doze) últimos meses; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) V - ser aprovado em curso especializado, nos termos da regulamentação do CONTRAN. Art. 139. O disposto neste Capítulo não exclui a competência municipal de aplicar as exigências previstas em seus regulamentos, para o transporte de escolares.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 138, III: vetado; inciso IV com redação da Lei nº 14.071/2020."
+      ]
+    },
+    {
+      "article": "CTB, arts. 139-A e 139-B (moto-frete)",
+      "text": "Art. 139-A. As motocicletas e motonetas destinadas ao transporte remunerado de mercadorias – moto-frete – somente poderão circular nas vias com autorização emitida pelo órgão ou entidade executivo de trânsito dos Estados e do Distrito Federal, exigindo-se, para tanto: (Incluído pela Lei nº 12.009, de 2009) I – registro como veículo da categoria de aluguel; (Incluído pela Lei nº 12.009, de 2009) (Revogado pela Medida Provisória nº 1.360, de 2026) Vigência encerrada II – instalação de protetor de motor mata-cachorro, fixado no chassi do veículo, destinado a proteger o motor e a perna do condutor em caso de tombamento, nos termos de regulamentação do Conselho Nacional de Trânsito – Contran; (Incluído pela Lei nº 12.009, de 2009) III – instalação de aparador de linha antena corta-pipas, nos termos de regulamentação do Contran; (Incluído pela Lei nº 12.009, de 2009) IV – inspeção semestral para verificação dos equipamentos obrigatórios e de segurança. (Incluído pela Lei nº 12.009, de 2009) (Revogado pela Medida Provisória nº 1.360, de 2026) Vigência encerrada § 1 o A instalação ou incorporação de dispositivos para transporte de cargas deve estar de acordo com a regulamentação do Contran. (Incluído pela Lei nº 12.009, de 2009) § 2 o É proibido o transporte de combustíveis, produtos inflamáveis ou tóxicos e de galões nos veículos de que trata este artigo, com exceção do gás de cozinha e de galões contendo água mineral, desde que com o auxílio de side-car , nos termos de regulamentação do Contran. (Incluído pela Lei nº 12.009, de 2009) Art. 139-B. O disposto neste Capítulo não exclui a competência municipal ou estadual de aplicar as exigências previstas em seus regulamentos para as atividades de moto-frete no âmbito de suas circunscrições. (Incluído pela Lei nº 12.009, de 2009)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 139-A, I e IV: o compilado do Planalto traz o texto original (Lei nº 12.009/2009) com a indicação 'Revogado pela Medida Provisória nº 1.360, de 2026 - Vigência encerrada'. A expressão 'Vigência encerrada' indica que a medida provisória deixou de produzir efeitos; o texto dos incisos continua no compilado, e não se trata de revogação definitiva por lei."
+      ]
+    }
   ]
 }

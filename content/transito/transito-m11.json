@@ -172,5 +172,488 @@
     "Quais requisitos distinguem as categorias C, D e E?",
     "Quais infrações impedem a CNH definitiva ao fim da PPD?",
     "Como diferem suspensão e cassação do direito de dirigir?"
+  ],
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m11-rg-01",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-01",
+        "subject": "Requisitos do candidato",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Para se habilitar a conduzir veículo automotor, o candidato deve ser penalmente imputável, saber ler e escrever e possuir Carteira de Identidade ou equivalente.",
+        "answer": true,
+        "comment": "Certo. O art. 140, incisos I a III, fixa esses três requisitos para o candidato à habilitação, e o parágrafo único manda cadastrar as informações do candidato no RENACH.",
+        "legalBasis": "CTB, art. 140, incisos I a III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 140, incisos I a III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-rg-02",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-01",
+        "subject": "Categoria D",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um motorista com CNH categoria B pretende conduzir uma van com lotação de nove lugares, excluído o do condutor, e peso bruto de 3.000 kg. A categoria B é suficiente, pois o peso não excede 3.500 kg.",
+        "answer": false,
+        "comment": "Errado. A categoria B exige PBT de até 3.500 kg e lotação de até oito lugares, excluído o do motorista (art. 143, II). Veículo de passageiros com lotação superior a oito lugares exige a categoria D (art. 143, IV).",
+        "legalBasis": "CTB, art. 143, incisos II e IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 143, incisos II e IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-rg-03",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-01",
+        "subject": "Requisito para categoria C",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para habilitar-se na categoria C, o condutor deve estar habilitado no mínimo há dois anos na categoria B e não ter cometido mais de uma infração gravíssima nos últimos doze meses.",
+        "answer": false,
+        "comment": "Errado. O art. 143, § 1º, exige estar habilitado no mínimo há 1 (um) ano na categoria B, e não dois, e não ter cometido mais de uma infração gravíssima nos últimos 12 meses.",
+        "legalBasis": "CTB, art. 143, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 143, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-rg-04",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-02",
+        "subject": "Validade do exame de aptidão",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O exame de aptidão física e mental é renovado a cada cinco anos para condutores com idade igual ou superior a 50 anos e inferior a 70 anos.",
+        "answer": true,
+        "comment": "Certo. O art. 147, § 2º, fixa a renovação a cada 10 anos para menores de 50 anos, a cada 5 anos de 50 a menos de 70 anos e a cada 3 anos para quem tem 70 anos ou mais. O perito pode reduzir esses prazos (§ 4º).",
+        "legalBasis": "CTB, art. 147, § 2º, incisos I a III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 147, § 2º, incisos I a III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-rg-05",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-02",
+        "subject": "Avaliação psicológica",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A avaliação psicológica integra o exame de quem exerce atividade remunerada ao veículo e, para os demais candidatos, é incluída apenas no exame da primeira habilitação.",
+        "answer": true,
+        "comment": "Certo. O art. 147, § 3º, prevê a avaliação psicológica sempre que se submeter ao exame o condutor que exerce atividade remunerada ao veículo, e, para os demais, apenas no exame referente à primeira habilitação.",
+        "legalBasis": "CTB, art. 147, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 147, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-rg-06",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-02",
+        "subject": "Exame toxicológico",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A exigência de exame toxicológico negativo para a renovação da CNH alcança também os condutores das categorias A e B, que devem fazê-lo a cada renovação.",
+        "answer": false,
+        "comment": "Errado. O art. 148-A, caput, exige o exame na obtenção e na renovação apenas para as categorias C, D e E. Para A e B, o § 10 exige o exame como condição para a primeira habilitação (permissão para dirigir), e não para cada renovação.",
+        "legalBasis": "CTB, art. 148-A, caput e § 10.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 148-A, caput e § 10.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-rg-07",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-03",
+        "subject": "Permissão para Dirigir",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Ao candidato aprovado nos exames de habilitação é conferida a Permissão para Dirigir, com validade de um ano.",
+        "answer": true,
+        "comment": "Certo. O art. 148, § 2º, determina que, ao candidato aprovado, seja conferida Permissão para Dirigir com validade de um ano. Ao final, a CNH depende do atendimento ao § 3º.",
+        "legalBasis": "CTB, art. 148, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 148, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-rg-08",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-03",
+        "subject": "CNH definitiva",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um condutor com Permissão para Dirigir comete uma única infração de natureza média durante o ano. Por isso, não receberá a CNH ao término do período, pois qualquer infração média impede a conversão.",
+        "answer": false,
+        "comment": "Errado. O art. 148, § 3º, impede a CNH quando o condutor comete infração grave ou gravíssima ou for reincidente em infração média. Uma única infração média não impede a conversão. Se não obtiver a CNH, reinicia o processo (§ 4º).",
+        "legalBasis": "CTB, art. 148, §§ 3º e 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 148, §§ 3º e 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-rg-09",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-04",
+        "subject": "Forma da CNH",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A Carteira Nacional de Habilitação só pode ser emitida em meio físico, não sendo admitida a emissão em meio digital, ainda que o condutor prefira esse formato.",
+        "answer": false,
+        "comment": "Errado. O art. 159, I, na redação da Lei nº 15.428/2026, admite a emissão da CNH em meio físico ou digital, a critério do candidato ou do condutor. O inciso III confere fé pública e equivalência a documento de identidade.",
+        "legalBasis": "CTB, art. 159, incisos I a III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 159, incisos I a III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-rg-10",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-04",
+        "subject": "Porte da habilitação",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O porte da habilitação é obrigatório quando o condutor está à direção, mas é dispensado se, no momento da fiscalização, for possível acessar o sistema informatizado para verificar que o condutor está habilitado.",
+        "answer": true,
+        "comment": "Certo. O art. 159, § 1º, torna obrigatório o porte da PPD ou da CNH à direção, e o § 1º-A dispensa o porte quando, na fiscalização, for possível acessar o sistema informatizado para verificar se o condutor está habilitado.",
+        "legalBasis": "CTB, art. 159, §§ 1º e 1º-A.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 159, §§ 1º e 1º-A.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m11-cc-01",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-01",
+        "subject": "Habilitação estrangeira",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O reconhecimento de habilitação obtida em outro país está subordinado às condições estabelecidas em convenções e acordos internacionais e às normas do CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 142 subordina o reconhecimento da habilitação obtida em outro país às condições das convenções e acordos internacionais e às normas do CONTRAN. Portanto, a validade de uma CNH estrangeira no Brasil depende desses instrumentos, e não de simples escolha do condutor.",
+        "legalBasis": "CTB, art. 142.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 142.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-cc-02",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-01",
+        "subject": "Motor-casa",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os condutores da categoria B estão autorizados a conduzir veículo da espécie motor-casa, desde que o peso não exceda 9.000 kg ou a lotação não exceda oito lugares, excluído o do motorista.",
+        "answer": false,
+        "comment": "Errado. O art. 143, § 2º, autoriza os condutores da categoria B a conduzir motor-casa cujo peso não exceda a 6.000 kg (seis mil quilogramas), ou cuja lotação não exceda a 8 lugares, excluído o do motorista. O limite de peso é 6.000 kg.",
+        "legalBasis": "CTB, art. 143, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 143, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-cc-03",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-01",
+        "subject": "Condutor de ambulância",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Além do disposto no art. 145, quem pretende conduzir ambulâncias deve comprovar treinamento especializado e fazer reciclagem em cursos específicos a cada dez anos.",
+        "answer": false,
+        "comment": "Errado. O art. 145-A exige a comprovação de treinamento especializado e a reciclagem em cursos específicos a cada 5 (cinco) anos, nos termos da normatização do CONTRAN, e não a cada dez anos.",
+        "legalBasis": "CTB, art. 145-A.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 145-A.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-cc-04",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-02",
+        "subject": "Direção defensiva",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A formação de condutores deve incluir, obrigatoriamente, curso de direção defensiva e de conceitos básicos de proteção ao meio ambiente relacionados com o trânsito.",
+        "answer": true,
+        "comment": "Certo. O art. 148, § 1º, torna obrigatória a inclusão, na formação de condutores, do curso de direção defensiva e de conceitos básicos de proteção ao meio ambiente relacionados com o trânsito.",
+        "legalBasis": "CTB, art. 148, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 148, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-cc-05",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-02",
+        "subject": "Janela do toxicológico",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O exame toxicológico exigido dos condutores deve ter janela de detecção mínima de noventa dias, nos termos das normas do CONTRAN, buscando aferir o consumo de substâncias psicoativas que comprometam a capacidade de direção.",
+        "answer": true,
+        "comment": "Certo. O art. 148-A, § 1º, determina que o exame busque aferir o consumo de substâncias psicoativas que, comprovadamente, comprometam a capacidade de direção e tenha janela de detecção mínima de 90 dias, nos termos das normas do CONTRAN.",
+        "legalBasis": "CTB, art. 148-A, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 148-A, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-cc-06",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-02",
+        "subject": "Resultado positivo no periódico",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O resultado positivo no exame toxicológico periódico acarreta suspensão do direito de dirigir por seis meses, condicionado o levantamento da suspensão à inclusão no Renach de resultado negativo em novo exame.",
+        "answer": false,
+        "comment": "Errado. O art. 148-A, § 5º, II, prevê suspensão do direito de dirigir pelo período de 3 (três) meses, e não seis, condicionado o levantamento à inclusão no Renach de resultado negativo em novo exame, vedadas outras penalidades.",
+        "legalBasis": "CTB, art. 148-A, § 5º, inciso II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 148-A, § 5º, inciso II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-cc-07",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-03",
+        "subject": "Banca do exame de direção",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O exame de direção veicular é realizado perante comissão de três membros, e pelo menos um deles deve ser habilitado na categoria igual ou superior à pretendida pelo candidato.",
+        "answer": true,
+        "comment": "Certo. O art. 152, caput, exige comissão integrada por 3 membros designados pelo dirigente do órgão executivo local de trânsito, e o § 1º exige que ao menos um deles seja habilitado em categoria igual ou superior à pretendida.",
+        "legalBasis": "CTB, art. 152, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 152, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-cc-08",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-03",
+        "subject": "Idade dos veículos de formação",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "As idades máximas dos veículos destinados à formação de condutores, não computado o ano de fabricação, são de 8 anos para a categoria A, 10 anos para a categoria B e 20 anos para as categorias C, D e E.",
+        "answer": false,
+        "comment": "Errado. O art. 154, § 2º, fixa 8 anos para a categoria A, 12 anos para a categoria B e 20 anos para as categorias C, D e E. O limite de 10 anos para a categoria B está errado.",
+        "legalBasis": "CTB, art. 154, § 2º, incisos I a III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 154, § 2º, incisos I a III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-cc-09",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-04",
+        "subject": "Acompanhante na aprendizagem",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Além do aprendiz e do instrutor, o veículo utilizado na aprendizagem poderá conduzir até dois acompanhantes, desde que o instrutor autorize.",
+        "answer": false,
+        "comment": "Errado. O art. 158, § 1º, permite que o veículo conduza, além do aprendiz e do instrutor, apenas mais um acompanhante. A aprendizagem também só ocorre nos termos, horários e locais do órgão de trânsito (inciso I).",
+        "legalBasis": "CTB, art. 158, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 158, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-cc-10",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-04",
+        "subject": "Condenado por delito de trânsito",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O condutor condenado por delito de trânsito deve ser submetido a novos exames para voltar a dirigir, independentemente do reconhecimento da prescrição em face da pena concretizada na sentença.",
+        "answer": true,
+        "comment": "Certo. O art. 160, caput, exige novos exames do condutor condenado por delito de trânsito, de acordo com as normas do CONTRAN, independentemente do reconhecimento da prescrição em face da pena concretizada na sentença.",
+        "legalBasis": "CTB, art. 160, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 160, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 140, 142 e 143 (requisitos, habilitação estrangeira e categorias)",
+      "text": "Art. 140. A habilitação para conduzir veículo automotor será apurada por meio de exames que deverão ser realizados no órgão ou entidade executivos do Estado ou do Distrito Federal, do domicílio ou residência do candidato, ou na sede estadual ou distrital do próprio órgão, e o condutor deverá preencher os seguintes requisitos: (Redação dada pela Lei nº 14.599, de 2023) I - ser penalmente imputável; II - saber ler e escrever; III - possuir Carteira de Identidade ou equivalente. Parágrafo único. As informações do candidato à habilitação serão cadastradas no RENACH. Art. 142. O reconhecimento de habilitação obtida em outro país está subordinado às condições estabelecidas em convenções e acordos internacionais e às normas do CONTRAN. Art. 143. Os candidatos poderão habilitar-se nas categorias de A a E, obedecida a seguinte gradação: I - Categoria A - condutor de veículo motorizado de duas ou três rodas, com ou sem carro lateral; II - Categoria B - condutor de veículo motorizado, não abrangido pela categoria A, cujo peso bruto total não exceda a três mil e quinhentos quilogramas e cuja lotação não exceda a oito lugares, excluído o do motorista; III - Categoria C - condutor de veículo abrangido pela categoria B e de veículo motorizado utilizado em transporte de carga cujo peso bruto total exceda a 3.500 kg (três mil e quinhentos quilogramas); (Redação dada pela Lei nº 14.440, de 2022) IV - Categoria D - condutor de veículo abrangido pelas categorias B e C e de veículo motorizado utilizado no transporte de passageiros cuja lotação exceda a 8 (oito) lugares, excluído o do motorista; (Redação dada pela Lei nº 14.440, de 2022) V - Categoria E - condutor de combinação de veículos em que a unidade tratora se enquadre nas categorias B, C ou D e cuja unidade acoplada, reboque, semirreboque, trailer ou articulada tenha 6.000 kg (seis mil quilogramas) ou mais de peso bruto total, ou cuja lotação exceda a 8 (oito) lugares. (Redação dada pela Lei nº 12.452, de 2011) § 1º Para habilitar-se na categoria C, o condutor deverá estar habilitado no mínimo há 1 (um) ano na categoria B e não ter cometido mais de uma infração gravíssima nos últimos 12 (doze) meses. (Redação dada pela Lei nº 14.440, de 2022) § 2 o São os condutores da categoria B autorizados a conduzir veículo automotor da espécie motor-casa, definida nos termos do Anexo I deste Código, cujo peso não exceda a 6.000 kg (seis mil quilogramas), ou cuja lotação não exceda a 8 (oito) lugares, excluído o do motorista. (Incluído pela Lei nº 12.452, de 2011) § 2º-A. São os condutores da categoria B autorizados a conduzir veículo a motor de propulsão elétrica ou híbrida com tração predominantemente elétrica com peso bruto total de até 4.250 kg (quatro mil, duzentos e cinquenta quilogramas), observados eventuais critérios adicionais dispostos em regulamento do Contran. (Incluído pela Lei nº 15.503, de 2026) § 3º Aplica-se o disposto no inciso V ao condutor da combinação de veículos com mais de uma unidade tracionada, independentemente da capacidade de tração ou do peso bruto total. (Renumerado pela Lei nº 12.452, de 2011) § 4º Respeitada a capacidade máxima de tração da unidade tratora, os condutores das categorias B, C e D podem conduzir combinação de veículos cuja unidade tratora se enquadre na respectiva categoria de habilitação e cuja unidade acoplada, reboque, semirreboque, trailer ou articulada tenha menos de 6.000 kg (seis mil quilogramas) de peso bruto total, e cuja lotação não exceda a 8 (oito) lugares. (Incluído pela Lei nº 14.440, de 2022)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 143, § 2º-A: incluído pela Lei nº 15.503/2026.",
+        "Art. 143, III e IV: redação da Lei nº 14.440/2022."
+      ]
+    },
+    {
+      "article": "CTB, arts. 145 e 145-A (categorias D e E e ambulâncias)",
+      "text": "Art. 145. Para habilitar-se nas categorias D e E ou para conduzir veículo de transporte coletivo de passageiros, de escolares, de emergência ou de produto perigoso, o candidato deverá preencher os seguintes requisitos: I - ser maior de vinte e um anos; II - estar habilitado: a) no mínimo há dois anos na categoria B, ou no mínimo há um ano na categoria C, quando pretender habilitar-se na categoria D; e b) no mínimo há um ano na categoria C, quando pretender habilitar-se na categoria E; III - não ter cometido mais de uma infração gravíssima nos últimos 12 (doze) meses; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) IV - ser aprovado em curso especializado e em curso de treinamento de prática veicular em situação de risco, nos termos da normatização do CONTRAN. Parágrafo único. A participação em curso especializado previsto no inciso IV independe da observância do disposto no inciso III. (Incluído pela Lei nº 12.619, de 2012) (Vigência) § 2 o (VETADO). (Incluído pela Lei nº 13.154, de 2015) Art. 145-A. Além do disposto no art. 145, para conduzir ambulâncias, o candidato deverá comprovar treinamento especializado e reciclagem em cursos específicos a cada 5 (cinco) anos, nos termos da normatização do Contran. (Incluído pela Lei nº 12.998, de 2014)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 146 e 147 (exames e validade)",
+      "text": "Art. 146. Para conduzir veículos de outra categoria o condutor deverá realizar exames complementares exigidos para habilitação na categoria pretendida. Art. 147. O candidato à habilitação deverá submeter-se a exames realizados pelo órgão executivo de trânsito, na ordem descrita a seguir, e os exames de aptidão física e mental e a avaliação psicológica deverão ser realizados por médicos e psicólogos peritos examinadores, respectivamente, com titulação de especialista em medicina do tráfego e em psicologia do trânsito, conferida pelo respectivo conselho profissional, conforme regulamentação do Contran: (Redação dada pela Lei nº 14.071, de 2020) (Vigência) (Parte promulgada pelo Congresso Nacional) (Vide Lei nº 14.071, de 2020) I - de aptidão física e mental; II - (VETADO) III - escrito, sobre legislação de trânsito; IV - de noções de primeiros socorros, conforme regulamentação do CONTRAN; V - de direção veicular, realizado na via pública, em veículo da categoria para a qual estiver habilitando-se. § 1º Os resultados dos exames e a identificação dos respectivos examinadores serão registrados no RENACH. (Renumerado do parágrafo único, pela Lei nº 9.602, de 1998) § 2º O exame de aptidão física e mental, a ser realizado no local de residência ou domicílio do examinado, será preliminar e renovável com a seguinte periodicidade: (Redação dada pela Lei nº 14.071, de 2020) (Vigência) I - a cada 10 (dez) anos, para condutores com idade inferior a 50 (cinquenta) anos; (Incluído pela Lei nº 14.071, de 2020) (Vigência) II - a cada 5 (cinco) anos, para condutores com idade igual ou superior a 50 (cinquenta) anos e inferior a 70 (setenta) anos; (Incluído pela Lei nº 14.071, de 2020) (Vigência) III - a cada 3 (três) anos, para condutores com idade igual ou superior a 70 (setenta) anos. (Incluído pela Lei nº 14.071, de 2020) (Vigência) § 3 o O exame previsto no § 2 o incluirá avaliação psicológica preliminar e complementar sempre que a ele se submeter o condutor que exerce atividade remunerada ao veículo, incluindo-se esta avaliação para os demais candidatos apenas no exame referente à primeira habilitação. (Redação dada pela Lei nº 10.350, de 2001) § 4º Quando houver indícios de deficiência física ou mental, ou de progressividade de doença que possa diminuir a capacidade para conduzir o veículo, os prazos previstos nos incisos I, II e III do § 2º deste artigo poderão ser diminuídos por proposta do perito examinador. (Redação dada pela Lei nº 14.071, de 2020) (Vigência) § 5 o O condutor que exerce atividade remunerada ao veículo terá essa informação incluída na sua Carteira Nacional de Habilitação, conforme especificações do Conselho Nacional de Trânsito – Contran . (Incluído pela Lei nº 10.350, de 2001) § 6º (Revogado pela Lei nº 15.428, de 2026) § 7º (Revogado pela Lei nº 15.428, de 2026)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 147, §§ 6º e 7º: revogados pela Lei nº 15.428/2026.",
+        "Art. 147, § 1º-A: o compilado do Planalto exibe o dispositivo apenas com a numeração e os incisos I e II sem texto; por isso ele não foi transcrito e não deve ser usado como base de estudo."
+      ]
+    },
+    {
+      "article": "CTB, arts. 148 e 148-A (permissão para dirigir e exame toxicológico)",
+      "text": "Art. 148. Os exames de habilitação, exceto os de direção veicular, poderão ser aplicados por entidades públicas ou privadas credenciadas pelo órgão executivo de trânsito dos Estados e do Distrito Federal, de acordo com as normas estabelecidas pelo CONTRAN. § 1º A formação de condutores deverá incluir, obrigatoriamente, curso de direção defensiva e de conceitos básicos de proteção ao meio ambiente relacionados com o trânsito. § 2º Ao candidato aprovado será conferida Permissão para Dirigir, com validade de um ano. § 3º A Carteira Nacional de Habilitação será conferida ao condutor no término de um ano, desde que o mesmo não tenha cometido nenhuma infração de natureza grave ou gravíssima ou seja reincidente em infração média. § 4º A não obtenção da Carteira Nacional de Habilitação, tendo em vista a incapacidade de atendimento do disposto no parágrafo anterior, obriga o candidato a reiniciar todo o processo de habilitação. § 5º O Conselho Nacional de Trânsito - CONTRAN poderá dispensar os tripulantes de aeronaves que apresentarem o cartão de saúde expedido pelas Forças Armadas ou pelo Departamento de Aeronáutica Civil, respectivamente, da prestação do exame de aptidão física e mental. (Incluído pela Lei nº 9.602, de 1998) § 6º Os exames de aptidão física e mental e a avaliação psicológica serão realizados, respectivamente, por médicos e psicólogos peritos examinadores, autorizados pelo órgão máximo executivo de trânsito da União, com titulação de especialista em medicina do tráfego e em psicologia do trânsito conferida pelo respectivo conselho profissional, nos termos de regulação do Contran. (Incluído pela Lei nº 15.428, de 2026) § 7º Os valores correspondentes à realização dos exames de aptidão física e mental e da avaliação psicológica observarão preço público fixado pelo órgão máximo executivo de trânsito da União, conforme regulamentação do Contran, e serão atualizados anualmente pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA) ou por outro índice oficial que venha a substituí-lo. (Incluído pela Lei nº 15.428, de 2026) Art. 148-A. Os condutores das categorias C, D e E deverão comprovar resultado negativo em exame toxicológico para a obtenção e a renovação da Carteira Nacional de Habilitação. (Redação dada pela Lei nº 14.071, de 2020) (Vigência) (Vide Lei nº 14.599, de 2023) § 1 o O exame de que trata este artigo buscará aferir o consumo de substâncias psicoativas que, comprovadamente, comprometam a capacidade de direção e deverá ter janela de detecção mínima de 90 (noventa) dias, nos termos das normas do Contran. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 2º Além da realização do exame previsto no caput deste artigo, os condutores das categorias C, D e E com idade inferior a 70 (setenta) anos serão submetidos a novo exame a cada período de 2 (dois) anos e 6 (seis) meses, a partir da obtenção ou renovação da Carteira Nacional de Habilitação, independentemente da validade dos demais exames de que trata o inciso I do caput do art. 147 deste Código. (Redação dada pela Lei nº 14.071, de 2020) (Vigência) § 3º (Revogado). (Redação dada pela Lei nº 14.071, de 2020) (Vigência) § 4º É garantido o direito de contraprova e de recurso administrativo, sem efeito suspensivo, no caso de resultado positivo para os exames de que trata este artigo, nos termos das normas do Contran. (Redação dada pela Lei nº 14.071, de 2020) (Vigência) § 5º O resultado positivo no exame previsto no § 2º deste artigo acarretará ao condutor: (Redação dada pela Lei nº 14.599, de 2023) I - (VETADO); e (Incluído pela Lei nº 14.599, de 2023) II - a suspensão do direito de dirigir pelo período de 3 (três) meses, condicionado o levantamento da suspensão à inclusão no Renach de resultado negativo em novo exame, vedada a aplicação de outras penalidades, ainda que acessórias. (Incluído pela Lei nº 14.599, de 2023) § 6 o O resultado do exame somente será divulgado para o interessado e não poderá ser utilizado para fins estranhos ao disposto neste artigo ou no § 6 o do art. 168 da Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei n o 5.452, de 1 o de maio de 1943 . (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 7º O exame será realizado, em regime de livre concorrência, pelos laboratórios credenciados pelo órgão máximo executivo de trânsito da União, nos termos das normas do Contran, vedado aos entes públicos: (Redação dada pela Lei nº 14.440, de 2022) I - fixar preços para os exames; (Incluído pela Lei nº 13.103, de 2015) (Vigência) II - limitar o número de empresas ou o número de locais em que a atividade pode ser exercida; e (Incluído pela Lei nº 13.103, de 2015) (Vigência) III - estabelecer regras de exclusividade territorial. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 8º A não realização do exame previsto neste artigo acarretará ao condutor: (Incluído pela Lei nº 14.599, de 2023) I - nos casos de que trata o caput deste artigo, o impedimento de obter ou de renovar a Carteira Nacional de Habilitação até que seja realizado o exame com resultado negativo e a aplicação das sanções previstas no art. 165-B deste Código; e (Incluído pela Lei nº 14.599, de 2023) II - no caso do § 2º, a aplicação das sanções previstas no § 5º deste artigo e nos arts. 165-B e 165-D deste Código, conforme a irregularidade verificada. (Incluído pela Lei nº 14.599, de 2023) § 9º Compete ao órgão máximo executivo de trânsito da União comunicar aos condutores, por meio do sistema de notificação eletrônica de que trata o art. 282-A deste Código, o vencimento do prazo para a realização do exame com 30 (trinta) dias de antecedência, bem como as penalidades decorrentes da sua não realização. (Incluído pela Lei nº 14.599, de 2023) § 10. A exigência de comprovação de resultado negativo em exame toxicológico, prevista no caput deste artigo, aplica-se também como condição para a obtenção da primeira habilitação - permissão para dirigir - por condutores das categorias A e B. (Incluído pela Lei nº 15.153, de 2025) Vigência § 11. As clínicas médicas onde forem realizados os exames de aptidão física e mental poderão agregar às suas instalações, em ambiente físico próprio e segregado, a atividade de posto de coleta laboratorial devidamente contratada por laboratório credenciado pelo órgão máximo executivo de trânsito da União para a realização do exame toxicológico previsto no caput deste artigo. (Incluído pela Lei nº 15.153, de 2025) Vigência",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 148, §§ 6º e 7º: incluídos pela Lei nº 15.428/2026.",
+        "Art. 148-A, § 3º: revogado; §§ 10 e 11: incluídos pela Lei nº 15.153/2025 (partes vetadas, promulgadas pelo Congresso Nacional)."
+      ]
+    },
+    {
+      "article": "CTB, arts. 152, 154 e 158 (exame de direção e aprendizagem)",
+      "text": "Art. 152. O exame de direção veicular será realizado perante comissão integrada por 3 (três) membros designados pelo dirigente do órgão executivo local de trânsito. (Redação dada pela Lei nº 13.281, de 2016) (Vigência) § 1º Na comissão de exame de direção veicular, pelo menos um membro deverá ser habilitado na categoria igual ou superior à pretendida pelo candidato. § 2º Os militares das Forças Armadas e os policiais e bombeiros dos órgãos de segurança pública da União, dos Estados e do Distrito Federal que possuírem curso de formação de condutor ministrado em suas corporações serão dispensados, para a concessão do documento de habilitação, dos exames aos quais se houverem submetido com aprovação naquele curso, desde que neles sejam observadas as normas estabelecidas pelo Contran. (Redação dada pela Lei nº 13.281, de 2016) (Vigência) § 3 º O militar, o policial ou o bombeiro militar interessado na dispensa de que trata o § 2 º instruirá seu requerimento com ofício do comandante, chefe ou diretor da unidade administrativa onde prestar serviço, do qual constarão o número do registro de identificação, naturalidade, nome, filiação, idade e categoria em que se habilitou a conduzir, acompanhado de cópia das atas dos exames prestados. (Redação dada pela Lei nº 13.281, de 2016) (Vigência) § 4º (VETADO) Art. 154. Os veículos destinados à formação de condutores serão identificados por uma faixa amarela, de vinte centímetros de largura, pintada ao longo da carroçaria, à meia altura, com a inscrição AUTO-ESCOLA na cor preta. § 1º No veículo eventualmente utilizado para aprendizagem, quando autorizado para servir a esse fim, deverá ser afixada ao longo de sua carroçaria, à meia altura, faixa branca removível, de vinte centímetros de largura, com a inscrição AUTO-ESCOLA na cor preta. (Incluído pela Lei nº 14.921, de 2024) § 2º As idades máximas dos veículos destinados à formação de condutores nas categorias de habilitação de que trata o art. 143, não computado o ano de fabricação, serão de: (Incluído pela Lei nº 14.921, de 2024) I - 8 (oito) anos, para a categoria A; (Incluído pela Lei nº 14.921, de 2024) II - 12 (doze) anos, para a categoria B; (Incluído pela Lei nº 14.921, de 2024) III - 20 (vinte) anos, para as categorias C, D e E. (Incluído pela Lei nº 14.921, de 2024) Art. 158. A aprendizagem só poderá realizar-se: I - nos termos, horários e locais estabelecidos pelo órgão executivo de trânsito; II - acompanhado o aprendiz por instrutor autorizado. § 1º Além do aprendiz e do instrutor, o veículo utilizado na aprendizagem poderá conduzir apenas mais um acompanhante. (Renumerado do parágrafo único pela Lei nº 12.217, de 2010). § 2 o (Revogado pela Lei nº 14.071, de 2020) (Vigência)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 158, § 2º: revogado pela Lei nº 14.071/2020."
+      ]
+    },
+    {
+      "article": "CTB, arts. 159 e 160 (CNH e novos exames)",
+      "text": "Art. 159. A Carteira Nacional de Habilitação: (Redação dada pela Lei nº 15.428, de 2026) I - poderá ser emitida em meio físico ou digital, a critério do candidato ou do condutor; (Incluído pela Lei nº 15.428, de 2026) II - deverá conter fotografia, nome, número de inscrição no Cadastro de Pessoas Físicas (CPF) e demais requisitos estabelecidos pelo Contran; e (Incluído pela Lei nº 15.428, de 2026) III - terá fé pública e equivalerá a documento de identidade no território nacional. (Incluído pela Lei nº 15.428, de 2026) § 1º É obrigatório o porte da Permissão para Dirigir ou da Carteira Nacional de Habilitação quando o condutor estiver à direção do veículo. § 1º-A O porte do documento de habilitação será dispensado quando, no momento da fiscalização, for possível ter acesso ao sistema informatizado para verificar se o condutor está habilitado. (Incluído pela Lei nº 14.071, de 2020) (Vigência) § 2º (VETADO) § 3º A emissão de nova via da Carteira Nacional de Habilitação será regulamentada pelo CONTRAN. § 4º (VETADO) § 5º A Carteira Nacional de Habilitação e a Permissão para Dirigir somente terão validade para a condução de veículo quando apresentada em original. § 6º A identificação da Carteira Nacional de Habilitação expedida e a da autoridade expedidora serão registradas no RENACH. § 7º A cada condutor corresponderá um único registro no RENACH, agregando-se neste todas as informações. § 8º A renovação da validade da Carteira Nacional de Habilitação ou a emissão de uma nova via somente será realizada após quitação de débitos constantes do prontuário do condutor. § 9º (VETADO) § 10. A validade da Carteira Nacional de Habilitação está condicionada ao prazo de vigência do exame de aptidão física e mental. (Incluído pela Lei nº 9.602, de 1998) § 11. (Revogado). (Redação dada pela Lei nº 14.071, de 2020) (Vigência) § 12. Os órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal enviarão por meio eletrônico, com 30 (trinta) dias de antecedência, aviso de vencimento da validade da Carteira Nacional de Habilitação a todos os condutores cadastrados no Renach com endereço na respectiva unidade da Federação. (Incluído pela Lei nº 14.071, de 2020) (Vigência) Art. 160. O condutor condenado por delito de trânsito deverá ser submetido a novos exames para que possa voltar a dirigir, de acordo com as normas estabelecidas pelo CONTRAN, independentemente do reconhecimento da prescrição, em face da pena concretizada na sentença. § 1º Em caso de sinistro grave, o condutor nele envolvido poderá ser submetido aos exames exigidos neste artigo, a juízo da autoridade executiva estadual de trânsito, assegurada ampla defesa ao condutor. (Redação dada pela Lei nº 14.599, de 2023) § 2º No caso do parágrafo anterior, a autoridade executiva estadual de trânsito poderá apreender o documento de habilitação do condutor até a sua aprovação nos exames realizados.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 159, caput e incisos I a III: redação da Lei nº 15.428/2026."
+      ]
+    }
   ]
 }
