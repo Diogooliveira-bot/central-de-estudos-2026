@@ -162,7 +162,7 @@ export default async function middleware(request) {
   // The query token is exchanged once for a secure cookie and then removed
   // from the address bar so it is not forwarded as a Referer.
   if (PREVIEW_GUEST_ENABLED && url.searchParams.has(PREVIEW_GUEST_QUERY)) {
-    const entryPathAllowed = path === '/' || path === '/central-v119.html' || path === '/index.html' || path === '/content/transito/m01-preview.html';
+    const entryPathAllowed = path === '/' || path === '/central-v119.html' || path === '/index.html';
     const token = url.searchParams.get(PREVIEW_GUEST_QUERY) || '';
     if (request.method !== 'GET' || !entryPathAllowed || !(await previewTokenMatches(token))) {
       return previewForbidden();
