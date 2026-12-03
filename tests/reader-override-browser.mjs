@@ -9,7 +9,7 @@ import { chromium } from 'playwright';
 
 const root = resolve(new URL('..', import.meta.url).pathname);
 const mime = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png' };
-let cenario = { role: 'aluno', override: null };
+let cenario = { role: 'aluno', override: null, soParaId: null };
 const pedidosEdicao = [];
 const server = createServer(async (req, res) => {
   const u = new URL(req.url, 'http://x'); const p = u.pathname;
@@ -21,7 +21,7 @@ const server = createServer(async (req, res) => {
   if (p === '/api/content-editor') {
     if (req.method === 'GET' && u.searchParams.get('id')) {
       pedidosEdicao.push(u.searchParams.get('id'));
-      return json(cenario.override ? { exists: true, id: u.searchParams.get('id'), label: 'x', html: cenario.override.html, revision: 5, updatedAt: '2026-11-20T12:00:00Z', baseGen: cenario.override.baseGen } : { exists: false });
+      return json(cenario.override && (!cenario.soParaId || cenario.soParaId === u.searchParams.get('id')) ? { exists: true, id: u.searchParams.get('id'), label: 'x', html: cenario.override.html, revision: 5, updatedAt: '2026-11-20T12:00:00Z', baseGen: cenario.override.baseGen } : { exists: false });
     }
     return json({});
   }
@@ -35,7 +35,7 @@ const browser = await chromium.launch({ headless: true, args: ['--no-sandbox'] }
 const MARCA = 'TEXTO-DA-EDICAO-SALVA';
 const edicao = (baseGen) => ({ html: `<h2>Edição antiga</h2><p>Exigência Significado O que impede ${MARCA}</p>`, baseGen });
 
-async function abrirRevisaoPenal(ctx, nome) {
+async function abrirRevisaoPenal(ctx, nome, botao = 'Revisar conteúdo') {
   const page = await ctx.newPage(); const erros = []; page.on('pageerror', (e) => erros.push(e.message));
   await page.goto(`${base}/central-v119.html?view=home`);
   await page.waitForFunction(() => document.documentElement.dataset.centralReady === 'true', { timeout: 60000 }); await page.waitForTimeout(1500);
@@ -43,7 +43,7 @@ async function abrirRevisaoPenal(ctx, nome) {
   await page.locator('#subjects .subject, [data-study-open-subject]').filter({ hasText: 'Direito Penal' }).first().click();
   await page.waitForSelector('.bc-focus-module-card', { timeout: 20000 });
   await page.locator('.bc-focus-module-card').first().click(); await page.waitForTimeout(2500);
-  await page.locator('button:visible', { hasText: 'Revisar conteúdo' }).first().click();
+  await page.locator('button:visible', { hasText: botao }).first().click();
   await page.waitForSelector('#bcNativeReaderOverlay .bc-native-article h2', { timeout: 20000 });
   await page.waitForFunction(() => document.getElementById('bcNativeReaderOverlay')?.dataset.bcStandard === '1', { timeout: 8000 });
   await page.waitForTimeout(1800); // dá tempo da edição do servidor chegar
@@ -52,7 +52,7 @@ async function abrirRevisaoPenal(ctx, nome) {
 const estado = (page) => page.evaluate((marca) => {
   const a = document.querySelector('#bcNativeReaderOverlay .bc-native-article');
   return { tabelas: a.querySelectorAll('table').length, marca: a.textContent.includes(marca), titulo: document.querySelector('#bcNativeReaderOverlay .bc-native-reader-title b').textContent,
-    locais: Array.from({ length: localStorage.length }, (_, i) => localStorage.key(i)).filter((k) => /^base-completa:block-editor:v[23]:/.test(k)), toast: document.querySelector('.bc-block-toast')?.textContent || '' };
+    locais: Array.from({ length: localStorage.length }, (_, i) => localStorage.key(i)).filter((k) => /^base-completa:block-editor:v[23]:/.test(k)), toast: window.__toast || document.querySelector('.bc-block-toast')?.textContent || '' };
 }, MARCA);
 
 try {
@@ -91,10 +91,25 @@ try {
   // 4) quem edita é avisado quando a edição salva é anterior à atualização do conteúdo
   cenario = { role: 'admin', override: edicao(0) };
   ctx = await browser.newContext({ viewport, screen: viewport, hasTouch: true, serviceWorkers: 'block' });
+  // o aviso some em ~2 s; guardamos o texto assim que aparece para o teste não depender da velocidade da máquina
+  await ctx.addInitScript(() => { new MutationObserver(() => { const t = document.querySelector('.bc-block-toast'); if (t && t.textContent) window.__toast = t.textContent; }).observe(document, { childList: true, subtree: true, characterData: true }); });
   ({ page } = await abrirRevisaoPenal(ctx, 'admin-antiga'));
   e = await estado(page);
   assert.equal(e.marca, false, 'também para quem edita, vale o conteúdo novo');
   assert.match(e.toast, /edição salva em .* anterior à atualização/, 'aviso para quem edita');
+  await ctx.close();
+  // 5) uma edição salva na REVISÃO não pode aparecer na TEORIA COMPLETA do mesmo módulo (e vice-versa)
+  cenario = { role: 'aluno', override: edicao(1), soParaId: null }; pedidosEdicao.length = 0;
+  ctx = await browser.newContext({ viewport, screen: viewport, hasTouch: true, serviceWorkers: 'block' });
+  ({ page } = await abrirRevisaoPenal(ctx, 'rev'));
+  const idRevisao = [...new Set(pedidosEdicao)][0]; assert.ok(idRevisao);
+  assert.equal((await estado(page)).marca, true, 'a edição vale na revisão');
+  await page.close();
+  cenario.soParaId = idRevisao; pedidosEdicao.length = 0;
+  ({ page } = await abrirRevisaoPenal(ctx, 'completo', 'Estudar conteúdo'));
+  const idCompleto = [...new Set(pedidosEdicao)][0];
+  assert.notEqual(idCompleto, idRevisao, 'revisão e completo usam chaves de edição diferentes');
+  assert.equal((await estado(page)).marca, false, 'a edição da revisão NÃO aparece na teoria completa');
   await ctx.close();
   console.log('ok: leitor do Penal: edição antiga ignorada, atual aplicada, cópia velha limpa, chave estável, aviso a editores');
 } finally { await browser.close(); server.close(); }
