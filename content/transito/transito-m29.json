@@ -1,0 +1,556 @@
+{
+  "id": "ctb-29",
+  "uid": "transito-ctb-29",
+  "title": "Fiscalização do tempo de direção",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao5252015.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-525-de-29-de-abril-de-2015",
+    "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=5322"
+  ],
+  "legalScope": {
+    "articles": [
+      "67-A–67-E",
+      "230, XXIII"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "525/2015",
+        "status": "Em vigor no catálogo consolidado consultado; aplicar CTB após ADI 5322",
+        "subject": "tempo de direção/descanso",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-525-de-29-de-abril-de-2015"
+      }
+    ],
+    "note": "Conferidos CTB arts. 67-A–67-E e 230, XXIII e §1º; Res. CONTRAN 525/2015, arts. 1º–11 e Anexo I (registro de jornada/tempo), situação no catálogo oficial e limites de aplicação após ADI 5.322; acórdão de mérito, embargos e modulação do STF (efeitos ex nunc desde 12/07/2023 nas disposições invalidadas). A distinção entre fiscalização administrativa de trânsito e efeitos trabalhistas foi mantida. Revisão jurídica e pedagógica M29 concluída em 01/12/2026."
+  },
+  "review": [
+    {
+      "id": "ctb-29-cap-01",
+      "title": "Quem se submete e limites de direção",
+      "html": "<section><h3>Quem se submete e limites de direção</h3><p>O CTB regula o tempo de direção de motorista profissional no transporte rodoviário de carga e de passageiros. A Resolução CONTRAN nº 525/2015 detalha a fiscalização também para transporte escolar, para veículos de passageiros com mais de dez lugares e para veículos de carga com PBT superior a 4.536 kg. Pelo art. 10 da Res. 525, os efeitos dos incisos I, II, III e V do art. 3º dependem da publicação das relações de trechos de que trata o art. 8º e valem para os trechos delas constantes; nos primeiros 180 dias de sujeição do trecho, a fiscalização é meramente informativa e educativa.</p><p>Em ambos os transportes — de carga e coletivo de passageiros — é vedado dirigir por mais de 5h30 ininterruptas. Na carga, observam-se 30 minutos de descanso dentro de cada período de 6 horas; no transporte rodoviário de passageiros, 30 minutos a cada 4 horas. O fracionamento deve seguir o art. 67-C do CTB. Não confunda tempo efetivamente ao volante, jornada de trabalho, pausa e descanso: são medidas relacionadas, mas não idênticas.</p><p><strong>Para guardar:</strong> primeiro identifique a atividade e o veículo; depois aplique o limite correspondente.</p></section>",
+      "references": "CTB, arts. 67-A–67-E e 230, XXIII; Res. CONTRAN 525/2015, art. 1º e art. 3º, no que compatível após ADI 5.322; STF, ADI 5.322 e embargos."
+    },
+    {
+      "id": "ctb-29-cap-02",
+      "title": "Registro, fiscalização e prova",
+      "html": "<section><h3>Registro, fiscalização e prova</h3><p>A fiscalização pode conferir registrador de velocidade e tempo, diário de bordo, papeleta, ficha de trabalho ou meio eletrônico admitido. O importante é reconstruir o período: início/fim da direção, pausas, deslocamentos e justificativas.</p><p>Congestionamento, semáforo e sinalização são interrupções involuntárias; não as transforme automaticamente em intervalo de descanso. A Res. 525 define descanso como o período em que o motorista efetivamente cumpre a pausa e prevê meios para comprová-la.</p><p><strong>Exemplo:</strong> o veículo parado em fila pode deixar de avançar, mas isso sozinho não prova que o motorista usufruiu o descanso regulamentar.</p><p><strong>Para guardar:</strong> dado de tacógrafo ajuda, mas deve ser lido junto do meio de controle e do período fiscalizado.</p></section>",
+      "references": "CTB arts. 67-C, 67-E e 230, XXIII; Res. 525/2015; STF ADI 5322."
+    },
+    {
+      "id": "ctb-29-cap-03",
+      "title": "Espera, descanso e situações excepcionais",
+      "html": "<section><h3>Espera, descanso e situações excepcionais</h3><p>Tempo de espera por carga/descarga ou fiscalização e tempo efetivo de direção são categorias diferentes. O texto compilado do CTB traz a anotação “Vide ADI 5322” no art. 67-C, § 3º (descanso de 11 horas a cada 24 horas, que pode ser fracionado e usufruído no veículo). O alcance do julgamento e seus efeitos no tempo devem ser conferidos no acórdão, nos embargos e na ata antes de aplicar essa regra.</p><p>Para fiscalização de trânsito, continue a verificar CTB arts. 67-A a 67-E e Res. 525/2015: não transfira automaticamente toda consequência trabalhista para o enquadramento administrativo. A extensão excepcional da direção só é admitida nas condições legais, diante da falta de local seguro e para alcançar ponto que ofereça segurança; não serve como prorrogação planejada.</p><p><strong>Para guardar:</strong> classifique o fato no regime certo, confira a data relevante e trate a exceção como pontual.</p></section>",
+      "references": "CTB art. 67-C; Res. 525/2015; STF ADI 5322 (acórdão e modulação)."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-29-cap-01",
+      "title": "1. Quem se submete e limites de direção",
+      "html": "<section><h3>Quem se submete e limites de direção</h3><p>CTB arts. 67-A, 67-C e 67-E (os arts. 67-B e 67-D foram vetados), com redação ou inclusão pela Lei 13.103/15, estabelecem campo de aplicação, tempo de direção, descanso e deveres. Para carga e para transporte rodoviário coletivo de passageiros: limite de 5h30 de direção ininterrupta. A pausa difere: carga, 30 minutos dentro de cada 6 horas; passageiros, 30 minutos a cada 4 horas. O fracionamento segue os limites e condições do art. 67-C. O período diário de descanso é disciplinado no art. 67-C, com fracionamento e parcela ininterrupta; o § 3º desse artigo traz, no texto compilado do CTB, a anotação “Vide ADI 5322”. A aplicação deve respeitar o inteiro teor e os efeitos temporais da decisão do STF e a legislação superveniente.</p></section><section data-audit-module=\"29\" data-audit-part=\"0\"><h4>Limites de direção e descanso do CTB</h4><div class=\"table-responsive\"><table><thead><tr><th>Atividade</th><th>Direção contínua</th><th>Intervalo</th></tr></thead><tbody><tr><td>Transporte rodoviário de cargas</td><td>Até 5h30 ininterruptas</td><td>30 minutos dentro de cada 6 horas; fracionamento na forma do art. 67-C.</td></tr><tr><td>Transporte rodoviário coletivo de passageiros</td><td>Até 5h30 ininterruptas</td><td>30 minutos a cada 4 horas; fracionamento na forma do art. 67-C.</td></tr></tbody></table></div><p>O art. 67-A define os condutores alcançados (motoristas profissionais de transporte rodoviário coletivo de passageiros e de cargas); o art. 67-C regula períodos de direção e descanso; o art. 67-E trata do controle e do registro do tempo (os arts. 67-B e 67-D foram vetados). A jornada não se mede apenas pelo horário de tacógrafo: o registro pode coexistir com ficha/papeleta e dados eletrônicos regulamentares, e cada interrupção precisa ser classificada corretamente.</p><p>Quanto à ADI 5.322, o texto compilado do CTB traz a anotação “Vide ADI 5322” no art. 67-C, § 3º; o alcance do julgamento e seus efeitos no tempo devem ser conferidos no acórdão, nos embargos e na ata. Essa decisão deve ser distinguida da fiscalização administrativa de trânsito, que continua submetida ao CTB, arts. 67-A–67-E, e à Res. 525/2015 no que vigente e compatível.</p><p><strong>Referências oficiais:</strong> CTB, arts. 67-A–67-E e 230, XXIII; Res. CONTRAN 525/2015, naquilo que permanecer vigente e compatível; <a href=\"https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=5322\">STF, ADI 5.322 e embargos</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-525-de-29-de-abril-de-2015\">Res. CONTRAN 525/2015</a>.</p></section>",
+      "references": "CTB arts. 67-A–67-E; Lei 13.103/2015; STF ADI 5322; Res. 525/2015."
+    },
+    {
+      "id": "ctb-29-cap-02",
+      "title": "2. Registro, fiscalização e prova",
+      "html": "<section><h3>Registro, fiscalização e prova</h3><p>A Res. 525/2015 disciplina procedimento de fiscalização e meios de comprovação para as categorias abrangidas pelo art. 1º. O índice oficial a lista em vigor; a aplicação deve respeitar o CTB vigente e não confundir a ADI 5.322 com o enquadramento administrativo. Segundo o art. 10, os incisos I, II, III e V do art. 3º só produzem efeitos a partir da publicação das relações de trechos de que trata o art. 8º, para os trechos delas constantes; nos primeiros 180 dias de sujeição do trecho, a fiscalização é meramente informativa e educativa. O art. 230, XXIII, tipifica inobservância do tempo de direção/descanso com penalidade própria. Registrar período fiscalizado, veículo, condutor, documento ou dado eletrônico, início/fim e interrupções. O ônus de controle atribuído ao motorista não dispensa descrição verificável do fato pelo agente.</p></section><section data-audit-module=\"29\" data-audit-part=\"1\"><h4>Meios de prova e responsabilidades</h4><p>O art. 67-E atribui ao motorista o controle e o registro do tempo de direção e descanso; empregador/transportador têm deveres próprios de organização. O agente pode utilizar registrador, diário de bordo, papeleta, ficha de trabalho ou meio eletrônico admitido, confrontando intervalos e deslocamentos. Divergência ou lacuna precisa ser descrita com período e dado que a sustenta; a ausência de um suporte não demonstra automaticamente que houve excesso de direção.</p><p>O art. 230, XXIII, tipifica conduzir veículo de carga ou coletivo de passageiros sem respeitar os tempos de direção/descanso. Deve-se verificar categoria do veículo, uso/atividade, período e regra temporal aplicável, além de considerar as exceções legais. O §1º do art.230 determina agravamento da classificação para grave em reincidência no período de 12 meses, nos termos do dispositivo.</p><p><strong>Referências oficiais:</strong> CTB, arts. 67-A–67-E, 230, XXIII e §1º; Res. CONTRAN 525/2015 consolidada.</p></section>",
+      "references": "CTB arts. 67-C, 67-E e 230, XXIII; Res. 525/2015; STF ADI 5322."
+    },
+    {
+      "id": "ctb-29-cap-03",
+      "title": "3. Espera, descanso e situações excepcionais",
+      "html": "<section><h3>Espera, descanso e situações excepcionais</h3><p>O art. 67-C, § 3º, do CTB traz a anotação “Vide ADI 5322”; para o alcance do julgamento, aplicar o acórdão, a ata e os efeitos temporais da decisão. O CTB admite extensão excepcional apenas nos termos do art. 67-C, diante das condições ali descritas e sem comprometimento da segurança. Em fiscalização rodoviária, avaliar registros, situação de risco, ponto de parada e justificativa; não converter exceção em regra. A 525/15 é ato procedimental, subordinado ao CTB e ao controle de constitucionalidade.</p></section><section data-audit-module=\"29\" data-audit-part=\"2\"><h4>Espera e casos excepcionais</h4><p>Tempo de espera é o período em que o motorista aguarda carga/descarga ou fiscalização em barreira, nos termos da legislação trabalhista própria. A ADI 5.322 deve ser consultada no acórdão e nos embargos para saber em que medida a regra sobre descanso e espera permanece aplicável. Isso não apaga a distinção técnica entre atividade de direção, descanso e espera para fins do CTB; exige apenas que o conteúdo identifique o regime jurídico e os efeitos da decisão.</p><p>A extensão excepcional do tempo de direção só cabe nas condições do art. 67-C: inexistência de local seguro para parar e possibilidade de alcançar ponto seguro, sem comprometer a segurança viária. É exceção operacional, não prorrogação planejada. Em fiscalização, registre risco, ponto de parada disponível e dados do controle. Os efeitos no tempo da ADI 5.322 devem ser conferidos no acórdão e na ata do julgamento; não use isso para apagar os limites de direção do CTB.</p><p><strong>Referências oficiais:</strong> CTB, art.67-C; STF, ADI 5.322 (acórdão e ata); Res. CONTRAN 525/2015 no que compatível.</p></section>",
+      "references": "CTB art. 67-C; Res. 525/2015; STF ADI 5322 (acórdão e modulação)."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M29",
+    "items": [
+      {
+        "id": "ctb-29-check-1",
+        "prompt": "Qual a regra-base de direção contínua para transporte de carga?",
+        "answer": "Não dirigir por mais de 5h30 ininterruptas; observar descanso dentro do ciclo de 6 horas nos termos do art. 67-C."
+      },
+      {
+        "id": "ctb-29-check-2",
+        "prompt": "Que fontes podem comprovar tempo de direção e descanso?",
+        "answer": "Tacógrafo, diário de bordo, papeleta/ficha ou meio eletrônico regulamentado, conforme CTB e Res. 525/2015, com registros aptos a auditoria."
+      },
+      {
+        "id": "ctb-29-check-3",
+        "prompt": "Como a ADI 5322 afeta a análise de tempo de espera e repouso?",
+        "answer": "A decisão afastou disposições sobre exclusão do tempo de espera e repouso com veículo em movimento/fracionamentos incompatíveis; aplica-se o acórdão e seus efeitos."
+      }
+    ]
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m29-rg-01",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-01",
+        "subject": "Limite de direção ininterrupta",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um motorista profissional conduz veículo de transporte rodoviário de cargas. Pelo art. 67-C do CTB, é vedado a ele dirigir por mais de cinco horas e meia ininterruptas.",
+        "answer": true,
+        "comment": "Certo. O art. 67-C, caput, veda ao motorista profissional dirigir por mais de 5 horas e meia ininterruptas veículos de transporte rodoviário coletivo de passageiros ou de transporte rodoviário de cargas. O mesmo limite consta do art. 3º, I, da Resolução 525/2015.",
+        "legalBasis": "CTB, art. 67-C, caput; Resolução CONTRAN nº 525/2015, art. 3º, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, caput; Resolução CONTRAN nº 525/2015, art. 3º, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-rg-02",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-01",
+        "subject": "Descanso no transporte de carga",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Na condução de veículo de transporte rodoviário de cargas, o CTB manda observar 30 minutos de descanso dentro de cada 4 horas, sendo facultado o fracionamento do descanso e do tempo de direção.",
+        "answer": false,
+        "comment": "Errado. Na condução de veículo de transporte de carga, o § 1º do art. 67-C manda observar 30 minutos de descanso dentro de cada 6 horas. O intervalo de 30 minutos a cada 4 horas é o do transporte rodoviário de passageiros (§ 1º-A).",
+        "legalBasis": "CTB, art. 67-C, §§ 1º e 1º-A.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, §§ 1º e 1º-A.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-rg-03",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-02",
+        "subject": "Interrupções involuntárias",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um caminhão fica parado em engarrafamento por 30 minutos. Pela Resolução 525/2015, esse período conta automaticamente como intervalo de descanso do motorista, por ele estar sem avançar.",
+        "answer": false,
+        "comment": "Errado. O art. 1º, parágrafo único, III, define intervalo de descanso como o período em que o condutor efetivamente cumpre o descanso, comprovado pelos meios do art. 2º, e não computa as interrupções involuntárias, como engarrafamentos, semáforo e sinalização de trânsito.",
+        "legalBasis": "Resolução CONTRAN nº 525/2015, art. 1º, parágrafo único, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 525/2015, art. 1º, parágrafo único, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-rg-04",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-01",
+        "subject": "Descanso no transporte de passageiros",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Na condução de veículo rodoviário de passageiros, devem ser observados 30 minutos de descanso a cada 4 horas, sendo facultado o fracionamento do descanso e do tempo de direção.",
+        "answer": true,
+        "comment": "Certo. O § 1º-A do art. 67-C dispõe que, no veículo rodoviário de passageiros, serão observados 30 minutos para descanso a cada 4 horas, facultado o fracionamento do descanso e do tempo de direção. A regra é repetida no art. 3º, III, da Resolução 525/2015.",
+        "legalBasis": "CTB, art. 67-C, § 1º-A; Resolução CONTRAN nº 525/2015, art. 3º, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 1º-A; Resolução CONTRAN nº 525/2015, art. 3º, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-rg-05",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-02",
+        "subject": "Controle do tempo de direção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O motorista profissional é o responsável por controlar e registrar o tempo de condução do art. 67-C, com vistas à sua estrita observância, e o controle pode ser feito por registrador instantâneo inalterável de velocidade e tempo.",
+        "answer": true,
+        "comment": "Certo. O art. 67-E atribui ao motorista profissional a responsabilidade de controlar e registrar o tempo de condução. O § 2º admite o controle por registrador instantâneo inalterável, diário de bordo, papeleta, ficha de trabalho externo ou meios eletrônicos, conforme norma do Contran.",
+        "legalBasis": "CTB, art. 67-E, caput e § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, caput e § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-rg-06",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-02",
+        "subject": "Meios de fiscalização",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Pela Resolução 525/2015, a ficha de trabalho do motorista autônomo e o diário de bordo são os meios preferenciais de fiscalização, e o disco ou fita diagrama do registrador só é analisado se faltar documento.",
+        "answer": false,
+        "comment": "Errado. O art. 2º, § 1º, determina o inverso: a fiscalização pelos documentos dos incisos II e III (diário de bordo, papeleta, ficha de trabalho externo e ficha do autônomo) só é feita quando for impossível comprovar pelo disco ou fita diagrama do registrador do próprio veículo.",
+        "legalBasis": "Resolução CONTRAN nº 525/2015, art. 2º, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 525/2015, art. 2º, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-rg-07",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-03",
+        "subject": "Conceito de tempo de direção",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um motorista aguarda a liberação da carga em um terminal, com o veículo parado. Para o CTB, esse tempo de espera conta como tempo de direção, porque faz parte da jornada de trabalho.",
+        "answer": false,
+        "comment": "Errado. O art. 67-C, § 4º, entende como tempo de direção ou de condução apenas o período em que o condutor estiver efetivamente ao volante, em curso entre a origem e o destino. A espera com o veículo parado não é tempo de direção; jornada e direção são medidas distintas.",
+        "legalBasis": "CTB, art. 67-C, § 4º; Resolução CONTRAN nº 525/2015, art. 1º, parágrafo único, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 4º; Resolução CONTRAN nº 525/2015, art. 1º, parágrafo único, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-rg-08",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-03",
+        "subject": "Extensão excepcional do tempo",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Em situação excepcional de inobservância justificada, devidamente registrada, o tempo de direção pode ser elevado pelo período necessário para o condutor, o veículo e a carga chegarem a lugar que ofereça segurança, sem comprometer a segurança rodoviária.",
+        "answer": true,
+        "comment": "Certo. É a regra do § 2º do art. 67-C, repetida no art. 3º, IV, da Resolução 525/2015. A elevação do tempo de direção é exceção, depende de justificativa e registro e é limitada ao necessário para alcançar local seguro, sem comprometer a segurança rodoviária.",
+        "legalBasis": "CTB, art. 67-C, § 2º; Resolução CONTRAN nº 525/2015, art. 3º, IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 2º; Resolução CONTRAN nº 525/2015, art. 3º, IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-rg-09",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-02",
+        "subject": "Guarda dos dados do registrador",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Quanto às informações gravadas no registrador instantâneo inalterável de velocidade e tempo do veículo, o CTB atribui ao transportador, e não ao condutor, a responsabilidade pela guarda, pela preservação e pela exatidão dessas informações.",
+        "answer": false,
+        "comment": "Errado. O art. 67-E, § 4º, dispõe que a guarda, a preservação e a exatidão das informações contidas no equipamento registrador instantâneo inalterável de velocidade e de tempo são de responsabilidade do condutor. O § 3º acrescenta que o equipamento deve funcionar de forma independente de qualquer interferência do condutor quanto aos dados registrados.",
+        "legalBasis": "CTB, art. 67-E, §§ 3º e 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, §§ 3º e 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-rg-10",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-03",
+        "subject": "Pontos de parada e descanso",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O órgão competente da União, ou a autoridade do ente federado com circunscrição sobre a via, deve publicar e revisar periodicamente a relação dos pontos de parada e de descanso para motoristas de cargas, indicando as vagas de estacionamento de cada localidade.",
+        "answer": true,
+        "comment": "Certo. O art. 67-C, § 9º, incluído pela Lei 14.440/2022, impõe ao órgão competente da União ou, conforme o caso, à autoridade do ente com circunscrição sobre a via publicar e revisar periodicamente a relação dos espaços destinados a pontos de parada e de descanso dos motoristas profissionais de transporte rodoviário de cargas, indicando o número de vagas disponíveis em cada localidade.",
+        "legalBasis": "CTB, art. 67-C, § 9º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 9º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m29-cc-01",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-01",
+        "subject": "Descanso diário",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Dentro de qualquer período de 24 horas, o condutor de veículo de transporte rodoviário de cargas ou coletivo de passageiros é obrigado, pelo art. 67-C do CTB, a observar o mínimo de 11 horas de descanso.",
+        "answer": true,
+        "comment": "Certo. O § 3º do art. 67-C obriga o condutor a observar, dentro do período de 24 horas, o mínimo de 11 horas de descanso. A mesma obrigação consta do art. 3º, V, da Resolução 525/2015, e seu descumprimento leva à retenção do veículo por 11 horas (art. 6º, § 1º, II). Neste ponto vale apenas o mínimo diário; o fracionamento do descanso tem regra própria.",
+        "legalBasis": "CTB, art. 67-C, § 3º; Resolução CONTRAN nº 525/2015, art. 3º, V.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 3º; Resolução CONTRAN nº 525/2015, art. 3º, V.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-cc-02",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-01",
+        "subject": "Início de viagem",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O § 6º do art. 67-C permite ao condutor iniciar a viagem antes de completar o intervalo de descanso de 11 horas, desde que cumpra o restante durante o percurso.",
+        "answer": false,
+        "comment": "Errado. O § 6º do art. 67-C dispõe que o condutor somente iniciará uma viagem após o cumprimento integral do intervalo de descanso previsto no § 3º, ou seja, o das 11 horas. Não há previsão de cumprir o restante durante o percurso.",
+        "legalBasis": "CTB, art. 67-C, § 6º; Resolução CONTRAN nº 525/2015, art. 3º, VIII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 6º; Resolução CONTRAN nº 525/2015, art. 3º, VIII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-cc-03",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-02",
+        "subject": "Infração do art. 230, XXIII",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Conduzir veículo de carga ou coletivo de passageiros em desacordo com as condições do art. 67-C, quanto ao tempo ao volante e aos intervalos de descanso, é infração média, com multa e retenção do veículo para cumprimento do descanso aplicável.",
+        "answer": true,
+        "comment": "Certo. O art. 230, XXIII, classifica a infração como média, com penalidade de multa e medida administrativa de retenção do veículo para cumprimento do tempo de descanso aplicável. A redação foi dada pela Lei 13.103/2015.",
+        "legalBasis": "CTB, art. 230, XXIII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 230, XXIII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-cc-04",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-02",
+        "subject": "Reincidência no art. 230, XXIII",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Se o condutor cometeu a mesma infração do inciso XXIII do art. 230 nos últimos 12 meses, a infração é convertida automaticamente em gravíssima.",
+        "answer": false,
+        "comment": "Errado. O § 1º do art. 230 converte automaticamente a penalidade do inciso XXIII em infração grave, e não gravíssima, quando o condutor cometeu infração igual nos últimos 12 meses.",
+        "legalBasis": "CTB, art. 230, XXIII e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 230, XXIII e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-cc-05",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-02",
+        "subject": "Ficha de trabalho do autônomo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O motorista profissional autônomo deve portar a ficha de trabalho das últimas 48 horas, para a fiscalização do tempo de direção e do intervalo de descanso.",
+        "answer": false,
+        "comment": "Errado. O art. 2º, § 2º, da Resolução 525/2015 exige que o motorista profissional autônomo porte a ficha de trabalho das últimas 24 horas, e não 48. A ficha serve de meio de fiscalização quando não for possível comprovar pelo registrador do veículo (§ 1º).",
+        "legalBasis": "Resolução CONTRAN nº 525/2015, art. 2º, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 525/2015, art. 2º, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-cc-06",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-02",
+        "subject": "Condutor estrangeiro",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Em se tratando de condutor estrangeiro autuado pelo art. 230, XXIII, a liberação do veículo fica condicionada ao pagamento ou ao depósito, judicial ou administrativo, da multa.",
+        "answer": true,
+        "comment": "Certo. O § 2º do art. 230, incluído pela Lei 13.103/2015, condiciona a liberação do veículo, quando o condutor for estrangeiro, ao pagamento ou ao depósito, judicial ou administrativo, da multa. É regra específica para o condutor estrangeiro.",
+        "legalBasis": "CTB, art. 230, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 230, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-cc-07",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-03",
+        "subject": "Retenção por descumprir o descanso diário",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Pela Resolução 525/2015, o desrespeito ao descanso de 11 horas do art. 3º, V, sujeita o infrator à retenção do veículo pelo período de 11 horas.",
+        "answer": true,
+        "comment": "Certo. O art. 6º, § 1º, II, prevê a retenção do veículo por desrespeito ao inciso V do art. 3º pelo período de 11 horas. Pelo inciso I, o desrespeito aos incisos II e III do art. 3º gera retenção de 30 minutos.",
+        "legalBasis": "Resolução CONTRAN nº 525/2015, art. 6º, § 1º, I e II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 525/2015, art. 6º, § 1º, I e II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-cc-08",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-01",
+        "subject": "Ordem do transportador",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Apenas o motorista é responsável por observar o descanso: o transportador de cargas ou de passageiros pode ordenar que ele conduza o veículo sem ter cumprido o intervalo de descanso antes da viagem.",
+        "answer": false,
+        "comment": "Errado. O § 7º do art. 67-C proíbe que transportador de cargas ou coletivo de passageiros, embarcador, consignatário e outros agentes ordenem a qualquer motorista a seu serviço, ainda que subcontratado, que conduza o veículo sem a observância do descanso antes da viagem.",
+        "legalBasis": "CTB, art. 67-C, § 7º; Resolução CONTRAN nº 525/2015, art. 3º, IX.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 7º; Resolução CONTRAN nº 525/2015, art. 3º, IX.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-cc-09",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-03",
+        "subject": "Liberação para descanso",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Havendo local apropriado para descanso nas proximidades, o agente pode liberar o veículo para o descanso nesse local, mediante recolhimento da CNH, devolvida só depois do período de descanso.",
+        "answer": false,
+        "comment": "Errado. O art. 6º, § 4º, da Resolução 525/2015 prevê o recolhimento do CRLV (CLA), que é devolvido somente depois de decorrido o período de descanso, e não da CNH. O agente pode liberar o veículo para cumprir o descanso em local apropriado nas proximidades.",
+        "legalBasis": "Resolução CONTRAN nº 525/2015, art. 6º, § 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 525/2015, art. 6º, § 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m29-cc-10",
+        "moduleId": "ctb-29",
+        "chapterId": "ctb-29-cap-03",
+        "subject": "Pontos de parada indisponíveis",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O motorista de transporte rodoviário de cargas que não observar os períodos de direção e de descanso, por situação excepcional de indisponibilidade de pontos de parada na rota ou de vagas, não fica sujeito às penalidades do CTB.",
+        "answer": true,
+        "comment": "Certo. O art. 67-E, § 1º-A, afasta as penalidades para o motorista de transporte rodoviário de cargas que não observar os períodos quando ocorrer a situação excepcional do § 8º do art. 67-C, justificada por indisponibilidade de pontos de parada e descanso na rota ou exaurimento das vagas. Cabe ao Contran regulamentar.",
+        "legalBasis": "CTB, art. 67-E, § 1º-A; art. 67-C, § 8º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, § 1º-A; art. 67-C, § 8º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 67-A e 67-C (alcance e tempos de direção e descanso)",
+      "text": "Art. 67-A. O disposto neste Capítulo aplica-se aos motoristas profissionais: (Redação dada pela Lei nº 13.103, de 2015) (Vigência) I - de transporte rodoviário coletivo de passageiros; (Incluído pela Lei nº 13.103, de 2015) (Vigência) II - de transporte rodoviário de cargas. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 1º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) (Vigência) § 2º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) (Vigência) § 3º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) (Vigência) § 4º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) (Vigência) § 5º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) (Vigência) § 6º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) (Vigência) § 7º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) (Vigência) § 8º (VETADO). (Incluído Lei nº 12.619, de 2012) (Vigência) Art. 67-B. (VETADO). (Incluído Lei nº 12.619, de 2012) (Vigência) Art. 67-C. É vedado ao motorista profissional dirigir por mais de 5 (cinco) horas e meia ininterruptas veículos de transporte rodoviário coletivo de passageiros ou de transporte rodoviário de cargas. (Redação dada pela Lei nº 13.103, de 2015) (Vigência) § 1º Serão observados 30 (trinta) minutos para descanso dentro de cada 6 (seis) horas na condução de veículo de transporte de carga, sendo facultado o seu fracionamento e o do tempo de direção desde que não ultrapassadas 5 (cinco) horas e meia contínuas no exercício da condução. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 1º-A. Serão observados 30 (trinta) minutos para descanso a cada 4 (quatro) horas na condução de veículo rodoviário de passageiros, sendo facultado o seu fracionamento e o do tempo de direção. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 2º Em situações excepcionais de inobservância justificada do tempo de direção, devidamente registradas, o tempo de direção poderá ser elevado pelo período necessário para que o condutor, o veículo e a carga cheguem a um lugar que ofereça a segurança e o atendimento demandados, desde que não haja comprometimento da segurança rodoviária. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 3º O condutor é obrigado, dentro do período de 24 (vinte e quatro) horas, a observar o mínimo de 11 (onze) horas de descanso, que podem ser fracionadas, usufruídas no veículo e coincidir com os intervalos mencionados no § 1º, observadas no primeiro período 8 (oito) horas ininterruptas de descanso. (Incluído pela Lei nº 13.103, de 2015) (Vigência) (Vide ADI 5322) § 4º Entende-se como tempo de direção ou de condução apenas o período em que o condutor estiver efetivamente ao volante, em curso entre a origem e o destino. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 5º Entende-se como início de viagem a partida do veículo na ida ou no retorno, com ou sem carga, considerando-se como sua continuação as partidas nos dias subsequentes até o destino. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 6º O condutor somente iniciará uma viagem após o cumprimento integral do intervalo de descanso previsto no § 3º deste artigo. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 7º Nenhum transportador de cargas ou coletivo de passageiros, embarcador, consignatário de cargas, operador de terminais de carga, operador de transporte multimodal de cargas ou agente de cargas ordenará a qualquer motorista a seu serviço, ainda que subcontratado, que conduza veículo referido no caput sem a observância do disposto no § 6º. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 8º Regulamentação do Contran definirá as situações excepcionais de inobservância justificada do tempo de direção e de descanso pelos motoristas profissionais condutores de veículos ou composições de transporte rodoviário de cargas justificadas por indisponibilidade de pontos de parada e de descanso na rota programada para a viagem ou por exaurimento das vagas de estacionamento neles disponíveis. (Redação dada pela Lei nº 14.599, de 2023) § 9º O órgão competente da União ou, conforme o caso, a autoridade do ente da Federação com circunscrição sobre a via publicará e revisará, periodicamente, relação dos espaços destinados a pontos de parada e de descanso disponibilizados aos motoristas profissionais condutores de veículos ou composições de transporte rodoviário de cargas, especialmente entre os previstos no art. 10 da Lei nº 13.103, de 2 de março de 2015, indicando o número de vagas de estacionamento disponíveis em cada localidade. (Incluído pela Lei nº 14.440, de 2022)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Redações da Lei nº 13.103/2015, com os §§ 1º a 7º do art. 67-A revogados e o art. 67-B vetado. O § 3º do art. 67-C traz a anotação Vide ADI 5322 no compilado."
+    },
+    {
+      "article": "CTB, arts. 67-D e 67-E (controle e registro do tempo de direção)",
+      "text": "Art. 67-D. (VETADO). (Incluído Lei nº 12.619, de 2012) (Vigência) Art. 67-E. O motorista profissional é responsável por controlar e registrar o tempo de condução estipulado no art. 67-C, com vistas à sua estrita observância. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 1º A não observância dos períodos de descanso estabelecidos no art. 67-C sujeitará o motorista profissional às penalidades daí decorrentes, previstas neste Código. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 1º-A. Não estará sujeito às penalidades previstas neste Código o motorista profissional condutor de veículos ou composições de transporte rodoviário de cargas que não observar os períodos de direção e de descanso quando ocorrer a situação excepcional descrita no § 8º do art. 67-C deste Código. (Incluído pela Lei nº 14.440, de 2022) § 2º O tempo de direção será controlado mediante registrador instantâneo inalterável de velocidade e tempo e, ou por meio de anotação em diário de bordo, ou papeleta ou ficha de trabalho externo, ou por meios eletrônicos instalados no veículo, conforme norma do Contran. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 3º O equipamento eletrônico ou registrador deverá funcionar de forma independente de qualquer interferência do condutor, quanto aos dados registrados. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 4º A guarda, a preservação e a exatidão das informações contidas no equipamento registrador instantâneo inalterável de velocidade e de tempo são de responsabilidade do condutor. (Incluído pela Lei nº 13.103, de 2015) (Vigência)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "O art. 67-D foi vetado; o art. 67-E foi incluído pela Lei nº 13.103/2015 e o § 1º-A, pela Lei nº 14.440/2022."
+    },
+    {
+      "article": "CTB, art. 230, XXIII, §§ 1º e 2º (infração pelo tempo de direção e descanso)",
+      "text": "Art. 230. Conduzir o veículo: [...] XXIII - em desacordo com as condições estabelecidas no art. 67-C, relativamente ao tempo de permanência do condutor ao volante e aos intervalos para descanso, quando se tratar de veículo de transporte de carga ou coletivo de passageiros: (Redação dada pela Lei nº 13.103, de 2015) (Vigência) Infração - média; (Redação dada pela Lei nº 13.103, de 2015) (Vigência) Penalidade - multa; (Redação dada pela Lei nº 13.103, de 2015) (Vigência) Medida administrativa - retenção do veículo para cumprimento do tempo de descanso aplicável. (Redação dada pela Lei nº 13.103, de 2015) (Vigência) XXIV- (VETADO). (Incluído pela Lei nº 12.619, de 2012) (Vigência) § 1º Se o condutor cometeu infração igual nos últimos 12 (doze) meses, será convertida, automaticamente, a penalidade disposta no inciso XXIII em infração grave. (Incluído pela Lei nº 13.103, de 2015) (Vigência) § 2º Em se tratando de condutor estrangeiro, a liberação do veículo fica condicionada ao pagamento ou ao depósito, judicial ou administrativo, da multa. (Incluído pela Lei nº 13.103, de 2015) (Vigência)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Redação dada pela Lei nº 13.103/2015; o inciso XXIV foi vetado."
+    },
+    {
+      "article": "Resolução CONTRAN nº 525/2015, arts. 1º a 3º, I a IX (definições, meios de fiscalização e tempos)",
+      "text": "Art. 1º Estabelecer os procedimentos para fiscalização do tempo de direção e descanso do motorista profissional na condução dos veículos de transporte e de condução de escolares, de transporte de passageiros com mais de 10 (dez lugares) e de carga com peso bruto total superior a 4.536 (quatro mil e quinhentos e trinta e seis) quilogramas, para cumprimento das disposições da Lei n° 13.103, de 02 de março de 2015. Parágrafo único. Para efeito desta Resolução, serão adotadas as seguintes definições: I – motorista profissional: condutor que exerce atividade remunerada ao veículo. II - tempo de direção: período em que o condutor estiver efetivamente ao volante de um veículo em movimento. III – intervalo de descanso: período de tempo em que o condutor estiver efetivamente cumprindo o descanso estabelecido nesta Resolução, comprovado por meio dos documentos previstos no art. 2º, não computadas as interrupções involuntárias, tais como as decorrentes de engarrafamentos, semáforo e sinalização de trânsito. IV – ficha de trabalho do autônomo: ficha de controle do tempo de direção e do intervalo de descanso do motorista profissional autônomo, que deverá sempre acompanhá-lo no exercício de sua profissão. Art. 2º A fiscalização do tempo de direção e do intervalo de descanso do motorista profissional dar-se-á por meio de: I - Análise do disco ou fita diagrama do registrador instantâneo e inalterável de velocidade e tempo ou de outros meios eletrônicos idôneos instalados no veículo, na forma regulamentada pelo CONTRAN; ou II - Verificação do diário de bordo, papeleta ou ficha de trabalho externo, fornecida pelo empregador; ou III – Verificação da ficha de trabalho do autônomo, conforme Anexo I desta Resolução. § 1º A fiscalização por meio dos documentos previstos nos incisos II e III somente será feita quando da impossibilidade da comprovação por meio do disco ou fita diagrama do registrador instantâneo e inalterável de velocidade e tempo do próprio veículo fiscalizado. § 2º O motorista profissional autônomo deverá portar a ficha de trabalho das últimas 24 (vinte quatro) horas. § 3º Os documentos previstos nos incisos II e III deverão possuir espaço, no verso ou anverso, para que o agente de trânsito possa registrar, no ato da fiscalização, seu nome e matrícula, data, hora e local da fiscalização, e, quando for o caso, o número do auto de infração. § 4º Para controle do tempo de direção e do intervalo de descanso, quando a fiscalização for efetuada de acordo com o inciso I, deverá ser descontado da medição realizada, o erro máximo admitido de 2 (dois) minutos a cada 24 (vinte e quatro) horas e 10 (dez) minutos a cada 7 (sete) dias. § 5º Os documentos previstos nos incisos II e III servirão como autorização de transporte prevista no artigo 8º da Lei Complementar nº. 121, de 9 de fevereiro de 2006, desde que contenham o carimbo e assinatura do representante legal da empresa. Art. 3º. O motorista profissional, no exercício de sua profissão e na condução de veículos mencionados no caput do art. 1º, fica submetido às seguintes condições, conforme estabelecido nos arts. 67-C e 67-E da Lei 13.103, de 2015: I - É vedado ao motorista profissional dirigir por mais de 5 (cinco) horas e meia ininterruptas veículos de transporte rodoviário coletivo de passageiros ou de transporte rodoviário de cargas; II - Serão observados 30 (trinta) minutos para descanso dentro de cada 6 (seis) horas na condução de veículo de transporte de carga, sendo facultado o seu fracionamento e o do tempo de direção desde que não ultrapassadas 5 (cinco) horas e meia contínuas no exercício da condução; III - Serão observados 30 (trinta) minutos para descanso a cada 4 (quatro) horas na condução de veículo rodoviário de passageiros, sendo facultado o seu fracionamento e o do tempo de direção; IV - Em situações excepcionais de inobservância justificada do tempo de direção, devidamente registradas, o tempo de direção poderá ser elevado pelo período necessário para que o condutor, o veículo e a carga cheguem a um lugar que ofereça a segurança e o atendimento demandados, desde que não haja comprometimento da segurança rodoviária; V - O condutor é obrigado, dentro do período de 24 (vinte e quatro) horas, a observar o mínimo de 11 (onze) horas de descanso, que podem ser fracionadas, usufruídas no veículo e coincidir com os intervalos mencionados no inciso II, observadas, no primeiro período, 8 (oito) horas ininterruptas de descanso; VI - Entende-se como tempo de direção ou de condução apenas o período em que o condutor estiver efetivamente ao volante, em curso entre a origem e o destino; VII - Entende-se como início de viagem a partida do veículo na ida ou no retorno, com ou sem carga, considerando-se como sua continuação as partidas nos dias subsequentes até o destino; VIII - O condutor somente iniciará uma viagem após o cumprimento integral do intervalo de descanso previsto no inciso V deste artigo; IX - Nenhum transportador de cargas ou coletivo de passageiros, embarcador, consignatário de cargas, operador de terminais de carga, operador de transporte multimodal de cargas ou agente de cargas ordenará a qualquer motorista a seu serviço, ainda que subcontratado, que conduza veículo referido no caput sem a observância do disposto no inciso VIII;",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao5252015.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Transcrição do texto do gov.br, que não substitui o publicado no DOU de 29/04/2015. Foi retirada do texto a expressão \"Não se altera.\", que aparece solta no caput do parágrafo único do art. 1º na página oficial e não integra a norma. Os incisos X a XIV do art. 3º (descanso em cabine leito e com veículo em movimento, e repetição de deveres do CTB, com numeração duplicada na página oficial) não foram transcritos."
+    },
+    {
+      "article": "Resolução CONTRAN nº 525/2015, arts. 5º e 6º (competência, retenção e medidas)",
+      "text": "Art. 5º Compete ao órgão ou entidade de trânsito com circunscrição sobre a via em que ocorrer a abordagem do veículo a fiscalização das condutas previstas nesta Resolução. Art. 6º O descumprimento dos tempos de direção e descanso previstos nesta Resolução sujeitará o infrator à aplicação das penalidades e medidas administrativas previstas no inciso XXIII art. 230 do CTB. § 1º A medida administrativa de retenção do veículo será aplicada: I – por desrespeito aos incisos II e III do art. 3º, pelo período de 30 minutos, observadas as disposições do inciso IV do mesmo artigo; II – por desrespeito ao inciso V do art. 3º, pelo período de 11 horas. § 2º No caso do inciso II, a retenção poderá ser realizada em depósito do órgão ou entidade de trânsito responsável pela fiscalização, com fundamento no § 4º do art. 270 do CTB. § 3º Não se aplicarão os procedimentos previstos nos §§ 1º e 2º, caso se apresente outro condutor habilitado que tenha observado o tempo de direção e descanso para dar continuidade à viagem. § 4º Caso haja local apropriado para descanso nas proximidades o agente de trânsito poderá liberar o veículo para cumprimento do intervalo de descanso nesse local, mediante recolhimento do CRLV (CLA), o qual será devolvido somente depois de decorrido o respectivo período de descanso. § 5º Incide nas mesmas penas previstas neste artigo o condutor que deixar de apresentar ao agente de trânsito qualquer um dos meios de fiscalização previstos no art. 2º. § 6º A critério do agente, no caso do inciso I do § 1º deste artigo, não se dará a retenção imediata de veículos de transporte coletivo de passageiros, carga perecível e produtos perigosos, nos termos do § 4º do art. 270 do CTB;",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao5252015.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Transcrição literal do texto do gov.br, que não substitui o publicado no DOU de 29/04/2015."
+    }
+  ]
+}

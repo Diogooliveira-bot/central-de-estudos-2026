@@ -1,0 +1,624 @@
+{
+  "id": "ctb-22",
+  "uid": "transito-ctb-22",
+  "title": "Identificação, placas e documentação",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 1.032/2026 — índice oficial de resoluções https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 1.032/2026 (texto oficial) — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10322026.pdf/@@display-file/file",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9682022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9692022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9112022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf"
+  ],
+  "legalScope": {
+    "articles": [
+      "116–119",
+      "120–129"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "04/1998",
+        "status": "Revogada pela Res. 911/2022, vigente desde 01/04/2022",
+        "subject": "placas de experiência/fabricantes; conferir hipótese no ato sucessor",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "24/1998",
+        "status": "Revogada a partir de 01/01/2025 pela Res. 968/2022; alterada pela Res. 581/2016",
+        "subject": "critério de identificação veicular (art. 114 do CTB): VIN/identificadores, não placas",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "110/2000",
+        "status": "Em vigor segundo índice oficial consultado",
+        "subject": "calendário de licenciamento; conferir tabela anual do órgão local",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "780/2019",
+        "status": "Revogada pela Res. 969/2022",
+        "subject": "identificação veicular",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "809/2020",
+        "status": "Revogada pela Res. 1.027/2026, vigente desde 18/08/2026",
+        "subject": "CRV/CRLV digitais e transferência",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.032/2026",
+        "status": "Em vigor desde a publicação em 28/10/2026; revogou as Resoluções 941/2022 e 977/2022, com transição por UF até integração ao SISV ou os prazos dos arts. 67–68; alterou o art. 7º da Res. 1.027/2026.",
+        "subject": "vistoria de identificação veicular; hipóteses obrigatórias, exceções, SISV, modalidade física/eletrônica complementar e transição operacional",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10322026.pdf/@@display-file/file"
+      }
+    ],
+    "note": "Conferidos CTB arts. 114–129, 230 e 233; Res. 968/2022 (identificação veicular), 969/2022 (PIV), 911/2022 (placas especiais), 1.027/2026 (registro, licenciamento e transferência) e 1.032/2026 (vistoria de identificação, exceções, transição por UF e SISV). A exceção/transição de vistoria é separada da regra material e não foi generalizada para todos os Detrans. Revisão jurídica e pedagógica M22 concluída em 01/12/2026."
+  },
+  "review": [
+    {
+      "id": "ctb-22-cap-01",
+      "title": "Registro, identificação e procedência",
+      "html": "<section><h3>Registro, identificação e procedência</h3><p>Todo veículo que circula deve estar registrado e identificado. Pense no registro como a ficha oficial do veículo: ele reúne dados como proprietário e características. O número de identificação gravado no veículo ajuda a confirmar que a ficha corresponde àquele veículo.</p><p>Quando há venda, mudança de município ou alteração de característica, a informação precisa ser atualizada conforme a hipótese e o procedimento legal. A venda, por si só, não muda automaticamente o cadastro. Antes de concluir que houve fraude, separe o que é divergência documental, alteração autorizável e sinal concreto de adulteração.</p><p><strong>Para guardar:</strong> confira o cadastro, os identificadores físicos e o motivo da atualização; são etapas relacionadas, mas não são a mesma coisa.</p></section>",
+      "references": [
+        "<a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB</a> arts. 114 e 120–129",
+        "Resolução CONTRAN nº 968/2022 (identificação veicular)",
+        "Resolução CONTRAN nº 1.032/2026 (vistoria de identificação veicular)"
+      ]
+    },
+    {
+      "id": "ctb-22-cap-02",
+      "title": "Placas, lacres e sinais identificadores",
+      "html": "<section><h3>Placas, lacres e sinais identificadores</h3><p>A placa permite reconhecer o veículo à distância. Por isso, precisa estar na posição correta e em condição de leitura. O CTB trata de modo diferente a falta de placa, a placa sem legibilidade e o sinal identificador violado ou falsificado; o enquadramento depende do fato que foi observado.</p><p>Chassi/VIN e outros identificadores gravados têm regras próprias, separadas das regras de fabricação e estampagem das placas. Uma placa fora do padrão pode gerar consequência administrativa, mas não prova sozinha que alguém praticou crime de adulteração.</p><p><strong>Exemplo:</strong> se a placa está coberta, registre essa condição; se há sinais de remarcação no chassi, descreva e encaminhe para o procedimento técnico adequado. Não trate situações distintas como se fossem uma só.</p></section>",
+      "references": [
+        "<a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB</a> arts. 115, 230 e 311",
+        "Resolução CONTRAN nº 969/2022 e anexos (placas)",
+        "Resolução CONTRAN nº 911/2022 (placa de experiência/fabricante)"
+      ]
+    },
+    {
+      "id": "ctb-22-cap-03",
+      "title": "CRV, CRLV e transferência digital",
+      "html": "<section><h3>CRV, CRLV e transferência digital</h3><p>O CRV está ligado ao registro e à propriedade; o CRLV comprova que o veículo está licenciado para circular. Hoje, o documento é emitido em formato eletrônico. O agente pode consultar a situação nos sistemas autorizados; a simples falta de uma impressão em papel não significa, por si só, falta de licenciamento.</p><p>Na transferência, o prazo legal e os deveres de vendedor e adquirente devem ser lidos conforme o artigo aplicável. A regulamentação nacional prevê modalidades convencional, eletrônica e eletrônica custodiada. Isso não significa que cada etapa esteja disponível da mesma forma em todos os sistemas estaduais.</p><p>A vistoria de identificação é uma etapa própria, obrigatória em hipóteses como transferência de propriedade, remarcação ou regravação de chassi ou motor, substituição do motor, certas alterações de característica e correção de dados identificadores no Renavam. A Resolução CONTRAN nº 1.032/2026 prevê exceções e uma transição operacional por Unidade da Federação. Não confunda vistoria com emissão de documento, nem documento eletrônico com ausência de registro ou licenciamento.</p><p><strong>Para guardar:</strong> CRV/registro identifica o vínculo de propriedade; CRLV/licenciamento autoriza a circulação anual; transferência altera o cadastro; vistoria verifica a identificação nas hipóteses regulamentadas.</p></section>",
+      "references": [
+        "<a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB</a> arts. 120–131, 123, § 1º, e 233",
+        "Lei nº 15.153/2025",
+        "Resolução CONTRAN nº 1.027/2026",
+        "Resolução CONTRAN nº 1.032/2026",
+        "Resolução CONTRAN nº 1.032/2026, arts. 1º–3º e 35–37"
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-22-cap-01",
+      "title": "1. Registro, identificação e procedência",
+      "html": "<section><h3>1. Registro, identificação e procedência</h3><p>Os arts. 120–129 do CTB organizam registro, alterações cadastrais e expedição de documentos. O registro liga o veículo aos dados oficiais; o art. 114 disciplina a identificação veicular. A Resolução CONTRAN nº 968/2022 trata dos identificadores veiculares e substituiu a Resolução nº 24/1998, cuja matéria não era o emplacamento. Para vistoria de identificação, consulte a Resolução nº 1.032/2026, que revogou as Resoluções nº 941/2022 e 977/2022.</p><p>O art. 123 estabelece quatro hipóteses em que deve ser expedido novo Certificado de Registro de Veículo: transferência de propriedade, mudança de Município de domicílio ou residência, alteração de característica e mudança de categoria. A remarcação de chassi ou motor consta como hipótese de novo CRV na Resolução CONTRAN nº 1.027/2026, art. 6º, IV, e não no texto do art. 123. A alteração de característica exige autorização prévia e atendimento às exigências técnicas aplicáveis. A irregularidade deve ser descrita com precisão; divergência cadastral não equivale automaticamente a crime de falsidade ou adulteração.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 114 e 120–129</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9682022.pdf\">Res. CONTRAN 968/2022</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran\">Res. CONTRAN 1.032/2026 (índice oficial)</a>.</p></section><section data-audit-module=\"22\" data-audit-part=\"0\"><h4>Quem regula cada identificador</h4><div class=\"table-responsive\"><table><thead><tr><th>Elemento</th><th>Função e base</th><th>O que conferir na fiscalização</th></tr></thead><tbody><tr><td>VIN/chassi e identificadores gravados</td><td>Identificam individualmente o veículo; CTB art.114 e Res. CONTRAN 968/2022.</td><td>Local original, padrão de gravação, sinais de remarcação e coerência com cadastro; irregularidade deve ser individualizada, não inferida só por aparência.</td></tr><tr><td>PIV — placa de identificação veicular</td><td>Identifica o veículo no trânsito; CTB art.115 e Res. CONTRAN 969/2022.</td><td>Legibilidade, posição, integridade, lacre/elementos e correspondência com registro; placa não substitui a identificação primária do chassi.</td></tr><tr><td>PIV-Exp e PIV-Fab (placas de experiência e de fabricante)</td><td>Identificação especial para hipóteses restritas; Res. CONTRAN 969/2022, arts. 6º, III e IV, e 35 a 48. A Res. CONTRAN 911/2022 trata de outro tema: trânsito de veículos novos antes do registro, de usados incompletos e remonta.</td><td>Finalidade, concessão e vínculo com fabricante/veículo em teste; não confundir com PIV comum.</td></tr></tbody></table></div><p>A Resolução 24/1998 não é norma de placas: seu objeto era o critério de identificação veicular e ela foi revogada com efeitos desde 1º/1/2025 pela Res. 968/2022. O sistema de placas passou pela Res. 780/2019 e hoje deve ser estudado pela Res. 969/2022 e seus anexos. A Res. 968/2022 contém itens visíveis e ocultos de identificação; uma divergência de número exige procedimento técnico e consulta às regras de remarcação, não adulteração presumida.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 114–115</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9682022.pdf\">Res. CONTRAN 968/2022</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9692022.pdf\">Res. CONTRAN 969/2022</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9112022.pdf\">Res. CONTRAN 911/2022 (trânsito de veículos novos antes do registro)</a>.</p></section>",
+      "references": [
+        "CTB arts. 114 e 120–129",
+        "Resolução CONTRAN nº 968/2022 (identificação veicular)",
+        "Resolução CONTRAN nº 1.032/2026 (vistoria de identificação veicular)"
+      ]
+    },
+    {
+      "id": "ctb-22-cap-02",
+      "title": "2. Placas, lacres e sinais identificadores",
+      "html": "<section><h3>Placas, lacres e sinais identificadores</h3><p>O art. 115 disciplina placas dianteira/traseira e hipóteses específicas; art. 230 tipifica condução sem placa, com placa ilegível/sem condições de legibilidade ou com sinal identificador adulterado. A apuração criminal de adulteração exige análise dos elementos do tipo penal e não decorre automaticamente de qualquer desconformidade administrativa. A Res. 969/22 disciplina placas de identificação veicular e substituiu a Res. 780/19; atos posteriores e anexos devem ser cotejados no índice oficial antes da aplicação de especificação técnica particular.</p></section><section data-audit-module=\"22\" data-audit-part=\"1\"><h4>Irregularidade administrativa e indício criminal</h4><p>O art. 230, I, do CTB tipifica circulação com elemento de identificação violado ou falsificado; os incisos IV e VI tratam de ausência de qualquer das placas e de placa sem condições de legibilidade e visibilidade; o inciso V trata de veículo que não esteja registrado e devidamente licenciado. É preciso descrever o elemento constatado e enquadrar o fato no inciso aplicável. A suspeita de adulteração do sinal identificador pode exigir preservação do veículo e apuração criminal, mas não converte toda placa fora do padrão em crime de forma automática.</p><p>Na placa Mercosul, as regras nacionais sobre estampagem, combinação alfanumérica, elementos visuais, identificação de estampador e hipóteses de segunda placa traseira constam da Res. 969/2022 e anexos; não transportar detalhes de antiga Res. 780/2019 como norma atual. A segunda PIV é exigida nas situações de encobrimento total ou parcial da traseira previstas no ato.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 115 e 230, I, IV e VI</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9692022.pdf\">Res. CONTRAN 969/2022 e Anexos</a>.</p></section>",
+      "references": [
+        "<a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB</a> arts. 115, 230 e 311",
+        "Resolução CONTRAN nº 969/2022 e anexos (placas)",
+        "Resolução CONTRAN nº 911/2022 (placa de experiência/fabricante)"
+      ]
+    },
+    {
+      "id": "ctb-22-cap-03",
+      "title": "3. CRV, CRLV e transferência digital",
+      "html": "<section><h3>3. CRV, CRLV e transferência digital</h3><p>O registro, o licenciamento e a transferência são atos relacionados, mas distintos. O CRLV-e reúne digitalmente o Certificado de Registro e o Certificado de Licenciamento Anual, conforme a regulamentação. O art. 230, V, pune a condução de veículo que não esteja registrado e devidamente licenciado; a mera falta de documento impresso não basta para esse enquadramento quando a situação pode ser verificada nos sistemas oficiais.</p><p>A Resolução CONTRAN nº 1.027/2026 disciplina registro, licenciamento e transferência e revogou as Resoluções nº 809/2020, 817/2021 e 999/2023. Ela prevê as modalidades convencional, eletrônica e eletrônica custodiada, com requisitos próprios e integração aos sistemas nacionais. A disponibilidade operacional de cada etapa pode depender da integração do Detran competente.</p><p>O art. 123, § 1º, prevê prazo de 30 dias para as providências de expedição do novo registro no caso de transferência de propriedade (nos demais casos, as providências devem ser imediatas); o descumprimento pode atrair o art. 233. A Lei nº 15.153/2025 também disciplinou o contrato eletrônico de transferência, com assinatura avançada ou qualificada conforme a legislação aplicável. A vistoria de identificação deve observar a Resolução nº 1.032/2026 e as hipóteses legais/regulamentares pertinentes; não se presume exigência idêntica em toda operação.</p><p>A Resolução nº 1.032/2026 delimita as vistorias obrigatórias: transferência de propriedade para expedição de novo CRV; remarcação ou regravação de chassi ou motor; substituição do motor; alteração de característica não sujeita a CSV; e correção dos dados de identificação no Renavam. Ela dispensa vistoria, entre outras hipóteses, no primeiro registro de veículo novo e na entrada de veículo usado em estoque Renave, observada a identificação prévia Renave quando exigível. Também institui o SISV para registro e rastreabilidade. O formato eletrônico complementa e não substitui a vistoria física nem equivale à inspeção que gera CSV. Embora vigente desde a publicação, a Resolução prevê transição por Unidade da Federação; a aplicação dos atos anteriores pode continuar até a operação integrada do SISV ou os prazos dos arts. 67–68, conforme o caso. Portanto, diferencie regra nacional vigente de etapa operacional já implantada no Detran local.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 120–131, 123, § 1º, e 233</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15153.htm\">Lei nº 15.153/2025</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10272026.pdf\">Res. CONTRAN 1.027/2026</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran\">Res. CONTRAN 1.032/2026 (índice oficial)</a>.</p></section><section data-audit-module=\"22\" data-audit-part=\"2\"><h4>Transferência digital e prazo legal</h4><p>O prazo de 30 dias do art. 123, §1º, aplica-se à transferência de propriedade (nos demais casos, as providências devem ser imediatas); seu descumprimento pode configurar o art. 233. A Lei nº 15.153/2025 passou a exigir, na transferência de propriedade eletrônica, contrato com assinatura eletrônica avançada ou qualificada, conforme Lei nº 14.063/2020 e normas do CONTRAN.</p><p>A Resolução CONTRAN nº 1.027/2026 revogou a Res. 809/2020 e regulamenta registro, licenciamento e transferência em modalidades eletrônicas. A possibilidade normativa não significa que todos os Detrans já ofereçam todas as etapas no mesmo aplicativo: para a situação concreta, diferencie autorização legal, procedimento nacional, integração ao Renavam e disponibilidade operacional. A vistoria permanece quando exigida pela lei/regulamento ou pelo caso de alteração/identificação.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 120–129 e 233</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15153.htm\">Lei nº 15.153/2025</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10272026.pdf\">Res. CONTRAN 1.027/2026</a>.</p></section>",
+      "references": [
+        "<a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB</a> arts. 120–131, 123, § 1º, e 233",
+        "Lei nº 15.153/2025",
+        "Resolução CONTRAN nº 1.027/2026",
+        "Resolução CONTRAN nº 1.032/2026",
+        "Resolução CONTRAN nº 1.032/2026, arts. 1º–3º, 35–37 e 67–73"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M22",
+    "items": [
+      {
+        "id": "ctb-22-check-1",
+        "prompt": "Diferencie CRV e CRLV e indique qual mudança exige atualização registral.",
+        "answer": "CRV registra a propriedade; CRLV comprova o licenciamento anual. Venda/transferência, mudança de município ou característica exige providência registral conforme CTB arts. 123–129."
+      },
+      {
+        "id": "ctb-22-check-2",
+        "prompt": "Por que placa ilegível e sinal identificador adulterado não devem ser tratados como o mesmo fato?",
+        "answer": "A ilegibilidade prejudica leitura e tem tipo administrativo próprio; adulteração envolve alteração fraudulenta do sinal e pode exigir apuração penal. O agente descreve a situação constatada."
+      },
+      {
+        "id": "ctb-22-check-3",
+        "prompt": "Qual regime atual deve orientar CRV, CRLV e transferência após agosto de 2026?",
+        "answer": "Resolução CONTRAN 1.027/2026, que substituiu a 809/2020, com modalidades convencional, eletrônica ou eletrônica custodiada e seus requisitos."
+      }
+    ]
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m22-rg-01",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-01",
+        "subject": "Regravação de chassi",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um proprietário precisa regravar a numeração do chassi do seu automóvel. Pelo CTB, a regravação depende de prévia autorização da autoridade executiva de trânsito e só pode ser feita por estabelecimento por ela credenciado.",
+        "answer": true,
+        "comment": "Certo. O art. 114, § 2º, do CTB condiciona as regravações, quando necessárias, à prévia autorização da autoridade executiva de trânsito e ao processamento por estabelecimento credenciado, mediante comprovação de propriedade e mantida a mesma identificação anterior. O proprietário não pode alterar por conta própria a identificação do veículo (§ 3º).",
+        "legalBasis": "CTB, art. 114, §§ 2º e 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 114, §§ 2º e 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-rg-02",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-01",
+        "subject": "Revogação da Resolução nº 24/1998",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um servidor afirma que a Resolução CONTRAN nº 24/1998 continua sendo a norma em vigor sobre o critério de identificação de veículos de que trata o art. 114 do CTB, ainda que exista a Resolução nº 968/2022.",
+        "answer": false,
+        "comment": "Errado. A Resolução nº 968/2022 estabelece o critério de identificação de veículos do art. 114 do CTB e, em seu art. 50, II, revogou a Resolução nº 24/1998 a partir de 1º de janeiro de 2025 (a nova norma entrou em vigor em 1º de julho de 2022, art. 51). Hoje, portanto, a norma a aplicar é a nº 968/2022, não a de 1998.",
+        "legalBasis": "Resolução CONTRAN nº 968/2022, arts. 1º, 50, II, e 51.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 968/2022, arts. 1º, 50, II, e 51.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-rg-03",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-01",
+        "subject": "Órgão e local do registro",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Uma pessoa que mora em Campinas vai registrar seu automóvel. Pelo CTB, o registro deve ser feito no órgão executivo de trânsito do Município onde o veículo foi fabricado, e não no do domicílio do proprietário.",
+        "answer": false,
+        "comment": "Errado. O art. 120 do CTB manda registrar todo veículo automotor, articulado, reboque ou semirreboque perante o órgão executivo de trânsito do Estado ou do Distrito Federal, no Município de domicílio ou residência de seu proprietário. O local de fabricação do veículo não define onde o registro é feito.",
+        "legalBasis": "CTB, art. 120, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 120, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-rg-04",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-02",
+        "subject": "Placas dianteira e traseira",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um automóvel particular é fiscalizado. Segundo o CTB, o veículo é identificado externamente por placas dianteira e traseira, sendo a traseira lacrada em sua estrutura, nos modelos e especificações do CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 115, caput, do CTB dispõe que o veículo será identificado externamente por placas dianteira e traseira, esta lacrada em sua estrutura, obedecidas as especificações e modelos do CONTRAN. Os caracteres da placa são individualizados para cada veículo e o acompanham até a baixa do registro, sendo vedado o reaproveitamento (§ 1º).",
+        "legalBasis": "CTB, art. 115, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 115, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-rg-05",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-02",
+        "subject": "PIV traseira única",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Uma motocicleta recebe o novo sistema de Placas de Identificação Veicular. Pela Resolução CONTRAN nº 969/2022, motocicletas, motonetas e ciclomotores são identificados apenas pela PIV traseira.",
+        "answer": true,
+        "comment": "Certo. O art. 2º, § 1º, da Resolução nº 969/2022 estabelece que reboques, semirreboques, motocicletas, motonetas, ciclomotores, cicloelétricos, triciclos, quadriciclos e guindastes são identificados apenas pela PIV traseira. Os demais veículos registrados usam PIV dianteira e traseira (art. 2º, caput).",
+        "legalBasis": "Resolução CONTRAN nº 969/2022, art. 2º, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 969/2022, art. 2º, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-rg-06",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-02",
+        "subject": "Placa Nacional Única e substituição",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Com o sistema de PIV da Resolução CONTRAN nº 969/2022, todos os veículos que circulam com a antiga Placa Nacional Única (padrão AAA-1111) ficaram obrigados a trocá-la pelo novo modelo.",
+        "answer": false,
+        "comment": "Errado. Segundo o art. 2º, § 3º, da Resolução nº 969/2022, a substituição da Placa Nacional Única não é obrigatória, salvo nas situações do art. 56 (por exemplo, mudança de Município ou de Unidade da Federação, substituição da placa por furto, extravio, roubo ou dano, ou necessidade de segunda placa traseira). O art. 57 permite circular com a PNU até o sucateamento e veda exigir a troca fora dessas hipóteses.",
+        "legalBasis": "Resolução CONTRAN nº 969/2022, arts. 2º, § 3º, 56 e 57.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 969/2022, arts. 2º, § 3º, 56 e 57.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-rg-07",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-03",
+        "subject": "CRLV-e",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um agente consulta o documento digital do veículo e confirma que o CRLV-e reúne, vinculados em um único documento, o Certificado de Registro de Veículo e o Certificado de Licenciamento Anual, conforme a Resolução CONTRAN nº 1.027/2026.",
+        "answer": true,
+        "comment": "Certo. O art. 2º da Resolução nº 1.027/2026 prevê que o CRLV-e contém, vinculados em um único documento, o CRV e o Certificado de Licenciamento Anual. A expedição do CRV e o licenciamento ocorrem exclusivamente em meio digital (arts. 4º e 12). A Resolução entrou em vigor na data da publicação (art. 61) e revogou a Resolução nº 809/2020 (art. 60, I).",
+        "legalBasis": "Resolução CONTRAN nº 1.027/2026, arts. 2º, caput, 4º, 12, 60 e 61.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.027/2026, arts. 2º, caput, 4º, 12, 60 e 61.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-rg-08",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-03",
+        "subject": "Apresentação do CRLV-e na fiscalização",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um agente consegue consultar a situação do veículo nos sistemas informatizados disponibilizados à fiscalização. Mesmo assim, a Resolução CONTRAN nº 1.027/2026 exige que o condutor apresente o CRLV-e.",
+        "answer": false,
+        "comment": "Errado. Pelo art. 2º, § 6º, da Resolução nº 1.027/2026, para fins de fiscalização a apresentação do CRLV-e somente é exigida quando não for possível acessar as informações do veículo pelos sistemas informatizados disponibilizados aos agentes. Nessa hipótese, o condutor pode apresentá-lo em formato digital ou em versão impressa com QRCode válido (§ 7º).",
+        "legalBasis": "Resolução CONTRAN nº 1.027/2026, art. 2º, §§ 6º e 7º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.027/2026, art. 2º, §§ 6º e 7º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-rg-09",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-03",
+        "subject": "Vistoria na transferência de propriedade",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um veículo usado será transferido a novo proprietário, com expedição de novo Certificado de Registro de Veículo. Pela Resolução CONTRAN nº 1.032/2026, a vistoria de identificação veicular é obrigatória nessa transferência.",
+        "answer": true,
+        "comment": "Certo. O art. 2º, § 1º, I, da Resolução nº 1.032/2026 torna a vistoria de identificação obrigatória nos processos de transferência de propriedade do art. 123, I, do CTB, para a expedição de novo CRV. Também é obrigatória na remarcação ou regravação de chassi ou motor, na substituição do motor, em certas alterações de característica e na correção de dados de identificação no Renavam.",
+        "legalBasis": "Resolução CONTRAN nº 1.032/2026, art. 2º, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.032/2026, art. 2º, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-rg-10",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-03",
+        "subject": "Formato eletrônico da vistoria",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um Detran autorizou a vistoria de identificação em formato eletrônico, com diagnóstico dos módulos do veículo. Segundo a Resolução CONTRAN nº 1.032/2026, esse formato substitui a vistoria em formato físico.",
+        "answer": false,
+        "comment": "Errado. O art. 13 da Resolução nº 1.032/2026 define a vistoria eletrônica como complementar à física, com dados obtidos dos sistemas embarcados por diagnóstico eletrônico, e o § 4º dispõe que ela não substitui a vistoria em formato físico. O § 5º acrescenta que o diagnóstico não é inspeção de segurança veicular nem substitui o CSV. Seu uso depende de autorização do órgão estadual ou distrital (art. 14).",
+        "legalBasis": "Resolução CONTRAN nº 1.032/2026, arts. 13 e 14.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.032/2026, arts. 13 e 14.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m22-cc-01",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-01",
+        "subject": "Gravação do VIN",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Segundo a Resolução CONTRAN nº 968/2022, o VIN deve ser gravado no lado direito do chassi ou do monobloco, conforme a norma técnica da ABNT, em profundidade mínima de 0,2 mm.",
+        "answer": true,
+        "comment": "Certo. O art. 5º, caput, da Resolução nº 968/2022 determina que o VIN seja gravado no lado direito do chassi ou monobloco, de acordo com as especificações e formatos da norma ABNT NBR 6066:2022, em profundidade mínima de 0,2 mm. Há regras próprias para chassi não metálico (§ 1º) e para motocicletas, reboques e ônibus M3 (§§ 5º e 6º).",
+        "legalBasis": "Resolução CONTRAN nº 968/2022, art. 5º, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 968/2022, art. 5º, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-cc-02",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-01",
+        "subject": "Ano-modelo no VIN",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um automóvel foi fabricado em 2024. De acordo com a Resolução CONTRAN nº 968/2022, o ano-modelo indicado no décimo caractere do VIN pode ser até dois anos posterior ao ano de fabricação.",
+        "answer": false,
+        "comment": "Errado. O art. 5º, § 4º, da Resolução nº 968/2022 permite que o ano-modelo seja somente imediatamente anterior, igual ou imediatamente posterior ao ano de fabricação. Para o veículo fabricado em 2024, o ano-modelo só pode ser 2023, 2024 ou 2025, e o décimo caractere do VIN deve corresponder a ele (§ 3º).",
+        "legalBasis": "Resolução CONTRAN nº 968/2022, art. 5º, §§ 3º e 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 968/2022, art. 5º, §§ 3º e 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-cc-03",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-01",
+        "subject": "Gravação pelo fabricante",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O CTB prevê que a gravação dos caracteres de identificação no chassi ou monobloco é feita pelo fabricante ou montador e que o ano de fabricação do veículo não poderá ser alterado.",
+        "answer": true,
+        "comment": "Certo. O art. 114, § 1º, do CTB estabelece que a gravação será realizada pelo fabricante ou montador, de modo a identificar o veículo, seu fabricante e suas características, além do ano de fabricação, que não poderá ser alterado. Por isso, mesmo nas regravações autorizadas, mantém-se o ano de fabricação original (§ 2º).",
+        "legalBasis": "CTB, art. 114, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 114, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-cc-04",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-02",
+        "subject": "QR Code como lacre eletrônico",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Pela Resolução CONTRAN nº 969/2022, o código de barras bidimensional (QR Code) da PIV é o lacre eletrônico da placa e substitui o lacre previsto no art. 115 do CTB.",
+        "answer": true,
+        "comment": "Certo. O art. 3º da Resolução nº 969/2022 dispõe que o QR Code de que trata o art. 5º é o lacre eletrônico da placa e substituirá o lacre previsto no art. 115 do CTB. Esse QR Code contém números de série e dá acesso a informações do banco de dados do fabricante, para verificar a autenticidade da PIV (art. 5º).",
+        "legalBasis": "Resolução CONTRAN nº 969/2022, arts. 3º e 5º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 969/2022, arts. 3º e 5º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-cc-05",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-02",
+        "subject": "PIV de experiência",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Uma loja que compra e vende veículos usados utiliza Placa de Identificação Veicular de Experiência (PIV-Exp). Segundo a Resolução CONTRAN nº 969/2022, os veículos com essa placa podem circular em todo o território nacional.",
+        "answer": false,
+        "comment": "Errado. O art. 42 da Resolução nº 969/2022 restringe a circulação de veículos com PIV-Exp às vias da Unidade da Federação de circunscrição do órgão ou entidade executivo de trânsito que as expediu, sujeitando-os a todas as exigências de circulação, inclusive de categoria de habilitação. A PIV-Exp é destinada aos estabelecimentos do art. 330 do CTB.",
+        "legalBasis": "Resolução CONTRAN nº 969/2022, arts. 6º, III, 39 e 42.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 969/2022, arts. 6º, III, 39 e 42.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-cc-06",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-02",
+        "subject": "Validade do credenciamento",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "De acordo com a Resolução CONTRAN nº 969/2022, o credenciamento das empresas fabricantes e estampadoras de PIV tem validade de dez anos e pode ser renovado uma única vez.",
+        "answer": false,
+        "comment": "Errado. O art. 19 da Resolução nº 969/2022 fixa a validade do credenciamento de fabricantes e estampadoras em cinco anos, podendo ser cassado a qualquer tempo se os requisitos deixarem de ser mantidos. O parágrafo único admite renovação a pedido, por igual período, sem limite de renovações, desde que atendidos os requisitos.",
+        "legalBasis": "Resolução CONTRAN nº 969/2022, art. 19.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 969/2022, art. 19.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-cc-07",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-02",
+        "subject": "Segunda PIV traseira",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um automóvel com engate para reboque transporta carga que cobre parcialmente a placa traseira. Pela Resolução CONTRAN nº 969/2022, nesse caso é obrigatório o uso de segunda PIV traseira.",
+        "answer": true,
+        "comment": "Certo. O art. 4º da Resolução nº 969/2022 torna obrigatória a segunda PIV traseira nos veículos equipados com engates para reboques ou carroceria intercambiável que eventualmente transportem carga que cubra, total ou parcialmente, a PIV traseira. Ela deve ficar em local visível (§ 1º) e a necessidade dela é uma das hipóteses de PIV para veículo em circulação (art. 56, § 1º, III).",
+        "legalBasis": "Resolução CONTRAN nº 969/2022, arts. 4º e 56, § 1º, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 969/2022, arts. 4º e 56, § 1º, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-cc-08",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-03",
+        "subject": "Prazo da ATPV pelo novo proprietário",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Na transferência com o Certificado de Registro de Veículo em meio físico, o novo proprietário tem até sessenta dias para apresentar a ATPV preenchida e assinada ao órgão de trânsito competente.",
+        "answer": false,
+        "comment": "Errado. O art. 26, § 2º, da Resolução nº 1.027/2026 dá ao novo proprietário o prazo máximo de trinta dias para apresentar a Autorização para Transferência de Propriedade do Veículo ao órgão competente para registrar a comunicação de venda. Os sessenta dias do § 4º são o prazo do antigo proprietário para enviar a cópia autenticada, se o novo não agir.",
+        "legalBasis": "Resolução CONTRAN nº 1.027/2026, art. 26, §§ 2º a 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.027/2026, art. 26, §§ 2º a 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-cc-09",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-03",
+        "subject": "Validade do laudo de vistoria",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O Laudo de Vistoria de Identificação Veicular aprovado tem validade de trinta dias, contados de sua expedição, para vinculação ao serviço de trânsito para o qual foi emitido, regra geral da Resolução CONTRAN nº 1.032/2026.",
+        "answer": true,
+        "comment": "Certo. O art. 36, § 1º, da Resolução nº 1.032/2026 fixa em trinta dias, contados da expedição, a validade do laudo aprovado, que se extingue com a prática do ato. Decorrido o prazo sem o ato, deve ser feita nova vistoria (§ 4º). Nas hipóteses do art. 6º, § 2º, a validade é de cento e oitenta dias (§ 5º).",
+        "legalBasis": "Resolução CONTRAN nº 1.032/2026, art. 36, §§ 1º, 4º e 5º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.032/2026, art. 36, §§ 1º, 4º e 5º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m22-cc-10",
+        "moduleId": "ctb-22",
+        "chapterId": "ctb-22-cap-03",
+        "subject": "Dispensa de vistoria no primeiro registro",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um proprietário vai registrar pela primeira vez um veículo novo. Pela Resolução CONTRAN nº 1.032/2026, a vistoria de identificação veicular é exigida nesse primeiro registro.",
+        "answer": false,
+        "comment": "Errado. O art. 35, § 1º, I, da Resolução nº 1.032/2026 dispensa a vistoria de identificação para o primeiro registro de veículo novo. Também não é exigida, por exemplo, na entrada de veículo usado em estoque de estabelecimento aderido ao Renave e em transferências entre órgãos públicos ou entre matriz e filial (incisos II a V).",
+        "legalBasis": "Resolução CONTRAN nº 1.032/2026, art. 35, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.032/2026, art. 35, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "Resolução CONTRAN nº 1.027/2026, arts. 2º e 4º (CRLV-e, exclusivamente em meio digital)",
+      "text": "Art. 2º O Certificado de Registro e Licenciamento de Veículo em meio digital - CRLV-e conterá, vinculados em um único documento, o Certificado de Registro de Veículo e o Certificado de Licenciamento Anual, conforme disposto nos arts. 121 e 131 do Código de Trânsito Brasileiro, observado o modelo e as especificações gerais estabelecidos nesta Resolução e no Anexo III. § 1º O CRLV-e conterá, no mínimo, as informações previstas no Anexo III desta Resolução, podendo o órgão máximo executivo de trânsito da União estabelecer outras informações complementares necessárias à identificação do veículo, à regularidade do registro e do licenciamento, à segurança, à validação, à fiscalização, à prestação de informações ao proprietário ou à integração com outros sistemas e serviços públicos, desde que preservadas as informações mínimas e os elementos essenciais do modelo estabelecidos pelo Contran. § 2º O órgão máximo executivo de trânsito da União estabelecerá, observados o modelo, as informações mínimas e as especificações gerais previstas nesta Resolução e no Anexo III, o leiaute do CRLV-e, os padrões técnicos de representação e codificação das informações, os elementos técnicos de segurança e validação, os requisitos de interoperabilidade e os procedimentos operacionais necessários à sua geração, expedição, disponibilização e validação. § 3º O CRLV-e será expedido exclusivamente em meio digital e disponibilizado ao proprietário por meio dos aplicativos ou sistemas disponibilizados pelo órgão máximo executivo de trânsito da União ou pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal de registro do veículo, sendo dispensada sua emissão em meio físico, sem prejuízo da apresentação de versão impressa na forma do § 7º. § 4º O órgão máximo executivo de trânsito da União disponibilizará sistema eletrônico para validação do CRLV-e, ou sua versão impressa, por meio da leitura do código de barras bidimensional dinâmico, Quick Response Code - QRCode, inserido no documento. § 5º O QRCode será gerado a partir de algoritmo específico, de propriedade do órgão máximo executivo de trânsito da União e será composto pelos dados individuais do veículo obtidos por meio do Renavam. § 6º Para fins de fiscalização de trânsito, a apresentação do CRLV-e somente será exigida quando não for possível o acesso às informações do veículo pelos sistemas informatizados disponibilizados aos agentes de fiscalização. § 7º Na hipótese prevista no § 6º, o condutor poderá apresentar o CRLV-e: I - em formato digital, por meio dos aplicativos ou sistemas disponibilizados pelo órgão máximo executivo de trânsito da União ou pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal de registro do veículo; ou II - em versão impressa, desde que preservadas a legibilidade das informações e a possibilidade de validação do documento por meio do QRCode. Art. 4º A expedição de Certificado de Registro de Veículo, inclusive nos casos de primeiro registro, emissão de novo certificado ou segunda via, ocorrerá exclusivamente em meio digital, por meio do CRLV-e, vedada a emissão de Certificado de Registro de Veículo em meio físico, sem prejuízo da validade dos documentos físicos regularmente expedidos anteriormente, observado o disposto no art. 59.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "A Resolução nº 1.027/2026 (publicada em 18/08/2026, em vigor na publicação, art. 61) revogou as Resoluções CONTRAN nº 809/2020, 817/2021 e 999/2023 (art. 60)."
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.027/2026, arts. 6º e 7º (novo CRV e requisitos)",
+      "text": "Art. 6º Será obrigatória a expedição de novo Certificado de Registro de Veículo sempre que: I - for transferida a propriedade; II - o proprietário mudar o Município de domicílio ou residência; III - for alterada qualquer característica do veículo; IV - houver remarcação de chassi ou motor; e V - houver mudança de categoria. Art. 7º São requisitos para a expedição de novo Certificado de Registro de Veículo: I - a existência de Certificado de Licenciamento Anual; II - a inexistência de restrições administrativas, judiciais ou cadastrais impeditivas; e III - a quitação dos débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas. § 1º A expedição de novo Certificado de Registro de Veículo decorrente de transferência de propriedade dependerá, adicionalmente: I - da realização de vistoria de identificação veicular, nos termos da regulamentação específica; e II - da apresentação, em meio físico ou eletrônico, conforme o caso, do comprovante de transferência de propriedade de que trata o art. 25, devidamente firmado pelo antigo proprietário e pelo novo proprietário, observado o disposto nesta Resolução. § 2º A expedição de novo Certificado de Registro de Veículo decorrente de alteração de característica do veículo dependerá, adicionalmente, da emissão de Certificado de Segurança Veicular, quando exigido pela regulamentação específica. § 3º (Incluído pela Resolução CONTRAN nº 1.032/2026, art. 71) A expedição de novo Certificado de Registro de Veículo decorrente de remarcação ou regravação de chassi ou motor, de substituição de motor ou de alteração de característica do veículo não sujeita à emissão de Certificado de Segurança Veicular, bem como a correção de dados de identificação do veículo no Renavam, dependerão, adicionalmente, da realização de vistoria de identificação veicular, nos termos da regulamentação específica.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "O § 3º do art. 7º foi incluído pelo art. 71 da Resolução CONTRAN nº 1.032/2026 (em vigor desde a publicação, em 28/10/2026)."
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.027/2026, arts. 14 e 26 (modalidades de transferência e ATPV)",
+      "text": "Art. 14. A transferência de propriedade de veículo ocorrerá nas seguintes modalidades: I - transferência convencional; II - transferência eletrônica; e III - transferência eletrônica custodiada. § 1º Considera-se transferência convencional aquela em que uma ou mais etapas do processo de transferência de propriedade, ressalvada a vistoria de identificação veicular, dependam de atendimento presencial, apresentação física de documentos, processamento manual, reconhecimento de firma em meio físico ou da prática de atos não integralmente realizados em ambiente digital. § 2º Considera-se transferência eletrônica aquela em que todas as etapas do processo de transferência de propriedade, ressalvada a vistoria de identificação veicular, sejam realizadas integralmente em meio digital, mediante integração sistêmica, processamento eletrônico de dados, autenticação dos usuários para acesso aos sistemas eletrônicos e utilização de assinaturas eletrônicas avançadas ou qualificadas para manifestação de vontade, nos termos desta Resolução. § 3º Considera-se transferência eletrônica custodiada a modalidade de transferência eletrônica realizada em ambiente digital integrado a mecanismos de custódia, liquidação financeira e execução simultânea das obrigações relacionadas à transação, mediante solução tecnológica que permita a execução automatizada e condicionada das etapas da operação, inclusive por meio de contrato inteligente ou solução tecnológica equivalente, compreendendo, inclusive: I - o pagamento do veículo; II - a quitação dos tributos, encargos, multas e demais débitos vinculados ao veículo e necessários à efetivação da transferência de propriedade em curso; III - o pagamento de taxas e contraprestações de serviços relacionados ao processo de transferência; e IV - a transferência simultânea de propriedade de veículos utilizados como forma de pagamento da transação, quando for o caso. Art. 26. A Autorização para Transferência de Propriedade do Veículo constante no verso de Certificado de Registro de Veículo expedido em meio físico deverá conter as assinaturas manuscritas do antigo proprietário e do novo proprietário com reconhecimento de firma por autenticidade em Tabelionato de Notas. § 1º A Autorização para Transferência de Propriedade do Veículo somente será considerada válida como comprovante de transferência de propriedade quando: I - não estiver vinculada a Certificado de Registro de Veículo desmaterializado; e II - estiver devidamente preenchida com todas as informações exigidas pelo órgão máximo executivo de trânsito da União. § 2º Para fins de processamento da transferência de propriedade e expedição de novo Certificado de Registro de Veículo, o novo proprietário deverá, no prazo máximo de trinta dias, apresentar a Autorização para Transferência de Propriedade do Veículo devidamente preenchida e assinada ao órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal competente para registro da comunicação de venda. § 3º O antigo proprietário deverá providenciar cópia autenticada da Autorização para Transferência de Propriedade do Veículo devidamente preenchida e assinada, para fins de comprovação da alienação do veículo, caso o novo proprietário não adote as providências previstas no § 2º. § 4º Não sendo adotadas pelo novo proprietário as providências previstas no § 2º, o antigo proprietário deverá encaminhar ao órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal responsável pelo registro do veículo, no prazo máximo de sessenta dias, a cópia autenticada de que trata o § 3º, sob pena de responsabilização solidária pelas penalidades impostas e suas reincidências até a data do efetivo registro da comunicação de venda.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.032/2026, arts. 2º, 35 e 36 (vistoria de identificação veicular)",
+      "text": "Art. 2º A vistoria de identificação veicular constitui procedimento técnico-administrativo destinado a confirmar a identidade do veículo, mediante a verificação de seus elementos identificadores e da compatibilidade destes com os dados constantes do Registro Nacional de Veículos Automotores - Renavam, em especial quanto às informações registradas no Certificado de Registro de Veículo ou no Certificado de Registro e Licenciamento de Veículo em meio digital - CRLV-e. § 1º A vistoria de identificação veicular é obrigatória: I - nos processos de transferência de propriedade de veículo de que trata o art. 123, inciso I, da Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, para fins de expedição de novo Certificado de Registro de Veículo; II - na remarcação ou regravação do chassi ou do motor; III - na substituição do motor; IV - na alteração de característica do veículo não sujeita à emissão de Certificado de Segurança Veicular; e V - na correção de dados de identificação do veículo no Renavam. § 2º A vistoria de identificação veicular tem por finalidade: I - confirmar a autenticidade e a integridade dos elementos de identificação do veículo; II - verificar a correspondência entre os elementos de identificação do veículo e as informações constantes do Renavam e do CRLV-e, inclusive quanto aos identificadores eletrônicos disponibilizados por seus módulos, quando disponíveis; III - identificar indícios de adulteração, supressão, remarcação não autorizada ou outra modificação que comprometa a identificação do veículo; e IV - contribuir com a integridade, a confiabilidade e a segurança dos procedimentos de que trata o art. 2º, § 1º, colaborando para a prevenção de fraudes e de irregularidades registrais. § 3º A vistoria de identificação veicular também verificará a regularidade dos equipamentos obrigatórios, bem como de outros componentes e sistemas do veículo passíveis de avaliação por diagnóstico eletrônico, nos termos desta Resolução. § 4º A vistoria de identificação veicular não se confunde com a inspeção de segurança veicular realizada por Instituição Técnica Licenciada - ITL ou por Entidade Técnica Pública ou Paraestatal - ETP, destinada à emissão do Certificado de Segurança Veicular - CSV, nos termos da regulamentação específica. Art. 35. A vistoria de identificação veicular será exigida nas hipóteses do art. 2º, § 1º desta Resolução, como requisito para a expedição do novo Certificado de Registro e Licenciamento de Veículo em meio digital - CRLV-e, nos termos da regulamentação específica. § 1º A vistoria de identificação veicular não será exigida: I - para o primeiro registro de veículo novo; II - na transferência de propriedade destinada à entrada de veículo usado em estoque de estabelecimento aderido ao Registro Nacional de Veículos em Estoque - Renave; III - na transferência decorrente de fusão, cisão ou incorporação de pessoas jurídicas; IV - na transferência entre órgãos ou entidades da administração pública; e V - na transferência entre estabelecimentos matriz e filiais da mesma pessoa jurídica. § 2º Nas hipóteses previstas no § 1º, incisos I e II, será observada, quando exigível, a identificação prévia de entrada do veículo no Renave, na forma estabelecida pelo órgão máximo executivo de trânsito da União. § 3º A identificação prévia de entrada poderá ser substituída pela vistoria de identificação veicular, a critério do estabelecimento, nas hipóteses admitidas pela regulamentação do Renave, caso em que deverão ser observados os procedimentos previstos nesta Resolução. Art. 36. A vistoria de identificação veicular poderá ser realizada em qualquer etapa dos procedimentos previstos no art. 2º, § 1º, e providenciada por quaisquer das partes envolvidas no respectivo procedimento. § 1º O Laudo de Vistoria de Identificação Veicular aprovado terá validade de trinta dias, contados de sua expedição, para fins de vinculação ao serviço de trânsito para o qual foi emitido, extinguindo-se com a prática do respectivo ato. § 2º A manutenção das condições do veículo verificadas na vistoria é de responsabilidade das partes envolvidas no procedimento, devendo ser realizada nova vistoria caso ocorra sua alteração. § 3º Expedido novo laudo para o mesmo veículo, o laudo anterior perderá a validade. § 4º Decorrido o prazo previsto no § 1º sem a prática do ato, deverá ser realizada nova vistoria. § 5º Nas hipóteses previstas no art. 6º, § 2º, o prazo de validade do Laudo de Vistoria de Identificação Veicular aprovado será de cento e oitenta dias, contados de sua expedição, mantidas as demais condições estabelecidas neste artigo.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10322026.pdf/@@display-file/file",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Em vigor desde a publicação (28/10/2026, art. 73). Revogou as Resoluções CONTRAN nº 941/2022 e 977/2022 (art. 72), que continuam aplicáveis, no que couber, até o início da operação integrada no SISV ou o fim dos prazos do art. 67 (art. 72, parágrafo único)."
+    },
+    {
+      "article": "Resolução CONTRAN nº 968/2022, arts. 5º, 50 e 51 (gravação do VIN e revogações)",
+      "text": "Art. 5º O VIN deve ser gravado no lado direito do chassi ou monobloco, de acordo com as especificações e formatos estabelecidos pela norma da Associação Brasileira de Normas Técnicas (ABNT) NBR 6066:2022, em profundidade mínima de 0,2 mm. § 1º No caso de chassi ou monobloco não metálico, o VIN deve ser gravado em plaqueta metálica, destrutível quando da sua remoção, incorporada ou moldada na estrutura do chassi ou monobloco, durante a fabricação. § 2º É vedado o processo de gravação do VIN por meio de punção manual, excetuando-se os fabricantes de veículos cuja produção não exceda a 500 unidades de veículos por ano. § 3º Para os fins previstos no caput, o décimo caractere do VIN, estabelecido pela ABNT NBR 6066:2022, pode ser alfanumérico e deve corresponder obrigatoriamente à identificação do ano-modelo do veículo. § 4º O ano-modelo somente pode ser imediatamente anterior, igual ou imediatamente posterior ao ano de fabricação do veículo. § 5º Para os veículos tipo ciclomotor, motoneta, motocicleta, triciclo e quadriciclo, os caracteres do VIN devem ter altura mínima de 4 mm e devem ser gravados em ponto na coluna de suporte de direção ou no chassi monobloco. § 6º Nos veículos reboques, semirreboques e nos veículos de transporte coletivo de passageiros M3, o VIN deverá ser gravado: I - na face lateral externa da longarina direita, ou estrutura equivalente; II - na parte dianteira do chassi, próximo ao eixo dianteiro, no caso dos veículos M3; e III - numa porção delimitada a no máximo 10% do tamanho total da longarina e em local de fácil acesso e visualização, no caso de reboques e semirreboques, considerando a posição final da gravação após a montagem do veículo. § 7º É vedada a sobreposição de qualquer película sobre a gravação do VIN, com exceção daquelas originalmente aplicadas pelo fabricante para fins de proteção da gravação, desde que não impeça sua visualização ou inspeção. Art. 50. Ficam revogadas, a partir de 1º de janeiro de 2025, as seguintes Resoluções CONTRAN: I - nº 836, de 26 de junho de 1997; II - nº 24, de 21 de maio de 1998; III - nº 282, de 26 de junho de 2008; IV - nº 325, de 17 de julho de 2009; V - nº 581, de 23 de março de 2016; e VI - nº 634, de 30 de novembro de 2016. Art. 51. Esta Resolução entra em vigor em 1º de julho de 2022.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9682022.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "A Resolução nº 24/1998 foi revogada, a partir de 1º de janeiro de 2025, pelo art. 50, II, da Resolução nº 968/2022."
+    },
+    {
+      "article": "Resolução CONTRAN nº 969/2022, arts. 2º a 4º, 56 e 57 (Placa de Identificação Veicular)",
+      "text": "Art. 2º Após o registro no respectivo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal, cada veículo será identificado por PIV dianteira e traseira, de acordo com os requisitos estabelecidos nesta Resolução. § 1º Os reboques, semirreboques, motocicletas, motonetas, ciclomotores, cicloelétricos, triciclos, quadriciclos e guindastes serão identificados apenas pela PIV traseira. § 2º As especificações técnicas das PIV estão contidas no Anexo I. § 3º Excetuadas as situações descritas no art. 56, não será obrigatória a substituição da Placa Nacional Única (PNU), modelo de placa anteriormente estabelecido identificada por uma sequência de três caracteres alfabéticos e quatro caracteres numéricos no padrão \"AAA-1111\", pelo modelo de PIV previsto nesta Resolução. § 4º Caso os proprietários de veículos que estejam em circulação identificados pela PNU desejem adotar voluntariamente o modelo de PIV previsto nesta Resolução, haverá a substituição automática do segundo caractere numérico da PNU, conforme padrão previsto no Anexo II. § 5º Os veículos de coleção classificados como originais, conforme regulamentação específica do CONTRAN, podem ser identificados com placa específica para uso restrito ao território nacional, conforme disposições apresentadas no Anexo I. Art. 3º O código de barras bidimensionais dinâmico (Quick Response Code - QR Code) de que trata o art. 5º é o lacre eletrônico da placa e substituirá o lacre previsto no art. 115 do CTB. Art. 4º É obrigatório o uso de segunda PIV traseira nos veículos equipados com engates para reboques ou carroceria intercambiável, transportando eventualmente carga que cobrir, total ou parcialmente, a PIV traseira. § 1º A segunda PIV deve ser disposta em local visível, podendo ser instalada: I - no caso de engate de reboque, no para-choque ou carroceria, admitida a utilização de suportes adaptadores; II - no caso de transporte de cargas ou bicicletas nas partes externas dos veículos dos tipos automóvel, caminhonete, camioneta e utilitário, ou de carroceria intercambiável, nos termos de regulamentação específica do CONTRAN. § 2º A segunda PIV também deverá atender os requisitos de instalação de que trata o item 5 do Anexo I. Art. 56. O sistema de PIV de que trata esta Resolução deve ser implementado pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal e será exigida no primeiro emplacamento do veículo. § 1º A PIV de que trata o caput também será exigida para os veículos em circulação, nos seguintes casos: I - substituição de qualquer das placas em decorrência de: a) mudança de categoria do veículo; ou b) furto, extravio, roubo ou dano da placa ou de qualquer dos seus elementos; II - mudança de Município ou de Unidade da Federação; ou III - necessidade de instalação da segunda placa traseira de que trata os arts. 4º e 25. § 2º Havendo necessidade de aquisição de nova PIV em razão da alínea \"b\" do inciso I ou do inciso III do § 1º, o proprietário do veículo poderá adquiri-la em outra Unidade da Federação, mediante intermediação do órgão ou entidade executivo de trânsito de registro do veículo. Art. 57. Os veículos em circulação que utilizem a PNU poderão circular até o seu sucateamento sem necessidade de substituição das placas e, a qualquer tempo, optar voluntariamente pelo novo modelo de PIV de que trata esta Resolução, ressalvado o disposto no § 1º do art. 56. § 1º No caso de adoção do sistema da PIV de que trata esta Resolução, os caracteres originais alfanuméricos da PIV deverão ser mantidos no cadastro do veículo e constar no campo \"placa anterior\" do CRLV-e, atribuindo-se a nova combinação alfanumérica na forma do Anexo II, de modo a permitir a consulta e demais transações referentes ao veículo por meio de ambas as combinações. § 2º É vedado aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal e aos estampadores exigirem a substituição da PNU pela PIV, exceto nas situações previstas no § 1º do art. 56.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9692022.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "A Resolução nº 969/2022 (em vigor em 1º/07/2022) revogou, entre outras, a Resolução CONTRAN nº 780/2019 (art. 64, XVI)."
+    }
+  ]
+}

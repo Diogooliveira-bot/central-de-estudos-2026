@@ -1,0 +1,183 @@
+{
+  "id": "ctb-10",
+  "uid": "transito-ctb-10",
+  "title": "Licenciamento, transporte escolar e motofrete",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "arts. 130 a 139-B"
+    },
+    {
+      "title": "Ato Declaratório nº 96/2026 — encerramento da vigência da MP nº 1.360/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/congresso/adc-96-mpv1.360.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "Art. 139-A; encerramento em 15/09/2026"
+    },
+    {
+      "title": "Constituição Federal — art. 62, §§ 3º e 11",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "efeitos da perda de eficácia de medida provisória"
+    },
+    {
+      "title": "MP nº 1.360/2026 — texto oficial",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1360.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "Art. 139-A e regra de transporte remunerado de cargas"
+    },
+    {
+      "title": "Resolução CONTRAN nº 1.027/2026 — registro, licenciamento e transferência",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf",
+      "checkedAt": "2026-12-01",
+      "scope": "normas procedimentais de registro, licenciamento e transferência; revoga Resoluções 809/2020, 817/2021 e 999/2023"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "134-A",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139",
+      "139-A",
+      "139-B"
+    ],
+    "coverageMap": [
+      [
+        "130 a 134-A",
+        "CC 1"
+      ],
+      [
+        "135",
+        "CC 2"
+      ],
+      [
+        "136 e 137",
+        "CC 3"
+      ],
+      [
+        "138 e 139",
+        "CC 4"
+      ],
+      [
+        "139-A e 139-B",
+        "CC 5"
+      ]
+    ]
+  },
+  "review": [
+    {
+      "id": "ctb-10-cap-01",
+      "title": "Licenciamento e documento de porte",
+      "html": "<section><h3>Licenciamento e documento de porte</h3><p>Registro e licenciamento são atos diferentes. O licenciamento anual autoriza circulação após requisitos e quitação de débitos. O CLA deve ser portado, mas a apresentação física é dispensada quando o agente consegue verificar o licenciamento no sistema. Isso não dispensa licenciar o veículo.</p><p><strong>Atualização normativa:</strong> os procedimentos de registro e licenciamento também devem ser lidos conforme a Resolução CONTRAN nº 1.027/2026, que revogou as Resoluções nº 809/2020, 817/2021 e 999/2023. Ela regulamenta os procedimentos e não substitui o dever de licenciamento anual do CTB.</p><p><strong>Referências:</strong> CTB, arts. 130 a 135; Resolução CONTRAN nº 1.027/2026 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 130 a 135.",
+        "CTB, arts. 130 a 135; Resolução CONTRAN nº 1.027/2026."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-02",
+      "title": "Veículo escolar: autorização e itens",
+      "html": "<section><h3>Veículo escolar: autorização e itens</h3><p>Antes de conferir o transporte escolar (arts. 136 e 137), lembre: o art. 135 exige autorização do poder público concedente para veículo de aluguel usado em transporte remunerado de passageiros e seu registro/licenciamento com característica comercial. Para o escolar coletivo, também é exigida autorização estadual/distrital, registro de passageiros, inspeção semestral, faixa amarela de 40 cm com ESCOLAR, registrador de velocidade/tempo, lanternas exigidas, cintos em número igual à lotação e itens do CONTRAN. A autorização fica visível e informa a lotação; não se pode exceder a capacidade do fabricante.</p><p><strong>Referências:</strong> Arts. 136 e 137 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 136 e 137.",
+        "Resolução CONTRAN nº 1.027/2026."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-03",
+      "title": "Condutor escolar e norma local",
+      "html": "<section><h3>Condutor escolar e norma local</h3><p>Condutor deve ter mais de 21 anos, categoria D, não ter cometido mais de uma infração gravíssima nos últimos 12 meses e ser aprovado em curso especializado, nos termos da regulamentação do CONTRAN. O inciso III do art. 138 é vetado. Município pode impor requisitos adicionais pelo art. 139.</p><p><strong>Referências:</strong> Arts. 138 e 139 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 138 e 139.",
+        "Resolução CONTRAN nº 1.027/2026."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-04",
+      "title": "Motofrete",
+      "html": "<section><h3>Motofrete e a situação temporal do art. 139-A</h3><p>O motofrete tem requisitos próprios para veículo e condutor. A redação permanente do art. 139-A exige autorização, registro como aluguel, protetor de motor/pernas, aparador de linha e inspeção semestral.</p><p>A MP nº 1.360/2026 vigorou de 19 de maio a 15 de setembro de 2026 e perdeu eficácia. Durante esse intervalo, aplicou-se a alteração temporária; a Constituição preserva relações e atos praticados no período quando não há decreto legislativo. Para fatos posteriores, volta a reger o texto permanente do CTB, inclusive autorização/registro e inspeção semestral. Logo, os incisos não foram definitivamente revogados.</p><p><strong>Referências:</strong> CTB, arts. 139-A e 139-B; CF, art. 62, §§ 3º e 11; MP nº 1.360/2026; Ato Declaratório CN nº 96/2026.</p></section>",
+      "references": [
+        "CTB, arts. 139-A e 139-B; CF, art. 62, §§ 3º e 11; MP nº 1.360/2026; Ato Declaratório CN nº 96/2026.",
+        "Resolução CONTRAN nº 1.027/2026."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-10-cap-01",
+      "title": "1. Licenciamento anual, recall e porte do CLA",
+      "html": "<p>Art. 130 exige licenciamento anual perante órgão executivo estadual/distrital para veículo automotor, articulado, reboque ou semirreboque. O CLA comprova o licenciamento (art. 131); a emissão depende das condições legais e quitação de débitos vinculados. Informações de recall não atendido no prazo legal devem constar do CLA e podem impedir licenciamento até cumprimento; o CONTRAN pode prorrogar excepcionalmente por falta de peças ou escalonamento necessário à segurança.</p><p>Veículo novo não se licencia no trajeto fábrica/alfândega ao destino, mas sua circulação é regulada pelo CONTRAN (art. 132). O CLA deve ser portado; a fiscalização dispensa a via física se puder consultar sistema oficial no momento. Essa exceção é apenas documental. O antigo proprietário comunica transferência em 60 dias após expirado o prazo do comprador, sob possível responsabilidade solidária por penalidades até a comunicação. O art. 134-A entrega ao CONTRAN a especificação de bicicletas motorizadas e equiparados que não exigem registro/licenciamento/placa.</p><p><strong>Regulamentação atual:</strong> a Resolução CONTRAN nº 1.027/2026 normatiza os procedimentos de registro, licenciamento e transferência de propriedade e revoga as Resoluções nº 809/2020, 817/2021 e 999/2023. O art. 130 do CTB continua sendo a base legal do dever anual de licenciamento; a resolução disciplina os procedimentos e documentos, sem transformar a mera disponibilidade do documento digital em dispensa de licenciamento.</p><p><strong>Referências oficiais:</strong> CTB, arts. 130 a 134-A; Resolução CONTRAN nº 1.027/2026; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 130 a 134-A.",
+        "Resolução CONTRAN nº 1.027/2026 — procedimentos de registro, licenciamento e transferência."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-02",
+      "title": "2. Veículos de aluguel e serviços remunerados",
+      "html": "<p>Veículos de aluguel empregados no transporte individual/coletivo de passageiros em linhas regulares ou em qualquer serviço remunerado precisam de autorização do poder público concedente para registro, licenciamento e emplacamento com característica comercial. A autorização setorial do serviço e a regularidade de trânsito são exigências relacionadas, mas distintas. Na fiscalização, confira o tipo de serviço, a autorização do poder concedente e o cadastro/licenciamento correspondente, além de regras locais válidas.</p><p><strong>Referências oficiais:</strong> CTB, 135; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 135.",
+        "Resolução CONTRAN nº 1.027/2026."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-03",
+      "title": "3. Transporte escolar: veículo e vistoria",
+      "html": "<p>Autorização estadual/distrital é requisito para veículo destinado ao transporte coletivo escolar. O art. 136 exige: registro como passageiro; inspeção semestral de itens obrigatórios e segurança; faixa amarela horizontal de 40 cm à meia altura nas laterais e traseira, com ESCOLAR em preto (cores invertidas se carroçaria amarela); registrador inalterável de velocidade/tempo; lanternas superiores dianteiras brancas, foscas ou amarelas e traseiras vermelhas; cintos em número igual à lotação; e requisitos adicionais do CONTRAN.</p><p>O art. 137 exige autorização afixada em local interno visível, indicando lotação. A lotação permitida não pode superar a capacidade fixada pelo fabricante. Inspeção semestral não substitui licenciamento anual. Fiscalização municipal pode aplicar exigências adicionais pelo art. 139.</p><p><strong>Referências oficiais:</strong> CTB, 136 e 137; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 136 e 137.",
+        "Resolução CONTRAN nº 1.027/2026."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-04",
+      "title": "4. Condutor escolar: requisitos e fiscalização",
+      "html": "<p>O art. 138 exige idade superior a 21 anos, habilitação categoria D, ausência de mais de uma infração gravíssima nos 12 meses anteriores e aprovação em curso especializado, nos termos da regulamentação do CONTRAN. Portanto, uma infração gravíssima no período ainda atende ao requisito; duas ou mais não. O inciso III está vetado e não é requisito vigente. O município pode estabelecer exigências suplementares, mas deve distingui-las das condições nacionais do CTB.</p><p>Na abordagem, a autoridade competente confere categoria e validade da habilitação, autorização, lotação e requisitos veiculares. A análise deve considerar normas municipais do local do serviço sem atribuir automaticamente seu conteúdo ao CTB.</p><p><strong>Referências oficiais:</strong> CTB, 138 e 139; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "references": [
+        "CTB, 138 e 139.",
+        "Resolução CONTRAN nº 1.027/2026."
+      ]
+    },
+    {
+      "id": "ctb-10-cap-05",
+      "title": "5. Motofrete e situação temporal dos incisos",
+      "html": "<p>O art. 139-A disciplina o motofrete. Em sua redação-base, exige autorização do órgão de trânsito, registro como veículo de aluguel, protetor de motor/pernas e aparador de linha, além de inspeção semestral para verificação dos equipamentos obrigatórios e de segurança. O § 1º determina instalação de dispositivos para transporte de cargas conforme regulamentação do CONTRAN; o § 2º veda transporte de combustíveis, produtos inflamáveis ou tóxicos e galões, ressalvados o gás de cozinha e galões com água mineral quando transportados com auxílio de side-car, nos termos da regulamentação do CONTRAN. O art. 139-B permite requisitos locais complementares, sem afastar o CTB e as normas nacionais.</p><p><strong>MP nº 1.360/2026 — efeitos no tempo.</strong> A medida provisória entrou em vigor em 19 de maio de 2026 e perdeu eficácia em 15 de setembro de 2026, conforme Ato Declaratório do Congresso Nacional nº 96/2026. Durante sua vigência, alterou o art. 139-A, inclusive afastando temporariamente os incisos I e IV. O art. 62, § 3º, da Constituição prevê perda de eficácia desde a edição quando a MP não é convertida, ressalvada a disciplina dos §§ 11 e 12. Como não houve decreto legislativo no prazo constitucional, o § 11 preserva as relações jurídicas constituídas e os atos praticados durante a vigência sob o regime da MP.</p><p>Para fatos posteriores a 15 de setembro, a conclusão prospectiva é que volta a incidir o texto permanente do CTB: autorização prévia e registro como aluguel (inciso I), bem como inspeção semestral (inciso IV), além dos demais requisitos permanentes. Essa conclusão decorre da perda de eficácia da medida provisória e da ausência de conversão em lei; relações e atos do período de vigência permanecem submetidos à regra de transição constitucional. Não confunda essa conclusão temporal com revogação definitiva dos incisos.</p><p><strong>Referências oficiais:</strong> CTB, arts. 139-A e 139-B; Constituição Federal, art. 62, §§ 3º e 11; MP nº 1.360/2026; Ato Declaratório do Congresso Nacional nº 96/2026; <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1360impressao.htm\" target=\"_blank\" rel=\"noopener\">texto da MP</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/congresso/adc-96-mpv1.360.htm\" target=\"_blank\" rel=\"noopener\">Ato Declaratório nº 96/2026</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">CTB compilado</a>.</p>",
+      "references": [
+        "CTB, arts. 139-A e 139-B; CF, art. 62, §§ 3º e 11; MP nº 1.360/2026; Ato Declaratório CN nº 96/2026.",
+        "Resolução CONTRAN nº 1.027/2026."
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Qual condição permite dispensar a apresentação física do CLA durante a abordagem?",
+      "Quais são os requisitos cumulativos do art. 136 para veículo escolar?",
+      "Uma infração gravíssima nos últimos doze meses impede automaticamente conduzir transporte escolar?",
+      "Que competências locais permanecem para transporte escolar e motofrete?",
+      "Como se distinguem os efeitos da MP nº 1.360/2026 durante sua vigência e os requisitos do art. 139-A para fatos posteriores a 15/9/2026?"
+    ],
+    "scope": "Revisão Guiada — M10"
+  },
+  "reviewCheckItems": [
+    "Qual condição permite dispensar a apresentação física do CLA durante a abordagem?",
+    "Quais são os requisitos cumulativos do art. 136 para veículo escolar?",
+    "Uma infração gravíssima nos últimos doze meses impede automaticamente conduzir transporte escolar?",
+    "Que competências locais permanecem para transporte escolar e motofrete?",
+    "Como se distinguem os efeitos da MP nº 1.360/2026 durante sua vigência e os requisitos do art. 139-A para fatos posteriores a 15/9/2026?"
+  ],
+  "status": "reader_projection"
+}

@@ -6,9 +6,9 @@ export const DISCIPLINAS = {
   adm: 'Direito Administrativo', cpc: 'Direito Processual Civil', pt: 'Português', penal: 'Direito Penal',
   cpp: 'Direito Processual Penal', cf: 'Direito Constitucional', civil: 'Direito Civil', rlm: 'Raciocínio Lógico-Matemático',
   info: 'Noções de Informática', atual: 'Atualidades', fortaleza: 'Conhecimentos sobre Fortaleza', legesp: 'Legislação Extravagante', dh: 'Direitos Humanos',
-  etica:'Noções de Ética',transito:'Legislação de Trânsito'
+  etica:'Noções de Ética',transito:'Legislação de Trânsito',ctb:'Legislação de Trânsito (CTB)'
 };
-export const MODULOS = { adm: 22, cpc: 20, pt: 24, penal: 17, cpp: 22, cf: 15, civil: 15, rlm: 15, info: 15, atual: 6, fortaleza: 9, legesp: 11, dh: 4, etica:2,transito:8 };
+export const MODULOS = { adm: 22, cpc: 20, pt: 24, penal: 17, cpp: 22, cf: 15, civil: 15, rlm: 15, info: 15, atual: 6, fortaleza: 9, legesp: 11, dh: 4, etica:2,transito:8,ctb:33 };
 export const ORIGENS = ['autoral-ia', 'autoral', 'banca'];
 const LETRAS = 'ABCDE';
 const SEM_LEI = new Set(['pt', 'rlm']); // não citam lei: regras de lei/artigo não se aplicam
@@ -20,7 +20,36 @@ export function lerArquivo(file) {
   return ctx.window.BC_QUESTOES;
 }
 
+// Questões de Certo/Errado (biblioteca de Trânsito): 2 alternativas fixas, 10 de Revisão ('rg') e 10 do Conteúdo Completo ('cc') por módulo.
+export function validarCertoErrado(disc, n, items) {
+  const erros = [];
+  const nn = String(n).padStart(2, '0');
+  const E = (i, msg) => erros.push(`${disc} M${nn}${i == null ? '' : ' Q' + (i + 1)}: ${msg}`);
+  if (!Array.isArray(items) || items.length !== 20) { E(null, 'módulo Certo/Errado precisa de exatamente 20 questões'); return erros; }
+  const vistos = new Set(); let certas = 0; const grupos = { review: 0, complete: 0 };
+  items.forEach((x, i) => {
+    if (x.type !== 'certo_errado') E(i, 'tipo deve ser certo_errado (não misture tipos no mesmo módulo)');
+    if (!new RegExp(`^${disc}-m${nn}-(rg|cc)-\\d{2}$`).test(x.id || '')) E(i, `id inválido (use ${disc}-m${nn}-rg|cc-NN): ${x.id}`);
+    if (vistos.has(x.id)) E(i, 'id repetido'); vistos.add(x.id);
+    if (x.origem !== 'autoral-ia') E(i, 'origem deve ser autoral-ia');
+    for (const k of ['banca', 'ano', 'orgao', 'cargo', 'prova']) if (x[k]) E(i, `questão autoral não pode ter ${k}`);
+    if (typeof x.q !== 'string' || x.q.trim().length < 60) E(i, 'enunciado curto ou ausente');
+    if (!Array.isArray(x.options) || x.options.length !== 2 || x.options[0] !== 'Certo' || x.options[1] !== 'Errado') E(i, "alternativas devem ser exatamente ['Certo','Errado']");
+    if (x.answer !== 0 && x.answer !== 1) E(i, 'answer deve ser 0 (Certo) ou 1 (Errado)'); else if (x.answer === 0) certas++;
+    if (typeof x.explanation !== 'string' || x.explanation.length < 60) E(i, 'comentário com menos de 60 caracteres');
+    else if (!/^(Certo|Errado)\./.test(x.explanation) || /^Certo/.test(x.explanation) !== (x.answer === 0)) E(i, 'comentário deve começar com Certo. ou Errado. e concordar com o gabarito');
+    if (typeof x.lawRef !== 'string' || !x.lawRef.trim()) E(i, 'lawRef (base legal) obrigatório');
+    if (!new RegExp(`^ctb-${nn}-cap-\\d{2}$`).test(x.chapterId || '') ) E(i, 'chapterId inválido');
+    if (x.set !== 'review' && x.set !== 'complete') E(i, "set deve ser 'review' ou 'complete'"); else grupos[x.set]++;
+    if (/\b(FCC|FGV|Cebraspe|CESPE|Vunesp)\b/i.test(x.q || '')) E(i, 'não atribuir questão autoral a banca');
+  });
+  if (grupos.review !== 10 || grupos.complete !== 10) E(null, `precisa de 10 de revisão e 10 do completo (tem ${grupos.review} e ${grupos.complete})`);
+  if (certas < 8 || certas > 12) E(null, `gabarito desequilibrado: ${certas} Certo em 20 (de 8 a 12)`);
+  return erros;
+}
+
 export function validarModulo(disc, n, items, origemEsperada = 'autoral-ia') {
+  if (Array.isArray(items) && items[0]?.type === 'certo_errado') return validarCertoErrado(disc, n, items);
   const erros = [];
   const E = (i, msg) => erros.push(`${disc} M${String(n).padStart(2, '0')}${i == null ? '' : ' Q' + (i + 1)}: ${msg}`);
   if (!Array.isArray(items) || items.length < 10) { E(null, 'precisa de ao menos 10 questões'); return erros; }

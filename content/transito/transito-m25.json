@@ -1,0 +1,653 @@
+{
+  "id": "ctb-25",
+  "uid": "transito-ctb-25",
+  "title": "Pesos, dimensões, CVC e AET",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 1.005/2024 — índice oficial de resoluções: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 882/2021 (texto oficial): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf",
+    "Resolução CONTRAN nº 1.005/2024: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10052024.pdf/@@download/file",
+    "Resolução CONTRAN nº 735/2018: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao7352018.pdf",
+    "PRF — restrição de tráfego 2026: https://www.gov.br/prf/pt-br/seguranca-viaria/restricao-de-trafego/restricao-de-trafego-2026",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao8722021.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9742022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9902023.pdf"
+  ],
+  "legalScope": {
+    "articles": [
+      "99–101",
+      "231",
+      "278"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "210/2006",
+        "status": "Revogada pela Res. 882/2021 (vigência 03/01/2022)",
+        "subject": "dimensões e limites",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "211/2006",
+        "status": "Revogada pela Res. 882/2021",
+        "subject": "CVC e AET",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "290/2008",
+        "status": "Revogada pela Res. 882/2021",
+        "subject": "PBT/PBTC",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "520/2015",
+        "status": "Revogada pela Res. 882/2021",
+        "subject": "sinalização de cargas indivisíveis",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "735/2018",
+        "status": "Em vigor no catálogo oficial consultado",
+        "subject": "CTV/CTVP",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "803/2020",
+        "status": "Revogada pela Res. 882/2021",
+        "subject": "AET",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "994/2023",
+        "status": "Em vigor como alteração da Res. 882/2021",
+        "subject": "incluiu exceções de dimensão para tratores agrícolas/maquinaria (largura até 2,80 m e comprimento próprio)",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.005/2024",
+        "status": "Em vigor como alteração da Res. 882/2021",
+        "subject": "alterou para até 19,30 m o comprimento de caminhão-trator com semirreboque, nas condições normativas",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.015/2024",
+        "status": "Em vigor como alteração da Res. 882/2021",
+        "subject": "limite específico do eixo dianteiro e acréscimo de PBT/PBTC para veículos com certas tecnologias de propulsão, sujeito ao art. 8º",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10152024.pdf"
+      },
+      {
+        "number": "250/2021",
+        "status": "Referendada pela Res. 899/2022; altera a Res. 882/2021",
+        "subject": "ajuste de pesos e dimensões",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "270/2023",
+        "status": "Referendada pela Res. 1.005/2024; altera a Res. 882/2021",
+        "subject": "alterações de limites dimensionais, incluindo comprimento de configurações",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "872/2021",
+        "status": "Em vigor com alterações pelas Res. 974/2022 e 990/2023",
+        "subject": "CVC de 74 t a 91 t destinada ao transporte de cana-de-açúcar",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "974/2022",
+        "status": "Em vigor; altera a Res. 872/2021",
+        "subject": "capacitação do condutor da CVC de cana-de-açúcar",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "990/2023",
+        "status": "Em vigor; referenda Deliberação 267/2023, que altera a Res. 872/2021",
+        "subject": "requisitos de circulação de CVC de cana-de-açúcar",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ],
+    "note": "Conferidos os dispositivos de peso, dimensão, CVC/AET e anexos pertinentes da Res. 882/2021 e alterações 994/2023, 1.005/2024 e 1.015/2024; Res. 735/2018, arts. 1º–16 e Anexos I–III; Res. 872/2021, arts. 1º–18 e Anexos I–II, com alterações 974/2022 e 990/2023. Cotejo concluído em 01/12/2026; conteúdo aprovado para disponibilização no leitor, sujeito aos testes finais integrados desta PR."
+  },
+  "review": [
+    {
+      "id": "ctb-25-cap-01",
+      "title": "Limites de peso e dimensões",
+      "html": "<section><h3>Peso e dimensões: descubra qual limite foi excedido</h3><p>O CTB não usa só o peso total. Cada veículo pode ter limites de largura, altura, comprimento, peso bruto total (PBT), peso por eixo e capacidade máxima de tração (CMT). O menor limite aplicável — do veículo, da norma e da via — é o que deve ser respeitado. Na fiscalização, identifique se o excesso está em dimensão, peso total ou eixo; uma medida não substitui a outra.</p><p>A regra geral da Resolução nº 882/2021 admite, entre outros limites, largura de 2,60 m e altura de 4,40 m. Há exceções por categoria, configuração e autorização: por exemplo, a Resolução nº 994/2023 criou medidas próprias para tratores agrícolas/maquinaria, e a nº 1.005/2024 alterou comprimento de caminhão-trator com semirreboque. Peso por eixo depende da quantidade e disposição dos eixos e pneus.</p><p><strong>Para guardar:</strong> identifique o veículo e a configuração, meça o parâmetro correto e verifique limite técnico, regulamentar, da via e eventual autorização.</p></section>",
+      "references": "CTB arts. 99–101 e 231; Res. 882/2021, alterações 994/2023 e 1.015/2024; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-25-cap-02",
+      "title": "Combinações de veículos e CVC",
+      "html": "<section><h3>Combinações: a configuração define o limite</h3><p>CVC significa combinação de veículos de carga. O número de unidades, eixos, distância entre eixos, tipo de acoplamento, comprimento e peso combinado determinam o limite e as condições de circulação. Não existe uma autorização que sirva para qualquer combinação longa ou pesada.</p><p>CTV e CTVP têm finalidade específica de transporte de veículos e cargas paletizadas e regras próprias. As combinações para cana-de-açúcar acima de 74 t até 91 t também seguem ato próprio; esses regimes não criam uma permissão geral para todas as CVC.</p><p><strong>Para guardar:</strong> compare a composição real com a tabela e o ato específicos; não deduza o limite só pelo peso ou pelo número de caminhões.</p></section>",
+      "references": "CTB arts. 99–101; Res. 882/2021 e alterações; Res. 735/2018; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-25-cap-03",
+      "title": "AET, rota e fiscalização",
+      "html": "<section><h3>AET e AE: duas autorizações diferentes</h3><p>A AET é emitida exclusivamente pelo órgão ou entidade executivo rodoviário (OEER) competente para veículo, combinação ou carga que não se enquadre nos limites de peso e dimensões. No requerimento, o CTB exige características do conjunto e da carga, percurso, data e horário do deslocamento inicial; a autorização tem prazo e condições próprios. O art. 101 também deixa claro que ela não afasta a responsabilidade por danos causados à via ou a terceiros. Para CVC, a AET é concedida por caminhão-trator e vincula as unidades rebocadas, que podem ser substituídas se mantidas as mesmas configurações, dimensões, pesos e CMT (art. 19, § 4º, da Res. 882/2021, na redação da Res. 899/2022).</p><p>A AE não é uma autorização genérica para “veículos antigos”. A Resolução nº 882/2021 a reserva às hipóteses normativas próprias, como certos veículos de transporte coletivo e veículos ou CVC autorizados pelo CONTRAN a circular até o sucateamento, mesmo fora dos limites ordinários. Identifique a hipótese antes de exigir ou aceitar esse documento.</p><p>Na fiscalização, confronte a autorização com o veículo/conjunto e operação reais: dimensões, peso, composição, percurso, prazo e condicionantes. Em rodovias federais, restrições sazonais da PRF podem alcançar até veículos autorizados; verifique o ato anual aplicável.</p><p><strong>Para guardar:</strong> AET depende do conjunto, percurso e período definidos; AE só se aplica às hipóteses específicas previstas.</p></section>",
+      "references": "CTB art. 101; Res. 882/2021, arts. 2º, 11–25 e anexos; PRF, restrições anuais de tráfego."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-25-cap-01",
+      "title": "1. Limites de peso e dimensões",
+      "html": "<section><h3>Limites de peso e dimensões</h3><p>CTB arts. 99–101 condicionam trânsito de veículos e cargas aos limites fixados pelo CONTRAN e, quando cabível, à autorização especial. A Res. 882/2021 consolidou limites de pesos e dimensões, revogou diversos atos anteriores e recebeu alterações, entre elas as Deliberações 250/2021 e 270/2023, referendadas pelas Resoluções 899/2022 e 1.005/2024, além das Resoluções 994/2023 e 1.015/2024. Os anexos e a configuração dos eixos determinam limites. A fiscalização deve registrar método de pesagem, equipamento, tolerância metrológica aplicável e valor considerado; tolerância técnica não altera o limite legal.</p></section><section data-audit-module=\"25\" data-audit-part=\"0\"><h4>Limites dimensionais gerais e parâmetros de peso</h4><div class=\"table-responsive\"><table><thead><tr><th>Parâmetro sem AET/AE</th><th>Limite geral da Res. 882/2021</th><th>Observações</th></tr></thead><tbody><tr><td>Largura</td><td>2,60 m para os demais veículos; até 2,80 m para tratores de maquinaria/uso agrícola nas hipóteses incluídas pela Res. 994/2023</td><td>Medir veículo e carga; examinar as exceções e condições do art. 4º e anexos.</td></tr><tr><td>Altura</td><td>4,40 m</td><td>Medida total; limites de rota e obras de arte podem impor restrição menor.</td></tr><tr><td>Comprimento não articulado</td><td>14,00 m</td><td>Há exceções específicas para transporte coletivo.</td></tr><tr><td>Caminhão-trator + semirreboque</td><td>19,30 m</td><td>Comprimento alterado pela Res. 1.005/2024, observadas as condições normativas.</td></tr><tr><td>Combinações articuladas especiais</td><td>Até 19,80 m</td><td>Somente nas configurações e condições expressamente previstas.</td></tr><tr><td>PBT de veículo não articulado</td><td>Até 29 t, conforme configuração</td><td>É teto geral por configuração; confira distribuição por eixos e limites técnicos/da via.</td></tr><tr><td>PBTC da combinação</td><td>Varia conforme configuração</td><td>Conferir a combinação e os limites específicos do art. 6º/anexos; 57 t não é teto geral para toda CVC.</td></tr></tbody></table></div><p><strong>Exceções de dimensão e propulsão:</strong> a Res. 994/2023 incluiu até 2,80 m de largura e até 15 m de comprimento para tratores de maquinaria/uso agrícola, conforme o enquadramento do art. 4º. A Res. 1.015/2024 fixou, observadas as condições do art. 8º, limite de 7 t para eixo dianteiro isolado com dois pneumáticos em veículos GNV/GNL/biometano, híbridos, elétricos ou a hidrogênio/célula de combustível, e permitiu acréscimo de 1 t ao PBT ou PBTC nas hipóteses descritas no ato.</p><p>Não existe um limite único de PBTC aplicável a toda combinação. A Res. 882 traz valores diferentes conforme número de unidades, distância/composição de eixos e comprimento (por exemplo, 45 t, 54,5 t, 57 t ou 58,5 t em configurações específicas). O art. 2º manda respeitar o menor entre limite técnico e legal; a sinalização da via pode restringir ainda mais. Os pesos por eixo também dependem de quantidade de pneus, distância e configuração tandem; o Anexo deve ser consultado para o conjunto real, não inferido pelo PBT total.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf\">Res. CONTRAN 882/2021, arts. 2º–11 e anexos</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 99–101 e 231</a>. Alterações, inclusive Res. 994/2023, 1.005/2024 e 1.015/2024, devem ser aplicadas conforme configuração e data do fato.</p></section>",
+      "references": "CTB arts. 99–101 e 231; Res. 882/2021, alterações 994/2023 e 1.015/2024; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-25-cap-02",
+      "title": "2. Combinações de veículos e CVC",
+      "html": "<section><h3>Combinações de veículos e CVC</h3><p>A Res. 882/21 traz parâmetros gerais e a Res. 735/18 disciplina requisitos para combinações de transporte de veículos (CTV) e combinações de transporte de veículos e cargas paletizadas (CTVP), com limites e requisitos próprios. Res. 735/18 não pode ser aplicada a qualquer CVC; sua hipótese é especializada. Conferir número de unidades, comprimento, PBTC, distribuição de carga, desempenho, sistema de freios, dispositivos de acoplamento e restrições de circulação constantes dos anexos. As alterações da 882/21 devem ser lidas no consolidado para a data do fato.</p></section><section data-audit-module=\"25\" data-audit-part=\"1\"><h4>CVC, CTV e CTVP: não são sinônimos</h4><p>CVC é a combinação destinada a transporte de carga e sujeita aos limites gerais da Res. 882/2021. CTV e CTVP são combinações especializadas de transporte de veículos e de veículos/carga paletizada, disciplinadas pela Res. 735/2018 em hipótese própria. A autorização técnica especial da CTV/CTVP não transforma qualquer combinação em transporte autorizado por aquela resolução.</p><p>Antes de liberar circulação, confronte número de unidades e eixos, comprimento, PBTC, CMT, desempenho em rampa, sistema de freios, dispositivo de acoplamento, sinalização traseira e requisitos de segurança. As configurações de cana-de-açúcar acima de 74 t e até 91 t pertencem ao regime específico da Res. 872/2021, alterada pelas Res. 974/2022 e 990/2023; não são uma permissão geral de circulação para CVC.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf\">Res. CONTRAN 882/2021</a>; Res. CONTRAN 735/2018 e 872/2021, com seus anexos e alterações no índice oficial.</p><h4>CVC de cana-de-açúcar acima de 74 t e até 91 t: regime especial</h4><p>A Resolução CONTRAN nº 872/2021 não autoriza qualquer combinação pesada: aplica-se exclusivamente à CVC destinada ao transporte de cana-de-açúcar, com PBTC superior a 74 t e até 91 t, mediante AET. A configuração-base exige altura máxima de 4,40 m, comprimento entre 28 m e 30 m, caminhão-trator 6x4, semirreboque de três eixos e reboque de cinco eixos (tandem duplo dianteiro com rala e tandem triplo traseiro), respeitados os limites por eixo e a CMT. Os implementos precisam ser homologados para essa composição; a resolução exige freios conjugados, acoplamentos próprios e reforço de segurança, sinalização e proteção da carga. Os Anexos I e II tratam, respectivamente, do desempenho mínimo dos freios e do limite do patamar de tombamento: são requisitos de projeto/avaliação técnica, não dispensados pela AET.</p><p>A autorização tem validade máxima de um ano, pode ser restringida pelo órgão da via e vincula rota, horários e condições. O estudo de viabilidade do percurso inclui geometria, rampas, curvas, acessos, tráfego, sinalização, pavimento e obras de arte especiais; medidas mitigadoras devem ser implantadas previamente quando exigidas. Na operação, aplica-se velocidade máxima de 60 km/h, faróis acesos, proibição de ultrapassar, distância mínima de 300 m entre CVC, limite de 80 km para o percurso autorizado, faixa da direita em vias com múltiplas faixas e vedação de suspender eixo com carga. Em via simples, a operação noturna depende de nível de serviço no máximo C no estudo. A condução exige capacitação: enquanto não houver curso específico regulamentado, a Res. 974/2022 admite o curso especializado de transporte de cargas indivisíveis. A Res. 990/2023 acrescentou hipótese delimitada de inclusão de eixo em implemento de chassi plano reto, condicionada a ABS, inspeção/CSV e laudos técnicos; não é autorização geral para alterar implementos.</p><p><strong>CTV/CTVP:</strong> a Resolução 735/2018 distingue transporte especializado de veículos de transporte de veículos com cargas paletizadas. A dispensa de AET até 4,70 m depende também dos limites de largura e comprimento do art. 3º; para altura de 4,71 m a 4,95 m, a dispensa depende de deliberação do órgão rodoviário competente. AET, limites de carga unitizada (CTV), ancoragem e condições de circulação devem ser lidos com os arts. 1º–16 e Anexos I–III. O desenho do Anexo I é ilustrativo; prevalecem os requisitos textuais e a autorização específica da via.</p></section>",
+      "references": "CTB arts. 99–101; Res. 882/2021 e alterações; Res. 735/2018; índice oficial CONTRAN.; Res. 872/2021, arts. 2º–16 e Anexos I–II, alterada pelas Res. 974/2022 e 990/2023; Res. 735/2018, arts. 1º–16 e Anexos I–III."
+    },
+    {
+      "id": "ctb-25-cap-03",
+      "title": "3. AET, rota e fiscalização",
+      "html": "<section><h3>AET e AE: autorização conforme a hipótese e a via</h3><p>O CTB, art. 101, admite AET para veículo ou combinação de carga fora dos limites de peso/dimensões fixados pelo CONTRAN. A Res. 882/2021 define AET como documento emitido exclusivamente pelo OEER competente ao veículo, combinação e/ou carga que excede esses limites. O requerimento especifica características do veículo/conjunto e carga, percurso, data e horário do deslocamento inicial. O prazo pode corresponder à viagem ou a período autorizado, conforme o caso e a norma aplicável. Para CVC, a AET é concedida para cada caminhão-trator e especifica os limites de comprimento e de PBTC; as unidades rebocadas ficam vinculadas à AET e podem ser substituídas a qualquer tempo, desde que mantidas as mesmas configurações, características de dimensões e peso e CMT (art. 19, § 4º, na redação da Res. 899/2022). Para os boiadeiros articulados (Romeu e Julieta) de até 25 m, o art. 17, § 2º, também permite autorizar o trânsito diuturno (Res. 899/2022).</p><p>AE é distinta da AET e tem hipóteses próprias na Res. 882/2021: entre elas, certos veículos de transporte coletivo ou veículos/CVC cujo direito de circular até o sucateamento tenha sido autorizado pelo CONTRAN. Não basta que o veículo seja antigo, longo ou pesado para que a AE se aplique. Os arts. 12–25 detalham regimes e documentos especiais; identifique exatamente o enquadramento.</p><p>A fiscalização compara documento e operação real: placas e unidades, quantidade de eixos, carga, dimensões, pesos, rota, validade e condições de segurança. A AET não exclui responsabilidade por dano à via/terceiros, e restrição sazonal de tráfego da PRF pode incidir mesmo sobre veículo autorizado. A infração do art. 231 depende do fato e da modalidade de excesso/transporte; ausência de AET não deve ser presumida quando a configuração está dispensada.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf\">Res. CONTRAN 882/2021, arts. 2º, 11–25 e anexos</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 99–101 e 231</a>; <a href=\"https://www.gov.br/prf/pt-br/seguranca-viaria/restricao-de-trafego/restricao-de-trafego-2026\">PRF, restrições de tráfego 2026</a>.</p></section>",
+      "references": "CTB arts. 101 e 231; Res. 882/2021, arts. 2º, 11–25 e anexos; atos anuais da PRF."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M25",
+    "items": [
+      {
+        "id": "ctb-25-check-1",
+        "prompt": "Como se calcula o limite aplicável a uma combinação de carga?",
+        "answer": "Pela configuração de eixos, PBTC/PBT, dimensões e requisitos da Res. 882/2021 consolidada; tolerância metrológica não altera o limite legal."
+      },
+      {
+        "id": "ctb-25-check-2",
+        "prompt": "A Res. 735/2018 vale para qualquer combinação longa?",
+        "answer": "Não. Trata especificamente de CTV/CTVP; é preciso confirmar que composição e finalidade se enquadram em sua hipótese e observar requisitos/anexos."
+      },
+      {
+        "id": "ctb-25-check-3",
+        "prompt": "O que conferir numa AET durante abordagem?",
+        "answer": "Validade, veículo/conjunto, dimensões/PBTC, rota, horário, escolta e demais condicionantes; comparar autorização com a operação real."
+      }
+    ]
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m25-rg-01",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-01",
+        "subject": "Limites dimensionais gerais",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um caminhão rígido, com carga, circula sem AET nem AE. Para dispensar essas autorizações, a largura total não pode passar de 2,60 m e a altura total, de 4,40 m, regra geral da Resolução 882/2021.",
+        "answer": true,
+        "comment": "Certo. O art. 4º da Resolução CONTRAN nº 882/2021 fixa, para veículos com ou sem carga que não precisam de AET ou AE, largura máxima de 2,60 m (inciso I, b, após a Res. 994/2023, que admite 2,80 m só para certos tratores) e altura máxima de 4,40 m (inciso II).",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 4º, I e II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 4º, I e II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-rg-02",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-01",
+        "subject": "Divergência entre limites de peso",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um caminhão tem PBT fixado pelo fabricante menor que o limite legal da Resolução 882/2021. Havendo essa divergência, deve ser obedecido o maior dos limites, pois o legal prevalece sobre o do fabricante.",
+        "answer": false,
+        "comment": "Errado. O art. 2º, parágrafo único, manda obedecer o MENOR dos limites (PBT, PBTC, peso por eixo fixados pelo fabricante e CMT da unidade tratora), que é o chamado limite regulamentar. Redação correta: havendo divergência, obedece-se o menor deles.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 2º, caput e parágrafo único; art. 3º, XI.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 2º, caput e parágrafo único; art. 3º, XI.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-rg-03",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-02",
+        "subject": "Conceito de CVC",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Uma transportadora monta um conjunto formado por caminhão-trator e dois semirreboques para levar carga. Esse conjunto se enquadra no conceito de CVC: combinação de veículos destinados ao transporte de carga, com unidade de tração mais semirreboque(s) e/ou reboque(s).",
+        "answer": true,
+        "comment": "Certo. A Resolução CONTRAN nº 882/2021, art. 3º, XXII, define a Combinação de Veículos para Transporte de Carga (CVC) como a combinação destinada ao transporte de carga, formada por veículo de tração, de carga ou especiais, mais seu(s) semirreboque(s) e/ou reboque(s).",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 3º, XXII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 3º, XXII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-rg-04",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-03",
+        "subject": "Quem emite a AET",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Uma empresa precisa transportar carga de dimensões excedentes em rodovia estadual. A AET desse transporte é emitida pelo Detran do Estado de registro do veículo, qualquer que seja o órgão com circunscrição sobre a via.",
+        "answer": false,
+        "comment": "Errado. Pelo art. 3º, IX, da Resolução CONTRAN nº 882/2021, a AET é emitida única e exclusivamente pelos órgãos ou entidades executivos rodoviários (OEER), isto é, o órgão com circunscrição sobre a via (art. 3º, XXIII), e não por órgão de registro do veículo.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 3º, IX e XXIII; CTB, art. 101.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 3º, IX e XXIII; CTB, art. 101.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-rg-05",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-03",
+        "subject": "Responsabilidade por danos",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um transportador possui AET regular para circular com carga excedente. Se o conjunto danificar a via ou causar prejuízo a terceiros, a existência da AET não o exime, nem ao proprietário, da responsabilidade pelos danos.",
+        "answer": true,
+        "comment": "Certo. A AET autoriza o trânsito fora dos limites, mas não afasta a responsabilidade. O art. 23 da Resolução CONTRAN nº 882/2021, em linha com o art. 101, § 2º, do CTB, diz que ela não exime condutor e proprietário de danos causados à via ou a terceiros.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 23; CTB, art. 101, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 23; CTB, art. 101, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-rg-06",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-02",
+        "subject": "CVC e exigência de AET",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Uma CVC tem três unidades, incluída a trativa, e PBTC de 60 t. Por superar 57 t, a combinação só pode circular portando AET, cujo porte é obrigatório.",
+        "answer": true,
+        "comment": "Certo. O art. 18 da Resolução CONTRAN nº 882/2021 exige AET para CVC com mais de duas unidades, incluída a trativa, com PBTC acima de 57 t ou comprimento acima de 19,80 m, e o § 1º torna obrigatório o porte do documento.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 18, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 18, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-rg-07",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-03",
+        "subject": "Autorização Específica (AE)",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um caminhão antigo, longo e pesado excede os limites e o dono afirma ter direito à AE só porque o veículo é velho. A AE vale para qualquer veículo antigo que exceda os limites de peso e dimensões.",
+        "answer": false,
+        "comment": "Errado. A AE, definida no art. 3º, X, da Resolução CONTRAN nº 882/2021, é restrita a hipóteses próprias: veículo de transporte coletivo de passageiros ou veículo e CVC de carga autorizados pelo CONTRAN a circular até o sucateamento. Ser antigo, longo ou pesado não basta.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 3º, X.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 3º, X.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-rg-08",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-02",
+        "subject": "Alcance da Resolução 735/2018",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Uma empresa quer aplicar a Resolução 735/2018 a uma CVC comum de grãos, de dimensões excedentes. Como essa resolução trata de combinações de carga em geral, ela serve de base para qualquer CVC.",
+        "answer": false,
+        "comment": "Errado. A Resolução CONTRAN nº 735/2018 é especializada: trata das combinações para transporte de veículos (CTV) e de veículos e cargas paletizadas (CTVP), construídas ou concebidas para esse fim (art. 1º, §§ 1º e 2º). Não se aplica a uma CVC comum de grãos.",
+        "legalBasis": "Resolução CONTRAN nº 735/2018, art. 1º, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 735/2018, art. 1º, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-rg-09",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-01",
+        "subject": "Pneumáticos e limites por eixo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Os limites de peso bruto por eixo e por conjunto de eixos dos arts. 6º e 7º só prevalecem se todos os pneumáticos de um mesmo conjunto de eixos forem da mesma rodagem e calçarem rodas de mesmo diâmetro.",
+        "answer": true,
+        "comment": "Certo. É o que diz o art. 8º, caput, da Resolução CONTRAN nº 882/2021. Além disso, seu parágrafo único determina que a soma da capacidade máxima de carga dos pneumáticos do eixo ou conjunto prevalece sobre os limites de peso bruto por eixo.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 8º, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 8º, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-rg-10",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-03",
+        "subject": "AET da CVC e unidades rebocadas",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A AET de uma CVC é concedida para cada caminhão-trator, mas as unidades rebocadas ficam vinculadas a ela e não podem ser substituídas durante a validade, ainda que mantidas configuração, dimensões, peso e CMT.",
+        "answer": false,
+        "comment": "Errado. O art. 19, § 4º, da Resolução CONTRAN nº 882/2021 (redação da Res. 899/2022) diz que a AET é concedida para cada caminhão-trator, com os limites de comprimento e de PBTC da CVC, e vincula as unidades rebocadas, mas permite a substituição dessas unidades a qualquer tempo, desde que mantidas as mesmas configurações, características de dimensões e peso e CMT. Redação correta: a substituição é permitida durante a validade.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 19, § 4º (redação da Res. 899/2022).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 19, § 4º (redação da Res. 899/2022).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m25-cc-01",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-01",
+        "subject": "Comprimento caminhão-trator e semirreboque",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um conjunto articulado de duas unidades, do tipo caminhão-trator e semirreboque, tem 19,30 m de comprimento total. Pela redação dada pela Resolução 1.005/2024 ao art. 4º da Resolução 882/2021, esse é o comprimento máximo sem AET.",
+        "answer": true,
+        "comment": "Certo. A Resolução CONTRAN nº 1.005/2024 alterou o art. 4º, III, e, da Resolução 882/2021: veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque, têm comprimento máximo de 19,30 m (a redação original previa 18,60 m).",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 4º, III, e (redação da Res. 1.005/2024).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 4º, III, e (redação da Res. 1.005/2024).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-cc-02",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-01",
+        "subject": "Tratores: largura e comprimento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um trator destinado a puxar maquinaria agrícola circula sem AET com 2,80 m de largura e 18 m de comprimento total. Segundo a Resolução 994/2023, esses são os limites para esse tipo de veículo.",
+        "answer": false,
+        "comment": "Errado. A Resolução CONTRAN nº 994/2023 admitiu largura de até 2,80 m para esses tratores (art. 4º, I, a), mas o comprimento máximo é de 15 m (art. 4º, III, h), e não 18 m. A largura geral para os demais veículos continua 2,60 m.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 4º, I, a, e III, h (redação da Res. 994/2023).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 4º, I, a, e III, h (redação da Res. 994/2023).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-cc-03",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-01",
+        "subject": "PBTC de semirreboque em tandem triplo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Combinação de duas unidades, caminhão-trator e semirreboque com eixos em tandem triplo, com mais de 16 m de comprimento total, tem limite de PBTC de 57 t, desde que respeitada a CMT da unidade tratora.",
+        "answer": false,
+        "comment": "Errado. O art. 6º, I, d, da Resolução CONTRAN nº 882/2021 fixa 54,5 t para a combinação de caminhão-trator e semirreboque com eixos em tandem triplo e comprimento superior a 16 m. O valor de 57 t é de outra configuração (caminhão e reboque, alínea h, com 17,5 m ou mais).",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 6º, I, d e h.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 6º, I, d e h.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-cc-04",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-01",
+        "subject": "Eixo dianteiro e propulsão alternativa",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Em veículo elétrico, observado o art. 8º da Resolução 882/2021, o eixo dianteiro isolado de dois pneumáticos pode chegar a 7 t, e se admite acréscimo de 1 t no PBT ou PBTC, conforme a Resolução 1.015/2024.",
+        "answer": true,
+        "comment": "Certo. A Resolução CONTRAN nº 1.015/2024 incluiu os §§ 3º e 4º no art. 6º da Resolução 882/2021: 7 t para o eixo dianteiro isolado de dois pneumáticos em veículos a GNV, GNL, biometano, híbridos, elétricos e a hidrogênio, e acréscimo de 1 t no PBT ou PBTC.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 6º, §§ 3º e 4º (Res. 1.015/2024).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 6º, §§ 3º e 4º (Res. 1.015/2024).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-cc-05",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-02",
+        "subject": "Validade da AET da cana-de-açúcar",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A CVC de cana-de-açúcar com PBTC acima de 74 t e até 91 t só circula com AET, que tem validade de um ano. O órgão com circunscrição sobre a via pode adotar prazo menor, desde que justificado.",
+        "answer": true,
+        "comment": "Certo. O art. 2º, §§ 1º e 2º, da Resolução CONTRAN nº 872/2021 prevê validade de um ano para a AET e permite que o órgão com circunscrição sobre a via adote prazo inferior, devidamente justificado.",
+        "legalBasis": "Resolução CONTRAN nº 872/2021, art. 2º, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 872/2021, art. 2º, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-cc-06",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-02",
+        "subject": "Distância entre CVC de cana-de-açúcar",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Na operação da CVC de cana-de-açúcar de 74 t a 91 t é proibido o comboio, e a distância mínima exigida entre uma CVC e outra é de 150 m, com velocidade máxima de 60 km/h.",
+        "answer": false,
+        "comment": "Errado. O art. 5º, II, da Resolução CONTRAN nº 872/2021 proíbe a operação em comboio e fixa a distância mínima de 300 m entre as CVC. A velocidade máxima de 60 km/h (inciso I) está correta, mas o valor de 150 m não consta da norma.",
+        "legalBasis": "Resolução CONTRAN nº 872/2021, art. 5º, I e II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 872/2021, art. 5º, I e II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-cc-07",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-02",
+        "subject": "Dispensa de AET para CTV e CTVP",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "CTV e CTVP com até 4,70 m de altura ficam dispensadas de AET, desde que atendam também aos limites de largura e de comprimento previstos no art. 3º da Resolução 735/2018.",
+        "answer": true,
+        "comment": "Certo. O art. 1º, § 3º, da Resolução CONTRAN nº 735/2018 dispensa a AET das CTV e CTVP com até 4,70 m de altura que atendam aos limites de largura e comprimento do art. 3º. Entre 4,71 m e 4,95 m, a dispensa depende de deliberação do órgão rodoviário (§ 4º).",
+        "legalBasis": "Resolução CONTRAN nº 735/2018, art. 1º, §§ 3º e 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 735/2018, art. 1º, §§ 3º e 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-cc-08",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-03",
+        "subject": "Horário de trânsito da CVC com AET",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Em via de pista dupla, com separadores físicos e duas ou mais faixas no mesmo sentido, o trânsito de CVC que exija AET fica limitado ao período do amanhecer ao pôr do sol, sem exceção.",
+        "answer": false,
+        "comment": "Errado. O art. 20, caput, da Resolução CONTRAN nº 882/2021 fixa o trânsito do amanhecer ao pôr do sol, mas o § 1º autoriza o trânsito diuturno nas vias com pista dupla, duplo sentido, separadores físicos e duas ou mais faixas no mesmo sentido.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 20, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 20, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-cc-09",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-03",
+        "subject": "AE definitiva para veículos até 1996",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um veículo registrado e licenciado até 13/11/1996 tem até 20 m de comprimento, 2,86 m de largura e 4,40 m de altura. Pode receber AE definitiva do OEER, com validade até o sucateamento.",
+        "answer": true,
+        "comment": "Certo. O art. 13, I, da Resolução CONTRAN nº 882/2021 prevê AE definitiva, fornecida pelo OEER, para veículos registrados e licenciados até 13/11/1996 com até 20 m de comprimento, 2,86 m de largura e 4,40 m de altura, válida até o sucateamento, 24 horas por dia.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 13, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 13, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m25-cc-10",
+        "moduleId": "ctb-25",
+        "chapterId": "ctb-25-cap-03",
+        "subject": "Tolerância de 5% em tanques",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Veículos de carga líquida ou gasosa, licenciados de 2000 a 2007, com tanques fabricados nesse período, podem receber AE para excesso de até 10% nos limites de PBT ou PBTC.",
+        "answer": false,
+        "comment": "Errado. O art. 16 da Resolução CONTRAN nº 882/2021 trata de tanques com excesso de até 5% nos limites de PBT ou PBTC, para veículos licenciados de 1º/01/2000 a 31/12/2007, mediante AE de porte obrigatório e certificado de verificação metrológica. O limite de 10% não existe.",
+        "legalBasis": "Resolução CONTRAN nº 882/2021, art. 16, caput e I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 882/2021, art. 16, caput e I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "Resolução CONTRAN nº 882/2021, art. 2º e art. 3º, IX a XII e XXII (conceitos: limite regulamentar, AET, AE, CVC)",
+      "text": "Art. 2º Nenhum veículo ou combinação de veículos poderá transitar com peso bruto total (PBT), com peso bruto total combinado (PBTC) ou com peso bruto transmitido por eixo, superior ao fixado pelo fabricante, nem ultrapassar a capacidade máxima de tração (CMT) da unidade tratora. Parágrafo único. Havendo divergência entre os limites de que trata o caput, deverá ser obedecido o menor deles, considerado limite regulamentar. Art. 3º [...] IX - Autorização Especial de Trânsito (AET): documento em formato eletrônico ou não, emitido única e exclusivamente pelos OEER, ao veículo ou à combinação de veículos e/ou carga que não se enquadrem nos limites de peso e dimensões; X - Autorização Específica (AE): documento em formato eletrônico ou não, emitido única e exclusivamente pelos OEER, ao veículo de transporte coletivo de passageiros, ou ao veículo e a CVC, utilizados no transporte de carga autorizados pelo CONTRAN à circulação até o sucateamento, que não se enquadre nos limites de peso e dimensões; XI - limite regulamentar: menor valor entre o limite legal e o limite técnico e, para veículos portadores de AET ou AE, o menor valor entre o limite autorizado e o limite técnico; XII - limite autorizado: pesos e capacidades máximas e dimensões estabelecidas na AET ou AE, expedida pela autoridade com circunscrição sobre a via; [...] XXII - Combinação de Veículos para Transporte de Carga (CVC): combinação de veículos destinados ao transporte de carga formado por veículo de tração, de carga ou especiais, mais seu(s) semirreboque(s) e/ou reboque(s);",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "Resolução CONTRAN nº 882/2021, art. 4º, I a III e § 1º (dimensões regulamentares sem AET/AE)",
+      "text": "Art. 4º As dimensões regulamentares para veículos, com ou sem carga, que não necessitam de AET ou AE, são as seguintes: I - largura máxima: a) 2,80 m, para os tratores destinados a puxar ou arrastar maquinaria de qualquer natureza ou a executar trabalhos agrícolas e de construção, de pavimentação ou guindastes (máquinas de elevação); e b) 2,60 m, para os demais veículos. II - altura máxima: 4,40 m; III - comprimento total: a) veículos não-articulados: máximo de 14,00 m; b) veículos não-articulados de transporte coletivo urbano de passageiros que possuam 3º eixo de apoio direcional: máximo de 15 m; c) veículos não-articulados de característica rodoviária para o transporte coletivo de passageiros, na configuração de chassi 8X2: máximo de 15 m; d) veículos articulados de transporte coletivo de passageiros: máximo 19,80 m; e) veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque: máximo de 19,30 m; f) veículos articulados com duas unidades do tipo caminhão ou ônibus e reboque: máximo de 19,80 m; e g) veículos articulados com mais de duas unidades: máximo de 19,80 m; h) tratores destinados a puxar ou arrastar maquinaria de qualquer natureza ou a executar trabalhos agrícolas e de construção, de pavimentação ou guindastes (máquinas de elevação): máximo de 15 m. § 1º O comprimento total é aquele medido do ponto mais avançado de sua extremidade dianteira ao ponto mais avançado de sua extremidade traseira, incluídos todos os acessórios para os quais não esteja prevista exceção.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Inciso I (alíneas a e b) e inciso III, h: redação da Res. CONTRAN nº 994/2023 (vigência em 3/7/2023).",
+        "Inciso III, e: 19,30 m conforme Res. CONTRAN nº 1.005/2024; a redação original da Res. 882/2021 previa 18,60 m."
+      ]
+    },
+    {
+      "article": "Resolução CONTRAN nº 882/2021, art. 6º (limites de PBT, PBTC e peso por eixo)",
+      "text": "Art. 6º Os limites máximos de PBT, PBTC e peso bruto transmitido por eixo de veículo, nas superfícies das vias públicas, são: I - PBT ou PBTC, respeitada a CMT da unidade tratora: a) PBT para veículo não articulado: 29 t; b) peso combinado de veículos com reboque ou semirreboque, exceto caminhões: 39,5 t; c) PBTC para combinações de veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque, e comprimento total inferior a 16 m: 45 t; d) PBTC para combinações de veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque com eixos em tandem triplo e comprimento total superior a 16 m: 54,5 t; e) PBTC para combinações de veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque com eixos distanciados, e comprimento total igual ou superior a 16 m: 54,5 t; f) PBTC para combinações de veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque com quatro eixos, sendo um conjunto de eixos traseiros em tandem triplo e um eixo dele distanciado, com comprimento total igual ou superior a 17,5 m: 58,5 t; g) PBTC para combinações de veículos com duas unidades, do tipo caminhão e reboque, e comprimento inferior a 17,5 m: 45 t; h) PBTC para combinações de veículos articulados com duas unidades, do tipo caminhão e reboque, e comprimento igual ou superior a 17,5 m: 57 t; i) PBTC para combinações de veículos articulados com mais de duas unidades e comprimento inferior a 17,5 m: 45 t; e j) para a CVC com mais de duas unidades, incluída a unidade tratora, o PBTC poderá ser de até 57 t, desde que cumpridos os seguintes requisitos: 1 - máximo de 7 eixos; 2 - comprimento máximo de 19,8 m e mínimo de 17,5 m; 3 - unidade tratora do tipo caminhão-trator; 4 - estar equipada com sistema de freios conjugados entre si e com a unidade tratora, nos termos estabelecidos pelo CONTRAN; 5 - o acoplamento dos veículos rebocados deve ser do tipo automático conforme NBR 11410 e deve estar reforçado com correntes ou cabos de aço de segurança; e 6 - o acoplamento dos veículos articulados com pino-rei e quinta roda deve obedecer ao disposto na NBR NM ISO 337, NBR NM ISO 4086 e NBR NM ISO 3842. II - peso bruto por eixo isolado de dois pneumáticos: 6 t; III - peso bruto por eixo isolado de quatro pneumáticos: 10 t; IV - peso bruto por conjunto de dois eixos direcionais ou autodirecionais, com distância entre eixos de no mínimo 1,20 m, independentemente da distância do primeiro eixo traseiro, dotados de dois pneumáticos cada: 12 t; V - peso bruto por conjunto de dois eixos em tandem, quando a distância entre os dois planos verticais, que contenham os centros das rodas, for superior a 1,20 m e inferior ou igual a 2,40 m: 17 t; VI - peso bruto por conjunto de dois eixos não em tandem, quando a distância entre os dois planos verticais, que contenham os centros das rodas, for superior a 1,20 m e inferior ou igual a 2,40 m: 15 t; VII - peso bruto por conjunto de três eixos em tandem, aplicável somente a semirreboque, quando a distância entre os três planos verticais, que contenham os centros das rodas, for superior a 1,20 m e inferior ou igual a 2,40 m: 25,5 t; VIII - peso bruto por conjunto de dois eixos, sendo um dotado de quatro pneumáticos e outro de dois pneumáticos interligados por suspensão especial, quando a distância entre os dois planos verticais que contenham os centros das rodas for: a) inferior ou igual a 1,20 m: 9 t; b) superior a 1,20 m e inferior ou igual a 2,40 m: 13,5 t. § 1º O limite máximo de PBTC da combinação de veículos disciplinada na alínea f do inciso I do caput é reduzido para 48,5 t, se os veículos: I - não forem originalmente fabricados para essa configuração, munidos do respectivo Certificado de Adequação à Legislação de Trânsito (CAT), expedido pelo órgão máximo executivo de trânsito da União; ou II - no caso de veículos modificados, não atenderem os requisitos técnicos específicos de inspeção estabelecidos pelo CONTRAN. § 2º O limite de que trata o § 1º será de 54,5 t, se a CVC for tracionada por veículo dotado de dois eixos direcionais. § 3º Observadas as disposições do art. 8º desta Resolução, o limite máximo de peso bruto por eixo isolado de dois pneumáticos de que trata o inciso II do caput é de 7 toneladas para o eixo dianteiro dos veículos movidos a: I - Gás Natural Veicular (GNV), Gás Natural Liquefeito (GNL) e/ou biometano; II - propulsão híbrida, híbrida plug-in e elétrica; e III - hidrogênio e célula de combustível. § 4º Para os veículos do §3º fica permitido o acréscimo de 1 t (uma tonelada) no PBT ou PBTC de que trata o inciso I do caput.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "§§ 3º e 4º incluídos pela Res. CONTRAN nº 1.015/2024 (publicada em 12/12/2024)."
+      ]
+    },
+    {
+      "article": "Resolução CONTRAN nº 882/2021, arts. 11, 18, 20 (caput e § 1º) e 23 (AET)",
+      "text": "Art. 11. Ao veículo ou à combinação de veículos utilizados no transporte de carga que não se enquadre nos limites de peso e dimensões estabelecidos nesta Resolução, poderá ser concedida, pelo OEER, AET com prazo certo, válida para cada viagem ou por período, atendidas as medidas de segurança regulamentadas pelo CONTRAN. Parágrafo único. A AET também pode ser concedida quando a carga não atende aos limites de dimensões de que trata esta Resolução. Art. 18. As CVC, com mais de duas unidades, incluída a unidade tratora, com PBTC acima de 57 t ou com comprimento total acima de 19,80 m, só poderão circular portando AET. §1º É obrigatório o porte da AET para os veículos referidos no caput. §2º Excetuam-se da exigência da AET os veículos ou conjuntos de veículos classificados como veículos de uso bélico nos moldes da Resolução CONTRAN nº 570, de 16 de dezembro de 2015, ou suas sucedâneas. § 3º Os OEER devem disponibilizar às Forças Armadas informações sobre as limitações de peso e dimensões existentes nas vias e OAE sob sua jurisdição, cabendo às autoridades militares diretamente responsáveis pelos veículos de que trata o § 2º a prévia conferência da viabilidade do deslocamento. Art. 20. O trânsito de CVC, que exija AET, deve ser do amanhecer ao pôr do sol e sua velocidade máxima de 80 km/h, respeitado limite inferior definido pela sinalização da via. § 1º Nas vias com pista dupla e duplo sentido de circulação, dotadas de separadores físicos e que possuam duas ou mais faixas de circulação no mesmo sentido, será autorizado o trânsito diuturno. Art. 23. A AET não exime o condutor e o proprietário da responsabilidade por eventuais danos que o veículo ou a combinação de veículos causar à via ou a terceiros, conforme prevê o § 2º do art. 101 do CTB.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "Resolução CONTRAN nº 872/2021, arts. 2º, 5º e 12 (CVC de cana-de-açúcar de 74 t a 91 t)",
+      "text": "Art. 2º As CVC de que trata o art. 1º só podem circular nas vias portando Autorização Especial de Trânsito (AET), em conformidade com esta Resolução. § 1º A AET de que trata esta Resolução tem validade de um ano. § 2º O órgão ou entidade com circunscrição sobre a via pode adotar prazos de validade inferior ao disposto no § 1º, desde que devidamente justificado. § 3º O órgão com circunscrição sobre a via deve disponibilizar prioritariamente o serviço de concessão da AET por meio eletrônico. § 4º Os documentos exigidos nesta Resolução podem ser apresentados pelo interessado em formato digital ou em formato físico para posterior digitalização, conforme Decreto nº 10.278, de 18 de março de 2020. Art. 5º A CVC de que trata o art. 1º somente pode trafegar em via pública, no percurso e horários especificados na AET, quando obedecidas as seguintes condições operacionais: I - transitar com velocidade máxima de 60 km/h (sessenta quilômetros por hora); II - fica proibida a operação em comboio, observando-se a distância mínima de 300 m (trezentos metros) entre as CVC; III - trafegar sempre com faróis acesos; IV - é vedada à CVC ultrapassar outro veículo; V - a operação noturna, aquela compreendida entre o pôr do sol e o amanhecer, em vias de pista simples somente pode ocorrer em horários com baixo volume de tráfego, correspondente, no máximo, ao nível de serviço \"C\" verificados no Estudo de Viabilidade de Tráfego; VI - é vedada a imobilização da CVC sobre estruturas de obras-de-arte especiais, exceto em situações de emergência; VII - em qualquer situação de imobilização da CVC sobre obras-de-arte especiais, o interessado deve, no prazo máximo de 24 (vinte e quatro) horas informar e apresentar ao órgão ou entidade com circunscrição sobre a via estudos técnicos de vistoria e análise estrutural para avaliação dos eventuais danos causados às estruturas; VIII - em caso de pane mecânica, o transportador é responsável pela remoção do veículo da via, em prazo máximo de 24 (vinte e quatro) horas; IX - o percurso autorizado na AET deve ser limitado a uma distância de 80 km (oitenta quilômetros); X - em vias de múltiplas faixas de tráfego, a CVC deve utilizar obrigatoriamente a faixa da direita. XI - é vedado o tráfego de mais de uma CVC, tanto na mesma faixa quanto em faixas de tráfego adjacentes, em distância inferior à distância mínima definida como formação de comboio; e XII - é proibida a suspensão de qualquer eixo da CVC na condição do veículo trafegando com carga. Parágrafo único. A parte traseira do último veículo da CVC deve conter a informação do limite de velocidade previsto no inciso I, conforme regulamentação específica. Art. 12. A CVC deve ser conduzida exclusivamente por motorista devidamente capacitado em condução de veículos dessas características regulamentado em normativo específico do CONTRAN. Parágrafo único. Até que seja regulamentada a capacitação de que trata o caput, fica autorizada a condução da CVC por condutor capacitado no curso especializado de transporte de cargas indivisíveis, definido em normativo específico do CONTRAN.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao8722021.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 12, parágrafo único: incluído pela Res. CONTRAN nº 974/2022.",
+        "Art. 3º, § 4º: incluído pela Res. CONTRAN nº 990/2023 (inclusão de eixo em implemento de chassi plano reto, condicionada a ABS, CSV e laudos)."
+      ]
+    },
+    {
+      "article": "Resolução CONTRAN nº 735/2018, art. 1º, caput e §§ 1º a 6º, e art. 3º, I a III (CTV e CTVP)",
+      "text": "Art. 1º As Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP, cujas dimensões excedam aos limites previstos na Resolução CONTRAN nº 210, de 13 de novembro de 2006 e suas sucedâneas, só poderão circular nas vias portando Autorização Especial de Trânsito – AET, em conformidade com esta Resolução. § 1º Entende-se por Combinações de Transporte de Veículos – CTV o veículo ou combinação de veículos construídos ou adaptados especial e exclusivamente para o transporte de veículos e chassis. § 2º Entende-se por Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP a combinação de veículos concebida e construída especialmente para o transporte de veículos acabados e cargas unitizadas sobre paletes ou racks. § 3º Ficam dispensadas da emissão de Autorização Especial de Trânsito – AET as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP com até 4,70 m (quatro metros e setenta centímetros) de altura, e que atendam aos limites de largura e comprimento previstos no art. 3º desta Resolução. § 4º Por deliberação e a critério dos órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios, poderão ser dispensadas de Autorização Especial de Trânsito – AET as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP com altura entre 4,71 m (quatro metros e setenta e um centímetros) e 4,95 m (quatro metros e noventa e cinco centímetros) que atendam aos limites de largura e comprimento previstos no art. 3º desta Resolução. § 5º O caminhão-trator adaptado para o transporte de outro veículo sobre a cabine, na forma prevista no Anexo I desta Resolução, deve submeter-se à inspeção de segurança veicular para obtenção do novo Certificado de Registro de Veículo – CRV e Certificado de Registro e Licenciamento de Veículo – CRLV. § 6º Tanto a estrutura de apoio quanto o veículo transportado sobre a cabine não poderão ultrapassar o ponto mais avançado do para-choque dianteiro do caminhão ou caminhão-trator. Art. 3º Para a circulação e a concessão da Autorização Especial de Trânsito – AET deverão ser observados os seguintes limites: I - poderá ser admitida, a critério dos órgãos e entidades executivos rodoviários, a altura máxima do conjunto carregado de 4,95 m (quatro metros e noventa e cinco centímetros); II - largura: 2,60 m (dois metros e sessenta centímetros) ou até 3,0 m (três metros) quando se tratar de Combinação para Transporte de Veículos – CTV e Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP destinada ao transporte de ônibus, chassis de ônibus e de caminhões; III - comprimento - medido do para-choque dianteiro à extremidade posterior (plano inferior e superior) da carroceria do veículo: a) veículo simples: 14,00 m (quatorze metros); b) veículo articulado: até 23,00 m (vinte e três metros), desde que a distância entre os eixos extremos não ultrapasse a 18,00 m (dezoito metros); c) veículo com reboque: até 23,00 m (vinte e três metros);",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao7352018.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    }
+  ]
+}

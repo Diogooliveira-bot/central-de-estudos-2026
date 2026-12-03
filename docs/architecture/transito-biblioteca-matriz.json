@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-11-29",
+  "disciplineId": "transito",
+  "status": "initial_inventory_not_audited",
+  "sourceRegister": [
+    {
+      "id": "prf-edital-2021",
+      "type": "official_exam_program",
+      "url": "https://www.gov.br/prf/pt-br/concurso-2021/etapa1/provas/edital-verticalizado-1.pdf",
+      "status": "consulted",
+      "scope": "Bloco Legislação de Trânsito"
+    },
+    {
+      "id": "ctb-planalto",
+      "type": "official_compiled_law",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "status": "consulted_initially",
+      "scope": "Lei nº 9.503/1997"
+    },
+    {
+      "id": "contran-senatran",
+      "type": "official_current_norms_index",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+      "status": "consulted_initially",
+      "scope": "índice atual de resoluções CONTRAN"
+    }
+  ],
+  "coverageRules": {
+    "statusDefinitions": {
+      "identified": "agrupamento temático localizado; dispositivo ainda não validado individualmente",
+      "pending_audit": "conferência artigo/subdivisão, vigência, fonte e material pendente",
+      "audited": "conferido individualmente em fonte oficial; exige evidência por linha",
+      "produced_validated": "conteúdo pedagógico e integração aprovados"
+    },
+    "prohibition": "Nenhuma norma histórica será tratada como vigente apenas por constar no edital de 2021. Um dispositivo só conta como cobertura validada após auditoria granular e evidência oficial."
+  },
+  "ctb": {
+    "law": "Lei nº 9.503/1997",
+    "status": "chapter_level_inventory_only",
+    "annexes": [
+      "Anexo I — conceitos e definições",
+      "Anexo II — sinalização"
+    ],
+    "modules": [
+      {
+        "id": "ctb-01",
+        "title": "Disposições preliminares e conceitos",
+        "chapters": [
+          "I"
+        ],
+        "articles": "1–4",
+        "annexes": [
+          "Anexo I"
+        ],
+        "status": "identified"
+      },
+      {
+        "id": "ctb-02",
+        "title": "Sistema Nacional de Trânsito e competências",
+        "chapters": [
+          "II"
+        ],
+        "articles": "5–25",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-03",
+        "title": "Circulação, preferência e ultrapassagem",
+        "chapters": [
+          "III"
+        ],
+        "articles": "26–67",
+        "status": "identified; subdivisão por instituto pendente"
+      },
+      {
+        "id": "ctb-04",
+        "title": "Velocidade, manobras e demais regras de circulação",
+        "chapters": [
+          "III"
+        ],
+        "articles": "26–67",
+        "status": "identified; subdivisão por instituto pendente"
+      },
+      {
+        "id": "ctb-05",
+        "title": "Motoristas profissionais",
+        "chapters": [
+          "III-A"
+        ],
+        "articles": "67-A–67-E",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-06",
+        "title": "Pedestres e direitos do cidadão",
+        "chapters": [
+          "IV",
+          "V"
+        ],
+        "articles": "68–78",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-07",
+        "title": "Educação, sinalização e engenharia de trânsito",
+        "chapters": [
+          "VI",
+          "VII",
+          "VIII"
+        ],
+        "articles": "79–95",
+        "annexes": [
+          "Anexo II"
+        ],
+        "status": "identified"
+      },
+      {
+        "id": "ctb-08",
+        "title": "Classificação, segurança e identificação dos veículos",
+        "chapters": [
+          "IX"
+        ],
+        "articles": "96–117",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-09",
+        "title": "Registro e transferência de veículos",
+        "chapters": [
+          "X",
+          "XI"
+        ],
+        "articles": "118–129",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-10",
+        "title": "Licenciamento, transporte escolar e motofrete",
+        "chapters": [
+          "XII",
+          "XIII-A"
+        ],
+        "articles": "130–139-A",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-11",
+        "title": "Habilitação",
+        "chapters": [
+          "XIV"
+        ],
+        "articles": "140–160",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-12",
+        "title": "Infrações de circulação e velocidade",
+        "chapters": [
+          "XV"
+        ],
+        "articles": "161–255",
+        "status": "identified; infração-a-infração assignment pending"
+      },
+      {
+        "id": "ctb-13",
+        "title": "Infrações de parada e estacionamento",
+        "chapters": [
+          "XV"
+        ],
+        "articles": "161–255",
+        "status": "identified; infração-a-infração assignment pending"
+      },
+      {
+        "id": "ctb-14",
+        "title": "Infrações relacionadas aos condutores",
+        "chapters": [
+          "XV"
+        ],
+        "articles": "161–255",
+        "status": "identified; infração-a-infração assignment pending"
+      },
+      {
+        "id": "ctb-15",
+        "title": "Infrações relacionadas aos veículos",
+        "chapters": [
+          "XV"
+        ],
+        "articles": "161–255",
+        "status": "identified; infração-a-infração assignment pending"
+      },
+      {
+        "id": "ctb-16",
+        "title": "Demais infrações e quadros comparativos",
+        "chapters": [
+          "XV"
+        ],
+        "articles": "161–255",
+        "status": "identified; infração-a-infração assignment pending"
+      },
+      {
+        "id": "ctb-17",
+        "title": "Penalidades",
+        "chapters": [
+          "XVI"
+        ],
+        "articles": "256–268",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-18",
+        "title": "Medidas administrativas",
+        "chapters": [
+          "XVII"
+        ],
+        "articles": "269–279",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-19",
+        "title": "Processo administrativo de trânsito",
+        "chapters": [
+          "XVIII"
+        ],
+        "articles": "280–290-A",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-20",
+        "title": "Crimes de trânsito e jurisprudência",
+        "chapters": [
+          "XIX"
+        ],
+        "articles": "291–312",
+        "status": "identified"
+      },
+      {
+        "id": "ctb-21",
+        "title": "Disposições finais e anexos",
+        "chapters": [
+          "XX"
+        ],
+        "articles": "313–341",
+        "annexes": [
+          "Anexo I",
+          "Anexo II"
+        ],
+        "status": "identified"
+      }
+    ],
+    "granularArticleAudit": "pending",
+    "mappedSubprovisions": 0,
+    "verifiedTotalSubprovisions": null
+  },
+  "prf2021": {
+    "status": "official_program_identified_normative_currentness_audit_pending",
+    "ctbScope": "Lei nº 9.503/1997 e alterações, inclusive Lei nº 14.071/2020",
+    "complementaryLaw": {
+      "number": "5.970/1973",
+      "moduleId": "transito-complementar-01",
+      "status": "listed_in_official_program_current_text_audit_pending"
+    },
+    "historicalResolutions": [
+      {
+        "historicalReference": "04/1998",
+        "moduleId": "contran-01",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "14/1998",
+        "moduleId": "contran-02",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "24/1998",
+        "moduleId": "contran-01",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "36/1998",
+        "moduleId": "contran-02",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "92/1999 (exceto anexos)",
+        "moduleId": "contran-02",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "110/2000",
+        "moduleId": "contran-01",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "160/2004",
+        "moduleId": "contran-03",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "210/2006",
+        "moduleId": "contran-04",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "211/2006",
+        "moduleId": "contran-04",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "216/2006",
+        "moduleId": "contran-03",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "227/2007 (exceto anexos)",
+        "moduleId": "contran-02",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "253/2007",
+        "moduleId": "contran-03",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "254/2007",
+        "moduleId": "contran-03",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "290/2008",
+        "moduleId": "contran-04",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "349/2010",
+        "moduleId": "contran-05",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "360/2010",
+        "moduleId": "contran-06",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "432/2013",
+        "moduleId": "contran-07",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "441/2013",
+        "moduleId": "contran-05",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "471/2013",
+        "moduleId": "contran-07",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "508/2014",
+        "moduleId": "contran-05",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "520/2015",
+        "moduleId": "contran-04",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "525/2015",
+        "moduleId": "contran-08",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "552/2015 (exceto anexos)",
+        "moduleId": "contran-05",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "561/2015 (exceto fichas)",
+        "moduleId": "contran-07",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "667/2017 (exceto anexos)",
+        "moduleId": "contran-02",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "735/2018 (exceto anexos)",
+        "moduleId": "contran-04",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "740/2018",
+        "moduleId": "contran-09",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "780/2019",
+        "moduleId": "contran-01",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "789/2020 (Anexo I)",
+        "moduleId": "contran-06",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "798/2020",
+        "moduleId": "contran-07",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "803/2020",
+        "moduleId": "contran-04",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "806/2020",
+        "moduleId": "contran-09",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "809/2020",
+        "moduleId": "contran-01",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "historicalReference": "810/2020",
+        "moduleId": "contran-10",
+        "currentNorm": null,
+        "currentStatus": "pending_individual_official_audit",
+        "sourceUrl": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ],
+    "currentNormGroups": [
+      {
+        "id": "contran-01",
+        "title": "Identificação, placas e documentação",
+        "status": "planned_not_audited"
+      },
+      {
+        "id": "contran-02",
+        "title": "Equipamentos obrigatórios, iluminação e tacógrafo",
+        "status": "planned_not_audited"
+      },
+      {
+        "id": "contran-03",
+        "title": "Sinalização, películas e vidros",
+        "status": "planned_not_audited"
+      },
+      {
+        "id": "contran-04",
+        "title": "Pesos, dimensões, CVC e AET",
+        "status": "planned_not_audited"
+      },
+      {
+        "id": "contran-05",
+        "title": "Transporte de cargas e passageiros",
+        "status": "planned_not_audited"
+      },
+      {
+        "id": "contran-06",
+        "title": "Formação e habilitação de condutores",
+        "status": "planned_not_audited"
+      },
+      {
+        "id": "contran-07",
+        "title": "Fiscalização de álcool, velocidade e MBFT",
+        "status": "planned_not_audited"
+      },
+      {
+        "id": "contran-08",
+        "title": "Fiscalização do tempo de direção",
+        "status": "planned_not_audited"
+      },
+      {
+        "id": "contran-09",
+        "title": "Segurança viária e campanhas educativas",
+        "status": "planned_not_audited"
+      },
+      {
+        "id": "contran-10",
+        "title": "Sinistros e regularização de veículos",
+        "status": "planned_not_audited"
+      },
+      {
+        "id": "contran-11",
+        "title": "Capacetes, crianças, estacionamento e mobilidade",
+        "status": "planned_not_audited"
+      }
+    ]
+  },
+  "reuseInventory": {
+    "sourcePR": 424,
+    "branch": "codex/amc-fortaleza-implementacao-completa",
+    "readOnly": true,
+    "candidateFiles": [
+      "content/amc/traffic-m01.json",
+      "content/amc/traffic-m02.json",
+      "content/amc/traffic-m03.json",
+      "content/amc/traffic-m04.json",
+      "content/questoes/transito/m01.js",
+      "content/questoes/transito/m02.js",
+      "content/questoes/transito/m03.js",
+      "content/questoes/transito/m04.js",
+      "content/questoes/transito/m05.js",
+      "content/questoes/transito/m06.js",
+      "content/questoes/transito/m07.js",
+      "content/questoes/transito/m08.js"
+    ],
+    "migrationStatus": "not_started; inspect chapter IDs, question IDs and exact thematic overlap before reuse"
+  },
+  "architecture": {
+    "canonicalModuleIds": "planned IDs in docs/architecture/transito-biblioteca-planejamento.json; collision check pending",
+    "canonicalChapterIds": "not designed",
+    "sharedReadingProgress": "not implemented or validated",
+    "perExamCoverage": "not implemented or validated",
+    "questionReuse": "not implemented or validated",
+    "preserveStudentRecords": "no changes made; migration strategy pending"
+  }
+}

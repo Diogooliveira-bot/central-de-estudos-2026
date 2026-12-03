@@ -1,0 +1,106 @@
+{
+  "id": "ctb-13",
+  "uid": "transito-ctb-13",
+  "title": "Infrações de parada e estacionamento",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "181",
+      "182",
+      "183"
+    ],
+    "coverageMap": [
+      [
+        "181",
+        "cap-01"
+      ],
+      [
+        "182",
+        "cap-02"
+      ],
+      [
+        "183",
+        "cap-03"
+      ]
+    ],
+    "note": "Escopo distribuído conforme inventário granular do CTB. Conteúdo pedagógico do módulo, sem declarar auditoria individual de todos os incisos e redações históricas além dos pontos expressamente identificados."
+  },
+  "review": [
+    {
+      "id": "ctb-13-cap-01",
+      "title": "Estacionamento: local, posição e gravidade",
+      "html": "<section><h3>Estacionamento: local, posição e gravidade</h3><p>O art. 181 reúne hipóteses de estacionamento proibido, com diferenças de gravidade e medida administrativa. Entre elas: esquina e distância inferior a cinco metros da transversal; afastamento inadequado do meio-fio; posição em desacordo com as estabelecidas no CTB; pista de rodovia/via de trânsito rápido; fila dupla; calçada, faixa de pedestre, ciclovia, ponto de ônibus, guia rebaixada, área de cruzamento e vaga reservada. A penalidade pode ser acompanhada de remoção, conforme cada inciso. A fiscalização precisa identificar onde o veículo estava, a distância/posição e a sinalização quando exigida. Não confunda estacionamento com parada breve para embarque/desembarque; o conceito depende da finalidade e do tempo necessário à operação. <strong>Referências:</strong> CTB, art. 181 e Anexo I.</p><p><strong>Para resolver:</strong> localize o veículo em relação à esquina, ao meio-fio, à faixa ou à sinalização; depois escolha o inciso do art. 181 e confira sua gravidade e medida.</p><p><strong>Referências:</strong> CTB, art. 181; CTB, Anexo I — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, art. 181",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-13-cap-02",
+      "title": "Parada: distinção e condutas proibidas",
+      "html": "<section><h3>Parada: distinção e condutas proibidas</h3><p>O art. 182 tipifica parar em locais/condições proibidos, como afastado do meio-fio, sobre passeio, faixa de pedestres, ciclovia, esquinas e locais com sinalização. A classificação varia conforme o inciso e a posição. Parada é imobilização apenas pelo tempo necessário ao embarque/desembarque; espera e carga/descarga têm tratamento próprio e podem caracterizar estacionamento segundo o CTB e regulamentação. Em abordagem, determine a finalidade observável, o tempo e o local. Veículo imobilizado por semáforo, congestionamento ou ordem do agente não constitui parada voluntária para fins do tipo. <strong>Referências:</strong> CTB, arts. 47–48, 182 e Anexo I.</p><p><strong>Para resolver:</strong> confirme se houve imobilização voluntária e se era embarque/desembarque pelo tempo estritamente necessário; diferencie isso de espera, carga e descarga.</p><p><strong>Referências:</strong> CTB, arts. 47–48 e 182; CTB, Anexo I — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 47–48 e 182",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-13-cap-03",
+      "title": "Faixa de pedestres e cruzamento",
+      "html": "<section><h3>Faixa de pedestres e cruzamento</h3><p>O art. 183 pune parar sobre faixa de pedestres na mudança de sinal luminoso, preservando a travessia. É tipo específico: a constatação depende de o veículo permanecer sobre a faixa em razão da mudança do sinal, e não de qualquer parada próxima. Relacione a regra ao dever de não entrar em cruzamento sem espaço para sair (art. 45), que evita bloqueio do fluxo. Na via urbana, fotografia ou anotação deve mostrar a posição do veículo, a faixa e o sinal/ciclo pertinente, conforme meios de fiscalização admitidos. <strong>Referências:</strong> CTB, arts. 45 e 183.</p><p><strong>Para resolver:</strong> no art. 183, procure o fato específico: veículo parado sobre a faixa porque o sinal luminoso mudou. Proximidade da faixa, sozinha, não basta.</p><p><strong>Referências:</strong> CTB, arts. 45 e 183 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 45 e 183"
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-13-cap-01",
+      "title": "1. Estacionamento: local, posição e gravidade",
+      "html": "<p>O art. 181 reúne hipóteses de estacionamento proibido, com diferenças de gravidade e medida administrativa. Entre elas: esquina e distância inferior a cinco metros da transversal; afastamento inadequado do meio-fio; posição em desacordo com as estabelecidas no CTB; pista de rodovia/via de trânsito rápido; fila dupla; calçada, faixa de pedestre, ciclovia, ponto de ônibus, guia rebaixada, área de cruzamento e vaga reservada. A penalidade pode ser acompanhada de remoção, conforme cada inciso. A fiscalização precisa identificar onde o veículo estava, a distância/posição e a sinalização quando exigida. Não confunda estacionamento com parada breve para embarque/desembarque; o conceito depende da finalidade e do tempo necessário à operação. <strong>Referências:</strong> CTB, art. 181 e Anexo I. O art.181 classifica por posição e local: proximidade de esquina, afastamento do meio-fio, contramão, faixa, calçada, ciclovia, ponto de ônibus, guia rebaixada, cruzamento, ponte/túnel, fila dupla, rodovia e vaga reservada. Multa pode ser leve, média, grave ou gravíssima; remoção é prevista em diversos incisos. A tipificação deve usar o inciso, porque a descrição genérica “estacionamento irregular” não define a gravidade.</p><p>Compare no art.181: local de proibição e afastamento do meio-fio definem tipos distintos. Estacionar entre 50 cm e 1 m do meio-fio é leve; a mais de 1 m, grave; em esquina e a menos de 5 m, média. Muitas hipóteses preveem remoção. Estacionar em vaga reservada para pessoa com deficiência ou idoso sem credencial que comprove a condição tem tipificação gravíssima específica (inciso XX). Meça a posição segundo o alinhamento e identifique placa/marca quando o tipo depender de regulamentação.</p><p><strong>Referências oficiais:</strong> CTB, art. 181; CTB, Anexo I; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p><h4>Quadro individualizado das infrações</h4><div class=\"table-responsive\"><table><thead><tr><th>Artigo/inciso</th><th>Conduta</th><th>Classificação, multa-base e pontos</th><th>Penalidade e medida</th><th>Exceções e notas</th></tr></thead><tbody><tr><td>181, I</td><td>Estacionar em esquina ou a menos de 5 m do alinhamento da via transversal.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, II</td><td>Estacionar afastado da guia de 50 cm a 1 m.</td><td>leve<br>R$ 88,38 · 3 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, III</td><td>Estacionar afastado da guia a mais de 1 m.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, IV</td><td>Estacionar em posição proibida pelo CTB.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, V</td><td>Estacionar na pista de rolamento de estrada, rodovia, via rápida ou via dotada de acostamento.</td><td>gravissima<br>R$ 293,47 · 7 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, VI</td><td>Estacionar junto/sobre hidrante, registro de água ou tampa de poço de visita, devidamente identificado.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, VII</td><td>Estacionar em acostamento, salvo força maior.</td><td>leve<br>R$ 88,38 · 3 pontos</td><td>Multa e remoção.</td><td>Exceção: motivo de força maior.</td></tr><tr><td>181, VIII</td><td>Estacionar em passeio, faixa de pedestres, ciclovia/ciclofaixa, ilha, refúgio, canteiro, divisor, canalização, gramado ou jardim público.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, IX</td><td>Estacionar diante de guia rebaixada destinada à entrada/saída de veículos.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, X</td><td>Estacionar impedindo a movimentação de outro veículo.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, XI</td><td>Estacionar ao lado de outro veículo em fila dupla.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, XII</td><td>Estacionar na área de cruzamento, prejudicando circulação.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, XIII</td><td>Estacionar em ponto de embarque/desembarque de transporte coletivo ou até 10 m antes/depois do marco quando não houver sinalização horizontal.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, XIV</td><td>Estacionar em viaduto, ponte ou túnel.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, XV</td><td>Estacionar na contramão.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa.</td><td>Sem medida de remoção prevista neste inciso.</td></tr><tr><td>181, XVI</td><td>Estacionar em aclive/declive sem freio e calço, sendo veículo com PBT &gt;3.500 kg.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>Multa e remoção.</td><td>Os requisitos são cumulativos; não abandonar o calço na via.</td></tr><tr><td>181, XVII</td><td>Estacionar em desacordo com placa de Estacionamento Regulamentado.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, XVIII</td><td>Estacionar em local/horário proibido pela placa Proibido Estacionar.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, XIX</td><td>Estacionar em local/horário proibido por placa Proibido Parar e Estacionar.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>Multa e remoção.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>181, XX</td><td>Estacionar em vaga reservada a pessoa com deficiência/idoso sem credencial.</td><td>gravissima<br>R$ 293,47 · 7 pontos</td><td>Multa e remoção.</td><td>A autoridade aplica preferencialmente a penalidade após remoção (art.181, §1º).</td></tr><tr><td>182, I</td><td>Parar em esquina ou a menos de 5 m do alinhamento da via transversal.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>182, II</td><td>Parar afastado da guia entre 50 cm e 1 m.</td><td>leve<br>R$ 88,38 · 3 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>182, III</td><td>Parar afastado da guia a mais de 1 m.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>182, IV</td><td>Parar em desacordo com posições previstas no CTB.</td><td>leve<br>R$ 88,38 · 3 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>182, V</td><td>Parar na pista de rolamento de estrada, rodovia, via rápida ou demais vias com acostamento.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>182, VI</td><td>Parar no passeio, faixa de pedestres, ilha, refúgio, canteiro, divisor ou marca de canalização.</td><td>leve<br>R$ 88,38 · 3 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>182, VII</td><td>Parar na área de cruzamento, prejudicando circulação de veículos e pedestres.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>182, VIII</td><td>Parar em viaduto, ponte ou túnel.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>182, IX</td><td>Parar na contramão.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>182, X</td><td>Parar em local/horário proibido por placa Proibido Parar.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>182, XI</td><td>Parar sobre ciclovia ou ciclofaixa.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>183</td><td>Parar sobre faixa de pedestres na mudança do sinal luminoso.</td><td>media<br>R$ 130,16 · 4 pontos</td><td>Multa.</td><td>Distinto de estacionar sobre a faixa (art.181, VIII).</td></tr></tbody></table></div><p><strong>Critérios de leitura:</strong> a pontuação e os valores-base seguem os arts. 258–259 do CTB. A medida administrativa (remoção) não se confunde com penalidade (multa), conforme arts. 269 e 271.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado (Planalto)</a>, dispositivos indicados e arts. 258–259, 269 e 271; conferência em 30/11/2026.</p>",
+      "references": [
+        "CTB, art. 181",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-13-cap-02",
+      "title": "2. Parada: distinção e condutas proibidas",
+      "html": "<p>O art. 182 tipifica parar em locais/condições proibidos, como afastado do meio-fio, sobre passeio, faixa de pedestres, ciclovia, esquinas e locais com sinalização. A classificação varia conforme o inciso e a posição. Parada é imobilização apenas pelo tempo necessário ao embarque/desembarque; espera e carga/descarga têm tratamento próprio e podem caracterizar estacionamento segundo o CTB e regulamentação. Em abordagem, determine a finalidade observável, o tempo e o local. Veículo imobilizado por semáforo, congestionamento ou ordem do agente não constitui parada voluntária para fins do tipo. <strong>Referências:</strong> CTB, arts. 47–48, 182 e Anexo I. O art.182 classifica parada irregular em níveis diferentes, inclusive parar afastado do meio-fio, sobre passeio/faixa/ciclovia ou em local proibido. A operação de embarque/desembarque só é parada se limitada ao tempo indispensável; veículo aguardando passageiro ou carga não recebe automaticamente esse tratamento. Semáforo, congestionamento e ordem do agente são imobilizações impostas pela situação, não escolha de parar.</p><p>No art.182, a parada é proibida em lugares determinados e possui gradações: afastamento, posição, faixa, calçada/ciclovia, esquinas, sinalização de proibição e áreas de cruzamento. O conceito do Anexo I limita a parada ao tempo estritamente necessário para embarque/desembarque. Carga/descarga e espera não se confundem com parada para embarque, e a fiscalização deve registrar fatos sem inferir finalidade apenas pela presença de ocupante.</p><p><strong>Referências oficiais:</strong> CTB, arts. 47–48 e 182; CTB, Anexo I; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 47–48 e 182",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-13-cap-03",
+      "title": "3. Faixa de pedestres e cruzamento",
+      "html": "<p>O art. 183 pune parar sobre faixa de pedestres na mudança de sinal luminoso, preservando a travessia. É tipo específico: a constatação depende de o veículo permanecer sobre a faixa em razão da mudança do sinal, e não de qualquer parada próxima. Relacione a regra ao dever de não entrar em cruzamento sem espaço para sair (art. 45), que evita bloqueio do fluxo. Na via urbana, fotografia ou anotação deve mostrar a posição do veículo, a faixa e o sinal/ciclo pertinente, conforme meios de fiscalização admitidos. <strong>Referências:</strong> CTB, arts. 45 e 183. O art.183 pune parar sobre a faixa na mudança de sinal. Ele é distinto do art.181 por estacionamento sobre a faixa e do art.208 por avanço do sinal. A posição do veículo e o evento que provocou a imobilização são decisivos. Em caso concreto, use a descrição normativa e sinalização efetivamente existente.</p><p>Art.183 depende do evento descrito: parar sobre a faixa destinada a pedestres na mudança do sinal luminoso. Se o veículo estaciona sobre a faixa, avalie art.181; se avança sinal vermelho, art.208; se a mudança do ciclo o deixa parado na faixa, art.183. O agente deve observar a fase semafórica e a localização precisa, evitando capitular pela simples proximidade da faixa.</p><p><strong>Referências oficiais:</strong> CTB, arts. 45 e 183; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 45 e 183"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Quais dados objetivos ajudam a distinguir parada de estacionamento?",
+      "Qual é a distância proibida do art. 181, I, em relação ao alinhamento da via transversal?",
+      "Como se diferencia o tipo específico do art. 183 de estacionar sobre a faixa?",
+      "Em que casos a medida administrativa de remoção aparece junto à infração de estacionamento?"
+    ],
+    "scope": "Revisão Guiada — M13"
+  },
+  "reviewCheckItems": [
+    "Quais dados objetivos ajudam a distinguir parada de estacionamento?",
+    "Qual é a distância proibida do art. 181, I, em relação ao alinhamento da via transversal?",
+    "Como se diferencia o tipo específico do art. 183 de estacionar sobre a faixa?",
+    "Em que casos a medida administrativa de remoção aparece junto à infração de estacionamento?"
+  ],
+  "status": "reader_projection"
+}

@@ -1,0 +1,650 @@
+{
+  "id": "ctb-07",
+  "uid": "transito-ctb-07",
+  "title": "Educação, sinalização e engenharia de trânsito",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "pedagogical_content_expanded_legal_review_in_progress",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "arts. 74 a 95"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "74",
+      "75",
+      "76",
+      "77",
+      "77-A",
+      "77-B",
+      "77-C",
+      "77-D",
+      "77-E",
+      "77-F",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "86-A",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95"
+    ],
+    "provisions": [
+      "77-F vetado",
+      "92 vetado"
+    ],
+    "coverageMap": [
+      [
+        "74–79",
+        "CC 1"
+      ],
+      [
+        "77-A–77-F",
+        "CC 2"
+      ],
+      [
+        "80–87",
+        "CC 3"
+      ],
+      [
+        "88–90",
+        "CC 4"
+      ],
+      [
+        "91–94",
+        "CC 5"
+      ],
+      [
+        "95",
+        "CC 6"
+      ]
+    ]
+  },
+  "review": [
+    {
+      "id": "ctb-07-cap-01",
+      "title": "Educação para o trânsito",
+      "html": "<section><p>É direito de todas as pessoas e tarefa prioritária dos órgãos e entidades do Sistema Nacional de Trânsito (SNT). Cada órgão deve manter coordenação educacional. Os órgãos executivos devem promover Escolas Públicas de Trânsito, diretamente ou por convênio. O art. 78 prevê programas de prevenção; o parágrafo único, na redação da LC nº 207/2024, menciona o SPVAT; a <a href=\"https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm\" target=\"_blank\" rel=\"noopener\">LC nº 211/2024 (art. 4º) revogou a LC nº 207/2024</a>, mas o compilado do CTB ainda exibe aquela redação, sem marcar a revogação.</p><p>O CONTRAN define todos os anos temas e cronogramas das campanhas nacionais. Cada órgão também planeja ações locais conforme as necessidades de sua região. As campanhas são permanentes; a intensificação em férias, feriados e na Semana Nacional não as transforma em ações apenas sazonais.</p><p><strong>Exemplo:</strong> uma cidade pode reforçar orientação perto de escolas, mantendo também as campanhas nacionais.</p><p><strong>Referências:</strong> CTB, Arts. 74 a 79 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 74 a 79."
+      ]
+    },
+    {
+      "id": "ctb-07-cap-02",
+      "title": "Mensagens educativas na publicidade",
+      "html": "<section><p>Publicidade comercial de veículos automotores e de componentes, peças ou acessórios deve incluir mensagem educativa de trânsito nos meios enumerados pelo CTB. A regra alcança fabricantes e, para esse fim, também montadores, encarroçadores, importadores e revendedores autorizados.</p><p>O outdoor instalado à margem de rodovia segue regra mais ampla: a mensagem é exigida para propaganda de qualquer produto ou anunciante, inclusive institucional ou eleitoral, esteja dentro ou fora da faixa de domínio. O CONTRAN define conteúdo e formato. A lei prevê sanções e suspensão imediata da peça irregular até a adequação. O art. 77-F está vetado.</p><p><strong>Referências:</strong> CTB, Arts. 77-A a 77-F — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 77-A a 77-F."
+      ]
+    },
+    {
+      "id": "ctb-07-cap-03",
+      "title": "Como manter a sinalização segura",
+      "html": "<section><p>A sinalização usada deve pertencer ao sistema previsto no CTB ou em norma complementar, permanecer visível e legível e ser instalada a distância compatível com a segurança. Elementos que confundem, escondem ou desviam a atenção podem ser proibidos ou removidos; publicidade junto à via depende das condições legais e da aprovação cabível.</p><p>Faixas e marcas devem indicar travessias de pedestres; entradas e saídas de estabelecimentos que cruzam a calçada devem ser identificadas; vagas especiais precisam dos sinais regulamentares. Os sinais se classificam em verticais, horizontais, dispositivos auxiliares, luminosos, sonoros e gestos.</p><p><strong>Referências:</strong> CTB, Arts. 80 a 87 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 80 a 87."
+      ]
+    },
+    {
+      "id": "ctb-07-cap-04",
+      "title": "Via pronta, sinais e hierarquia",
+      "html": "<section><p>Uma via pavimentada não deve ser aberta ao trânsito — nem reaberta após obra ou manutenção — sem sinalização adequada. A norma não autoriza sinalizar depois e deixar o tráfego exposto durante a abertura.</p><table><thead><tr><th>Prevalência</th><th>Ordem</th></tr></thead><tbody><tr><td>1</td><td>Ordens do agente de trânsito</td></tr><tr><td>2</td><td>Indicações do semáforo</td></tr><tr><td>3</td><td>Sinais de trânsito</td></tr><tr><td>4</td><td>Regras gerais de circulação</td></tr></tbody></table><p>Se a sinalização for insuficiente ou incorreta, não se aplica sanção pela inobservância daquele sinal; a responsabilidade pela implantação é do órgão com circunscrição sobre a via.</p><p><strong>Referências:</strong> CTB, Arts. 88 a 90 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 88 a 90."
+      ]
+    },
+    {
+      "id": "ctb-07-cap-05",
+      "title": "Empreendimentos, obstáculos, obras e eventos",
+      "html": "<section><p>Projeto de edificação capaz de atrair ou gerar tráfego depende de anuência prévia do órgão com circunscrição, com previsão de estacionamento e acessos adequados. Obstáculo que não possa ser retirado deve ser sinalizado imediatamente. Ondulações transversais e sonorizadores só podem ser usados como redutores nas situações admitidas pelo órgão competente e segundo critérios do CONTRAN.</p><p>Obra ou evento que perturbe a circulação ou ponha usuários em risco exige permissão prévia. Quem executa ou mantém a obra/evento responde pela sinalização. Salvo emergência, a autoridade deve avisar a comunidade com 48 horas de antecedência e indicar rotas alternativas; aviso e permissão são deveres distintos.</p><p><strong>Referências:</strong> CTB, Arts. 91 a 95 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, Arts. 91 a 95."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-07-cap-01",
+      "title": "1. Educação como direito e dever institucional",
+      "html": "<p>O art. 74 caracteriza a educação para o trânsito como direito de todos e dever prioritário dos componentes do SNT. O § 1º exige coordenação educacional em cada órgão ou entidade do Sistema. O § 2º determina que órgãos executivos promovam Escolas Públicas de Trânsito em sua estrutura ou por convênio, segundo padrões do CONTRAN.</p><p>O art. 75 atribui ao CONTRAN a definição anual de temas e cronogramas de campanhas nacionais, obrigatórias para todos os órgãos do SNT, com atenção especial a férias, feriados prolongados e Semana Nacional de Trânsito. O § 1º preserva campanhas locais segundo as peculiaridades; o § 2º torna as campanhas permanentes e obriga meios de rádio e difusão sonora/visual explorados pelo poder público a divulgá-las gratuitamente na frequência recomendada.</p><p>O art. 76 coordena educação na pré-escola e nos níveis escolares por ações conjuntas entre SNT e educação. Seu parágrafo único prevê currículo interdisciplinar, formação de professores, equipes técnicas para dados e planos de redução de sinistros com núcleos universitários. O art. 77 remete ao Ministério da Saúde, mediante proposta do CONTRAN, campanhas de primeiros socorros; o art. 78 distribui programas de prevenção entre os ministérios indicados no caput, por intermédio do CONTRAN. Seu parágrafo único, na compilação do CTB, menciona repasse relacionado ao SPVAT e remete à LC nº 207/2024; a LC nº 211/2024 (art. 4º) revogou expressamente essa lei complementar, embora o compilado do CTB ainda exiba o parágrafo único com aquela redação, sem marcar a revogação. Por isso, a referência textual não deve ser ensinada isoladamente como prova de que há cobrança atual de prêmio ou repasse operacional. O alcance prático do parágrafo requer leitura conjunta do ato revogador e da legislação vigente; o art. 79 admite convênios entre órgãos executivos de trânsito e educação.</p><p><strong>Referências oficiais:</strong> CTB, arts. 74 a 79; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp211.htm\" target=\"_blank\" rel=\"noopener\">LC nº 211/2024</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "Arts. 74 a 79."
+      ]
+    },
+    {
+      "id": "ctb-07-cap-02",
+      "title": "2. Mensagens educativas em publicidade",
+      "html": "<p>Os arts. 77-A a 77-E instituem mecanismo suplementar às campanhas dos arts. 75 e 77. O art. 77-B exige mensagem educativa em publicidade comercial, nos meios listados, de veículos automotores e de componentes, peças e acessórios. Para a aplicação, equipara ao fabricante montador, encarroçador, importador e revendedor autorizado. O art. 77-C estende a obrigação a qualquer produto/anunciante quando se tratar de outdoor à margem de rodovia, dentro ou fora da faixa de domínio, inclusive publicidade institucional ou eleitoral.</p><p>O CONTRAN especifica conteúdo, formato e procedimentos (art. 77-D). Descumprimento pode gerar advertência escrita, suspensão por até 60 dias de outras propagandas do produto nos veículos de divulgação e multa nos valores definidos pelo art. 77-E, cobrada do dobro até o quíntuplo em caso de reincidência. Sanções podem ser isoladas ou cumulativas; a peça irregular deve ter veiculação imediatamente suspensa até cumprir as exigências. O art. 77-F está vetado e não cria regra vigente.</p><p><strong>Exemplo:</strong> anúncio comercial de acessório automotivo precisa da mensagem educativa; outdoor instalado à margem da rodovia submete-se à regra ampliada independentemente do produto e do caráter da propaganda.</p><p><strong>Referências oficiais:</strong> CTB, arts. 77-A a 77-F; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "Arts. 77-A a 77-F."
+      ]
+    },
+    {
+      "id": "ctb-07-cap-03",
+      "title": "3. Implantação, visibilidade e proteção da sinalização",
+      "html": "<p>O art. 80 determina uso da sinalização prevista no CTB e na legislação complementar sempre que necessária e veda sinalização estranha ao sistema. Deve ficar em posição legível de dia e de noite e a distância compatível com a segurança. O órgão máximo executivo da União pode autorizar sinalização/equipamento experimental por prazo prefixado. A responsabilidade pela sinalização de condomínio e estacionamento coletivo é disciplinada pelo § 3º, com observação da redação e vigência indicadas no texto compilado.</p><p>Os arts. 81 e 82 proíbem luz, publicidade, vegetação, mobiliário ou inscrição que confunda condutores, prejudique visibilidade ou comprometa segurança, inclusive publicidade sobre ou junto a sinalização. Pelo art. 83, publicidade/legendas/símbolos ao longo da via dependem de aprovação prévia do órgão com circunscrição. O art. 84 autoriza retirar imediatamente elemento que prejudique visibilidade ou segurança, com ônus para quem o colocou.</p><p>O art. 85 exige faixas ou marcas para travessias de pedestres. O art. 86 exige identificação de entradas e saídas de postos, oficinas, estacionamentos e garagens coletivas. O art. 86-A exige placas de destinação e informação sobre a infração nas vagas regulamentadas indicadas. O art. 87 classifica sinais em verticais, horizontais, auxiliares, luminosos, sonoros e gestos de agente/condutor.</p><p><strong>Referências oficiais:</strong> CTB, arts. 80 a 87; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "Arts. 80 a 87."
+      ]
+    },
+    {
+      "id": "ctb-07-cap-04",
+      "title": "4. Sinalização antes da abertura e hierarquia",
+      "html": "<p>O art. 88 impede entregar via pavimentada após construção ou reabrir após obra/manutenção sem sinalização vertical e horizontal adequada à segurança; trechos em obra recebem sinalização específica. A regra vincula abertura/reabertura a condição prévia, não apenas à sinalização posterior.</p><p>O art. 89 fixa hierarquia: ordem do agente prevalece sobre normas e demais sinais; indicação semafórica prevalece sobre outros sinais; sinalização prevalece sobre regras gerais. O agente pode ordenar desvio mesmo com placa apontando outro sentido; semáforo prevalece sobre placa incompatível; placa prevalece sobre regra supletiva geral.</p><p>O art. 90 exclui sanção por desobedecer sinalização insuficiente ou incorreta. O órgão com circunscrição responde pela implantação e por falta, insuficiência ou colocação errada; o CONTRAN edita normas complementares de interpretação, colocação e uso. A falha deve ser demonstrada e vinculada ao trecho/condição concreta.</p><p><strong>Referências oficiais:</strong> CTB, arts. 88 a 90; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "Arts. 88 a 90."
+      ]
+    },
+    {
+      "id": "ctb-07-cap-05",
+      "title": "5. Engenharia, polos geradores e obstáculos",
+      "html": "<p>O art. 91 atribui ao CONTRAN normas e padrões nacionais para soluções de engenharia de tráfego. O art. 92 está vetado. Pelo art. 93, projeto de edificação que possa se tornar polo atrativo de trânsito exige anuência prévia do órgão com circunscrição e previsão de estacionamento e vias de acesso adequadas. Não basta a licença urbanística quando a exigência de trânsito se aplica.</p><p>O art. 94 exige sinalizar imediatamente qualquer obstáculo à livre circulação e segurança de veículos/pedestres, na pista ou calçada, se não puder ser removido. O parágrafo único restringe ondulações transversais e sonorizadores como redutores de velocidade a casos especiais definidos pelo órgão competente, observados padrões e critérios do CONTRAN.</p><p><strong>Aplicação:</strong> antes de aprovar empreendimento com grande atração de tráfego, o órgão examina estacionamento e acessos; durante manutenção, obstáculo não removível exige sinalização imediata; redutor físico não pode ser improvisado.</p><p><strong>Referências oficiais:</strong> CTB, arts. 91 a 94; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "Arts. 91 a 94."
+      ]
+    },
+    {
+      "id": "ctb-07-cap-06",
+      "title": "6. Obras, eventos e comunicação ao público",
+      "html": "<p>O art. 95 condiciona obra ou evento que possa perturbar/interromper circulação ou colocar usuários em risco à permissão prévia do órgão com circunscrição. A sinalização compete ao responsável pela execução/manutenção da obra ou do evento (§ 1º). A permissão administrativa e a obrigação privada de sinalizar são deveres distintos.</p><p>Salvo emergência, a autoridade deve avisar a comunidade por meios de comunicação social com 48 horas de antecedência sobre interdição, indicando rotas alternativas (§ 2º). Descumprimento pode gerar multa e multa diária nos termos dos §§ 3º e 4º, além de consequências civis/penais cabíveis; os valores descritos na lei devem ser lidos na redação vigente e não confundidos com valores de multas de infração de trânsito comuns.</p><p><strong>Caso concreto:</strong> concessionária inicia reparo que fecha uma faixa. Deve obter permissão prévia, sinalizar a área e, não sendo emergência, deve haver aviso público com antecedência e rota alternativa. Uma notificação à população, sozinha, não autoriza a obra.</p><p><strong>Referências oficiais:</strong> CTB, art. 95, §§ 1º a 4º; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "Art. 95."
+      ]
+    }
+  ],
+  "reviewCheckItems": [
+    "Quais deveres de coordenação e campanha nacional decorrem dos arts. 74 a 79?",
+    "Em quais meios e produtos a mensagem educativa dos arts. 77-A a 77-E é obrigatória, e qual exceção ampliada existe para outdoor à margem da rodovia?",
+    "Qual é a ordem de prevalência do art. 89?",
+    "Quando o art. 90 impede sanção por sinalização e quem responde pela implantação?",
+    "Que requisitos de trânsito recaem sobre projeto que possa atrair tráfego, conforme art. 93?",
+    "Quais são os deveres de autorização, sinalização e aviso de 48 horas em obras/eventos?"
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Quais deveres de coordenação e campanha nacional decorrem dos arts. 74 a 79?",
+      "Em quais meios e produtos a mensagem educativa dos arts. 77-A a 77-E é obrigatória, e qual exceção ampliada existe para outdoor à margem da rodovia?",
+      "Qual é a ordem de prevalência do art. 89?",
+      "Quando o art. 90 impede sanção por sinalização e quem responde pela implantação?",
+      "Que requisitos de trânsito recaem sobre projeto que possa atrair tráfego, conforme art. 93?",
+      "Quais são os deveres de autorização, sinalização e aviso de 48 horas em obras/eventos?"
+    ],
+    "scope": "Revisão Guiada — M07"
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m07-rg-01",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-01",
+        "subject": "Educação para o trânsito",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Uma prefeitura discute se deve priorizar ações educativas ou apenas fiscalização. Pelo CTB, a educação para o trânsito é direito de todos e dever prioritário dos componentes do Sistema Nacional de Trânsito.",
+        "answer": true,
+        "comment": "Certo. O art. 74, caput, afirma que a educação para o trânsito é direito de todos e dever prioritário dos componentes do SNT. Por isso, ela não é tarefa secundária em relação à fiscalização, e cada órgão deve manter coordenação educacional (§ 1º).",
+        "legalBasis": "CTB, art. 74, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 74, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-rg-02",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-01",
+        "subject": "Campanhas educativas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Os órgãos do SNT realizam campanhas nacionais definidas pelo CONTRAN. Como as campanhas só se justificam em férias escolares e feriados prolongados, elas têm caráter sazonal e podem ser suspensas nos demais períodos.",
+        "answer": false,
+        "comment": "Errado. O art. 75 manda dar atenção especial a férias, feriados e à Semana Nacional de Trânsito, mas o § 2º estabelece que as campanhas são de caráter permanente. A intensificação em certas épocas não as torna sazonais.",
+        "legalBasis": "CTB, art. 75, caput e § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 75, caput e § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-rg-03",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-02",
+        "subject": "Mensagem educativa em outdoor",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um outdoor à margem de rodovia anuncia um candidato a cargo eletivo, fora da faixa de domínio. Nesse caso, a propaganda também deve conter mensagem educativa de trânsito, pois a regra alcança qualquer produto ou anunciante.",
+        "answer": true,
+        "comment": "Certo. O art. 77-C estende a obrigação do art. 77-B a qualquer produto e anunciante quando o outdoor for instalado à margem de rodovia, dentro ou fora da faixa de domínio, inclusive propaganda institucional ou eleitoral.",
+        "legalBasis": "CTB, art. 77-C.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77-C.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-rg-04",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-02",
+        "subject": "Equiparação ao fabricante",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Na propaganda de veículos, a obrigação de incluir mensagem educativa de trânsito recai apenas sobre o fabricante; montador, importador e revendedor autorizado não se equiparam a ele para esse fim.",
+        "answer": false,
+        "comment": "Errado. O art. 77-B, § 3º, equipara ao fabricante o montador, o encarroçador, o importador e o revendedor autorizado dos veículos e demais produtos do § 1º. Assim, todos eles ficam sujeitos à regra da mensagem educativa.",
+        "legalBasis": "CTB, art. 77-B, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77-B, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-rg-05",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-03",
+        "subject": "Publicidade junto à sinalização",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um comerciante fixa um cartaz de sua loja junto ao suporte de uma placa de trânsito, sem cobrir a mensagem da placa. Segundo o CTB, a prática é permitida, pois a placa permanece legível.",
+        "answer": false,
+        "comment": "Errado. O art. 82 proíbe afixar sobre a sinalização e seus suportes, ou junto a ambos, publicidade, inscrições, legendas e símbolos que não se relacionem com a mensagem da sinalização, mesmo que a placa continue legível.",
+        "legalBasis": "CTB, art. 82.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 82.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-rg-06",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-03",
+        "subject": "Classificação dos sinais",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Entre os sinais de trânsito previstos no CTB estão os gestos do agente de trânsito e do condutor, que se somam aos sinais verticais, horizontais, luminosos, sonoros e aos dispositivos de sinalização auxiliar.",
+        "answer": true,
+        "comment": "Certo. O art. 87 classifica os sinais em verticais, horizontais, dispositivos de sinalização auxiliar, luminosos, sonoros e gestos do agente de trânsito e do condutor.",
+        "legalBasis": "CTB, art. 87, incisos I a VI.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 87, incisos I a VI.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-rg-07",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-04",
+        "subject": "Ordem de prevalência",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Em cruzamento com placa de proibição de conversão, um agente de trânsito ordena que o condutor vire à direita. Prevalece a placa, pois sinal fixo se sobrepõe à ordem do agente.",
+        "answer": false,
+        "comment": "Errado. Pelo art. 89, I, as ordens do agente de trânsito prevalecem sobre as normas de circulação e outros sinais. A ordem é: agente, semáforo, demais sinais e, por fim, as normas gerais de circulação.",
+        "legalBasis": "CTB, art. 89, incisos I a III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 89, incisos I a III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-rg-08",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-04",
+        "subject": "Sinalização antes da abertura",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Uma via pavimentada será reaberta após obras de manutenção. Se a sinalização vertical e horizontal ainda não estiver pronta, a reabertura não pode ocorrer, devendo a sinalização ser concluída antes da liberação ao trânsito.",
+        "answer": true,
+        "comment": "Certo. O art. 88 veda entregar via pavimentada após a construção, ou reabri-la após obras ou manutenção, enquanto não estiver sinalizada vertical e horizontalmente. A sinalização é condição prévia, não providência posterior.",
+        "legalBasis": "CTB, art. 88, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 88, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-rg-09",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-05",
+        "subject": "Polos geradores de tráfego",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um projeto de shopping center que pode atrair grande fluxo de veículos já tem licença urbanística municipal. Segundo o CTB, essa licença basta, dispensando a anuência do órgão de trânsito com circunscrição sobre a via.",
+        "answer": false,
+        "comment": "Errado. O art. 93 proíbe aprovar projeto de edificação que possa se tornar polo atrativo de trânsito sem prévia anuência do órgão ou entidade de trânsito com circunscrição sobre a via e sem área de estacionamento e indicação das vias de acesso.",
+        "legalBasis": "CTB, art. 93.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 93.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-rg-10",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-05",
+        "subject": "Ondulações transversais",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O uso de ondulações transversais e de sonorizadores como redutores de velocidade é, em regra, proibido, salvo em casos especiais definidos pelo órgão competente e nos padrões e critérios do CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O parágrafo único do art. 94 proíbe, como regra, ondulações transversais e sonorizadores como redutores de velocidade, admitindo-os apenas em casos especiais definidos pelo órgão competente, segundo padrões do CONTRAN.",
+        "legalBasis": "CTB, art. 94, parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 94, parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m07-cc-01",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-01",
+        "subject": "Rádio e difusão sonora",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Os serviços de rádio e de difusão sonora de sons e imagens explorados pelo poder público são obrigados a difundir as campanhas educativas de trânsito gratuitamente, com a frequência recomendada pelos órgãos do SNT.",
+        "answer": true,
+        "comment": "Certo. O art. 75, § 2º, torna as campanhas permanentes e obriga os serviços de rádio e difusão de sons e imagens explorados pelo poder público a difundi-las gratuitamente, na frequência recomendada pelos órgãos competentes do SNT.",
+        "legalBasis": "CTB, art. 75, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 75, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-cc-02",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-01",
+        "subject": "Primeiros socorros",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Cabe ao Ministério da Educação, mediante proposta do CONTRAN, estabelecer campanha nacional para esclarecer as condutas de primeiros socorros em caso de sinistros de trânsito.",
+        "answer": false,
+        "comment": "Errado. Segundo o art. 77, caput, essa campanha cabe ao Ministério da Saúde, mediante proposta do CONTRAN. O parágrafo único dá a ela caráter permanente por meio do SUS.",
+        "legalBasis": "CTB, art. 77, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-cc-03",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-02",
+        "subject": "Suspensão de propaganda",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Uma montadora veiculou anúncio sem a mensagem educativa exigida. Entre as sanções possíveis está a suspensão de qualquer outra propaganda do produto, nos veículos de divulgação, por até 90 dias.",
+        "answer": false,
+        "comment": "Errado. O art. 77-E, II, prevê suspensão de qualquer outra propaganda do produto pelo prazo de até 60 dias, e não 90. As demais sanções são advertência por escrito e multa.",
+        "legalBasis": "CTB, art. 77-E, inciso II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77-E, inciso II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-cc-04",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-02",
+        "subject": "Multa por publicidade irregular",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A multa por publicidade em desacordo com os arts. 77-A a 77-D varia de R$ 1.627,00 a R$ 8.135,00, sendo cobrada do dobro até o quíntuplo em caso de reincidência.",
+        "answer": true,
+        "comment": "Certo. O art. 77-E, III, na redação da Lei nº 13.281/2016, prevê multa de R$ 1.627,00 a R$ 8.135,00, cobrada do dobro até o quíntuplo na reincidência. O § 1º admite aplicar as sanções isolada ou cumulativamente.",
+        "legalBasis": "CTB, art. 77-E, inciso III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77-E, inciso III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-cc-05",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-03",
+        "subject": "Retirada de elementos",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O órgão de trânsito com circunscrição sobre a via pode determinar a imediata retirada de elemento que prejudique a visibilidade da sinalização, e o ônus recai sobre quem o colocou.",
+        "answer": true,
+        "comment": "Certo. O art. 84 autoriza o órgão ou entidade de trânsito com circunscrição sobre a via a retirar ou determinar a imediata retirada de qualquer elemento que prejudique a visibilidade da sinalização e a segurança do trânsito, com ônus para quem o colocou.",
+        "legalBasis": "CTB, art. 84.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 84.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-cc-06",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-03",
+        "subject": "Sinalização experimental",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O órgão de trânsito municipal pode autorizar, em caráter definitivo, o uso de sinalização e equipamentos não previstos no CTB, desde que atenda às peculiaridades locais da via.",
+        "answer": false,
+        "comment": "Errado. O art. 80, § 2º, atribui ao órgão máximo executivo de trânsito da União a possibilidade de autorizar sinalização e equipamentos não previstos no Código apenas em caráter experimental e por período prefixado.",
+        "legalBasis": "CTB, art. 80, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 80, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-cc-07",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-04",
+        "subject": "Responsabilidade pela sinalização",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Segundo o CTB, a responsabilidade pela implantação da sinalização e pela sua falta, insuficiência ou colocação incorreta cabe ao CONTRAN, e não ao órgão de trânsito com circunscrição sobre a via.",
+        "answer": false,
+        "comment": "Errado. O art. 90, § 1º, atribui essa responsabilidade ao órgão ou entidade de trânsito com circunscrição sobre a via. O CONTRAN apenas edita normas complementares de interpretação, colocação e uso da sinalização (§ 2º).",
+        "legalBasis": "CTB, art. 90, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 90, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-cc-08",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-05",
+        "subject": "Normas de engenharia de tráfego",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O CONTRAN estabelece as normas e regulamentos aplicáveis em todo o território nacional à implementação das soluções da engenharia de tráfego, bem como os padrões a serem seguidos por todos os órgãos do SNT.",
+        "answer": true,
+        "comment": "Certo. O art. 91 atribui ao CONTRAN a edição das normas e regulamentos nacionais para as soluções de engenharia de tráfego e dos padrões que devem ser praticados por todos os órgãos e entidades do Sistema.",
+        "legalBasis": "CTB, art. 91.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 91.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-cc-09",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-06",
+        "subject": "Aviso de interdição",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Salvo emergência, a autoridade de trânsito deve avisar a comunidade, pelos meios de comunicação social, com 24 horas de antecedência de qualquer interdição da via, indicando caminhos alternativos.",
+        "answer": false,
+        "comment": "Errado. O art. 95, § 2º, exige aviso com quarenta e oito horas de antecedência, e não 24, salvo casos de emergência, com indicação dos caminhos alternativos a serem utilizados.",
+        "legalBasis": "CTB, art. 95, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 95, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m07-cc-10",
+        "moduleId": "ctb-07",
+        "chapterId": "ctb-07-cap-06",
+        "subject": "Multa por obra sem permissão",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Quem inicia obra que perturba a circulação sem permissão prévia sujeita-se a multa de R$ 81,35 a R$ 488,10, além de multa diária no mesmo valor até a regularização, sem prejuízo das cominações cíveis e penais.",
+        "answer": true,
+        "comment": "Certo. O art. 95, § 3º, na redação da Lei nº 13.281/2016, prevê multa de R$ 81,35 a R$ 488,10, independentemente das cominações cíveis e penais, além de multa diária no mesmo valor até a regularização.",
+        "legalBasis": "CTB, art. 95, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 95, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 74 e 75 (educação e campanhas)",
+      "text": "Art. 74. A educação para o trânsito é direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito. § 1º É obrigatória a existência de coordenação educacional em cada órgão ou entidade componente do Sistema Nacional de Trânsito. § 2º Os órgãos ou entidades executivos de trânsito deverão promover, dentro de sua estrutura organizacional ou mediante convênio, o funcionamento de Escolas Públicas de Trânsito, nos moldes e padrões estabelecidos pelo CONTRAN. Art. 75. O CONTRAN estabelecerá, anualmente, os temas e os cronogramas das campanhas de âmbito nacional que deverão ser promovidas por todos os órgãos ou entidades do Sistema Nacional de Trânsito, em especial nos períodos referentes às férias escolares, feriados prolongados e à Semana Nacional de Trânsito. § 1º Os órgãos ou entidades do Sistema Nacional de Trânsito deverão promover outras campanhas no âmbito de sua circunscrição e de acordo com as peculiaridades locais. § 2º As campanhas de que trata este artigo são de caráter permanente, e os serviços de rádio e difusão sonora de sons e imagens explorados pelo poder público são obrigados a difundi-las gratuitamente, com a freqüência recomendada pelos órgãos competentes do Sistema Nacional de Trânsito.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 77-B, 77-C e 77-E (mensagem educativa na publicidade)",
+      "text": "Art. 77-B. Toda peça publicitária destinada à divulgação ou promoção, nos meios de comunicação social, de produto oriundo da indústria automobilística ou afim, incluirá, obrigatoriamente, mensagem educativa de trânsito a ser conjuntamente veiculada. (Incluído pela Lei nº 12.006, de 2009) § 1 o Para os efeitos dos arts. 77-A a 77-E, consideram-se produtos oriundos da indústria automobilística ou afins: (Incluído pela Lei nº 12.006, de 2009) I – os veículos rodoviários automotores de qualquer espécie, incluídos os de passageiros e os de carga; (Incluído pela Lei nº 12.006, de 2009) II – os componentes, as peças e os acessórios utilizados nos veículos mencionados no inciso I. (Incluído pela Lei nº 12.006, de 2009) § 2 o O disposto no caput deste artigo aplica-se à propaganda de natureza comercial, veiculada por iniciativa do fabricante do produto, em qualquer das seguintes modalidades: (Incluído pela Lei nº 12.006, de 2009) I – rádio; (Incluído pela Lei nº 12.006, de 2009) II – televisão; (Incluído pela Lei nº 12.006, de 2009) III – jornal; (Incluído pela Lei nº 12.006, de 2009) IV – revista; (Incluído pela Lei nº 12.006, de 2009) V – outdoor . (Incluído pela Lei nº 12.006, de 2009) § 3 o Para efeito do disposto no § 2 o , equiparam-se ao fabricante o montador, o encarroçador, o importador e o revendedor autorizado dos veículos e demais produtos discriminados no § 1 o deste artigo. (Incluído pela Lei nº 12.006, de 2009) Art. 77-C. Quando se tratar de publicidade veiculada em outdoor instalado à margem de rodovia, dentro ou fora da respectiva faixa de domínio, a obrigação prevista no art. 77-B estende-se à propaganda de qualquer tipo de produto e anunciante, inclusive àquela de caráter institucional ou eleitoral. (Incluído pela Lei nº 12.006, de 2009) Art. 77-E. A veiculação de publicidade feita em desacordo com as condições fixadas nos arts. 77-A a 77-D constitui infração punível com as seguintes sanções: (Incluído pela Lei nº 12.006, de 2009) I – advertência por escrito; (Incluído pela Lei nº 12.006, de 2009) II – suspensão, nos veículos de divulgação da publicidade, de qualquer outra propaganda do produto, pelo prazo de até 60 (sessenta) dias; (Incluído pela Lei nº 12.006, de 2009) III - multa de R$ 1.627,00 (mil, seiscentos e vinte e sete reais) a R$ 8.135,00 (oito mil, cento e trinta e cinco reais), cobrada do dobro até o quíntuplo em caso de reincidência. (Redação dada pela Lei nº 13.281, de 2016) (Vigência) § 1 o As sanções serão aplicadas isolada ou cumulativamente, conforme dispuser o regulamento. (Incluído pela Lei nº 12.006, de 2009) § 2 o Sem prejuízo do disposto no caput deste artigo, qualquer infração acarretará a imediata suspensão da veiculação da peça publicitária até que sejam cumpridas as exigências fixadas nos arts. 77-A a 77-D. (Incluído pela Lei nº 12.006, de 2009)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 80 a 82 e 84 (sinalização e publicidade)",
+      "text": "Art. 80. Sempre que necessário, será colocada ao longo da via, sinalização prevista neste Código e em legislação complementar, destinada a condutores e pedestres, vedada a utilização de qualquer outra. § 1º A sinalização será colocada em posição e condições que a tornem perfeitamente visível e legível durante o dia e a noite, em distância compatível com a segurança do trânsito, conforme normas e especificações do CONTRAN. § 2º O órgão máximo executivo de trânsito da União poderá autorizar, em caráter experimental e por período prefixado, a utilização de sinalização e equipamentos não previstos neste Código. (Redação dada pela Lei nº 14.599, de 2023) § 3 º A responsabilidade pela instalação da sinalização nas vias internas pertencentes aos condomínios constituídos por unidades autônomas e nas vias e áreas de estacionamento de estabelecimentos privados de uso coletivo é de seu proprietário. (Incluído pela Lei nº 13.281, de 2016) (Vigência) Art. 81. Nas vias públicas e nos imóveis é proibido colocar luzes, publicidade, inscrições, vegetação e mobiliário que possam gerar confusão, interferir na visibilidade da sinalização e comprometer a segurança do trânsito. Art. 82. É proibido afixar sobre a sinalização de trânsito e respectivos suportes, ou junto a ambos, qualquer tipo de publicidade, inscrições, legendas e símbolos que não se relacionem com a mensagem da sinalização. Art. 84. O órgão ou entidade de trânsito com circunscrição sobre a via poderá retirar ou determinar a imediata retirada de qualquer elemento que prejudique a visibilidade da sinalização viária e a segurança do trânsito, com ônus para quem o tenha colocado.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 88 a 90 (abertura da via e prevalência dos sinais)",
+      "text": "Art. 88. Nenhuma via pavimentada poderá ser entregue após sua construção, ou reaberta ao trânsito após a realização de obras ou de manutenção, enquanto não estiver devidamente sinalizada, vertical e horizontalmente, de forma a garantir as condições adequadas de segurança na circulação. Parágrafo único. Nas vias ou trechos de vias em obras deverá ser afixada sinalização específica e adequada. Art. 89. A sinalização terá a seguinte ordem de prevalência: I - as ordens do agente de trânsito sobre as normas de circulação e outros sinais; II - as indicações do semáforo sobre os demais sinais; III - as indicações dos sinais sobre as demais normas de trânsito. Art. 90. Não serão aplicadas as sanções previstas neste Código por inobservância à sinalização quando esta for insuficiente ou incorreta. § 1º O órgão ou entidade de trânsito com circunscrição sobre a via é responsável pela implantação da sinalização, respondendo pela sua falta, insuficiência ou incorreta colocação. § 2º O CONTRAN editará normas complementares no que se refere à interpretação, colocação e uso da sinalização.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 93 a 95 (polos geradores, obstáculos, obras e eventos)",
+      "text": "Art. 93. Nenhum projeto de edificação que possa transformar-se em pólo atrativo de trânsito poderá ser aprovado sem prévia anuência do órgão ou entidade com circunscrição sobre a via e sem que do projeto conste área para estacionamento e indicação das vias de acesso adequadas. Art. 94. Qualquer obstáculo à livre circulação e à segurança de veículos e pedestres, tanto na via quanto na calçada, caso não possa ser retirado, deve ser devida e imediatamente sinalizado. Parágrafo único. É proibida a utilização das ondulações transversais e de sonorizadores como redutores de velocidade, salvo em casos especiais definidos pelo órgão ou entidade competente, nos padrões e critérios estabelecidos pelo CONTRAN. Art. 95. Nenhuma obra ou evento que possa perturbar ou interromper a livre circulação de veículos e pedestres, ou colocar em risco sua segurança, será iniciada sem permissão prévia do órgão ou entidade de trânsito com circunscrição sobre a via. § 1º A obrigação de sinalizar é do responsável pela execução ou manutenção da obra ou do evento. § 2º Salvo em casos de emergência, a autoridade de trânsito com circunscrição sobre a via avisará a comunidade, por intermédio dos meios de comunicação social, com quarenta e oito horas de antecedência, de qualquer interdição da via, indicando-se os caminhos alternativos a serem utilizados. § 3 º O descumprimento do disposto neste artigo será punido com multa de R$ 81,35 (oitenta e um reais e trinta e cinco centavos) a R$ 488,10 (quatrocentos e oitenta e oito reais e dez centavos), independentemente das cominações cíveis e penais cabíveis, além de multa diária no mesmo valor até a regularização da situação, a partir do prazo final concedido pela autoridade de trânsito, levando-se em consideração a dimensão da obra ou do evento e o prejuízo causado ao trânsito. (Redação dada pela Lei nº 13.281, de 2016) (Vigência) § 4º Ao servidor público responsável pela inobservância de qualquer das normas previstas neste e nos arts. 93 e 94, a autoridade de trânsito aplicará multa diária na base de cinqüenta por cento do dia de vencimento ou remuneração devida enquanto permanecer a irregularidade.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    }
+  ]
+}

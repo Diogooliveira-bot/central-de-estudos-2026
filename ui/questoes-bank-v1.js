@@ -6,11 +6,11 @@
 (function (g) {
   'use strict';
   if (g.BCQuestoes) return;
-  const VERSION = '20261113lim1';
+  const VERSION = '20261203ctb1';
   const NOMES = {
     adm: 'Direito Administrativo', cpc: 'Direito Processual Civil', pt: 'Português', penal: 'Direito Penal',
     cpp: 'Direito Processual Penal', cf: 'Direito Constitucional', civil: 'Direito Civil', rlm: 'Raciocínio Lógico-Matemático', info: 'Informática',
-    atual: 'Atualidades', fortaleza: 'Conhecimentos sobre Fortaleza', legesp: 'Legislação Extravagante', dh: 'Direitos Humanos', etica: 'Noções de Ética', transito: 'Legislação de Trânsito'
+    atual: 'Atualidades', fortaleza: 'Conhecimentos sobre Fortaleza', legesp: 'Legislação Extravagante', dh: 'Direitos Humanos', etica: 'Noções de Ética', transito: 'Legislação de Trânsito', ctb: 'Legislação de Trânsito (CTB)'
   };
   const API = '/api/questoes';
   const modulosCache = {};          // 'adm:3' → [{id,q,options,origem}]

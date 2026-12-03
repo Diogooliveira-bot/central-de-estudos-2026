@@ -1,0 +1,597 @@
+{
+  "id": "ctb-28",
+  "uid": "transito-ctb-28",
+  "title": "Fiscalização de álcool, velocidade e MBFT",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 1.031/2026 — texto oficial e vigências: https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&nomeTitulo=codigos&numeroAto=00001031&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026",
+    "Ministério dos Transportes — atualização da fiscalização de álcool/MBFT: https://www.gov.br/transportes/pt-br/assuntos/transito/noticias/2026/copy_of_08/contran-atualiza-regras-da-lei-seca-e-procedimentos-de-fiscalizacao",
+    "Resolução CONTRAN nº 1.031/2026 — catálogo oficial: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 798/2020: https://www.gov.br/transportes/pt-br/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao7982020.pdf",
+    "Resolução CONTRAN nº 804/2020: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao8042020.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9852022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao7982020.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8042020.pdf"
+  ],
+  "legalScope": {
+    "articles": [
+      "165–165-A",
+      "218",
+      "276–277",
+      "269",
+      "280–281",
+      "306"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "432/2013",
+        "status": "Revogada pela Res. 1.031/2026; arts. principais vigentes desde 18/08/2026 e alterações do MBFT efetivas após 60 dias da publicação",
+        "subject": "álcool/substâncias",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "471/2013",
+        "status": "Revogada/substituída pela Res. 909/2022",
+        "subject": "fiscalização remota",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "561/2015",
+        "status": "Revogada pela Res. 985/2022, com alterações posteriores",
+        "subject": "MBFT",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "798/2020",
+        "status": "Em vigor, alterada pela Res. 804/2020; texto e requisitos técnicos pertinentes conferidos no escopo M28.",
+        "subject": "fiscalização de velocidade",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "804/2020",
+        "status": "Em vigor como alteração da Res. 798/2020",
+        "subject": "requisitos técnicos mínimos para fiscalização de velocidade",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.031/2026",
+        "status": "Em vigor desde 18/08/2026 para os dispositivos principais; alteração do anexo do MBFT efetiva após 60 dias, a partir de 17/10/2026; revogou a Res. 432/2013",
+        "subject": "fiscalização de álcool e substâncias psicoativas; alteração do MBFT",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf"
+      }
+    ],
+    "note": "Conferidos CTB arts. 165, 165-A, 218, 269, 276–277, 280–281 e 306; Res. 1.031/2026 (arts. 1º–16 e Anexo III), revogação da Res. 432/2013 e termo de vigência do anexo alterador do MBFT; Res. 985/2022 e anexo vigente desde 17/10/2026; Res. 798/2020 e 804/2020 para medidores e anexos técnicos; enquadramentos e procedimento conforme CTB. Revisão jurídica e pedagógica M28 concluída em 01/12/2026."
+  },
+  "review": [
+    {
+      "id": "ctb-28-cap-01",
+      "title": "Álcool e substâncias psicoativas",
+      "html": "<section><h3>Álcool e outras substâncias: triagem não é autuação</h3><p>A Resolução CONTRAN nº 1.031/2026 substituiu a nº 432/2013. A fiscalização pode ocorrer mesmo sem sinais prévios de alteração; em sinistro, os condutores devem passar pelo procedimento sempre que possível. Para álcool, há etilômetro ou avaliação de sinais; para outras substâncias, aparelho de detecção certificado no âmbito do Sistema Brasileiro de Avaliação da Conformidade por organismo acreditado pelo Inmetro, ou sinais. Imagem e vídeo podem complementar a prova.</p><p>O pré-teste passivo serve apenas para triagem: resultado positivo, sozinho, não fundamenta autuação. É necessário realizar o procedimento de constatação previsto na norma. No etilômetro, confira verificação metrológica e o valor considerado depois do desconto do erro máximo admissível.</p><p><strong>Recusa:</strong> se o condutor recusar o procedimento e não houver pelo menos dois sinais de alteração, aplica-se o art. 165-A do CTB. Se houver dois ou mais sinais documentados, a norma direciona ao art. 165. Pelo art. 12 da Res. 1.031, o agente não recolhe a CNH por essas infrações; a suspensão do direito de dirigir segue o procedimento de regulamentação específica. A recusa não prova, por si só, o crime do art. 306.</p><p><strong>Para guardar:</strong> pré-teste indica; teste regulamentar ou sinais documentados caracterizam a infração conforme a regra; crime exige prova e requisitos próprios.</p></section>",
+      "references": "CTB arts. 165, 165-A, 276, 277, 269 e 306; Res. 1.031/2026; Res. 985/2022 alterada."
+    },
+    {
+      "id": "ctb-28-cap-02",
+      "title": "Velocidade medida e enquadramento",
+      "html": "<section><h3>Velocidade medida e enquadramento</h3><p>A velocidade registrada não é necessariamente a velocidade considerada. O sistema desconta erro máximo admissível segundo regra metrológica. A infração do art. 218 depende da comparação da velocidade considerada com o limite regulamentado.</p><p><strong>Para guardar:</strong> compare a velocidade considerada com o limite; confirme equipamento, sinalização e registro exigidos pela regra aplicável.</p></section>",
+      "references": "CTB arts. 218 e 280; Res. 798/2020 e alterações; regulamentação metrológica do Inmetro."
+    },
+    {
+      "id": "ctb-28-cap-03",
+      "title": "MBFT, enquadramento e abordagem",
+      "html": "<section><h3>Manual de fiscalização: ferramenta de aplicação</h3><p>O Manual Brasileiro de Fiscalização de Trânsito (MBFT) padroniza descrição, código, competência e procedimento do auto. Ele orienta a aplicação do CTB, mas não cria infração sem base legal nem substitui a descrição do fato observado.</p><p>A Resolução nº 1.031/2026 alterou o anexo do MBFT aprovado pela Resolução nº 985/2022. Os artigos principais da Res. 1.031 passaram a valer na publicação; a alteração do anexo entrou em vigor após 60 dias, em outubro de 2026. Na fiscalização, use o texto vigente na data do fato.</p><p><strong>Para guardar:</strong> fato concreto + dispositivo do CTB + código e orientação atual do MBFT.</p></section>",
+      "references": "CTB arts. 280–281; Res. 985/2022 e alterações; Res. 1.031/2026."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-28-cap-01",
+      "title": "1. Álcool e substâncias psicoativas",
+      "html": "<section><h3>Álcool e substâncias psicoativas</h3><p>CTB arts. 165, 165-A, 276, 277 e 306 distinguem direção sob influência, recusa e crime. A Res. 1.031/2026 revogou a 432/2013. Seus arts. 1º–13 vigoram desde 18/08/2026; a alteração do anexo da Res. 985/2022 passou a valer depois de 60 dias. A fiscalização pode selecionar qualquer condutor, mesmo sem sinais; em sinistros, deve ocorrer sempre que possível. Para álcool, usam-se etilômetro ou sinais; para outras substâncias, teste específico ou sinais. O pré-teste passivo é apenas triagem e, isoladamente, não serve para autuar. Na medição do etilômetro, a margem de erro deve ser descontada e o auto deve registrar valores e procedimento. O art. 165-A prevê as consequências da recusa quando não haja pelo menos dois sinais de alteração; com dois ou mais sinais, a norma prevê enquadramento no art. 165. Pelo art. 12 da resolução, o agente não recolhe a CNH por essas infrações; a suspensão do direito de dirigir segue regulamentação específica. Isso não altera as penalidades do CTB. O crime do art. 306 exige seus próprios elementos e prova.</p></section><section data-audit-module=\"28\" data-audit-part=\"0\"><h4>Fiscalização de álcool: separar medida, infração e crime</h4><p>Os arts. 165 e 165-A descrevem conduzir sob influência e recusar procedimento legalmente previsto. A Res. 1.031 detalha quando cada um se aplica: recusa sem pelo menos dois sinais de alteração segue o art. 165-A; havendo dois ou mais sinais, segue o art. 165. O art. 12 da resolução dispensa o agente de recolher a CNH por essas infrações. As penalidades administrativas são as do CTB; reincidência no prazo legal pode dobrar a multa. Recusa não é confissão de crime; o art. 306 exige prova dos próprios elementos.</p><p>A Res. 1.031/2026 passou a disciplinar procedimentos relacionados a álcool e substâncias e alterou o regime anterior da Res. 432/2013; o Manual Brasileiro de Fiscalização tem atualização/anexo com produção de efeitos diferida em 60 dias conforme o próprio ato. Para cada fato, registre oferta e tipo de procedimento, resultado, sinais individualizados, identificação/verificação do aparelho, recusa, meios suplementares e providências. O pré-teste passivo deve ser seguido de procedimento regulamentar para eventual autuação. Não aplique tabela histórica da Res. 432 como regra atual.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 165, 165-A, 276–277 e 306</a>; Res. CONTRAN 1.031/2026, arts. 2º–16 e Anexo III; MBFT aprovado pela Res. 985/2022, conforme alteração vigente desde outubro de 2026.</p></section>",
+      "references": "CTB arts. 165, 165-A, 276, 277, 269 e 306; Res. 1.031/2026; Res. 985/2022 alterada."
+    },
+    {
+      "id": "ctb-28-cap-02",
+      "title": "2. Velocidade medida e enquadramento",
+      "html": "<section><h3>Velocidade medida e enquadramento</h3><p>Art. 218 divide excesso em até 20%, mais de 20% até 50%, e superior a 50%: infração média (multa), grave (multa) e gravíssima com multa multiplicada por três e suspensão. A Res. 798/20 disciplina fiscalização por medidor, requisitos técnicos, estudos/sinalização para equipamentos fixos e operação, além de exigir, no art. 9º (redação da Res. 804/2020), que o auto de infração e a notificação de autuação contenham a imagem com a placa do veículo; aplicar alterações e anexos vigentes. A Res. 1.031/26 não substitui a 798 para velocidade. Fiscalização deve guardar imagem, identificação, velocidade medida/considerada, limite, local, equipamento e verificação metrológica. Tolerância não autoriza o motorista a exceder o limite.</p></section><section data-audit-module=\"28\" data-audit-part=\"1\"><h4>Velocidade: duas velocidades e três faixas</h4><div class=\"table-responsive\"><table><thead><tr><th>Excesso sobre o limite, pela velocidade considerada</th><th>Natureza</th><th>Multa e consequência</th></tr></thead><tbody><tr><td>Até 20%</td><td>Média</td><td>R$ 130,16 · 4 pontos</td></tr><tr><td>Mais de 20% até 50%</td><td>Grave</td><td>R$ 195,23 · 5 pontos</td></tr><tr><td>Mais de 50%</td><td>Gravíssima</td><td>R$ 880,41 (3x) · suspensão do direito de dirigir</td></tr></tbody></table></div><p>A velocidade medida é a leitura do aparelho; a velocidade considerada é a que resulta do desconto regulamentar. A classificação do art.218 usa a segunda. A Res. 798/2020, alterada pela Res. 804/2020, estabelece regras de instalação/operação dos medidores, requisitos metrológicos e sinalização, e exige que o auto e a notificação de autuação tragam a imagem com a placa do veículo (art. 9º, na redação da Res. 804/2020); radares fixos, estáticos e portáteis têm condições diferentes. A Res. 1.031/2026 não substitui a 798/2020 para velocidade.</p><p><strong>Referências oficiais:</strong> CTB, art.218; Res. CONTRAN 798/2020 e 804/2020; regras metrológicas do Inmetro.</p></section>",
+      "references": "CTB arts. 218 e 280; Res. 798/2020 e alterações; regulamentação metrológica do Inmetro."
+    },
+    {
+      "id": "ctb-28-cap-03",
+      "title": "3. MBFT, enquadramento e abordagem",
+      "html": "<section><h3>MBFT, enquadramento e abordagem</h3><p>A Res. 985/22 aprovou o Manual Brasileiro de Fiscalização de Trânsito; deve ser lida com alterações posteriores, inclusive atualização decorrente da Res. 1.031/26 após o prazo de 60 dias quanto ao anexo. Para cada auto, relacionar fato observado, tipo legal, código, competência, agente/equipamento, local, data e medidas. Abordagem não é requisito universal: depende do tipo e das regras do manual. A autoridade analisa consistência e regularidade nos termos dos arts. 280–281; erro de capitulação não se corrige por texto genérico quando muda fato ou defesa.</p></section><section data-audit-module=\"28\" data-audit-part=\"2\"><h4>Enquadramento e consistência do auto</h4><p>O MBFT fornece descrição resumida, código, competência e procedimentos para padronizar a fiscalização; ele não cria infração sem base no CTB nem autoriza completar um tipo com analogia. O agente registra dados observáveis: veículo/condutor quando identificável, local, data/hora, fato, equipamento e circunstância relevante; a autoridade analisa consistência e regularidade segundo arts. 280–281.</p><p>Abordagem não é condição universal para autuação: a exigência depende do tipo, do manual e do meio de constatação. Na fiscalização remota ou por sistema automático, a prova deve atender os requisitos do ato aplicável e permitir identificar fato, local e veículo. O código do MBFT é referência de enquadramento, não substitui a descrição individualizada quando a natureza do fato ou exceção altera a capitulação.</p><p><strong>Referências oficiais:</strong> CTB, arts. 280–281; Res. CONTRAN 985/2022 (MBFT) com alterações; Res. 909/2022 para fiscalização por videomonitoramento, se aplicável.</p></section>",
+      "references": "CTB arts. 280–281; Res. 985/2022 e alterações; Res. 1.031/2026."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M28",
+    "items": [
+      {
+        "id": "ctb-28-check-1",
+        "prompt": "A recusa ao etilômetro equivale ao crime do art. 306?",
+        "answer": "Não. A recusa pode configurar infração administrativa autônoma do art. 165-A; o crime do art. 306 exige prova de seus elementos próprios."
+      },
+      {
+        "id": "ctb-28-check-2",
+        "prompt": "Como se definem as três faixas do art. 218 do CTB?",
+        "answer": "Até 20%: média; mais de 20% até 50%: grave; acima de 50%: gravíssima, multa x3 e suspensão. Usa-se velocidade considerada após desconto metrológico."
+      },
+      {
+        "id": "ctb-28-check-3",
+        "prompt": "O MBFT pode criar infração sem previsão legal?",
+        "answer": "Não. O manual uniformiza enquadramento e procedimentos, mas a tipificação decorre do CTB e regulamentos válidos; auto deve descrever fato e dados exigidos."
+      }
+    ]
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m28-rg-01",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Abrangência da fiscalização",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Em operação de fiscalização, o agente decide submeter ao procedimento de verificação de álcool um condutor que dirige normalmente e não apresenta nenhum sinal de alteração. Pela Resolução CONTRAN nº 1.031/2026, essa abordagem é admitida.",
+        "answer": true,
+        "comment": "Certo. O art. 2º, § 1º, permite que todo condutor alvo de fiscalização, a critério do agente, seja submetido aos procedimentos da resolução, ainda que não apresente sinal de alteração da capacidade psicomotora. Em sinistros, o § 2º manda submeter os condutores sempre que possível.",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, art. 2º, §§ 1º e 2º; CTB, art. 277.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, art. 2º, §§ 1º e 2º; CTB, art. 277.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-rg-02",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Pré-teste de alcoolemia",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O pré-teste (teste passivo) de um condutor indica presença de álcool. Apenas com esse resultado positivo, o agente lavra auto de infração do art. 165 do CTB, pois a norma o trata como prova suficiente da infração.",
+        "answer": false,
+        "comment": "Errado. Pelo art. 4º, § 2º, da Resolução 1.031/2026, o pré-teste tem caráter exclusivamente indicativo (triagem) e não pode caracterizar a infração nem fundamentar a autuação. Deve ser feito procedimento de constatação previsto na norma, como etilômetro ou verificação de sinais.",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, art. 4º, caput e § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, art. 4º, caput e § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-rg-03",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Velocidade considerada",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um medidor registra a velocidade de um veículo. Para aplicar a penalidade por excesso de velocidade, usa-se a velocidade considerada, obtida ao subtrair da velocidade medida o erro máximo admissível previsto na legislação metrológica.",
+        "answer": true,
+        "comment": "Certo. O art. 8º da Resolução 798/2020 define a velocidade considerada como o resultado da subtração da velocidade medida pelo erro máximo admissível, conforme as tabelas do Anexo III. É essa velocidade, e não a lida no aparelho, que é comparada ao limite para enquadrar o art. 218.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 8º; CTB, art. 218.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 8º; CTB, art. 218.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-rg-04",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Medição de velocidade",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um agente, sem usar medidor, estima visualmente que um carro trafegava bem acima do limite e lavra auto por excesso de velocidade. Para a Resolução 798/2020, a estimativa visual do agente basta para caracterizar a infração.",
+        "answer": false,
+        "comment": "Errado. O art. 2º, § 2º, da Resolução 798/2020 dispõe que a medição de velocidade por medidor, que indique a velocidade medida e tenha dispositivo registrador de imagem (§ 1º), é indispensável para caracterizar o excesso de velocidade. O art. 218 também exige velocidade medida por instrumento ou equipamento hábil.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 2º, §§ 1º e 2º; CTB, art. 218.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 2º, §§ 1º e 2º; CTB, art. 218.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-rg-05",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Vigência da Res. 1.031/2026",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A Resolução CONTRAN nº 432/2013 foi revogada pela Resolução nº 1.031/2026, que passou a ser a norma que disciplina os procedimentos de fiscalização do consumo de álcool e de outras substâncias psicoativas.",
+        "answer": true,
+        "comment": "Certo. O art. 15 da Resolução 1.031/2026, publicada no DOU de 18/08/2026, revoga expressamente a Resolução 432/2013, que deixa de ser a norma de fiscalização de álcool e de outras substâncias psicoativas. A 1.031/2026 passa a disciplinar os procedimentos (art. 1º). Não se deve aplicar a 432/2013 a fatos posteriores à vigência da sucessora.",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, arts. 1º e 15.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, arts. 1º e 15.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-rg-06",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Recusa e sinais de alteração",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um condutor recusa o etilômetro, mas o agente documenta dois sinais de alteração da capacidade psicomotora. Nesse caso, a resolução manda aplicar as penalidades do art. 165-A, e não as do art. 165, porque houve recusa.",
+        "answer": false,
+        "comment": "Errado. O art. 8º, § 1º, da Resolução 1.031/2026 reserva o art. 165-A à recusa sem pelo menos dois sinais de alteração. Estando presentes dois ou mais sinais, o § 2º manda aplicar o art. 165, sem prejuízo do crime do art. 306 do CTB.",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, art. 8º, §§ 1º e 2º; CTB, arts. 165 e 165-A.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, art. 8º, §§ 1º e 2º; CTB, arts. 165 e 165-A.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-rg-07",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-03",
+        "subject": "Natureza do MBFT",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um órgão entende que o Manual Brasileiro de Fiscalização de Trânsito pode criar infração nova, bastando atribuir-lhe um código próprio, mesmo sem tipificação no CTB. Essa interpretação está correta.",
+        "answer": false,
+        "comment": "Errado. O MBFT, aprovado pela Resolução 985/2022, padroniza a descrição, o código e o procedimento de fiscalização, mas a tipificação da infração decorre da lei: o art. 280, I, do CTB exige que o auto traga a tipificação da infração. O manual orienta a aplicação do CTB e não cria infração.",
+        "legalBasis": "CTB, art. 280, I; Resolução CONTRAN nº 985/2022, art. 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 280, I; Resolução CONTRAN nº 985/2022, art. 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-rg-08",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-03",
+        "subject": "Vigência do anexo do MBFT",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A Resolução 1.031/2026 alterou o Anexo da Resolução 985/2022 (MBFT). Essa alteração do Anexo passou a valer 60 dias após a publicação, enquanto os demais artigos da Resolução 1.031 valeram desde a data da publicação.",
+        "answer": true,
+        "comment": "Certo. O art. 14 manda o Anexo da Resolução 985/2022 vigorar com as alterações do Anexo III da Resolução 1.031/2026, e o art. 16 separa os prazos: 60 dias após a publicação para essa alteração (inciso I) e a data da publicação para os demais artigos (inciso II).",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, arts. 14 e 16.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, arts. 14 e 16.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-rg-09",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Conceito de recusa",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Abordado, o condutor oferece apenas o etilômetro e recusa a verificação de sinais proposta pelo agente, alegando que escolhe a modalidade. Para a Resolução 1.031/2026, cabe ao condutor escolher o procedimento, e a recusa da outra modalidade não é recusa.",
+        "answer": false,
+        "comment": "Errado. O art. 8º, § 3º, caracteriza a recusa como a negativa do condutor em se submeter ao procedimento adequado, quando regularmente ofertado pelo agente, e afirma que não cabe ao condutor escolher a modalidade de verificação a ser empregada.",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, art. 8º, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, art. 8º, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-rg-10",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Medidor do tipo fixo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um medidor de velocidade do tipo fixo opera sem que haja agente de trânsito no local. Pela Resolução 798/2020, a ausência do agente não impede a fiscalização por esse medidor.",
+        "answer": true,
+        "comment": "Certo. O art. 6º, § 5º, dispensa a presença da autoridade de trânsito e de seus agentes no local de operação dos medidores do tipo fixo. A regularidade depende dos demais requisitos, como o levantamento técnico bienal dos controladores e a sinalização com a placa R-19.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 6º, §§ 1º a 5º, e art. 10.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 6º, §§ 1º a 5º, e art. 10.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m28-cc-01",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Penalidade do art. 165",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um condutor é flagrado dirigindo sob a influência de álcool. A infração do art. 165 do CTB é gravíssima, com multa (dez vezes) e suspensão do direito de dirigir por 12 meses.",
+        "answer": true,
+        "comment": "Certo. O art. 165 prevê infração gravíssima, com multa (dez vezes) e suspensão do direito de dirigir por 12 meses; em reincidência no período de até 12 meses, a multa é aplicada em dobro (parágrafo único). Quanto à medida administrativa de recolhimento da CNH, o art. 12 da Resolução 1.031/2026 estabelece que o agente não promove esse recolhimento, e a suspensão segue o procedimento de regulamentação específica.",
+        "legalBasis": "CTB, art. 165, caput e parágrafo único; Resolução CONTRAN nº 1.031/2026, art. 12.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 165, caput e parágrafo único; Resolução CONTRAN nº 1.031/2026, art. 12.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-cc-02",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Excesso acima de 50%",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um veículo é fiscalizado com velocidade considerada superior à máxima permitida em mais de 50%. A infração do art. 218, III, é gravíssima, com multa (três vezes) e suspensão do direito de dirigir.",
+        "answer": true,
+        "comment": "Certo. O art. 218, III, trata o excesso de mais de 50% como infração gravíssima, com multa (três vezes) e suspensão do direito de dirigir. A multa-base gravíssima é de R$ 293,47 (art. 258, I), e a faixa é definida pela velocidade considerada.",
+        "legalBasis": "CTB, art. 218, III; art. 258, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 218, III; art. 258, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-cc-03",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Penalidade da recusa",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O condutor recusa o procedimento que permitiria certificar influência de álcool. Pelo art. 165-A, a penalidade é multa (cinco vezes) e suspensão do direito de dirigir por seis meses.",
+        "answer": false,
+        "comment": "Errado. O art. 165-A prevê infração gravíssima, com multa (dez vezes) e suspensão do direito de dirigir por 12 meses, e não multa (cinco vezes) e seis meses. A multa também é aplicada em dobro na reincidência em até 12 meses. Pela Resolução 1.031/2026, o art. 165-A só se aplica à recusa sem pelo menos dois sinais de alteração (art. 8º, § 1º), e o agente não recolhe a CNH (art. 12).",
+        "legalBasis": "CTB, art. 165-A, caput e parágrafo único; Resolução CONTRAN nº 1.031/2026, art. 12.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 165-A, caput e parágrafo único; Resolução CONTRAN nº 1.031/2026, art. 12.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-cc-04",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Excesso até 50%",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um motorista trafega com velocidade considerada 30% acima da máxima permitida para o local. Pelo art. 218, essa conduta é infração média, com multa, por não passar de 50% de excesso.",
+        "answer": false,
+        "comment": "Errado. O art. 218, II, enquadra como infração grave (multa de R$ 195,23, cinco pontos) o excesso superior a 20% e até 50%. A infração média, inciso I, é a de excesso de até 20%. O limite de 50% só separa a faixa grave da gravíssima.",
+        "legalBasis": "CTB, art. 218, I e II; arts. 258 e 259.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 218, I e II; arts. 258 e 259.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-cc-05",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Veículo retido na fiscalização",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um condutor é autuado pelo art. 165 e o veículo é retido. Pela Resolução 1.031/2026, o veículo será liberado quando se apresentar condutor habilitado, que também será submetido à fiscalização.",
+        "answer": true,
+        "comment": "Certo. O art. 11 da Resolução 1.031/2026 determina que o veículo seja retido até a apresentação de condutor habilitado, que também será fiscalizado. Se ninguém se apresentar ou o agente verificar que ele não pode dirigir, o veículo é recolhido ao depósito, mediante recibo (§ 1º).",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, art. 11, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, art. 11, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-cc-06",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Medidor portátil e medidor fixo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Em via urbana com medidor de velocidade do tipo fixo instalado, a Resolução 798/2020 permite usar medidor portátil a partir de 200 metros do equipamento fixo.",
+        "answer": false,
+        "comment": "Errado. O art. 7º, § 3º, exige distância mínima de 500 metros entre o medidor fixo e o portátil em vias urbanas e em trechos rurais com característica urbana, e de 2.000 metros nos demais trechos de vias rurais.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 7º, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 7º, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-cc-07",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Uso do medidor portátil",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Uma via urbana tem velocidade máxima permitida de 60 km/h. Pela Resolução 798/2020, o medidor do tipo portátil pode ser usado para fiscalizar o excesso de velocidade nessa via.",
+        "answer": true,
+        "comment": "Certo. O art. 7º, I, restringe o uso do portátil, nas vias urbanas, às situações em que a velocidade máxima for igual ou superior a 60 km/h. Nas vias rurais, a exigência é de 80 km/h em rodovia e 60 km/h em estrada (inciso II), com planejamento operacional prévio (§ 1º).",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 7º, I e II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 7º, I e II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-cc-08",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Etilômetro e crime",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um etilômetro registra medição realizada de 0,10 mg/L. Para a Resolução 1.031/2026, esse resultado já caracteriza o crime do art. 306 do CTB, sem necessidade de outros elementos.",
+        "answer": false,
+        "comment": "Errado. Pelo art. 9º, I, da Resolução 1.031/2026, o crime do art. 306 é caracterizado por etilômetro com medição realizada igual ou superior a 0,34 mg/L, da qual se desconta o erro máximo admissível (Anexo I): a medição de 0,34 mg/L equivale ao valor considerado de 0,30 mg/L, que é o limite do art. 306, § 1º, I, do CTB. A medição de 0,10 mg/L (valor considerado de 0,06 mg/L) configura apenas a infração do art. 165 (art. 8º, I, a partir de 0,05 mg/L).",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, arts. 8º, I, e 9º, I, e Anexo I; CTB, art. 306, § 1º, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, arts. 8º, I, e 9º, I, e Anexo I; CTB, art. 306, § 1º, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-cc-09",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-03",
+        "subject": "Placa no auto de infração",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Para a consistência e a regularidade do auto de infração e da notificação de autuação por excesso de velocidade, devem constar a imagem com a placa do veículo, nos termos da Resolução 798/2020 com a redação da Resolução 804/2020.",
+        "answer": true,
+        "comment": "Certo. O art. 9º da Resolução 798/2020, na redação dada pela Resolução 804/2020, determina que o auto de infração e a notificação de autuação, além do previsto no CTB e na legislação complementar, devem conter a imagem com a placa do veículo. Foi essa a exigência mínima que restou no caput após a alteração.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 9º (redação da Resolução CONTRAN nº 804/2020, art. 2º).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 9º (redação da Resolução CONTRAN nº 804/2020, art. 2º).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-cc-10",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-03",
+        "subject": "Publicidade da relação de medidores",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um órgão de trânsito com circunscrição sobre a via passa a divulgar, em seu site, a relação dos medidores de velocidade existentes apenas depois de iniciada a operação dos equipamentos. Pela Resolução 798/2020, essa divulgação posterior é regular.",
+        "answer": false,
+        "comment": "Errado. O parágrafo único do art. 9º da Resolução 798/2020 (redação da Resolução 804/2020) manda o órgão ou entidade com circunscrição sobre a via dar publicidade, no seu site, antes do início da operação, da relação de todos os medidores existentes, com o tipo, o número de série e a identificação do equipamento e, no tipo fixo, também o local de instalação.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 9º, parágrafo único (redação da Resolução CONTRAN nº 804/2020, art. 2º).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 9º, parágrafo único (redação da Resolução CONTRAN nº 804/2020, art. 2º).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "Resolução CONTRAN nº 1.031/2026, arts. 2º a 4º (fiscalização, meios e pré-teste)",
+      "text": "Art. 2º A fiscalização do consumo, pelos condutores de veículos automotores, de bebidas alcoólicas e de outras substâncias psicoativas que determinem dependência deve ser procedimento operacional rotineiro dos órgãos e entidades de trânsito. § 1º Todo condutor de veículo automotor que for alvo de fiscalização de trânsito, a critério do agente da autoridade de trânsito, poderá ser submetido aos procedimentos definidos nesta Resolução, ainda que não apresente nenhum sinal de alteração da capacidade psicomotora. § 2º Quando da ocorrência de sinistros de trânsito, com ou sem vítimas, os condutores deverão ser submetidos aos procedimentos definidos nesta Resolução, sempre que possível. Art. 3º A constatação da influência de álcool ou de qualquer outra substância psicoativa que determine dependência, pelo agente da autoridade de trânsito, será realizada mediante pelo menos um dos procedimentos previstos neste artigo, observada a natureza da substância a ser verificada. § 1º Para a constatação da influência de álcool, poderão ser utilizados os seguintes procedimentos: I - teste em aparelho destinado à medição do teor alcoólico no ar alveolar (etilômetro); ou II - verificação dos sinais que indiquem alteração da capacidade psicomotora do condutor, na forma estabelecida em regulamentação específica. § 2º Para a constatação da influência de qualquer outra substância psicoativa que determine dependência, diversa do álcool, poderão ser utilizados os seguintes procedimentos: I - teste em aparelho destinado à verificação da presença da substância psicoativa; ou II - verificação dos sinais que indiquem alteração da capacidade psicomotora do condutor, na forma estabelecida em regulamentação específica. § 3º A utilização do etilômetro prevista no § 1º, inciso I, destina-se exclusivamente à verificação da influência de álcool, não se aplicando à constatação da presença ou da influência de outras substâncias psicoativas. § 4º Além do disposto nos incisos deste artigo, também poderão ser utilizados, de forma suplementar, a critério do agente da autoridade de trânsito, imagem, vídeo ou qualquer outro meio de prova em direito admitido. § 5º Nos procedimentos de fiscalização deve-se priorizar a utilização dos testes de que tratam o § 1º, inciso I, e o § 2º, inciso I, deste artigo. Art. 4º Na fiscalização do consumo de álcool, poderá ser realizado o pré-teste ou teste passivo, com o objetivo de realizar triagens, sem caráter obrigatório, podendo ser efetuado diretamente o teste de ar alveolar. § 1º O aparelho ou a função utilizados para o pré-teste não precisam observar as disposições constantes no art. 5º desta Resolução. § 2º O resultado obtido no pré-teste ou teste passivo possui caráter exclusivamente indicativo e não poderá ser utilizado para caracterizar a infração de trânsito, fundamentar a autuação ou imputar ao condutor a prática de infração decorrente da influência de álcool, devendo, para esse fim, ser realizado procedimento de constatação que atenda aos requisitos estabelecidos nesta Resolução.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Revogou a Resolução CONTRAN nº 432/2013 (art. 15). Publicada no DOU de 18/08/2026, em vigor na publicação (art. 16, II)."
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.031/2026, arts. 7º a 9º (sinais, infração do art. 165 e crime do art. 306)",
+      "text": "Art. 7º Os sinais de alteração da capacidade psicomotora poderão ser verificados por constatação, pelo agente da autoridade de trânsito, nos termos do Anexo II. § 1º Para a constatação da alteração da capacidade psicomotora deverá ser considerada a existência de pelo menos dois sinais que, em conjunto, comprovem a situação do condutor. § 2º Os sinais de alteração da capacidade psicomotora deverão ser descritos no auto de infração ou em termo específico que contenha as informações mínimas indicadas no Anexo II, o qual deverá acompanhar o auto de infração. Art. 8º A infração prevista no art. 165 do CTB será caracterizada por: I - teste de etilômetro com medição realizada igual ou superior a 0,05 miligrama de álcool por litro de ar alveolar expirado (0,05 mg/L), da qual deve ser descontado o erro máximo admissível nos termos da \"Tabela de Valores Referenciais para Etilômetro\" constante no Anexo I; II - teste em aparelho destinado à verificação da presença de outras substâncias psicoativas que apresente resultado qualitativo positivo; e III - sinais de alteração da capacidade psicomotora obtidos na forma do art. 7º. § 1º Serão aplicadas as penalidades e medidas administrativas previstas no art. 165-A do CTB ao condutor que recusar a se submeter a qualquer um dos procedimentos previstos nos incisos do caput deste artigo, desde que não estejam presentes pelo menos dois sinais de alteração da capacidade psicomotora. § 2º Estando presentes pelo menos dois sinais de alteração da capacidade psicomotora, serão aplicadas as penalidades e medidas administrativas previstas no art. 165, sem prejuízo da incidência do crime previsto no art. 306, ambos do CTB. § 3º A recusa caracteriza-se pela negativa do condutor em se submeter ao procedimento de verificação adequado à fiscalização, quando regularmente ofertado pelo agente da autoridade de trânsito, não cabendo ao condutor escolher a modalidade de verificação a ser empregada. Art. 9º O crime previsto no art. 306 do CTB será caracterizado por qualquer um dos procedimentos abaixo: I - teste de etilômetro com medição realizada igual ou superior a 0,34 miligrama de álcool por litro de ar alveolar expirado (0,34 mg/L), da qual deve ser descontado o erro máximo admissível nos termos da \"Tabela de Valores Referenciais para Etilômetro\" constante no Anexo I; II - teste em aparelho destinado à verificação da presença de outras substâncias psicoativas que apresente resultado qualitativo positivo; III - sinais de alteração da capacidade psicomotora obtidos na forma do art. 7º; IV - exame de sangue que apresente resultado igual ou superior a 6 decigramas de álcool por litro de sangue (6 dg/L); V - exame clínico com laudo conclusivo e firmado por médico perito; ou VI - exames realizados por laboratórios especializados, indicados pelo órgão ou entidade de trânsito competente ou pela Polícia Judiciária, em caso de consumo de outras substâncias psicoativas que determinem dependência. § 1º A ocorrência do crime de que trata o caput não elide a aplicação do disposto no art. 165 do CTB. § 2º Configurado o crime de que trata este artigo, o condutor e testemunhas, se houver, serão encaminhados à Polícia Judiciária, devendo ser acompanhados dos elementos probatórios. § 3º Os exames previstos nos incisos IV, V e VI do caput são suplementares, a serem realizados a critério da autoridade policial, podendo servir como contraprova, no âmbito do inquérito, permanecendo válidos os resultados obtidos na forma dos incisos I, II ou III, para fins da comprovação da infração administrativa e adoção de providências de polícia judiciária.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "O Anexo I traz a Tabela de Valores Referenciais para Etilômetro (erro máximo admissível) e o Anexo II, os sinais de alteração da capacidade psicomotora."
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.031/2026, arts. 14 a 16 (MBFT, revogação e vigência)",
+      "text": "Art. 14. O Anexo da Resolução Contran nº 985, de 15 de dezembro de 2022, passa a vigorar com as alterações constantes no Anexo III desta Resolução. Art. 15. Fica revogada a Resolução Contran nº 432, de 23 de janeiro de 2013. Art. 16. Esta Resolução entra em vigor: I - em 60 dias após a data de sua publicação para a alteração do Anexo da Resolução Contran nº 985, de 15 de dezembro de 2022, nos termos do art. 14 desta Resolução; e II - na data de sua publicação, quanto aos demais artigos.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Revogada a Resolução CONTRAN nº 432/2013. A alteração do Anexo da Resolução nº 985/2022 (MBFT) vigora 60 dias após a publicação de 18/08/2026; os demais artigos, desde a publicação."
+    },
+    {
+      "article": "Resolução CONTRAN nº 798/2020, arts. 2º, 7º e 8º (medidores e velocidade considerada)",
+      "text": "Art. 2º A medição de velocidade que exceda o limite regulamentar para o local, desenvolvida pelos veículos automotores, elétricos, reboques e semirreboques nas vias terrestres abertas à circulação, deve ser efetuada por medidor de velocidade nos termos desta Resolução. § 1º Considera-se medidor de velocidade o instrumento ou equipamento de aferição destinado a fiscalizar o limite máximo de velocidade regulamentado para o local, que indique a velocidade medida e contenha dispositivo registrador de imagem que comprove o cometimento da infração. § 2º A medição de velocidade, por meio do medidor descrito no § 1º, é indispensável para a caracterização das infrações de trânsito de excesso de velocidade. [...] Art. 7º O uso de medidores do tipo portátil para a fiscalização do excesso de velocidade é restrito às seguintes situações: I - nas vias urbanas e rurais com características urbanas, quando a velocidade máxima permitida for igual ou superior a 60 km/h (sessenta quilômetros por hora); e II - nas vias rurais, quando a velocidade máxima permitida for igual ou superior a: a) 80 km/h (oitenta quilômetros por hora), em rodovia; e b) 60 km/h (sessenta quilômetros por hora), em estrada. § 1º Para utilização do equipamento portátil, deve ser realizado planejamento operacional prévio em trechos ou locais: I - com potencial ocorrência de acidentes de trânsito; II - que tenham histórico de acidentes de trânsito que geraram mortes ou lesões; ou III - em que haja recorrente inobservância dos limites de velocidade previstos para a referida via ou trecho. § 2º O órgão ou entidade com circunscrição sobre a via deve mapear e publicar em seu site na rede mundial de computadores relação de trechos ou locais em que está apto a ser fiscalizado o excesso de velocidade por meio de equipamento portátil. § 3º Nos locais em que houver instalado medidor de velocidade do tipo fixo, os medidores de velocidade portáteis somente podem ser utilizados a uma distância mínima de: I - 500 m (quinhentos metros), em vias urbanas e em trechos de vias rurais com características de via urbana; e II - 2.000 m (dois mil metros), para os demais trechos de vias rurais. § 4º Os medidores de velocidade do tipo portátil somente devem ser utilizados por autoridade de trânsito ou seu agente, no exercício regular de suas funções, devidamente uniformizados, em ações de fiscalização, não podendo haver obstrução da visibilidade, do equipamento e de seu operador, por placas, árvores, postes, passarelas, pontes, viadutos, marquises, ou qualquer outra forma que impeça a sua ostensividade. [...] Art. 8º Para caracterização de infrações de trânsito de excesso de velocidade, a velocidade considerada para aplicação da penalidade é o resultado da subtração da velocidade medida pelo instrumento ou equipamento pelo erro máximo admitido previsto na legislação metrológica em vigor, conforme tabela de valores referenciais de velocidade e tabela para enquadramento infracional constantes do ANEXO III.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao7982020.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Alterada pela Resolução CONTRAN nº 804/2020 (arts. 4º, 9º e 13). O art. 9º, na redação da Resolução nº 804/2020, exige no auto de infração e na notificação de autuação apenas a imagem com a placa do veículo; os incisos da redação original deixaram de constar. Os arts. 2º, 7º e 8º transcritos seguem o texto original da Resolução nº 798/2020, sem alteração."
+    },
+    {
+      "article": "CTB, arts. 165, 165-A e 218 (álcool, recusa e excesso de velocidade)",
+      "text": "Art. 165. Dirigir sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência: (Redação dada pela Lei nº 11.705, de 2008) Infração - gravíssima; (Redação dada pela Lei nº 11.705, de 2008) Penalidade - multa (dez vezes) e suspensão do direito de dirigir por 12 (doze) meses. (Redação dada pela Lei nº 12.760, de 2012) Medida administrativa - recolhimento do documento de habilitação e retenção do veículo, observado o disposto no § 4º do art. 270 da Lei nº 9.503, de 23 de setembro de 1997 - do Código de Trânsito Brasileiro. (Redação dada pela Lei nº 12.760, de 2012) Parágrafo único. Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de até 12 (doze) meses. (Redação dada pela Lei nº 12.760, de 2012) Art. 165-A. Recusar-se a ser submetido a teste, exame clínico, perícia ou outro procedimento que permita certificar influência de álcool ou outra substância psicoativa, na forma estabelecida pelo art. 277: (Incluído pela Lei nº 13.281, de 2016) (Vigência) Infração - gravíssima; (Incluído pela Lei nº 13.281, de 2016) (Vigência) Penalidade - multa (dez vezes) e suspensão do direito de dirigir por 12 (doze) meses; (Incluído pela Lei nº 13.281, de 2016) (Vigência) Medida administrativa - recolhimento do documento de habilitação e retenção do veículo, observado o disposto no § 4º do art. 270. (Incluído pela Lei nº 13.281, de 2016) (Vigência) Parágrafo único. Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de até 12 (doze) meses. (Incluído pela Lei nº 13.281, de 2016) (Vigência) Art. 218. Transitar em velocidade superior à máxima permitida para o local, medida por instrumento ou equipamento hábil, em rodovias, vias de trânsito rápido, vias arteriais e demais vias: (Redação dada pela Lei nº 11.334, de 2006) (Vide ADI nº 3951) I - quando a velocidade for superior à máxima em até 20% (vinte por cento): (Redação dada pela Lei nº 11.334, de 2006) Infração - média; (Redação dada pela Lei nº 11.334, de 2006) Penalidade - multa; (Redação dada pela Lei nº 11.334, de 2006) II - quando a velocidade for superior à máxima em mais de 20% (vinte por cento) até 50% (cinqüenta por cento): (Redação dada pela Lei nº 11.334, de 2006) Infração - grave; (Redação dada pela Lei nº 11.334, de 2006) Penalidade - multa; (Redação dada pela Lei nº 11.334, de 2006) III - quando a velocidade for superior à máxima em mais de 50% (cinqüenta por cento): (Incluído pela Lei nº 11.334, de 2006) Infração - gravíssima; (Redação dada pela Lei nº 14.071, de 2020) Penalidade - multa (três vezes) e suspensão do direito de dirigir. (Redação dada pela Lei nº 14.071, de 2020) (Vigência)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Texto do compilado do Planalto, com as indicações de redação dada pelas Leis nºs 11.334/2006, 11.705/2008, 12.760/2012, 13.281/2016 e 14.071/2020."
+    }
+  ]
+}

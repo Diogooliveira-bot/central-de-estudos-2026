@@ -1,0 +1,175 @@
+{
+  "id": "ctb-21",
+  "uid": "transito-ctb-21",
+  "title": "Disposições finais e anexos",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "arts. 313 a 341"
+    },
+    {
+      "title": "Resolução CONTRAN nº 1.025/2026 — remoção, guarda, liberação e leilão",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+      "checkedAt": "2026-12-01",
+      "scope": "regulamentação atual do CTB, art. 328 e transição SNE"
+    },
+    {
+      "title": "Portaria SENATRAN nº 971/2026 — guarda monitorada",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2026/portaria9712026.pdf",
+      "checkedAt": "2026-12-01",
+      "scope": "solução homologada e autorização do órgão competente"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "313",
+      "314",
+      "315",
+      "316",
+      "317",
+      "318",
+      "319",
+      "319-A",
+      "320",
+      "320-A",
+      "321",
+      "322",
+      "323",
+      "324",
+      "325",
+      "326",
+      "326-A",
+      "326-B",
+      "326-C",
+      "327",
+      "328",
+      "329",
+      "330",
+      "331",
+      "332",
+      "333",
+      "334",
+      "335",
+      "336",
+      "337",
+      "338",
+      "338-A",
+      "339",
+      "340",
+      "341"
+    ],
+    "coverageMap": [
+      [
+        "313–320-A",
+        "cap-01"
+      ],
+      [
+        "321–329",
+        "cap-02"
+      ],
+      [
+        "330–341 e anexos",
+        "cap-03"
+      ]
+    ],
+    "note": "Distribuição por faixa conforme inventário granular. Exige conferência jurídica dispositivo a dispositivo antes de marcar módulo como aprovado. Arts. 326-A, 326-B, 326-C e 338-A integram o escopo.",
+    "resolutionHistory": [
+      {
+        "number": "623/2016",
+        "status": "Revogada pela Res. 1.025/2026; regras de leilão e custódia agora devem ser lidas no ato sucessor e suas transições",
+        "subject": "remoção, custódia e leilão de veículos",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ]
+  },
+  "review": [
+    {
+      "id": "ctb-21-cap-01",
+      "title": "Disposições finais, coordenação e educação",
+      "html": "<section><h3>Disposições finais, multas e planejamento</h3><p>Nem todo artigo final cria uma regra nova para o motorista. Alguns definiram prazos quando o CTB começou a valer; outros continuam relevantes hoje. Por isso, é preciso distinguir regra atual de comando de implantação já cumprido.</p><p>O art. 319-A permite atualizar multas pelo IPCA, dentro do limite legal e com aviso de pelo menos 90 dias. O art. 320 determina como a receita das multas deve ser usada; desde a Lei 15.153/2025, inclui custeio da habilitação de pessoas de baixa renda inscritas no CadÚnico. O art. 326-A organiza metas de redução de mortes no Pnatrans, com participação dos conselhos estaduais, do Distrito Federal e da PRF.</p><p><strong>Exemplo:</strong> o candidato que afirma que receita de multa pode custear qualquer gasto geral ignora a destinação vinculada do art. 320.</p></section>",
+      "references": [
+        "CTB, arts. 319-A, 320, 320-A e 326-A",
+        "Lei 15.153/2025"
+      ]
+    },
+    {
+      "id": "ctb-21-cap-02",
+      "title": "Registro de veículos, seguros e instrumentos nacionais",
+      "html": "<section><h3>Leilão, registros e deveres de estabelecimentos</h3><p>Veículo removido que não é reclamado pode ser leiloado, mas o órgão deve seguir etapas de avaliação, notificação e edital. O CTB separa veículo conservado, apto a trafegar, de sucata, que não pode voltar à circulação.</p><p>O art. 329 exige certidão criminal dos condutores de transporte escolar e de passageiros nas hipóteses legais, renovada a cada cinco anos. O art. 330 obriga estabelecimentos que reformam, compram, vendem ou desmontam veículos a manter registros de entrada e saída, em papel ou sistema eletrônico regulamentado.</p><p>A regulamentação atual é a Resolução CONTRAN nº 1.025/2026, que substituiu a Resolução nº 623/2016. Ela instituiu o Sistema Integrado de Veículos Custodiados (SIVEC), detalha remoção, guarda, liberação e leilão, prevê guarda monitorada condicionada à autorização e fixa, a partir de 1º de janeiro de 2027, notificações exclusivamente pelo Sistema de Notificação Eletrônica (SNE). Até essa data, aplicam-se as formas transitórias previstas no próprio ato. A guarda monitorada depende também de solução previamente homologada pela Senatran e de autorização específica do órgão competente; não é automática.</p><p><strong>Compare:</strong> remoção é medida administrativa; leilão é destinação posterior, com rito próprio. Uma não substitui a outra.</p></section>",
+      "references": [
+        "CTB, arts. 328–330",
+        "Res. CONTRAN 1.025/2026 (sucessora da 623/2016 para remoção, custódia e leilão)"
+      ]
+    },
+    {
+      "id": "ctb-21-cap-03",
+      "title": "Anexo I, classificações técnicas e vigência",
+      "html": "<section><h3>Regras de transição, anexos e vigência</h3><p>Os arts. 313–318 tratam principalmente de prazos de implantação do Código. O art. 325 continua importante: órgãos de trânsito devem guardar por pelo menos cinco anos documentos de habilitação, registro/licenciamento e autos de infração, e podem usar arquivo eletrônico com garantias legais.</p><p>Os arts. 321, 322, 324 e 335 estão vetados; o parágrafo único do art. 323 foi revogado. O art. 338-A completou em 2024 a transferência de competências descritas nos arts. 21 e 24. Anexos I e II integram o CTB: um define conceitos, o outro organiza a sinalização.</p><p><strong>Para a prova:</strong> leia a marcação legislativa junto ao dispositivo. Vetado, revogado e regra vigente têm efeitos diferentes.</p></section>",
+      "references": [
+        "CTB, arts. 313–341 e Anexos I–II",
+        "Lei 14.599/2023",
+        "Planalto — CTB compilado"
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-21-cap-01",
+      "title": "1. Disposições finais, coordenação e educação",
+      "html": "<section><h3>Disposições finais, multas e planejamento de segurança</h3><p>O capítulo final reúne regras de transição, custeio e metas. Muitos dispositivos transitórios já cumpriram sua função histórica; para o aluno, o essencial é reconhecer os que continuam produzindo efeitos e não tratar prazos de implantação de 1997 como obrigações atuais.</p><p>O art. 319-A autoriza atualização monetária dos valores de multas pelo CONTRAN dentro do limite do IPCA do exercício anterior e exige divulgação com antecedência mínima de 90 dias. O art. 320 destina exclusivamente a receita de multas às finalidades nele enumeradas: sinalização, engenharia de tráfego e de campo, policiamento, fiscalização, renovação da frota, educação e custeio de habilitação de baixa renda. O § 1º mantém depósito de 5% em fundo nacional; os §§ 4º e 5º, incluídos pela Lei 15.153/2025, delimitam o custeio do processo de habilitação e identificam baixa renda pela inscrição no CadÚnico. O art. 320-A permite integração dos órgãos do SNT, inclusive compartilhamento de receitas, para ampliar e aprimorar a fiscalização.</p><p>O art. 326-A orienta o Pnatrans para reduzir pela metade, até o fim de 2030, o índice de mortes por grupo de habitantes em comparação com 2020. Cetran, Contrandife e PRF apresentam propostas fundamentadas após consulta ou audiência pública; o CONTRAN fixa metas, e há calendário legal de encaminhamento e divulgação. Os arts. 326-B e 326-C instituem, respectivamente, a Semana Nacional de Prevenção a Acidentes com Motociclistas na semana que contém 27 de julho e o Dia Mundial em Memória das Vítimas do Trânsito no terceiro domingo de novembro.</p></section>",
+      "references": [
+        "CTB, arts. 319-A, 320, 320-A e 326–326-C",
+        "Lei nº 15.153/2025 (art. 320)",
+        "Planalto — CTB compilado"
+      ]
+    },
+    {
+      "id": "ctb-21-cap-02",
+      "title": "2. Registro de veículos, seguros e instrumentos nacionais",
+      "html": "<section><h3>Leilão, registros e deveres de estabelecimentos</h3><p>O art. 328 permite levar a leilão veículo apreendido ou removido e não reclamado em 60 dias, contados do recolhimento. O edital pode ser publicado e a preparação iniciada depois de 30 dias. O bem é classificado como conservado, se seguro para trafegar, ou sucata, se inapto; sucata não pode retornar à circulação. Se o conservado não alcançar avaliação em leilão, pode ir ao seguinte e ser arrematado por pelo menos 50% do valor de avaliação; após duas tentativas sem arremate, passa a sucata.</p><p>As despesas de estada são limitadas a seis meses. O produto paga os custos do leilão e, na ordem do § 6º, remoção/estada, tributos, créditos preferenciais, multas do órgão leiloeiro, demais multas do SNT e outros créditos. Débitos anteriores à alienação administrativa se desvinculam do veículo, sem impedir cobrança contra o antigo proprietário. O saldo remanescente deve ficar disponível ao antigo proprietário; a notificação ocorre em até 30 dias e o levantamento pode ser requerido por cinco anos.</p><p>O art. 329 exige certidão negativa de distribuição criminal para condutores das atividades dos arts. 135 e 136, renovável a cada cinco anos, junto ao órgão que concede ou autoriza o serviço. O art. 330 impõe a estabelecimentos de reforma, recuperação, compra, venda ou desmontagem de veículos registro de entradas e saídas; a fiscalização pode acessar os livros, que podem ser eletrônicos conforme regulamentação. A falta, atraso, fraude ou recusa de exibição sujeitam à multa gravíssima, sem prejuízo de outras consequências.</p><p>A regulamentação atual é a Resolução CONTRAN nº 1.025/2026, que substituiu a Resolução nº 623/2016. Ela instituiu o Sistema Integrado de Veículos Custodiados (SIVEC), detalha remoção, guarda, liberação e leilão, prevê guarda monitorada condicionada à autorização e fixa, a partir de 1º de janeiro de 2027, notificações exclusivamente pelo Sistema de Notificação Eletrônica (SNE). Até essa data, aplicam-se as formas transitórias previstas no próprio ato. A Portaria SENATRAN nº 971/2026 detalha a guarda monitorada: seu uso é facultativo ao órgão e exige solução previamente homologada pela Senatran, mas a homologação não substitui a autorização do órgão competente para cada caso. Um alerta tecnológico, por si só, não confirma descumprimento; a autoridade deve avaliar o evento e decidir as providências. <strong>Referência oficial:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2026/portaria9712026.pdf\" target=\"_blank\" rel=\"noopener\">Portaria SENATRAN nº 971/2026</a>.</p></section>",
+      "references": [
+        "CTB, arts. 328–330",
+        "Res. CONTRAN 1.025/2026 e regime de transição do próprio ato",
+        "Planalto — CTB compilado"
+      ]
+    },
+    {
+      "id": "ctb-21-cap-03",
+      "title": "3. Anexo I, classificações técnicas e vigência",
+      "html": "<section><h3>Regras transitórias, anexos e vigência</h3><p>Arts. 313–318 concentram prazos e comandos de implantação originários do Código. O art. 313 determinava a nomeação dos membros do CONTRAN em 60 dias; o art. 314 fixou prazo de 240 dias para expedir e revisar normas, preservando as anteriores apenas enquanto compatíveis com o CTB; o art. 315 atribuiu ao MEC, mediante proposta do CONTRAN, a elaboração de currículo de educação para o trânsito. São comandos com prazo histórico, úteis para compreender a transição, e não cronogramas atuais reabertos.</p><p>O art. 319 mantém provisoriamente regra do antigo Regulamento até edição de novas normas pelo CONTRAN; deve ser lido junto da regulamentação posterior que efetivamente discipline a matéria. O art. 323 registra uma metodologia histórica de pesagem, mas seu parágrafo único foi revogado pela Lei 14.599/2023. Os arts. 321, 322, 324 e 335 estão vetados. Já o art. 325 exige conservação por no mínimo cinco anos dos documentos de habilitação, registro/licenciamento e autos de infração; admite produção e guarda digital quando atendidos autenticidade, fidedignidade, confiabilidade e segurança, com requisitos de certificação/integração nos parágrafos.</p><p>O art. 327 orienta limites de peso/dimensões para fabricação e licenciamento, ressalvada regulamentação do CONTRAN. Os arts. 331–338 trazem suporte aos colegiados, adequação do SNT, sinalização e dever de fabricantes/importadores de fornecer manual. O art. 338-A transferiu, desde 1º de janeiro de 2024, competências especificadas dos órgãos estaduais para os órgãos indicados nos arts. 21 e 24; o período de transição terminou em 31 de dezembro de 2023. Os arts. 340 e 341 fixaram a vacatio legis original e revogaram leis anteriores.</p><p>Os Anexos I e II integram o CTB: o primeiro define termos legais; o segundo contém sinais e deve ser lido com os arts. 80–90 e o Regulamento de Sinalização vigente. Em prova, marque se o trecho está vigente, revogado ou vetado e observe a vigência indicada no ato modificador, inclusive vacatio legis e regras de transição.</p></section><section data-audit-module=\"21\" data-audit-part=\"dispositivos-313-341\"><h4>Mapa de dispositivos e situação jurídica</h4><div class=\"table-responsive\"><table><thead><tr><th>Artigo</th><th>Regra e situação</th><th>Leitura para prova</th></tr></thead><tbody>\n <tr><td>313–317</td><td>Prazos de nomeação, expedição/revisão normativa, currículo, entrada em vigor do prazo de notificação e adaptação de veículos.</td><td>Comandos transitórios com prazos originais já transcorridos; não reaplicá-los como prazo atual.</td></tr>\n <tr><td>318</td><td>Vetado.</td><td>Sem regra vigente.</td></tr><tr><td>319</td><td>Cláusula transitória sobre norma antiga até regulamentação do CONTRAN.</td><td>Verificar se a matéria já recebeu norma posterior; não presumir sobrevivência automática do regulamento de 1968.</td></tr>\n <tr><td>319-A</td><td>Permite correção monetária das multas pelo CONTRAN até o limite do IPCA do exercício anterior; divulgação com antecedência mínima de 90 dias.</td><td>Atualização condicionada ao limite e à antecedência.</td></tr>\n <tr><td>320, caput</td><td>Receita de multas tem destinação exclusiva: sinalização; engenharia de tráfego e de campo; policiamento; fiscalização; renovação da frota circulante; educação; custeio da habilitação de baixa renda.</td><td>Não é receita de livre aplicação pelo órgão arrecadador.</td></tr>\n <tr><td>320, §§1º–5º</td><td>5% depositados mensalmente em fundo nacional; publicação anual da arrecadação/destinação; limite para recomposição de pedágio ligada ao art. 209-A; taxas/despesas de habilitação e critério CadÚnico.</td><td>Distinguir o percentual do fundo, prestação de contas e destinação social introduzida pela Lei 15.153/2025.</td></tr>\n <tr><td>320-A</td><td>Integração dos órgãos/entidades do SNT para ampliar e aprimorar fiscalização, inclusive compartilhamento da receita.</td><td>Faculdade legal de cooperação vinculada à finalidade de fiscalização.</td></tr>\n <tr><td>321–322</td><td>Vetados.</td><td>Não têm comando operativo.</td></tr><tr><td>323</td><td>Regra transitória de metodologia de aferição de peso; parágrafo único revogado pela Lei 14.599/2023.</td><td>Não usar a antiga penalidade de 20 UFIR como multa atual.</td></tr><tr><td>324</td><td>Vetado.</td><td>Sem comando vigente.</td></tr>\n <tr><td>325, caput e §§1º–3º</td><td>Guarda mínima de cinco anos de documentos de habilitação, registro/licenciamento e autos; geração/tramitação/guarda digital condicionada a autenticidade, fidedignidade, confiabilidade, segurança e regulamentação; certificação digital e requisitos ICP-Brasil conforme o texto.</td><td>A digitalização não elimina os requisitos de validade, integridade e segurança.</td></tr>\n <tr><td>326</td><td>Semana Nacional de Trânsito de 18 a 25 de setembro.</td><td>Data anual fixada no CTB.</td></tr><tr><td>326-A</td><td>Pnatrans e metas de redução de mortes por habitantes; o CONTRAN fixa metas anuais por Estado/DF; o órgão máximo executivo da União calcula índices ouvindo Cetran, Contrandife, PRF e SNT; índices são publicados até 30 de abril, e índices parciais podem orientar ajustes. Durante a Semana Nacional de Trânsito, o CONTRAN divulga classificações de desempenho e relatório sobre as metas.</td><td>Meta geral: reduzir pela metade, até 2030, o índice de mortes por grupo de habitantes em comparação com 2020; dados são detalhados por vias federais, estaduais, distritais e municipais.</td></tr><tr><td>326-B</td><td>Semana Nacional de Prevenção a Acidentes com Motociclistas na semana que contém 27 de julho; essa data é o Dia Nacional do Motociclista.</td><td>Instituída pela Lei 15.006/2024.</td></tr><tr><td>326-C</td><td>Terceiro domingo de novembro reconhecido como Dia Mundial em Memória das Vítimas do Trânsito.</td><td>Incluído pela Lei 15.452/2026.</td></tr>\n <tr><td>327</td><td>Veículos fabricados/licenciados devem observar os limites legais de peso/dimensões, ressalvada regulamentação do CONTRAN; parágrafo único vetado.</td><td>Aplicação articulada com atos técnicos de pesos e dimensões.</td></tr>\n <tr><td>328</td><td>Veículo removido/apreendido não reclamado em 60 dias é avaliado e levado a leilão; preparação pode começar após 30 dias da remoção e publicação do edital. Categorias: conservado (seguro) ou sucata (inapto); após dois leilões sem arremate, conservado passa a sucata; sucata não retorna à circulação. Estada limitada a seis meses.</td><td>Aplicar o procedimento vigente do CONTRAN, inclusive a Res. 1.025/2026 e regras transitórias; débitos anteriores se desvinculam do veículo, sem impedir cobrança do antigo proprietário. Além da ordem de destinação, §§7º–18: comunicar insuficiência a credores; desvincular débitos após alienação sem excluir cobrança do antigo dono; reatribuir débitos se o antigo proprietário recuperar o veículo; notificar e manter saldo por cinco anos; aplicar regra, no que couber, a animal recolhido; tratar restrições judiciais/policiais e prazo de 60 dias para manifestação; permitir reciclagem após mais de um ano e, em hipóteses especiais de irrecuperabilidade/irregularidade, independentemente do tempo, com descaracterização total e destinação siderúrgica exclusiva.</td></tr>\n <tr><td>329</td><td>Condutores de transporte coletivo de escolares e de passageiros em veículos de aluguel devem apresentar certidão negativa de distribuição criminal, renovada a cada cinco anos, ao órgão competente.</td><td>Conferir alcance das atividades dos arts. 135 e 136, sem ampliar a obrigação por analogia.</td></tr><tr><td>330</td><td>Estabelecimentos de reforma, recuperação, compra/venda e desmontagem registram entradas e saídas; livros e acesso fiscalizatório segundo regulamentação; descumprimento recebe sanção prevista no CTB.</td><td>Registro permite rastreabilidade de peças/veículos e fiscalização.</td></tr>\n <tr><td>331</td><td>Regra transitória: recursos seriam julgados pelos órgãos existentes até instalação dos colegiados previstos no CTB.</td><td>Comando de transição da implantação, sem reabrir hoje o prazo original.</td></tr><tr><td>332</td><td>Órgãos do SNT devem facilitar a atuação de membros do CONTRAN, CETRAN e CONTRANDIFE em serviço, fornecer informações e permitir inspeção de serviços.</td><td>Dever legal de cooperação institucional.</td></tr><tr><td>333</td><td>Prazos originais para o CONTRAN editar normas dos arts. 91 e 92 e para adequação dos órgãos existentes; §§1º–2º tratam da integração de órgãos já existentes e criados.</td><td>Os prazos transitórios se exauriram; a estrutura normativa e a integração do SNT continuam disciplinadas pelas regras vigentes.</td></tr><tr><td>334</td><td>Regra de implantação determinou homologação, em um ano, de ondulações transversais existentes e retirada das não homologadas.</td><td>Prazo histórico; aplicar hoje a regulamentação vigente de engenharia/sinalização.</td></tr>\n <tr><td>335</td><td>Vetado.</td><td>Sem regra vigente.</td></tr><tr><td>336</td><td>Aplicam-se os sinais do Anexo II até a aprovação pelo CONTRAN, no prazo de 360 dias da publicação, após manifestação da Câmara Temática de Engenharia, de Vias e Veículos.</td><td>Regra transitória de implantação, com prazo original já transcorrido.</td></tr><tr><td>337</td><td>Os CETRAN têm suporte técnico e financeiro dos Estados e Municípios que os compõem; o CONTRANDIFE, do Distrito Federal.</td><td>Define de quem vem o suporte aos colegiados de trânsito.</td></tr><tr><td>338</td><td>Montadoras, encarroçadoras, importadores e fabricantes devem fornecer, no ato da comercialização de veículo automotor ou ciclo, manual com normas de circulação, infrações, penalidades, direção defensiva, primeiros socorros e Anexos do CTB.</td><td>Obrigação ligada ao fornecimento do manual do veículo.</td></tr>\n <tr><td>338-A</td><td>Transferência legal de competências entre órgãos conforme dispositivos indicados, com transição até 31/12/2023.</td><td>Período de adaptação expirado; atribuições atuais são as dos arts. 21 e 24 combinados com a distribuição vigente.</td></tr><tr><td>339</td><td>Autorizava abertura de crédito especial para despesas de implantação do CTB.</td><td>Autorização orçamentária de implantação, com objeto e valor históricos já exauridos; não cria obrigação atual de despesa.</td></tr><tr><td>340</td><td>Vigência do CTB após 120 dias da publicação.</td><td>Vacatio legis histórica, já exaurida.</td></tr><tr><td>341</td><td>Revogação expressa das leis e decretos-leis indicados no artigo, entre eles a Lei nº 5.108/1966.</td><td>Regra de revogação com efeito histórico.</td></tr>\n </tbody></table></div><p><strong>Roteiro:</strong> para cada dispositivo final, classifique como regra atual permanente, transitória já exaurida, vetada, revogada ou parcialmente vigente; depois leia as remissões e o ato regulamentar sucessor aplicável. O art. 328 é exemplo de dispositivo vigente que depende de regulamentação procedimental atual.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado — Planalto</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15153.htm\">Lei 15.153/2025</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15452.htm\">Lei 15.452/2026</a>; CONTRAN, Resolução 1.025/2026 (índice oficial de resoluções).</p></section>",
+      "references": [
+        "CTB, arts. 313–341 e Anexos I–II",
+        "Leis 13.160/2015, 13.281/2016, 14.229/2021, 14.599/2023 e 15.153/2025",
+        "Planalto — CTB compilado",
+        "CTB, arts. 313–341 — Planalto, texto compilado",
+        "Leis 14.599/2023, 15.006/2024, 15.153/2025 e 15.452/2026",
+        "CONTRAN, Resolução 1.025/2026 e regra de transição",
+        "CTB compilado — arts. 331–339 (texto oficial e situação dispositivo por dispositivo)"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Por que a receita de multas não pode ser tratada como recurso de livre aplicação?",
+      "Quais garantias procedimentais antecedem o leilão do art. 328?",
+      "Como os Anexos I e II complementam os artigos do CTB?",
+      "Por que materiais antigos sobre DPVAT exigem conferência de legislação superveniente?",
+      "Quais cuidados deve ter o candidato ao citar redações históricas de artigos finais?"
+    ],
+    "scope": "Revisão Guiada — M21"
+  },
+  "reviewCheckItems": [
+    "Por que a receita de multas não pode ser tratada como recurso de livre aplicação?",
+    "Quais garantias procedimentais antecedem o leilão do art. 328?",
+    "Como os Anexos I e II complementam os artigos do CTB?",
+    "Por que materiais antigos sobre DPVAT exigem conferência de legislação superveniente?",
+    "Quais cuidados deve ter o candidato ao citar redações históricas de artigos finais?"
+  ],
+  "status": "reader_projection"
+}

@@ -1,0 +1,602 @@
+{
+  "id": "ctb-32",
+  "uid": "transito-ctb-32",
+  "title": "Capacetes, crianças, estacionamento e mobilidade",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9402022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9402022ANEXO.pdf",
+    "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=detalharAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00000819&orgao=CONTRAN%2FMI&seqAto=000&tipo=RES&valorAno=2021",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9652022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10122024.pdf",
+    "Resolução CONTRAN nº 819/2021 (retenção infantil): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf/@@download/file",
+    "Resolução CONTRAN nº 1.022/2026 (quadriciclos): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file",
+    "Resolução CONTRAN nº 996/2023 (bicicleta elétrica e autopropelido): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9962023.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf"
+  ],
+  "legalScope": {
+    "articles": [
+      "54–55",
+      "64",
+      "168",
+      "181–182",
+      "244"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "940/2022",
+        "status": "Vigente no índice oficial consultado",
+        "subject": "uso de capacete por motocicleta, motoneta, ciclomotor, triciclo e quadriciclo motorizados; requisitos, viseira e fiscalização",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9402022.pdf"
+      },
+      {
+        "number": "819/2021",
+        "status": "Ato listado no índice oficial consultado, sem revogação indicada; regulamenta CTB art. 64 e as exceções de DRC para crianças de até 7 anos e meio",
+        "subject": "transporte de crianças com menos de dez anos e menos de 1,45 m em dispositivo adequado",
+        "source": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=detalharAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00000819&orgao=CONTRAN%2FMI&seqAto=000&tipo=RES&valorAno=2021"
+      },
+      {
+        "number": "965/2022",
+        "status": "Em vigor, alterada pela Res. 1.012/2024",
+        "subject": "áreas de segurança e estacionamentos específicos; credenciais PcD/idoso",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9652022.pdf"
+      },
+      {
+        "number": "1.012/2024",
+        "status": "Em vigor",
+        "subject": "credencial física/digital; alterações da Res. 965, do MBFT e de anexos da Res. 973",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10122024.pdf"
+      },
+      {
+        "number": "996/2023",
+        "status": "Em vigor no índice oficial consultado",
+        "subject": "critérios técnicos para classificar ciclomotores, bicicletas elétricas e equipamentos autopropelidos",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.022/2026",
+        "status": "Em vigor; altera o anexo da Res. 985/2022 e revoga Res. 573/2015; não revoga a Res. 940/2022",
+        "subject": "identificação, segurança e circulação de quadriciclos",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      }
+    ],
+    "note": "Conferidos CTB arts. 54–55, 64, 168, 181–182 e 244; Res. 940/2022 e Anexo; Res. 819/2021 e Anexo; Res. 965/2022 e alterações pela Res. 1.012/2024; Res. 996/2023 (classificação técnica) e Res. 1.022/2026 (quadriciclos). A exceção de capacete para cabine fechada, os dispositivos infantis e as modalidades de credencial foram limitados aos termos dos atos; o Anexo da Res. 819 foi conferido com faixas e exceções. Revisão jurídica e pedagógica M32 concluída em 01/12/2026."
+  },
+  "review": [
+    {
+      "id": "ctb-32-cap-01",
+      "title": "Motocicletas, capacete e equipamentos",
+      "html": "<section><h3>Motocicletas, capacete e equipamentos</h3><p>Em motocicleta, motoneta, ciclomotor, triciclo ou quadriciclo motorizado, condutor e passageiro usam capacete motociclístico certificado e preso pela cinta jugular. A Resolução CONTRAN nº 940/2022 também trata da viseira ou óculos de proteção, da sinalização retrorrefletiva e da fiscalização do estado do capacete.</p><p>Durante o dia, a viseira deve ficar na posição de uso que proteja os olhos; à noite, é obrigatória a viseira no padrão cristal (Res. 940, art. 4º, § 4º). Película na viseira é proibida. Óculos de sol, corretivos ou EPI de trabalho, sozinhos, não substituem os óculos de proteção.</p><p>Atenção às categorias: a Resolução nº 940/2022 exclui triciclos e quadriciclos com cabine fechada. A Resolução nº 1.022/2026 regulamenta especificamente a identificação, segurança e circulação de quadriciclos, mas não substitui essa regra de capacete. Bicicleta elétrica e equipamento autopropelido não viram motocicleta apenas pelo nome; potência, velocidade, pedal assistido e características do veículo determinam a classificação.</p><p><strong>Para guardar:</strong> diferencie falta de capacete, defeito/uso irregular da viseira e categoria do veículo; cada fato tem regra própria.</p></section>",
+      "references": "CTB arts. 54, 55 e 244; Res. 940/2022; Res. 996/2023; índice CONTRAN."
+    },
+    {
+      "id": "ctb-32-cap-02",
+      "title": "Crianças e dispositivos de retenção",
+      "html": "<section><h3>Crianças e dispositivos de retenção</h3><p>O CTB, art. 64, estabelece a regra geral: criança com menos de dez anos e menos de 1,45 m vai no banco traseiro e usa cinto ou dispositivo de retenção adequado, conforme sua faixa e o Anexo da Resolução CONTRAN nº 819/2021.</p><p>Para escolher o dispositivo, a regulamentação considera idade, peso e limites do fabricante: bebê-conforto, cadeirinha, assento de elevação ou cinto. Não se resume a “toda criança até dez anos usa a mesma cadeirinha”.</p><p>A Resolução 819 dispensa as exigências específicas de dispositivo de retenção para crianças de até 7 anos e meio em transporte coletivo de passageiros, aluguel, transporte remunerado individual, escolar e veículos com PBT acima de 3,5 t. A dispensa é dessa exigência de DRC; não apaga outras regras de segurança nem a situação prevista no CTB. Em banco dianteiro com airbag, há cautelas próprias para posição e tipo de dispositivo.</p><p><strong>Exemplo:</strong> criança com 8 anos e menos de 1,45 m não se enquadra automaticamente no assento de elevação: confira a faixa do Anexo e os limites do fabricante.</p><p><strong>Para guardar:</strong> idade + altura + peso + tipo de veículo + manual do dispositivo.</p></section>",
+      "references": "CTB arts. 64 e 168; Res. 819/2021 e alterações; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-32-cap-03",
+      "title": "Estacionamento reservado e mobilidade",
+      "html": "<section><h3>Estacionamento reservado e mobilidade</h3><p>A vaga específica em via pública precisa ser estabelecida pelo órgão com circunscrição e estar sinalizada. Para pessoa idosa ou com deficiência com comprometimento de mobilidade, a credencial do beneficiário é obrigatória e vale em todo o País.</p><p>Desde a Resolução CONTRAN nº 1.012/2024, a credencial pode ser física ou digital. A versão digital é vinculada a um único veículo por vez, mas pode ser trocada a qualquer tempo; nessa modalidade digital não se exige impressão nem exibição no painel. A versão física e a versão digital impressa seguem a forma de apresentação prevista na resolução. Em qualquer modalidade, o veículo deve transportar o beneficiário.</p><p>O uso da credencial não torna a vaga exclusiva fora da categoria indicada nem dispensa pagamento de estacionamento rotativo ou privado. Antes de autuar, confira a placa/marcação, a categoria da vaga, a modalidade/validade da credencial e se o beneficiário está sendo transportado.</p><p><strong>Para guardar:</strong> vaga regularmente sinalizada + credencial válida + transporte do beneficiário. A credencial digital não é vinculada permanentemente a uma placa: o veículo pode ser substituído.</p></section>",
+      "references": "CTB arts. 181–182; Res. 965/2022 e alterações; Estatuto da Pessoa Idosa e Lei 13.146/2015."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-32-cap-01",
+      "title": "1. Motocicletas, capacete e equipamentos",
+      "html": "<section><h3>Motocicletas, capacete e equipamentos</h3><p>CTB arts. 54, 55 e 244 disciplinam conduta e infrações. A Res. 940/22 estabelece requisitos de capacete, certificação, viseira/óculos, viseira cristal no período noturno, uso durante deslocamento e proíbe película na viseira. Distinguir capacete sem certificação, sem retenção, viseira danificada/ausente e transporte sem capacete: descrição e enquadramentos diferem. Para quadriciclos, consultar também a Res. 1.022/2026 sobre identificação, segurança e circulação; a exceção de capacete da Res. 940/2022 para cabine fechada permanece específica. Para ciclomotor, bicicleta elétrica e equipamento autopropelido, verificar definição legal e Res. 996/23; não aplicar automaticamente regra de motocicleta a bicicleta elétrica que se mantenha dentro dos parâmetros.</p></section><section data-audit-module=\"32\" data-audit-part=\"0\"><h4>Capacete e equipamento de proteção: conferência objetiva</h4><p>A Res. 940/2022 define requisitos de uso de capacete por condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo e quadriciclo motorizados. Verifique certificação/identificação, estado e fixação pela cinta jugular, viseira ou óculos de proteção e posição de uso. No período noturno, é obrigatório o uso de viseira no padrão cristal (art. 4º, § 4º), de modo que viseira fumê ou escura não atende a essa condição; a aposição de película na viseira e nos óculos de proteção é proibida (art. 4º, § 5º). A regra de uso e a infração correspondente devem ser enquadradas segundo o MBFT vigente, sem confundir falta do capacete (art.244, I/II) com viseira irregular (inciso X/XI).</p><p>O passageiro deve usar capacete adequado; não basta o condutor estar equipado. Criança menor de dez anos ou sem condições de cuidar da própria segurança não pode ser transportada em motocicleta (art.244, V). A Res. 996/2023 distingue ciclomotor, bicicleta elétrica e equipamento autopropelido por características técnicas; velocidade, potência, pedal assistido, acelerador e dimensões são decisivos para definir a categoria e o regime de circulação.</p><p><strong>Referências oficiais:</strong> CTB, arts. 54–55 e 244; Res. CONTRAN 940/2022; Res. CONTRAN 996/2023, anexos e alterações.</p></section>",
+      "references": "CTB arts. 54, 55 e 244; Res. 940/2022; Res. 996/2023; índice CONTRAN."
+    },
+    {
+      "id": "ctb-32-cap-02",
+      "title": "2. Crianças e dispositivos de retenção",
+      "html": "<section><h3>Crianças e dispositivos de retenção</h3><p>O CTB, art. 64, determina que crianças com menos de dez anos que ainda não tenham atingido 1,45 m sejam transportadas nos bancos traseiros, usando individualmente cinto de segurança ou dispositivo adequado, na forma regulamentada pelo CONTRAN. A Resolução nº 819/2021 e seu Anexo definem o sistema de retenção para veículos automotores particulares: bebê-conforto/conversível para até 1 ano ou até 13 kg; cadeirinha para idade superior a 1 até 4 anos ou peso entre 9 e 18 kg; assento de elevação para idade superior a 4 até 7 anos e meio ou, nas condições do Anexo, até 1,45 m e entre 15 e 36 kg; cinto para idade superior a 7 anos e meio até 10 anos ou altura superior a 1,45 m. Em todos os casos, prevalecem os limites do fabricante e a instalação compatível com veículo e criança.</p><p>O art. 2º, § 2º, da Res. 819 dispensa as exigências específicas de DRC para crianças de até 7 anos e meio em veículos de transporte coletivo, aluguel, transporte remunerado individual, escolares e veículos com PBT superior a 3,5 t. Essa exceção não elimina outras normas de segurança ou o dever geral de transporte seguro. Em automóvel com airbag no banco dianteiro, o transporte de criança até dez anos só é possível nas condições do art. 4º: entre elas, não usar dispositivo voltado para trás até 7 anos e meio e ajustar o banco conforme norma/fabricante.</p><p>A infração do art. 168 do CTB depende da desconformidade concreta. Identifique idade, estatura, veículo, dispositivo e limites do fabricante; não conclua apenas que a criança “estava solta” sem descrever o fato.</p><p><strong>Fontes oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 64 e 168</a>; <a href=\"https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=detalharAto&cod_menu=7145&cod_modulo=420&desItem=&desItemFim=&nomeTitulo=codigos&numeroAto=00000819&orgao=CONTRAN%2FMI&seqAto=000&tipo=RES&valorAno=2021\">Resolução CONTRAN nº 819/2021 e Anexo</a>.</p></section>",
+      "references": "CTB arts. 64 e 168; Res. 819/2021 e alterações; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-32-cap-03",
+      "title": "3. Estacionamento reservado e mobilidade",
+      "html": "<section><h3>Estacionamento reservado e mobilidade</h3><p>O CTB, art. 181, XX, tipifica estacionar em vaga reservada a pessoa com deficiência ou idoso sem credencial que comprove a condição; é infração gravíssima, com multa e remoção. O tipo exige vaga reservada e sinalizada, categoria correspondente e ausência de credencial válida ou outra situação de uso irregular descrita no MBFT. A Resolução nº 965/2022 define áreas de segurança/estacionamento específico; o órgão ou entidade executiva com circunscrição deve instituir e regulamentar as áreas em via pública. A sinalização padronizada é elemento importante para caracterizar a vaga.</p><p>A Resolução nº 1.012/2024 alterou a Res. 965 e o MBFT: a credencial é física ou digital e tem validade nacional; a versão física é emitida pelo órgão local competente, enquanto a digital é expedida pela SENATRAN e pode ser apresentada no aplicativo/portal oficial ou impressa em A4. Para usar a versão digital no aplicativo/portal, o beneficiário vincula a credencial a um veículo por vez, podendo substituí-lo a qualquer tempo. Nessa modalidade digital, dispensa-se impressão e exposição no painel; na versão física ou digital impressa, seguem-se as regras de apresentação no painel e de uso do art. 14. A credencial só vale para transporte do beneficiário e deve ser apresentada à fiscalização quando solicitada. A nova redação do art. 13 remete apenas aos modelos do Anexo III e não repete a validade de cinco anos do texto original; para a credencial física de deficiência temporária, o Município pode definir o prazo de validade (art. 13, § 2º).</p><p>Pelo art. 20, § 2º, da Res. 965, as credenciais antigas sem prazo de validade, emitidas com base nas Resoluções 303/2008 ou 304/2008, produzem efeitos por no máximo cinco anos a partir da entrada em vigor da própria Res. 965, após o que devem ser substituídas pelo modelo atual; a data-limite exata deve ser conferida a partir da vigência desse ato, pois não consta da Res. 1.012. Não confunda credencial com isenção de preço em estacionamento rotativo ou privado: o art. 18 da Res. 965 preserva cobranças aplicáveis.</p><p>Na fiscalização, separe os enquadramentos de vagas PcD e idoso (códigos específicos no MBFT), confirme categoria e sinalização, verifique a versão/validade da credencial e se o beneficiário é transportado. Parada de embarque/desembarque é conceito distinto de estacionamento e depende do tempo e da situação concreta.</p><p><strong>Fontes oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 181, XX, e 182</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9652022.pdf\">Resolução CONTRAN nº 965/2022</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10122024.pdf\">Resolução CONTRAN nº 1.012/2024</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran\">índice oficial de resoluções</a>.</p></section>",
+      "references": "CTB arts. 181–182; Res. 965/2022 e alterações; Estatuto da Pessoa Idosa e Lei 13.146/2015."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M32",
+    "items": [
+      {
+        "id": "ctb-32-check-1",
+        "prompt": "Quando viseira levantada pode gerar infração?",
+        "answer": "Durante deslocamento de motocicleta, a viseira deve proteger os olhos conforme Res. 940/2022; observar condições diurnas/noturnas e regras específicas de óculos."
+      },
+      {
+        "id": "ctb-32-check-2",
+        "prompt": "Qual conjunto de fatores rege dispositivo infantil?",
+        "answer": "Idade, altura, posição, dispositivo adequado e tipo de veículo, observando CTB art. 64 e exceções da Res. 819/2021."
+      },
+      {
+        "id": "ctb-32-check-3",
+        "prompt": "O que é necessário para autuar ocupação de vaga reservada?",
+        "answer": "Área instituída e sinalizada, ausência de credencial válida vinculada ao beneficiário e descrição do estacionamento conforme CTB art. 181, XX e Res. 965/2022."
+      }
+    ]
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m32-rg-01",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-01",
+        "subject": "Fixação do capacete motociclístico",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A Resolução CONTRAN nº 940/2022 exige que condutor e passageiro de motocicleta usem capacete motociclístico afixado à cabeça pelo conjunto formado pela cinta jugular e engate, por debaixo do maxilar inferior.",
+        "answer": true,
+        "comment": "Certo. O art. 2º da Resolução 940/2022 torna obrigatório, para circular nas vias públicas, o uso do capacete motociclístico pelo condutor e pelo passageiro, devidamente afixado à cabeça pelo conjunto formado pela cinta jugular e engate, por debaixo do maxilar inferior. O capacete também deve ser certificado por organismo acreditado pelo INMETRO (§ 1º).",
+        "legalBasis": "Resolução CONTRAN nº 940/2022, art. 2º, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 940/2022, art. 2º, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-rg-02",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-01",
+        "subject": "Óculos de proteção",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um motociclista usa capacete sem viseira e, no lugar dos óculos de proteção, coloca óculos de sol, que a Resolução CONTRAN nº 940/2022 admite como substitutos quando bem ajustados ao rosto.",
+        "answer": false,
+        "comment": "Errado. O art. 4º, § 2º, proíbe o uso de óculos de sol, óculos corretivos ou de segurança do trabalho (EPI) de forma singular, em substituição aos óculos de proteção. Óculos de proteção, pelo § 1º, são aqueles que permitem ao usuário a utilização simultânea de óculos corretivos ou de sol.",
+        "legalBasis": "Resolução CONTRAN nº 940/2022, art. 4º, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 940/2022, art. 4º, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-rg-03",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-01",
+        "subject": "Viseira no período noturno",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "À noite, um motociclista circula com capacete de viseira fumê escura. A Resolução CONTRAN nº 940/2022 exige, no período noturno, o uso de viseira no padrão cristal, de modo que essa viseira não atende à regra.",
+        "answer": true,
+        "comment": "Certo. O art. 4º, § 4º, estabelece que, no período noturno, é obrigatório o uso de viseira no padrão cristal. Pelo Anexo, as viseiras que não são do padrão cristal trazem a inscrição de uso exclusivo diurno. O § 5º ainda proíbe a aposição de película na viseira do capacete e nos óculos de proteção.",
+        "legalBasis": "Resolução CONTRAN nº 940/2022, art. 4º, §§ 4º e 5º; Anexo, item 2.4.3.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 940/2022, art. 4º, §§ 4º e 5º; Anexo, item 2.4.3.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-rg-04",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-02",
+        "subject": "Regra geral do art. 64 do CTB",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Uma criança de 8 anos, com 1,30 m de altura, será levada em automóvel. Pelo art. 64 do CTB, por ter menos de dez anos e não ter atingido 1,45 m, deve ser transportada nos bancos traseiros, em dispositivo de retenção adequado para sua idade, peso e altura.",
+        "answer": true,
+        "comment": "Certo. O art. 64 do CTB determina que as crianças com idade inferior a 10 anos que não tenham atingido 1,45 m sejam transportadas nos bancos traseiros, em dispositivo de retenção adequado para cada idade, peso e altura, salvo exceções relacionadas a tipos específicos de veículos regulamentadas pelo Contran.",
+        "legalBasis": "CTB, art. 64, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 64, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-rg-05",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-02",
+        "subject": "Dispensa de dispositivo de retenção em veículo escolar",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Uma criança de 6 anos é transportada em veículo escolar. A Resolução CONTRAN nº 819/2021 exige, sem exceção, o uso de dispositivo de retenção (cadeirinha ou assento de elevação) também nesse tipo de veículo.",
+        "answer": false,
+        "comment": "Errado. O art. 2º, § 2º, da Resolução 819/2021 afasta as exigências relativas ao sistema de retenção, no transporte de crianças com até sete anos e meio, nos veículos de transporte coletivo de passageiros, de aluguel, de transporte remunerado individual, escolares e nos demais com peso bruto total superior a 3,5 t. A dispensa alcança só essas exigências do dispositivo de retenção.",
+        "legalBasis": "Resolução CONTRAN nº 819/2021, art. 2º, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 819/2021, art. 2º, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-rg-06",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-02",
+        "subject": "Infração do art. 168",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Transportar crianças em veículo automotor sem observância das normas de segurança especiais é, segundo o art. 168 do CTB, infração grave punida com multa.",
+        "answer": false,
+        "comment": "Errado. O art. 168 do CTB classifica essa conduta como infração gravíssima, com penalidade de multa e medida administrativa de retenção do veículo até que a irregularidade seja sanada. O art. 7º da Resolução 819/2021 submete o transporte de crianças em desacordo com a resolução a essas sanções.",
+        "legalBasis": "CTB, art. 168; Resolução CONTRAN nº 819/2021, art. 7º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 168; Resolução CONTRAN nº 819/2021, art. 7º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-rg-07",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-03",
+        "subject": "Vaga reservada sem credencial (art. 181, XX)",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um veículo estaciona em vaga reservada a pessoa com deficiência ou idosa, sem credencial que comprove a condição do beneficiário. O CTB enquadra a conduta no art. 181, XX, como infração gravíssima, com multa e remoção do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 181, XX, tipifica estacionar nas vagas reservadas às pessoas com deficiência ou idosos, sem credencial que comprove tal condição: infração gravíssima, penalidade de multa e medida administrativa de remoção do veículo. A Resolução 965/2022, art. 11, torna obrigatório o uso da credencial do beneficiário nessas vagas.",
+        "legalBasis": "CTB, art. 181, XX; Resolução CONTRAN nº 965/2022, art. 11.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, XX; Resolução CONTRAN nº 965/2022, art. 11.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-rg-08",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-03",
+        "subject": "Credencial e cobrança de estacionamento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um idoso com credencial válida estaciona em vaga reservada de estacionamento rotativo pago e entende que a credencial o isenta, em qualquer caso, das cobranças aplicáveis ao local.",
+        "answer": false,
+        "comment": "Errado. O art. 18 da Resolução 965/2022 dispõe que a credencial não exime o beneficiário do pagamento de cobranças em estacionamento rotativo pago, em estabelecimentos privados de uso coletivo, entre outros. A credencial autoriza o uso da vaga reservada, mas não significa gratuidade.",
+        "legalBasis": "Resolução CONTRAN nº 965/2022, art. 18.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 965/2022, art. 18.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-rg-09",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-03",
+        "subject": "Credencial digital vinculada a um veículo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Pela Resolução 965/2022, na redação da Resolução 1.012/2024, o beneficiário que usa a credencial digital vincula-a a um único veículo, substituível a qualquer tempo, e fica dispensado de imprimi-la e de exibi-la no painel.",
+        "answer": true,
+        "comment": "Certo. O art. 12-A, § 2º, exige que o beneficiário, para usar a versão digital, vincule a credencial a um único veículo, que poderá ser substituído a qualquer tempo. Nesse caso, o § 4º dispensa a impressão e a utilização da credencial no painel. Sem a vinculação, usa-se a versão impressa no painel, com a frente voltada para cima (§ 5º).",
+        "legalBasis": "Resolução CONTRAN nº 965/2022, art. 12-A, §§ 2º, 4º e 5º (Resolução CONTRAN nº 1.012/2024).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 965/2022, art. 12-A, §§ 2º, 4º e 5º (Resolução CONTRAN nº 1.012/2024).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-rg-10",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-01",
+        "subject": "Capacete em veículo de cabine fechada",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Em quadriciclo motorizado com cabine fechada, o condutor e o passageiro devem usar capacete motociclístico nos termos da Resolução CONTRAN nº 940/2022, que alcança todos os triciclos e quadriciclos motorizados, com ou sem cabine.",
+        "answer": false,
+        "comment": "Errado. O parágrafo único do art. 1º da Resolução 940/2022 afasta suas disposições dos triciclos com cabine fechada e dos quadriciclos com cabine fechada. A resolução alcança motocicletas, motonetas, ciclomotores, triciclos motorizados e quadriciclos motorizados, sem essa exceção. A Resolução 1.022/2026, art. 9º, IV, confirma a lógica ao exigir capacete e viseira ou óculos nos quadriciclos, exceto nos que possuam habitáculo fechado.",
+        "legalBasis": "Resolução CONTRAN nº 940/2022, art. 1º, caput e parágrafo único; Resolução CONTRAN nº 1.022/2026, art. 9º, IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 940/2022, art. 1º, caput e parágrafo único; Resolução CONTRAN nº 1.022/2026, art. 9º, IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m32-cc-01",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-01",
+        "subject": "Capacete adquirido no exterior",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um motociclista comprou, no exterior, como pessoa física, um capacete de numeração 66. Segundo a Resolução CONTRAN nº 940/2022, capacetes com numeração superior a 64 estão dispensados da certificação compulsória quando adquiridos por pessoa física no exterior.",
+        "answer": true,
+        "comment": "Certo. O art. 2º, § 2º, dispensa da certificação compulsória capacetes com numeração superior a 64 quando adquiridos por pessoa física no exterior. A regra geral continua sendo a do § 1º: o capacete motociclístico deve ser certificado por organismo acreditado pelo INMETRO.",
+        "legalBasis": "Resolução CONTRAN nº 940/2022, art. 2º, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 940/2022, art. 2º, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-cc-02",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-01",
+        "subject": "Enquadramento da falta de capacete",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um condutor de motocicleta é abordado sem nenhum capacete motociclístico. Segundo o art. 5º da Resolução CONTRAN nº 940/2022, o enquadramento correto é o art. 244, inciso X, do CTB.",
+        "answer": false,
+        "comment": "Errado. O art. 5º, III, da Resolução 940/2022 indica o art. 244, inciso I ou II, para quem dirige ou conduz passageiro sem o uso de capacete motociclístico, com capacete não encaixado na cabeça ou com capacete indevido. O art. 244, X ou XI, é o enquadramento para capacete sem viseira ou óculos de proteção, ou com viseira ou óculos em desacordo com o Anexo (art. 5º, IV).",
+        "legalBasis": "Resolução CONTRAN nº 940/2022, art. 5º, III e IV; CTB, art. 244, I, II, X e XI.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 940/2022, art. 5º, III e IV; CTB, art. 244, I, II, X e XI.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-cc-03",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-01",
+        "subject": "Revogação pela Resolução 1.022/2026",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A Resolução CONTRAN nº 1.022/2026, que trata dos quadriciclos, revogou a Resolução nº 940/2022, de modo que o uso do capacete passou a ser disciplinado somente por ela.",
+        "answer": false,
+        "comment": "Errado. O art. 17 da Resolução 1.022/2026, publicada no DOU de 01/07/2026 e em vigor na data da publicação (art. 18), revoga apenas a Resolução CONTRAN nº 573/2015. A Resolução 940/2022 não foi revogada e segue disciplinando o capacete; a 1.022 estabelece requisitos de segurança e de circulação dos quadriciclos.",
+        "legalBasis": "Resolução CONTRAN nº 1.022/2026, arts. 17 e 18.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.022/2026, arts. 17 e 18.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-cc-04",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-01",
+        "subject": "Bicicleta elétrica",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Uma bicicleta elétrica tem motor auxiliar de até 1000 W, funciona só com pedal assistido, não tem acelerador e a propulsão do motor não passa de 32 km/h. Pela Resolução CONTRAN nº 996/2023, ela se equipara à bicicleta e não se sujeita a registro, licenciamento e emplacamento.",
+        "answer": true,
+        "comment": "Certo. O art. 2º, III, define a bicicleta elétrica: veículo de propulsão humana, com duas rodas, motor auxiliar de até 1000 W, pedal assistido, sem acelerador e velocidade de propulsão do motor auxiliar não superior a 32 km/h. O § 1º a equipara à bicicleta e o art. 12 a dispensa de registro, licenciamento e emplacamento.",
+        "legalBasis": "Resolução CONTRAN nº 996/2023, art. 2º, III e § 1º; art. 12.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 996/2023, art. 2º, III e § 1º; art. 12.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-cc-05",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-02",
+        "subject": "Dispositivo para criança pequena",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Segundo o Anexo da Resolução CONTRAN nº 819/2021, a cadeirinha é o dispositivo de retenção para criança com idade superior a um ano e inferior ou igual a quatro anos, ou com peso entre 9 e 18 kg, conforme o limite do fabricante.",
+        "answer": true,
+        "comment": "Certo. O Anexo indica a cadeirinha para crianças com idade superior a um ano e até quatro anos, ou peso entre 9 e 18 kg, conforme o limite máximo do fabricante. O bebê conforto ou conversível é para até um ano ou 13 kg; o assento de elevação, para idade superior a quatro até sete anos e meio; e o cinto do veículo, para idade superior a sete anos e meio até dez anos ou altura superior a 1,45 m.",
+        "legalBasis": "Resolução CONTRAN nº 819/2021, Anexo, itens I a IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 819/2021, Anexo, itens I a IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-cc-06",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-02",
+        "subject": "Criança no banco dianteiro",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Uma criança de 6 anos, com 1,20 m, é levada no banco dianteiro de um automóvel de cinco lugares, com banco traseiro vago e cintos de três pontos. A Resolução CONTRAN nº 819/2021 admite esse transporte, desde que se use dispositivo de retenção adequado.",
+        "answer": false,
+        "comment": "Errado. O art. 3º autoriza o banco dianteiro, com dispositivo adequado ao peso e à altura, apenas quando o veículo tiver somente esse banco, quando o número de crianças exceder a lotação do banco traseiro, quando os cintos traseiros forem originalmente subabdominais (dois pontos) ou quando a criança já tiver 1,45 m. Banco traseiro vago com cintos de três pontos não se enquadra em nenhuma hipótese.",
+        "legalBasis": "Resolução CONTRAN nº 819/2021, art. 3º, I a IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 819/2021, art. 3º, I a IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-cc-07",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-02",
+        "subject": "Airbag e dispositivo voltado para trás",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Em veículo com airbag no banco do passageiro, em situação em que o art. 3º permite o banco dianteiro, é vedado transportar nesse banco criança de até sete anos e meio em dispositivo posicionado em sentido contrário ao da marcha do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 4º, I, da Resolução 819/2021 veda o transporte de crianças com até sete anos e meio em dispositivo de retenção posicionado em sentido contrário ao da marcha, no banco dianteiro com airbag. O inciso II admite o dispositivo no sentido de marcha, se não tiver bandeja, e o inciso III manda recuar o banco ao máximo, salvo instrução do fabricante.",
+        "legalBasis": "Resolução CONTRAN nº 819/2021, art. 4º, I a III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 819/2021, art. 4º, I a III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-cc-08",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-03",
+        "subject": "Área de estacionamento de curta duração",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A área de estacionamento de curta duração, definida na Resolução CONTRAN nº 965/2022, é a parte da via sinalizada para estacionamento pago, com pisca-alerta obrigatório, por período de até 60 minutos.",
+        "answer": false,
+        "comment": "Errado. O art. 3º, VII, define a área de estacionamento de curta duração como a parte da via sinalizada para estacionamento não pago, com uso obrigatório do pisca-alerta ativado, em período de tempo determinado e regulamentado de até 30 minutos. Não é paga nem admite 60 minutos.",
+        "legalBasis": "Resolução CONTRAN nº 965/2022, art. 3º, VII.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 965/2022, art. 3º, VII.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-cc-09",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-03",
+        "subject": "Emissão da credencial física e digital",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Pela Resolução 965/2022, na redação da Resolução 1.012/2024, a credencial física é emitida pelo órgão executivo de trânsito do Município de domicílio do beneficiário, enquanto a credencial digital é expedida pelo órgão máximo executivo de trânsito da União.",
+        "answer": true,
+        "comment": "Certo. O art. 12 atribui a emissão da credencial física ao órgão ou entidade executivo de trânsito do Município de domicílio da pessoa com deficiência com comprometimento de mobilidade ou da pessoa idosa. O art. 12-A atribui a expedição da credencial digital ao órgão máximo executivo de trânsito da União. Em qualquer formato, a validade é nacional (art. 11).",
+        "legalBasis": "Resolução CONTRAN nº 965/2022, arts. 11, 12 e 12-A (Resolução CONTRAN nº 1.012/2024).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 965/2022, arts. 11, 12 e 12-A (Resolução CONTRAN nº 1.012/2024).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m32-cc-10",
+        "moduleId": "ctb-32",
+        "chapterId": "ctb-32-cap-03",
+        "subject": "Validade da credencial física",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Uma credencial física de vaga reservada é exibida em fotocópia autenticada sobre o painel. Pelo art. 14 da Resolução 965/2022, na redação da Resolução 1.012/2024, a credencial física é válida também em cópia, desde que autenticada.",
+        "answer": false,
+        "comment": "Errado. O art. 14 dispõe que a credencial terá validade somente quando utilizada no original, no caso da credencial em formato físico, para transporte do beneficiário e no painel do veículo com a frente voltada para cima (formato físico ou versão impressa da digital). Cópia, ainda que autenticada, não atende ao inciso I.",
+        "legalBasis": "Resolução CONTRAN nº 965/2022, art. 14, I a III (Resolução CONTRAN nº 1.012/2024).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 965/2022, art. 14, I a III (Resolução CONTRAN nº 1.012/2024).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "Resolução CONTRAN nº 940/2022, arts. 1º a 5º (capacete, viseira e enquadramentos)",
+      "text": "Art. 1º Esta Resolução disciplina o uso de capacete de segurança para condutor e passageiro de motocicletas, motonetas, ciclomotores, triciclos motorizados e quadriciclos motorizados. Parágrafo único. As disposições desta Resolução não se aplicam aos triciclos com cabine fechada e quadriciclos com cabine fechada. Art. 2º É obrigatório, para circular nas vias públicas, o uso de capacete motociclístico pelo condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado, devidamente afixado à cabeça pelo conjunto formado pela cinta jugular e engate, por debaixo do maxilar inferior. § 1º O capacete motociclístico deve estar certificado por organismo acreditado pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO), de acordo com regulamento de avaliação da conformidade por ele aprovado. § 2º Capacetes com numeração superior a 64 (sessenta e quatro) estão dispensados da certificação compulsória quando adquiridos por pessoa física no exterior. Art. 3º Para fiscalização do cumprimento desta Resolução, as autoridades de trânsito ou seus agentes devem observar: I - se o capacete motociclístico utilizado é certificado pelo INMETRO; II - se o capacete motociclístico está devidamente afixado à cabeça; III - a aposição de dispositivo retrorrefletivo de segurança nas partes laterais e traseira do capacete motociclístico, conforme especificado no item I do Anexo; IV - a existência do selo de identificação da conformidade do INMETRO, ou etiqueta interna com a logomarca do INMETRO, especificada na norma da Associação Brasileira de Normas Técnicas (ABNT) NBR 7.471, podendo esta ser afixada no sistema de retenção; e V - o estado geral do capacete, buscando avarias ou danos que identifiquem a sua inadequação para o uso. Parágrafo único. Os requisitos descritos nos incisos III e IV aplicam-se aos capacetes fabricados a partir de 1º de agosto de 2007. Art. 4º O condutor e o passageiro de motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado, para circular na via pública, deve utilizar capacete com viseira, ou na ausência desta, óculos de proteção, em boas condições de uso. § 1º Entende-se por óculos de proteção aquele que permite ao usuário a utilização simultânea de óculos corretivos ou de sol. § 2º Fica proibido o uso de óculos de sol, óculos corretivos ou de segurança do trabalho (EPI) de forma singular, em substituição aos óculos de proteção. § 3º Quando o veículo estiver em circulação, a viseira ou óculos de proteção devem estar posicionados de forma a dar proteção total aos olhos, observados os seguintes critérios: I - quando o veículo estiver imobilizado na via, independentemente do motivo, a viseira pode ser totalmente levantada, devendo ser imediatamente restabelecida à posição frontal aos olhos quando o veículo for colocado em movimento; II - a viseira deve estar abaixada de tal forma que possibilite a proteção total frontal aos olhos, considerando-se um plano horizontal, permitindo-se, no caso dos capacetes com queixeira, pequena abertura de forma a garantir a circulação de ar; e III - no caso dos capacetes modulares, além da viseira, conforme inciso II, a queixeira deve estar totalmente abaixada e travada. IV - no caso dos capacetes modulares escamoteáveis, cuja queixeira pode ser rebatida para trás, esta deve estar totalmente abaixada e travada na posição frontal ou traseira, além da viseira estar disposta conforme inciso II. § 4º No período noturno, é obrigatório o uso de viseira no padrão cristal. § 5º É proibida a aposição de película na viseira do capacete e nos óculos de proteção. Art. 5º O descumprimento do disposto nesta Resolução implicará, conforme o caso, na aplicação ao infrator das penalidades e medidas administrativas previstas no Código de Trânsito Brasileiro - CTB: I - art. 169: quando dirigir ou conduzir passageiro sem o capacete estar devidamente fixado à cabeça pelo conjunto formado pela cinta jugular e engate, por debaixo do maxilar inferior; de tamanho inadequado ou no caso de queixeira não abaixada ou travada. II - art. 230, inciso X: quando dirigir ou conduzir passageiro com o capacete fora das especificações contidas no art. 2º, exceto inciso II, combinado com o Anexo; III - art. 244, inciso I ou II: quando dirigir ou conduzir passageiro sem o uso de capacete motociclístico, capacete não encaixado na cabeça ou uso de capacete indevido, conforme Anexo; e IV - art. 244, inciso X ou XI: quando dirigir ou conduzir passageiro utilizando capacete de segurança sem viseira ou óculos de proteção ou com viseira ou óculos de proteção em desacordo com Anexo. Parágrafo único. Os tipos infracionais e as situações descritas nos incisos e alíneas deste artigo não afastam a possibilidade de aplicação de outras infrações, penalidades e medidas administrativas previstas no CTB.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9402022.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "A Res. 940/2022 (DOU 01/04/2022, em vigor em 1º/4/2022) revogou as Res. CONTRAN nº 453/2013, 680/2017 e 846/2021 (art. 8º). A Res. CONTRAN nº 1.022/2026 (art. 17) revogou apenas a Res. 573/2015; não revogou a Res. 940/2022."
+    },
+    {
+      "article": "Resolução CONTRAN nº 819/2021, arts. 2º a 4º e Anexo (dispositivos de retenção para crianças)",
+      "text": "Art. 2º Para transitar em veículos automotores, as crianças com idade inferior a dez anos que não tenham atingido 1,45 m (um metro e quarenta e cinco centímetros) de altura devem ser transportados nos bancos traseiros usando individualmente cinto de segurança ou dispositivo de retenção equivalente, na forma prevista no Anexo desta Resolução. § 1º Dispositivo de retenção para o transporte de crianças (DRC) é o conjunto de elementos que contém uma combinação de tiras com fechos de travamento, dispositivo de ajuste, partes de fixação e, em certos casos, dispositivos como: um berço portátil porta-bebê, uma cadeirinha auxiliar ou uma proteção antichoque que devem ser fixados ao veículo, mediante a utilização dos cintos de segurança ou outro equipamento apropriado instalado pelo fabricante do veículo com a finalidade de reduzir o risco ao usuário em casos de colisão ou de desaceleração repentina do veículo, limitando o deslocamento do corpo da criança com idade até sete anos e meio. § 2º As exigências relativas ao sistema de retenção, no transporte de crianças com até sete anos e meio de idade, não se aplicam aos veículos de transporte coletivo de passageiros, aos de aluguel de que trata a alínea “d” do inciso III do art. 96 do CTB, aos de transporte remunerado individual de passageiros, aos veículos escolares e aos demais veículos com peso bruto total superior a 3,5 t. § 3º A isenção prevista no § 2º se aplica aos veículos de transporte remunerado individual de passageiros durante a efetiva prestação do serviço. Art. 3º O transporte de criança com idade inferior a dez anos pode ser realizado no banco dianteiro do veículo, com o uso do dispositivo de retenção adequado ao seu peso e altura, nas seguintes situações: I - quando o veículo for dotado exclusivamente deste banco; II - quando a quantidade de crianças com esta idade exceder a lotação do banco traseiro; ou III - quando o veículo for dotado originalmente (fabricado) de cintos de segurança subabdominais (dois pontos) nos bancos traseiros; ou IV - quando a criança já tiver atingido 1,45m de altura. Parágrafo único. Excepcionalmente, as crianças com idade superior a quatro anos e inferior a sete anos e meio podem ser transportadas utilizando cinto de segurança de dois pontos sem o dispositivo denominado 'assento de elevação', nos bancos traseiros, quando o veículo for dotado originalmente destes cintos. Art. 4º Nos veículos equipados com dispositivo suplementar de retenção (airbag), para o passageiro do banco dianteiro, o transporte de crianças com até dez anos de idade neste banco, conforme disposto no art. 3º, pode ser realizado desde que utilizado o dispositivo de retenção adequado ao seu peso e altura e observados os seguintes requisitos: I - é vedado o transporte de crianças com até sete anos e meio de idade, em dispositivo de retenção posicionado em sentido contrário ao da marcha do veículo; II - é permitido o transporte de crianças com até sete anos e meio de idade, em dispositivo de retenção posicionado no sentido de marcha do veículo, desde que não possua bandeja, ou acessório equivalente, incorporado ao dispositivo de retenção; e III - salvo instruções específicas do fabricante do veículo, o banco do passageiro dotado de airbag deve ser ajustado em sua última posição de recuo, quando ocorrer o transporte de crianças neste banco. ANEXO DISPOSITIVO DE RETENÇÃO PARA TRANSPORTE DE CRIANÇAS (DRC) EM VEÍCULOS AUTOMOTORES PARTICULARES Os dispositivos de retenção a serem utilizados obrigatoriamente para o transporte de crianças são: I - “bebê conforto ou conversível” (Figura 1), para as seguintes condições: a) crianças com até um ano de idade; ou b) crianças com peso de até 13 kg, conforme limite máximo definido pelo fabricante do dispositivo. II - “cadeirinha” (Figura 2), para as seguintes condições: a) crianças com idade superior a um ano e inferior ou igual a quatro anos; ou b) crianças com peso entre 9 a 18 kg, conforme limite máximo definido pelo fabricante do dispositivo. III - “assento de elevação” (Figura 3), para as seguintes condições: a) crianças com idade superior a quatro anos e inferior ou igual a sete anos e meio; ou b) crianças com até 1,45 m de altura e peso entre 15 a 36 kg, conforme limite máximo definido pelo fabricante do dispositivo. IV - cinto de segurança do veículo (Figura 4), para as seguintes condições: a) crianças com idade superior a sete anos e meio e inferior ou igual a dez anos; ou b) crianças com altura superior a 1,45m.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Res. 819/2021 em vigor desde 12/4/2021; revogou as Res. CONTRAN nº 277/2008, 352/2010, 391/2011, 533/2015, 541/2015 e 639/2016 (art. 8º)."
+    },
+    {
+      "article": "Resolução CONTRAN nº 965/2022, arts. 11, 12, 12-A, 13, 14, 17 e 18 (credencial de vaga reservada; redação da Res. 1.012/2024)",
+      "text": "Art. 11. É obrigatório o uso da credencial do beneficiário para o estacionamento nas vagas reservadas das quais trata este Capítulo, que pode ser expedida em formato físico ou digital, e terá validade em todo o território nacional. (Redação dada pela Resolução CONTRAN nº 1.012/2024) Art. 12. A credencial em formato físico deve ser emitida pelo órgão ou entidade executivo de trânsito do Município de domicílio da pessoa com deficiência com comprometimento de mobilidade ou da pessoa idosa. (Redação dada pela Resolução CONTRAN nº 1.012/2024) Parágrafo único. Caso o Município ainda não esteja integrado ao Sistema Nacional de Trânsito (SNT), a credencial será expedida pelo órgão ou entidade executiva de trânsito do respectivo Estado ou do Distrito Federal. Art. 12-A. A credencial em formato digital será expedida pelo órgão máximo executivo de trânsito da União. § 1º A credencial de que trata o caput poderá ser apresentada nas seguintes versões: I - versão digital, por meio dos aplicativos ou portais oficiais do Governo Federal; ou II - versão impressa em papel A4 branco comum. § 2º Para uso da versão digital, o beneficiário deverá vincular a credencial a um único veículo, que poderá ser substituído a qualquer tempo, conforme o uso. § 3º Para fins de fiscalização, o órgão máximo executivo de trânsito da União disponibilizará consulta on-line ao veículo vinculado à credencial. § 4º No caso do § 2º, fica dispensada a impressão e a utilização da credencial no painel do veículo. § 5º Caso o beneficiário não faça a vinculação da credencial ao veículo, deverá ser utilizada a versão impressa da credencial, podendo ser em escala monocromática, devendo ser utilizada no painel do veículo com a frente voltada para cima. § 6º O órgão máximo executivo de trânsito da União disponibilizará sistema eletrônico para validação da credencial em formato digital, na versão impressa, por meio da leitura do código de barras bidimensionais dinâmico (Quick Response Code - QRCode) inserido na credencial. (Redação dada pela Resolução CONTRAN nº 1.012/2024) Art. 13. A credencial deve ser emitida conforme modelos constantes no Anexo III. § 1º Para emissão da credencial da pessoa com deficiência com comprometimento de mobilidade, em formato digital, será consultado o Registro de Referência da Pessoa com Deficiência, instituído pela Resolução CCGD nº 10, de 23 de junho de 2022. § 2º O órgão ou entidade executivo de trânsito do Município poderá definir prazo de validade para a credencial expedida em formato físico, no caso de pessoa com deficiência com comprometimento de mobilidade temporário. § 3º Quando do falecimento do beneficiário de credencial emitida com base nesta Resolução, o órgão máximo executivo de trânsito da União fará o cancelamento da credencial digital, de modo a evitar a utilização indevida. (Redação dada pela Resolução CONTRAN nº 1.012/2024) Art. 14. A credencial terá validade somente quando utilizada: I - no original, no caso da credencial em formato físico; II - para transporte do beneficiário; e III - no painel do veículo com a frente voltada para cima, no caso da credencial em formato físico, ou da versão impressa da credencial em formato digital. (Redação dada pela Resolução CONTRAN nº 1.012/2024) Parágrafo único. (Revogado pela Resolução CONTRAN nº 1.012/2024). Art. 17. Constatada qualquer irregularidade na emissão da credencial, o órgão ou entidade executivo de trânsito responsável por sua emissão poderá, a qualquer tempo, suspender ou cassar a credencial, assegurado o devido processo legal, sem prejuízo de eventual responsabilidade criminal. (Redação dada pela Resolução CONTRAN nº 1.012/2024) Art. 18. A credencial não exime o beneficiário do pagamento de cobranças em estacionamento rotativo pago, em estabelecimentos privados de uso coletivo, entre outros.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9652022.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Arts. 11, 12, 12-A, 13, 14 e 17 na redação da Res. CONTRAN nº 1.012/2024 (DOU 16/10/2024; https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10122024.pdf). A Res. 1.012/2024 revogou o parágrafo único do art. 14 e os arts. 16 e 21 da Res. 965/2022. O art. 18 permanece com a redação original da Res. 965/2022. A nova redação do art. 13 não repete os incisos da redação original (validade de cinco anos, ou até um ano no caso de comprometimento temporário de mobilidade)."
+    },
+    {
+      "article": "Resolução CONTRAN nº 996/2023, art. 2º (definições de bicicleta, bicicleta elétrica, autopropelido e ciclomotor)",
+      "text": "Art. 2º Para efeitos desta Resolução, define-se: I - bicicleta: veículo de propulsão humana, dotado de duas rodas, não sendo, para efeito do Código de Trânsito Brasileiro (CTB), similar à motocicleta, motoneta e ciclomotor; II - equipamento de mobilidade individual autopropelido: equipamento com as seguintes características: a) dotado de uma ou mais rodas; b) dotado ou não de sistema de autoequilíbrio que estabiliza dinamicamente o equipamento inerentemente instável por meio de sistema de controle auxiliar composto por giroscópio e acelerômetro; c) provido de motor de propulsão com potência nominal máxima de até 1000 W (mil watts); d) velocidade máxima de fabricação não superior a 32 km/h (trinta e dois quilômetros por hora); e e) largura não superior a 70 cm (setenta centímetros) e distância entre eixos de até 130 cm (cento e trinta centímetros); III - bicicleta elétrica: veículo de propulsão humana, com duas rodas, com as seguintes características: a) provido de motor auxiliar de propulsão, com potência nominal máxima de até 1000 W (mil watts); b) provido de sistema que garanta o funcionamento do motor somente quando o condutor pedalar (pedal assistido); c) não dispor de acelerador ou de qualquer outro dispositivo de variação manual de potência; e d) velocidade máxima de propulsão do motor auxiliar não superior a 32 km/h (trinta e dois quilômetros por hora); IV - ciclomotor: veículo de 2 (duas) ou 3 (três) rodas, provido de motor de combustão interna cuja cilindrada não exceda a 50 cm³ (cinquenta centímetros cúbicos), equivalente a 3,05 pol 3 (três polegadas cúbicas e cinco centésimos), ou de motor de propulsão elétrica com potência máxima de 4 kW (quatro quilowatts), e cuja velocidade máxima de fabricação não exceda a 50 km/h (cinquenta quilômetros por hora); V - motoneta: veículo automotor de duas rodas, dirigido por condutor em posição sentada; e VI - motocicleta: veículo automotor de duas rodas, com ou sem side-car, dirigido por condutor em posição montada. § 1º A bicicleta elétrica equipara-se à bicicleta para efeito desta Resolução. § 2º Excetuam-se da exigência estabelecida na alínea 'c' do inciso II do caput os equipamentos dotados de uma roda, providos de sistema de autoequilíbrio (monociclos autoequilibrados), que podem estar providos de motor com potência nominal máxima de até 4000 W (quatro mil watts). § 3º Excetuam-se do limite estabelecido na alínea 'd' do inciso III do caput as bicicletas elétricas destinadas ao uso esportivo, quando em circulação em estradas, rodovias ou em competição, devidamente autorizadas pelo órgão ou entidade com circunscrição sobre a via, estando limitadas à velocidade máxima de propulsão do motor auxiliar de 45 km/h (quarenta e cinco quilômetros por hora). § 4º As bicicletas elétricas podem ser dotadas de modo de assistência a pé, função que permite ao condutor ativar a assistência do motor elétrico sem pedalar, com um limite de velocidade de até 6 km/h (seis quilômetros por hora). § 5º É permitido o transporte de um passageiro, em dispositivo adequado previsto pelo fabricante, nos equipamentos de mobilidade individual autopropelidos que se assemelham a bicicletas com acelerador. § 6º A bicicleta ou o equipamento cuja cilindrada, potência ou velocidade máxima de fabricação for superior às definidas para o equipamento de mobilidade individual autopropelido deve ser classificado como ciclomotor, motocicleta, motoneta ou triciclo, conforme o caso. § 7º O veículo cuja cilindrada, potência ou velocidade máxima de fabricação for superior às definidas para ciclomotor deve ser classificado como motocicleta, motoneta ou triciclo, conforme o caso. § 8º Apresenta-se no Anexo I quadro com as características dos veículos de que trata esta Resolução.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9962023.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 54, 55, 64 e 168 (capacete, vestuário e transporte de crianças)",
+      "text": "Art. 54. Os condutores de motocicletas, motonetas e ciclomotores só poderão circular nas vias: I - utilizando capacete de segurança, com viseira ou óculos protetores; II - segurando o guidom com as duas mãos; III - usando vestuário de proteção, de acordo com as especificações do CONTRAN. Art. 55. Os passageiros de motocicletas, motonetas e ciclomotores só poderão ser transportados: I - utilizando capacete de segurança; II - em carro lateral acoplado aos veículos ou em assento suplementar atrás do condutor; III - usando vestuário de proteção, de acordo com as especificações do CONTRAN. Art. 64. As crianças com idade inferior a 10 (dez) anos que não tenham atingido 1,45 m (um metro e quarenta e cinco centímetros) de altura devem ser transportadas nos bancos traseiros, em dispositivo de retenção adequado para cada idade, peso e altura, salvo exceções relacionadas a tipos específicos de veículos regulamentadas pelo Contran. (Redação dada pela Lei nº 14.071, de 2020) Parágrafo único. O Contran disciplinará o uso excepcional de dispositivos de retenção no banco dianteiro do veículo e as especificações técnicas dos dispositivos de retenção a que se refere o caput deste artigo. (Incluído pela Lei nº 14.071, de 2020) Art. 168. Transportar crianças em veículo automotor sem observância das normas de segurança especiais estabelecidas neste Código: Infração - gravíssima; Penalidade - multa; Medida administrativa - retenção do veículo até que a irregularidade seja sanada.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Art. 64 com a redação da Lei nº 14.071/2020, conforme o compilado."
+    },
+    {
+      "article": "CTB, art. 181, XX, e art. 244 (vaga reservada sem credencial; condução de motocicleta, motoneta e ciclomotor)",
+      "text": "Art. 181. Estacionar o veículo: (...) XX - nas vagas reservadas às pessoas com deficiência ou idosos, sem credencial que comprove tal condição: (Incluído pela Lei nº 13.281, de 2016) Infração - gravíssima; (Incluído pela Lei nº 13.281, de 2016) Penalidade - multa; (Incluído pela Lei nº 13.281, de 2016) Medida administrativa - remoção do veículo. (Incluído pela Lei nº 13.281, de 2016) Art. 244. Conduzir motocicleta, motoneta ou ciclomotor: (Redação dada pela Lei nº 14.071, de 2020) I - sem usar capacete de segurança ou vestuário de acordo com as normas e as especificações aprovadas pelo Contran; (Redação dada pela Lei nº 14.071, de 2020) II - transportando passageiro sem o capacete de segurança, na forma estabelecida no inciso anterior, ou fora do assento suplementar colocado atrás do condutor ou em carro lateral; III - fazendo malabarismo ou equilibrando-se apenas em uma roda; IV - (revogado); (Redação dada pela Lei nº 14.071, de 2020) V - transportando criança menor de 10 (dez) anos de idade ou que não tenha, nas circunstâncias, condições de cuidar da própria segurança: (Redação dada pela Lei nº 14.071, de 2020) Infração - gravíssima; (Redação dada pela Lei nº 14.071, de 2020) Penalidade - multa e suspensão do direito de dirigir; (Redação dada pela Lei nº 14.071, de 2020) Medida administrativa - retenção do veículo até regularização e recolhimento do documento de habilitação; (Redação dada pela Lei nº 14.071, de 2020) VI - rebocando outro veículo; VII - sem segurar o guidom com ambas as mãos, salvo eventualmente para indicação de manobras; VIII  transportando carga incompatível com suas especificações ou em desacordo com o previsto no § 2º do art. 139-A desta Lei; (Incluído pela Lei nº 12.009, de 2009) IX  efetuando transporte remunerado de mercadorias em desacordo com o previsto no art. 139-A desta Lei ou com as normas que regem a atividade profissional dos mototaxistas: (Incluído pela Lei nº 12.009, de 2009) Infração  grave; (Incluído pela Lei nº 12.009, de 2009) Penalidade  multa; (Incluído pela Lei nº 12.009, de 2009) Medida administrativa  apreensão do veículo para regularização. (Incluído pela Lei nº 12.009, de 2009) X - com a utilização de capacete de segurança sem viseira ou óculos de proteção ou com viseira ou óculos de proteção em desacordo com a regulamentação do Contran; (Incluído pela Lei nº 14.071, de 2020) XI - transportando passageiro com o capacete de segurança utilizado na forma prevista no inciso X do caput deste artigo: (Incluído pela Lei nº 14.071, de 2020) Infração - média; (Incluído pela Lei nº 14.071, de 2020) Penalidade - multa; (Incluído pela Lei nº 14.071, de 2020) Medida administrativa - retenção do veículo até regularização; (Incluído pela Lei nº 14.071, de 2020) XII  (VETADO). (Incluído pela Lei nº 14.071, de 2020) § 1º Para ciclos aplica-se o disposto nos incisos III, VII e VIII, além de: a) conduzir passageiro fora da garupa ou do assento especial a ele destinado; b) transitar em vias de trânsito rápido ou rodovias, salvo onde houver acostamento ou faixas de rolamento próprias; c) transportar crianças que não tenham, nas circunstâncias, condições de cuidar de sua própria segurança. § 2º Aplica-se aos ciclomotores o disposto na alínea b do parágrafo anterior: Infração - média; Penalidade - multa. § 3º A restrição imposta pelo inciso VI do caput deste artigo não se aplica às motocicletas e motonetas que tracionem semi-reboques especialmente projetados para esse fim e devidamente homologados pelo órgão competente. (Incluído pela Lei nº 10.517, de 2002)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Art. 181, XX: incluído pela Lei nº 13.281/2016. Art. 244: incisos I, V, X e XI na redação ou inclusão da Lei nº 14.071/2020; inciso IV revogado; inciso XII vetado, conforme o compilado."
+    }
+  ]
+}

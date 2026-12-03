@@ -13,6 +13,7 @@
     cpp: { id:'cpp', name:'Direito Processual Penal', available:true, questionKey:'processual-penal' },
     rlm: { id:'rlm', name:'Raciocínio Lógico-Matemático', available:true, questionKey:'rlm' },
     info: { id:'info', name:'Informática', available:true, questionKey:'informatica', status:'theory_published' },
+    transito: { id:'transito', name:'Legislação de Trânsito', available:true, status:'theory_published' },
   };
 
   const goals = {

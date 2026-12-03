@@ -1,0 +1,597 @@
+{
+  "id": "ctb-27",
+  "uid": "transito-ctb-27",
+  "title": "Formação e habilitação de condutores",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 1.033/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf",
+    "Res. CONTRAN nº 1.020/2025 (texto oficial): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
+    "Lei nº 15.503/2026 (texto oficial): https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm",
+    "Res. CONTRAN nº 1.033/2026 (texto oficial): https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf/@@display-file/file",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2025/Portaria9232025.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf",
+    "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "140–160"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "360/2010",
+        "status": "Revogada/substituída; regime atual consolidado na Res. 1.020/2025",
+        "subject": "habilitação de condutor estrangeiro",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "789/2020",
+        "status": "Revogada/substituída pela Res. 1.020/2025",
+        "subject": "formação e habilitação",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.020/2025",
+        "status": "Em vigor segundo índice oficial; revogou Res. 789/2020 e demais atos relacionados expressamente listados",
+        "subject": "procedimentos atuais de aprendizagem, habilitação e documentos de condutores",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf"
+      },
+      {
+        "number": "1.033/2026",
+        "status": "Ato excepcional vigente para documentos com vencimento de 05/06/2026 a 08/12/2026",
+        "subject": "prorrogação pontual da validade de CNH e ACC; não altera prazos gerais de renovação",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf"
+      },
+      {
+        "number": "15.503/2026",
+        "status": "Em vigor; altera o CTB, incluindo exceção de categoria B para certos veículos elétricos/híbridos de tração predominantemente elétrica até 4.250 kg, sujeita a critérios regulamentares",
+        "subject": "alteração do art. 144 do CTB e financiamento de veículos sustentáveis",
+        "source": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm"
+      }
+    ],
+    "note": "Conferidos CTB arts. 140–160; Res. 1.020/2025 (vigente desde 09/12/2025, revoga Res. 789/2020 e atos enumerados), seus anexos pertinentes; Portaria SENATRAN 923/2025, Anexo I (conteúdos e cargas horárias, inclusive ausência de mínimo teórico e mínimo prático de duas horas); Lei 15.503/2026 (categoria B para os veículos elétricos/híbridos nos limites legais); Res. 1.033/2026 (prorrogação excepcional com validade até 09/12/2026 para vencimentos originais no intervalo definido); requisitos de documento estrangeiro e janela de 180 dias. Revisão jurídica e pedagógica M27 concluída em 01/12/2026, considerando a situação temporal da norma excepcional."
+  },
+  "review": [
+    {
+      "id": "ctb-27-cap-01",
+      "title": "Formação inicial e categorias",
+      "html": "<section><h3>Primeira habilitação e categoria do veículo</h3><p>Para iniciar a habilitação, o candidato deve cumprir os requisitos do art. 140 do CTB e fazer as etapas previstas para CNH ou Autorização para Conduzir Ciclomotor (ACC). A categoria escolhida precisa corresponder ao veículo: ACC e categoria A não são a mesma coisa; categorias B, C, D e E têm limites e requisitos próprios.</p><p>A Resolução CONTRAN nº 1.020/2025 atualizou a formação e os procedimentos. O CTB também recebeu exceção específica para alguns veículos elétricos ou híbridos na categoria B: depende de predominância da tração elétrica, limite de PBT e critérios do CONTRAN. Não se aplica a qualquer veículo pesado apenas por ser elétrico.</p><p><strong>Para guardar:</strong> conferir requisitos do condutor, categoria e características registradas do veículo, além dos procedimentos atuais da Resolução nº 1.020/2025.</p></section>",
+      "references": "CTB arts. 140–160; Res. 1.020/2025 e anexos; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-27-cap-02",
+      "title": "Exames, aprendizagem e Permissão para Dirigir",
+      "html": "<section><h3>Curso, exames e Permissão para Dirigir</h3><p>A formação é um processo com etapas diferentes: curso teórico, avaliações e, para CNH A ou B, aulas práticas e exame de direção. A Resolução nº 1.020/2025 não fixa carga horária mínima para o curso teórico; exige pelo menos duas horas de prática por categoria A ou B. Para ACC, as aulas práticas são dispensadas, mas o candidato realiza o exame correspondente.</p><p>No exame teórico, a regra da resolução exige ao menos 20 acertos; quem reprova pode tentar novamente sem limite de tentativas, e a segunda tentativa pode ser sem cobrança adicional. A aprovação leva à Permissão para Dirigir por um ano. O CTB impede a CNH definitiva se o permissionário cometer infração grave ou gravíssima, ou reincidir em média. Pela Resolução CONTRAN nº 1.020/2025, porém, o documento é expedido automaticamente ao fim do ano enquanto não houver decisão administrativa definitiva sobre a infração; se ela confirmar uma infração impeditiva, a CNH é cancelada de ofício e o interessado reinicia o processo.</p><p><strong>Exceção temporária de 2026:</strong> a Resolução nº 1.033/2026 aprovou prorrogação excepcional para CNH e ACC com vencimento entre 5 de junho e 8 de dezembro de 2026. É uma medida com janela definida, não uma extensão geral da validade dos documentos.</p><p><strong>Para guardar:</strong> curso não é exame; aprovação não é ainda CNH definitiva; e prazo excepcional não muda a regra permanente.</p></section>",
+      "references": "CTB arts. 147–148; Res. 1.020/2025; Lei 9.503/1997."
+    },
+    {
+      "id": "ctb-27-cap-03",
+      "title": "Condutores estrangeiros e reconhecimento documental",
+      "html": "<section><h3>Condutor estrangeiro e validade do documento</h3><p>Uma habilitação estrangeira pode ser reconhecida no Brasil conforme tratado e regras do CONTRAN. A análise depende do país emissor, validade e categoria do documento, identidade do condutor e prazo de permanência no Brasil. Não há conversão automática para CNH brasileira nem validade ilimitada.</p><p>A Resolução nº 1.020/2025 consolidou também o reconhecimento de documentos estrangeiros. O prazo e as condições precisam ser conferidos pela regra aplicável ao país e ao tipo de documento. Pelo art. 102 da resolução, quem está amparado por convenção, acordo ou reciprocidade pode dirigir por até 180 dias contados da entrada no Brasil, respeitada a validade do documento; depois disso, para continuar a dirigir, precisa fazer os exames para obter a CNH. O art. 103 trata da troca de habilitação não reconhecida, mediante aprovação nos exames. Se o documento estiver vencido, suspenso ou não habilitar para a categoria do veículo, ele não autoriza a condução.</p><p><strong>Para guardar:</strong> reconhecer documento para dirigir não é o mesmo que convertê-lo em CNH brasileira.</p></section>",
+      "references": "CTB art. 142; Res. 1.020/2025; Convenção de Viena sobre Trânsito Viário; índice oficial CONTRAN."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-27-cap-01",
+      "title": "1. Formação inicial e categorias",
+      "html": "<section><h3>Formação inicial e categorias</h3><p>CTB arts. 140–160 estabelecem processo e categorias. A Res. 1.020/2025 atualiza formação, aprendizagem, exames e expedição de documentos, substituindo o regime da Res. 789/20 por sucessão normativa. É essencial aplicar suas disposições de vigência e transição sem tratar regras anteriores como atuais. Categoria A abrange veículos motorizados de duas ou três rodas; B, em regra, veículos até 3.500 kg e oito lugares além do motorista; C, D e E seguem requisitos de carga, passageiros e combinações do art. 143. A Lei nº 15.503/2026 criou, no art. 143, § 2º-A, do CTB, exceção específica para a categoria B: veículos elétricos ou híbridos de tração predominantemente elétrica até 4.250 kg de PBT, sujeitos aos critérios adicionais que o CONTRAN estabelecer. O enquadramento deve considerar PBT, lotação e unidade acoplada.</p></section><section data-audit-module=\"27\" data-audit-part=\"0\"><h4>Requisitos legais de acesso à habilitação</h4><p>O art. 140 do CTB exige que o candidato seja penalmente imputável, saiba ler e escrever e possua Carteira de Identidade ou equivalente; a inscrição no CPF é requisito do art. 17, IV, da Res. CONTRAN 1.020/2025, não do CTB. A abertura e tramitação do processo passaram a seguir a Res. CONTRAN 1.020/2025, que substituiu o regime geral da Res. 789/2020; atos antigos sobre cursos e carga horária não podem ser repetidos sem verificar revogações, regras de transição e comandos da nova resolução.</p><p>A Res. 1.020/2025 estrutura aprendizagem e formação, exames, emissão de ACC/CNH, instrutores, modalidades e prontuário. No estudo de prova, separe: requisitos legais do candidato (CTB), opções e procedimentos de formação (resolução), decisão clínica/psicológica e registro sistêmico (Renach). A disponibilidade em plataforma digital não altera os requisitos substantivos que permanecem no CTB.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 140–143, 147–148</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf\">Res. CONTRAN 1.020/2025</a>.</p></section>",
+      "references": "CTB arts. 140–160; Res. 1.020/2025 e anexos; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-27-cap-02",
+      "title": "2. Exames, aprendizagem e Permissão para Dirigir",
+      "html": "<section><h3>Exames, aprendizagem e Permissão para Dirigir</h3><p>Os arts. 147 e 148 do CTB tratam dos exames, validade e Permissão para Dirigir. Na Res. 1.020/2025, o curso teórico não tem carga horária mínima previamente definida; deve seguir conteúdo didático e diretrizes nacionais. O exame teórico exige no mínimo 20 acertos; novas tentativas não têm limite e a segunda tentativa pode ocorrer sem taxa adicional. Para CNH A/B, há pelo menos duas horas de aulas práticas por categoria; para ACC, dispensam-se essas aulas, sem dispensar o exame correspondente. O candidato aprovado recebe PPD por um ano, observadas as condições do CTB para obter a definitiva.</p></section><section data-audit-module=\"27\" data-audit-part=\"1\"><h4>Etapas e documentos do processo</h4><p>O requerente inicia processo para ACC ou categoria de CNH; segue o curso de formação no formato admitido, realiza avaliação teórica, aprendizagem prática e exame de direção conforme a Res. 1.020/2025 e normas complementares. A aprovação gera Permissão para Dirigir por um ano nas categorias A/B/ACC. Não confundir conclusão do curso com aprovação nos exames ou expedição do documento. O candidato deve receber previamente os requisitos de conclusão e as condições da modalidade de formação.</p><p>A regra do CTB para a PPD continua: infração grave ou gravíssima, ou reincidência em infração média, impede a habilitação definitiva. A Resolução CONTRAN nº 1.020/2025 detalha o momento da consequência: ao fim do período, a CNH ou ACC é expedida automaticamente mesmo que ainda não exista decisão administrativa definitiva sobre a infração; se decisão definitiva posterior confirmar a infração impeditiva, o órgão cancela o documento de ofício e o interessado deve reiniciar integralmente o processo. Portanto, notificação ainda em análise não equivale a decisão definitiva, mas também não elimina o efeito se a infração for confirmada. A Res. CONTRAN nº 1.033/2026 aprovou uma prorrogação excepcional de validade para CNH/ACC com vencimento entre 05/06 e 08/12/2026; é regra temporal específica, não prorrogação geral.</p><p><strong>Referências oficiais:</strong> Res. CONTRAN 1.020/2025, arts. 20–21, 31–42; Res. 1.033/2026; CTB, arts. 148 e 148-A; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf\">Res. CONTRAN 1.020/2025 e anexos</a>.</p></section>",
+      "references": "CTB arts. 147–148; Res. 1.020/2025; Lei 9.503/1997."
+    },
+    {
+      "id": "ctb-27-cap-03",
+      "title": "3. Condutores estrangeiros e reconhecimento documental",
+      "html": "<section><h3>Condutores estrangeiros e reconhecimento documental</h3><p>Art. 142 e regras de reconhecimento internacional são complementados pela Res. 1.020/25, que consolida procedimentos para habilitação e condutores estrangeiros e substitui atos anteriores, inclusive Res. 933/22 no âmbito por ela tratado. Conferir país de origem, convenção aplicável, prazo de permanência, validade do documento, categoria e eventual necessidade de tradução/registro. A fiscalização deve verificar autenticidade e correspondência, sem exigir conversão quando o regime de reconhecimento ainda permite condução.</p></section><section data-audit-module=\"27\" data-audit-part=\"2\"><h4>Condutor habilitado no exterior</h4><p>A habilitação estrangeira não se converte automaticamente em CNH brasileira. A análise considera reciprocidade/convenção internacional, país emissor, validade do documento, categoria equivalente, permanência no Brasil e eventual tradução/registro exigido pela norma. O reconhecimento de habilitação estrangeira está nos arts. 101 a 106 da Res. 1.020/2025. Pelo art. 102, o condutor oriundo de país estrangeiro e nele habilitado, penalmente imputável no Brasil, pode dirigir quando amparado por convenções ou acordos internacionais ratificados (ou pela reciprocidade) no prazo máximo de 180 dias, contados da entrada no território brasileiro e respeitada a validade da habilitação de origem; deve portar a carteira estrangeira válida, a Permissão Internacional para Dirigir quando o documento for de Parte da Convenção de Viena de 1968, documento de identificação e prova da data de entrada no País. Após os 180 dias de estada regular, para continuar a dirigir ele deve fazer os exames de aptidão física e mental e a avaliação psicológica (art. 147 do CTB) com vistas à CNH. O art. 103 trata da habilitação não reconhecida: a troca pela CNH exige aprovação nos exames de aptidão física e mental, avaliação psicológica e de direção veicular. Vencida ou incompatível a condição, aplica-se o regime brasileiro de habilitação.</p><p>Na fiscalização, conferir documento original ou formato verificável, identidade do condutor, categoria do veículo e prazo de permanência. Não exigir tradução juramentada de modo automático sem previsão aplicável; também não aceitar documento vencido, suspenso ou que não habilite para a categoria conduzida.</p><p><strong>Referências oficiais:</strong> CTB, arts. 140, 142 e 159; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf\">Res. CONTRAN 1.020/2025</a> e tratados/convenções incorporados ao direito brasileiro.</p></section>",
+      "references": "CTB art. 142; Res. 1.020/2025; Convenção de Viena sobre Trânsito Viário; índice oficial CONTRAN."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M27",
+    "items": [
+      {
+        "id": "ctb-27-check-1",
+        "prompt": "Por que ACC não equivale à categoria A?",
+        "answer": "ACC habilita condução de ciclomotor; categoria A abrange veículo motorizado de duas ou três rodas conforme CTB. Classificação técnica determina documento."
+      },
+      {
+        "id": "ctb-27-check-2",
+        "prompt": "Quais fatos impedem a CNH definitiva após a PPD?",
+        "answer": "Cometer infração grave ou gravíssima, ou reincidir em infração média durante o período probatório de um ano, conforme art. 148, §3º."
+      },
+      {
+        "id": "ctb-27-check-3",
+        "prompt": "O que verificar ao fiscalizar habilitação estrangeira?",
+        "answer": "País/regime internacional aplicável, validade, prazo de permanência, categoria e requisitos de reconhecimento ou conversão do CTB e Res. 1.020/2025."
+      }
+    ]
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m27-rg-01",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-01",
+        "subject": "Requisitos do candidato",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Para iniciar a formação, a Resolução 1.020/2025 exige do candidato que seja penalmente imputável, saiba ler e escrever, possua documento de identificação reconhecido por lei e esteja inscrito no CPF.",
+        "answer": true,
+        "comment": "Certo. O art. 17 da Resolução CONTRAN nº 1.020/2025 lista esses quatro requisitos, verificados ao longo do processo de formação. No CTB, o art. 140 exige ser penalmente imputável, saber ler e escrever e possuir Carteira de Identidade ou equivalente; o CPF vem da resolução.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 17, I a IV; CTB, art. 140, I a III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 17, I a IV; CTB, art. 140, I a III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-rg-02",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-01",
+        "subject": "Categoria B",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um motorista quer saber o que a categoria B permite conduzir, em regra. Pelo CTB, ela abrange veículo motorizado, fora da categoria A, de PBT de até 4.500 kg e lotação de até oito lugares, excluído o do motorista.",
+        "answer": false,
+        "comment": "Errado. O art. 143, II, do CTB fixa para a categoria B o PBT que não exceda 3.500 kg (três mil e quinhentos quilogramas), e não 4.500 kg, com lotação de até oito lugares, excluído o motorista. Acima de 3.500 kg de PBT, em transporte de carga, é categoria C.",
+        "legalBasis": "CTB, art. 143, II e III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 143, II e III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-rg-03",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-01",
+        "subject": "Regime vigente de formação",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Uma pessoa abre processo de primeira habilitação no final de 2026. Esse processo é regido pela Resolução 789/2020, que continua sendo a norma de formação de condutores e não foi substituída.",
+        "answer": false,
+        "comment": "Errado. A Resolução CONTRAN nº 1.020/2025, publicada em 09/12/2025 e em vigor na data da publicação (art. 142), revogou expressamente a Resolução nº 789/2020 (art. 140, IV). É a norma que hoje disciplina a aprendizagem, a habilitação e a expedição dos documentos.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, arts. 1º, 140, IV, e 142.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, arts. 1º, 140, IV, e 142.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-rg-04",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-01",
+        "subject": "Categoria B e veículos elétricos",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Segundo o CTB, condutores da categoria B são autorizados a conduzir veículo de propulsão elétrica ou híbrida com tração predominantemente elétrica, com PBT de até 4.250 kg, observados critérios adicionais do Contran.",
+        "answer": true,
+        "comment": "Certo. O art. 143, § 2º-A, do CTB, incluído pela Lei nº 15.503/2026, autoriza a categoria B a conduzir veículo a motor de propulsão elétrica ou híbrida com tração predominantemente elétrica de até 4.250 kg de PBT, observados eventuais critérios adicionais do Contran.",
+        "legalBasis": "CTB, art. 143, § 2º-A (Lei nº 15.503/2026).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 143, § 2º-A (Lei nº 15.503/2026).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-rg-05",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Validade da Permissão para Dirigir",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O candidato aprovado no exame de direção veicular recebe a Permissão para Dirigir, documento provisório cuja validade é de um ano, contado da data de sua expedição.",
+        "answer": true,
+        "comment": "Certo. O art. 4º, § 5º, e o art. 49 da Resolução CONTRAN nº 1.020/2025 fixam a validade da Permissão para Dirigir em um ano, contado da expedição, em harmonia com o art. 148, § 2º, do CTB.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, arts. 4º, §§ 1º e 5º, e 49; CTB, art. 148, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, arts. 4º, §§ 1º e 5º, e 49; CTB, art. 148, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-rg-06",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Carga horária do curso teórico",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Pela Resolução 1.020/2025, o curso teórico para obtenção da CNH ou da ACC está sujeito a uma carga horária mínima pré-definida de quarenta e cinco horas, qualquer que seja a modalidade.",
+        "answer": false,
+        "comment": "Errado. O art. 21 da Resolução CONTRAN nº 1.020/2025 diz que os cursos teóricos não estão sujeitos à carga horária mínima pré-definida, podendo duração e estrutura ser livremente estabelecidas pela entidade, observado o conteúdo didático-pedagógico fixado pela União.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 21, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 21, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-rg-07",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "ACC: aulas práticas e exame",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "No processo exclusivo de obtenção da Autorização para Conduzir Ciclomotor, as aulas práticas são dispensadas, mas o candidato faz o exame de direção veicular após o registro da aprovação nos exames teóricos.",
+        "answer": true,
+        "comment": "Certo. O art. 35, §§ 4º e 5º, da Resolução CONTRAN nº 1.020/2025 prevê que as aulas práticas são obrigatórias para a CNH e dispensadas apenas no processo da ACC, em que o exame de direção ocorre após o registro da aprovação nos exames teóricos.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, arts. 35, §§ 4º e 5º, e 41, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, arts. 35, §§ 4º e 5º, e 41, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-rg-08",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Infração durante a Permissão para Dirigir",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O condutor cometeu infração grave durante a Permissão para Dirigir e a penalidade foi confirmada em decisão administrativa definitiva. Ele apenas aguarda mais um ano de Permissão, sem precisar reiniciar o processo de habilitação.",
+        "answer": false,
+        "comment": "Errado. Pelo art. 51, §§ 1º e 2º, da Resolução CONTRAN nº 1.020/2025, confirmada em decisão administrativa definitiva a infração impeditiva (grave, gravíssima ou reincidência em média), a CNH é cancelada de ofício e o candidato, se ainda quiser a CNH, deve reiniciar integralmente o processo de habilitação. O art. 148, § 4º, do CTB também obriga a reiniciar todo o processo.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 51, §§ 1º e 2º; CTB, art. 148, §§ 3º e 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 51, §§ 1º e 2º; CTB, art. 148, §§ 3º e 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-rg-09",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-03",
+        "subject": "Prazo do condutor estrangeiro",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Condutor estrangeiro habilitado em seu país pode dirigir no Brasil, amparado por convenção, acordo ou reciprocidade, pelo prazo máximo de cento e oitenta dias, respeitada a validade da habilitação de origem.",
+        "answer": true,
+        "comment": "Certo. O art. 102 da Resolução CONTRAN nº 1.020/2025 admite a condução por até 180 dias, contados da data de entrada no território brasileiro (§ 1º), respeitada a validade da habilitação de origem, desde que o condutor seja penalmente imputável no Brasil.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 102, caput e § 1º; CTB, art. 142.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 102, caput e § 1º; CTB, art. 142.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-rg-10",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-03",
+        "subject": "Estrangeiro após 180 dias",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Após os cento e oitenta dias de estada regular, o estrangeiro que queira continuar a dirigir tem a habilitação de origem convertida automaticamente em CNH, sem novos exames.",
+        "answer": false,
+        "comment": "Errado. O art. 102, § 4º, da Resolução CONTRAN nº 1.020/2025 exige que ele se submeta aos exames de aptidão física e mental e à avaliação psicológica, nos termos do art. 147 do CTB, respeitada sua categoria, com vistas à obtenção da CNH. Não há conversão automática.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 102, § 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 102, § 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m27-cc-01",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-01",
+        "subject": "Mudança para a categoria C",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Para a mudança para a categoria C, o condutor deve estar habilitado há, no mínimo, um ano na categoria B e não ter cometido mais de uma infração gravíssima nos últimos doze meses.",
+        "answer": true,
+        "comment": "Certo. O art. 53, I, da Resolução CONTRAN nº 1.020/2025 traz esses requisitos, que reproduzem o art. 143, § 1º, do CTB: um ano de habilitação na categoria B e não mais de uma infração gravíssima nos últimos 12 meses.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 53, I; CTB, art. 143, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 53, I; CTB, art. 143, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-cc-02",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-01",
+        "subject": "Mudança para a categoria E",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para mudar para a categoria E, o condutor deve ser maior de vinte e um anos, não ter mais de uma infração gravíssima nos últimos doze meses e estar habilitado há pelo menos dois anos na categoria B.",
+        "answer": false,
+        "comment": "Errado. O art. 53, II, b, da Resolução CONTRAN nº 1.020/2025 exige, para a categoria E, habilitação há no mínimo um ano na categoria C. Os dois anos na categoria B valem para a categoria D, alternativamente a um ano na categoria C (art. 53, II, a).",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 53, II, a e b; CTB, art. 145, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 53, II, a e b; CTB, art. 145, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-cc-03",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-01",
+        "subject": "Características do ciclomotor",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A ACC destina-se ao condutor de ciclomotor, de duas ou três rodas, com motor de combustão de até 50 cm³ ou elétrico de até 4 kW, e velocidade máxima de fabricação de até 60 km/h.",
+        "answer": false,
+        "comment": "Errado. O art. 4º, § 2º, da Resolução CONTRAN nº 1.020/2025 limita a velocidade máxima de fabricação do ciclomotor a 50 km/h (cinquenta quilômetros por hora). A cilindrada de até 50 cm³ e a potência elétrica de até 4 kW estão corretas.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 4º, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 4º, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-cc-04",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-01",
+        "subject": "Rebaixamento de categoria",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Condutor da categoria E pede rebaixamento para a B. Ficam dispensados os exames de aptidão física e mental, o curso especializado prático e o exame de direção, além do exame toxicológico de larga janela.",
+        "answer": true,
+        "comment": "Certo. No rebaixamento ficam dispensadas as etapas do art. 52, II a IV (aptidão física e mental, curso especializado prático e exame de direção) e, se o rebaixamento for para a categoria B, também o exame toxicológico do inciso I, conforme o art. 54, §§ 1º e 2º, da Resolução CONTRAN nº 1.020/2025.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, arts. 52 e 54, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, arts. 52 e 54, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-cc-05",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Aprovação no exame teórico",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O exame teórico tem trinta questões e exige no mínimo vinte acertos. Quem reprova pode repetir sem limite de tentativas, e a segunda tentativa pode ser feita sem cobrança de taxas adicionais.",
+        "answer": true,
+        "comment": "Certo. O art. 33, § 1º, da Resolução CONTRAN nº 1.020/2025 prevê trinta questões. O art. 34 exige aproveitamento mínimo de vinte acertos, sem limite de novas tentativas, e a segunda tentativa pode ocorrer sem taxas adicionais (§ 1º).",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, arts. 33, § 1º, e 34, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, arts. 33, § 1º, e 34, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-cc-06",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Duração do exame teórico",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A duração do exame teórico é de, no mínimo, uma hora, e a norma determina que seja triplicada para candidatos com dislexia, TDAH ou transtorno do espectro autista.",
+        "answer": false,
+        "comment": "Errado. O art. 33, § 2º, da Resolução CONTRAN nº 1.020/2025 fixa duração mínima de uma hora, obrigatoriamente DOBRADA, e não triplicada, para candidatos com dislexia, transtorno do déficit de atenção com hiperatividade (TDAH) ou transtorno do espectro autista (TEA).",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 33, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 33, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-cc-07",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Nota do exame de direção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "No exame de direção, o candidato começa com zero ponto; cada infração soma um ponto multiplicado pelo peso (leve 1, média 2, grave 4, gravíssima 6), e a aprovação exige nota não superior a dez pontos.",
+        "answer": true,
+        "comment": "Certo. O art. 45 da Resolução CONTRAN nº 1.020/2025 estabelece o início em zero ponto e os pesos 1, 2, 4 e 6 para infrações leve, média, grave e gravíssima, e o art. 47 exige nota atribuída não superior a dez pontos para aprovação.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, arts. 45, § 1º, e 47, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, arts. 45, § 1º, e 47, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-cc-08",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Prorrogação excepcional de 2026",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A Resolução 1.033/2026 prorrogou, em caráter excepcional, a validade da ACC e da CNH com vencimento entre 1º de junho e 31 de dezembro de 2026, medida que não é uma extensão geral de validade.",
+        "answer": false,
+        "comment": "Errado. O art. 1º da Resolução CONTRAN nº 1.033/2026 aprova a Deliberação nº 279/2026 e prorroga excepcionalmente a validade da ACC e da CNH com vencimento no período de 5 de junho a 8 de dezembro de 2026. A janela é delimitada e não altera as regras gerais de renovação.",
+        "legalBasis": "Resolução CONTRAN nº 1.033/2026, art. 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.033/2026, art. 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-cc-09",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-03",
+        "subject": "Brasileiro habilitado no exterior",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Ao brasileiro habilitado no exterior aplicam-se as regras dos arts. 102 ou 103, desde que comprove residência normal no país estrangeiro por período não inferior a seis meses na época da expedição da habilitação.",
+        "answer": true,
+        "comment": "Certo. O art. 104 da Resolução CONTRAN nº 1.020/2025 exige comprovação de residência normal no exterior por período não inferior a seis meses ao tempo da expedição, mediante atestado, declaração ou certidão da autoridade consular brasileira (§ 1º).",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 104, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 104, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-cc-10",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-03",
+        "subject": "Documentos do condutor estrangeiro",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O estrangeiro que dirige no Brasil amparado por convenção ou reciprocidade, nos primeiros cento e oitenta dias, está dispensado de portar documento que comprove a data de entrada no País.",
+        "answer": false,
+        "comment": "Errado. O art. 102, § 3º, da Resolução CONTRAN nº 1.020/2025 manda portar a habilitação estrangeira válida, a Permissão Internacional para Dirigir quando emitida por Parte da Convenção de Viena, documento de identificação e documento que comprove a data de entrada no País.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 102, § 3º, I a IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 102, § 3º, I a IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 140 a 143 (requisitos, regulamentação, reconhecimento de habilitação estrangeira e categorias)",
+      "text": "Art. 140. A habilitação para conduzir veículo automotor será apurada por meio de exames que deverão ser realizados no órgão ou entidade executivos do Estado ou do Distrito Federal, do domicílio ou residência do candidato, ou na sede estadual ou distrital do próprio órgão, e o condutor deverá preencher os seguintes requisitos: (Redação dada pela Lei nº 14.599, de 2023) I - ser penalmente imputável; II - saber ler e escrever; III - possuir Carteira de Identidade ou equivalente. Parágrafo único. As informações do candidato à habilitação serão cadastradas no RENACH. Art. 141. O processo de habilitação e as normas relativas à aprendizagem para conduzir veículos automotores e à autorização para conduzir ciclomotores serão regulamentados pelo Contran. (Redação dada pela Lei nº 14.599, de 2023) § 1º A autorização para conduzir veículos de propulsão humana e de tração animal ficará a cargo dos Municípios. § 2º (VETADO) Art. 142. O reconhecimento de habilitação obtida em outro país está subordinado às condições estabelecidas em convenções e acordos internacionais e às normas do CONTRAN. Art. 143. Os candidatos poderão habilitar-se nas categorias de A a E, obedecida a seguinte gradação: I - Categoria A - condutor de veículo motorizado de duas ou três rodas, com ou sem carro lateral; II - Categoria B - condutor de veículo motorizado, não abrangido pela categoria A, cujo peso bruto total não exceda a três mil e quinhentos quilogramas e cuja lotação não exceda a oito lugares, excluído o do motorista; III - Categoria C - condutor de veículo abrangido pela categoria B e de veículo motorizado utilizado em transporte de carga cujo peso bruto total exceda a 3.500 kg (três mil e quinhentos quilogramas); (Redação dada pela Lei nº 14.440, de 2022) IV - Categoria D - condutor de veículo abrangido pelas categorias B e C e de veículo motorizado utilizado no transporte de passageiros cuja lotação exceda a 8 (oito) lugares, excluído o do motorista; (Redação dada pela Lei nº 14.440, de 2022) V - Categoria E - condutor de combinação de veículos em que a unidade tratora se enquadre nas categorias B, C ou D e cuja unidade acoplada, reboque, semirreboque, trailer ou articulada tenha 6.000 kg (seis mil quilogramas) ou mais de peso bruto total, ou cuja lotação exceda a 8 (oito) lugares. (Redação dada pela Lei nº 12.452, de 2011) § 1º Para habilitar-se na categoria C, o condutor deverá estar habilitado no mínimo há 1 (um) ano na categoria B e não ter cometido mais de uma infração gravíssima nos últimos 12 (doze) meses. (Redação dada pela Lei nº 14.440, de 2022) § 2º São os condutores da categoria B autorizados a conduzir veículo automotor da espécie motor-casa, definida nos termos do Anexo I deste Código, cujo peso não exceda a 6.000 kg (seis mil quilogramas), ou cuja lotação não exceda a 8 (oito) lugares, excluído o do motorista. (Incluído pela Lei nº 12.452, de 2011) § 2º-A. São os condutores da categoria B autorizados a conduzir veículo a motor de propulsão elétrica ou híbrida com tração predominantemente elétrica com peso bruto total de até 4.250 kg (quatro mil, duzentos e cinquenta quilogramas), observados eventuais critérios adicionais dispostos em regulamento do Contran. (Incluído pela Lei nº 15.503, de 2026) § 3º Aplica-se o disposto no inciso V ao condutor da combinação de veículos com mais de uma unidade tracionada, independentemente da capacidade de tração ou do peso bruto total. (Renumerado pela Lei nº 12.452, de 2011) § 4º Respeitada a capacidade máxima de tração da unidade tratora, os condutores das categorias B, C e D podem conduzir combinação de veículos cuja unidade tratora se enquadre na respectiva categoria de habilitação e cuja unidade acoplada, reboque, semirreboque, trailer ou articulada tenha menos de 6.000 kg (seis mil quilogramas) de peso bruto total, e cuja lotação não exceda a 8 (oito) lugares. (Incluído pela Lei nº 14.440, de 2022)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 143, § 2º-A: incluído pela Lei nº 15.503/2026 (categoria B para veículo elétrico ou híbrido de tração predominantemente elétrica, PBT até 4.250 kg).",
+        "Art. 140: redação dada pela Lei nº 14.599/2023; art. 143, III, IV e § 1º: redação dada pela Lei nº 14.440/2022."
+      ]
+    },
+    {
+      "article": "CTB, art. 145 e art. 148, caput e §§ 1º a 4º (categorias D e E; Permissão para Dirigir)",
+      "text": "Art. 145. Para habilitar-se nas categorias D e E ou para conduzir veículo de transporte coletivo de passageiros, de escolares, de emergência ou de produto perigoso, o candidato deverá preencher os seguintes requisitos: I - ser maior de vinte e um anos; II - estar habilitado: a) no mínimo há dois anos na categoria B, ou no mínimo há um ano na categoria C, quando pretender habilitar-se na categoria D; e b) no mínimo há um ano na categoria C, quando pretender habilitar-se na categoria E; III - não ter cometido mais de uma infração gravíssima nos últimos 12 (doze) meses; (Redação dada pela Lei nº 14.071, de 2020) IV - ser aprovado em curso especializado e em curso de treinamento de prática veicular em situação de risco, nos termos da normatização do CONTRAN. Parágrafo único. A participação em curso especializado previsto no inciso IV independe da observância do disposto no inciso III. (Incluído pela Lei nº 12.619, de 2012) § 2º (VETADO). (Incluído pela Lei nº 13.154, de 2015) Art. 148. Os exames de habilitação, exceto os de direção veicular, poderão ser aplicados por entidades públicas ou privadas credenciadas pelo órgão executivo de trânsito dos Estados e do Distrito Federal, de acordo com as normas estabelecidas pelo CONTRAN. § 1º A formação de condutores deverá incluir, obrigatoriamente, curso de direção defensiva e de conceitos básicos de proteção ao meio ambiente relacionados com o trânsito. § 2º Ao candidato aprovado será conferida Permissão para Dirigir, com validade de um ano. § 3º A Carteira Nacional de Habilitação será conferida ao condutor no término de um ano, desde que o mesmo não tenha cometido nenhuma infração de natureza grave ou gravíssima ou seja reincidente em infração média. § 4º A não obtenção da Carteira Nacional de Habilitação, tendo em vista a incapacidade de atendimento do disposto no parágrafo anterior, obriga o candidato a reiniciar todo o processo de habilitação.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.020/2025, arts. 12, 17, 21, 34 e 38 (etapas, requisitos, curso teórico, exame teórico e aulas práticas)",
+      "text": "Art. 12. O processo de obtenção da CNH ou da Autorização para Conduzir Ciclomotor constitui-se das seguintes etapas: I - requerimento para início do processo; II - realização do curso teórico; III - abertura do formulário Renach e coleta dos dados biométricos; IV - realização da avaliação psicológica; V - realização dos exames de aptidão física e mental; VI - realização do exame teórico; VII - realização das aulas práticas de direção veicular; VIII - realização do exame de direção veicular; IX - expedição da Permissão para Dirigir; e X - expedição da CNH ou da Autorização para Conduzir Ciclomotor. [...] Art. 17. O condutor deverá preencher os seguintes requisitos, que serão verificados ao longo do processo de formação: I - ser penalmente imputável; II - saber ler e escrever; III - possuir documento de identificação reconhecido por Lei; e IV - estar inscrito no Cadastro de Pessoas Físicas - CPF. Parágrafo único. Os requisitos de que trata o caput serão verificados pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal na etapa de abertura do formulário Renach e coleta dos dados biométricos. [...] Art. 21. Os cursos teóricos destinados ao processo de obtenção da CNH ou da Autorização para Conduzir Ciclomotor não estão sujeitos à carga horária mínima pré-definida, podendo sua duração e estrutura ser livremente estabelecidas pelos órgãos ou entidades de que trata o art. 20, desde que observem o conteúdo didático-pedagógico e as diretrizes fixadas pelo órgão máximo executivo de trânsito da União. [...] Art. 34. Para aprovação nos exames teóricos, o candidato deverá alcançar aproveitamento mínimo de vinte acertos. § 1º O candidato reprovado nos exames teóricos poderá submeter-se a novas avaliações, sem limitação de tentativas, até obter aprovação, sendo que a segunda tentativa poderá ser realizada sem a cobrança de taxas adicionais. [...] Art. 38. O curso de aulas práticas de direção veicular deverá observar carga horária mínima de duas horas, podendo ser cumprida de forma contínua ou fracionada, observado o disposto no art. 35, §§ 4º e 5º.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Publicada no DOU de 09/12/2025 e em vigor na data da publicação (art. 142).",
+        "Revogou, entre outras, as Resoluções CONTRAN nº 789/2020, 933/2022 e 1.001/2023 (art. 140)."
+      ]
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.020/2025, arts. 49 a 51 e 53 (Permissão para Dirigir, expedição da CNH e mudança de categoria)",
+      "text": "Art. 49. A Permissão para Dirigir terá validade de um ano, contado da data de expedição do documento. Parágrafo único. Durante o período de que trata o caput, o condutor não poderá cometer infrações de trânsito de natureza grave ou gravíssima ou ser reincidente em infrações de trânsito de natureza média. Seção X Da expedição da CNH ou da Autorização para Conduzir Ciclomotor Art. 50. A expedição da CNH ou da Autorização para Conduzir Ciclomotor ocorrerá de forma automática, em substituição à Permissão para Dirigir, após o término do prazo de validade de um ano, previsto no art. 49, sem necessidade de requerimento pelo condutor. § 1º A versão digital da CNH ou da Autorização para Conduzir Ciclomotor será expedida, armazenada e disponibilizada ao candidato pelo órgão máximo executivo de trânsito da União. § 2º A versão física da CNH ou da Autorização para Conduzir Ciclomotor será expedida pelo órgão ou entidade executivo de trânsito competente, e será produzida, personalizada e impressa por pessoas jurídicas autorizadas pelo órgão máximo executivo de trânsito da União. Art. 51. O cometimento de infração de natureza grave ou gravíssima, ou a reincidência em infração de natureza média, durante o período de validade da Permissão para Dirigir, não impede a expedição automática da CNH ou da Autorização para Conduzir Ciclomotor, enquanto não houver decisão administrativa definitiva quanto à penalidade aplicada. § 1º Sobrevindo decisão administrativa definitiva que confirme a infração impeditiva, a CNH ou a Autorização para Conduzir Ciclomotor será cancelada de ofício pelo órgão ou entidade executivo de trânsito competente, nos termos do art. 7º. § 2º Na hipótese prevista no § 1º, o candidato deverá reiniciar integralmente o processo de habilitação, caso ainda manifeste interesse em obter a CNH ou a Autorização para Conduzir Ciclomotor. [...] Art. 53. Para início do processo de mudança de categoria, os condutores interessados deverão preencher os seguintes requisitos: I - mudança para a categoria C: estar habilitado no mínimo há um ano na categoria B e não ter cometido mais de uma infração gravíssima nos últimos doze meses; ou II - mudança para as categorias D e E: ser maior de vinte e um anos, não ter cometido mais de uma infração gravíssima nos últimos doze meses e estar habilitado no mínimo: a) há dois anos na categoria B ou há um ano na categoria C, quando pretender habilitar-se na categoria D; ou b) há um ano na categoria C, quando pretender habilitar-se na categoria E.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.020/2025, arts. 101 a 103 (habilitações estrangeiras)",
+      "text": "Art. 101. O reconhecimento de habilitação obtida em outro país está subordinado às condições estabelecidas em convenções e acordos internacionais e ao disposto nesta resolução. Parágrafo único. Os acordos internacionais celebrados entre a República Federativa do Brasil e outros países prevalecerão sobre o disposto nesta Resolução, inclusive quanto às condições ou exigências próprias que estabelecerem para sua execução. Art. 102. O condutor de veículo automotor, oriundo de país estrangeiro e nele habilitado, desde que penalmente imputável no Brasil, poderá dirigir no território nacional quando amparado por convenções ou acordos internacionais, ratificados e aprovados pela República Federativa do Brasil e, igualmente, pela adoção do Princípio da Reciprocidade, no prazo máximo de cento e oitenta dias, respeitada a validade da habilitação de origem. § 1º O prazo a que se refere o caput iniciar-se-á a partir da data de entrada do condutor no âmbito territorial brasileiro. § 2º O órgão máximo executivo de trânsito da União informará aos demais órgãos ou entidades do Sistema Nacional de Trânsito a que países se aplica o disposto neste artigo. § 3º O condutor de que trata o caput deverá portar: I - carteira de habilitação estrangeira, dentro do prazo de validade; II - Permissão Internacional para Dirigir acompanhada da carteira de habilitação estrangeira, válidas, quando se tratar de documentos expedidos por Parte Contratante da Convenção de Viena sobre Trânsito Viário de 1968; III - documento de identificação; e IV - documento que comprove a data de entrada no País, § 4º O condutor estrangeiro, após o prazo de cento e oitenta dias de estada regular no Brasil, pretendendo continuar a dirigir veículo automotor no âmbito territorial brasileiro, deverá submeter-se aos exames de aptidão física e mental e avaliação psicológica, nos termos do art. 147, do Código de Trânsito Brasileiro, respeitada a sua categoria, com vistas à obtenção da CNH. § 5º Na hipótese de mudança, adição de categoria ou inclusão de curso especializado deverá ser observado o disposto no Capítulo IV. § 6º O disposto nos §§ 1º ao 5º não terá caráter de obrigatoriedade aos diplomatas ou cônsules de carreira e àqueles a eles equiparados. Art. 103. O condutor de veículo automotor, oriundo de país estrangeiro e nele habilitado, em estada regular, desde que penalmente imputável no Brasil, detentor de habilitação não reconhecida pelo governo brasileiro, poderá dirigir no território nacional mediante a troca da sua habilitação de origem pela equivalente nacional junto ao órgão ou entidade executivo de trânsito dos Estados ou do Distrito Federal, após ser aprovado nos exames de aptidão física e mental, avaliação psicológica e de direção veicular, respeitada a sua categoria, com vista à obtenção da CNH.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.033/2026, arts. 1º e 2º (prorrogação excepcional de CNH e ACC)",
+      "text": "Art. 1º Esta Resolução aprova a Deliberação Contran nº 279, de 9 de setembro de 2026, que prorroga excepcionalmente o prazo de validade da Autorização para Conduzir Ciclomotor e da Carteira Nacional de Habilitação - CNH dos condutores cujos documentos tenham vencimento no período compreendido entre 5 de junho e 8 de dezembro de 2026. Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10332026.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Ato excepcional: abrange apenas documentos com vencimento de 5 de junho a 8 de dezembro de 2026; não altera os prazos gerais de renovação."
+      ]
+    }
+  ]
+}

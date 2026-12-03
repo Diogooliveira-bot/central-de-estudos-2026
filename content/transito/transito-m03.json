@@ -1,0 +1,582 @@
+{
+  "id": "ctb-03",
+  "uid": "transito-ctb-03",
+  "title": "Circulação, preferência e ultrapassagem",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "legal_pedagogical_reviewed_pending_global_validation",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "arts. 26 a 42 e 44 a 45; Anexo I"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "coverageMap": [
+      [
+        "26–28",
+        "cap-01"
+      ],
+      [
+        "29–33",
+        "cap-02"
+      ],
+      [
+        "34–41",
+        "cap-03"
+      ]
+    ],
+    "note": "O módulo corresponde aos arts. 26 a 41 do inventário. Arts. 42 a 45, inclusive preferência em cruzamentos, conversão diante de sinal vermelho e cruzamento bloqueado, pertencem ao M04. Anexo I auxilia a distinguir passagem de ultrapassagem."
+  },
+  "review": [
+    {
+      "id": "ctb-03-cap-01",
+      "title": "Deveres gerais e domínio do veículo",
+      "html": "O art. 26 vale para qualquer usuário: não crie perigo, obstáculo nem dano na via. Antes de sair, o condutor verifica os equipamentos obrigatórios e se há combustível suficiente. Durante a condução, deve manter domínio do veículo e atenção.<p><strong>Exemplo:</strong> entrar na rua saindo de uma garagem exige observar o fluxo e ceder passagem a quem já circula.</p><p><strong>Passo prático:</strong> olhar, avaliar o risco e agir sem surpreender os demais.</p><p><strong>Referências:</strong> CTB, arts. 26 a 28.</p>",
+      "references": [
+        "CTB, arts. 26 a 28."
+      ]
+    },
+    {
+      "id": "ctb-03-cap-02",
+      "title": "Regras de circulação, faixas e preferência",
+      "html": "<p>O art. 29 traz regras básicas: circular pela direita, respeitar as faixas e, em cruzamento sem sinalização, observar a preferência legal — fluxo que vem de rodovia, veículo que já está na rotatória e, nos demais casos, quem vem pela direita. A ultrapassagem de veículo em movimento é feita pela esquerda, salvo a exceção legal quando o veículo da frente sinaliza que vai entrar à esquerda.</p><p>Quem é ultrapassado também tem deveres: se estiver na faixa da esquerda, deve ir para a direita sem acelerar; se estiver nas demais faixas, permanece nela, também sem acelerar. Em fila de veículos lentos, deve haver espaço para que quem ultrapassa possa retornar com segurança (art. 30).</p><p>Ao passar por transporte coletivo parado embarcando ou desembarcando passageiros, reduza bastante a velocidade e esteja pronto para parar para proteger os pedestres (art. 31).</p><p>O CTB proíbe ultrapassar em situações de baixa visibilidade e risco, como curvas ou aclives sem visibilidade suficiente, passagem de nível, ponte, viaduto e travessia de pedestres em pista de duplo sentido e pista única; o art. 32 admite a exceção indicada por sinalização permissiva. Já o art. 33 proíbe ultrapassagem nas interseções e em suas proximidades, sem prever ali a mesma exceção.</p><p><strong>Exemplo:</strong> em um cruzamento sem placa, primeiro veja se um fluxo vem de rodovia ou se alguém já circula pela rotatória. Se dois veículos se aproximam pelas demais vias, a preferência é de quem vem pela direita. Ultrapassar junto ao cruzamento continua proibido.</p><p><strong>Referências:</strong> CTB, arts. 29 a 33; Anexo I (ultrapassagem).</p>",
+      "references": [
+        "CTB, arts. 29 a 33; Anexo I (ultrapassagem)."
+      ]
+    },
+    {
+      "id": "ctb-03-cap-03",
+      "title": "Manobras, conversões e segurança de usuários vulneráveis",
+      "html": "Toda mudança de faixa ou direção precisa ser segura e comunicada com antecedência. Para entrar na via, converter ou retornar, observe os demais e use a posição correta. O retorno deve ser feito nos locais apropriados ou sinalizados, ou onde haja segurança (arts. 37 e 39).<p><strong>Exemplo urbano:</strong> ao converter, o motorista precisa verificar a passagem de pedestres e ciclistas que cruzam a rua.</p><p><strong>Pegadinha:</strong> usar a seta informa a intenção, mas não dá preferência nem torna a manobra automaticamente segura.</p><p><strong>Referências:</strong> CTB, arts. 34 a 41.</p>",
+      "references": [
+        "CTB, arts. 34 a 41."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-03-cap-01",
+      "title": "Deveres gerais e domínio do veículo",
+      "html": "<p>O art. 26 impõe deveres gerais aos usuários das vias: abster-se de condutas perigosas ou que causem dano e não lançar, depositar ou abandonar objetos/substâncias que obstruam ou tornem perigoso o trânsito. O art. 27 atribui ao condutor uma verificação anterior à circulação: funcionamento dos equipamentos obrigatórios e combustível suficiente para chegar ao destino. O art. 28 impõe padrão contínuo de condução: domínio do veículo, atenção e cuidados indispensáveis à segurança.</p><p>A leitura distingue sujeito e momento. O art. 26 alcança pedestres, condutores e demais usuários; o art. 27 ocorre antes de colocar o veículo em circulação; o art. 28 vigora durante a direção. A consequência administrativa exige enquadramento próprio e prova dos elementos da infração, não uma associação automática com qualquer acidente.</p><p><strong>Caso:</strong> um veículo sai de lote lindeiro e ingressa na via sem observar o fluxo. A análise combina o dever geral do art. 28 com a regra específica de ingresso do art. 36, sem supor que a sinalização da manobra autoriza interromper o fluxo.</p><p><strong>Referências oficiais:</strong> CTB, arts. 26 a 28; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 26 a 28."
+      ]
+    },
+    {
+      "id": "ctb-03-cap-02",
+      "title": "Regras de circulação, faixas e preferência",
+      "html": "<p>O art. 29 fixa circulação pelo lado direito, ressalvadas exceções justificadas e sinalizadas. Em vias com várias faixas no mesmo sentido, a direita destina-se, em regra, aos veículos mais lentos e de maior porte, quando não houver faixa especial; a esquerda, a ultrapassagens e a veículos mais rápidos. O condutor mantém distância lateral e frontal de segurança conforme velocidade, local, circulação, veículo e condições climáticas.</p><p>Em interseção não sinalizada, o art. 29, III, estabelece: preferência do fluxo que vem de rodovia quando somente um fluxo provém dela; preferência de quem já circula na rotatória; nos demais casos, preferência do veículo que vem pela direita. A regra geral deve ser lida após verificar agente, semáforo e sinalização específica. Veículos de emergência e os de fiscalização/operação de trânsito têm prerrogativas funcionais nos termos do inciso VII e devem cumprir os requisitos de identificação e segurança; prioridade não significa condução sem cautela.</p><p>O art. 30 obriga quem percebe a intenção de ser ultrapassado a sair da faixa da esquerda para a direita sem acelerar; nas demais faixas, deve permanecer na sua faixa, também sem acelerar. Veículos lentos em fila mantêm espaço para permitir a reinserção segura de quem ultrapassa. O art. 31 exige reduzir a velocidade ou parar ao ultrapassar transporte coletivo parado para embarque ou desembarque, protegendo os pedestres. O art. 32 proíbe a ultrapassagem em pista única de duplo sentido nas curvas e aclives sem visibilidade suficiente, em passagens de nível, pontes, viadutos e travessias de pedestres; permite a exceção quando a sinalização autorizar. O art. 33 veda a manobra em interseções e suas proximidades.</p><p><strong>Quadro:</strong> cruzamento sem sinalização: (1) fluxo vindo de rodovia; (2) veículo que já circula pela rotatória; (3) veículo à direita nos demais casos. Antes de usar o quadro, descarte sinalização e regras especiais.</p><p><strong>Referências oficiais:</strong> CTB, arts. 29 a 33; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 29 a 33."
+      ]
+    },
+    {
+      "id": "ctb-03-cap-03",
+      "title": "Manobras, conversões e segurança de usuários vulneráveis",
+      "html": "<p>O art. 34 exige que, antes de iniciar qualquer manobra, o condutor se certifique de que pode realizá-la sem perigo aos demais usuários. O art. 35 exige sinalização clara e feita com antecedência. Os arts. 36 a 38 disciplinam ingresso e conversões: quem sai de lote lindeiro dá preferência a veículos e pedestres que já transitam na via; a posição para virar depende da direção pretendida e da sinalização; conversões devem preservar pedestres e ciclistas.</p><p>Nas vias urbanas, o art. 39 manda fazer o retorno nos locais determinados por sinalização ou apropriados e, ainda, em outros que ofereçam condições de segurança e fluidez, observadas as características da via, do veículo, o clima e a movimentação de pedestres e ciclistas. O art. 40 define o uso das luzes e situações de uso obrigatório; o art. 41 restringe buzina a toque breve em hipóteses legais de advertência. Esses comandos não autorizam escolher manobra insegura: os deveres de domínio e prudência permanecem.</p><p>Aqui, nos arts. 34 a 41, a análise concentra-se em segurança, posicionamento, sinalização, retorno, iluminação e buzina.</p><p><strong>Exemplo de fiscalização:</strong> numa conversão à direita que cruza ciclovia, registre a posição e a conduta do veículo e a circulação de bicicletas. A seta não elimina o dever de ceder passagem quando a regra aplicável assim exigir.</p><p><strong>Referências oficiais:</strong> CTB, arts. 34 a 41; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 34 a 41."
+      ]
+    }
+  ],
+  "reviewCheckItems": [
+    "Quais deveres dos arts. 26, 27 e 28 se aplicam a todos, antes da circulação e durante a condução?",
+    "Quais são os critérios de preferência em cruzamento sem sinalização e qual a ordem de análise?",
+    "O que o condutor deve fazer antes de iniciar e durante uma manobra?",
+    "Como o Anexo I diferencia passagem por outro veículo de ultrapassagem?",
+    "Quais circunstâncias dos arts. 32 e 33 proíbem ultrapassagem?"
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Quais deveres dos arts. 26, 27 e 28 se aplicam a todos, antes da circulação e durante a condução?",
+      "Quais são os critérios de preferência em cruzamento sem sinalização e qual a ordem de análise?",
+      "O que o condutor deve fazer antes de iniciar e durante uma manobra?",
+      "Como o Anexo I diferencia passagem por outro veículo de ultrapassagem?",
+      "Quais circunstâncias dos arts. 32 e 33 proíbem ultrapassagem?"
+    ],
+    "scope": "Revisão Guiada — M03"
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m03-rg-01",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-01",
+        "subject": "Verificações antes de circular",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Antes de colocar o veículo em circulação em via pública, o condutor deve verificar a existência e o bom funcionamento dos equipamentos de uso obrigatório e se há combustível suficiente para chegar ao destino.",
+        "answer": true,
+        "comment": "Certo. O art. 27 impõe ao condutor, antes de colocar o veículo em circulação nas vias públicas, verificar a existência e as boas condições de funcionamento dos equipamentos de uso obrigatório e assegurar-se de que há combustível suficiente para o trajeto.",
+        "legalBasis": "CTB, art. 27.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 27.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-rg-02",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-01",
+        "subject": "Domínio do veículo",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O dever de ter domínio do veículo e de dirigir com atenção só se impõe ao condutor em trechos de trânsito intenso; em via livre e reta, ele pode relaxar os cuidados.",
+        "answer": false,
+        "comment": "Errado. O art. 28 determina que o condutor tenha, a todo momento, domínio de seu veículo, dirigindo-o com atenção e cuidados indispensáveis à segurança do trânsito. A exigência é permanente e não depende do volume de tráfego.",
+        "legalBasis": "CTB, art. 28.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 28.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-rg-03",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-02",
+        "subject": "Ultrapassagem pela esquerda",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A ultrapassagem de outro veículo em movimento deve ser feita pela esquerda, salvo quando o veículo a ser ultrapassado estiver sinalizando o propósito de entrar à esquerda.",
+        "answer": true,
+        "comment": "Certo. O art. 29, IX, manda que a ultrapassagem de outro veículo em movimento seja feita pela esquerda, obedecida a sinalização regulamentar e as demais normas do Código, exceto quando o veículo a ser ultrapassado estiver sinalizando o propósito de entrar à esquerda.",
+        "legalBasis": "CTB, art. 29, IX.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 29, IX.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-rg-04",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-02",
+        "subject": "Preferência em local não sinalizado",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Em local não sinalizado, quando apenas um dos fluxos que se cruzam provém de rodovia, a preferência de passagem é do veículo que vier pela direita do condutor.",
+        "answer": false,
+        "comment": "Errado. Pelo art. 29, III, a, quando apenas um dos fluxos provém de rodovia, tem preferência aquele que estiver circulando por ela. A preferência do veículo que vem pela direita é regra residual, para os demais casos (alínea c).",
+        "legalBasis": "CTB, art. 29, III, a e c.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 29, III, a e c.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-rg-05",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-02",
+        "subject": "Condutor que vai ser ultrapassado",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um condutor percebe que o veículo que o segue pretende ultrapassá-lo. Se ele estiver na faixa da esquerda, deve deslocar-se para a faixa da direita, sem acelerar a marcha.",
+        "answer": true,
+        "comment": "Certo. O art. 30, I, determina que o condutor que perceber o propósito de ultrapassagem de quem o segue e estiver na faixa da esquerda desloque-se para a da direita, sem acelerar. Nas demais faixas (inciso II), mantém-se na sua, também sem acelerar.",
+        "legalBasis": "CTB, art. 30, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 30, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-rg-06",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-02",
+        "subject": "Ultrapassagem junto a transporte coletivo parado",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Ao ultrapassar um ônibus parado para embarque e desembarque de passageiros, o condutor pode manter a velocidade, desde que avise com a buzina para proteger os pedestres.",
+        "answer": false,
+        "comment": "Errado. O art. 31 exige que o condutor que pretende ultrapassar transporte coletivo parado, com embarque ou desembarque, reduza a velocidade, dirigindo com atenção redobrada, ou pare o veículo, com vistas à segurança dos pedestres. Buzinar não substitui a redução.",
+        "legalBasis": "CTB, art. 31.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 31.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-rg-07",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-02",
+        "subject": "Ultrapassagem em interseções",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Nas interseções e em suas proximidades, a ultrapassagem é permitida quando houver sinalização que a autorize, da mesma forma que ocorre nas pontes e viadutos de pista única de duplo sentido.",
+        "answer": false,
+        "comment": "Errado. O art. 33 proíbe a ultrapassagem nas interseções e suas proximidades sem prever exceção por sinalização. A exceção \"quando houver sinalização permitindo\" consta do art. 32, que trata de curvas, aclives, passagens de nível, pontes, viadutos e travessias de pedestres.",
+        "legalBasis": "CTB, arts. 32 e 33.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, arts. 32 e 33.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-rg-08",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-03",
+        "subject": "Indicação de manobra e preferência",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Ao acionar a luz indicadora de direção com antecedência para mudar de faixa, o condutor adquire preferência sobre os veículos que já circulam na faixa para a qual vai se deslocar.",
+        "answer": false,
+        "comment": "Errado. O art. 35 exige apenas que o condutor indique seu propósito, de forma clara e com antecedência, antes de manobra de deslocamento lateral. A sinalização não dá preferência; o art. 34 impõe ao condutor certificar-se de que pode manobrar sem perigo aos demais.",
+        "legalBasis": "CTB, arts. 34 e 35.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, arts. 34 e 35.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-rg-09",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-03",
+        "subject": "Dever de segurança na manobra",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O condutor que quer executar uma manobra deve certificar-se de que pode fazê-lo sem perigo para os demais usuários da via que o seguem, precedem ou vão cruzar com ele.",
+        "answer": true,
+        "comment": "Certo. O art. 34 determina que o condutor que queira executar uma manobra se certifique de que pode executá-la sem perigo para os demais usuários da via que o seguem, precedem ou vão cruzar com ele, considerando sua posição, direção e velocidade.",
+        "legalBasis": "CTB, art. 34.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 34.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-rg-10",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-03",
+        "subject": "Ingresso de lote lindeiro",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um veículo sai da garagem de um lote para ingressar numa via. O condutor deve dar preferência aos veículos e pedestres que já estejam transitando por ela.",
+        "answer": true,
+        "comment": "Certo. O art. 36 estabelece que o condutor que for ingressar numa via, procedente de um lote lindeiro a essa via, deverá dar preferência aos veículos e pedestres que por ela estejam transitando.",
+        "legalBasis": "CTB, art. 36.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 36.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m03-cc-01",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-01",
+        "subject": "Objetos e obstáculos na via",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Os usuários das vias devem abster-se de obstruir o trânsito ou torná-lo perigoso atirando, depositando ou abandonando na via objetos ou substâncias, ou nela criando qualquer outro obstáculo.",
+        "answer": true,
+        "comment": "Certo. O art. 26, II, impõe aos usuários das vias terrestres o dever de abster-se de obstruir o trânsito ou torná-lo perigoso, atirando, depositando ou abandonando na via objetos ou substâncias, ou nela criando qualquer outro obstáculo.",
+        "legalBasis": "CTB, art. 26, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 26, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-cc-02",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-01",
+        "subject": "Destinatários do art. 26",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Os deveres do art. 26 se dirigem exclusivamente aos condutores de veículos; pedestres e demais usuários da via não estão sujeitos a eles.",
+        "answer": false,
+        "comment": "Errado. O art. 26 fala em \"usuários das vias terrestres\", o que inclui pedestres, condutores e demais pessoas que utilizam a via. Todos devem abster-se de atos que constituam perigo ou obstáculo para o trânsito de veículos, pessoas ou animais.",
+        "legalBasis": "CTB, art. 26, caput e I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 26, caput e I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-cc-03",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-02",
+        "subject": "Uso do alarme e da iluminação intermitente",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Uma ambulância em deslocamento de rotina, sem nenhum atendimento de urgência em curso, pode manter acionados o alarme sonoro e a iluminação intermitente para avançar com mais rapidez no trânsito.",
+        "answer": false,
+        "comment": "Errado. O art. 29, VII, c, determina que o uso dos dispositivos de alarme sonoro e de iluminação intermitente somente pode ocorrer por ocasião da efetiva prestação de serviço de urgência. Fora dessa situação, a ambulância não goza das prerrogativas do inciso VII e deve circular como os demais veículos, sem usar os dispositivos.",
+        "legalBasis": "CTB, art. 29, VII, c.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 29, VII, c.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-cc-04",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-02",
+        "subject": "Responsabilidade entre usuários",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Respeitadas as normas de circulação, os veículos de maior porte são responsáveis pela segurança dos menores, os motorizados pelos não motorizados e, juntos, pela incolumidade dos pedestres.",
+        "answer": true,
+        "comment": "Certo. O art. 29, § 2º, estabelece, em ordem decrescente, que os veículos de maior porte serão sempre responsáveis pela segurança dos menores, os motorizados pelos não motorizados e, juntos, pela incolumidade dos pedestres, respeitadas as normas de circulação e conduta.",
+        "legalBasis": "CTB, art. 29, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 29, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-cc-05",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-02",
+        "subject": "Trânsito sobre passeios e acostamentos",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Para escapar de um congestionamento, o condutor pode trafegar pelo acostamento em baixa velocidade, desde que retorne à pista assim que houver espaço livre.",
+        "answer": false,
+        "comment": "Errado. O art. 29, V, admite o trânsito de veículos sobre passeios, calçadas e acostamentos somente para que se adentre ou se saia dos imóveis ou das áreas especiais de estacionamento. Usar o acostamento para evitar lentidão não está entre as hipóteses legais, ainda que em baixa velocidade.",
+        "legalBasis": "CTB, art. 29, V.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 29, V.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-cc-06",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-02",
+        "subject": "Transposição de faixas",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "As normas de ultrapassagem das alíneas a e b do inciso X e a e b do inciso XI do art. 29 aplicam-se à transposição de faixas, que pode ser feita tanto pela faixa da esquerda como pela da direita.",
+        "answer": true,
+        "comment": "Certo. O art. 29, § 1º, estende à transposição de faixas as normas de ultrapassagem das alíneas a e b do inciso X (certificar-se de que ninguém iniciou ultrapassagem nem indicou propósito de ultrapassar) e a e b do inciso XI, podendo ser feita pela esquerda ou pela direita.",
+        "legalBasis": "CTB, art. 29, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 29, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-cc-07",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-03",
+        "subject": "Deslocamento lateral",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Para o CTB, considera-se deslocamento lateral, que exige indicação prévia do propósito, a transposição de faixas, os movimentos de conversão à direita e à esquerda e os retornos.",
+        "answer": true,
+        "comment": "Certo. O parágrafo único do art. 35 define deslocamento lateral como a transposição de faixas, os movimentos de conversão à direita, à esquerda e os retornos. Antes dessas manobras, o condutor deve indicar seu propósito de forma clara e com antecedência.",
+        "legalBasis": "CTB, art. 35, parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 35, parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-cc-08",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-03",
+        "subject": "Uso de luz alta",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Nas vias não iluminadas, o condutor deve usar luz alta em todas as situações, inclusive quando cruzar com outro veículo ou seguir um veículo à sua frente.",
+        "answer": false,
+        "comment": "Errado. O art. 40, II, manda usar luz alta nas vias não iluminadas, exceto ao cruzar com outro veículo ou ao segui-lo. Nessas duas situações, o uso de luz alta poderia ofuscar os demais condutores, por isso a lei a afasta.",
+        "legalBasis": "CTB, art. 40, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 40, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-cc-09",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-03",
+        "subject": "Conversão à esquerda em via com acostamento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Em via provida de acostamento, se não houver local apropriado para a conversão à esquerda ou o retorno, o condutor deve aguardar no acostamento, à esquerda, para cruzar a pista com segurança.",
+        "answer": false,
+        "comment": "Errado. O art. 37 determina que, nas vias providas de acostamento, a conversão à esquerda e o retorno sejam feitos nos locais apropriados e, onde estes não existirem, o condutor aguarde no acostamento, à direita, para cruzar a pista com segurança.",
+        "legalBasis": "CTB, art. 37.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 37.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m03-cc-10",
+        "moduleId": "ctb-03",
+        "chapterId": "ctb-03-cap-03",
+        "subject": "Uso da buzina",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O condutor só pode usar a buzina em toque breve, para fazer advertências necessárias a fim de evitar sinistros ou, fora das áreas urbanas, para advertir outro condutor de que pretende ultrapassá-lo.",
+        "answer": true,
+        "comment": "Certo. O art. 41 permite o uso da buzina somente em toque breve e apenas em duas hipóteses: advertências necessárias para evitar sinistros (inciso I) e, fora das áreas urbanas, quando conveniente advertir um condutor de que se tem o propósito de ultrapassá-lo (inciso II).",
+        "legalBasis": "CTB, art. 41, I e II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 41, I e II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 26 a 28",
+      "text": "Art. 26. Os usuários das vias terrestres devem: I - abster-se de todo ato que possa constituir perigo ou obstáculo para o trânsito de veículos, de pessoas ou de animais, ou ainda causar danos a propriedades públicas ou privadas; II - abster-se de obstruir o trânsito ou torná-lo perigoso, atirando, depositando ou abandonando na via objetos ou substâncias, ou nela criando qualquer outro obstáculo. Art. 27. Antes de colocar o veículo em circulação nas vias públicas, o condutor deverá verificar a existência e as boas condições de funcionamento dos equipamentos de uso obrigatório, bem como assegurar-se da existência de combustível suficiente para chegar ao local de destino. Art. 28. O condutor deverá, a todo momento, ter domínio de seu veículo, dirigindo-o com atenção e cuidados indispensáveis à segurança do trânsito.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, art. 29",
+      "text": "Art. 29. O trânsito de veículos nas vias terrestres abertas à circulação obedecerá às seguintes normas: I - a circulação far-se-á pelo lado direito da via, admitindo-se as exceções devidamente sinalizadas; II - o condutor deverá guardar distância de segurança lateral e frontal entre o seu e os demais veículos, bem como em relação ao bordo da pista, considerando-se, no momento, a velocidade e as condições do local, da circulação, do veículo e as condições climáticas; III - quando veículos, transitando por fluxos que se cruzem, se aproximarem de local não sinalizado, terá preferência de passagem: a) no caso de apenas um fluxo ser proveniente de rodovia, aquele que estiver circulando por ela; b) no caso de rotatória, aquele que estiver circulando por ela; c) nos demais casos, o que vier pela direita do condutor; IV - quando uma pista de rolamento comportar várias faixas de circulação no mesmo sentido, são as da direita destinadas ao deslocamento dos veículos mais lentos e de maior porte, quando não houver faixa especial a eles destinada, e as da esquerda, destinadas à ultrapassagem e ao deslocamento dos veículos de maior velocidade; V - o trânsito de veículos sobre passeios, calçadas e nos acostamentos, só poderá ocorrer para que se adentre ou se saia dos imóveis ou áreas especiais de estacionamento; VI - os veículos precedidos de batedores terão prioridade de passagem, respeitadas as demais normas de circulação; VII - os veículos destinados a socorro de incêndio e salvamento, os de polícia, os de fiscalização e operação de trânsito e as ambulâncias, além de prioridade no trânsito, gozam de livre circulação, estacionamento e parada, quando em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública, observadas as seguintes disposições: (Redação dada pela Lei nº 14.071, de 2020) a) quando os dispositivos regulamentares de alarme sonoro e iluminação intermitente estiverem acionados, indicando a proximidade dos veículos, todos os condutores deverão deixar livre a passagem pela faixa da esquerda, indo para a direita da via e parando, se necessário; (Redação dada pela Lei nº 14.071, de 2020) b) os pedestres, ao ouvirem o alarme sonoro ou avistarem a luz intermitente, deverão aguardar no passeio e somente atravessar a via quando o veículo já tiver passado pelo local; (Redação dada pela Lei nº 14.071, de 2020) c) o uso de dispositivos de alarme sonoro e de iluminação intermitente somente poderá ocorrer por ocasião da efetiva prestação de serviço de urgência; (Redação dada pela Lei nº 14.440, de 2022) d) a prioridade de passagem na via e no cruzamento deverá se dar com velocidade reduzida e com os devidos cuidados de segurança, obedecidas as demais normas deste Código; e) as prerrogativas de livre circulação e de parada serão aplicadas somente quando os veículos estiverem identificados por dispositivos regulamentares de alarme sonoro e iluminação intermitente; (Incluído pela Lei nº 14.071, de 2020) f) a prerrogativa de livre estacionamento será aplicada somente quando os veículos estiverem identificados por dispositivos regulamentares de iluminação intermitente; (Incluído pela Lei nº 14.071, de 2020) VIII - os veículos prestadores de serviços de utilidade pública, quando em atendimento na via, gozam de livre parada e estacionamento no local da prestação de serviço, desde que devidamente sinalizados, devendo estar identificados na forma estabelecida pelo CONTRAN; IX - a ultrapassagem de outro veículo em movimento deverá ser feita pela esquerda, obedecida a sinalização regulamentar e as demais normas estabelecidas neste Código, exceto quando o veículo a ser ultrapassado estiver sinalizando o propósito de entrar à esquerda; X - todo condutor deverá, antes de efetuar uma ultrapassagem, certificar-se de que: a) nenhum condutor que venha atrás haja começado uma manobra para ultrapassá-lo; b) quem o precede na mesma faixa de trânsito não haja indicado o propósito de ultrapassar um terceiro; c) a faixa de trânsito que vai tomar esteja livre numa extensão suficiente para que sua manobra não ponha em perigo ou obstrua o trânsito que venha em sentido contrário; XI - todo condutor ao efetuar a ultrapassagem deverá: a) indicar com antecedência a manobra pretendida, acionando a luz indicadora de direção do veículo ou por meio de gesto convencional de braço; b) afastar-se do usuário ou usuários aos quais ultrapassa, de tal forma que deixe livre uma distância lateral de segurança; c) retomar, após a efetivação da manobra, a faixa de trânsito de origem, acionando a luz indicadora de direção do veículo ou fazendo gesto convencional de braço, adotando os cuidados necessários para não pôr em perigo ou obstruir o trânsito dos veículos que ultrapassou; XII - os veículos que se deslocam sobre trilhos terão preferência de passagem sobre os demais, respeitadas as normas de circulação. XIII - (VETADO). (Incluído pela Lei nº 13.281, de 2016) § 1º As normas de ultrapassagem previstas nas alíneas a e b do inciso X e a e b do inciso XI aplicam-se à transposição de faixas, que pode ser realizada tanto pela faixa da esquerda como pela da direita. § 2º Respeitadas as normas de circulação e conduta estabelecidas neste artigo, em ordem decrescente, os veículos de maior porte serão sempre responsáveis pela segurança dos menores, os motorizados pelos não motorizados e, juntos, pela incolumidade dos pedestres. § 3º Compete ao Contran regulamentar os dispositivos de alarme sonoro e iluminação intermitente previstos no inciso VII do caput deste artigo. (Incluído pela Lei nº 14.071, de 2020) § 4º Em situações especiais, ato da autoridade máxima federal de segurança pública poderá dispor sobre a aplicação das exceções tratadas no inciso VII do caput deste artigo aos veículos oficiais descaracterizados. (Incluído pela Lei nº 14.071, de 2020)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Inciso VII e alíneas a e b com a redação da Lei nº 14.071/2020; alínea c com a redação da Lei nº 14.440/2022; alíneas e e f incluídas pela Lei nº 14.071/2020; inciso XIII vetado; §§ 3º e 4º incluídos pela Lei nº 14.071/2020."
+    },
+    {
+      "article": "CTB, arts. 30 a 33",
+      "text": "Art. 30. Todo condutor, ao perceber que outro que o segue tem o propósito de ultrapassá-lo, deverá: I - se estiver circulando pela faixa da esquerda, deslocar-se para a faixa da direita, sem acelerar a marcha; II - se estiver circulando pelas demais faixas, manter-se naquela na qual está circulando, sem acelerar a marcha. Parágrafo único. Os veículos mais lentos, quando em fila, deverão manter distância suficiente entre si para permitir que veículos que os ultrapassem possam se intercalar na fila com segurança. Art. 31. O condutor que tenha o propósito de ultrapassar um veículo de transporte coletivo que esteja parado, efetuando embarque ou desembarque de passageiros, deverá reduzir a velocidade, dirigindo com atenção redobrada ou parar o veículo com vistas à segurança dos pedestres. Art. 32. O condutor não poderá ultrapassar veículos em vias com duplo sentido de direção e pista única, nos trechos em curvas e em aclives sem visibilidade suficiente, nas passagens de nível, nas pontes e viadutos e nas travessias de pedestres, exceto quando houver sinalização permitindo a ultrapassagem. Art. 33. Nas interseções e suas proximidades, o condutor não poderá efetuar ultrapassagem.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 34 a 39",
+      "text": "Art. 34. O condutor que queira executar uma manobra deverá certificar-se de que pode executá-la sem perigo para os demais usuários da via que o seguem, precedem ou vão cruzar com ele, considerando sua posição, sua direção e sua velocidade. Art. 35. Antes de iniciar qualquer manobra que implique um deslocamento lateral, o condutor deverá indicar seu propósito de forma clara e com a devida antecedência, por meio da luz indicadora de direção de seu veículo, ou fazendo gesto convencional de braço. Parágrafo único. Entende-se por deslocamento lateral a transposição de faixas, movimentos de conversão à direita, à esquerda e retornos. Art. 36. O condutor que for ingressar numa via, procedente de um lote lindeiro a essa via, deverá dar preferência aos veículos e pedestres que por ela estejam transitando. Art. 37. Nas vias providas de acostamento, a conversão à esquerda e a operação de retorno deverão ser feitas nos locais apropriados e, onde estes não existirem, o condutor deverá aguardar no acostamento, à direita, para cruzar a pista com segurança. Art. 38. Antes de entrar à direita ou à esquerda, em outra via ou em lotes lindeiros, o condutor deverá: I - ao sair da via pelo lado direito, aproximar-se o máximo possível do bordo direito da pista e executar sua manobra no menor espaço possível; II - ao sair da via pelo lado esquerdo, aproximar-se o máximo possível de seu eixo ou da linha divisória da pista, quando houver, caso se trate de uma pista com circulação nos dois sentidos, ou do bordo esquerdo, tratando-se de uma pista de um só sentido. Parágrafo único. Durante a manobra de mudança de direção, o condutor deverá ceder passagem aos pedestres e ciclistas, aos veículos que transitem em sentido contrário pela pista da via da qual vai sair, respeitadas as normas de preferência de passagem. Art. 39. Nas vias urbanas, a operação de retorno deverá ser feita nos locais para isto determinados, quer por meio de sinalização, quer pela existência de locais apropriados, ou, ainda, em outros locais que ofereçam condições de segurança e fluidez, observadas as características da via, do veículo, das condições meteorológicas e da movimentação de pedestres e ciclistas.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 40 e 41",
+      "text": "Art. 40. O uso de luzes em veículo obedecerá às seguintes determinações: I - o condutor manterá acesos os faróis do veículo, por meio da utilização da luz baixa: (Redação dada pela Lei nº 14.071, de 2020) a) à noite; (Incluído pela Lei nº 14.071, de 2020) b) mesmo durante o dia, em túneis e sob chuva, neblina ou cerração; (Incluído pela Lei nº 14.071, de 2020) II - nas vias não iluminadas o condutor deve usar luz alta, exceto ao cruzar com outro veículo ou ao segui-lo; III - a troca de luz baixa e alta, de forma intermitente e por curto período de tempo, com o objetivo de advertir outros motoristas, só poderá ser utilizada para indicar a intenção de ultrapassar o veículo que segue à frente ou para indicar a existência de risco à segurança para os veículos que circulam no sentido contrário; IV - (revogado); (Redação dada pela Lei nº 14.071, de 2020) V - O condutor utilizará o pisca-alerta nas seguintes situações: a) em imobilizações ou situações de emergência; b) quando a regulamentação da via assim o determinar; VI - durante a noite, em circulação, o condutor manterá acesa a luz de placa; VII - o condutor manterá acesas, à noite, as luzes de posição quando o veículo estiver parado para fins de embarque ou desembarque de passageiros e carga ou descarga de mercadorias. § 1º Os veículos de transporte coletivo de passageiros, quando circularem em faixas ou pistas a eles destinadas, e as motocicletas, motonetas e ciclomotores deverão utilizar-se de farol de luz baixa durante o dia e à noite. (Redação dada pela Lei nº 14.071, de 2020) § 2º Os veículos que não dispuserem de luzes de rodagem diurna deverão manter acesos os faróis nas rodovias de pista simples situadas fora dos perímetros urbanos, mesmo durante o dia. (Incluído pela Lei nº 14.071, de 2020) Art. 41. O condutor de veículo só poderá fazer uso de buzina, desde que em toque breve, nas seguintes situações: I - para fazer as advertências necessárias a fim de evitar sinistros; (Redação dada pela Lei nº 14.599, de 2023) II - fora das áreas urbanas, quando for conveniente advertir a um condutor que se tem o propósito de ultrapassá-lo.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Art. 40, I, com a redação da Lei nº 14.071/2020; inciso IV revogado; § 2º incluído pela Lei nº 14.071/2020. Art. 41, I, com a redação da Lei nº 14.599/2023."
+    }
+  ]
+}
