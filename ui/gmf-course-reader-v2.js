@@ -88,7 +88,7 @@
      '<div class="gmf-native-actions"><button type="button" data-mode="'+other+'">'+(review?'Abrir Conteúdo Completo':'Abrir Revisão Guiada')+'</button></div>'+
      sections+
      (resources?'<div class="gmf-reader-sources"><b>Fontes verificáveis · consulta em 22/11/2026</b><p>'+resources+'</p></div>':'')+
-     '<aside class="gmf-reader-questions"><b>Questões do módulo</b><p>Em preparação — questões disponíveis em breve.</p></aside>'+
+     '<aside class="gmf-reader-questions" data-bc-questoes-area="1"><b>Questões do módulo</b><p>Pratique o que acabou de estudar, com questões inéditas, correção na hora e comentário.</p><button type="button" data-gmf-reader-quiz>Resolver questões deste módulo</button></aside>'+
      '<nav class="gmf-native-modules" aria-label="Outros módulos"><button type="button" data-module="'+(previous?.id||'')+'" '+(!previous?'disabled':'')+'>← '+(previous?esc(previous.title):'Início do curso')+'</button><button type="button" data-module="'+(next?.id||'')+'" '+(!next?'disabled':'')+'>'+(next?esc(next.title):'Fim do curso')+' →</button></nav>';
  }
  function render(record){
@@ -96,6 +96,7 @@
    const toc=()=>'<div class="bc-native-toc-label">Capítulos</div>'+chapters.map((c,i)=>'<button type="button" data-jump="'+i+'"><span>'+String(i+1).padStart(2,'0')+'</span> '+esc(c.title)+'</button>').join('');
    reader.show(state.root,articleHtml(record),toc,0,()=>{});
    const root=state.root;
+   root.querySelector('[data-gmf-reader-quiz]')?.addEventListener('click',()=>{const n=Number(String(module).replace(/\D/g,''));close();global.BCQuestoesArea?.openModule?.(subject,n)});
    root.querySelector('[data-mode]')?.addEventListener('click',e=>open(subject,module,e.currentTarget.dataset.mode));
    root.querySelectorAll('[data-module]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.module)open(subject,b.dataset.module,mode)}));
    root.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',()=>global.document.getElementById('gmf-native-chapter-'+b.dataset.jump)?.scrollIntoView({behavior:'smooth',block:'start'})));
@@ -128,7 +129,7 @@
   '.gmf-native-actions,.gmf-native-modules{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin:16px 0}.gmf-native-actions button,.gmf-native-modules button,.gmf-native-mark-row button{min-height:44px;padding:9px 14px;border:1px solid var(--line,#cfe0ef);border-radius:10px;background:var(--panel,#fff);color:inherit;font:inherit;font-size:.875rem;font-weight:650;cursor:pointer}.gmf-native-modules button:disabled{opacity:.45;cursor:default}',
   '.gmf-native-mark-row{text-align:right;margin:10px 0 6px}.gmf-native-mark-row button[aria-pressed="true"]{background:#e8f6f1;border-color:#9fd6c2}',
   '.bc-native-toc [data-jump]{display:flex;gap:8px;width:100%;padding:8px;border:0;border-radius:8px;background:transparent;color:inherit;text-align:left;font:inherit;font-size:.8125rem;cursor:pointer}.bc-native-toc [data-jump]:hover{background:var(--soft,#f2f6f8)}.bc-native-toc [data-jump] span{font-weight:800;color:#0a5fa8}',
-  '.gmf-reader-sources,.gmf-reader-questions{margin-top:20px;padding:14px;background:var(--soft,#f6f8fa);border-radius:10px;font-size:.8125rem;line-height:1.6}.gmf-reader-questions{border-left:3px solid #758394}.gmf-reader-questions p{margin-bottom:0}.gmf-reader-sources a{color:#0a5fa8}'
+  '.gmf-reader-sources,.gmf-reader-questions{margin-top:20px;padding:14px;background:var(--soft,#f6f8fa);border-radius:10px;font-size:.8125rem;line-height:1.6}.gmf-reader-questions{border-left:3px solid #758394}.gmf-reader-questions p{margin:4px 0 10px}.gmf-reader-questions button{min-height:44px;padding:9px 14px;border:1px solid #0a5fa8;border-radius:10px;background:#0a5fa8;color:#fff;font:inherit;font-size:.875rem;font-weight:700;cursor:pointer}.gmf-reader-sources a{color:#0a5fa8}'
  ].join('');
  global.document.head.appendChild(style);
  global.GmfCourseReaderV2=Object.freeze({open,close});
