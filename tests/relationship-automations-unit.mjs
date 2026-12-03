@@ -81,7 +81,7 @@ test('cron authenticates before database access and is production-only',async()=
 });
 test('UI parses; cron and API route exist without a new serverless function',()=>{
  const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
- for(const match of read('usuarios.html').matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi))new Function(match[1]);
+ for(const match of read('usuarios.html').matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script\s*>/gi))new Function(match[1]);
  assert.match(read('usuarios.html'),/admin-automation-preview/);
  assert.match(read('lib/study-communication.js'),/handlesAutomationAction\(action\)/);
  assert.match(read('api/auth.js'),/premiumApi === 'relationship-cron'/);
