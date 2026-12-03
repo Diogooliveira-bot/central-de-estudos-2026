@@ -43,7 +43,7 @@ test('sync is disabled when key or exact enable flag is absent',()=>{
 test('production config refuses the isolated test database',()=>{
   const prod={...previewEnv,VERCEL_ENV:'production',VERCEL_GIT_COMMIT_REF:'main',BC_COMMUNICATION_PREVIEW_ISOLATED:'NO'};
   assert.equal(syncConfig(prod),null);
-  assert.ok(syncConfig({...prod,BC_LEO_SYNC_EXPECTED_DATABASE:'bc_production'}));
+  assert.ok(syncConfig({...prod,BC_LEO_SYNC_EXPECTED_DATABASE:'bc_production',BC_LEO_SYNC_EXPECTED_USER:'bc_production_app',DATABASE_URL:'postgresql://bc_production_app:ignored@ep-leo-test.neon.tech/bc_production?sslmode=require'}));
 });
 
 test('plan validator accepts bounded activities and returns a deterministic hash',()=>{
