@@ -21,32 +21,29 @@
 ## Preservação e inventário existente
 
 - **Manter exclusivamente da versão antiga o treino de velocidade** (M01 novo). São seis blocos: operações; tabuada/divisibilidade/MDC/MMC; frações/decimais; proporções; porcentagem; bateria mista. Preservar motor, cronômetro, desempenho e chave `central-v6:rlm-calculo-rapido-v6638` ao migrar o leitor.
-- **Banco antigo:** 200 questões FCC com alternativas e gabaritos (`tools/rlm.html`). Distribuição: 51 equivalências/negações; 84 argumentos; 65 diagramas/quantificadores. Todas têm resposta marcada no objeto original, mas **não possuem comentário individualizado** no banco de dados: escrever/validar antes da prática comentada.
-- **Figuras:** 3 questões marcadas como dependentes de imagem; o HTML contém 3 recursos visuais embutidos. Validar correspondência com a questão e manter referência de página.
-- **PDF-fonte:** o botão da página aponta para `RLM_QUESTOES_FCC_FONTE.pdf`. Não localizado em `tools/RLM_QUESTOES_FCC_FONTE.pdf` nem na raiz do branch `main`; antes de aproveitar material extra desse PDF, recuperar o arquivo correto. Nenhum PDF adicional foi presumido.
 - **QC:** `content/qc-sharing-links.js` contém atualmente links por Administrativo, Penal e Processual Penal; **não contém mapeamento RLM**. Nova estrutura deve mostrar estado 'pendente de filtro' até criação/validação.
 - **TEC:** `index.html` contém cadernos `rlm-01` a `rlm-07` e `mat-01` etc. Reaproveitamento é candidato, não validação atual do filtro por módulo. Evitar cadernos duplicados e assuntos extraprogramáticos.
 - **Legado:** manter o arquivo completo `tools/rlm.html` intacto como fonte e fallback durante planejamento; depois da migração, ocultar/descontinuar acesso aos seus nove antigos cartões, sem apagar questões ou dados persistidos.
 
 ## Matriz de módulos e materiais
 
-| Novo módulo | Conteúdo | Referência antiga | Questões FCC locais | TEC candidato | Prioridade da pesquisa |
-|---|---|---|---:|---|---|
-| M01 | Treino de Velocidade | Motor do treino | 0 | — | Preservar e testar |
-| M02 | Fundamentos da Lógica | rlm8 | 0 | rlm-01 | Procurar fontes/questões |
-| M03 | Negações e Equivalências Lógicas | rlm8 | 51 | rlm-02 | Complementar comentários |
-| M04 | Argumentação e Dedução Lógica | rlm9 | 84 | rlm-03, rlm-06 | Complementar comentários |
-| M05 | Conjuntos e Diagramas Lógicos | rlm6 | 65 | rlm-03, mat-01 | Complementar comentários |
-| M06 | Associação de Informações | rlm6, rlm7 | 0 | rlm-04, rlm-06 | Procurar fontes/questões |
-| M07 | Raciocínio Verbal e Formação de Conceitos | rlm7 | 0 | rlm-06 | Procurar fontes/questões |
-| M08 | Sequências e Padrões Lógicos | rlm7 | 0 | rlm-05 | Procurar fontes/questões |
-| M09 | Orientação Espacial e Temporal | rlm7 | 0 | rlm-05 | Procurar fontes/questões |
-| M10 | Fundamentos Matemáticos | rlm1, rlm2, rlm3 | 0 | mat-02 | Procurar fontes/questões |
-| M11 | Razão, Proporção e Regra de Três | rlm4 | 0 | mat-04 | Procurar fontes/questões |
-| M12 | Porcentagem, Acréscimos e Descontos | rlm5 | 0 | mat-04 | Procurar fontes/questões |
-| M13 | Tabelas e Gráficos | Novo | 0 | mat-05 | Procurar fontes/questões |
-| M14 | Média, Mediana e Moda | Novo | 0 | mat-05 | Procurar fontes/questões |
-| M15 | Amplitude, Desvio Médio, Variância e Desvio Padrão | Novo | 0 | — | Procurar fontes/questões |
+| Novo módulo | Conteúdo | Referência antiga | TEC candidato | Prioridade da pesquisa |
+|---|---|---|---|---|
+| M01 | Treino de Velocidade | Motor do treino | — | Preservar e testar |
+| M02 | Fundamentos da Lógica | rlm8 | rlm-01 | Procurar fontes/questões |
+| M03 | Negações e Equivalências Lógicas | rlm8 | rlm-02 | Complementar comentários |
+| M04 | Argumentação e Dedução Lógica | rlm9 | rlm-03, rlm-06 | Complementar comentários |
+| M05 | Conjuntos e Diagramas Lógicos | rlm6 | rlm-03, mat-01 | Complementar comentários |
+| M06 | Associação de Informações | rlm6, rlm7 | rlm-04, rlm-06 | Procurar fontes/questões |
+| M07 | Raciocínio Verbal e Formação de Conceitos | rlm7 | rlm-06 | Procurar fontes/questões |
+| M08 | Sequências e Padrões Lógicos | rlm7 | rlm-05 | Procurar fontes/questões |
+| M09 | Orientação Espacial e Temporal | rlm7 | rlm-05 | Procurar fontes/questões |
+| M10 | Fundamentos Matemáticos | rlm1, rlm2, rlm3 | mat-02 | Procurar fontes/questões |
+| M11 | Razão, Proporção e Regra de Três | rlm4 | mat-04 | Procurar fontes/questões |
+| M12 | Porcentagem, Acréscimos e Descontos | rlm5 | mat-04 | Procurar fontes/questões |
+| M13 | Tabelas e Gráficos | Novo | mat-05 | Procurar fontes/questões |
+| M14 | Média, Mediana e Moda | Novo | mat-05 | Procurar fontes/questões |
+| M15 | Amplitude, Desvio Médio, Variância e Desvio Padrão | Novo | — | Procurar fontes/questões |
 
 ## Fichas editoriais detalhadas — tópicos, bizus e mapa mental
 
@@ -57,7 +54,7 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 ### M02 — Fundamentos da Lógica
 
 **Eixo:** Lógica (base complementar).
-**Origem legada:** rlm8. **Questões FCC já no banco:** 0.
+**Origem legada:** rlm8.
 
 **Teoria completa — capítulos a desenvolver**
 1. Proposição, frase aberta e valor lógico.
@@ -86,14 +83,14 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 ### M03 — Negações e Equivalências Lógicas
 
 **Eixo:** Lógica (base complementar).
-**Origem legada:** rlm8. **Questões FCC já no banco:** 51.
+**Origem legada:** rlm8.
 
 **Teoria completa — capítulos a desenvolver**
 1. Negação simples e dupla negação.
 2. Leis de De Morgan.
 3. Negação da condicional.
 4. Contrapositiva, equivalências e bicondicional.
-5. Equivalências com tabelas-verdade e exercícios FCC.
+5. Equivalências com tabelas-verdade e exercícios.
 
 **Resumo e bizus a produzir e conferir**
 - Negar 'se P então Q' resulta em P e não Q.
@@ -110,12 +107,12 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 
 **TEC candidato(s):** rlm-02. **QC:** pendente de filtro confirmado.
 
-**Falta pesquisar:** Reaproveitar 51 questões do antigo rlm8; criar comentários explicativos e verificar aderência ao edital.
+**Falta pesquisar:** nada de questões de banca neste módulo; as questões inéditas ficam no banco de Questões.
 
 ### M04 — Argumentação e Dedução Lógica
 
 **Eixo:** Relações, hipóteses e conclusões.
-**Origem legada:** rlm9. **Questões FCC já no banco:** 84.
+**Origem legada:** rlm9.
 
 **Teoria completa — capítulos a desenvolver**
 1. Premissas, hipóteses e conclusão.
@@ -139,12 +136,12 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 
 **TEC candidato(s):** rlm-03, rlm-06. **QC:** pendente de filtro confirmado.
 
-**Falta pesquisar:** Reaproveitar 84 questões do antigo rlm9 com comentários e auditoria individual.
+**Falta pesquisar:** nada de questões de banca neste módulo; as questões inéditas ficam no banco de Questões.
 
 ### M05 — Conjuntos e Diagramas Lógicos
 
 **Eixo:** Relações e classificações.
-**Origem legada:** rlm6. **Questões FCC já no banco:** 65.
+**Origem legada:** rlm6.
 
 **Teoria completa — capítulos a desenvolver**
 1. Conjuntos, pertinência, inclusão e interseção.
@@ -168,12 +165,12 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 
 **TEC candidato(s):** rlm-03, mat-01. **QC:** pendente de filtro confirmado.
 
-**Falta pesquisar:** Reaproveitar 65 questões do antigo rlm6; revisar 3 questões com elementos visuais que requerem fonte/figura.
+**Falta pesquisar:** nada de questões de banca neste módulo; as questões inéditas ficam no banco de Questões.
 
 ### M06 — Associação de Informações
 
 **Eixo:** Estrutura lógica de relações arbitrárias.
-**Origem legada:** rlm6, rlm7. **Questões FCC já no banco:** 0.
+**Origem legada:** rlm6, rlm7.
 
 **Teoria completa — capítulos a desenvolver**
 1. Associação entre pessoas, objetos, lugares e eventos.
@@ -197,12 +194,12 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 
 **TEC candidato(s):** rlm-04, rlm-06. **QC:** pendente de filtro confirmado.
 
-**Falta pesquisar:** Desenvolver teoria integral, resumo e explicações; conferir exemplos e questões FCC do edital.
+**Falta pesquisar:** Desenvolver teoria integral, resumo e explicações; conferir exemplos.
 
 ### M07 — Raciocínio Verbal e Formação de Conceitos
 
 **Eixo:** Raciocínio verbal e discriminação.
-**Origem legada:** rlm7. **Questões FCC já no banco:** 0.
+**Origem legada:** rlm7.
 
 **Teoria completa — capítulos a desenvolver**
 1. Raciocínio verbal e interpretação lógica.
@@ -226,12 +223,12 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 
 **TEC candidato(s):** rlm-06. **QC:** pendente de filtro confirmado.
 
-**Falta pesquisar:** Desenvolver teoria integral, resumo e explicações; conferir exemplos e questões FCC do edital.
+**Falta pesquisar:** Desenvolver teoria integral, resumo e explicações; conferir exemplos.
 
 ### M08 — Sequências e Padrões Lógicos
 
 **Eixo:** Raciocínio sequencial.
-**Origem legada:** rlm7. **Questões FCC já no banco:** 0.
+**Origem legada:** rlm7.
 
 **Teoria completa — capítulos a desenvolver**
 1. Sequências aritméticas e multiplicativas.
@@ -255,12 +252,12 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 
 **TEC candidato(s):** rlm-05. **QC:** pendente de filtro confirmado.
 
-**Falta pesquisar:** Desenvolver teoria integral, resumo e explicações; conferir exemplos e questões FCC do edital.
+**Falta pesquisar:** Desenvolver teoria integral, resumo e explicações; conferir exemplos.
 
 ### M09 — Orientação Espacial e Temporal
 
 **Eixo:** Orientação espacial e temporal.
-**Origem legada:** rlm7. **Questões FCC já no banco:** 0.
+**Origem legada:** rlm7.
 
 **Teoria completa — capítulos a desenvolver**
 1. Pontos cardeais e deslocamentos.
@@ -284,12 +281,12 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 
 **TEC candidato(s):** rlm-05. **QC:** pendente de filtro confirmado.
 
-**Falta pesquisar:** Desenvolver teoria integral, resumo e explicações; conferir exemplos e questões FCC do edital.
+**Falta pesquisar:** Desenvolver teoria integral, resumo e explicações; conferir exemplos.
 
 ### M10 — Fundamentos Matemáticos
 
 **Eixo:** Base auxiliar para raciocínio matemático.
-**Origem legada:** rlm1, rlm2, rlm3. **Questões FCC já no banco:** 0.
+**Origem legada:** rlm1, rlm2, rlm3.
 
 **Teoria completa — capítulos a desenvolver**
 1. Operações e hierarquia de expressões.
@@ -318,7 +315,7 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 ### M11 — Razão, Proporção e Regra de Três
 
 **Eixo:** Proporcionalidade exigida.
-**Origem legada:** rlm4. **Questões FCC já no banco:** 0.
+**Origem legada:** rlm4.
 
 **Teoria completa — capítulos a desenvolver**
 1. Conceito de razão.
@@ -347,7 +344,7 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 ### M12 — Porcentagem, Acréscimos e Descontos
 
 **Eixo:** Porcentagem exigida.
-**Origem legada:** rlm5. **Questões FCC já no banco:** 0.
+**Origem legada:** rlm5.
 
 **Teoria completa — capítulos a desenvolver**
 1. Frações e decimais percentuais.
@@ -371,12 +368,12 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 
 **TEC candidato(s):** mat-04. **QC:** pendente de filtro confirmado.
 
-**Falta pesquisar:** Desenvolver teoria integral, resumo e explicações; conferir exemplos e questões FCC do edital.
+**Falta pesquisar:** Desenvolver teoria integral, resumo e explicações; conferir exemplos.
 
 ### M13 — Tabelas e Gráficos
 
 **Eixo:** Estatística: leitura e interpretação.
-**Origem legada:** conteúdo novo. **Questões FCC já no banco:** 0.
+**Origem legada:** conteúdo novo.
 
 **Teoria completa — capítulos a desenvolver**
 1. Tabela simples e de dupla entrada.
@@ -400,12 +397,12 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 
 **TEC candidato(s):** mat-05. **QC:** pendente de filtro confirmado.
 
-**Falta pesquisar:** Não há módulo antigo de teoria específico para estatística; procurar PDF e questões FCC.
+**Falta pesquisar:** Não há módulo antigo de teoria específico para estatística.
 
 ### M14 — Média, Mediana e Moda
 
 **Eixo:** Estatística: tendência central.
-**Origem legada:** conteúdo novo. **Questões FCC já no banco:** 0.
+**Origem legada:** conteúdo novo.
 
 **Teoria completa — capítulos a desenvolver**
 1. Média aritmética simples.
@@ -434,7 +431,7 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 ### M15 — Amplitude, Desvio Médio, Variância e Desvio Padrão
 
 **Eixo:** Estatística: dispersão.
-**Origem legada:** conteúdo novo. **Questões FCC já no banco:** 0.
+**Origem legada:** conteúdo novo.
 
 **Teoria completa — capítulos a desenvolver**
 1. Amplitude total.
@@ -458,11 +455,10 @@ Manter os seis treinos existentes e seu motor; não substituir por blocos de ano
 
 **TEC candidato(s):** nenhum identificado. **QC:** pendente de filtro confirmado.
 
-**Falta pesquisar:** Pesquisar fontes completas e FCC; não há filtro TEC específico validado para essas medidas.
+**Falta pesquisar:** Pesquisar fontes completas; não há filtro TEC específico validado para essas medidas.
 
 ## Checklist de finalização antes da prévia
 
-- [ ] Recuperar e ler o PDF-fonte ausente e outros PDFs confiáveis enviados posteriormente.
 - [ ] Consolidar teoria integral dos módulos M02–M15, com revisão pedagógica e exemplos.
 - [ ] Produzir resumo, bizus tecnicamente corretos, 10 questões progressivas por módulo quando houver material suficiente.
 - [ ] Escrever ou auditar explicações para 200 questões antigas; conferir figuras, respostas e eventual relevância para o edital.
