@@ -5,7 +5,6 @@
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
   "verifiedAt": "2026-12-01",
-  "status": "reader_projection",
   "sources": [
     {
       "title": "CTB compilado — Lei nº 9.503/1997",
@@ -99,7 +98,7 @@
     {
       "id": "ctb-10-cap-03",
       "title": "Condutor escolar e norma local",
-      "html": "<section><h3>Condutor escolar e norma local</h3><p>Condutor deve ter mais de 21 anos, categoria D, não ter cometido mais de uma infração gravíssima nos últimos 12 meses e concluir curso especializado. O inciso III do art. 138 é vetado. Município pode impor requisitos adicionais pelo art. 139.</p><p><strong>Referências:</strong> Arts. 138 e 139 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "html": "<section><h3>Condutor escolar e norma local</h3><p>Condutor deve ter mais de 21 anos, categoria D, não ter cometido mais de uma infração gravíssima nos últimos 12 meses e ser aprovado em curso especializado, nos termos da regulamentação do CONTRAN. O inciso III do art. 138 é vetado. Município pode impor requisitos adicionais pelo art. 139.</p><p><strong>Referências:</strong> Arts. 138 e 139 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
         "CTB, Arts. 138 e 139.",
         "Resolução CONTRAN nº 1.027/2026."
@@ -146,7 +145,7 @@
     {
       "id": "ctb-10-cap-04",
       "title": "4. Condutor escolar: requisitos e fiscalização",
-      "html": "<p>O art. 138 exige idade superior a 21 anos, habilitação categoria D, ausência de mais de uma infração gravíssima nos 12 meses anteriores e curso especializado aprovado pelo CONTRAN. Portanto, uma infração gravíssima no período ainda atende ao requisito; duas ou mais não. O inciso III está vetado e não é requisito vigente. O município pode estabelecer exigências suplementares, mas deve distingui-las das condições nacionais do CTB.</p><p>Na abordagem, a autoridade competente confere categoria e validade da habilitação, autorização, lotação e requisitos veiculares. A análise deve considerar normas municipais do local do serviço sem atribuir automaticamente seu conteúdo ao CTB.</p><p><strong>Referências oficiais:</strong> CTB, 138 e 139; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
+      "html": "<p>O art. 138 exige idade superior a 21 anos, habilitação categoria D, ausência de mais de uma infração gravíssima nos 12 meses anteriores e aprovação em curso especializado, nos termos da regulamentação do CONTRAN. Portanto, uma infração gravíssima no período ainda atende ao requisito; duas ou mais não. O inciso III está vetado e não é requisito vigente. O município pode estabelecer exigências suplementares, mas deve distingui-las das condições nacionais do CTB.</p><p>Na abordagem, a autoridade competente confere categoria e validade da habilitação, autorização, lotação e requisitos veiculares. A análise deve considerar normas municipais do local do serviço sem atribuir automaticamente seu conteúdo ao CTB.</p><p><strong>Referências oficiais:</strong> CTB, 138 e 139; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p>",
       "references": [
         "CTB, 138 e 139.",
         "Resolução CONTRAN nº 1.027/2026."
@@ -179,5 +178,6 @@
     "Uma infração gravíssima nos últimos doze meses impede automaticamente conduzir transporte escolar?",
     "Que competências locais permanecem para transporte escolar e motofrete?",
     "Como se distinguem os efeitos da MP nº 1.360/2026 durante sua vigência e os requisitos do art. 139-A para fatos posteriores a 15/9/2026?"
-  ]
+  ],
+  "status": "reader_projection"
 }

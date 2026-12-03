@@ -4,13 +4,12 @@
   "title": "Disposições preliminares e conceitos",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
-  "status": "reader_projection",
+  "verifiedAt": "2026-12-01",
   "sources": [
     {
       "title": "Lei nº 9.503/1997 — CTB compilado",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "scope": "arts. 1º a 4º e Anexo I"
     },
     {
@@ -107,5 +106,6 @@
     "Quais três situações especiais o parágrafo único do art. 2º inclui como vias terrestres?",
     "Como os §§ 2º e 3º do art. 1º delimitam o dever e a responsabilidade dos órgãos do SNT?",
     "Por que o Anexo I deve ser consultado ao interpretar termos técnicos do CTB?"
-  ]
+  ],
+  "status": "reader_projection"
 }

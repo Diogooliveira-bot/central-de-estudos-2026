@@ -4,20 +4,24 @@
   "title": "Registro e transferência de veículos",
   "discipline": "Legislação de Trânsito",
   "version": "1.0.0",
-  "verifiedAt": "2026-11-30",
-  "status": "reader_projection",
+  "verifiedAt": "2026-12-01",
   "sources": [
     {
       "title": "CTB compilado — Lei nº 9.503/1997",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "scope": "arts. 120 a 129-B"
     },
-    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf/@@display-file/file",
+    {
+      "title": "Resolução CONTRAN nº 1.027/2026 — texto oficial",
+      "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf/@@display-file/file",
+      "checkedAt": "2026-12-01",
+      "scope": "modalidades e requisitos de transferência eletrônica; revoga as Resoluções 809/2020, 817/2021 e 999/2023"
+    },
     {
       "title": "Resolução CONTRAN nº 1.026/2026, retificação e Circular SENATRAN nº 2/2026",
       "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "scope": "RENAVE, art. 330 do CTB, retificação publicada em 07/07/2026 e cronograma de implantação publicado em 30/09/2026"
     }
   ],
@@ -65,7 +69,7 @@
     {
       "id": "ctb-09-cap-01",
       "title": "Onde e para quais veículos há registro?",
-      "html": "<section><h3>Onde e para quais veículos há registro?</h3><p>Veículos automotores, articulados, reboques e semirreboques são registrados pelo órgão executivo estadual/distrital no município de domicílio ou residência do proprietário. O registro identifica o veículo; o CRV pode ser físico ou digital. Veículo oficial deve exibir identificação do órgão, salvo exceções legais; veículo de uso bélico não se submete a essa regra.</p><p><strong>RENAVE:</strong> para estabelecimentos alcançados pelo art. 330 do CTB, a Resolução CONTRAN nº 1.026/2026 institui o registro eletrônico das entradas e saídas de veículos em estoque e do uso de placas de experiência. A escrituração eletrônica no RENAVE substitui os livros físicos, mas não realiza, por si só, a transferência de propriedade do art. 123: contrato, assinaturas e gravame seguem regulamentação própria. A adesão é obrigatória para estabelecimentos que comercializam veículos novos; a norma também disciplina usados, consignação e outras movimentações. Não confunda anotação de estoque com registro, licenciamento ou transferência para circulação.</p><p>A retificação publicada em 7/7/2026 ajustou o item 1.2.2 do Anexo quanto à atuação nacional das integradoras, remetendo ao art. 9º. A Circular SENATRAN nº 2/2026 estabeleceu etapas de implantação entre outubro e novembro de 2026; o cronograma não deve ser tratado como prova isolada de que cada serviço está efetivamente disponível em todos os órgãos.</p><p><strong>Referências:</strong> Arts. 120 a 122 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran\">Resolução CONTRAN nº 1.026/2026, retificação e Circular SENATRAN nº 2/2026</a>.</p></section>",
+      "html": "<section><p>Veículos automotores, articulados, reboques e semirreboques são registrados pelo órgão executivo estadual/distrital no município de domicílio ou residência do proprietário. O registro identifica o veículo; o CRV pode ser físico ou digital. Veículo oficial deve exibir identificação do órgão, salvo exceções legais; veículo de uso bélico não se submete a essa regra.</p><p><strong>RENAVE:</strong> para estabelecimentos alcançados pelo art. 330 do CTB, a Resolução CONTRAN nº 1.026/2026 institui o registro eletrônico das entradas e saídas de veículos em estoque e do uso de placas de experiência. A escrituração eletrônica no RENAVE substitui os livros físicos, mas não realiza, por si só, a transferência de propriedade do art. 123: contrato, assinaturas e gravame seguem regulamentação própria. A adesão é obrigatória para estabelecimentos que comercializam veículos novos; a norma também disciplina usados, consignação e outras movimentações. Não confunda anotação de estoque com registro, licenciamento ou transferência para circulação.</p><p>A retificação publicada em 7/7/2026 ajustou o item 1.2.2 do Anexo quanto à atuação nacional das integradoras, remetendo ao art. 9º. A Circular SENATRAN nº 2/2026 estabeleceu etapas de implantação entre outubro e novembro de 2026; o cronograma não deve ser tratado como prova isolada de que cada serviço está efetivamente disponível em todos os órgãos.</p><p><strong>Referências:</strong> Arts. 120 a 122 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran\">Resolução CONTRAN nº 1.026/2026, retificação e Circular SENATRAN nº 2/2026</a>.</p></section>",
       "references": [
         "CTB, Arts. 120 a 122.",
         "Resolução CONTRAN nº 1.026/2026, retificação de 07/07/2026 e Circular SENATRAN nº 2/2026"
@@ -74,7 +78,7 @@
     {
       "id": "ctb-09-cap-02",
       "title": "Quando atualizar o CRV?",
-      "html": "<section><h3>Quando atualizar o CRV?</h3><p>Há novo certificado por transferência de propriedade, mudança de município, alteração de característica ou mudança de categoria. Na transferência, o comprador tem 30 dias para as providências; nos demais casos, atualização imediata. Mudança de endereço dentro do mesmo município deve ser comunicada em 30 dias.</p><p>A Resolução CONTRAN nº 1.027/2026 disciplina a transferência em três modalidades: convencional, eletrônica e eletrônica custodiada. Na eletrônica, as etapas são digitais e integradas ao Renavam, sem dispensar vistoria de identificação; na modalidade custodiada, também se coordenam pagamentos e obrigações da transação. A regra já existe, mas a oferta das funcionalidades depende da implementação dos serviços previstos.</p><p><strong>Referência:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf/@@display-file/file\" target=\"_blank\" rel=\"noopener\">Resolução CONTRAN nº 1.027/2026</a>.</p><p><strong>Referências:</strong> Art. 123 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "html": "<section><p>Há novo certificado por transferência de propriedade, mudança de município, alteração de característica ou mudança de categoria. Na transferência, o comprador tem 30 dias para as providências; nos demais casos, atualização imediata. Mudança de endereço dentro do mesmo município deve ser comunicada em 30 dias.</p><p>A Resolução CONTRAN nº 1.027/2026 disciplina a transferência em três modalidades: convencional, eletrônica e eletrônica custodiada. Na eletrônica, as etapas são digitais e integradas ao Renavam, sem dispensar vistoria de identificação; na modalidade custodiada, também se coordenam pagamentos e obrigações da transação. A regra já existe, mas a oferta das funcionalidades depende da implementação dos serviços previstos.</p><p><strong>Referência:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10272026.pdf/@@display-file/file\" target=\"_blank\" rel=\"noopener\">Resolução CONTRAN nº 1.027/2026</a>.</p><p><strong>Referências:</strong> Art. 123 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
         "CTB, Art. 123."
       ]
@@ -82,7 +86,7 @@
     {
       "id": "ctb-09-cap-03",
       "title": "Transferência, documentos e débitos",
-      "html": "<section><h3>Transferência, documentos e débitos</h3><p>O art. 124 exige documentos para novo CRV, como certificado anterior, CLA, comprovante de transferência, documentos de alterações, autorização diplomática quando cabível, consulta de roubo/furto e quitação de débitos vinculados. A exceção do parágrafo único é específica: apreensão ou confisco judicial, leilão de veículo recolhido em depósito ou doação à Administração; nesses casos, dispensa-se o inciso VIII e a cobrança recai no proprietário anterior. Não se estende a uma venda privada comum.</p><p>O art. 123, § 4º, também permite transferência eletrônica: contrato assinado com assinatura qualificada ou avançada; quando assinado perante o órgão máximo executivo da União, vale em todo o País e deve ser aceito pelos órgãos estaduais/distrital; assinatura avançada usa plataforma homologada. Vistoria eletrônica é opção dos órgãos estaduais/distrital, e o inciso IV está vetado.</p><p><strong>Referências:</strong> CTB, Arts. 123 a 128. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "html": "<section><p>O art. 124 exige documentos para novo CRV, como certificado anterior, CLA, comprovante de transferência, documentos de alterações, autorização diplomática quando cabível, consulta de roubo/furto e quitação de débitos vinculados. A exceção do parágrafo único é específica: apreensão ou confisco judicial, leilão de veículo recolhido em depósito ou doação à Administração; nesses casos, dispensa-se o inciso VIII e a cobrança recai no proprietário anterior. Não se estende a uma venda privada comum.</p><p>O art. 123, § 4º, também permite transferência eletrônica: contrato assinado com assinatura qualificada ou avançada; quando assinado perante o órgão máximo executivo da União, vale em todo o País e deve ser aceito pelos órgãos estaduais/distrital; assinatura avançada usa plataforma homologada. Vistoria eletrônica é opção dos órgãos estaduais/distrital, e o inciso IV está vetado.</p><p><strong>Referências:</strong> CTB, Arts. 123 a 128. — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
         "CTB, Arts. 123 a 128."
       ]
@@ -90,7 +94,7 @@
     {
       "id": "ctb-09-cap-04",
       "title": "Baixa e competências especiais",
-      "html": "<section><h3>Baixa e competências especiais</h3><p>Veículo irrecuperável ou destinado à desmontagem deve ter registro baixado, sem remontagem no mesmo chassi. Propulsão humana/tração animal seguem lei municipal; tratores agrícolas são registrados pelo MAPA. Contratos de garantia são anotados pelos órgãos estaduais/distrital nos termos legais.</p><p><strong>Referências:</strong> Arts. 126 a 129-B — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "html": "<section><p>Veículo irrecuperável ou destinado à desmontagem deve ter registro baixado, sem remontagem no mesmo chassi. Propulsão humana/tração animal seguem lei municipal; tratores agrícolas são registrados pelo MAPA. Contratos de garantia são anotados pelos órgãos estaduais/distrital nos termos legais.</p><p><strong>Referências:</strong> Arts. 126 a 129-B — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
         "CTB, Arts. 126 a 129-B."
       ]
@@ -98,7 +102,7 @@
     {
       "id": "ctb-09-cap-05",
       "title": "Veículos estrangeiros e controle de fronteira",
-      "html": "<section><h3>Circulação internacional</h3><p>O tráfego internacional de veículos segue o CTB e também convenções e acordos internacionais ratificados pelo Brasil (art. 118). Órgãos aduaneiros e de controle de fronteira comunicam diretamente ao RENAVAM a entrada e a saída temporária ou definitiva de veículos (art. 119).</p><p>Veículo licenciado no exterior não pode sair do Brasil sem pagamento ou depósito judicial/administrativo das multas e reparação de danos causados a bens públicos ou privados, qualquer que seja a fase do processo. O § 2º do art. 119 está revogado e não deve ser apresentado como regra atual.</p><p><strong>Exemplo:</strong> uma abordagem pode gerar autuação e registro no sistema; antes de o veículo estrangeiro deixar o país, o responsável deve quitar ou depositar valores e reparar danos, mesmo que a discussão administrativa ainda não tenha terminado.</p><p><strong>Referências:</strong> CTB, arts. 118 e 119; § 2º revogado — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "html": "<section><h3>Circulação internacional</h3><p>O tráfego internacional de veículos segue o CTB e também convenções e acordos internacionais ratificados pelo Brasil (art. 118). Órgãos aduaneiros e de controle de fronteira comunicam diretamente ao RENAVAM a entrada e a saída temporária ou definitiva de veículos (art. 119).</p><p>Veículo licenciado no exterior não pode sair do Brasil sem pagamento ou depósito judicial/administrativo das multas e reparação de danos causados a bens públicos ou privados, qualquer que seja a fase do processo. O § 2º do art. 119 está em vigor: o veículo que saiu do país sem cumprir o § 1º e depois for flagrado tentando ingressar ou já em circulação no território nacional é retido até a regularização.</p><p><strong>Exemplo:</strong> uma abordagem pode gerar autuação e registro no sistema; antes de o veículo estrangeiro deixar o país, o responsável deve quitar ou depositar valores e reparar danos, mesmo que a discussão administrativa ainda não tenha terminado.</p><p><strong>Referências:</strong> CTB, arts. 118 e 119; § 2º em vigor — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
       "references": [
         "CTB, arts. 118 e 119; art. 119, § 2º revogado."
       ]
@@ -141,7 +145,7 @@
     {
       "id": "ctb-09-cap-05",
       "title": "Circulação internacional, RENAVAM e saída do veículo estrangeiro",
-      "html": "<p>O art. 118 submete a circulação internacional de veículos no território brasileiro ao CTB e às convenções e acordos internacionais ratificados pelo Brasil. A norma interna e o compromisso internacional devem ser lidos em conjunto, observando-se a vigência e o âmbito de cada instrumento.</p><p>O art. 119 atribui aos órgãos aduaneiros e de controle de fronteira o dever de comunicar diretamente ao RENAVAM a entrada e saída temporária ou definitiva de veículos. Isso integra controle de fronteira com o registro nacional, sem transformar o órgão aduaneiro em autoridade geral de trânsito.</p><p>O § 1º impede a saída do território nacional de veículo licenciado no exterior antes do pagamento ou depósito judicial/administrativo das multas e da reparação dos danos a bens públicos ou privados. A exigência independe da fase em que se encontre o processo. Trata-se de condição para a saída, não de dispensa de defesa nem de declaração automática de definitividade da sanção. O § 2º consta como revogado pela Lei nº 13.281/2016 e não deve ser aplicado como texto vigente.</p><p><strong>Referências oficiais:</strong> CTB, arts. 118 e 119, especialmente § 1º; Lei nº 13.281/2016 (revogação do § 2º); <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">texto compilado do Planalto</a>.</p>",
+      "html": "<p>O art. 118 submete a circulação internacional de veículos no território brasileiro ao CTB e às convenções e acordos internacionais ratificados pelo Brasil. A norma interna e o compromisso internacional devem ser lidos em conjunto, observando-se a vigência e o âmbito de cada instrumento.</p><p>O art. 119 atribui aos órgãos aduaneiros e de controle de fronteira o dever de comunicar diretamente ao RENAVAM a entrada e saída temporária ou definitiva de veículos. Isso integra controle de fronteira com o registro nacional, sem transformar o órgão aduaneiro em autoridade geral de trânsito.</p><p>O § 1º impede a saída do território nacional de veículo licenciado no exterior antes do pagamento ou depósito judicial/administrativo das multas e da reparação dos danos a bens públicos ou privados. A exigência independe da fase em que se encontre o processo. Trata-se de condição para a saída, não de dispensa de defesa nem de declaração automática de definitividade da sanção. O § 2º, incluído pela Lei nº 13.281/2016, está em vigor: o veículo que saiu do território nacional sem cumprir o § 1º e depois for flagrado tentando ingressar ou já em circulação no país será retido até a regularização.</p><p><strong>Referências oficiais:</strong> CTB, arts. 118 e 119, especialmente § 1º; Lei nº 13.281/2016 (inclusão dos §§ 1º e 2º); <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">texto compilado do Planalto</a>.</p>",
       "references": [
         "CTB, arts. 118 e 119; Lei nº 13.281/2016."
       ]
@@ -170,5 +174,6 @@
     "Qual é a relação entre CTB e convenções ratificadas no tráfego internacional?",
     "O que deve ser quitado, depositado ou reparado para veículo licenciado no exterior deixar o país?",
     "Qual é a situação do art. 119, § 2º?"
-  ]
+  ],
+  "status": "reader_projection"
 }
