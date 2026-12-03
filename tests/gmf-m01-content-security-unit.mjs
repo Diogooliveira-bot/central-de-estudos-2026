@@ -1,10 +1,13 @@
 import test from 'node:test';
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {protectedAsset} from '../lib/protected-content.js';
 import {validarModulo, DISCIPLINAS, MODULOS} from '../tools/questoes-lib.mjs';
-import {loadModule, projectStatement, GMF_QUESTIONS_ENABLED, createQuestoesHandler} from '../lib/questoes-handler.js';
+import {loadModule, projectStatement, GMF_QUESTIONS_RELEASED, gmfQuestionsBlocked, createQuestoesHandler} from '../lib/questoes-handler.js';
 
 const root = new URL('../', import.meta.url);
 const read = name => readFileSync(new URL(name, root), 'utf8');
@@ -124,40 +127,43 @@ test('Direitos Humanos M02-M04: teoria completa, revisão própria e acesso prot
   assert.deepEqual(Array.from(catalog.availableModules.dh),['m01','m02','m03','m04']);
 });
 
-test('40 exercícios preliminares preservados, mas bloqueados pela API da GMF', () => {
-  assert.equal(GMF_QUESTIONS_ENABLED,false);
-  const handler=read('lib/questoes-handler.js');
-  assert.equal((handler.match(/gmfDisciplineIds\(root\)\.has\(mod\.disc\) && !GMF_QUESTIONS_ENABLED/g)||[]).length,2);
+test('questões do GMF liberadas por disciplina; disciplina GMF nova continua bloqueada', () => {
+  assert.deepEqual([...GMF_QUESTIONS_RELEASED].sort(), ['atual', 'dh', 'fortaleza', 'legesp']);
+  const handler = read('lib/questoes-handler.js');
+  assert.equal((handler.match(/gmfQuestionsBlocked\(mod\.disc, root\)/g) || []).length, 2, 'leitura e resposta passam pela mesma regra');
+  const raiz = new URL('../', import.meta.url).pathname.replace(/\/$/, '');
+  for (const disc of ['atual', 'fortaleza', 'legesp', 'dh']) assert.equal(gmfQuestionsBlocked(disc, raiz), false, disc);
 });
 
-test('API recusa chamadas diretas de leitura e resposta para as quatro disciplinas GMF', async () => {
-  const sql = async () => [{role:'admin',active:true}];
-  const handler = createQuestoesHandler({
-    requireSession: async () => ({ok:true,sql,user:{id:'test-admin',role:'admin',active:true}})
-  });
-  const call = async req => {
-    const res = {
-      statusCode:200, headers:{}, body:'',
-      setHeader(name,value){this.headers[name]=value},
-      end(body){this.body=String(body||'')}
-    };
-    await handler(req,res);
-    return {status:res.statusCode,body:JSON.parse(res.body)};
+test('API entrega as questões do GMF sem gabarito, corrige no servidor e mantém disciplina nova bloqueada', async () => {
+  const sql = async () => [{ role: 'admin', active: true }];
+  const handler = createQuestoesHandler({ requireSession: async () => ({ ok: true, sql, user: { id: 'test-admin', role: 'admin', active: true } }) });
+  const call = async (req, h = handler) => {
+    const res = { statusCode: 200, headers: {}, body: '', setHeader(name, value) { this.headers[name] = value; }, end(body) { this.body = String(body || ''); } };
+    await h(req, res);
+    return { status: res.statusCode, body: JSON.parse(res.body) };
   };
+  const esperado = { atual: 20, fortaleza: 20, legesp: 10, dh: 20 };
   for (const disc of ids) {
-    const readResult = await call({
-      method:'GET',query:{action:'modulo',disc,n:'1'},headers:{}
-    });
-    assert.equal(readResult.status,404,disc);
-    assert.match(readResult.body.error,/em preparação/i);
-    const answerResult = await call({
-      method:'POST',query:{action:'responder'},
-      headers:{origin:'https://central.test',host:'central.test'},
-      body:{disc,n:1,id:'preliminary-'+disc,choice:0}
-    });
-    assert.equal(answerResult.status,404,disc);
-    assert.match(answerResult.body.error,/em preparação/i);
+    const lido = await call({ method: 'GET', query: { action: 'modulo', disc, n: '2' }, headers: {} });
+    assert.equal(lido.status, 200, disc);
+    assert.equal(lido.body.items.length, esperado[disc], disc);
+    for (const item of lido.body.items) for (const proibido of ['answer', 'explanation', 'lawRef']) assert.equal(Object.hasOwn(item, proibido), false, disc + ' não pode vazar ' + proibido);
+    const q = lido.body.items[0];
+    const resposta = await call({ method: 'POST', query: { action: 'responder' }, headers: { origin: 'https://central.test', host: 'central.test' }, body: { disc, n: 2, id: q.id, choice: 0 } });
+    assert.equal(resposta.status, 200, disc);
+    assert.equal(typeof resposta.body.correct, 'boolean'); assert.ok(String(resposta.body.explanation || '').length > 60, 'a correção vem do servidor');
   }
+  // disciplina GMF nova (pasta em content/gmf/ fora da lista de liberadas): bloqueada
+  const dir = mkdtempSync(join(tmpdir(), 'gmf-questoes-'));
+  try {
+    mkdirSync(join(dir, 'content', 'gmf', 'novadisc'), { recursive: true });
+    mkdirSync(join(dir, 'content', 'questoes', 'novadisc'), { recursive: true });
+    writeFileSync(join(dir, 'content', 'questoes', 'novadisc', 'm01.js'), 'window.BC_QUESTOES=window.BC_QUESTOES||{};(window.BC_QUESTOES.novadisc=window.BC_QUESTOES.novadisc||{})[1]=[];');
+    const novo = createQuestoesHandler({ root: dir, requireSession: async () => ({ ok: true, sql, user: { id: 'test-admin', role: 'admin', active: true } }) });
+    const bloqueado = await call({ method: 'GET', query: { action: 'modulo', disc: 'novadisc', n: '1' }, headers: {} }, novo);
+    assert.equal(bloqueado.status, 404); assert.match(bloqueado.body.error, /em preparação/i);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
 test('questões inéditas GMF (Atualidades, Fortaleza, Direitos Humanos e Legislação Extravagante) validadas e índices consistentes', () => {
@@ -207,8 +213,10 @@ test('Integração lista os 30 módulos e carrega teoria pela API privada', () =
   }
   assert.match(client,/availableModules/);
   assert.ok(!client.includes('data-gmf-action="questions"'));
-  assert.ok(!client.includes('BCQuestoesArea?.openModule'));
-  assert.match(client,/Questões do módulo<\/h3>[\s\S]*?Em preparação[\s\S]*?disabled>Em preparação/);
+  // Questões liberadas: o cartão do módulo abre a área de questões; sem questões no índice, mostra "Em preparação" desativado.
+  assert.match(client,/data-gmf-quiz=/);
+  assert.match(client,/BCQuestoesArea\.openModule\(id, Number\(number\)\)/);
+  assert.match(client,/Em preparação[\s\S]*?disabled/);
   assert.ok(reader.includes('/api/private-content?asset='));
   assert.match(reader,/CentralPlanAccess/);
   assert.match(reader,/localStorage/);

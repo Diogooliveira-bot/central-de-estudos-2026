@@ -173,7 +173,7 @@
       if(!global.GmfCourseReaderV2) {
         if(!gmfReaderLoading) gmfReaderLoading=new Promise((resolve,reject)=>{
           const script=document.createElement('script');
-          script.src='/ui/gmf-course-reader-v2.js?v=20261128r8';
+          script.src='/ui/gmf-course-reader-v2.js?v=20261203r1';
           script.onload=()=>global.GmfCourseReaderV2?resolve(global.GmfCourseReaderV2):reject(new Error('Leitor GMF indisponível.'));
           script.onerror=()=>reject(new Error('Não foi possível carregar o leitor GMF.'));
           document.head.appendChild(script);

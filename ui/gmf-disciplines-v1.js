@@ -39,6 +39,25 @@
     };
   }
 
+  // Cartão "Questões do módulo": ativo quando o banco tem questões do módulo (índice gerado em content/questoes/index.js).
+  function questionsCard(courseId, number) {
+    const indexed = global.BC_QUESTOES_INDICE;
+    const has = !indexed || (indexed[courseId] || []).includes(number);
+    return '<article class="bcmc-card bcmc-questions" data-bc-questoes-area="1"><div class="bcmc-icon" aria-hidden="true">✍️</div>' +
+      '<div class="bcmc-copy"><h3>Questões do módulo</h3><p>' + (has ? 'Questões inéditas, com correção na hora e comentário.' : 'As questões deste módulo ainda estão em preparação.') + '</p>' +
+      '<div class="bcmc-tags"><span>' + (has ? 'Questões inéditas' : 'Em preparação') + '</span>' + (has ? '<span>Com comentário</span>' : '') + '</div></div>' +
+      '<div class="bcmc-actions"><button type="button" class="bcmc-primary"' + (has ? ' data-gmf-quiz="' + escapeAttr(courseId) + ':' + number + '"' : ' disabled') + '>' + (has ? 'Resolver questões' : 'Em preparação') + '</button></div></article>';
+  }
+  // Abre a área de questões do módulo (a mesma das outras disciplinas).
+  document.addEventListener('click', event => {
+    const button = event.target instanceof Element ? event.target.closest('button[data-gmf-quiz]') : null;
+    if (!button) return;
+    const [id, number] = String(button.dataset.gmfQuiz).split(':');
+    if (!ids.has(id) || !Number.isInteger(Number(number))) return;
+    event.preventDefault();
+    if (global.BCQuestoesArea?.openModule) global.BCQuestoesArea.openModule(id, Number(number));
+  });
+
   // Mesma estrutura de módulo das outras disciplinas (cf-module > cabeçalho + corpo): a Central mostra a grade
   // "Escolha um módulo" e a página do módulo com "Como estudar", "Versão de revisão" e "Teoria completa".
   function renderMaster(course) {
@@ -68,10 +87,7 @@
           '<small>Apostila integral no site, para estudar o conteúdo em profundidade.</small>' +
           '<span class="cf-study-tags" aria-hidden="true"><span>▤ Apostila</span><span>Conteúdo completo</span></span>' +
           '<div class="cf-study-actions"><button type="button" class="cf-study-open"' + action('complete') + '>Estudar conteúdo</button></div></article>' +
-          '<article class="bcmc-card bcmc-questions gmf-questions-soon"><div class="bcmc-icon" aria-hidden="true">✍️</div>' +
-          '<div class="bcmc-copy"><h3>Questões do módulo</h3><p>Os exercícios preliminares ainda não estão disponíveis nesta etapa. A leitura isolada não equivale à conclusão do módulo.</p>' +
-          '<div class="bcmc-tags"><span>Em preparação</span></div></div>' +
-          '<div class="bcmc-actions"><button type="button" class="bcmc-primary" disabled>Em preparação</button></div></article></section>'
+          questionsCard(course.id, index + 1) + '</section>'
         : '<section class="cf-native-cards"><article class="cf-study-card"><span class="cf-study-icon" aria-hidden="true">🕒</span><b>Conteúdo em preparação</b>' +
           '<small>Roteiro de assuntos do edital. A teoria e a revisão deste módulo serão publicadas em breve.</small></article></section>';
       return '<div class="cf-module bc-accordion ds-module gmf-std-module" data-std-module="1" data-module="gmf-' + courseId + '-' + moduleId +
@@ -100,7 +116,7 @@
     if(readerLoading)return readerLoading;
     readerLoading=new Promise((resolve,reject)=>{
       const script=document.createElement('script');
-      script.src='/ui/gmf-course-reader-v2.js?v=20261126r1';
+      script.src='/ui/gmf-course-reader-v2.js?v=20261203r1';
       script.onload=()=>global.GmfCourseReaderV2?resolve(global.GmfCourseReaderV2):reject(new Error('Leitor GMF indisponível.'));
       script.onerror=()=>reject(new Error('Não foi possível carregar o leitor GMF.'));
       document.head.appendChild(script);
@@ -137,7 +153,7 @@
         const subtitle = card?.querySelector('small');
         const meta = card?.querySelector('.disc-meta');
         if (subtitle) subtitle.textContent = course.modules.length + ' módulos · roteiro do edital GMF/2023';
-        if (meta) meta.textContent = (catalog.availableModules?.[course.id]||['m01']).length + ' módulos com teoria e revisão · questões em preparação';
+        if (meta) meta.textContent = (catalog.availableModules?.[course.id]||['m01']).length + ' módulos com teoria, revisão e questões';
       }
       return result;
     };
@@ -178,7 +194,7 @@
     ...catalog.subjects.map((course, index) => accentRule(course, index)),
     'html.bc-ui-v1 #subjects .gmf-std-module .gmf-edital-note{margin:14px 2px 2px;font-size:.8125rem;line-height:1.6;color:var(--muted,#6c7584)}',
     'html.bc-ui-v1 #subjects .gmf-std-module .gmf-edital-note a{font-weight:650;color:var(--discipline-accent,#356a9e)}',
-    '.gmf-questions-soon .bcmc-primary[disabled]{opacity:.6;cursor:not-allowed}'
+    '.bcmc-questions .bcmc-primary[disabled]{opacity:.6;cursor:not-allowed}'
   ].join('');
   document.head.appendChild(style);
 

@@ -133,7 +133,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
         "O art. 21-A revogou os tipos penais do Estatuto e os substituiu por infração administrativa quando houver droga."
       ],
       "answer": 2,
-      "explanation": "A Lei 15.358/2026 (Marco Legal do Combate ao Crime Organizado) incluiu o art. 21-A, que diz que, nos crimes dos arts. 12, 14 e 16, a pena aumenta em dois terços se o crime for praticado em concurso com crime da Lei de Drogas (Lei 11.343/2006 (undefined)), estiver diretamente ligado ao comércio ilícito de entorpecentes ou se o artefato tiver sido usado para assegurar o sucesso da mercancia. É necessária uma dessas ligações; a mera coincidência de arma e droga, sem o nexo descrito, não basta. O aumento não é de metade, não alcança todos os crimes do Estatuto (só os arts. 12, 14 e 16) e não revogou tipos penais.",
+      "explanation": "A Lei 15.358/2026 (Marco Legal do Combate ao Crime Organizado) incluiu o art. 21-A, que diz que, nos crimes dos arts. 12, 14 e 16, a pena aumenta em dois terços se o crime for praticado em concurso com crime da Lei de Drogas (Lei 11.343/2006, Lei de Drogas), estiver diretamente ligado ao comércio ilícito de entorpecentes ou se o artefato tiver sido usado para assegurar o sucesso da mercancia. É necessária uma dessas ligações; a mera coincidência de arma e droga, sem o nexo descrito, não basta. O aumento não é de metade, não alcança todos os crimes do Estatuto (só os arts. 12, 14 e 16) e não revogou tipos penais.",
       "lawRef": "Lei 10.826/2003 (Estatuto do Desarmamento), art. 21-A (incluído pela Lei 15.358/2026 (Marco Legal do Combate ao Crime Organizado))"
     },
     {

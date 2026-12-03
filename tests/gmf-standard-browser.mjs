@@ -4,11 +4,15 @@
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
 import { resolve, extname, join } from 'node:path';
 import { chromium } from 'playwright';
 
 const root = resolve(new URL('..', import.meta.url).pathname);
 const mime = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png' };
+const banco = (disc, n) => { const w = { window: { BC_QUESTOES: {} } }; vm.runInNewContext(readFileSync(join(root, `content/questoes/${disc}/m${String(n).padStart(2, '0')}.js`), 'utf8'), w); return w.window.BC_QUESTOES[disc][n]; };
+const uso = { plan: 'premium', limit: null, used: 0, remaining: null, answeredToday: [] };
 const server = createServer(async (req, res) => {
   const u = new URL(req.url, 'http://x'); const p = u.pathname;
   const json = (b) => { res.writeHead(200, { 'content-type': 'application/json' }); res.end(JSON.stringify(b)); };
@@ -16,6 +20,12 @@ const server = createServer(async (req, res) => {
   if (p === '/api/sync') return json({ exists: false });
   if (p === '/api/plans') return json({ role: 'aluno', plan: 'premium', status: 'active', isStaff: false, entitlements: {} });
   if (p === '/api/objective') return json({ objectiveId: 'free-study', freeSubjectIds: null, selectedContestIds: [] });
+  if (p === '/api/questoes') {
+    const action = u.searchParams.get('action');
+    if (action === 'uso') return json({ usage: uso });
+    if (action === 'modulo') return json({ items: banco(u.searchParams.get('disc'), Number(u.searchParams.get('n'))).map((q) => ({ id: q.id, q: q.q, options: q.options.slice(), origem: q.origem })), usage: uso });
+    if (action === 'responder') { let body = ''; for await (const c of req) body += c; const b = JSON.parse(body); const q = banco(b.disc, Number(b.n)).find((x) => x.id === b.id); return json({ id: q.id, choice: b.choice, correct: b.choice === q.answer, answer: q.answer, explanation: q.explanation, lawRef: q.lawRef, usage: uso }); }
+  }
   if (p === '/api/private-content') {
     const asset = u.searchParams.get('asset') || '';
     try { const d = await readFile(resolve(root, '.' + asset)); res.writeHead(200, { 'content-type': 'application/javascript' }); return res.end(d); } catch { res.writeHead(404); return res.end(); }
@@ -45,6 +55,14 @@ try {
     }));
     for (const [id, marca, sombra] of trilha) { assert.equal(marca, '1', `${nome}: ${id} sem marca de trilha`); assert.match(String(sombra), /inset/, `${nome}: ${id} sem a barra verde`); }
 
+    // Central de Questões (menu geral): com o concurso GMF escolhido, as 4 matérias do GMF aparecem com os módulos liberados
+    await page.evaluate(() => window.BCQuestoesArea.openHub());
+    await page.waitForSelector('.bcqa-card', { timeout: 15000 });
+    const hub = await page.evaluate(() => [...document.querySelectorAll('.bcqa-card')].filter((e) => e.getBoundingClientRect().width > 0).map((e) => e.dataset.disc));
+    for (const id of ['atual', 'fortaleza', 'legesp', 'dh']) assert.ok(hub.includes(id), `${nome}: ${id} na Central de Questões (achei: ${hub.join(',')})`);
+    await page.evaluate(() => window.BCQuestoesArea.close());
+    await page.waitForTimeout(400);
+
     // abre a disciplina: grade padrão, sem janela flutuante
     await page.locator('#subjects .subject, [data-study-open-subject]').filter({ hasText: 'Conhecimentos sobre Fortaleza' }).first().click();
     await page.waitForSelector('.bc-focus-module-card', { timeout: 10000 });
@@ -67,7 +85,7 @@ try {
       };
     });
     assert.equal(pagina.cartoes, 2, `${nome}: cartões de revisão e teoria`);
-    assert.equal(pagina.questoes, true, `${nome}: questões em preparação (desligadas)`);
+    assert.equal(pagina.questoes, false, `${nome}: cartão "Questões do módulo" ativo (questões liberadas)`);
     assert.ok(pagina.orient, `${nome}: bloco "Como estudar este módulo"`);
     assert.equal(pagina.display, 'grid', `${nome}: cartão com o estilo padrão`);
     assert.match(pagina.bg, /gradient/, `${nome}: botão azul padrão`);
@@ -75,6 +93,17 @@ try {
     assert.equal(pagina.overflow, false, `${nome}: página sem rolagem lateral`);
     assert.doesNotMatch(pagina.foco, /\.;/, `${nome}: texto de foco sem pontuação duplicada`);
     await shot(page, `gmf-${nome}-2-modulo`);
+
+    // questões liberadas: o cartão abre a área de questões do módulo e dá para responder
+    await page.locator('.gmf-std-module.open [data-gmf-quiz]').click();
+    await page.waitForSelector('.bcqa-q', { timeout: 15000 });
+    assert.ok((await page.locator('.bcqa-q').count()) >= 10, `${nome}: questões do módulo carregadas`);
+    await page.locator('.bcqa-q').first().locator('[data-op]').first().click();
+    await page.locator('.bcqa-q').first().locator('[data-responder]').click();
+    await page.waitForSelector('.bcqa-feedback', { timeout: 10000 });
+    assert.match(await page.locator('.bcqa-feedback').first().textContent(), /Resposta (correta|incorreta)/, `${nome}: correção na hora`);
+    await shot(page, `gmf-${nome}-2b-questoes`);
+    await page.keyboard.press('Escape'); await page.waitForTimeout(500);
 
     // o botão abre o MESMO leitor das demais disciplinas (fábrica compartilhada + padrão único do leitor)
     await page.locator('.gmf-std-module.open button[data-gmf-action="review"]').click();
@@ -112,6 +141,9 @@ try {
     if (!(await page.locator('#gmf-native-reader [data-finish-reading]').isVisible())) await page.locator('#gmf-native-reader .student-reader-options-toggle').click();
     await page.locator('#gmf-native-reader [data-finish-reading]').click();
     assert.match(await page.locator('#gmf-native-reader .bc-native-reader-meta').textContent(), /^100% lido/, `${nome}: "Concluir leitura" marca tudo`);
+
+    // o leitor tem o atalho para as questões do módulo (fecha o leitor e abre a área de questões)
+    assert.equal(await page.locator('#gmf-native-reader [data-gmf-reader-quiz]').count(), 1, `${nome}: atalho de questões no leitor`);
 
     // trocar para a teoria completa e para o próximo módulo, dentro do mesmo leitor
     await page.locator('#gmf-native-reader [data-mode="complete"]').click();
