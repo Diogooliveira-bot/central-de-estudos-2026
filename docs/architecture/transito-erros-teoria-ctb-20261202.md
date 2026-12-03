@@ -34,3 +34,22 @@ Origem: revisão independente das questões internas e da Lei em Dia dos módulo
 ## Não conferido
 - Resoluções CONTRAN 1.021, 1.023, 1.025 e 1.031/2026 e Portaria SENATRAN 971/2026 (citadas na teoria; fora do CTB).
 - Julgamento da ADI 5.322 (inteiro teor) e Súmulas do STJ.
+
+---
+
+# Módulos de resoluções do CONTRAN e Lei 5.970 (ctb-22 a ctb-33) — conferência de 03/12/2026
+
+Origem: revisão independente contra os textos oficiais do Diário Oficial (gov.br), com as alterações posteriores, e o CTB compilado. As questões seguem o texto oficial.
+
+- **ctb-22:** a teoria diz que a Res. 911/2022 trata de placas de experiência e de fabricante; o texto trata do trânsito de veículos novos antes do registro, de usados incompletos e de remonta (PIV-Exp e PIV-Fab estão na Res. 969/2022, arts. 6º III-IV e 35 a 48). A teoria diz que a Res. 24/1998 foi "alterada pela Res. 581/2016", mas a 581/2016 também foi revogada pela 968/2022 (art. 50). A remarcação de chassi ou motor como hipótese de novo CRV vem da Res. 1.027/2026, art. 6º IV (o art. 123 do CTB lista só quatro hipóteses).
+- **ctb-23:** a teoria cita um "art. 40-A" do CTB, que não existe no compilado. O texto de 2022 da Res. 970 termina no inciso VII do art. 6º § 1º; o inciso VIII (Rede Hidrometeorológica) vem da Res. 1.024/2026.
+- **ctb-24:** a Res. 804/2020 reduziu o art. 9º da Res. 798/2020 à exigência da imagem com a placa; a teoria (CC 3) ainda lista a relação completa de dados do texto original. Datas do free flow: a Deliberação 277 aparece como "de 26/03/2026" no DOU, mas como "de 28/04/2026" na Res. 1.028 (publicada em 29/04/2026); o prazo de 200 dias termina por volta de 15/11/2026.
+- **ctb-25:** a teoria não menciona que a Res. 899/2022 alterou o art. 19 § 4º e o art. 17 § 2º da Res. 882/2021 (a AET passou a vincular as unidades rebocadas, com substituição permitida).
+- **ctb-26:** nada relevante. A MP 1.360/2026 revogou o art. 139-A I e IV do CTB (motofrete) e perdeu a eficácia ("Vigência encerrada"); vale reconfirmar o status antes de publicar.
+- **ctb-27:** o CPF vem da Res. 1.020/2025 art. 17 IV, não do art. 140 do CTB. A Res. 360/2010 não consta da lista de revogações da Res. 1.020 (art. 140). A Lei 15.503/2026 alterou o art. 143 § 2º-A (e não o art. 144). A Res. 1.033/2026 só prorroga vencimentos entre 5/6 e 8/12/2026; a nova data não consta do texto. A teoria não traz o prazo de 180 dias (art. 102) nem a troca com exames (art. 103) para habilitação estrangeira.
+- **ctb-28:** a teoria diz que não se lavram os dois autos (arts. 165 e 165-A) na mesma abordagem: isso não está na Res. 1.031/2026, que só diz quando aplicar cada um. O art. 12 da resolução diz que o agente não recolhe a CNH nessas infrações. O 0,34 mg/L (medição) equivale a 0,30 mg/L (valor considerado) do art. 306 do CTB, sem conflito.
+- **ctb-29:** o conteúdo da ADI 5.322 (fracionamento, repouso em movimento, espera, embargos de 2024) não foi confirmado em fonte verificável. O art. 10 da Res. 525/2015 condiciona os efeitos dos incisos I, II, III e V do art. 3º à publicação das relações de trechos do art. 8º, o que a teoria não menciona.
+- **ctb-30:** o art. 4º da Res. 1.014/2024 trata de revogações; a mensagem nas peças publicitárias está no art. 3º. O art. 76 fala só em trânsito e educação (saúde está no art. 77). O art. 78 trata de "programas destinados à prevenção de sinistros". O número do ato do calendário 2026 aparece como "Resolução 1.014/2025" na página, em conflito com o texto de 14/10/2024.
+- **ctb-31:** a remissão do art. 5º § 2º da Res. 810 ao "art. 230, VIII" do CTB está defasada (o inciso VIII hoje é "sem inspeção de segurança veicular"). O Anexo III cobre também camionetas, caminhonetes, utilitários com chassi e caminhões-trator, além do que a teoria lista.
+- **ctb-32:** a Res. 940 art. 4º § 4º exige só viseira no padrão cristal à noite (a teoria acrescenta "ou óculos de proteção"). A data "31/05/2027" para credenciais antigas não consta da Res. 1.012 nem do art. 20 da Res. 965. O art. 13 da Res. 965 perdeu a regra de validade de 5 anos com a Res. 1.012/2024.
+- **ctb-33:** sem divergência material com a Lei 5.970/1973.

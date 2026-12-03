@@ -110,5 +110,467 @@
         "answer": "Indicador inicial, público e risco-alvo, intervenção realizada e resultado mensurável, articulando educação, engenharia e fiscalização dentro da competência."
       }
     ]
-  }
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m30-rg-01",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Educação para o trânsito",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Segundo o CTB, a educação para o trânsito é direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito.",
+        "answer": true,
+        "comment": "Certo. É a redação do art. 74, caput. O § 1º ainda exige coordenação educacional em cada órgão ou entidade do SNT, e o § 2º prevê as Escolas Públicas de Trânsito, por iniciativa dos órgãos executivos de trânsito, dentro de sua estrutura ou por convênio.",
+        "legalBasis": "CTB, art. 74, caput e §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 74, caput e §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-rg-02",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Temas anuais das campanhas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O CONTRAN estabelece, a cada cinco anos, os temas e os cronogramas das campanhas nacionais que devem ser promovidas por todos os órgãos e entidades do Sistema Nacional de Trânsito.",
+        "answer": false,
+        "comment": "Errado. O art. 75 determina que o CONTRAN estabeleça anualmente os temas e os cronogramas das campanhas de âmbito nacional, em especial nos períodos de férias escolares, feriados prolongados e da Semana Nacional de Trânsito. Por isso o calendário é anual, e não quinquenal.",
+        "legalBasis": "CTB, art. 75, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 75, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-rg-03",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-02",
+        "subject": "Semana Nacional de Trânsito",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A Semana Nacional de Trânsito é comemorada anualmente no período compreendido entre 18 e 25 de setembro.",
+        "answer": true,
+        "comment": "Certo. O art. 326 do CTB fixa a Semana Nacional de Trânsito anualmente entre 18 e 25 de setembro. O calendário de campanhas da SENATRAN para 2026 também registra a Semana Nacional de Trânsito de 18 a 25 de setembro.",
+        "legalBasis": "CTB, art. 326.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-rg-04",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-03",
+        "subject": "Pnatrans e metas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A atuação dos integrantes do SNT, no que se refere ao Pnatrans, deve ser direcionada prioritariamente ao cumprimento da meta anual de redução do índice de mortes por grupo de habitantes, apurado por Estado e pelo Distrito Federal.",
+        "answer": true,
+        "comment": "Certo. É a redação do art. 326-A, caput, dada pela Lei 14.599/2023. A meta é anual e o índice é apurado por Estado e pelo Distrito Federal, com detalhamento dos dados e das ações em vias federais, estaduais, distritais e municipais, na forma regulamentada pelo Contran.",
+        "legalBasis": "CTB, art. 326-A, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-A, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-rg-05",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-02",
+        "subject": "Mensagem nacional de 2026",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Segundo o calendário de campanhas educativas da SENATRAN, a mensagem nacional adotada para as campanhas de 2026 é Paz no trânsito, em lugar da mensagem sobre redução de velocidade usada em 2025.",
+        "answer": false,
+        "comment": "Errado. A mensagem nacional das campanhas de 2026, publicada pela SENATRAN, é Desacelere. Seu bem maior é a vida, com foco na redução da velocidade. Ela foi mantida em relação à de 2025. O cronograma menciona a Paz no trânsito apenas no tema de abril.",
+        "legalBasis": "Calendário de Campanhas Educativas de Trânsito 2026 (SENATRAN); CTB, art. 75.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Calendário de Campanhas Educativas de Trânsito 2026 (SENATRAN); CTB, art. 75.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-rg-06",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-03",
+        "subject": "Parcerias e competência",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Uma parceria entre a PRF, o Município e uma escola para uma campanha educativa transfere ao Município a circunscrição da rodovia federal e a competência para fiscalizar nela.",
+        "answer": false,
+        "comment": "Errado. O art. 79 permite convênios com os órgãos de educação para cumprir as obrigações do capítulo de educação para o trânsito, mas isso é cooperação. Parceria em campanha não transfere circunscrição nem competência de fiscalização, que continuam com cada órgão, conforme a competência legal.",
+        "legalBasis": "CTB, art. 79.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 79.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-rg-07",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Campanhas locais",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os órgãos e entidades do Sistema Nacional de Trânsito devem promover, além das campanhas nacionais, outras campanhas no âmbito de sua circunscrição, de acordo com as peculiaridades locais.",
+        "answer": true,
+        "comment": "Certo. É o art. 75, § 1º. O Município, por exemplo, pode realizar campanhas voltadas à realidade local, sem prejuízo das campanhas nacionais definidas pelo CONTRAN. O § 2º dá a todas elas caráter permanente.",
+        "legalBasis": "CTB, art. 75, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 75, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-rg-08",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-02",
+        "subject": "Mensagem educativa na publicidade",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A inclusão da mensagem educativa de trânsito nas peças publicitárias de produtos da indústria automobilística é facultativa, ficando a critério do anunciante.",
+        "answer": false,
+        "comment": "Errado. O art. 77-B determina que toda peça publicitária de divulgação ou promoção, nos meios de comunicação social, de produto oriundo da indústria automobilística ou afim incluirá, obrigatoriamente, mensagem educativa de trânsito veiculada conjuntamente. O conteúdo é especificado pelo CONTRAN (art. 77-D).",
+        "legalBasis": "CTB, art. 77-B, caput; art. 77-D.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77-B, caput; art. 77-D.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-rg-09",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Programas de prevenção de sinistros",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Os programas destinados à prevenção de sinistros são desenvolvidos e implementados exclusivamente pelo Ministério da Justiça e Segurança Pública, sem participação de outros ministérios.",
+        "answer": false,
+        "comment": "Errado. O art. 78, caput, atribui o desenvolvimento e a implementação desses programas aos Ministérios da Saúde, da Educação, do Trabalho e Emprego, dos Transportes e da Justiça e Segurança Pública, por intermédio do Contran, e não a um único ministério.",
+        "legalBasis": "CTB, art. 78, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 78, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-rg-10",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Primeiros socorros",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "No âmbito da educação para o trânsito, cabe ao Ministério da Saúde, mediante proposta do Contran, estabelecer campanha nacional para esclarecer condutas a serem seguidas nos primeiros socorros em caso de sinistros de trânsito.",
+        "answer": true,
+        "comment": "Certo. É a redação do art. 77, caput, dada pela Lei 14.599/2023. O parágrafo único dá a essas campanhas caráter permanente, por intermédio do Sistema Único de Saúde, intensificadas nos períodos e na forma do art. 76.",
+        "legalBasis": "CTB, art. 77, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m30-cc-01",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Sanção de suspensão da publicidade",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A veiculação de publicidade em desacordo com os arts. 77-A a 77-D pode gerar, entre outras sanções, a suspensão, nos veículos de divulgação, de qualquer outra propaganda do produto pelo prazo de até 60 dias.",
+        "answer": true,
+        "comment": "Certo. O art. 77-E, II, prevê, entre as sanções, a suspensão de qualquer outra propaganda do produto pelo prazo de até 60 dias. As demais são advertência por escrito e multa, aplicáveis isolada ou cumulativamente (§ 1º).",
+        "legalBasis": "CTB, art. 77-E, II e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77-E, II e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-cc-02",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Multa e reincidência",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A multa do art. 77-E, III, é de R$ 1.627,00 a R$ 8.135,00 e, em caso de reincidência, é cobrada em triplo, sem faixa de variação.",
+        "answer": false,
+        "comment": "Errado. Pelo art. 77-E, III, a multa de R$ 1.627,00 a R$ 8.135,00 é cobrada do dobro até o quíntuplo em caso de reincidência. Portanto, a reincidência não leva a um triplo fixo: o valor varia entre o dobro e o quíntuplo da multa aplicável, e as sanções podem ser aplicadas isolada ou cumulativamente (§ 1º).",
+        "legalBasis": "CTB, art. 77-E, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77-E, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-cc-03",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Nível de ensino",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A educação para o trânsito é promovida apenas nas escolas de 3º grau, por planejamento e ações coordenadas entre os órgãos do Sistema Nacional de Trânsito e de Educação.",
+        "answer": false,
+        "comment": "Errado. O art. 76 dispõe que a educação para o trânsito será promovida na pré-escola e nas escolas de 1º, 2º e 3º graus. O parágrafo único prevê a adoção, em todos os níveis de ensino, de currículo interdisciplinar com conteúdo sobre segurança de trânsito.",
+        "legalBasis": "CTB, art. 76, caput e parágrafo único, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 76, caput e parágrafo único, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-cc-04",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Outdoor em rodovia",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Em outdoor instalado à margem de rodovia, dentro ou fora da faixa de domínio, a obrigação da mensagem educativa se estende à propaganda de qualquer produto e anunciante, inclusive institucional ou eleitoral.",
+        "answer": true,
+        "comment": "Certo. É o art. 77-C: quando a publicidade for veiculada em outdoor à margem de rodovia, dentro ou fora da faixa de domínio, a obrigação do art. 77-B se estende à propaganda de qualquer tipo de produto e anunciante, inclusive a de caráter institucional ou eleitoral.",
+        "legalBasis": "CTB, art. 77-C.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77-C.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-cc-05",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-02",
+        "subject": "Revogação do ato de campanhas",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A Resolução CONTRAN nº 1.014/2024 revogou a Resolução CONTRAN nº 1.000/2023 a partir de 1º de janeiro de 2024.",
+        "answer": false,
+        "comment": "Errado. O art. 4º, II, da Resolução 1.014/2024 revoga a Resolução 1.000/2023 a partir de 1º de janeiro de 2025, quando passa a valer o calendário de 2025. Por ser ato de exercício passado, serve só como histórico, e não como calendário do ano corrente.",
+        "legalBasis": "Resolução CONTRAN nº 1.014/2024, art. 4º, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.014/2024, art. 4º, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-cc-06",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-02",
+        "subject": "Calendário de campanhas de 2026",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "No calendário nacional de campanhas educativas de trânsito de 2026 da SENATRAN, o mês de maio está dedicado ao Maio Amarelo.",
+        "answer": true,
+        "comment": "Certo. O calendário de 2026 traz Maio Amarelo em maio, com o tema No trânsito, enxergar o outro é salvar vidas, e a Semana Nacional de Trânsito em setembro. É calendário institucional da SENATRAN, que não cria infração nem muda limites de velocidade.",
+        "legalBasis": "Calendário de Campanhas Educativas de Trânsito 2026 (SENATRAN); CTB, art. 75.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Calendário de Campanhas Educativas de Trânsito 2026 (SENATRAN); CTB, art. 75.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-cc-07",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-03",
+        "subject": "Divulgação das metas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "As metas fixadas do Pnatrans, assim como o desempenho de cada Estado e do Distrito Federal no ano anterior, são divulgadas em setembro, durante a Semana Nacional de Trânsito.",
+        "answer": true,
+        "comment": "Certo. O art. 326-A, § 7º, determina a divulgação das metas fixadas em setembro, durante a Semana Nacional de Trânsito, junto com o desempenho de cada Estado e do Distrito Federal no cumprimento das metas do ano anterior.",
+        "legalBasis": "CTB, art. 326-A, § 7º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-A, § 7º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-cc-08",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-03",
+        "subject": "Prazo das propostas de metas",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "As propostas dos Cetran, do Contrandife e da PRF sobre as metas anuais devem ser encaminhadas ao Contran até o dia 1º de setembro de cada ano.",
+        "answer": false,
+        "comment": "Errado. O art. 326-A, § 6º, fixa o prazo de 1º de agosto de cada ano, conforme regulamentação do Contran. Em setembro ocorre a divulgação das metas (§ 7º), e não o envio das propostas.",
+        "legalBasis": "CTB, art. 326-A, § 6º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-A, § 6º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-cc-09",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-03",
+        "subject": "Divulgação dos índices",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Os índices de mortes por grupo de habitantes de cada Estado e do Distrito Federal serão divulgados oficialmente até o dia 30 de abril de cada ano.",
+        "answer": true,
+        "comment": "Certo. O art. 326-A, § 12, dispõe que os índices serão divulgados oficialmente até o dia 30 de abril de cada ano. O cálculo é feito pelo órgão máximo executivo de trânsito da União, ouvidos os Cetran, o Contrandife, a PRF e os demais órgãos do SNT (§ 11).",
+        "legalBasis": "CTB, art. 326-A, §§ 11 e 12.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-A, §§ 11 e 12.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-cc-10",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-03",
+        "subject": "Objetivo geral do Pnatrans",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O objetivo geral das metas é reduzir à metade, no mínimo, ao final de 2030, o índice de mortes por grupo de habitantes, relativamente ao índice apurado em 2015.",
+        "answer": false,
+        "comment": "Errado. O art. 326-A, § 1º, fixa como objetivo reduzir à metade, no mínimo, ao final de 2030, o índice de mortes por grupo de habitantes, relativamente ao índice apurado em 2020, e não em 2015.",
+        "legalBasis": "CTB, art. 326-A, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-A, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 74 e 75 (educação para o trânsito e campanhas nacionais)",
+      "text": "Art. 74. A educação para o trânsito é direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito. § 1º É obrigatória a existência de coordenação educacional em cada órgão ou entidade componente do Sistema Nacional de Trânsito. § 2º Os órgãos ou entidades executivos de trânsito deverão promover, dentro de sua estrutura organizacional ou mediante convênio, o funcionamento de Escolas Públicas de Trânsito, nos moldes e padrões estabelecidos pelo CONTRAN. Art. 75. O CONTRAN estabelecerá, anualmente, os temas e os cronogramas das campanhas de âmbito nacional que deverão ser promovidas por todos os órgãos ou entidades do Sistema Nacional de Trânsito, em especial nos períodos referentes às férias escolares, feriados prolongados e à Semana Nacional de Trânsito. § 1º Os órgãos ou entidades do Sistema Nacional de Trânsito deverão promover outras campanhas no âmbito de sua circunscrição e de acordo com as peculiaridades locais. § 2º As campanhas de que trata este artigo são de caráter permanente, e os serviços de rádio e difusão sonora de sons e imagens explorados pelo poder público são obrigados a difundi-las gratuitamente, com a freqüência recomendada pelos órgãos competentes do Sistema Nacional de Trânsito.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, arts. 76 e 77 (educação nas escolas e primeiros socorros)",
+      "text": "Art. 76. A educação para o trânsito será promovida na pré-escola e nas escolas de 1º, 2º e 3º graus, por meio de planejamento e ações coordenadas entre os órgãos e entidades do Sistema Nacional de Trânsito e de Educação, da União, dos Estados, do Distrito Federal e dos Municípios, nas respectivas áreas de atuação. Parágrafo único. Para a finalidade prevista neste artigo, o Ministério da Educação, mediante proposta do Contran e do Conselho de Reitores das Universidades Brasileiras, diretamente ou mediante convênio, promoverá: (Redação dada pela Lei nº 14.599, de 2023) I - a adoção, em todos os níveis de ensino, de um currículo interdisciplinar com conteúdo programático sobre segurança de trânsito; II - a adoção de conteúdos relativos à educação para o trânsito nas escolas de formação para o magistério e o treinamento de professores e multiplicadores; III - a criação de corpos técnicos interprofissionais para levantamento e análise de dados estatísticos relativos ao trânsito; IV - a elaboração de planos de redução de sinistros de trânsito com os núcleos interdisciplinares universitários de trânsito, com vistas à integração universidades-sociedade na área de trânsito. (Redação dada pela Lei nº 14.599, de 2023) Art. 77. No âmbito da educação para o trânsito, caberá ao Ministério da Saúde, mediante proposta do Contran, estabelecer campanha nacional para esclarecer condutas a serem seguidas nos primeiros socorros em caso de sinistros de trânsito. (Redação dada pela Lei nº 14.599, de 2023) Parágrafo único. As campanhas terão caráter permanente por intermédio do Sistema Único de Saúde - SUS, sendo intensificadas nos períodos e na forma estabelecidos no art. 76.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Redação dada pela Lei nº 14.599/2023 ao parágrafo único do art. 76 e ao caput do art. 77."
+    },
+    {
+      "article": "CTB, arts. 77-A a 77-E (mensagem educativa na publicidade)",
+      "text": "Art. 77-A. São assegurados aos órgãos ou entidades componentes do Sistema Nacional de Trânsito os mecanismos instituídos nos arts. 77-B a 77-E para a veiculação de mensagens educativas de trânsito em todo o território nacional, em caráter suplementar às campanhas previstas nos arts. 75 e 77. (Incluído pela Lei nº 12.006, de 2009) Art. 77-B. Toda peça publicitária destinada à divulgação ou promoção, nos meios de comunicação social, de produto oriundo da indústria automobilística ou afim, incluirá, obrigatoriamente, mensagem educativa de trânsito a ser conjuntamente veiculada. (Incluído pela Lei nº 12.006, de 2009) § 1º Para os efeitos dos arts. 77-A a 77-E, consideram-se produtos oriundos da indústria automobilística ou afins: (Incluído pela Lei nº 12.006, de 2009) I  os veículos rodoviários automotores de qualquer espécie, incluídos os de passageiros e os de carga; (Incluído pela Lei nº 12.006, de 2009) II  os componentes, as peças e os acessórios utilizados nos veículos mencionados no inciso I. (Incluído pela Lei nº 12.006, de 2009) § 2º O disposto no caput deste artigo aplica-se à propaganda de natureza comercial, veiculada por iniciativa do fabricante do produto, em qualquer das seguintes modalidades: (Incluído pela Lei nº 12.006, de 2009) I  rádio; (Incluído pela Lei nº 12.006, de 2009) II  televisão; (Incluído pela Lei nº 12.006, de 2009) III  jornal; (Incluído pela Lei nº 12.006, de 2009) IV  revista; (Incluído pela Lei nº 12.006, de 2009) V  outdoor. (Incluído pela Lei nº 12.006, de 2009) § 3º Para efeito do disposto no § 2º, equiparam-se ao fabricante o montador, o encarroçador, o importador e o revendedor autorizado dos veículos e demais produtos discriminados no § 1º deste artigo. (Incluído pela Lei nº 12.006, de 2009) Art. 77-C. Quando se tratar de publicidade veiculada em outdoor instalado à margem de rodovia, dentro ou fora da respectiva faixa de domínio, a obrigação prevista no art. 77-B estende-se à propaganda de qualquer tipo de produto e anunciante, inclusive àquela de caráter institucional ou eleitoral. (Incluído pela Lei nº 12.006, de 2009) Art. 77-D. O Conselho Nacional de Trânsito (Contran) especificará o conteúdo e o padrão de apresentação das mensagens, bem como os procedimentos envolvidos na respectiva veiculação, em conformidade com as diretrizes fixadas para as campanhas educativas de trânsito a que se refere o art. 75. (Incluído pela Lei nº 12.006, de 2009) Art. 77-E. A veiculação de publicidade feita em desacordo com as condições fixadas nos arts. 77-A a 77-D constitui infração punível com as seguintes sanções: (Incluído pela Lei nº 12.006, de 2009) I  advertência por escrito; (Incluído pela Lei nº 12.006, de 2009) II  suspensão, nos veículos de divulgação da publicidade, de qualquer outra propaganda do produto, pelo prazo de até 60 (sessenta) dias; (Incluído pela Lei nº 12.006, de 2009) III - multa de R$ 1.627,00 (mil, seiscentos e vinte e sete reais) a R$ 8.135,00 (oito mil, cento e trinta e cinco reais), cobrada do dobro até o quíntuplo em caso de reincidência. (Redação dada pela Lei nº 13.281, de 2016) (Vigência) § 1º As sanções serão aplicadas isolada ou cumulativamente, conforme dispuser o regulamento. (Incluído pela Lei nº 12.006, de 2009) § 2º Sem prejuízo do disposto no caput deste artigo, qualquer infração acarretará a imediata suspensão da veiculação da peça publicitária até que sejam cumpridas as exigências fixadas nos arts. 77-A a 77-D. (Incluído pela Lei nº 12.006, de 2009)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Arts. 77-A a 77-E incluídos pela Lei nº 12.006/2009; valor da multa do art. 77-E, III, na redação da Lei nº 13.281/2016."
+    },
+    {
+      "article": "CTB, arts. 78 (caput), 79 e 326 (prevenção de sinistros, convênios e Semana Nacional de Trânsito)",
+      "text": "Art. 78. Os Ministérios da Saúde, da Educação, do Trabalho e Emprego, dos Transportes e da Justiça e Segurança Pública, por intermédio do Contran, desenvolverão e implementarão programas destinados à prevenção de sinistros. (Redação dada pela Lei nº 14.599, de 2023) Art. 79. Os órgãos e entidades executivos de trânsito poderão firmar convênio com os órgãos de educação da União, dos Estados, do Distrito Federal e dos Municípios, objetivando o cumprimento das obrigações estabelecidas neste capítulo. Art. 326. A Semana Nacional de Trânsito será comemorada anualmente no período compreendido entre 18 e 25 de setembro.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "O parágrafo único do art. 78 não foi transcrito: o compilado do Planalto ainda exibe a redação dada pela Lei Complementar nº 207/2024 (repasse do SPVAT), mas a Lei Complementar nº 211/2024, art. 4º, revogou integralmente a LC 207/2024. O caput do art. 78 segue na redação da Lei nº 14.599/2023."
+    },
+    {
+      "article": "CTB, art. 326-A, caput e §§ 1º, 6º, 7º e 12 (Pnatrans: metas e índices)",
+      "text": "Art. 326-A. A atuação dos integrantes do Sistema Nacional de Trânsito, no que se refere ao Plano Nacional de Redução de Mortes e Lesões no Trânsito (Pnatrans), deverá ser direcionada prioritariamente para o cumprimento da meta anual de redução do índice de mortes por grupo de habitantes, apurado anualmente por Estado e pelo Distrito Federal, detalhando-se os dados levantados e as ações realizadas em vias federais, estaduais, distritais e municipais, na forma regulamentada pelo Contran. (Redação dada pela Lei nº 14.599, de 2023) [...] § 1º O objetivo geral do estabelecimento de metas é, ao final de 2030, reduzir à metade, no mínimo, o índice de mortes por grupo de habitantes, relativamente ao índice apurado em 2020. (Redação dada pela Lei nº 14.599, de 2023) [...] § 6º As propostas dos Cetran, do Contrandife e da Polícia Rodoviária Federal serão encaminhadas ao Contran até o dia 1º de agosto de cada ano, conforme regulamentação do Contran. (Redação dada pela Lei nº 14.599, de 2023) § 7º As metas fixadas serão divulgadas em setembro, durante a Semana Nacional de Trânsito, assim como o desempenho, absoluto e relativo, de cada Estado e do Distrito Federal no cumprimento das metas vigentes no ano anterior, detalhados os dados levantados e as ações realizadas por vias federais, estaduais e municipais, devendo tais informações permanecer à disposição do público na rede mundial de computadores, em sítio eletrônico do órgão máximo executivo de trânsito da União. (Incluído pela Lei nº 13.614, de 2018) (Vigência) [...] § 12. Os índices serão divulgados oficialmente até o dia 30 de abril de cada ano. (Redação dada pela Lei nº 14.599, de 2023)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Redação do caput e dos §§ 1º e 6º dada pela Lei nº 14.599/2023, do § 12 também pela Lei nº 14.599/2023, e do § 7º pela Lei nº 13.614/2018."
+    }
+  ]
 }

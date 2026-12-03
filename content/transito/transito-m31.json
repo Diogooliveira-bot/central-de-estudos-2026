@@ -101,5 +101,475 @@
         "answer": "Baixa extingue o registro nas hipóteses legais; restrição/pendência limita ato ou circulação até regularização. Verificar cadastro, motivo e procedimento do CTB."
       }
     ]
-  }
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m31-rg-01",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-01",
+        "subject": "Dever de socorro no sinistro com vítima",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Em um sinistro com vítima, o condutor envolvido, podendo fazê-lo, deixou de prestar ou providenciar socorro. Essa omissão enquadra-se no art. 176 do CTB: infração gravíssima, com multa (cinco vezes) e suspensão do direito de dirigir.",
+        "answer": true,
+        "comment": "Certo. O art. 176 pune o condutor envolvido em sinistro com vítima que deixa de prestar ou providenciar socorro, podendo fazê-lo (inciso I). A infração é gravíssima, com penalidade de multa (cinco vezes) e suspensão do direito de dirigir, e a medida administrativa é o recolhimento do documento de habilitação.",
+        "legalBasis": "CTB, art. 176, I, e preceito sancionador.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 176, I, e preceito sancionador.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-rg-02",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-01",
+        "subject": "Sinistro sem vítima e remoção do veículo",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Após colisão sem vítima, o condutor deixa de adotar providências para remover o veículo que bloqueia a faixa, embora a retirada seja necessária à segurança e à fluidez do trânsito. A conduta é infração grave, prevista no art. 178 do CTB.",
+        "answer": false,
+        "comment": "Errado. O art. 178 trata do condutor envolvido em sinistro sem vítima que deixa de adotar providências para remover o veículo quando a medida é necessária à segurança e à fluidez do trânsito, mas a infração é média, com penalidade de multa. A infração grave é a do art. 177, que tem outro núcleo.",
+        "legalBasis": "CTB, art. 178.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 178.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-rg-03",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-01",
+        "subject": "Socorro solicitado pela autoridade",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O agente de trânsito solicita a um condutor que preste socorro à vítima de um sinistro, e ele se recusa a fazê-lo. A recusa configura a infração do art. 177 do CTB, de natureza grave, punida com multa.",
+        "answer": true,
+        "comment": "Certo. O art. 177 tipifica deixar de prestar socorro à vítima de sinistro de trânsito quando solicitado pela autoridade e seus agentes. A infração é grave e a penalidade é multa. Não se confunde com o art. 176, que exige condutor envolvido em sinistro com vítima e prevê infração gravíssima com suspensão do direito de dirigir.",
+        "legalBasis": "CTB, art. 177.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 177.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-rg-04",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-02",
+        "subject": "Categorias de dano",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A Resolução CONTRAN nº 810/2020 manda enquadrar o dano do veículo acidentado em uma de três categorias: dano de pequena monta (DPM) ou sem dano, dano de média monta (DMM) e dano de grande monta (DGM).",
+        "answer": true,
+        "comment": "Certo. O art. 3º da Resolução 810/2020 determina que, concomitantemente à lavratura do BAT, a autoridade de trânsito ou seu agente avalie o dano sofrido pelo veículo e o enquadre em DPM ou sem dano, DMM ou DGM, assinalando o respectivo campo no Relatório de Avarias constante do anexo aplicável.",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 3º, I a III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 3º, I a III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-rg-05",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-02",
+        "subject": "Escolha do anexo por tipo de veículo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um agente avalia uma motocicleta sinistrada e usa a ficha do Anexo I da Resolução CONTRAN nº 810/2020, por entender que esse é o anexo geral, aplicável a qualquer veículo envolvido em acidente.",
+        "answer": false,
+        "comment": "Errado. Não há anexo geral. O art. 2º, § 2º, manda classificar o dano de motocicletas, motonetas, ciclomotores, triciclos e quadriciclos pelo Anexo II. O Anexo I é destinado a automóveis, camionetas, caminhonetes e utilitários com estrutura em monobloco (§ 1º); o III, a reboques, semirreboques e caminhões (§ 3º); o IV, a ônibus e micro-ônibus (§ 4º).",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 2º, §§ 1º a 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 2º, §§ 1º a 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-rg-06",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-02",
+        "subject": "Soma de itens SIM e NA no monobloco",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Na ficha do Anexo I (automóvel monobloco), o agente assinalou um item na coluna SIM e outro como não avaliado (NA). Como o NA é computado como danificado, o total é 2 e o dano se enquadra em média monta.",
+        "answer": true,
+        "comment": "Certo. Pelo Anexo I, item 3, somam-se os itens SIM e NA: no máximo 1 item é pequena monta ou sem dano; superior a 1 e até 6, média monta; superior a 6, grande monta. O art. 3º, §§ 3º e 4º, manda considerar o NA como danificado. Logo, 1 SIM + 1 NA = 2 itens, o que corresponde a média monta (DMM).",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 3º, §§ 3º e 4º, e Anexo I, itens 3.2 a 3.4.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 3º, §§ 3º e 4º, e Anexo I, itens 3.2 a 3.4.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-rg-07",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-02",
+        "subject": "Imagens anexadas ao BAT",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para instruir o BAT, a autoridade ou seu agente deve juntar imagens do veículo acidentado nas oito vistas, incluídos os quatro ângulos de 45°, sem qualquer possibilidade de dispensa.",
+        "answer": false,
+        "comment": "Errado. O art. 3º, § 1º, exige imagens das laterais direita e esquerda, da frente e da traseira do veículo acidentado, salvo se justificada a impossibilidade de juntada (§ 2º). As oito vistas, com os quatro ângulos de 45°, são exigidas no laudo do recurso de reenquadramento (art. 9º, IV), e não no BAT.",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 3º, §§ 1º e 2º; art. 9º, IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 3º, §§ 1º e 2º; art. 9º, IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-rg-08",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-03",
+        "subject": "Restrição administrativa e circulação",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um veículo classificado como de média monta recebeu restrição administrativa no cadastro. Enquanto ela perdurar, o veículo pode circular normalmente, pois a restrição serve apenas para fins de registro.",
+        "answer": false,
+        "comment": "Errado. O art. 5º, § 2º, da Resolução 810/2020 proíbe a circulação do veículo nas vias públicas enquanto perdurar a restrição administrativa imposta pelo órgão executivo de trânsito do Estado ou do Distrito Federal. A circulação só é autorizada depois de cumprido o art. 7º (desbloqueio da média monta).",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 5º, § 2º; art. 14, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 5º, § 2º; art. 14, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-rg-09",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-03",
+        "subject": "Dano de grande monta e baixa",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um veículo enquadrado em dano de grande monta, sem reenquadramento deferido em recurso, é classificado como irrecuperável pelo órgão executivo de trânsito que detém seu registro, que deve executar a baixa do cadastro.",
+        "answer": true,
+        "comment": "Certo. O art. 8º da Resolução 810/2020 manda classificar como irrecuperável o veículo de grande monta, pelo órgão executivo de trânsito do Estado ou do DF que detiver o registro, com a baixa do cadastro. A saída é o recurso do art. 9º, que permite reenquadrar o DGM na categoria imediatamente inferior (DMM).",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, arts. 8º e 9º, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, arts. 8º e 9º, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-rg-10",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-03",
+        "subject": "Revogação do § 3º do art. 14",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Pela redação atual do art. 14 da Resolução CONTRAN nº 810/2020, as empresas de compra e venda de veículos sinistrados continuam proibidas de comercializar o veículo a terceiros antes do desbloqueio previsto no art. 7º (§ 3º).",
+        "answer": false,
+        "comment": "Errado. O § 3º do art. 14, que vedava a comercialização ou a comunicação de venda a terceiros antes do cumprimento do art. 7º, foi revogado pelo art. 3º da Resolução CONTRAN nº 851/2021 (em vigor desde 3/5/2021). Permanece, porém, o § 2º: a circulação do veículo somente será autorizada quando cumprido o art. 7º.",
+        "legalBasis": "Resolução CONTRAN nº 851/2021, art. 3º; Resolução CONTRAN nº 810/2020, art. 14, §§ 2º e 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 851/2021, art. 3º; Resolução CONTRAN nº 810/2020, art. 14, §§ 2º e 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m31-cc-01",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-01",
+        "subject": "Remoção do veículo sinistrado (art. 279-A, § 1º)",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O art. 279-A do CTB permite remover o veículo sinistrado para o depósito. Segundo o seu § 1º, essa remoção será realizada quando não houver responsável pelo veículo no local do sinistro.",
+        "answer": true,
+        "comment": "Certo. O art. 279-A, caput, autoriza a remoção para o depósito do veículo em estado de abandono ou sinistrado, independentemente de infração, nos termos da regulamentação do Contran. O § 1º fixa que a remoção do veículo sinistrado será realizada quando não houver responsável por ele no local do sinistro.",
+        "legalBasis": "CTB, art. 279-A, caput e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 279-A, caput e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-cc-02",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-01",
+        "subject": "Identificação ao policial (art. 176, V)",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O condutor envolvido em sinistro com vítima recusa-se a se identificar ao policial e a prestar as informações necessárias ao boletim de ocorrência. A conduta é enquadrada no art. 177 do CTB, infração grave.",
+        "answer": false,
+        "comment": "Errado. Deixar de se identificar ao policial e de prestar as informações necessárias à confecção do boletim de ocorrência é a hipótese do art. 176, V: infração gravíssima, com multa (cinco vezes), suspensão do direito de dirigir e recolhimento da habilitação. O art. 177 trata de deixar de prestar socorro quando solicitado pela autoridade.",
+        "legalBasis": "CTB, art. 176, V; art. 177.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 176, V; art. 177.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-cc-03",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-02",
+        "subject": "Destinatário do ofício de média e grande monta",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Classificado o dano como de média ou grande monta, o órgão responsável pelo BAT deve, em até 60 dias da data do acidente, enviar o ofício com os registros ao órgão máximo executivo de trânsito da União.",
+        "answer": false,
+        "comment": "Errado. O art. 4º da Resolução 810/2020 fixa o prazo de 60 dias da data do acidente, mas o destinatário do ofício é o órgão executivo de trânsito do Estado ou do Distrito Federal responsável pelo registro do veículo, e não o órgão máximo da União. Esse órgão inclui a restrição no cadastro em até 10 dias úteis (art. 5º).",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 4º, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 4º, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-cc-04",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-02",
+        "subject": "Combinação de veículos",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Em acidente com uma combinação de veículos (por exemplo, caminhão-trator e semirreboque), a análise de danos deve ser feita individualmente para cada veículo registrado, e não de forma única para o conjunto.",
+        "answer": true,
+        "comment": "Certo. O art. 2º, § 7º, da Resolução 810/2020 determina que, nas combinações de veículos, a análise de danos seja realizada individualmente para cada veículo registrado. O caminhão-trator e o semirreboque recebem, assim, avaliação própria, ambos pelo Anexo III (art. 2º, § 3º).",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 2º, § 7º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 2º, § 7º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-cc-05",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-02",
+        "subject": "Veículo transportado envolvido em acidente",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um automóvel transportado em caminhão cegonha sofre avarias em acidente durante o transporte. A Resolução CONTRAN nº 810/2020 se aplica a ele, com relatório de avarias individual e independente do relatório do veículo transportador.",
+        "answer": true,
+        "comment": "Certo. O art. 13 estende a resolução aos veículos transportados envolvidos em acidentes de trânsito durante o transporte, devendo ser realizado relatório de avarias individualmente e independente do relatório do veículo transportador. Cada veículo transportado é, portanto, classificado separadamente.",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 13.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 13.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-cc-06",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-03",
+        "subject": "Prazo para lançar a restrição",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Recebida a documentação do órgão fiscalizador, o órgão executivo de trânsito do Estado ou do DF onde o veículo está registrado deve incluir a restrição administrativa no cadastro em até 30 dias corridos.",
+        "answer": false,
+        "comment": "Errado. O art. 5º da Resolução 810/2020 fixa o prazo de 10 dias úteis, contados do recebimento da documentação de que trata o art. 4º, para a inclusão da restrição administrativa no cadastro (BIN/RENAVAM). Em seguida, o órgão deve notificar o proprietário (art. 6º).",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 5º, caput e § 1º; art. 6º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 5º, caput e § 1º; art. 6º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-cc-07",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-03",
+        "subject": "Aprovação tácita do recurso",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O proprietário de veículo de grande monta apresentou, no prazo, recurso de reenquadramento com laudo, e o órgão de registro não o decidiu. Transcorridos 60 dias para análise, o silêncio da autoridade importa aprovação tácita do recurso.",
+        "answer": true,
+        "comment": "Certo. O art. 9º, § 5º, dispõe que, transcorrido o prazo de 60 dias para análise do recurso, o silêncio da autoridade competente importa aprovação tácita, para todos os efeitos. O prazo de apreciação do órgão é de 15 dias úteis (§ 1º), e a requisição de apresentação do veículo interrompe esse prazo (§ 3º).",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 9º, §§ 1º, 3º e 5º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 9º, §§ 1º, 3º e 5º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-cc-08",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-03",
+        "subject": "Prazo para o recurso de reenquadramento",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O recurso de reenquadramento do dano (de DGM para DMM, ou de DMM para DPM) deve ser apresentado em até 30 dias, contados da notificação da restrição ao proprietário.",
+        "answer": false,
+        "comment": "Errado. O art. 9º, VI, estabelece o prazo máximo de 90 dias, contados da data da lavratura do BAT, para apresentar o laudo e os demais documentos ao órgão executivo de trânsito que detém o registro, salvo caso fortuito ou força maior devidamente comprovados. O prazo não corre da notificação.",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 9º, VI.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 9º, VI.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-cc-09",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-03",
+        "subject": "Vistoria na transferência do sinistrado",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Na transferência de veículo sinistrado para a seguradora, a vistoria prévia deve verificar todos os equipamentos e itens de segurança do veículo, como condição para o registro da transferência.",
+        "answer": false,
+        "comment": "Errado. O art. 14, §§ 6º e 7º, determina que a vistoria que precede a transferência verifique somente os itens de identificação do veículo. A verificação dos equipamentos e itens de segurança é dispensada nessa vistoria e só será exigida para o desbloqueio, pelo art. 7º, § 2º, III (CSV).",
+        "legalBasis": "Resolução CONTRAN nº 810/2020, art. 14, §§ 6º e 7º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 810/2020, art. 14, §§ 6º e 7º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m31-cc-10",
+        "moduleId": "ctb-31",
+        "chapterId": "ctb-31-cap-03",
+        "subject": "Omissão da baixa (art. 240)",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O responsável que deixa de promover a baixa do registro de veículo irrecuperável ou definitivamente desmontado comete infração grave do art. 240 do CTB, com multa e recolhimento do CRV e do CLA.",
+        "answer": true,
+        "comment": "Certo. O art. 240 prevê infração grave, com penalidade de multa e medida administrativa de recolhimento do Certificado de Registro e do Certificado de Licenciamento Anual. O dever de requerer a baixa decorre do art. 126, que também veda remontar o veículo sobre o mesmo chassi para manter o registro anterior.",
+        "legalBasis": "CTB, art. 240; art. 126.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 240; art. 126.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "Resolução CONTRAN nº 810/2020, arts. 1º a 3º (classificação de danos, anexos e BAT)",
+      "text": "Art. 1º Esta Resolução dispõe sobre a classificação de danos e os procedimentos para a regularização, a transferência e a baixa dos veículos envolvidos em acidentes. § 1º Para fins desta Resolução, considera-se veículo sinistrado todo aquele envolvido em ocorrência de acidente de trânsito, dano ou qualquer outro evento que ocasione avaria em uma ou mais partes do veículo. §2º Os órgãos ou entidades com circunscrição sobre a via poderão disponibilizar em seu sítio eletrônico na rede mundial de computadores o acesso a formulário ou outro meio eletrônico que possibilite o registro de acidentes de trânsito sem vítimas por meio de declaração do próprio cidadão, o qual mediante validação pela autoridade de trânsito ou seu agente poderá substituir a lavratura do Boletim de Ocorrência de Acidente de Trânsito (BAT). Art. 2º O veículo envolvido em acidente deve ser avaliado pela autoridade de trânsito ou seu agente, na esfera das suas competências estabelecidas pelo CTB, e ter seu dano classificado conforme estabelecido nesta Resolução. § 1º Para automóveis e para camionetas, caminhonetes e utilitários com estrutura em monobloco, a classificação do dano deve ser realizada conforme estabelecido no Anexo I desta Resolução. § 2º Para motocicletas, motonetas, ciclomotores, triciclos e quadriciclos, a classificação do dano deve ser realizada conforme estabelecido no Anexo II desta Resolução. § 3º Para reboques e semirreboques, para camionetas, caminhonetes e utilitários com estrutura em chassis, e para caminhões e caminhões-trator, a classificação do dano deve ser realizada conforme estabelecido no Anexo III desta Resolução. § 4º Para ônibus e micro-ônibus, a classificação do dano deve ser realizada conforme estabelecido no Anexo IV desta Resolução. § 5º O cumprimento dos procedimentos previstos nesta Resolução não dispensa o registro completo do acidente no BAT. § 6º Os danos de veículos indenizados integralmente que não tenham sido objeto do relatório de avarias pela autoridade competente devem ser, no momento da transferência para o nome da companhia seguradora, classificados nos termos desta Resolução, mediante regulamentação do órgão executivo de trânsito do Estado ou Distrito Federal, responsável pela transferência. § 7º No caso de combinações de veículos, a análise de danos deve ser realizada individualmente para cada veículo registrado. Art. 3º Concomitantemente à lavratura do BAT, a autoridade de trânsito ou seu agente deve avaliar o dano sofrido pelo veículo no acidente, enquadrando-o em uma das categorias a seguir e assinalar o respectivo campo no \"Relatório de Avarias\" constante em cada um dos anexos mencionados no art. 2º: I - dano de pequena monta (DPM) ou sem dano; II - dano de média monta (DMM); e III - dano de grande monta (DGM). § 1º Devem ser anexadas ao BAT imagens das laterais direita e esquerda, da frente e da traseira do veículo acidentado, salvo se justificada a impossibilidade de juntada de imagens. § 2º A impossibilidade de juntada das imagens previstas no § 1º deve ser justificada. § 3º Quando, em virtude de circunstâncias excepcionais, a autoridade de trânsito ou seu agente não conseguirem verificar se um componente do veículo foi danificado no acidente, esse componente deve ser assinalado na coluna não avaliado (\"NA\") do respectivo \"Relatório de Avarias\" e sua pontuação deve ser considerada no cômputo geral da avaliação do veículo, justificando-se no campo \"observações\" do relatório as razões pela qual ele não pôde ser avaliado. § 4º Em atendimento ao § 2º do art. 1º do CTB, para efeito de segurança no trânsito, um componente assinalado como não avaliado (\"NA\") deve ser considerado como danificado e computado na avaliação geral do veículo. § 5º A avaliação deve ser feita levando em consideração: I - os danos provocados diretamente pela dinâmica do acidente; II - os danos advindos do atendimento ao acidente, tais como resgate, remoção, desobstrução da via, entre outros; e III - outros danos preexistentes, sem relação direta com o acidente. § 6º Os danos previstos no inciso III do § 5º devem ser identificados adicionalmente no campo observações do relatório de avarias. § 7º As imagens devem ser obtidas e a avaliação deve ser realizada preferencialmente quando os veículos estiverem em condições adequadas de análise, especialmente, após o destombamento, socorro e desencarceramento de vítimas, entre outros.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Redação original da Res. 810/2020 (DOU 24/12/2020), em vigor desde 4/1/2021; os arts. 1º a 3º não foram alterados pela Res. 851/2021. Revogou a Res. CONTRAN nº 544/2015 (art. 16)."
+    },
+    {
+      "article": "Resolução CONTRAN nº 810/2020, arts. 4º a 6º (ofício, restrição administrativa e notificação)",
+      "text": "Art. 4º Em caso de danos de média monta ou grande monta, o órgão ou entidade fiscalizadora de trânsito responsável pelo BAT deve, em até 60 (sessenta) dias da data do acidente, expedir ofício acompanhado dos registros que possibilitaram a classificação do dano ao órgão executivo de trânsito do Estado ou do Distrito Federal responsável pelo registro do veículo, conforme modelo constante do Anexo V desta Resolução. § 1º O envio da documentação prevista no caput deve ser por meio eletrônico previamente definido entre os órgãos, excepcionalmente admitido o meio postal. § 2º O ofício previsto no caput deve conter, de forma visível, o nome e a matrícula da autoridade de trânsito, do agente de fiscalização que o emitiu ou de seu superior hierárquico, sendo, dispensável a assinatura se os sistemas permitirem autenticidade dos registros. Art. 5º O órgão executivo de trânsito do Estado ou do Distrito Federal em que o veículo estiver registrado deve incluir a restrição administrativa no cadastro em até 10 (dez) dias úteis após o recebimento da documentação citada no art. 4º. § 1º A restrição administrativa será registrada na Base de Índice Nacional (BIN) pertencente ao sistema de Registro Nacional de Veículos Automotores (RENAVAM), contendo a data do sinistro, o tipo de dano classificado, o órgão executivo de trânsito do Estado ou do Distrito Federal responsável pela inclusão e, se for o caso, número do BAT e o órgão fiscalizador responsável pela ocorrência. § 2º Enquanto perdurar a restrição administrativa imposta pelo órgão ou entidade executiva de trânsito do Estado ou do Distrito Federal, é proibida a circulação do veículo nas vias públicas, sob pena de infringir o disposto no inciso VIII do art. 230 do CTB. § 3º Os órgãos e entidades pertencentes ao Sistema Nacional de Trânsito (SNT) poderão celebrar acordo de cooperação, ou outros tipos de ajustes, que possibilite o registro da monta diretamente pelo responsável pelo atendimento do acidente. Art. 6º Imediatamente após o lançamento da restrição administrativa à circulação do veículo, o órgão executivo de trânsito do Estado ou do Distrito Federal deve notificar o proprietário, conforme modelo previsto no Anexo VI desta Resolução, informando-o sobre as providências para a regularização ou baixa do veículo.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Texto original da Res. 810/2020, não alterado pela Res. 851/2021. A remissão do art. 5º, § 2º, ao \"inciso VIII do art. 230 do CTB\" consta literalmente do texto oficial; no compilado atual do CTB esse inciso trata da condução sem inspeção de segurança veicular, quando obrigatória."
+    },
+    {
+      "article": "Resolução CONTRAN nº 810/2020, arts. 7º a 9º (desbloqueio da média monta, grande monta e recurso)",
+      "text": "Art. 7º O desbloqueio do veículo que tenha sofrido dano de média monta, com a emissão de novos Certificado de Registro de Veículos (CRV) e Certificado de Licenciamento Anual (CLA), só pode ser realizado pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal no qual o veículo esteja registrado. § 1º Considera-se desbloqueio do veículo a retirada da restrição administrativa existente no cadastro do veículo de que trata o § 1º do art. 5º. § 2º Deve ser exigido para desbloqueio de veículo com dano de média monta: I - CRV e CLA originais do veículo, RG, CPF ou CNPJ e comprovante de residência ou domicílio do proprietário, sendo aceitos os documentos emitidos em meio digital; II - comprovação do serviço executado e das peças utilizadas, mediante apresentação da nota fiscal de serviço da oficina reparadora ou declaração do proprietário, acompanhada da(s) nota(s) fiscal (is) das peças utilizadas; III - Certificado de Segurança Veicular (CSV) expedido por Instituição Técnica Licenciada (ITL), devidamente licenciada pelo órgão máximo executivo de trânsito da União e acreditada pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO); e IV - comprovação da autenticidade da identificação do veículo mediante vistoria do órgão executivo de trânsito dos Estados ou do Distrito Federal ou entidade por ele autorizada. § 3º O órgão executivo de trânsito dos Estados ou do Distrito Federal no qual está registrado o veículo com dano de média monta, de posse dos documentos previstos no parágrafo anterior, deve fazer constar no campo \"observações\" do CRV/CLA o número do CSV e a palavra \"Sinistrado\" ou a sigla \"DMM\", que deverá permanecer no documento e no cadastro do veículo na BIN mesmo após eventuais transferências de propriedade, município ou Unidade da Federação (UF), até a baixa definitiva do veículo. § 4º O desbloqueio do veículo ficará ainda vinculado à emissão de um novo CRV, no qual já estarão inseridas as informações relativas ao sinistro descritas no § 3º. § 5º Os documentos previstos nos parágrafos anteriores devem ser incorporados ao prontuário do veículo. § 6º Caso não ocorra a recuperação do veículo, seu proprietário deve providenciar a baixa do registro do veículo junto ao órgão de trânsito de seu registro, de acordo com o art. 126 do CTB e regulamentação complementar. § 7º Caso o veículo sofra acidente em UF distinta daquela na qual está registrado, é facultada ao proprietário do veículo ou seu representante legal a obtenção dos documentos citados nos incisos III e IV deste artigo no próprio local onde o veículo se encontra. § 8º O órgão executivo de trânsito dos Estados ou do Distrito Federal que realizar vistoria em veículo registrado em outra UF deve comunicar formalmente sua realização ao órgão executivo de trânsito da UF onde o veículo está registrado. Art. 8º O veículo enquadrado na categoria \"dano de grande monta\" deve ser classificado como \"irrecuperável\" pelo órgão executivo de trânsito dos Estados ou do Distrito Federal que detiver seu registro, devendo ser executada a baixa do seu cadastro na forma estabelecida na Resolução CONTRAN nº 11, 23 de janeiro de 1998, bem como pelo CTB. Art. 9º O proprietário do veículo, ou seu representante legal, classificado com \"dano de grande monta\" ou \"dano de média monta\" poderá apresentar recurso para reenquadramento do dano na categoria imediatamente inferior, sendo necessário, para tanto, o atendimento às seguintes exigências: I - ser realizada nova avaliação técnica por profissional engenheiro legalmente habilitado e apresentado o respectivo laudo; II - o veículo deve estar nas mesmas condições em que se encontrava após o acidente; III - a avaliação deve ser feita conforme os critérios de classificação de danos constantes desta Resolução e seus anexos; IV - o laudo deve estar acompanhado de imagens ilustrativas do veículo mostrando as partes danificadas e as seguintes vistas: a) frontal; b) traseira; c) lateral direita; d) lateral esquerda; e) a 45° mostrando dianteira e lateral esquerda; f) a 45° mostrando dianteira e lateral direita; g) a 45° mostrando traseira e lateral esquerda; e h) a 45° mostrando traseira e lateral direita. V - o laudo deve estar acompanhado de Anotação de Responsabilidade Técnica (ART) devidamente preenchida e assinada pelo engenheiro e pelo proprietário do veículo ou seu representante legal; e VI - o laudo e demais documentos devem ser apresentados ao órgão executivo de trânsito dos Estados ou do Distrito Federal que detiver o registro do veículo no prazo máximo de 90 (noventa) dias, a contar da data da lavratura do BAT, salvo caso fortuito ou força maior devidamente comprovados. § 1º O órgão executivo de trânsito dos Estados ou do Distrito Federal que detiver o registro do veículo deve apreciar o recurso no prazo de 15 (quinze) dias úteis, podendo requisitar a apresentação do veículo para avaliação própria ou por entidade por ele reconhecida. § 2º A não apresentação do veículo para avaliação na forma e prazo previstos no § 1º implica o indeferimento do recurso. § 3º A requisição tratada no §1º deste artigo interrompe o prazo de apreciação e deve ser atendida pelo proprietário no prazo de 10 (dez) dias úteis. § 4º Em caso de deferimento do recurso, com o reenquadramento do dano para média monta, o desbloqueio do veículo fica sujeito aos procedimentos descritos no art. 7º desta Resolução. § 5º Transcorrido o prazo de 60 (sessenta) dias para análise do recurso de que tratam os §§ 1º e 2º, o silêncio da autoridade competente importará aprovação tácita para todos os efeitos, do recurso. § 6º Desde que atendidas as exigências estabelecidas nos incisos I ao VI do caput, nos casos de itens de peças e componentes assinalados com a opção \"NA\" é possível o reenquadramento do dano do item e posterior reavaliação do somatório para a classificação da categoria de monta do veículo, inclusive para reenquadramento para \"dano de pequena monta\".",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "Resolução CONTRAN nº 810/2020, art. 14 (transferência de veículo de média ou grande monta; redação da Res. 851/2021)",
+      "text": "Art. 14. O veículo classificado com dano de média ou grande monta poderá ter sua propriedade transferida somente para as companhias seguradoras, nos casos de acidentes em que, por força da indenização, se opere a sub-rogação nos direitos de propriedade. § 1º As seguradoras e os proprietários dos veículos não segurados poderão transferir a propriedade do veículo classificado com danos de média monta para empresas ou entidades privadas cuja atividade principal seja a compra e venda de veículos sinistrados, exclusivamente mediante apresentação do CRV, com a Autorização para Transferência de Propriedade de Veículo (ATPV) devidamente preenchida, sendo vedada a circulação do veículo em vias terrestres, conforme disposto no CTB. § 2º A circulação do veículo somente será autorizada quando cumprido o disposto no art. 7º. § 3º (Revogado pela Resolução CONTRAN nº 851/2021). § 4º O veículo sinistrado somente será transferido à companhia seguradora ou às empresas e entidades de compra e venda de veículos sinistrados mediante apresentação: I - do relatório de avarias; II - das imagens do veículo acidentado; III - do CRV; IV - da documentação referente ao processo de indenização, em caso de veículo segurado; e V - do BAT, se houver. § 5º O registro da transferência de propriedade de veículo sinistrado para a companhia seguradora ou para as empresas e entidades privadas de compra e venda de veículos sinistrados deve observar o prazo previsto no § 1º do art. 123 do CTB. (Redação dada pela Resolução CONTRAN nº 851/2021) § 6º A transferência de propriedade prevista no § 5º deve ser precedida de vistoria para verificar somente os itens de identificação do veículo. § 7º A verificação dos equipamentos e itens de segurança do veículo sinistrado será dispensada na vistoria prevista no § 6º e somente será exigida para o cumprimento do disposto no inciso III do § 2º do art. 7º. § 8º No ato da transferência de propriedade prevista no § 5º, será emitido o CRV com a informação de que o veículo encontra-se proibido de circular nas vias públicas, até a adoção das providências previstas no art. 7º. § 9º Os órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal devem realizar, até 1º de novembro de 2021, as adequações necessárias em seus sistemas de registro de veículos para possibilitar o fiel cumprimento das disposições de que trata este artigo. (Incluído pela Resolução CONTRAN nº 851/2021) § 10. Para a realização de transações de transferência de propriedade prevista no § 5º do art. 14, é imprescindível que as adequações necessárias nos sistemas de registro de veículos dos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal previstas no § 9º tenham sido realizadas. (Incluído pela Resolução CONTRAN nº 851/2021) § 11. As transações de transferência de propriedade realizadas entre unidades federativas distintas somente poderão ser realizadas se atendida a exigência prevista nos §§ 9º e 10 pelos órgãos ou entidades executivos de trânsito de origem e de destino do registro do veículo. (Incluído pela Resolução CONTRAN nº 851/2021)",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Res. CONTRAN nº 851/2021 (https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8512021.pdf), em vigor em 3/5/2021: alterou o § 5º (a redação original remetia ao \"inciso I do art. 123 do CTB\"; a atual remete ao \"§ 1º do art. 123 do CTB\"), incluiu os §§ 9º a 11 e revogou o § 3º (art. 3º), que vedava comercializar ou comunicar a venda a terceiros antes do cumprimento do art. 7º. Redação original do § 3º: \"Não poderão ser efetuadas a comercialização ou a comunicação de venda do veículo das empresas e entidades de compra e venda de veículos sinistrados para terceiros antes de atendido o disposto no art. 7º.\""
+    },
+    {
+      "article": "CTB, arts. 176, 177 e 178 (deveres no sinistro, socorro e remoção do veículo)",
+      "text": "Art. 176. Deixar o condutor envolvido em sinistro com vítima: (Redação dada pela Lei nº 14.599, de 2023) I - de prestar ou providenciar socorro à vítima, podendo fazê-lo; II - de adotar providências, podendo fazê-lo, no sentido de evitar perigo para o trânsito no local; III - de preservar o local, de forma a facilitar os trabalhos da polícia e da perícia; IV - de adotar providências para remover o veículo do local, quando determinadas por policial ou agente da autoridade de trânsito; V - de identificar-se ao policial e de lhe prestar informações necessárias à confecção do boletim de ocorrência: Infração - gravíssima; Penalidade - multa (cinco vezes) e suspensão do direito de dirigir; Medida administrativa - recolhimento do documento de habilitação. Art. 177. Deixar o condutor de prestar socorro à vítima de sinistro de trânsito quando solicitado pela autoridade e seus agentes: (Redação dada pela Lei nº 14.599, de 2023) Infração - grave; Penalidade - multa. Art. 178. Deixar o condutor envolvido em sinistro sem vítima de adotar providências para remover o veículo do local, quando necessária tal medida para assegurar a segurança e a fluidez do trânsito: (Redação dada pela Lei nº 14.599, de 2023) Infração - média; Penalidade - multa.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Arts. 176, 177 e 178 com a redação dada pela Lei nº 14.599/2023, conforme o compilado."
+    },
+    {
+      "article": "CTB, arts. 126, 240 e 279-A (baixa do registro, omissão da baixa e remoção do veículo sinistrado)",
+      "text": "Art. 126. O proprietário de veículo irrecuperável, ou destinado à desmontagem, deverá requerer a baixa do registro, no prazo e forma estabelecidos pelo Contran, vedada a remontagem do veículo sobre o mesmo chassi de forma a manter o registro anterior. (Redação dada pela Lei nº 12.977, de 2014) § 1º . A obrigação de que trata este artigo é da companhia seguradora ou do adquirente do veículo destinado à desmontagem, quando estes sucederem ao proprietário. (Incluído pela Lei nº 14.440, de 2022) § 2º A existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo não impede a baixa do registro. (Incluído pela Lei nº 14.440, de 2022) Art. 240. Deixar o responsável de promover a baixa do registro de veículo irrecuperável ou definitivamente desmontado: Infração - grave; Penalidade - multa; Medida administrativa - Recolhimento do Certificado de Registro e do Certificado de Licenciamento Anual. Art. 279-A. O veículo em estado de abandono ou sinistrado poderá ser removido para o depósito fixado pelo órgão ou entidade competente do Sistema Nacional de Trânsito independentemente da existência de infração à legislação de trânsito, nos termos da regulamentação do Contran. (Redação dada pela Lei nº 14.599, de 2023) § 1º A remoção do veículo sinistrado será realizada quando não houver responsável por ele no local do sinistro. (Redação dada pela Lei nº 14.599, de 2023) § 2º Aplicam-se à remoção de veículo em estado de abandono ou sinistrado as disposições constantes do art. 328, sem prejuízo das demais disposições deste Código. (Redação dada pela Lei nº 14.599, de 2023)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Art. 126: redação da Lei nº 12.977/2014, com os §§ 1º e 2º incluídos pela Lei nº 14.440/2022. Art. 279-A: redação da Lei nº 14.599/2023."
+    }
+  ]
 }

@@ -103,5 +103,452 @@
         "answer": "Não. É medida operacional para segurança e fluidez; responsabilidade administrativa, civil e criminal depende de apuração própria."
       }
     ]
-  }
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m33-rg-01",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-01",
+        "subject": "Autoridade que autoriza a remoção",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Acidente de trânsito deixa veículos envolvidos parados no leito da via, prejudicando o tráfego. A autoridade ou agente policial que primeiro tomar conhecimento do fato pode autorizar a remoção dos veículos, independentemente de exame do local.",
+        "answer": true,
+        "comment": "Certo. O art. 1º da Lei nº 5.970/1973 permite que, em caso de acidente de trânsito, a autoridade ou agente policial que primeiro tomar conhecimento do fato autorize, independentemente de exame do local, a imediata remoção dos veículos nele envolvidos, se estiverem no leito da via pública e prejudicarem o tráfego.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-rg-02",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-01",
+        "subject": "Requisitos para remover os veículos",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Veículo envolvido em acidente está fora do leito da via e não prejudica o tráfego. Mesmo assim, a Lei nº 5.970/1973 autoriza sua remoção imediata, independentemente de exame do local.",
+        "answer": false,
+        "comment": "Errado. O art. 1º da Lei nº 5.970/1973 autoriza a remoção dos veículos envolvidos no acidente se estiverem no leito da via pública e prejudicarem o tráfego. Veículo fora do leito da via e sem prejuízo ao tráfego não preenche a hipótese legal, e a autorização especial da lei não pode ser presumida.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-rg-03",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-01",
+        "subject": "Quem pode autorizar a remoção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Segundo a Lei nº 5.970/1973, qualquer condutor envolvido no acidente pode autorizar a remoção dos veículos que prejudicam o tráfego, pois a lei não exige a participação de autoridade ou agente policial.",
+        "answer": false,
+        "comment": "Errado. O art. 1º atribui o poder de autorizar a remoção à autoridade ou ao agente policial que primeiro tomar conhecimento do fato. Não se trata de decisão do condutor envolvido: ele deve cumprir seus deveres próprios, como os do art. 176 do CTB, quando houver vítima.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-rg-04",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-02",
+        "subject": "Boletim de ocorrência",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Para autorizar a remoção com base na Lei nº 5.970/1973, a autoridade ou agente policial lavra boletim de ocorrência, consignando o fato, as testemunhas que o presenciaram e as demais circunstâncias necessárias ao esclarecimento da verdade.",
+        "answer": true,
+        "comment": "Certo. O parágrafo único do art. 1º da Lei nº 5.970/1973 determina que, para autorizar a remoção, a autoridade ou agente policial lavre boletim da ocorrência, nele consignado o fato, as testemunhas que o presenciaram e todas as demais circunstâncias necessárias ao esclarecimento da verdade.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-rg-05",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-02",
+        "subject": "Exame prévio do local",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um agente só pode autorizar a remoção prevista na Lei nº 5.970/1973 depois de concluído o exame pericial do local, pois a lei condiciona a medida ao levantamento prévio das circunstâncias.",
+        "answer": false,
+        "comment": "Errado. O art. 1º da lei permite autorizar a remoção independentemente de exame do local. O que a lei exige é o boletim de ocorrência, lavrado para autorizar a remoção, com o fato, as testemunhas e as demais circunstâncias necessárias ao esclarecimento da verdade, e não perícia anterior.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-rg-06",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-02",
+        "subject": "Exclusão do art. 6º, I, do CPP",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A Lei nº 5.970/1973 exclui, nos casos de acidente de trânsito, a aplicação do art. 6º, I, do CPP; por isso, a remoção autorizada nos termos da lei não depende de manter o local intocado até a chegada dos peritos.",
+        "answer": true,
+        "comment": "Certo. A ementa da Lei nº 5.970/1973 exclui da aplicação do disposto nos arts. 6º, inciso I, 64 e 169 do Código de Processo Penal os casos de acidente de trânsito. O art. 6º, I, do CPP trata de preservar o estado das coisas até a chegada dos peritos, e essa regra geral não impede a remoção que a lei especial autoriza.",
+        "legalBasis": "Lei nº 5.970/1973, ementa e art. 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, ementa e art. 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-rg-07",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-03",
+        "subject": "Vigência da lei",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A Lei nº 5.970/1973 prevê, em seu art. 2º, que ela entra em vigor 180 dias depois de publicada, período em que continuam valendo as regras anteriores.",
+        "answer": false,
+        "comment": "Errado. O art. 2º da Lei nº 5.970/1973 dispõe que a lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Não há prazo de vacância de 180 dias.",
+        "legalBasis": "Lei nº 5.970/1973, art. 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-rg-08",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-03",
+        "subject": "Remoção e responsabilidade pelo acidente",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A remoção de veículos autorizada com base na Lei nº 5.970/1973 é medida para liberar o tráfego: não fixa culpa pelo acidente nem encerra a apuração das responsabilidades cabíveis.",
+        "answer": true,
+        "comment": "Certo. A lei autoriza a remoção para desobstruir a via e exige boletim com o fato, as testemunhas e as circunstâncias necessárias ao esclarecimento da verdade (art. 1º, parágrafo único). Nada no texto atribui culpa ao condutor do veículo removido ou dispensa a apuração civil, administrativa ou criminal.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-rg-09",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-03",
+        "subject": "Sinistro sem vítima (art. 178)",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Em sinistro sem vítima, o condutor envolvido que deixa de adotar providências para remover o veículo, quando isso é necessário à segurança e à fluidez do trânsito, comete infração média do art. 178 do CTB, punida com multa.",
+        "answer": true,
+        "comment": "Certo. O art. 178 do CTB pune o condutor envolvido em sinistro sem vítima que deixa de adotar providências para remover o veículo do local, quando necessária a medida para assegurar a segurança e a fluidez do trânsito. A infração é média e a penalidade é multa.",
+        "legalBasis": "CTB, art. 178.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 178.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-rg-10",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-03",
+        "subject": "Dever de preservar o local e remoção autorizada",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Como o art. 176, III, do CTB obriga o condutor envolvido em sinistro com vítima a preservar o local, a autoridade ou agente policial só pode autorizar a remoção prevista na Lei nº 5.970/1973 depois da chegada da perícia.",
+        "answer": false,
+        "comment": "Errado. O art. 176, III, impõe ao condutor envolvido em sinistro com vítima o dever de preservar o local, de forma a facilitar os trabalhos da polícia e da perícia. Já a Lei nº 5.970/1973, art. 1º, permite à autoridade ou agente policial autorizar a remoção independentemente de exame do local, se os veículos estiverem no leito da via e prejudicarem o tráfego. O dever do condutor não condiciona essa autorização.",
+        "legalBasis": "CTB, art. 176, III; Lei nº 5.970/1973, art. 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 176, III; Lei nº 5.970/1973, art. 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m33-cc-01",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-01",
+        "subject": "Natureza facultativa da autorização",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O art. 1º da Lei nº 5.970/1973 usa a expressão \"poderá autorizar\", de modo que a remoção dos veículos é faculdade da autoridade ou agente policial, atendidos os requisitos legais, e não uma obrigação automática.",
+        "answer": true,
+        "comment": "Certo. O art. 1º dispõe que a autoridade ou agente policial que primeiro tomar conhecimento do fato \"poderá autorizar\" a imediata remoção. A lei confere uma possibilidade, a ser exercida quando presentes os requisitos (acidente de trânsito, veículos no leito da via e prejuízo ao tráfego), com a lavratura do boletim.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-cc-02",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-01",
+        "subject": "Obstáculo sem acidente",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Uma árvore caída bloqueia a pista, sem relação com acidente de trânsito. A Lei nº 5.970/1973 serve de base para o agente autorizar a remoção desse obstáculo, por prejudicar o tráfego no leito da via.",
+        "answer": false,
+        "comment": "Errado. A Lei nº 5.970/1973 trata de acidente de trânsito: o art. 1º autoriza a remoção de pessoas lesionadas e de veículos nele envolvidos. Obstáculo sem relação com acidente está fora do seu objeto, e a desobstrução deve seguir o CTB e os protocolos e a competência próprios.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-cc-03",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-01",
+        "subject": "Alcance da remoção: pessoas e veículos",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O agente que primeiro toma conhecimento de um acidente de trânsito entende que a Lei nº 5.970/1973 só o autoriza a determinar a remoção dos veículos, ficando as pessoas que sofreram lesão fora do alcance do art. 1º.",
+        "answer": false,
+        "comment": "Errado. O art. 1º da Lei nº 5.970/1973 permite que a autoridade ou o agente policial que primeiro tomar conhecimento do acidente autorize, independentemente de exame do local, a imediata remoção das pessoas que tenham sofrido lesão, bem como dos veículos nele envolvidos. A autorização alcança, portanto, pessoas lesionadas e veículos, e não apenas veículos.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-cc-04",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-02",
+        "subject": "Retirada do registrador instantâneo (art. 279)",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Em sinistro com vítima envolvendo veículo com registrador instantâneo de velocidade e tempo, somente o perito oficial encarregado do levantamento pericial poderá retirar o disco ou a unidade armazenadora do registro.",
+        "answer": true,
+        "comment": "Certo. O art. 279 do CTB reserva ao perito oficial encarregado do levantamento pericial a retirada do disco ou da unidade armazenadora do registrador instantâneo de velocidade e tempo, em caso de sinistro com vítima. O agente que atende a ocorrência não deve retirá-lo.",
+        "legalBasis": "CTB, art. 279.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 279.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-cc-05",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-02",
+        "subject": "Testemunhas no boletim",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O boletim lavrado para autorizar a remoção deve consignar apenas o fato, dispensando-se o registro das testemunhas que o presenciaram, desde que o agente seja policial.",
+        "answer": false,
+        "comment": "Errado. O parágrafo único do art. 1º da Lei nº 5.970/1973 exige que o boletim consigne o fato, as testemunhas que o presenciaram e todas as demais circunstâncias necessárias ao esclarecimento da verdade. Não há dispensa do registro das testemunhas em razão da condição do agente.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-cc-06",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-02",
+        "subject": "Formalidades não previstas na lei",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A Lei nº 5.970/1973 não condiciona a remoção autorizada a medições e fotografias prévias do local, embora seu parágrafo único exija o boletim de ocorrência com o fato, as testemunhas e as circunstâncias.",
+        "answer": true,
+        "comment": "Certo. A lei permite a remoção independentemente de exame do local e exige, no parágrafo único do art. 1º, o boletim de ocorrência com o fato, as testemunhas e as demais circunstâncias. Registros adicionais, como fotografias e posições dos veículos, podem auxiliar a apuração, mas não são requisitos de validade criados pelo texto legal.",
+        "legalBasis": "Lei nº 5.970/1973, art. 1º, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Lei nº 5.970/1973, art. 1º, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-cc-07",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-03",
+        "subject": "Remoção para o depósito (art. 279-A, caput)",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O veículo em estado de abandono ou sinistrado poderá ser removido para o depósito fixado pelo órgão ou entidade competente do Sistema Nacional de Trânsito, independentemente da existência de infração à legislação de trânsito, nos termos da regulamentação do Contran.",
+        "answer": true,
+        "comment": "Certo. É a redação do art. 279-A, caput, do CTB, dada pela Lei nº 14.599/2023: a remoção do veículo abandonado ou sinistrado para o depósito independe da existência de infração, nos termos da regulamentação do Contran.",
+        "legalBasis": "CTB, art. 279-A, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 279-A, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-cc-08",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-03",
+        "subject": "Responsável no local (art. 279-A, § 1º)",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Segundo o art. 279-A, § 1º, do CTB, o veículo sinistrado deve ser removido para o depósito mesmo quando houver responsável por ele no local do sinistro, pois a remoção independe da vontade do responsável.",
+        "answer": false,
+        "comment": "Errado. O § 1º do art. 279-A estabelece que a remoção do veículo sinistrado será realizada quando não houver responsável por ele no local do sinistro. Havendo responsável presente, a hipótese do § 1º não se configura.",
+        "legalBasis": "CTB, art. 279-A, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 279-A, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-cc-09",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-03",
+        "subject": "Dispositivo aplicável à remoção (art. 279-A, § 2º)",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O art. 279-A, § 2º, do CTB manda aplicar à remoção de veículo em estado de abandono ou sinistrado as disposições do art. 262, relativas ao recolhimento do veículo ao depósito e à sua restituição.",
+        "answer": false,
+        "comment": "Errado. O § 2º do art. 279-A manda aplicar à remoção de veículo em estado de abandono ou sinistrado as disposições constantes do art. 328, sem prejuízo das demais disposições do Código. O art. 328 é o dispositivo apontado pela lei, e não o art. 262.",
+        "legalBasis": "CTB, art. 279-A, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 279-A, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m33-cc-10",
+        "moduleId": "ctb-33",
+        "chapterId": "ctb-33-cap-03",
+        "subject": "Remoção do veículo determinada por agente (art. 176, IV)",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O condutor envolvido em sinistro com vítima deve adotar providências para remover o veículo do local quando isso for determinado por policial ou agente da autoridade de trânsito; deixar de fazê-lo é infração do art. 176 do CTB.",
+        "answer": true,
+        "comment": "Certo. O art. 176, IV, inclui entre os deveres do condutor envolvido em sinistro com vítima o de adotar providências para remover o veículo do local, quando determinadas por policial ou agente da autoridade de trânsito. Deixar de cumprir esse dever é infração gravíssima, com multa (cinco vezes) e suspensão do direito de dirigir.",
+        "legalBasis": "CTB, art. 176, IV.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 176, IV.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "Lei nº 5.970/1973, ementa e arts. 1º e 2º (remoção em acidente de trânsito)",
+      "text": "Lei nº 5.970, de 11 de dezembro de 1973. Exclui da aplicação do disposto nos artigos 6º, inciso I, 64 e 169, do Código de Processo Penal, os casos de acidente de trânsito, e, dá outras providências. O PRESIDENTE DA REPÚBLICA, faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei: Art. 1º Em caso de acidente de trânsito, a autoridade ou agente policial que primeiro tomar conhecimento do fato poderá autorizar, independentemente de exame do local, a imediata remoção das pessoas que tenham sofrido lesão, bem como dos veículos nele envolvidos, se estiverem no leito da via pública e prejudicarem o tráfego. Parágrafo único. Para autorizar a remoção, a autoridade ou agente policial lavrará boletim da ocorrência, nele consignado o fato, as testemunhas que o presenciaram e todas as demais circunstâncias necessárias ao esclarecimento da verdade. Art. 2º Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5970.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Lei de 1973, sem alterações indicadas no texto do Planalto; a ementa exclui, nos casos de acidente de trânsito, a aplicação dos arts. 6º, I, 64 e 169 do Código de Processo Penal."
+    },
+    {
+      "article": "CTB, arts. 176 e 178 (deveres do condutor no sinistro com vítima e sem vítima)",
+      "text": "Art. 176. Deixar o condutor envolvido em sinistro com vítima: (Redação dada pela Lei nº 14.599, de 2023) I - de prestar ou providenciar socorro à vítima, podendo fazê-lo; II - de adotar providências, podendo fazê-lo, no sentido de evitar perigo para o trânsito no local; III - de preservar o local, de forma a facilitar os trabalhos da polícia e da perícia; IV - de adotar providências para remover o veículo do local, quando determinadas por policial ou agente da autoridade de trânsito; V - de identificar-se ao policial e de lhe prestar informações necessárias à confecção do boletim de ocorrência: Infração - gravíssima; Penalidade - multa (cinco vezes) e suspensão do direito de dirigir; Medida administrativa - recolhimento do documento de habilitação. Art. 178. Deixar o condutor envolvido em sinistro sem vítima de adotar providências para remover o veículo do local, quando necessária tal medida para assegurar a segurança e a fluidez do trânsito: (Redação dada pela Lei nº 14.599, de 2023) Infração - média; Penalidade - multa.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Arts. 176 e 178 com a redação dada pela Lei nº 14.599/2023, conforme o compilado."
+    },
+    {
+      "article": "CTB, arts. 279 e 279-A (registrador instantâneo e remoção de veículo abandonado ou sinistrado)",
+      "text": "Art. 279. Em caso de sinistro com vítima envolvendo veículo equipado com registrador instantâneo de velocidade e tempo, somente o perito oficial encarregado do levantamento pericial poderá retirar o disco ou unidade armazenadora do registro. (Redação dada pela Lei nº 14.599, de 2023) Art. 279-A. O veículo em estado de abandono ou sinistrado poderá ser removido para o depósito fixado pelo órgão ou entidade competente do Sistema Nacional de Trânsito independentemente da existência de infração à legislação de trânsito, nos termos da regulamentação do Contran. (Redação dada pela Lei nº 14.599, de 2023) § 1º A remoção do veículo sinistrado será realizada quando não houver responsável por ele no local do sinistro. (Redação dada pela Lei nº 14.599, de 2023) § 2º Aplicam-se à remoção de veículo em estado de abandono ou sinistrado as disposições constantes do art. 328, sem prejuízo das demais disposições deste Código. (Redação dada pela Lei nº 14.599, de 2023)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Arts. 279 e 279-A com a redação dada pela Lei nº 14.599/2023, conforme o compilado."
+    }
+  ]
 }
