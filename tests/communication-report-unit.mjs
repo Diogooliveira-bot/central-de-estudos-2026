@@ -70,7 +70,7 @@ test('aggregate real records and distinguish read, prepared, replied and simulat
 test('dashboard parses, exports sanitized CSV and uses authenticated route',()=>{
  const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
  const html=read('usuarios.html');
- for(const m of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi))new Function(m[1]);
+ for(const m of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script\s*>/gi))new Function(m[1]);
  assert.match(html,/admin-communication-report/);
  assert.match(html,/neutralize spreadsheet formulas/);
  assert.match(read('lib/study-communication.js'),/await communicationReport\(/);
