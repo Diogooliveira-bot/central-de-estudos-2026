@@ -33,6 +33,17 @@ mexer no que o aluno já salvou. Existem verificações automáticas para as dua
 - **Conteúdo jurídico:** o código não confere se a lei está certa. A revisão jurídica continua sendo humana.
 - **Muito texto de uma vez** (vários módulos juntos) dificulta achar o erro. Prefira lotes pequenos.
 
+## Edição do Editor Premium x correção no código (versão antiga aparecendo)
+O Editor Premium salva o texto **inteiro** do módulo. Antes, se o conteúdo fosse corrigido depois no código, a edição salva
+continuava "vencendo" e o aluno via a versão antiga (às vezes sim, às vezes não, conforme o aparelho). Agora:
+- Cada disciplina tem um número de **geração do conteúdo** (`ui/content-generation-v1.js`). A edição guarda a geração em que foi feita.
+- Quando o conteúdo de uma disciplina é corrigido no código, a geração sobe **sozinha** ao rodar
+  `npm run nova-versao -- content/<disciplina>/arquivo.js` (o `npm run verificar` cobra se esquecer). A partir daí, edições
+  feitas antes **deixam de aparecer**: valem as correções do código. A edição antiga continua no **histórico** do Editor Premium.
+- Quem edita é avisado na tela quando isso acontece, e o editor abre sobre a versão nova (não republica o texto antigo).
+- A cópia da edição guardada no aparelho agora também respeita a geração e é apagada quando o servidor não tem mais edição.
+- Se uma edição ainda for desejada depois de uma correção no código, é só editar de novo (o editor já abre sobre a versão nova).
+
 ## Se der problema depois de publicar
 Avise o agente: ele reverte o commit (o app volta ao estado anterior em poucos minutos) e investiga com calma.
 

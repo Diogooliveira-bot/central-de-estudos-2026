@@ -126,6 +126,24 @@ if (BASE) {
   } catch (e) { atencao('Não consegui comparar com ' + BASE, String(e.message).split('\n')[0], 'Rode "git fetch origin main" e tente de novo.'); }
 }
 
+/* 5b) Conteúdo de disciplina mudou: a "geração" dela precisa subir (senão edição antiga do Editor Premium esconde a correção). */
+if (BASE) {
+  try {
+    const { disciplinaDoArquivo, lerGeracoes, GEN_FILE } = await import('./geracao-conteudo.mjs');
+    const mudou = git('diff', '--name-only', BASE + '...HEAD').split('\n').filter(Boolean);
+    const porDisciplina = new Map();
+    for (const f of mudou) { const d = disciplinaDoArquivo(f); if (d && existsSync(f)) porDisciplina.set(d, [...(porDisciplina.get(d) || []), f]); }
+    if (porDisciplina.size) {
+      let antes = {};
+      try { antes = lerGeracoes(git('show', `${BASE}:${GEN_FILE}`)) || {}; } catch (_) { /* arquivo novo: tudo começa do zero */ }
+      const agora = lerGeracoes(read(GEN_FILE)) || {};
+      const esquecidas = [...porDisciplina].filter(([d]) => (agora[d] ?? 0) <= (antes[d] ?? 0));
+      if (esquecidas.length) erro('Conteúdo de disciplina mudou, mas a "geração" não subiu', esquecidas.map(([d, fs]) => `${d}: ${fs.slice(0, 3).join(', ')}${fs.length > 3 ? ' …' : ''}`).join('\n  '), `Rode: npm run nova-versao -- ${esquecidas[0][1][0]}  (sobe a geração e a versão). Sem isso, edições antigas do Editor Premium continuam escondendo a correção.`);
+      else ok.push(`Geração do conteúdo subiu nas disciplinas alteradas (${[...porDisciplina.keys()].join(', ')})`);
+    }
+  } catch (e) { atencao('Não consegui conferir a geração do conteúdo', String(e.message).split('\n')[0], 'Veja scripts/geracao-conteudo.mjs'); }
+}
+
 /* 6) Conteúdo de revisão (lei seca por módulo): formato esperado. */
 {
   const bad = [];

@@ -1,0 +1,27 @@
+name: Leitor - edicao antiga x conteudo novo
+on:
+  pull_request:
+    paths:
+      - 'ui/visual-editor-v1.js'
+      - 'ui/editor-premium-v1.js'
+      - 'ui/content-generation-v1.js'
+      - 'ui/reader-standard-v1.js'
+      - 'api/content-editor.js'
+      - 'scripts/geracao-conteudo.mjs'
+      - 'tests/reader-override-browser.mjs'
+      - '.github/workflows/leitor-edicao.yml'
+  workflow_dispatch:
+jobs:
+  leitor-edicao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx playwright install chromium
+      # Conta e API fictícias; nenhum dado de aluno.
+      - run: node tests/reader-override-browser.mjs
