@@ -7,9 +7,9 @@ window.BC_QUESTOES.transito[7]=[
     "origem": "autoral",
     "q": "O município não pode autuar uma conduta apenas por ela ocorrer em rua urbana. O que deve ser verificado primeiro?",
     "options": [
-      "Se a ocorrência aconteceu perto de um prédio da Prefeitura e dentro do horário de expediente.",
-      "Se existe convênio específico para qualquer infração, pois o CTB não atribui competência diretamente.",
-      "Se o órgão possui competência legal e circunscrição para fiscalizar aquela situação concreta.",
+      "Se a ocorrência aconteceu perto de prédio da Prefeitura e em horário de expediente.",
+      "Se existe convênio específico para toda infração, pois o CTB não atribui competência diretamente.",
+      "Se o órgão tem competência legal e circunscrição para fiscalizar aquela situação concreta.",
       "Se o veículo pertence a morador do município e está registrado no mesmo estado.",
       "Se a autoridade estadual autorizou verbalmente a abordagem feita pelo agente municipal."
     ],
@@ -20,13 +20,13 @@ window.BC_QUESTOES.transito[7]=[
   {
     "id": "amc-ctb-r02",
     "origem": "autoral",
-    "q": "Um veículo foi registrado no órgão competente, mas o proprietário não demonstrou o licenciamento do exercício. Qual distinção importa?",
+    "q": "Um veículo foi registrado, mas o proprietário não demonstrou o licenciamento do exercício. Qual distinção entre os dois atos é correta?",
     "options": [
-      "O registro identifica e cadastra o veículo; o licenciamento autoriza sua circulação periódica após os requisitos legais.",
+      "O registro cadastra o veículo; o licenciamento autoriza a circulação periódica.",
       "O registro e o licenciamento são um único ato, renovado sempre que muda o proprietário do veículo.",
-      "O licenciamento identifica o veículo na fabricação; o registro comprova pagamento anual dos tributos.",
-      "O registro só se aplica a veículos novos; os usados precisam apenas de inspeção periódica.",
-      "O licenciamento comprova propriedade definitiva, enquanto o registro é uma autorização temporária para circular."
+      "O licenciamento identifica o veículo na fabricação; o registro comprova o pagamento anual dos tributos.",
+      "O registro se aplica só a veículos novos; os usados precisam apenas de inspeção periódica.",
+      "O licenciamento comprova a propriedade definitiva; o registro é uma autorização temporária para circular."
     ],
     "answer": 0,
     "explanation": "Registro e licenciamento têm funções distintas no CTB: um se relaciona ao cadastro do veículo, e o outro à autorização periódica para circular. As alternativas restantes trocam as funções, restringem indevidamente o registro ou confundem licenciamento com propriedade.",
@@ -38,10 +38,10 @@ window.BC_QUESTOES.transito[7]=[
     "q": "Um agente orienta o trânsito em cruzamento e sua ordem diverge do semáforo. Qual regra de prevalência se aplica?",
     "options": [
       "O semáforo prevalece sempre, porque seu funcionamento independe da avaliação do agente.",
-      "A placa de regulamentação prevalece sobre qualquer ordem transmitida no local.",
-      "O condutor pode escolher o sinal que pareça mais seguro para aquele momento.",
+      "A placa de regulamentação prevalece sobre qualquer ordem dada no local.",
+      "O condutor pode escolher o sinal que pareça mais seguro naquele momento.",
       "A preferência à direita se aplica automaticamente, ainda que haja ordem do agente.",
-      "A ordem do agente prevalece sobre as demais indicações, nos termos do CTB."
+      "A ordem do agente prevalece sobre as demais indicações de trânsito, nos termos do CTB."
     ],
     "answer": 4,
     "explanation": "O CTB estabelece prevalência da ordem do agente sobre os demais sinais e normas de circulação. A operação automática do semáforo não afasta essa hierarquia, e o condutor não pode escolher entre placa, preferência e ordem conforme sua conveniência.",
@@ -52,10 +52,10 @@ window.BC_QUESTOES.transito[7]=[
     "origem": "autoral",
     "q": "Um agente presencia uma conduta possivelmente infracional e registra os dados no auto. O auto de infração representa:",
     "options": [
-      "a aplicação definitiva da multa, sem etapa de notificação ou defesa.",
-      "o registro formal da ocorrência, que será analisado no procedimento administrativo.",
+      "a aplicação definitiva da multa, sem etapa de notificação ou de defesa.",
+      "o registro formal da ocorrência, a ser analisado no processo.",
       "a decisão criminal que declara culpado o condutor abordado.",
-      "a ordem obrigatória para remover o veículo em qualquer tipo de infração.",
+      "a ordem obrigatória de remover o veículo em qualquer tipo de infração.",
       "o julgamento do recurso pela JARI antes da comunicação ao proprietário."
     ],
     "answer": 1,
@@ -68,9 +68,9 @@ window.BC_QUESTOES.transito[7]=[
     "q": "Após receber notificação de autuação, o proprietário quer contestar os fatos e, se necessário, recorrer da penalidade. O CTB assegura:",
     "options": [
       "o cancelamento automático do auto assim que a defesa prévia é protocolada.",
-      "o direito de apresentar defesa e recursos nas formas, competências e prazos previstos.",
       "a escolha livre do órgão que julgará cada etapa do procedimento administrativo.",
       "a suspensão da aplicação do CTB até que o interessado receba resposta final.",
+      "o direito de defesa e de recursos nas formas e prazos previstos.",
       "a conversão obrigatória da multa em advertência quando houver contestação."
     ],
     "answer": 3,
@@ -82,11 +82,11 @@ window.BC_QUESTOES.transito[7]=[
     "origem": "autoral",
     "q": "Numa abordagem, a irregularidade leva à retenção do veículo e também à aplicação de multa. Como classificar as medidas?",
     "options": [
-      "a retenção é medida administrativa; a multa é penalidade prevista no CTB.",
-      "a retenção é penalidade criminal; a multa é apenas uma orientação ao condutor.",
-      "ambas são medidas administrativas e não precisam estar previstas em lei.",
-      "a multa só pode ser aplicada se o veículo tiver sido removido ao depósito.",
-      "a retenção substitui o processo de multa e impede qualquer defesa posterior."
+      "A retenção é penalidade criminal; a multa é apenas uma orientação ao condutor.",
+      "Ambas são medidas administrativas e não precisam estar previstas em lei.",
+      "A retenção é medida administrativa; a multa é penalidade prevista no CTB.",
+      "A multa só pode ser aplicada se o veículo tiver sido removido ao depósito.",
+      "A retenção substitui o processo da multa e impede qualquer defesa posterior."
     ],
     "answer": 2,
     "explanation": "A retenção é medida administrativa; a multa é penalidade. Ambas precisam de previsão legal, e a ocorrência de uma não transforma a outra em consequência criminal ou elimina o processo, a defesa ou os requisitos próprios.",
@@ -97,11 +97,11 @@ window.BC_QUESTOES.transito[7]=[
     "origem": "autoral",
     "q": "A mesma condução pode gerar apuração administrativa e penal, mas os autos não demonstram todos os elementos de crime. Qual conclusão é correta?",
     "options": [
-      "a infração administrativa e o crime são categorias distintas, cada uma com requisitos próprios.",
-      "toda infração administrativa de trânsito comprova automaticamente um crime correspondente.",
-      "a ausência de prova criminal impede qualquer consequência administrativa pelo mesmo fato.",
-      "a recusa ao etilômetro comprova, por si só, o crime de embriaguez ao volante.",
-      "o agente de trânsito decide definitivamente a responsabilidade criminal no local."
+      "A infração administrativa e o crime são distintos, com requisitos próprios.",
+      "Toda infração administrativa de trânsito comprova automaticamente um crime correspondente.",
+      "A ausência de prova criminal impede qualquer consequência administrativa pelo mesmo fato.",
+      "A recusa ao etilômetro comprova, por si só, o crime de embriaguez ao volante.",
+      "O agente de trânsito decide definitivamente a responsabilidade criminal no local."
     ],
     "answer": 0,
     "explanation": "As esferas administrativa e penal podem ter consequências próprias, mas cada uma exige seus elementos e procedimentos. Infração administrativa não prova crime automaticamente; falta de prova penal não apaga necessariamente o processo administrativo; a recusa não basta sozinha para condenação criminal.",
@@ -112,11 +112,11 @@ window.BC_QUESTOES.transito[7]=[
     "origem": "autoral",
     "q": "O edital de 2023 foi publicado antes de alterações no CTB. Para estudar as competências municipais atuais, deve-se:",
     "options": [
-      "usar exclusivamente a redação original do Código, pois era a vigente na época do edital.",
-      "aplicar o edital antigo como se fosse norma jurídica superior às alterações posteriores.",
-      "usar resumo não oficial, mesmo que reproduza redação revogada sem indicar a data.",
-      "consultar o CTB vigente e manter o edital histórico como referência do conteúdo cobrado.",
-      "substituir o CTB por qualquer regra municipal que trate do mesmo tema."
+      "usar exclusivamente a redação original do Código, por ser a vigente na época do edital.",
+      "aplicar o edital antigo como norma superior às alterações posteriores.",
+      "usar resumo não oficial, ainda que reproduza redação revogada sem indicar data.",
+      "substituir o CTB por qualquer regra municipal que trate do mesmo tema.",
+      "consultar o CTB vigente e manter o edital histórico como referência do conteúdo."
     ],
     "answer": 4,
     "explanation": "A preparação jurídica atual exige consultar a redação vigente do CTB, usando o edital histórico para identificar o conteúdo previsto. A data do edital não mantém texto revogado, resumo sem atualização não é fonte suficiente e norma municipal não substitui o Código federal.",
@@ -127,11 +127,11 @@ window.BC_QUESTOES.transito[7]=[
     "origem": "autoral",
     "q": "Um ônibus se aproxima de ciclista em via urbana. Qual regra geral de segurança orienta a conduta do motorista?",
     "options": [
-      "o veículo maior tem preferência porque ocupa mais espaço na faixa.",
-      "o ciclista deve sair da pista sempre que um veículo motorizado se aproximar.",
-      "o condutor do veículo motorizado deve proteger o usuário mais vulnerável, observadas as regras específicas.",
-      "o dever de cuidado só existe quando há ciclovia pintada na via.",
-      "o tamanho do veículo define a preferência mesmo quando a sinalização determina o contrário."
+      "O veículo maior tem preferência porque ocupa mais espaço na faixa.",
+      "O motorista deve proteger o usuário mais vulnerável, observadas as regras específicas.",
+      "O ciclista deve sair da pista sempre que um veículo motorizado se aproximar.",
+      "O dever de cuidado só existe quando há ciclovia pintada na via.",
+      "O tamanho do veículo define a preferência mesmo quando a sinalização determina o contrário."
     ],
     "answer": 1,
     "explanation": "O CTB prevê dever de cuidado e proteção dos usuários mais vulneráveis, sem afastar as regras específicas de circulação. Maior porte não cria preferência automática; ciclistas são usuários da via, e o dever de cuidado não depende apenas de ciclovia.",
@@ -142,11 +142,11 @@ window.BC_QUESTOES.transito[7]=[
     "origem": "autoral",
     "q": "Durante fiscalização, um fato pode configurar infração e também ter relevância penal. Qual procedimento respeita os limites de atuação do agente?",
     "options": [
-      "lavrar o auto administrativo declarando o condutor culpado criminalmente.",
-      "aplicar no local a pena criminal correspondente e encerrar a apuração.",
-      "dispensar o registro porque a autoridade policial investigará o caso depois.",
-      "registrar fatos e cumprir sua atribuição, encaminhando o caso conforme o procedimento cabível.",
-      "autorizar que o agente conclua no próprio auto se houve crime, desde que a ocorrência também permita enquadramento administrativo."
+      "Lavrar o auto administrativo declarando o condutor culpado criminalmente.",
+      "Aplicar no local a pena criminal correspondente e encerrar a apuração.",
+      "Dispensar o registro porque a autoridade policial investigará o caso depois.",
+      "Registrar os fatos e cumprir sua atribuição, encaminhando o caso conforme o procedimento cabível.",
+      "Concluir no próprio auto que houve crime sempre que couber também enquadramento administrativo."
     ],
     "answer": 3,
     "explanation": "O agente registra objetivamente a ocorrência e adota as providências de sua competência, sem antecipar decisão penal. A autuação não declara culpa criminal; pena e investigação cabem às autoridades e procedimentos próprios; o possível encaminhamento não dispensa o registro.",
