@@ -61,7 +61,7 @@ test('manual WhatsApp preparation is recorded, not shown to student or claimed s
 test('admin and student scripts parse; notice API and UI are wired',()=>{
  const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
  const page=read('usuarios.html');
- for(const match of page.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi))new Function(match[1]);
+ for(const match of page.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script\s*>/gi))new Function(match[1]);
  new Function(read('ui/study-communication-v1.js'));
  assert.match(page,/admin-send-notice/);
  assert.match(read('ui/study-communication-v1.js'),/student-notice-read/);
