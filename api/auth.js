@@ -37,6 +37,7 @@ import handlePremiumExpiryReminders from '../lib/premium-expiry-reminders.js';
 import handleStudyCommunication from '../lib/study-communication.js';
 import handleRelationshipCron from '../lib/relationship-cron.js';
 import handleLeoBridge from '../lib/leo-bridge-handler.js';
+import handleLeoSync from '../lib/leo-sync-handler.js';
 import handleVadeAudit from '../lib/vade-audit.js';
 
 const PREVIEW_DEMO_BRANCHES = new Set([
@@ -303,6 +304,7 @@ export default async function handler(req, res) {
     if (premiumApi === 'hotmart-webhook') return await handleHotmartWebhook(req, res);
     if (premiumApi === 'premium-expiry-reminders') return await handlePremiumExpiryReminders(req, res);
     if (premiumApi === 'leo-bridge') return await handleLeoBridge(req, res);
+    if (premiumApi === 'leo-sync') return await handleLeoSync(req, res);
     if (premiumApi === 'relationship-cron') return await handleRelationshipCron(req, res);
     if (premiumApi === 'study-communication') return await handleStudyCommunication(req, res);
     if (premiumApi === 'hotmart-claim') return await handleHotmartClaim(req, res);
