@@ -509,6 +509,69 @@
     return iso(d.getFullYear(), d.getMonth() + 1, d.getDate());
   }
 
+  function syncRequest(action, options) {
+    var config = Object.assign({ credentials: 'same-origin', cache: 'no-store' }, options || {});
+    return fetch('/api/auth?bc_api=leo-sync&action=' + encodeURIComponent(action), config).then(function (response) {
+      return response.json().catch(function () { return {}; }).then(function (data) {
+        if (!response.ok) throw new Error(data.error || 'Não foi possível concluir agora.');
+        return data;
+      });
+    });
+  }
+
+  function syncActions() {
+    var link = h('button', { type: 'button', class: 'btn', text: 'Vincular meu WhatsApp' });
+    var revoke = h('button', { type: 'button', class: 'btn', text: 'Desvincular WhatsApp', hidden: '' });
+    var plans = h('button', { type: 'button', class: 'btn', text: 'Buscar plano do Léo' });
+    link.addEventListener('click', function () {
+      setBusy(true); say('Gerando um código de vínculo…');
+      syncRequest('create-code', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' }).then(function (data) {
+        say('Mande este código ao Léo no WhatsApp: ' + data.code + '. Ele vence em 10 minutos.', 'success');
+      }).catch(function (error) { say(error.message, 'error'); }).finally(function () { setBusy(false); });
+    });
+    revoke.addEventListener('click', function () {
+      if (!global.confirm('Desvincular seu WhatsApp? O Léo deixará de enviar planos para esta conta.')) return;
+      setBusy(true); say('Desvinculando…');
+      syncRequest('revoke-link', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' }).then(function () {
+        link.hidden = false; revoke.hidden = true; say('WhatsApp desvinculado desta conta.', 'success');
+      }).catch(function (error) { say(error.message, 'error'); }).finally(function () { setBusy(false); });
+    });
+    plans.addEventListener('click', function () {
+      setBusy(true); say('Procurando planos enviados pelo Léo…');
+      syncRequest('list-plans').then(function (data) {
+        var received = Array.isArray(data.plans) ? data.plans.slice(0, 20) : [];
+        received = received.filter(function (plan) {
+          return plan && /^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i.test(plan.planId || '') &&
+            Array.isArray(plan.days) && plan.days.length && typeof plan.title === 'string';
+        });
+        if (!received.length) { say('Ainda não há plano novo enviado pelo Léo para esta conta.'); return; }
+        var picker = h('select', { class: 'btn', 'aria-label': 'Escolher plano do Léo' });
+        received.forEach(function (plan, index) {
+          picker.appendChild(h('option', { value: String(index), text: clean(plan.title, 80) + ' · ' + shortBR(plan.start) + ' a ' + shortBR(plan.end) }));
+        });
+        var preview = h('button', { type: 'button', class: 'btn primary', text: 'Ver prévia e importar' });
+        var holder = h('div', { class: 'bc-leo-plan-picker' }, [picker, preview]);
+        ui.summary.appendChild(holder);
+        preview.addEventListener('click', function () {
+          var plan = received[Number(picker.value)];
+          if (!plan) return;
+          plan.warnings = Array.isArray(plan.warnings) ? plan.warnings : [];
+          var store = defaultStore();
+          if (!store) { say('Este navegador não deixa salvar a Agenda. Saia do modo privado e tente de novo.', 'error'); return; }
+          holder.remove(); say('');
+          openPreview(plan, store, function () {
+            return syncRequest('mark-imported', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ planId: plan.planId }) });
+          });
+        });
+        say('Escolha um plano e confira a prévia antes de importar.');
+      }).catch(function (error) { say(error.message, 'error'); }).finally(function () { setBusy(false); });
+    });
+    ui.actions.appendChild(link); ui.actions.appendChild(revoke); ui.actions.appendChild(plans);
+    syncRequest('link-status').then(function (data) {
+      link.hidden = data.linked === true; revoke.hidden = data.linked !== true;
+    }).catch(function () { /* Mantém o vínculo explícito, mesmo se o serviço estiver indisponível. */ });
+  }
+
   function renderSummary() {
     if (!ui.summary) return;
     var store = defaultStore();
@@ -518,6 +581,7 @@
     var pick = h('button', { type: 'button', class: 'btn primary', 'data-bc-leo-pick': '', text: stats.total ? 'Atualizar com novo PDF' : 'Adicionar PDF do Léo' });
     pick.addEventListener('click', function () { ui.input.value = ''; ui.input.click(); });
     ui.actions.appendChild(pick);
+    syncActions();
     if (!stats.total) {
       ui.summary.appendChild(h('p', { class: 'bc-leo-lead', text: 'Recebeu o plano de estudos em PDF do Léo pelo WhatsApp? Escolha o arquivo e as atividades entram na sua Agenda, dia a dia. Você marca como feitas aqui mesmo.' }));
       return;
@@ -560,7 +624,7 @@
     });
   }
 
-  function openPreview(plan, store) {
+  function openPreview(plan, store, onApplied) {
     var merge = planMerge(plan, store);
     var previous = document.activeElement;
     // O papel "dialog" fica na caixa (e não no fundo): regras globais de tema pintam [role=dialog] com a cor do cartão.
@@ -629,7 +693,7 @@
     cancel.addEventListener('click', close);
     overlay.addEventListener('click', function (event) { if (event.target === overlay) close(); });
     ok.addEventListener('click', function () {
-      if (!(merge.add + merge.update + merge.remove)) { close(); return; }
+      if (!(merge.add + merge.update + merge.remove)) { close(); if (onApplied) Promise.resolve().then(onApplied).catch(function () { say('A Agenda já estava igual ao plano. A confirmação da importação pode ser tentada novamente.'); }); return; }
       try {
         var done = applyMerge(plan, store);
         close(); renderSummary();
@@ -637,6 +701,7 @@
         var focus = today >= plan.start && today <= plan.end ? today : plan.start;
         refreshAgenda(focus);
         say('Pronto! ' + plural(done.add + done.update, 'atividade', 'atividades') + ' ' + (done.add + done.update === 1 ? 'adicionada' : 'adicionadas') + ' de ' + shortBR(plan.start) + ' a ' + shortBR(plan.end) + (done.remove ? ' (' + plural(done.remove, 'saiu', 'saíram') + ' do plano)' : '') + '.', 'success');
+        if (onApplied) Promise.resolve().then(onApplied).then(function () { say('Plano importado e confirmado na sua Agenda.', 'success'); }).catch(function () { say('O plano entrou na Agenda, mas a confirmação online falhou. Você pode buscar e confirmar de novo.', 'error'); });
       } catch (_) {
         say('Não foi possível salvar na Agenda deste navegador.', 'error'); close();
       }
@@ -661,7 +726,7 @@
     ui.input = h('input', { type: 'file', accept: 'application/pdf,.pdf', hidden: '', 'aria-label': 'Escolher o PDF do plano do Léo' });
     ui.input.addEventListener('change', function () { onFile(ui.input.files && ui.input.files[0]); });
     body.appendChild(ui.summary); body.appendChild(ui.actions); body.appendChild(ui.status);
-    body.appendChild(h('p', { class: 'bc-leo-privacy', text: 'O PDF é lido neste aparelho. Nada é enviado para a internet.' }));
+    body.appendChild(h('p', { class: 'bc-leo-privacy', text: 'O PDF escolhido aqui é lido neste aparelho. Um plano enviado pelo Léo fica na sua conta e só entra na Agenda depois que você conferir e confirmar.' }));
     card.appendChild(mascot); card.appendChild(head); card.appendChild(body); card.appendChild(ui.input);
     ['dragenter', 'dragover'].forEach(function (name) { card.addEventListener(name, function (e) { if (e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types || [], 'Files') >= 0) { e.preventDefault(); card.classList.add('is-drop'); } }); });
     ['dragleave', 'drop'].forEach(function (name) { card.addEventListener(name, function () { card.classList.remove('is-drop'); }); });

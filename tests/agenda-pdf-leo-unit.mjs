@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 
 const read = (file) => readFileSync(file, 'utf8');
-const VERSION = '20261115leo1';
+const VERSION = '20261203leosync1';
 
 /** Carrega o script isolado, com um localStorage em memória (mesma interface do isolado por usuário). */
 function load() {
