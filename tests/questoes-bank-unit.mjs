@@ -11,7 +11,7 @@ test('banco de questões: catálogo compartilhado e complementos autorais AMC', 
   const { erros, indice, total } = validarTudo(root);
   assert.deepEqual(erros, []);
   for (const d of Object.keys(DISCIPLINAS)) assert.equal(indice[d].length, MODULOS[d], `${d}: faltam módulos publicados`);
-  assert.equal(total, 2380); // 14 módulos AMC novos, 10 questões por módulo; RLM M02–M15 tem 20 cada
+  assert.equal(total, 3040); // 2380 + 660 questões de Certo/Errado de Trânsito (disciplina ctb: 33 módulos × 20); RLM M02–M15 tem 20 cada
 });
 
 test('índice do banco confere com os arquivos (rode "npm run questoes:index" se falhar)', () => {
@@ -70,4 +70,40 @@ test('carregador: enunciados e correção vêm do servidor; sem gabarito no clie
   assert.equal(negada.status, 429);
   assert.equal(B.usage().remaining, 0);
   assert.ok(!('answer' in negada) && !('explanation' in negada));
+});
+
+test('ctb (Trânsito, Certo/Errado): 33 módulos × 20, payload público sem gabarito e resposta validada', async () => {
+  const { loadModule, projectStatement } = await import('../lib/questoes-handler.js');
+  const { erros, indice } = validarTudo(root);
+  assert.deepEqual(erros, []);
+  assert.equal(indice.ctb.length, 33);
+  let total = 0;
+  for (let n = 1; n <= 33; n++) {
+    const items = await loadModule('ctb', n, root);
+    assert.equal(items.length, 20, `ctb m${n}`);
+    total += items.length;
+    for (const q of items) {
+      assert.deepEqual(q.options, ['Certo', 'Errado']);
+      const pub = projectStatement(q);
+      for (const k of ['answer', 'explanation', 'lawRef', 'audit', 'reviewedAt', 'comment', 'legalBasis']) assert.equal(Object.hasOwn(pub, k), false, `${q.id}: ${k} vazou`);
+      assert.equal(pub.type, 'certo_errado');
+      assert.ok(/^ctb-\d{2}-cap-\d{2}$/.test(pub.chapterId));
+    }
+  }
+  assert.equal(total, 660);
+});
+
+test('validador Certo/Errado barra alternativas e gabaritos inválidos', () => {
+  const base = Array.from({ length: 20 }, (_, i) => ({
+    id: `ctb-m07-${i < 10 ? 'rg' : 'cc'}-${String((i % 10) + 1).padStart(2, '0')}`, origem: 'autoral-ia', type: 'certo_errado',
+    q: 'Afirmativa de teste com tamanho suficiente para passar na validação de enunciado do banco. ' + i,
+    options: ['Certo', 'Errado'], answer: i % 2, explanation: (i % 2 === 0 ? 'Certo. ' : 'Errado. ') + 'Comentário de teste com tamanho suficiente para a regra.',
+    lawRef: 'CTB, art. 1º', chapterId: 'ctb-07-cap-01', set: i < 10 ? 'review' : 'complete'
+  }));
+  assert.deepEqual(validarModulo('ctb', 7, base), []);
+  const ruim = structuredClone(base);
+  ruim[0].options = ['Certo', 'Errado', 'Talvez'];
+  ruim[1].answer = 2;
+  ruim[2].set = 'outro';
+  assert.ok(validarModulo('ctb', 7, ruim).length >= 3);
 });

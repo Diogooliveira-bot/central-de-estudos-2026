@@ -1,10 +1,10 @@
 /* Base Completa — PWA autenticado e offline por sessão verificada. */
-var CACHE='central-20261201-prf-compact-nav-v1';
+var CACHE='central-20261203-transito-lei-questoes-v1';
 var AUTH_CACHE='central-auth-session-v1';
 var AUTH_KEY='/__bc_offline_auth__';
 var AUTH_TTL_MS=72*60*60*1000;
 var BOOT='/central-v119.html';
-var OFFLINE_MANIFEST='/central-offline-files-v66172.json?v=20261201-prf-compact-nav-v1';
+var OFFLINE_MANIFEST='/central-offline-files-v66172.json?v=20261203-transito-lei-questoes-v1';
 var OFFLINE_READY='/central-offline-ready.json?v=20261022-online-first-recovery-v1';
 
 function publicPath(path){
@@ -24,6 +24,8 @@ function protectedContentPath(path){
     ||path==='/content/civil/civil-native-content-packed.js'||path==='/content/cpp/cpp-native-content-packed.js'
     ||/^\/content\/cf\/editorial\/m\d{2}-(?:apostila\.txt|didatico\.md|questions\.json)$/i.test(path)
     ||/^\/content\/rlm-tjce-2026\/(?:aulas-[a-z-]+\.js|complementos-teoria\.js|aprofundamento\.js)$/i.test(path)
+    ||/^\/content\/transito\/transito-m(?:0[1-9]|[12]\d|3[0-3])\.json$/i.test(path)
+    ||/^\/content\/transito\/lei-em-dia\/transito-m(?:0[1-9]|[12]\d|3[0-3])-lei-em-dia\.json$/i.test(path)
     ||path==='/content/civil/civil-native-images.js'||path==='/content/civil/civil-teoria-guiada-lei-seca.js'
     ||path==='/content/adm/adm-sharing-links.js'
     ||path==='/content/civil/civil-sharing-links.js'

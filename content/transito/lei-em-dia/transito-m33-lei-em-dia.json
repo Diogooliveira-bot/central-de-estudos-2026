@@ -1,0 +1,38 @@
+{
+ "schemaVersion": 1,
+ "moduleId": "ctb-33",
+ "generatedFrom": "transito-m33.json",
+ "checkedAt": "2026-12-02",
+ "items": [
+  {
+   "article": "Lei nº 5.970/1973, ementa e arts. 1º e 2º (remoção em acidente de trânsito)",
+   "text": "Lei nº 5.970, de 11 de dezembro de 1973. Exclui da aplicação do disposto nos artigos 6º, inciso I, 64 e 169, do Código de Processo Penal, os casos de acidente de trânsito, e, dá outras providências. O PRESIDENTE DA REPÚBLICA, faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei: Art. 1º Em caso de acidente de trânsito, a autoridade ou agente policial que primeiro tomar conhecimento do fato poderá autorizar, independentemente de exame do local, a imediata remoção das pessoas que tenham sofrido lesão, bem como dos veículos nele envolvidos, se estiverem no leito da via pública e prejudicarem o tráfego. Parágrafo único. Para autorizar a remoção, a autoridade ou agente policial lavrará boletim da ocorrência, nele consignado o fato, as testemunhas que o presenciaram e todas as demais circunstâncias necessárias ao esclarecimento da verdade. Art. 2º Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.",
+   "source": "https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l5970.htm",
+   "checkedAt": "2026-12-02",
+   "status": "conferido",
+   "historicalNotes": [
+    "Lei de 1973, sem alterações indicadas no texto do Planalto; a ementa exclui, nos casos de acidente de trânsito, a aplicação dos arts. 6º, I, 64 e 169 do Código de Processo Penal."
+   ]
+  },
+  {
+   "article": "CTB, arts. 176 e 178 (deveres do condutor no sinistro com vítima e sem vítima)",
+   "text": "Art. 176. Deixar o condutor envolvido em sinistro com vítima: (Redação dada pela Lei nº 14.599, de 2023) I - de prestar ou providenciar socorro à vítima, podendo fazê-lo; II - de adotar providências, podendo fazê-lo, no sentido de evitar perigo para o trânsito no local; III - de preservar o local, de forma a facilitar os trabalhos da polícia e da perícia; IV - de adotar providências para remover o veículo do local, quando determinadas por policial ou agente da autoridade de trânsito; V - de identificar-se ao policial e de lhe prestar informações necessárias à confecção do boletim de ocorrência: Infração - gravíssima; Penalidade - multa (cinco vezes) e suspensão do direito de dirigir; Medida administrativa - recolhimento do documento de habilitação. Art. 178. Deixar o condutor envolvido em sinistro sem vítima de adotar providências para remover o veículo do local, quando necessária tal medida para assegurar a segurança e a fluidez do trânsito: (Redação dada pela Lei nº 14.599, de 2023) Infração - média; Penalidade - multa.",
+   "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "checkedAt": "2026-12-02",
+   "status": "conferido",
+   "historicalNotes": [
+    "Arts. 176 e 178 com a redação dada pela Lei nº 14.599/2023, conforme o compilado."
+   ]
+  },
+  {
+   "article": "CTB, arts. 279 e 279-A (registrador instantâneo e remoção de veículo abandonado ou sinistrado)",
+   "text": "Art. 279. Em caso de sinistro com vítima envolvendo veículo equipado com registrador instantâneo de velocidade e tempo, somente o perito oficial encarregado do levantamento pericial poderá retirar o disco ou unidade armazenadora do registro. (Redação dada pela Lei nº 14.599, de 2023) Art. 279-A. O veículo em estado de abandono ou sinistrado poderá ser removido para o depósito fixado pelo órgão ou entidade competente do Sistema Nacional de Trânsito independentemente da existência de infração à legislação de trânsito, nos termos da regulamentação do Contran. (Redação dada pela Lei nº 14.599, de 2023) § 1º A remoção do veículo sinistrado será realizada quando não houver responsável por ele no local do sinistro. (Redação dada pela Lei nº 14.599, de 2023) § 2º Aplicam-se à remoção de veículo em estado de abandono ou sinistrado as disposições constantes do art. 328, sem prejuízo das demais disposições deste Código. (Redação dada pela Lei nº 14.599, de 2023)",
+   "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "checkedAt": "2026-12-02",
+   "status": "conferido",
+   "historicalNotes": [
+    "Arts. 279 e 279-A com a redação dada pela Lei nº 14.599/2023, conforme o compilado."
+   ]
+  }
+ ]
+}

@@ -27,7 +27,7 @@
     "test:questions-browser": "node tests/external-question-center-browser.mjs",
     "test:password-reset": "node --test tests/password-reset-unit.mjs tests/invites-unit.mjs tests/auth-unit.mjs tests/resend-email-unit.mjs tests/transactional-email-unit.mjs",
     "build:vercel-output": "node scripts/build-vercel-output.mjs",
-    "test:premium-protection": "node --test tests/lei-em-dia-delivery-unit.mjs tests/progressive-premium-delivery-unit.mjs tests/protected-content-unit.mjs tests/plan-access-unit.mjs tests/vercel-private-static-output-unit.mjs tests/admin-plan-ui-unit.mjs tests/free-premium-checkout-unit.mjs",
+    "test:premium-protection": "node --test tests/transito-lei-em-dia-protection-unit.mjs tests/lei-em-dia-delivery-unit.mjs tests/progressive-premium-delivery-unit.mjs tests/protected-content-unit.mjs tests/plan-access-unit.mjs tests/vercel-private-static-output-unit.mjs tests/admin-plan-ui-unit.mjs tests/free-premium-checkout-unit.mjs",
     "test:premium-and-auth": "npm run test:premium-protection && npm run test:password-reset",
     "test:hotmart-webhook": "node --test tests/hotmart-webhook-unit.mjs tests/hotmart-pg-scenarios.mjs",
     "test:discipline-loading": "node --test tests/disciplinas-foco-loading-unit.mjs",
@@ -46,7 +46,7 @@
     "test:responsive": "node --test tests/tablet-scale-unit.mjs tests/responsive-loader-unit.mjs",
     "test:concursos": "node --test tests/concursos-catalog-unit.mjs tests/prf-catalog-unit.mjs tests/contest-shared-content-unit.mjs tests/contest-admin-form-unit.mjs",
     "security:static": "node scripts/security-static-check.mjs",
-    "test:security": "node --test tests/security-hardening-unit.mjs tests/auth-unit.mjs tests/plan-access-unit.mjs tests/password-reset-unit.mjs tests/account-deletion-unit.mjs tests/lei-em-dia-delivery-unit.mjs tests/questoes-limit-pg-scenarios.mjs tests/hotmart-webhook-unit.mjs tests/vercel-private-static-output-unit.mjs",
+    "test:security": "node --test tests/transito-lei-em-dia-protection-unit.mjs tests/security-hardening-unit.mjs tests/auth-unit.mjs tests/plan-access-unit.mjs tests/password-reset-unit.mjs tests/account-deletion-unit.mjs tests/lei-em-dia-delivery-unit.mjs tests/questoes-limit-pg-scenarios.mjs tests/hotmart-webhook-unit.mjs tests/vercel-private-static-output-unit.mjs",
     "verificar": "node scripts/verificar-central.mjs",
     "nova-versao": "node scripts/nova-versao.mjs",
     "test:questoes-visual": "node tests/questoes-visual-browser.mjs",
@@ -54,7 +54,8 @@
     "test:gmf-padrao": "node tests/gmf-standard-browser.mjs",
     "nova-disciplina": "node scripts/disciplinas-extras.mjs",
     "test:gmf": "node --test tests/gmf-disciplines-unit.mjs tests/gmf-m01-content-security-unit.mjs tests/gmf-study-objective-unit.mjs tests/gmf-verticalized-unit.mjs",
-    "test:prf-verticalized": "node --test tests/prf-catalog-unit.mjs tests/prf-verticalized-unit.mjs tests/multi-exams-unit.mjs"
+    "test:prf-verticalized": "node --test tests/prf-catalog-unit.mjs tests/prf-verticalized-unit.mjs tests/multi-exams-unit.mjs",
+    "build:transito": "node scripts/build-transito-study-content.mjs && node scripts/build-transito-lei-em-dia.mjs"
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.3.16",
