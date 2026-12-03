@@ -32,39 +32,6 @@
     "motorTreinoVelocidade": "tools/rlm.html#calculo",
     "chaveProgresso": "central-v6:rlm-calculo-rapido-v6638",
     "teoriaLegada": "tools/rlm.html",
-    "bancoFCC": {
-      "total": 200,
-      "porOrigem": {
-        "rlm6": 65,
-        "rlm8": 51,
-        "rlm9": 84
-      },
-      "camposOriginais": [
-        "id",
-        "tecId",
-        "number",
-        "url",
-        "source",
-        "topic",
-        "module",
-        "page",
-        "prompt",
-        "options",
-        "answer",
-        "kind",
-        "bank",
-        "visualRequired"
-      ],
-      "comentariosIndividualizadosDisponiveis": false,
-      "precisamValidacao": true,
-      "questoesVisuais": 3,
-      "status": "200 questões importadas em content/rlm-tjce-2026/banco-fcc-legado.js, preservando textos, alternativas, gabaritos e links, ainda não auditadas"
-    },
-    "fontePdf": {
-      "arquivoEsperado": "tools/RLM_QUESTOES_FCC_FONTE.pdf",
-      "status": "não localizado em main no caminho usado pela interface; localizar repositório/fornecer PDF antes de extrair conteúdo",
-      "imagensEmbutidasNoHtml": 3
-    },
     "qc": "RLM ausente de content/qc-sharing-links.js; nenhum filtro QC da nova versão validado",
     "tec": "Cadernos registrados em index.html são candidatos; revalidar escopo para cada novo módulo antes de exibir como filtro."
   },
@@ -1383,8 +1350,6 @@
     "mapasComRamos": 14,
     "questoesAutorais": 140,
     "questoesAutoraisPorModulo": 10,
-    "questoesFCCLegadasImportadas": 200,
-    "questoesFCCLegadasSemComentariosIndividuais": 200,
     "questoesDependentesImagem": 3,
     "simuladoAutoralCumulativo": 20,
     "estado": "previa-integrada-ampliada; publicacao pendente de revisao",
@@ -1396,7 +1361,6 @@
     "Conferir a correspondência exata de cada subitem do Anexo III e prioridades.",
     "Revisão pedagógica dos 140 itens autorais e das 70 lições; confirmar ausência de múltiplas alternativas corretas.",
     "Auditar comentários individuais de 200 questões de concursos antigas antes de marcar como validadas.",
-    "Recuperar as figuras das três questões visuais e PDF-fonte citado pela versão antiga.",
     "Criar e verificar filtros do QC por módulo, revalidar cadernos TEC.",
     "Conferência visual final em navegador: indisponível nesta rodada; dados, renderizador e cálculos verificados por testes."
   ]
