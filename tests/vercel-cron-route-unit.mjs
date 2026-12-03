@@ -16,7 +16,9 @@ test('toda tarefa agendada da Vercel aponta para uma função existente', () => 
 });
 
 test('rotina diária de e-mails usa a função admin-dashboard protegida por CRON_SECRET', () => {
-  assert.deepEqual(config.crons.map((cron) => cron.path), ['/api/admin-dashboard']);
+  assert.deepEqual(config.crons.map((cron) => cron.path), ['/api/admin-dashboard','/api/relationship-cron']);
+  assert.equal(config.crons.find(c=>c.path==='/api/relationship-cron').schedule,'0 12 * * *');
+  assert.ok(config.rewrites.some(r=>r.source==='/api/relationship-cron'&&r.destination==='/api/auth?bc_api=relationship-cron'));
   const handler = readFileSync(new URL('../api/admin-dashboard.js', import.meta.url), 'utf8');
   assert.match(handler, /safeSecretEqual\(auth,'Bearer '\+secret\)/);
   assert.match(handler, /runPremiumEmailAutomation\(\)/);

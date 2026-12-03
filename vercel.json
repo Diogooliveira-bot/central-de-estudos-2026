@@ -50,6 +50,10 @@
     {
       "source": "/central-de-questoes",
       "destination": "/central-v119.html"
+    },
+    {
+      "source": "/api/relationship-cron",
+      "destination": "/api/auth?bc_api=relationship-cron"
     }
   ],
   "redirects": [
@@ -249,6 +253,10 @@
   "crons": [
     {
       "path": "/api/admin-dashboard",
+      "schedule": "0 12 * * *"
+    },
+    {
+      "path": "/api/relationship-cron",
       "schedule": "0 12 * * *"
     }
   ]
