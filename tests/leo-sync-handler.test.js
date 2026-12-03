@@ -43,7 +43,7 @@ test('sync is disabled when key or exact enable flag is absent',()=>{
 test('production config refuses the isolated test database',()=>{
   const prod={...previewEnv,VERCEL_ENV:'production',VERCEL_GIT_COMMIT_REF:'main',BC_COMMUNICATION_PREVIEW_ISOLATED:'NO'};
   assert.equal(syncConfig(prod),null);
-  assert.ok(syncConfig({...prod,BC_LEO_SYNC_EXPECTED_DATABASE:'bc_production',BC_LEO_SYNC_EXPECTED_USER:'bc_production_app',DATABASE_URL:'postgresql://bc_production_app:ignored@ep-leo-test.neon.tech/bc_production?sslmode=require'}));
+  const productionHost='ep-live.neon.tech';\n  assert.equal(syncConfig({...prod,BC_LEO_SYNC_EXPECTED_DATABASE:'bc_production',BC_LEO_SYNC_EXPECTED_USER:'bc_production_app',BC_LEO_SYNC_PRODUCTION_HOST:productionHost,BC_LEO_SYNC_EXPECTED_HOST:productionHost,DATABASE_URL:'postgresql://bc_production_app:ignored@ep-live.neon.tech/bc_production?sslmode=require'} )!==null,true);\n  assert.equal(syncConfig({...prod,BC_LEO_SYNC_EXPECTED_DATABASE:'bc_production',BC_LEO_SYNC_EXPECTED_USER:'bc_production_app',BC_LEO_SYNC_PRODUCTION_HOST:productionHost,BC_LEO_SYNC_EXPECTED_HOST:'ep-leo-test.neon.tech',DATABASE_URL:'postgresql://bc_production_app:ignored@ep-leo-test.neon.tech/bc_production?sslmode=require'}),null);
 });
 
 test('plan validator accepts bounded activities and returns a deterministic hash',()=>{
