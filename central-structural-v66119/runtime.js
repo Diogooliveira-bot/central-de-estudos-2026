@@ -120,7 +120,7 @@ function applyCentralTheme(){
  decorandoThemeBridge(bridgeTheme);vadeThemeBridge(bridgeTheme);
  if(typeof window.bcResolveTheme==='function')window.bcResolveTheme();
 }
-function hideViews(){['homeView','disciplinesView','agendaView','performanceView','tecCadernosView','ankiView','leiSecaView','vadeMecumView','moduleView'].forEach(id=>$(id).classList.add('hidden'))}
+function hideViews(){['homeView','disciplinesView','agendaView','performanceView','tecCadernosView','ankiView','leiSecaView','vadeMecumView','moduleView'].forEach(id=>$(id)?.classList.add('hidden'))}
 function setNav(btn){document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');closeMobileSidebar()}
 const CENTRAL_VIEW_ROUTES={homeView:'home',disciplinesView:'disciplines',agendaView:'agenda',performanceView:'performance',tecCadernosView:'tec-cadernos'};
 let centralApplyingHistory=false;
@@ -284,6 +284,8 @@ function routeIntegratedCentralModule(value,title,btn){
  if(/^(?:\.\/)?modules\/lei-seca-juridica\/index\.html(?:[?#]|$)/.test(value)){
   openVadeMecum(btn);return true;
  }
+ const transito=value.match(/^(?:\.\/)?modules\/transito\/index\.html(?:[?#]|$)/);
+ if(transito&&window.TransitoNative){window.TransitoNative.routeFromUrl(value);return true}
  const cf=value.match(/^(?:\.\/)?modules\/cf\/index\.html\?[^#]*\bweek=(w\d+)/);
  if(cf){openCfLast(cf[1]);return true}
  return false;
@@ -345,6 +347,7 @@ function setDone(uid,v){localStorage.setItem(key(uid,'done'),v?'1':'0')}
 function subjStats(s){
  if(window.GmfDisciplines?.subjectIds?.includes(s.id))return {total:s.topics?.length||0,done:0,pct:0,unit:'módulos'};
  if(s.id==='rlm'&&window.RlmNative)return window.RlmNative.stats();
+ if(s.id==='transito'&&window.TransitoNative)return window.TransitoNative.stats();
  const lightweight=window.CentralDisciplineLoader?.stats(s);if(lightweight)return lightweight;
  if(s.id==='pt'&&typeof window.ptNativeStats==='function')return window.ptNativeStats();
  if(s.id==='cf'){

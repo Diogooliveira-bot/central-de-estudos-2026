@@ -1,0 +1,597 @@
+{
+  "id": "ctb-05",
+  "uid": "transito-ctb-05",
+  "title": "Motoristas profissionais",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "pedagogical_content_expanded_legal_review_in_progress",
+  "sources": [
+    {
+      "title": "CTB compilado — Lei nº 9.503/1997",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-01",
+      "scope": "arts. 67-A a 67-E"
+    },
+    {
+      "title": "STF — ADI 5.322",
+      "url": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=5322",
+      "checkedAt": "2026-12-01",
+      "scope": "invalidade parcial e modulação dos efeitos"
+    }
+  ],
+  "legalScope": {
+    "articles": [
+      "67-A",
+      "67-B",
+      "67-C",
+      "67-D",
+      "67-E"
+    ],
+    "provisions": [
+      "67-A, caput vigente; §§ 1º–7º revogados; § 8º vetado",
+      "67-B vetado",
+      "67-C, caput e §§ 1º–9º (com leitura dos efeitos da ADI 5.322)",
+      "67-D vetado",
+      "67-E, caput e §§ 1º, 1º-A e 2º–4º"
+    ],
+    "coverageMap": [
+      [
+        "67-A, B, D",
+        "cap-01"
+      ],
+      [
+        "67-C, §§ 1º, 1º-A e 2º",
+        "cap-02"
+      ],
+      [
+        "67-C, §§ 3º–9º",
+        "cap-03"
+      ],
+      [
+        "67-E",
+        "cap-04"
+      ]
+    ],
+    "note": "Escopo por dispositivo; vetos e revogações não são tratados como regras vigentes. O conteúdo do art. 67-C é conjugado com a ADI 5.322 e os embargos de declaração."
+  },
+  "review": [
+    {
+      "id": "ctb-05-cap-01",
+      "title": "Âmbito de aplicação e dispositivos sem vigência",
+      "html": "<section><p>O capítulo trata de motoristas profissionais do transporte rodoviário coletivo de passageiros e de cargas. Não basta possuir CNH de categoria profissional: é preciso examinar o trabalho e a modalidade do transporte.</p><p>O art. 67-A, §§ 1º a 7º, está revogado; o § 8º, os arts. 67-B e 67-D estão vetados. Materiais antigos podem reproduzir esses trechos como se fossem regras válidas.</p><p><strong>Exemplo:</strong> motorista conduzindo ônibus rodoviário em serviço está dentro da modalidade prevista; pessoa habilitada para caminhão que dirige carro particular fora da atividade profissional não se enquadra automaticamente.</p><p><strong>Referências:</strong> CTB, arts. 67-A, 67-B e 67-D.</p></section>",
+      "references": [
+        "arts. 67-A, 67-B e 67-D."
+      ]
+    },
+    {
+      "id": "ctb-05-cap-02",
+      "title": "Limites de condução e intervalos periódicos",
+      "html": "<section><p>O limite de direção contínua é 5 horas e meia. Para carga, há 30 minutos de descanso dentro de cada 6 horas; para passageiros, 30 minutos a cada 4 horas. A pausa não é o mesmo que descanso diário.</p><p><strong>Atenção:</strong> fracionamento autorizado tem condições e não permite ultrapassar o limite de condução contínua.</p><p><strong>Referências:</strong> CTB, art. 67-C, caput e §§ 1º, 1º-A e 2º.</p></section>",
+      "references": [
+        "art. 67-C, caput e §§ 1º, 1º-A e 2º."
+      ]
+    },
+    {
+      "id": "ctb-05-cap-03",
+      "title": "Descanso em 24 horas, exceções e ADI 5.322",
+      "html": "<section><p>O motorista deve observar pelo menos 11 horas de descanso em cada período de 24 horas. O texto compilado do § 3º ainda prevê que esse descanso pode ser fracionado, usufruído no veículo e coincidir com os intervalos do § 1º, e traz a nota \"Vide ADI 5322\"; confira o alcance do julgamento antes de aplicar essa parte.</p><p><strong>Distinção:</strong> o § 2º trata de chegar a local seguro; o § 8º trata de indisponibilidade de pontos ou vagas, conforme regulamentação.</p><p><strong>Referências:</strong> CTB, art. 67-C, §§ 3º a 9º; STF, ADI 5.322.</p></section>",
+      "references": [
+        "art. 67-C, §§ 3º a 9º; STF, ADI 5.322."
+      ]
+    },
+    {
+      "id": "ctb-05-cap-04",
+      "title": "Controle, registros e fiscalização",
+      "html": "<section><p>O motorista controla e registra o tempo de condução. A fiscalização pode conferir o registrador do veículo, diário de bordo, papeleta, ficha externa ou meio eletrônico regulamentado. Os dados devem permitir reconstruir horários e descansos.</p><p><strong>Exemplo rodoviário:</strong> não confunda o período total de trabalho com o tempo em que o condutor esteve efetivamente ao volante.</p><p><strong>Referências:</strong> CTB, arts. 67-C e 67-E.</p></section>",
+      "references": [
+        "arts. 67-C e 67-E."
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-05-cap-01",
+      "title": "Âmbito de aplicação e dispositivos sem vigência",
+      "html": "<p>O art. 67-A, em sua redação vigente, aplica o capítulo aos motoristas profissionais de transporte rodoviário coletivo de passageiros e de transporte rodoviário de cargas. Seu rol atual deve ser lido literalmente. O veículo e a atividade devem ser verificados nos dispositivos vigentes, e não em material antigo.</p><p>O controle temporal do capítulo é essencial: os §§ 1º a 7º do art. 67-A foram revogados; o § 8º do mesmo artigo foi vetado; o art. 67-B e o art. 67-D também são vetados. Esses dispositivos não podem fundamentar deveres ou exceções atuais. A Lei nº 13.103/2015 reorganizou o capítulo e leis posteriores alteraram especialmente as regras de descanso e pontos de parada.</p><p><strong>Critério de incidência:</strong> identifique se há motorista profissional; se o serviço é transporte rodoviário coletivo de passageiros ou de cargas; se ele conduz o veículo no exercício da atividade; e qual regra específica dos arts. 67-C/67-E está sendo verificada. A categoria da habilitação, sem o contexto profissional, não resolve a incidência.</p><p><strong>Referências oficiais:</strong> CTB, arts. 67-A, 67-B e 67-D; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "arts. 67-A, 67-B e 67-D."
+      ]
+    },
+    {
+      "id": "ctb-05-cap-02",
+      "title": "Limites de condução e intervalos periódicos",
+      "html": "<p>O caput do art. 67-C veda dirigir por mais de 5 horas e meia ininterruptas veículos de transporte rodoviário coletivo de passageiros ou de cargas. O limite refere-se ao período efetivamente conduzido de modo contínuo.</p><p>Para transporte de cargas, o § 1º exige 30 minutos de descanso dentro de cada período de 6 horas. O descanso e o tempo de direção podem ser fracionados, mas a condução contínua não pode ultrapassar 5 horas e meia. Para transporte rodoviário de passageiros, o § 1º-A exige 30 minutos de descanso a cada 4 horas, admitindo fracionamento nos termos legais.</p><table><thead><tr><th>Modalidade</th><th>Pausa periódica</th><th>Máximo contínuo</th></tr></thead><tbody><tr><td>Carga</td><td>30 min dentro de cada 6 h</td><td>5h30</td></tr><tr><td>Passageiros</td><td>30 min a cada 4 h</td><td>5h30</td></tr></tbody></table><p>O § 2º autoriza, em situação excepcional de inobservância justificada e devidamente registrada, elevar o tempo pelo período necessário para que condutor, veículo e carga cheguem a local que ofereça segurança e atendimento, sem comprometer a segurança rodoviária. É hipótese estreita, não simples conveniência, atraso ou pressão por prazo.</p><p><strong>Referências oficiais:</strong> CTB, art. 67-C, caput e §§ 1º, 1º-A e 2º; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">Planalto</a>.</p>",
+      "references": [
+        "art. 67-C, caput e §§ 1º, 1º-A e 2º."
+      ]
+    },
+    {
+      "id": "ctb-05-cap-03",
+      "title": "Descanso em 24 horas, exceções e ADI 5.322",
+      "html": "<p>O § 3º do art. 67-C exige mínimo de 11 horas de descanso dentro de cada período de 24 horas. O texto compilado do § 3º ainda prevê que esse descanso pode ser fracionado, usufruído no veículo e coincidir com os intervalos do § 1º, observadas no primeiro período 8 horas ininterruptas, e traz a nota \"Vide ADI 5322\". Confira o alcance do julgamento da ADI 5.322 no STF antes de aplicar essa parte do texto, sem reproduzi-la apenas a partir de cópia antiga.</p><p>O § 4º define tempo de direção como o período em que o condutor está efetivamente ao volante, em curso entre origem e destino. O § 5º define início e continuação da viagem; o § 6º exige cumprimento integral do descanso do § 3º antes de iniciar viagem. O § 7º proíbe transportadores, embarcadores, consignatários, operadores e agentes de cargas de ordenar condução sem esse intervalo.</p><p>O § 8º remete ao CONTRAN a definição de situações excepcionais de descumprimento justificado de tempo de direção e descanso para transporte de cargas por indisponibilidade de pontos na rota ou exaurimento de vagas. O § 9º atribui ao órgão competente a publicação e revisão periódica dos locais de parada e do número de vagas. O § 1º-A do art. 67-E vincula a não aplicação das penalidades à ocorrência da situação excepcional descrita no § 8º.</p><p><strong>Comparação importante:</strong> art. 67-C, § 2º = extensão pelo tempo necessário para alcançar local seguro e atendimento; § 8º = hipótese regulamentada ligada à falta de ponto/vaga; art. 67-E, § 1º-A = consequência sancionatória específica para essa hipótese de carga.</p><p><strong>Referências oficiais:</strong> CTB, art. 67-C, §§ 3º a 9º; STF, ADI 5.322; <a href=\"https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=5322\" target=\"_blank\" rel=\"noopener\">processo no STF</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">CTB no Planalto</a>.</p>",
+      "references": [
+        "art. 67-C, §§ 3º a 9º; STF, ADI 5.322."
+      ]
+    },
+    {
+      "id": "ctb-05-cap-04",
+      "title": "Controle, registros e fiscalização",
+      "html": "<p>O art. 67-E torna o motorista responsável por controlar e registrar o tempo de condução. O § 2º admite registrador instantâneo inalterável de velocidade e tempo, diário de bordo, papeleta, ficha de trabalho externo ou meios eletrônicos instalados no veículo, conforme norma do CONTRAN. O § 3º exige que equipamento eletrônico/registrador opere sem interferência do condutor nos dados. O § 4º atribui ao condutor guarda, preservação e exatidão das informações do registrador.</p><p>O § 1º sujeita o motorista às penalidades do CTB quando não observa os períodos de descanso. O § 1º-A afasta essas penalidades para o motorista de cargas na situação excepcional descrita no art. 67-C, § 8º. A exceção não se estende automaticamente a transporte de passageiros nem dispensa registro, correspondência com a hipótese e observância dos demais deveres.</p><p>Em fiscalização, delimite período e percurso, identifique modalidade, confira dados e consistência do registro, calcule condução efetiva ao volante (art. 67-C, § 4º), pausas periódicas e descanso mínimo. Verifique ainda início/continuação de viagem e se algum dos sujeitos do § 7º ordenou condução sem intervalo integral. Uma jornada de trabalho longa não comprova por si só excesso de direção.</p><p><strong>Referências oficiais:</strong> CTB, arts. 67-C e 67-E; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">texto compilado do Planalto</a>.</p>",
+      "references": [
+        "arts. 67-C e 67-E."
+      ]
+    }
+  ],
+  "reviewCheckItems": [
+    "Que motoristas profissionais são abrangidos pelo art. 67-A e quais dispositivos do capítulo foram revogados ou vetados?",
+    "Qual é o limite de condução contínua e como variam as pausas para carga e passageiros?",
+    "Como se distinguem as hipóteses dos §§ 2º e 8º do art. 67-C?",
+    "Quais efeitos da ADI 5.322 recaem sobre o descanso de 11 horas e desde quando?",
+    "Quais registros são admitidos e quem responde pela guarda e exatidão dos dados?"
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Que motoristas profissionais são abrangidos pelo art. 67-A e quais dispositivos do capítulo foram revogados ou vetados?",
+      "Qual é o limite de condução contínua e como variam as pausas para carga e passageiros?",
+      "Como se distinguem as hipóteses dos §§ 2º e 8º do art. 67-C?",
+      "Quais efeitos da ADI 5.322 recaem sobre o descanso de 11 horas e desde quando?",
+      "Quais registros são admitidos e quem responde pela guarda e exatidão dos dados?"
+    ],
+    "scope": "Revisão Guiada — M05"
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m05-rg-01",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-01",
+        "subject": "Destinatários do capítulo",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um motorista conduz ônibus rodoviário de passageiros em serviço regular. As regras do capítulo dos motoristas profissionais se aplicam a ele, pois o art. 67-A alcança o transporte rodoviário coletivo de passageiros e o de cargas.",
+        "answer": true,
+        "comment": "Certo. O art. 67-A, caput, dispõe que o capítulo se aplica aos motoristas profissionais de transporte rodoviário coletivo de passageiros (inciso I) e de transporte rodoviário de cargas (inciso II). O ônibus rodoviário em serviço está no inciso I.",
+        "legalBasis": "CTB, art. 67-A, caput, I e II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-A, caput, I e II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-rg-02",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-01",
+        "subject": "Dispositivos revogados do art. 67-A",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os §§ 1º a 7º do art. 67-A continuam em vigor e podem ser invocados para fundamentar deveres atuais do motorista profissional, ao lado do caput.",
+        "answer": false,
+        "comment": "Errado. No compilado, os §§ 1º a 7º do art. 67-A constam como revogados (Lei nº 13.103/2015); o § 8º e o art. 67-B foram vetados. Dispositivos revogados ou vetados não geram deveres, devendo-se aplicar apenas o caput e os incisos I e II.",
+        "legalBasis": "CTB, art. 67-A, §§ 1º a 8º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-A, §§ 1º a 8º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-rg-03",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-02",
+        "subject": "Limite de condução ininterrupta",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Pelo caput do art. 67-C, o motorista profissional não pode dirigir por mais de seis horas ininterruptas veículo de transporte rodoviário coletivo de passageiros ou de cargas.",
+        "answer": false,
+        "comment": "Errado. O limite do art. 67-C, caput, é de cinco horas e meia ininterruptas, e não de seis horas. O número de seis horas aparece em outro ponto: o descanso de 30 minutos dentro de cada 6 horas, no transporte de carga (§ 1º).",
+        "legalBasis": "CTB, art. 67-C, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-rg-04",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-02",
+        "subject": "Descanso na condução de cargas",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Na condução de veículo de transporte de carga, devem ser observados 30 minutos de descanso dentro de cada período de 4 horas de condução.",
+        "answer": false,
+        "comment": "Errado. Para o transporte de carga, o § 1º do art. 67-C prevê 30 minutos de descanso dentro de cada 6 horas. O período de 4 horas é o do transporte rodoviário de passageiros (§ 1º-A), que tem 30 minutos de descanso a cada 4 horas.",
+        "legalBasis": "CTB, art. 67-C, §§ 1º e 1º-A.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, §§ 1º e 1º-A.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-rg-05",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-02",
+        "subject": "Descanso na condução de passageiros",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um motorista de ônibus rodoviário de passageiros deve observar 30 minutos de descanso a cada 4 horas de condução, sendo facultado o fracionamento do descanso e do tempo de direção.",
+        "answer": true,
+        "comment": "Certo. O art. 67-C, § 1º-A, determina 30 minutos de descanso a cada 4 horas na condução de veículo rodoviário de passageiros, facultando o fracionamento do descanso e do tempo de direção. O limite de 5h30 ininterruptas continua valendo.",
+        "legalBasis": "CTB, art. 67-C, § 1º-A.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 1º-A.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-rg-06",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-03",
+        "subject": "Descanso mínimo em 24 horas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Dentro de cada período de 24 horas, o condutor profissional é obrigado a observar o mínimo de 11 horas de descanso.",
+        "answer": true,
+        "comment": "Certo. O art. 67-C, § 3º, obriga o condutor, dentro do período de 24 horas, a observar o mínimo de 11 horas de descanso. O compilado do Planalto traz esse parágrafo com a anotação \"Vide ADI 5322\", o que indica discussão no STF sobre trechos finais do dispositivo; a regra do mínimo de 11 horas em cada 24 horas permanece.",
+        "legalBasis": "CTB, art. 67-C, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-rg-07",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-03",
+        "subject": "Regulamentação do § 8º do art. 67-C",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O § 8º do art. 67-C remete ao CONTRAN a regulamentação das situações excepcionais de inobservância justificada do tempo de direção e do descanso para os motoristas de transporte rodoviário coletivo de passageiros.",
+        "answer": false,
+        "comment": "Errado. O § 8º trata dos motoristas profissionais condutores de veículos ou composições de transporte rodoviário de cargas, em razão de indisponibilidade de pontos de parada e descanso na rota ou do exaurimento das vagas de estacionamento. Não abrange passageiros.",
+        "legalBasis": "CTB, art. 67-C, § 8º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 8º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-rg-08",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-03",
+        "subject": "Início da viagem e descanso",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O condutor profissional somente poderá iniciar uma viagem depois de cumprir integralmente o intervalo de descanso previsto no § 3º do art. 67-C.",
+        "answer": true,
+        "comment": "Certo. O § 6º do art. 67-C estabelece que o condutor somente iniciará uma viagem após o cumprimento integral do intervalo de descanso previsto no § 3º. O § 7º veda que transportadores e agentes de carga ordenem condução sem essa observância.",
+        "legalBasis": "CTB, art. 67-C, § 6º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 6º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-rg-09",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-04",
+        "subject": "Responsável pelo controle do tempo de condução",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O art. 67-E atribui ao transportador, e não ao motorista, a responsabilidade por controlar e registrar o tempo de condução, ficando o condutor isento dessa tarefa.",
+        "answer": false,
+        "comment": "Errado. O caput do art. 67-E diz que o motorista profissional é responsável por controlar e registrar o tempo de condução estipulado no art. 67-C, com vistas à sua estrita observância. A responsabilidade é, portanto, do motorista.",
+        "legalBasis": "CTB, art. 67-E, caput.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, caput.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-rg-10",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-04",
+        "subject": "Meios de controle do tempo de direção",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O tempo de direção pode ser controlado por registrador instantâneo inalterável de velocidade e tempo, diário de bordo, papeleta, ficha de trabalho externo ou meios eletrônicos instalados no veículo, conforme norma do CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 67-E, § 2º, admite o registrador instantâneo inalterável de velocidade e tempo e, ou, a anotação em diário de bordo, papeleta ou ficha de trabalho externo, ou meios eletrônicos instalados no veículo, conforme norma do CONTRAN.",
+        "legalBasis": "CTB, art. 67-E, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m05-cc-01",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-01",
+        "subject": "Incidência do capítulo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um condutor habilitado na categoria E dirige um automóvel de passeio particular, em viagem de lazer. Por possuir categoria profissional, ele se submete às regras do capítulo dos motoristas profissionais.",
+        "answer": false,
+        "comment": "Errado. O art. 67-A aplica o capítulo aos motoristas profissionais do transporte rodoviário coletivo de passageiros e do transporte rodoviário de cargas. Possuir categoria profissional na CNH, sem atuar nessas modalidades, não faz incidir o regime.",
+        "legalBasis": "CTB, art. 67-A, caput, I e II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-A, caput, I e II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-cc-02",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-03",
+        "subject": "Pontos de parada e descanso",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O órgão competente da União ou, conforme o caso, a autoridade do ente da Federação com circunscrição sobre a via publicará e revisará periodicamente a relação dos espaços destinados a pontos de parada e descanso dos motoristas de cargas, indicando o número de vagas de estacionamento disponíveis em cada localidade.",
+        "answer": true,
+        "comment": "Certo. O art. 67-C, § 9º, incluído pela Lei nº 14.440/2022, impõe ao órgão competente da União ou à autoridade do ente com circunscrição sobre a via a publicação e a revisão periódica da relação dos espaços de parada e descanso dos motoristas profissionais de veículos ou composições de transporte rodoviário de cargas, com o número de vagas disponíveis em cada localidade.",
+        "legalBasis": "CTB, art. 67-C, § 9º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 9º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-cc-03",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-02",
+        "subject": "Fracionamento no transporte de cargas",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "No transporte de cargas, o descanso de 30 minutos e o tempo de direção podem ser fracionados, desde que não sejam ultrapassadas cinco horas e meia contínuas de condução.",
+        "answer": true,
+        "comment": "Certo. O art. 67-C, § 1º, faculta o fracionamento do descanso e do tempo de direção na condução de carga, desde que não ultrapassadas 5 horas e meia contínuas no exercício da condução. O fracionamento não afasta o teto contínuo.",
+        "legalBasis": "CTB, art. 67-C, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-cc-04",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-02",
+        "subject": "Elevação excepcional do tempo de direção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para cumprir o prazo de entrega, o transportador pode determinar, sempre que julgar conveniente, a elevação do tempo de direção do motorista além do limite, desde que registre o fato.",
+        "answer": false,
+        "comment": "Errado. O art. 67-C, § 2º, só admite elevar o tempo de direção em situação excepcional de inobservância justificada, devidamente registrada, pelo período necessário para chegar a lugar que ofereça segurança e atendimento, sem comprometer a segurança rodoviária. Prazo de entrega não basta.",
+        "legalBasis": "CTB, art. 67-C, § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-cc-05",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-03",
+        "subject": "Conceito de tempo de direção",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Para o art. 67-C, entende-se por tempo de direção ou de condução apenas o período em que o condutor estiver efetivamente ao volante, em curso entre a origem e o destino.",
+        "answer": true,
+        "comment": "Certo. O § 4º do art. 67-C define tempo de direção ou de condução como apenas o período em que o condutor estiver efetivamente ao volante, em curso entre a origem e o destino. Jornada de trabalho longa não equivale, por si só, a tempo de direção.",
+        "legalBasis": "CTB, art. 67-C, § 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-cc-06",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-03",
+        "subject": "Ordem de condução sem descanso",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O § 7º do art. 67-C veda ordenar a condução sem o descanso integral apenas ao próprio motorista; embarcadores e consignatários de cargas podem ordenar a viagem sem esse intervalo.",
+        "answer": false,
+        "comment": "Errado. O § 7º proíbe que transportador de cargas ou coletivo de passageiros, embarcador, consignatário de cargas, operador de terminais, operador de transporte multimodal ou agente de cargas ordene a qualquer motorista a seu serviço, ainda que subcontratado, que conduza sem observar o § 6º.",
+        "legalBasis": "CTB, art. 67-C, § 7º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 7º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-cc-07",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-03",
+        "subject": "Início e continuação da viagem",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para o art. 67-C, a partida do veículo na ida ou no retorno, com ou sem carga, é o início da viagem, e as partidas nos dias seguintes até o destino são consideradas continuação dessa mesma viagem.",
+        "answer": true,
+        "comment": "Certo. O § 5º do art. 67-C define início de viagem como a partida do veículo na ida ou no retorno, com ou sem carga, considerando como sua continuação as partidas nos dias subsequentes até o destino. A definição importa porque, pelo § 6º, o condutor só inicia a viagem após cumprir integralmente o descanso do § 3º.",
+        "legalBasis": "CTB, art. 67-C, § 5º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 5º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-cc-08",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-04",
+        "subject": "Funcionamento do registrador",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "O equipamento eletrônico ou registrador de tempo de direção pode ser ajustado pelo condutor quanto aos dados registrados, desde que o motorista seja o responsável pelo controle.",
+        "answer": false,
+        "comment": "Errado. O art. 67-E, § 3º, exige que o equipamento eletrônico ou registrador funcione de forma independente de qualquer interferência do condutor quanto aos dados registrados. A guarda e a exatidão do registro são cobradas do condutor, mas ele não pode alterar os dados.",
+        "legalBasis": "CTB, art. 67-E, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-cc-09",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-04",
+        "subject": "Guarda das informações do registrador",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A guarda, a preservação e a exatidão das informações contidas no registrador instantâneo inalterável de velocidade e de tempo são de responsabilidade do transportador.",
+        "answer": false,
+        "comment": "Errado. O art. 67-E, § 4º, atribui ao condutor a responsabilidade pela guarda, preservação e exatidão das informações contidas no equipamento registrador instantâneo inalterável de velocidade e de tempo, e não ao transportador.",
+        "legalBasis": "CTB, art. 67-E, § 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, § 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-cc-10",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-04",
+        "subject": "Situação excepcional e penalidades",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O motorista de transporte rodoviário de cargas que não observa períodos de direção e descanso não estará sujeito às penalidades do CTB quando ocorrer a situação excepcional descrita no § 8º do art. 67-C.",
+        "answer": true,
+        "comment": "Certo. O art. 67-E, § 1º-A (Lei nº 14.440/2022), afasta as penalidades para o motorista de cargas que não observar os períodos de direção e descanso quando ocorrer a situação excepcional do art. 67-C, § 8º. O dispositivo é específico para cargas.",
+        "legalBasis": "CTB, art. 67-E, § 1º-A.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, § 1º-A.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 67-A, 67-B e 67-D",
+      "text": "Art. 67-A. O disposto neste Capítulo aplica-se aos motoristas profissionais: (Redação dada pela Lei nº 13.103, de 2015) I - de transporte rodoviário coletivo de passageiros; (Incluído pela Lei nº 13.103, de 2015) II - de transporte rodoviário de cargas. (Incluído pela Lei nº 13.103, de 2015) § 1º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) § 2º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) § 3º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) § 4º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) § 5º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) § 6º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) § 7º (Revogado). (Redação dada pela Lei nº 13.103, de 2015) § 8º (VETADO). (Incluído Lei nº 12.619, de 2012) Art 67-B. (VETADO). (Incluído Lei nº 12.619, de 2012) Art. 67-D. (VETADO). (Incluído Lei nº 12.619, de 2012)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Art. 67-A, caput, com a redação da Lei nº 13.103/2015; §§ 1º a 7º revogados; § 8º vetado; arts. 67-B e 67-D vetados (Lei nº 12.619/2012)."
+    },
+    {
+      "article": "CTB, art. 67-C, caput e §§ 1º a 2º",
+      "text": "Art. 67-C. É vedado ao motorista profissional dirigir por mais de 5 (cinco) horas e meia ininterruptas veículos de transporte rodoviário coletivo de passageiros ou de transporte rodoviário de cargas. (Redação dada pela Lei nº 13.103, de 2015) § 1º Serão observados 30 (trinta) minutos para descanso dentro de cada 6 (seis) horas na condução de veículo de transporte de carga, sendo facultado o seu fracionamento e o do tempo de direção desde que não ultrapassadas 5 (cinco) horas e meia contínuas no exercício da condução. (Incluído pela Lei nº 13.103, de 2015) § 1º-A. Serão observados 30 (trinta) minutos para descanso a cada 4 (quatro) horas na condução de veículo rodoviário de passageiros, sendo facultado o seu fracionamento e o do tempo de direção. (Incluído pela Lei nº 13.103, de 2015) § 2º Em situações excepcionais de inobservância justificada do tempo de direção, devidamente registradas, o tempo de direção poderá ser elevado pelo período necessário para que o condutor, o veículo e a carga cheguem a um lugar que ofereça a segurança e o atendimento demandados, desde que não haja comprometimento da segurança rodoviária. (Incluído pela Lei nº 13.103, de 2015)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "CTB, art. 67-C, §§ 3º a 9º",
+      "text": "§ 3º O condutor é obrigado, dentro do período de 24 (vinte e quatro) horas, a observar o mínimo de 11 (onze) horas de descanso, que podem ser fracionadas, usufruídas no veículo e coincidir com os intervalos mencionados no § 1º, observadas no primeiro período 8 (oito) horas ininterruptas de descanso. (Incluído pela Lei nº 13.103, de 2015) (Vide ADI 5322) § 4º Entende-se como tempo de direção ou de condução apenas o período em que o condutor estiver efetivamente ao volante, em curso entre a origem e o destino. (Incluído pela Lei nº 13.103, de 2015) § 5º Entende-se como início de viagem a partida do veículo na ida ou no retorno, com ou sem carga, considerando-se como sua continuação as partidas nos dias subsequentes até o destino. (Incluído pela Lei nº 13.103, de 2015) § 6º O condutor somente iniciará uma viagem após o cumprimento integral do intervalo de descanso previsto no § 3º deste artigo. (Incluído pela Lei nº 13.103, de 2015) § 7º Nenhum transportador de cargas ou coletivo de passageiros, embarcador, consignatário de cargas, operador de terminais de carga, operador de transporte multimodal de cargas ou agente de cargas ordenará a qualquer motorista a seu serviço, ainda que subcontratado, que conduza veículo referido no caput sem a observância do disposto no § 6º. (Incluído pela Lei nº 13.103, de 2015) § 8º Regulamentação do Contran definirá as situações excepcionais de inobservância justificada do tempo de direção e de descanso pelos motoristas profissionais condutores de veículos ou composições de transporte rodoviário de cargas justificadas por indisponibilidade de pontos de parada e de descanso na rota programada para a viagem ou por exaurimento das vagas de estacionamento neles disponíveis. (Redação dada pela Lei nº 14.599, de 2023) § 9º O órgão competente da União ou, conforme o caso, a autoridade do ente da Federação com circunscrição sobre a via publicará e revisará, periodicamente, relação dos espaços destinados a pontos de parada e de descanso disponibilizados aos motoristas profissionais condutores de veículos ou composições de transporte rodoviário de cargas, especialmente entre os previstos no art. 10 da Lei nº 13.103, de 2 de março de 2015, indicando o número de vagas de estacionamento disponíveis em cada localidade. (Incluído pela Lei nº 14.440, de 2022)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "O § 3º consta do compilado com a indicação \"Vide ADI 5322\" (STF). O texto transcrito é o do compilado; o alcance do julgamento deve ser conferido no acórdão."
+    },
+    {
+      "article": "CTB, art. 67-E, caput e §§ 1º a 4º",
+      "text": "Art. 67-E. O motorista profissional é responsável por controlar e registrar o tempo de condução estipulado no art. 67-C, com vistas à sua estrita observância. (Incluído pela Lei nº 13.103, de 2015) § 1º A não observância dos períodos de descanso estabelecidos no art. 67-C sujeitará o motorista profissional às penalidades daí decorrentes, previstas neste Código. (Incluído pela Lei nº 13.103, de 2015) § 1º-A. Não estará sujeito às penalidades previstas neste Código o motorista profissional condutor de veículos ou composições de transporte rodoviário de cargas que não observar os períodos de direção e de descanso quando ocorrer a situação excepcional descrita no § 8º do art. 67-C deste Código. (Incluído pela Lei nº 14.440, de 2022) § 2º O tempo de direção será controlado mediante registrador instantâneo inalterável de velocidade e tempo e, ou por meio de anotação em diário de bordo, ou papeleta ou ficha de trabalho externo, ou por meios eletrônicos instalados no veículo, conforme norma do Contran. (Incluído pela Lei nº 13.103, de 2015) § 3º O equipamento eletrônico ou registrador deverá funcionar de forma independente de qualquer interferência do condutor, quanto aos dados registrados. (Incluído pela Lei nº 13.103, de 2015) § 4º A guarda, a preservação e a exatidão das informações contidas no equipamento registrador instantâneo inalterável de velocidade e de tempo são de responsabilidade do condutor. (Incluído pela Lei nº 13.103, de 2015)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    }
+  ]
+}

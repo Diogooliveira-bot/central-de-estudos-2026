@@ -2,8 +2,8 @@
 (function(global){
 'use strict';
 const groups=global.__centralDisciplineFiles||{},states={},executed=new Set();
-const pending=new Set(['cf','penal','cpc','cpp','civil','adm']);
-const names={cf:'Direito Constitucional',penal:'Direito Penal',cpc:'Direito Processual Civil',cpp:'Direito Processual Penal',civil:'Direito Civil',adm:'Direito Administrativo'};
+const pending=new Set(['cf','penal','cpc','cpp','civil','adm','transito']);
+const names={cf:'Direito Constitucional',penal:'Direito Penal',cpc:'Direito Processual Civil',cpp:'Direito Processual Penal',civil:'Direito Civil',adm:'Direito Administrativo',transito:'Legislação de Trânsito'};
 const data=global.CentralHomeProgressData||{};
 const json=key=>{try{return JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(_){return {}}};
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -46,6 +46,10 @@ function savedProgress(subject){
    }
    percentages.push(total?Math.round(done/total*100):0);
   }
+ }else if(subject.id==='transito'){
+  // O leitor nativo calcula o progresso detalhado depois do carregamento; antes disso,
+  // a disciplina já deve apresentar os 33 módulos no padrão da página inicial.
+  percentages=Array.from({length:subject.topics?.length||33},()=>0);
  }else if(subject.id==='adm'){
   for(const uid of data.admModuleIds||[]){
    const prefix='central-v6:adm-native:'+uid+':';
@@ -123,6 +127,7 @@ function download(files,id){
 }
 function nativeReady(id){
  if(id==='cf')return !!global.CfNativeStudy;
+ if(id==='transito')return !!global.TransitoNative?.ready;
  if(id==='penal')return !!global.__centralCurrentPenal;
  if(id==='cpp')return !!global.CppNative;
  if(id==='adm')return !!global.AdmNative;
@@ -185,5 +190,34 @@ function prepareOffline(reg){
  },15000);
  if(document.documentElement.dataset.centralReady==='true')schedule();else document.addEventListener('central:ready',schedule,{once:true});
 }
+function registerTransitoSubject(){
+ if(typeof SUBJECTS==='undefined'||SUBJECTS.some(subject=>subject.id==='transito'))return false;
+ const catalog=global.CentralModuleCatalog?.transito||[];
+ const modules=catalog.length?catalog:Array.from({length:33},(_,i)=>({number:i+1,title:'Módulo '+String(i+1).padStart(2,'0')}));
+ SUBJECTS.push({id:'transito',name:'Legislação de Trânsito',special:'PRF • AMC • Agentes de trânsito',topics:modules.map(module=>{
+  const number=Number(module.number),id='ctb-'+String(number).padStart(2,'0');
+  return {uid:id,title:'M'+String(number).padStart(2,'0')+' — '+module.title,origin:'Biblioteca compartilhada do CTB',type:'Curso',studyUrl:'/modules/transito/index.html?module='+id,tips:['Estude a Revisão Guiada e o Conteúdo Completo deste módulo.','O progresso de leitura é registrado no leitor nativo.']};
+ })});
+ global.renderAll?.();global.renderDisciplineGrid?.();
+ installTransitoStudyRoute();
+ return true;
+}
+function installTransitoStudyRoute(){
+ if(global.__centralTransitoStudyClickRoute)return;
+ global.__centralTransitoStudyClickRoute=true;
+ document.addEventListener('click',event=>{
+  const link=event.target?.closest?.('a[onclick]');
+  const code=link?.getAttribute('onclick')||'';
+  if(!code.includes('modules/transito/index.html'))return;
+  const at=code.indexOf('module='),tail=at<0?'':code.slice(at+7);
+  const moduleId=tail.match(/^[a-z0-9-]+/i)?.[0]||'ctb-01';
+  event.preventDefault();event.stopImmediatePropagation();
+  const open=()=>global.TransitoNative?.open({moduleId})??false;
+  if(!isReady('transito'))load('transito').then(open).catch(error=>console.error('[Legislação de Trânsito]',error));
+  else open();
+ },true);
+}
+if(document.documentElement.dataset.centralReady==='true')setTimeout(registerTransitoSubject,0);
+else document.addEventListener('central:ready',registerTransitoSubject,{once:true});
 global.CentralDisciplineLoader={isReady,isLoading,hasError:id=>!!states[id]?.error,stats,percentages:savedProgress,modulePercent:(subject,index)=>savedProgress(subject)?.[index]??null,placeholder,load,open,prepareOffline};
 })(window);

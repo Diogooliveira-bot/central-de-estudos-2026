@@ -164,13 +164,18 @@
   }
 
   // ---- questionário ----
-  async function abrirModulo(disc, n, doModulo) {
+  async function abrirModulo(disc, n, doModulo, filtro) {
     const B = bank(); if (!B) return false;
     fromModule = !!doModulo; view = { tipo: 'quiz', disc, n }; sess = null;
     const titulo = (titulos()[disc] || {})[n] || ('Módulo ' + nn(n));
     pintar(titulo, B.nomes[disc] + ' · módulo ' + nn(n), '<div class="bcqa-skel" role="status" aria-label="Carregando as questões"><i class="w40"></i><i class="w90"></i><i class="w70"></i><u></u><u></u><u></u><u></u></div>', true);
-    const items = await B.get(disc, n);
+    let items = await B.get(disc, n);
     if (!view || view.tipo !== 'quiz' || view.disc !== disc || view.n !== n) return false; // aluno já saiu
+    // Filtro opcional (leitor de Trânsito): só as questões de um capítulo e/ou de um conjunto (review|complete).
+    if (filtro && items.length) {
+      const so = items.filter(q => (!filtro.chapterId || q.chapterId === filtro.chapterId) && (!filtro.set || q.set === filtro.set));
+      if (so.length) items = so;
+    }
     if (!items.length) {
       const falha = !!(B.erro && B.erro());
       const corpoErro = pintar(titulo, B.nomes[disc] + ' · módulo ' + nn(n), '<div class="bcqa-empty">' + mascote('ideia') + '<p>' + esc(B.erro ? B.erro().mensagem : 'As questões deste módulo ainda não estão disponíveis.') + '</p>' + (falha ? '<button type="button" class="bcqa-btn bcqa-primary" data-retry>Tentar de novo</button>' : '') + '</div>', true);
@@ -221,7 +226,7 @@
       : (Number.isInteger(escolha) ? '' : '<small class="bcqa-dica">Selecione uma alternativa para responder.</small>');
     const erro = sess.erro[q.id] ? '<small class="bcqa-erro" role="alert">' + esc(sess.erro[q.id]) + '</small>' : '';
     const acao = feita ? '' : '<div class="bcqa-actions"><button type="button" class="bcqa-btn bcqa-primary" data-responder ' + (Number.isInteger(escolha) && !bloqueada && !ocupada ? '' : 'disabled') + '>' + (ocupada ? 'Corrigindo…' : 'Responder') + '</button>' + dica + erro + '</div>';
-    const fb = feita ? '<div class="bcqa-feedback ' + (r.correct ? 'ok' : 'err') + (sess.novoFb === q.id ? ' bcqa-pop' : '') + '" role="status"><div class="bcqa-fb-head"><i aria-hidden="true">' + (r.correct ? '✓' : '✕') + '</i><strong>' + (r.correct ? 'Resposta correta' : 'Resposta incorreta · gabarito ' + LETRAS[r.answer]) + '</strong></div>' + (r.explanation ? '<p class="bcqa-fb-text"><span class="bcqa-fb-label">Comentário</span>' + esc(r.explanation) + '</p>' : '') + (r.lawRef ? '<span class="bcqa-base">Base: ' + esc(r.lawRef) + '</span>' : '') + '</div>' : '';
+    const fb = feita ? '<div class="bcqa-feedback ' + (r.correct ? 'ok' : 'err') + (sess.novoFb === q.id ? ' bcqa-pop' : '') + '" role="status"><div class="bcqa-fb-head"><i aria-hidden="true">' + (r.correct ? '✓' : '✕') + '</i><strong>' + (r.correct ? 'Resposta correta' : 'Resposta incorreta · gabarito ' + (q.options.length === 2 ? q.options[r.answer] : LETRAS[r.answer])) + '</strong></div>' + (r.explanation ? '<p class="bcqa-fb-text"><span class="bcqa-fb-label">Comentário</span>' + esc(r.explanation) + '</p>' : '') + (r.lawRef ? '<span class="bcqa-base">Base: ' + esc(r.lawRef) + '</span>' : '') + '</div>' : '';
     return '<section class="bcqa-q' + (sess.trocou ? ' bcqa-enter' : '') + '" data-i="' + i + '"><p class="bcqa-meta">QUESTÃO ' + nn(i + 1) + ' DE ' + sess.items.length + '</p>' + histHtml(q) + '<h3>' + esc(q.q) + '</h3><div class="bcqa-options" role="radiogroup" aria-label="Alternativas">' + ops + '</div>' + acao + fb + '</section>';
   }
   function mascote(pose) { return '<img class="bcqa-mascote" src="/assets/mascote/mascote-' + pose + '.webp" alt="" aria-hidden="true" width="40" height="96" loading="lazy" decoding="async">'; }
@@ -349,7 +354,7 @@
     openHub: abrirHub,
     openMenu: abrirDoMenu,
     openDiscipline: abrirDisciplina,
-    openModule: (disc, n) => { lastFocus = document.activeElement; return abrirModulo(disc, Number(n), true); },
+    openModule: (disc, n, opts) => { lastFocus = document.activeElement; return abrirModulo(disc, Number(n), true, opts && typeof opts === 'object' ? { chapterId: String(opts.chapterId || ''), set: String(opts.set || '') } : null); },
     close: fechar
   });
   if (document.body) iniciar(); else document.addEventListener('DOMContentLoaded', iniciar, { once: true });

@@ -1,0 +1,183 @@
+{
+  "id": "ctb-24",
+  "uid": "transito-ctb-24",
+  "title": "Sinalização, películas e vidros",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 989/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9892022.pdf",
+    "Resolução CONTRAN nº 804/2020 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 1.013/2024 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10132024.pdf/@@display-file/file",
+    "Resolução CONTRAN nº 1.028/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10282026.pdf/@@display-file/file",
+    "Deliberação CONTRAN nº 277/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/deliberacoes/Deliberacao2772026.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9732022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9602022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao7982020.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8042020.pdf"
+  ],
+  "legalScope": {
+    "articles": [
+      "80–90",
+      "230"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "160/2004",
+        "status": "Revogada/substituída pela Res. 973/2022",
+        "subject": "sinalização viária",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "216/2006",
+        "status": "Revogada/substituída pela Res. 960/2022",
+        "subject": "vidros de segurança",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "253/2007",
+        "status": "Revogada/substituída pela Res. 960/2022",
+        "subject": "transparência luminosa",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "254/2007",
+        "status": "Revogada/substituída pela Res. 960/2022",
+        "subject": "películas e transmitância",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "973/2022",
+        "status": "Em vigor com alterações pelas Res. 986/2022, 1.012/2024 e 1.013/2024",
+        "subject": "Regulamento de Sinalização Viária e volumes do MBST; 1.013/2024 adicionou regras de free flow ao regulamento",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "960/2022",
+        "status": "Em vigor, alterada pela Res. 989/2022 desde 02/01/2023",
+        "subject": "vidros, transmitância, danos ao para-brisa e MTL; alteração removeu o limite fixo de 28% para vidros fora das áreas indispensáveis",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9602022.pdf"
+      },
+      {
+        "number": "798/2020",
+        "status": "Em vigor com alteração pela Res. 804/2020, segundo índice oficial",
+        "subject": "requisitos técnicos e operacionais de fiscalização de velocidade",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.013/2024",
+        "status": "Em vigor; regulamenta free flow, altera as Resoluções 973/2022 e 985/2022, com regime de transição excepcional da Deliberação 277/2026 aprovada pela Res. 1.028/2026 (encerrado em 16/11/2026).",
+        "subject": "sistemas de livre passagem em vias urbanas/rurais e comunicação, registro, pagamento e integração",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10132024.pdf/@@display-file/file"
+      },
+      {
+        "number": "1.028/2026",
+        "status": "Em vigor; aprovou a Deliberação 277/2026. A transição excepcional de 200 dias encerrou-se em 16/11/2026; desde 17/11/2026 voltou a disciplina ordinária, inclusive o prazo de 30 dias contado do processamento confirmado da passagem.",
+        "subject": "regime transitório de regularização do free flow e alteração da regra de pagamento da Res. 1.013/2024",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10282026.pdf/@@display-file/file"
+      }
+    ],
+    "note": "Conferidos CTB arts. 80–90, 218 e 230; Res. 973/2022 e volumes de sinalização; Res. 960/2022 e alterações, inclusive Res. 989/2022 (transmitância, medição e áreas); Res. 798/2020 e 804/2020; Res. 1.013/2024, Res. 1.028/2026 e Deliberação 277/2026. Atualizada a transição temporal do free flow: prazo mais favorável para passagens na janela excepcional e regra ordinária de 30 dias após processamento confirmado a partir de 17/11/2026. Revisão jurídica e pedagógica M24 concluída em 01/12/2026."
+  },
+  "review": [
+    {
+      "id": "ctb-24-cap-01",
+      "title": "Sinalização viária e hierarquia",
+      "html": "<section><h3>Sinalização: comando, padrão e responsabilidade</h3><p>A sinalização informa regras, perigos e orientações. A hierarquia do CTB é: ordem do agente, semáforo, sinais de trânsito e, por último, regras gerais de circulação. O órgão com circunscrição deve implantar e manter a sinalização de forma correta e visível; se ela estiver insuficiente ou errada, o art. 90 impede punir o usuário por descumprir aquele sinal, sem afastar o dever do órgão de corrigir a situação.</p><p>A Resolução CONTRAN nº 973/2022 reúne o Regulamento de Sinalização Viária e os volumes do Manual Brasileiro de Sinalização. Não basta a placa existir: importam forma, cor, posição, visibilidade e correspondência com a regra aplicada.</p><p><strong>Para guardar:</strong> identifique o sinal e o trecho, confira se está regular e só então analise a conduta.</p></section>",
+      "references": "CTB arts. 80–90; Res. 973/2022 e anexos vigentes; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-24-cap-02",
+      "title": "Películas e transparência dos vidros",
+      "html": "<section><h3>Vidros e películas: o limite depende da área</h3><p>O para-brisa e os vidros laterais dianteiros interferem diretamente na direção. A Resolução nº 960/2022 exige transmitância mínima de 70% nessas áreas. Para outras áreas, o limite era tratado de outro modo após a Resolução nº 989/2022: ela permitiu transmitância inferior ao valor da área indispensável à dirigibilidade, desde que o veículo tenha espelhos externos dos dois lados. Por isso, a regra atual não é um mínimo geral de 28% para todos os demais vidros.</p><p>Película refletiva é vedada. Nas áreas indispensáveis, película permitida precisa de chancela legível; bolhas são proibidas nas áreas críticas e indispensáveis. A fiscalização por medidor deve considerar a medição, a área examinada e o valor considerado previsto na norma.</p><p><strong>Para guardar:</strong> não avalie só pela aparência. Confira qual vidro, se está na área indispensável, os espelhos externos, chancela e eventual medição.</p><p><strong>Fontes:</strong> Resoluções CONTRAN nº 960/2022 e 989/2022; CTB, arts. 230, XVI–XVIII, e 237.</p></section>",
+      "references": "CTB arts. 105 e 230, XVI; Res. 960/2022 e alterações; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-24-cap-03",
+      "title": "Sinalização no local de fiscalização",
+      "html": "<section><h3>Velocidade: sinalização, aparelho e prova</h3><p>A infração do art. 218 do CTB considera a velocidade medida depois da margem metrológica regulamentar. Até 20% acima do limite é infração média; mais de 20% até 50%, grave; acima de 50%, gravíssima, com multa triplicada e suspensão. O desconto não é uma velocidade extra autorizada.</p><p>A Resolução nº 798/2020, alterada pela nº 804/2020, estabelece requisitos para medidores, registros e sinalização, que variam conforme o tipo de equipamento. Não se deve aplicar automaticamente a radar móvel as mesmas exigências próprias dos fixos. No registro, confira a imagem com a placa do veículo (art. 9º da Res. 798, na redação da Res. 804), os dados exigidos pelo CTB (local, data e hora, identificação do equipamento), a velocidade considerada e a sinalização pertinente.</p><p><strong>Para guardar:</strong> enquadramento = velocidade considerada comparada com o limite; regularidade do medidor e da sinalização também precisa ser verificada.</p><p><strong>Fontes:</strong> CTB, arts. 21, 24, 80–90, 218 e 280; Resoluções CONTRAN nº 798/2020 e 804/2020.</p></section>",
+      "references": "CTB arts. 21, 24, 80–90 e 218; Res. 798/2020 e alterações; Res. 973/2022."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-24-cap-01",
+      "title": "1. Sinalização viária e hierarquia",
+      "html": "<section><h3>Sinalização viária e hierarquia</h3><p>CTB arts. 80–90 estabelecem responsabilidade pela sinalização, padrões e prevalência: ordens do agente prevalecem sobre semáforo; semáforo, sobre sinais; sinais, sobre regras gerais. A Res. 973/22 institui o Regulamento de Sinalização Viária e revoga a antiga Res. 160/04, integrando manuais e anexos. Para autuação, verificar implantação regular, visibilidade, posicionamento, manutenção e a sinalização específica requerida pelo tipo infracional. A sinalização insuficiente ou incorreta pode impedir a sanção nos termos do art. 90, sem dispensar o órgão de corrigir o risco.</p></section><section data-audit-module=\"24\" data-audit-part=\"0\"><h4>Hierarquia, instalação e responsabilidade pela sinalização</h4><p>A ordem de prevalência do art. 89 é: (1) ordem do agente; (2) semáforo; (3) sinais de trânsito; (4) regras gerais de circulação. A regra não autoriza sinalização contraditória: o órgão com circunscrição deve implantar, manter e tornar visível o sinal (arts. 80, 88 e 90). Se a sinalização é insuficiente ou incorreta, não se aplicam sanções por sua inobservância, e o órgão responde por falta, insuficiência ou colocação incorreta, sem prejuízo do dever de corrigir o risco.</p><p>A Res. 973/2022 institui o Regulamento de Sinalização Viária e incorpora seus volumes/manuais como anexos normativos. Um sinal deve ser lido em conjunto com o padrão de forma, cor, posicionamento, visibilidade e aplicação, e não apenas pela legenda. O agente registra local, sentido, sinal, estado de conservação e a relação entre sinal e conduta.</p><p><strong>Free flow — atualização temporal:</strong> a Resolução nº 1.013/2024 também alterou o Regulamento de Sinalização da Resolução nº 973/2022. A Deliberação nº 277/2026, publicada no DOU de 29/04/2026 e aprovada pela Resolução nº 1.028/2026, estabeleceu um prazo excepcional de 200 dias, contados da publicação da Deliberação, para regularização do pagamento das tarifas; esse prazo termina por volta de 15/11/2026 (a data da Deliberação aparece como 26/03/2026 no DOU e como 28/04/2026 na Resolução nº 1.028, e o dia exato depende da forma de contagem). Durante o prazo, não se configura a infração do art. 209-A quanto ao não pagamento de pedágio em free flow, e ficam suspensos autos, notificações, pontuação e prazos processuais. Depois dele, os processos seguem o curso regular, e o prazo de pagamento é de 30 dias contados da confirmação do processamento da passagem junto à Senatran (art. 7º da Resolução nº 1.013/2024, na redação dada pela Deliberação nº 277/2026). O prazo não deve ser contado automaticamente desde o instante da passagem nem tratado como prorrogação permanente da transição. Para as passagens realizadas durante a transição, o pagamento podia ser feito até o fim do prazo excepcional ou no prazo do art. 7º, prevalecendo o mais favorável ao usuário; assim, o fim do prazo excepcional não era vencimento universal de todas as passagens.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 80–90</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9732022.pdf\">Res. CONTRAN 973/2022 e anexos</a>.</p></section>",
+      "references": [
+        "C",
+        "T",
+        "B",
+        " ",
+        "a",
+        "r",
+        "t",
+        "s",
+        ".",
+        "8",
+        "0",
+        "–",
+        "9",
+        ";",
+        "R",
+        "e",
+        "7",
+        "3",
+        "/",
+        "2",
+        "n",
+        "x",
+        "o",
+        "v",
+        "i",
+        "g",
+        "í",
+        "d",
+        "c",
+        "f",
+        "l",
+        "O",
+        "N",
+        "A",
+        "Resoluções CONTRAN nº 1.013/2024 e nº 1.028/2026; Deliberação nº 277/2026"
+      ]
+    },
+    {
+      "id": "ctb-24-cap-02",
+      "title": "2. Películas e transparência dos vidros",
+      "html": "<section><h3>Películas e transparência dos vidros</h3><p>A Res. 960/22 disciplina requisitos de segurança dos vidros e transparência luminosa, substituindo as Res. 216/06, 253/07 e 254/07, com alterações posteriores, entre elas a Res. 989/22. O exame deve usar o texto consolidado e o anexo vigente: percentual de transmitância não se presume por aparência; medição, áreas indispensáveis à dirigibilidade, película refletiva/opaca, chancela e exceções específicas precisam ser avaliadas segundo o ato atualizado. A infração correlata está no art. 230, XVI, do CTB; a anotação deve indicar a condição constatada e eventual medição necessária.</p></section><section data-audit-module=\"24\" data-audit-part=\"1\"><h4>Transmitância: limites e medição</h4><div class=\"table-responsive\"><table><thead><tr><th>Área de vidro</th><th>Transmitância mínima do conjunto</th><th>Regra complementar</th></tr></thead><tbody><tr><td>Para-brisa e áreas indispensáveis à dirigibilidade</td><td>70%</td><td>Inclui laterais dianteiras; para-brisa considera exclusões geométricas do art. 4º, §1º.</td></tr><tr><td>Demais áreas que não interferem na dirigibilidade</td><td>Não há mínimo fixo de 28% na redação alterada pela Res. 989/2022</td><td>A transmitância pode ser inferior à exigida para áreas indispensáveis; observar as condições da resolução, inclusive espelhos externos nos dois lados quando aplicável.</td></tr><tr><td>Vidros do teto</td><td>Fora dos limites do art. 4º</td><td>Exclusão expressa da Res. 960/2022.</td></tr></tbody></table></div><p>O medidor de transmitância deve ter modelo aprovado pelo Inmetro e verificação metrológica válida. Para obter o valor considerado, a Res. 960 determina somar 7 pontos percentuais à medição realizada (VC = MR + 7%). O auto deve registrar a medição, o valor considerado, o limite aplicável e qual área foi examinada. Após a Res. 989/2022, não reaplique o antigo percentual fixo de 28% como piso geral para áreas não indispensáveis. O teto permanece excluído dos limites. Para o vidro traseiro, a regra do art. 4º, II, depende de retrovisores externos em ambos os lados. A película não pode ser refletiva; bolhas são vedadas na área crítica de visão e nas áreas indispensáveis à dirigibilidade; nas áreas críticas, película não refletiva exige chancela legível com instalador e transmitância.</p><p>Em ônibus, micro-ônibus e caminhões, a área crítica tem retângulo de 50 cm × 40 cm, centrado na projeção do volante, com base tangente ao ponto mais alto do volante; admitem-se até três danos fora das regiões vedadas, com trinca de até 20 cm e fratura circular de até 4 cm. Nos demais veículos, área crítica corresponde à metade esquerda da região varrida pelo limpador; até dois danos fora das regiões vedadas, com trinca até 10 cm e fratura circular até 4 cm.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9602022.pdf\">Res. CONTRAN 960/2022, arts. 4º, 8º e 13–20</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, art. 230, XVI–XVIII e 237</a>. Res. 989/2022 altera o art. 4º, II, e o art. 12; texto conferido em 30/11/2026.</p></section>",
+      "references": "CTB arts. 105 e 230, XVI; Res. 960/2022 e alterações; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-24-cap-03",
+      "title": "3. Sinalização no local de fiscalização",
+      "html": "<section><h3>Sinalização no local de fiscalização</h3><p>O órgão com circunscrição instala e mantém sinalização conforme CTB arts. 21, 24, 80–90. A Res. 798/20 regulamenta fiscalização de velocidade e exige requisitos de estudos, instalação e publicidade previstos no próprio ato e anexos. Não transportar para radares móveis exigências próprias de radar fixo nem confundir tolerância metrológica com margem livre para exceder limite: a velocidade considerada resulta do desconto regulamentar. Antes de autuar, validar equipamento, aprovação/verificação metrológica, sinalização e dados do registro.</p></section><section data-audit-module=\"24\" data-audit-part=\"2\"><h4>Fiscalização eletrônica de velocidade</h4><p>O art. 218 usa a velocidade considerada após aplicação da tolerância metrológica prevista pela regulamentação, não a velocidade bruta exibida no equipamento. Até 20% acima do limite: média; mais de 20% até 50%: grave; acima de 50%: gravíssima, multa triplicada e suspensão. A Res. 798/2020 exige, conforme o tipo de medidor, aprovação do modelo e verificação metrológica pelo Inmetro ou entidade delegada (art. 4º, na redação da Res. 804/2020) e, no auto de infração e na notificação de autuação, a imagem com a placa do veículo (art. 9º, na redação da Res. 804/2020). Exigências de estudo técnico e sinalização associadas a medidor fixo não devem ser transportadas automaticamente ao portátil ou estático.</p><p>O auto deve permitir identificar o veículo (o art. 9º da Res. 798, após a Res. 804, exige no auto e na notificação a imagem com a placa), o local, a data e hora e o equipamento, conforme o art. 280 do CTB; a velocidade considerada resulta da medida menos o erro máximo admitido (art. 8º). O operador deve registrar também a correspondência entre faixa fiscalizada e sinalização existente, quando exigida. O desconto regulamentar não cria “margem permitida” para o condutor.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 218 e 280</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao7982020.pdf\">Res. CONTRAN 798/2020</a>.</p></section>",
+      "references": "CTB arts. 21, 24, 80–90 e 218; Res. 798/2020 e alterações; Res. 973/2022."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M24",
+    "items": [
+      {
+        "id": "ctb-24-check-1",
+        "prompt": "Qual é a ordem de prevalência entre agente, semáforo, sinalização e regra geral?",
+        "answer": "Ordem do agente prevalece sobre semáforo; semáforo sobre sinais; sinais sobre normas gerais, conforme art. 89 do CTB."
+      },
+      {
+        "id": "ctb-24-check-2",
+        "prompt": "O que precisa ser examinado para avaliar película?",
+        "answer": "Área do vidro, transmitância luminosa, medição quando necessária, chancela, obstrução e exceções conforme Res. 960/2022 consolidada; aparência isolada não mede transparência."
+      },
+      {
+        "id": "ctb-24-check-3",
+        "prompt": "Quais condições devem ser conferidas antes de autuar uma infração dependente de sinalização?",
+        "answer": "Implantação, visibilidade, manutenção, comando aplicável e requisitos do tipo; art. 90 impede sanção quando sinalização for insuficiente ou incorreta."
+      }
+    ]
+  },
+  "status": "reader_projection"
+}

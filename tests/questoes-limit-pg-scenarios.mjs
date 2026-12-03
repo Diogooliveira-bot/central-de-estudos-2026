@@ -238,3 +238,28 @@ test('antes da migração 010 o Gratuito falha fechado; ao aplicar a migração,
   const privilegio = await antigo.query(`SELECT has_function_privilege('public','public.central_claim_questao(text,text)','EXECUTE') AS allowed`);
   assert.equal(privilegio.rows[0].allowed, false);
 });
+
+test('ctb (Certo/Errado): lista pública sem gabarito; escolha 0/1 corrige; escolha 2 dá 400 sem gastar a cota', async () => {
+  const id = await aluno();
+  const lista = await call({ method: 'GET', query: { action: 'modulo', disc: 'ctb', n: '1' }, userId: id });
+  assert.equal(lista.statusCode, 200);
+  const itens = lista.body.items || lista.body.questoes || lista.body.questions;
+  assert.equal(itens.length, 20);
+  assert.ok(!/"answer"|"explanation"|"lawRef"|"legalBasis"|"comment"/.test(JSON.stringify(itens)));
+  assert.deepEqual(itens[0].options, ['Certo', 'Errado']);
+  const banco = await loadModule('ctb', 1);
+  const q = banco[0];
+  const fora = await responder(id, q.id, 2, 'ctb', 1);
+  assert.equal(fora.statusCode, 400);
+  const negativa = await responder(id, q.id, -1, 'ctb', 1);
+  assert.equal(negativa.statusCode, 400);
+  const certa = await responder(id, q.id, q.answer, 'ctb', 1);
+  assert.equal(certa.statusCode, 200);
+  assert.equal(certa.body.correct, true);
+  const errada = await responder(id, banco[1].id, 1 - banco[1].answer, 'ctb', 1);
+  assert.equal(errada.body.correct, false);
+  assert.equal(errada.body.answer, banco[1].answer);
+  // as duas respostas inválidas acima não gastaram cota: restam 3 das 5 do dia
+  for (let i = 2; i < 5; i++) assert.equal((await responder(id, banco[i].id, 0, 'ctb', 1)).statusCode, 200);
+  assert.equal((await responder(id, banco[5].id, 0, 'ctb', 1)).statusCode, 429);
+});

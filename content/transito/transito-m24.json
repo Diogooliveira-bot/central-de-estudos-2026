@@ -1,0 +1,653 @@
+{
+  "id": "ctb-24",
+  "uid": "transito-ctb-24",
+  "title": "Sinalização, películas e vidros",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-30",
+  "status": "legal_pedagogical_reviewed_reader_release_approved",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Índice oficial de Resoluções CONTRAN/SENATRAN — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 989/2022 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9892022.pdf",
+    "Resolução CONTRAN nº 804/2020 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "Resolução CONTRAN nº 1.013/2024 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10132024.pdf/@@display-file/file",
+    "Resolução CONTRAN nº 1.028/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10282026.pdf/@@display-file/file",
+    "Deliberação CONTRAN nº 277/2026 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/deliberacoes/Deliberacao2772026.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9732022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9602022.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao7982020.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8042020.pdf"
+  ],
+  "legalScope": {
+    "articles": [
+      "80–90",
+      "230"
+    ],
+    "resolutionHistory": [
+      {
+        "number": "160/2004",
+        "status": "Revogada/substituída pela Res. 973/2022",
+        "subject": "sinalização viária",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "216/2006",
+        "status": "Revogada/substituída pela Res. 960/2022",
+        "subject": "vidros de segurança",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "253/2007",
+        "status": "Revogada/substituída pela Res. 960/2022",
+        "subject": "transparência luminosa",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "254/2007",
+        "status": "Revogada/substituída pela Res. 960/2022",
+        "subject": "películas e transmitância",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "973/2022",
+        "status": "Em vigor com alterações pelas Res. 986/2022, 1.012/2024 e 1.013/2024",
+        "subject": "Regulamento de Sinalização Viária e volumes do MBST; 1.013/2024 adicionou regras de free flow ao regulamento",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "960/2022",
+        "status": "Em vigor, alterada pela Res. 989/2022 desde 02/01/2023",
+        "subject": "vidros, transmitância, danos ao para-brisa e MTL; alteração removeu o limite fixo de 28% para vidros fora das áreas indispensáveis",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9602022.pdf"
+      },
+      {
+        "number": "798/2020",
+        "status": "Em vigor com alteração pela Res. 804/2020, segundo índice oficial",
+        "subject": "requisitos técnicos e operacionais de fiscalização de velocidade",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+      },
+      {
+        "number": "1.013/2024",
+        "status": "Em vigor; regulamenta free flow, altera as Resoluções 973/2022 e 985/2022, com regime de transição excepcional da Deliberação 277/2026 aprovada pela Res. 1.028/2026 (encerrado em 16/11/2026).",
+        "subject": "sistemas de livre passagem em vias urbanas/rurais e comunicação, registro, pagamento e integração",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10132024.pdf/@@display-file/file"
+      },
+      {
+        "number": "1.028/2026",
+        "status": "Em vigor; aprovou a Deliberação 277/2026. A transição excepcional de 200 dias encerrou-se em 16/11/2026; desde 17/11/2026 voltou a disciplina ordinária, inclusive o prazo de 30 dias contado do processamento confirmado da passagem.",
+        "subject": "regime transitório de regularização do free flow e alteração da regra de pagamento da Res. 1.013/2024",
+        "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10282026.pdf/@@display-file/file"
+      }
+    ],
+    "note": "Conferidos CTB arts. 80–90, 218 e 230; Res. 973/2022 e volumes de sinalização; Res. 960/2022 e alterações, inclusive Res. 989/2022 (transmitância, medição e áreas); Res. 798/2020 e 804/2020; Res. 1.013/2024, Res. 1.028/2026 e Deliberação 277/2026. Atualizada a transição temporal do free flow: prazo mais favorável para passagens na janela excepcional e regra ordinária de 30 dias após processamento confirmado a partir de 17/11/2026. Revisão jurídica e pedagógica M24 concluída em 01/12/2026."
+  },
+  "review": [
+    {
+      "id": "ctb-24-cap-01",
+      "title": "Sinalização viária e hierarquia",
+      "html": "<section><h3>Sinalização: comando, padrão e responsabilidade</h3><p>A sinalização informa regras, perigos e orientações. A hierarquia do CTB é: ordem do agente, semáforo, sinais de trânsito e, por último, regras gerais de circulação. O órgão com circunscrição deve implantar e manter a sinalização de forma correta e visível; se ela estiver insuficiente ou errada, o art. 90 impede punir o usuário por descumprir aquele sinal, sem afastar o dever do órgão de corrigir a situação.</p><p>A Resolução CONTRAN nº 973/2022 reúne o Regulamento de Sinalização Viária e os volumes do Manual Brasileiro de Sinalização. Não basta a placa existir: importam forma, cor, posição, visibilidade e correspondência com a regra aplicada.</p><p><strong>Para guardar:</strong> identifique o sinal e o trecho, confira se está regular e só então analise a conduta.</p></section>",
+      "references": "CTB arts. 80–90; Res. 973/2022 e anexos vigentes; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-24-cap-02",
+      "title": "Películas e transparência dos vidros",
+      "html": "<section><h3>Vidros e películas: o limite depende da área</h3><p>O para-brisa e os vidros laterais dianteiros interferem diretamente na direção. A Resolução nº 960/2022 exige transmitância mínima de 70% nessas áreas. Para outras áreas, o limite era tratado de outro modo após a Resolução nº 989/2022: ela permitiu transmitância inferior ao valor da área indispensável à dirigibilidade, desde que o veículo tenha espelhos externos dos dois lados. Por isso, a regra atual não é um mínimo geral de 28% para todos os demais vidros.</p><p>Película refletiva é vedada. Nas áreas indispensáveis, película permitida precisa de chancela legível; bolhas são proibidas nas áreas críticas e indispensáveis. A fiscalização por medidor deve considerar a medição, a área examinada e o valor considerado previsto na norma.</p><p><strong>Para guardar:</strong> não avalie só pela aparência. Confira qual vidro, se está na área indispensável, os espelhos externos, chancela e eventual medição.</p><p><strong>Fontes:</strong> Resoluções CONTRAN nº 960/2022 e 989/2022; CTB, arts. 230, XVI–XVIII, e 237.</p></section>",
+      "references": "CTB arts. 105 e 230, XVI; Res. 960/2022 e alterações; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-24-cap-03",
+      "title": "Sinalização no local de fiscalização",
+      "html": "<section><h3>Velocidade: sinalização, aparelho e prova</h3><p>A infração do art. 218 do CTB considera a velocidade medida depois da margem metrológica regulamentar. Até 20% acima do limite é infração média; mais de 20% até 50%, grave; acima de 50%, gravíssima, com multa triplicada e suspensão. O desconto não é uma velocidade extra autorizada.</p><p>A Resolução nº 798/2020, alterada pela nº 804/2020, estabelece requisitos para medidores, registros e sinalização, que variam conforme o tipo de equipamento. Não se deve aplicar automaticamente a radar móvel as mesmas exigências próprias dos fixos. No registro, confira a imagem com a placa do veículo (art. 9º da Res. 798, na redação da Res. 804), os dados exigidos pelo CTB (local, data e hora, identificação do equipamento), a velocidade considerada e a sinalização pertinente.</p><p><strong>Para guardar:</strong> enquadramento = velocidade considerada comparada com o limite; regularidade do medidor e da sinalização também precisa ser verificada.</p><p><strong>Fontes:</strong> CTB, arts. 21, 24, 80–90, 218 e 280; Resoluções CONTRAN nº 798/2020 e 804/2020.</p></section>",
+      "references": "CTB arts. 21, 24, 80–90 e 218; Res. 798/2020 e alterações; Res. 973/2022."
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-24-cap-01",
+      "title": "1. Sinalização viária e hierarquia",
+      "html": "<section><h3>Sinalização viária e hierarquia</h3><p>CTB arts. 80–90 estabelecem responsabilidade pela sinalização, padrões e prevalência: ordens do agente prevalecem sobre semáforo; semáforo, sobre sinais; sinais, sobre regras gerais. A Res. 973/22 institui o Regulamento de Sinalização Viária e revoga a antiga Res. 160/04, integrando manuais e anexos. Para autuação, verificar implantação regular, visibilidade, posicionamento, manutenção e a sinalização específica requerida pelo tipo infracional. A sinalização insuficiente ou incorreta pode impedir a sanção nos termos do art. 90, sem dispensar o órgão de corrigir o risco.</p></section><section data-audit-module=\"24\" data-audit-part=\"0\"><h4>Hierarquia, instalação e responsabilidade pela sinalização</h4><p>A ordem de prevalência do art. 89 é: (1) ordem do agente; (2) semáforo; (3) sinais de trânsito; (4) regras gerais de circulação. A regra não autoriza sinalização contraditória: o órgão com circunscrição deve implantar, manter e tornar visível o sinal (arts. 80, 88 e 90). Se a sinalização é insuficiente ou incorreta, não se aplicam sanções por sua inobservância, e o órgão responde por falta, insuficiência ou colocação incorreta, sem prejuízo do dever de corrigir o risco.</p><p>A Res. 973/2022 institui o Regulamento de Sinalização Viária e incorpora seus volumes/manuais como anexos normativos. Um sinal deve ser lido em conjunto com o padrão de forma, cor, posicionamento, visibilidade e aplicação, e não apenas pela legenda. O agente registra local, sentido, sinal, estado de conservação e a relação entre sinal e conduta.</p><p><strong>Free flow — atualização temporal:</strong> a Resolução nº 1.013/2024 também alterou o Regulamento de Sinalização da Resolução nº 973/2022. A Deliberação nº 277/2026, publicada no DOU de 29/04/2026 e aprovada pela Resolução nº 1.028/2026, estabeleceu um prazo excepcional de 200 dias, contados da publicação da Deliberação, para regularização do pagamento das tarifas; esse prazo termina por volta de 15/11/2026 (a data da Deliberação aparece como 26/03/2026 no DOU e como 28/04/2026 na Resolução nº 1.028, e o dia exato depende da forma de contagem). Durante o prazo, não se configura a infração do art. 209-A quanto ao não pagamento de pedágio em free flow, e ficam suspensos autos, notificações, pontuação e prazos processuais. Depois dele, os processos seguem o curso regular, e o prazo de pagamento é de 30 dias contados da confirmação do processamento da passagem junto à Senatran (art. 7º da Resolução nº 1.013/2024, na redação dada pela Deliberação nº 277/2026). O prazo não deve ser contado automaticamente desde o instante da passagem nem tratado como prorrogação permanente da transição. Para as passagens realizadas durante a transição, o pagamento podia ser feito até o fim do prazo excepcional ou no prazo do art. 7º, prevalecendo o mais favorável ao usuário; assim, o fim do prazo excepcional não era vencimento universal de todas as passagens.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 80–90</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9732022.pdf\">Res. CONTRAN 973/2022 e anexos</a>.</p></section>",
+      "references": [
+        "C",
+        "T",
+        "B",
+        " ",
+        "a",
+        "r",
+        "t",
+        "s",
+        ".",
+        "8",
+        "0",
+        "–",
+        "9",
+        ";",
+        "R",
+        "e",
+        "7",
+        "3",
+        "/",
+        "2",
+        "n",
+        "x",
+        "o",
+        "v",
+        "i",
+        "g",
+        "í",
+        "d",
+        "c",
+        "f",
+        "l",
+        "O",
+        "N",
+        "A",
+        "Resoluções CONTRAN nº 1.013/2024 e nº 1.028/2026; Deliberação nº 277/2026"
+      ]
+    },
+    {
+      "id": "ctb-24-cap-02",
+      "title": "2. Películas e transparência dos vidros",
+      "html": "<section><h3>Películas e transparência dos vidros</h3><p>A Res. 960/22 disciplina requisitos de segurança dos vidros e transparência luminosa, substituindo as Res. 216/06, 253/07 e 254/07, com alterações posteriores, entre elas a Res. 989/22. O exame deve usar o texto consolidado e o anexo vigente: percentual de transmitância não se presume por aparência; medição, áreas indispensáveis à dirigibilidade, película refletiva/opaca, chancela e exceções específicas precisam ser avaliadas segundo o ato atualizado. A infração correlata está no art. 230, XVI, do CTB; a anotação deve indicar a condição constatada e eventual medição necessária.</p></section><section data-audit-module=\"24\" data-audit-part=\"1\"><h4>Transmitância: limites e medição</h4><div class=\"table-responsive\"><table><thead><tr><th>Área de vidro</th><th>Transmitância mínima do conjunto</th><th>Regra complementar</th></tr></thead><tbody><tr><td>Para-brisa e áreas indispensáveis à dirigibilidade</td><td>70%</td><td>Inclui laterais dianteiras; para-brisa considera exclusões geométricas do art. 4º, §1º.</td></tr><tr><td>Demais áreas que não interferem na dirigibilidade</td><td>Não há mínimo fixo de 28% na redação alterada pela Res. 989/2022</td><td>A transmitância pode ser inferior à exigida para áreas indispensáveis; observar as condições da resolução, inclusive espelhos externos nos dois lados quando aplicável.</td></tr><tr><td>Vidros do teto</td><td>Fora dos limites do art. 4º</td><td>Exclusão expressa da Res. 960/2022.</td></tr></tbody></table></div><p>O medidor de transmitância deve ter modelo aprovado pelo Inmetro e verificação metrológica válida. Para obter o valor considerado, a Res. 960 determina somar 7 pontos percentuais à medição realizada (VC = MR + 7%). O auto deve registrar a medição, o valor considerado, o limite aplicável e qual área foi examinada. Após a Res. 989/2022, não reaplique o antigo percentual fixo de 28% como piso geral para áreas não indispensáveis. O teto permanece excluído dos limites. Para o vidro traseiro, a regra do art. 4º, II, depende de retrovisores externos em ambos os lados. A película não pode ser refletiva; bolhas são vedadas na área crítica de visão e nas áreas indispensáveis à dirigibilidade; nas áreas críticas, película não refletiva exige chancela legível com instalador e transmitância.</p><p>Em ônibus, micro-ônibus e caminhões, a área crítica tem retângulo de 50 cm × 40 cm, centrado na projeção do volante, com base tangente ao ponto mais alto do volante; admitem-se até três danos fora das regiões vedadas, com trinca de até 20 cm e fratura circular de até 4 cm. Nos demais veículos, área crítica corresponde à metade esquerda da região varrida pelo limpador; até dois danos fora das regiões vedadas, com trinca até 10 cm e fratura circular até 4 cm.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9602022.pdf\">Res. CONTRAN 960/2022, arts. 4º, 8º e 13–20</a>; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, art. 230, XVI–XVIII e 237</a>. Res. 989/2022 altera o art. 4º, II, e o art. 12; texto conferido em 30/11/2026.</p></section>",
+      "references": "CTB arts. 105 e 230, XVI; Res. 960/2022 e alterações; índice oficial CONTRAN."
+    },
+    {
+      "id": "ctb-24-cap-03",
+      "title": "3. Sinalização no local de fiscalização",
+      "html": "<section><h3>Sinalização no local de fiscalização</h3><p>O órgão com circunscrição instala e mantém sinalização conforme CTB arts. 21, 24, 80–90. A Res. 798/20 regulamenta fiscalização de velocidade e exige requisitos de estudos, instalação e publicidade previstos no próprio ato e anexos. Não transportar para radares móveis exigências próprias de radar fixo nem confundir tolerância metrológica com margem livre para exceder limite: a velocidade considerada resulta do desconto regulamentar. Antes de autuar, validar equipamento, aprovação/verificação metrológica, sinalização e dados do registro.</p></section><section data-audit-module=\"24\" data-audit-part=\"2\"><h4>Fiscalização eletrônica de velocidade</h4><p>O art. 218 usa a velocidade considerada após aplicação da tolerância metrológica prevista pela regulamentação, não a velocidade bruta exibida no equipamento. Até 20% acima do limite: média; mais de 20% até 50%: grave; acima de 50%: gravíssima, multa triplicada e suspensão. A Res. 798/2020 exige, conforme o tipo de medidor, aprovação do modelo e verificação metrológica pelo Inmetro ou entidade delegada (art. 4º, na redação da Res. 804/2020) e, no auto de infração e na notificação de autuação, a imagem com a placa do veículo (art. 9º, na redação da Res. 804/2020). Exigências de estudo técnico e sinalização associadas a medidor fixo não devem ser transportadas automaticamente ao portátil ou estático.</p><p>O auto deve permitir identificar o veículo (o art. 9º da Res. 798, após a Res. 804, exige no auto e na notificação a imagem com a placa), o local, a data e hora e o equipamento, conforme o art. 280 do CTB; a velocidade considerada resulta da medida menos o erro máximo admitido (art. 8º). O operador deve registrar também a correspondência entre faixa fiscalizada e sinalização existente, quando exigida. O desconto regulamentar não cria “margem permitida” para o condutor.</p><p><strong>Referências oficiais:</strong> <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB, arts. 218 e 280</a>; <a href=\"https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao7982020.pdf\">Res. CONTRAN 798/2020</a>.</p></section>",
+      "references": "CTB arts. 21, 24, 80–90 e 218; Res. 798/2020 e alterações; Res. 973/2022."
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "scope": "Revisão Guiada — M24",
+    "items": [
+      {
+        "id": "ctb-24-check-1",
+        "prompt": "Qual é a ordem de prevalência entre agente, semáforo, sinalização e regra geral?",
+        "answer": "Ordem do agente prevalece sobre semáforo; semáforo sobre sinais; sinais sobre normas gerais, conforme art. 89 do CTB."
+      },
+      {
+        "id": "ctb-24-check-2",
+        "prompt": "O que precisa ser examinado para avaliar película?",
+        "answer": "Área do vidro, transmitância luminosa, medição quando necessária, chancela, obstrução e exceções conforme Res. 960/2022 consolidada; aparência isolada não mede transparência."
+      },
+      {
+        "id": "ctb-24-check-3",
+        "prompt": "Quais condições devem ser conferidas antes de autuar uma infração dependente de sinalização?",
+        "answer": "Implantação, visibilidade, manutenção, comando aplicável e requisitos do tipo; art. 90 impede sanção quando sinalização for insuficiente ou incorreta."
+      }
+    ]
+  },
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m24-rg-01",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-01",
+        "subject": "Sinalização insuficiente ou incorreta",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Em um trecho, a placa de regulamentação está encoberta pela vegetação e não é visível ao condutor. Pelo CTB, quando a sinalização é insuficiente ou incorreta, não se aplicam as sanções do Código por inobservância dela.",
+        "answer": true,
+        "comment": "Certo. O art. 90, caput, do CTB afasta as sanções por inobservância à sinalização quando esta for insuficiente ou incorreta. O órgão ou entidade de trânsito com circunscrição sobre a via é o responsável pela implantação e responde pela falta, insuficiência ou incorreta colocação (§ 1º). A sinalização deve ser perfeitamente visível e legível, de dia e de noite (art. 80, § 1º).",
+        "legalBasis": "CTB, art. 90, caput e § 1º; art. 80, § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 90, caput e § 1º; art. 80, § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-rg-02",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-01",
+        "subject": "Ordem de prevalência da sinalização",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Em um cruzamento, o semáforo indica verde, mas o agente de trânsito ordena a parada. Pela ordem de prevalência do CTB, a indicação do semáforo prevalece sobre a ordem do agente.",
+        "answer": false,
+        "comment": "Errado. O art. 89 do CTB fixa a ordem de prevalência: as ordens do agente de trânsito prevalecem sobre as normas de circulação e outros sinais (inciso I); as indicações do semáforo prevalecem sobre os demais sinais (inciso II); e as indicações dos sinais prevalecem sobre as demais normas de trânsito (inciso III). No caso, vale a ordem do agente.",
+        "legalBasis": "CTB, art. 89, I a III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 89, I a III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-rg-03",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-01",
+        "subject": "Regulamento de Sinalização Viária",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "A Resolução CONTRAN nº 973/2022 instituiu o Regulamento de Sinalização Viária, em vigor desde 1º de agosto de 2022, e revogou, entre outras, a antiga Resolução nº 160/2004.",
+        "answer": true,
+        "comment": "Certo. A Resolução nº 973/2022 institui o Regulamento de Sinalização Viária (art. 1º), constituído pelos volumes do Manual Brasileiro de Sinalização de Trânsito (art. 2º). O art. 10, II, revogou, entre outras, a Resolução nº 160/2004, e o art. 11 fixou a vigência em 1º de agosto de 2022. A sinalização deve ser lida pelo regulamento vigente, não pela norma revogada.",
+        "legalBasis": "Resolução CONTRAN nº 973/2022, arts. 1º, 2º, 10, II, e 11.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 973/2022, arts. 1º, 2º, 10, II, e 11.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-rg-04",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-02",
+        "subject": "Transmitância do para-brisa",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um motorista aplica película no para-brisa e nos vidros laterais dianteiros. A Resolução CONTRAN nº 960/2022 exige que a transmitância luminosa dessas áreas não seja inferior a 70%.",
+        "answer": true,
+        "comment": "Certo. O art. 4º, I, da Resolução nº 960/2022 determina que a transmitância luminosa não poderá ser inferior a 70% para os vidros dos para-brisas e das demais áreas envidraçadas indispensáveis à dirigibilidade. O § 1º inclui entre elas as laterais dianteiras do veículo, respeitado o campo de visão do condutor.",
+        "legalBasis": "Resolução CONTRAN nº 960/2022, art. 4º, I e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 960/2022, art. 4º, I e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-rg-05",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-02",
+        "subject": "Redação dada pela Resolução nº 989/2022",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Segundo a Resolução CONTRAN nº 960/2022, com a redação dada pela Resolução nº 989/2022, os vidros fora das áreas indispensáveis à dirigibilidade ainda têm transmitância mínima fixa de 28%, mesmo que o veículo tenha espelhos retrovisores externos nos dois lados.",
+        "answer": false,
+        "comment": "Errado. A redação original do art. 4º, II, fixava o mínimo de 28% para esses vidros. A Resolução nº 989/2022, em vigor desde 2 de janeiro de 2023, passou a dizer que a transmitância poderá ser inferior à do inciso I para os vidros que não interferem nas áreas indispensáveis à dirigibilidade do veículo dotado de espelhos retrovisores externos em ambos os lados. O piso fixo de 28% deixou de existir.",
+        "legalBasis": "Resolução CONTRAN nº 960/2022, art. 4º, II (redação da Resolução nº 989/2022).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 960/2022, art. 4º, II (redação da Resolução nº 989/2022).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-rg-06",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-02",
+        "subject": "Película refletiva",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um automóvel recebeu película refletiva em um vidro lateral. Como a película possui chancela legível do instalador, a Resolução CONTRAN nº 960/2022 admite o uso de película refletiva nas áreas envidraçadas.",
+        "answer": false,
+        "comment": "Errado. O art. 10, I, da Resolução nº 960/2022 veda a aplicação de películas refletivas nas áreas envidraçadas do veículo. A chancela legível, com marca do instalador e índice de transmitância, é exigida para a película não refletiva nas áreas indispensáveis à dirigibilidade (art. 8º, §§ 1º e 2º). A película refletiva ou opaca leva ao art. 230, XVI, do CTB (art. 21, III, a).",
+        "legalBasis": "Resolução CONTRAN nº 960/2022, arts. 8º, 10, I, e 21, III, a.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 960/2022, arts. 8º, 10, I, e 21, III, a.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-rg-07",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-02",
+        "subject": "Vidro do para-brisa",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para circular em vias públicas, o para-brisa de qualquer veículo pode ser de vidro de segurança temperado, desde que uniformemente protendido, a exemplo das demais partes envidraçadas.",
+        "answer": false,
+        "comment": "Errado. O art. 3º da Resolução nº 960/2022 exige vidro de segurança laminado no para-brisa de todos os veículos. Somente nas demais partes envidraçadas se admite o vidro de segurança temperado, uniformemente protendido, ou o laminado. O para-brisa temperado, portanto, não atende à regra.",
+        "legalBasis": "Resolução CONTRAN nº 960/2022, art. 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 960/2022, art. 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-rg-08",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-03",
+        "subject": "Velocidade acima de 50% do limite",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um condutor é flagrado em velocidade superior à máxima permitida em mais de 50%. Pelo art. 218 do CTB, a infração é gravíssima, com multa de três vezes e suspensão do direito de dirigir.",
+        "answer": true,
+        "comment": "Certo. O art. 218, III, do CTB classifica como gravíssima a velocidade superior à máxima em mais de 50%, com multa (três vezes) e suspensão do direito de dirigir. Até 20% acima do limite a infração é média (inciso I) e, acima de 20% até 50%, é grave (inciso II).",
+        "legalBasis": "CTB, art. 218, I a III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 218, I a III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-rg-09",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-03",
+        "subject": "Velocidade considerada",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um medidor registra 100 km/h em via com limite de 80 km/h. Para a infração de excesso de velocidade, a Resolução CONTRAN nº 798/2020 manda somar o erro máximo admitido à velocidade medida, obtendo a velocidade considerada.",
+        "answer": false,
+        "comment": "Errado. Pelo art. 8º da Resolução nº 798/2020, a velocidade considerada para a penalidade é o resultado da subtração, da velocidade medida, do erro máximo admitido na legislação metrológica, conforme as tabelas do Anexo III. A margem, portanto, beneficia o condutor: ela é descontada, e não somada, e não é velocidade extra permitida.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 8º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 8º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-rg-10",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-03",
+        "subject": "Placa R-19 junto ao medidor fixo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Nos locais fiscalizados por medidor de velocidade do tipo fixo, a Resolução CONTRAN nº 798/2020 exige sinalização com placa R-19, devendo a placa ser instalada junto a cada medidor fixo.",
+        "answer": true,
+        "comment": "Certo. O art. 10 da Resolução nº 798/2020 exige que os locais com fiscalização por medidores do tipo fixo sejam precedidos de sinalização com placa R-19, e o § 2º manda instalar a placa junto a cada medidor fixo. Essa exigência é própria dos medidores fixos; o medidor portátil tem regras próprias, como as do art. 7º.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 10, caput e § 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 10, caput e § 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m24-cc-01",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-01",
+        "subject": "Sinalização em vias de condomínio",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Nas vias internas pertencentes a condomínios constituídos por unidades autônomas, o CTB atribui ao próprio proprietário a responsabilidade pela instalação da sinalização.",
+        "answer": true,
+        "comment": "Certo. O art. 80, § 3º, do CTB (incluído pela Lei nº 13.281/2016) atribui ao proprietário a responsabilidade pela instalação da sinalização nas vias internas pertencentes aos condomínios constituídos por unidades autônomas e nas vias e áreas de estacionamento de estabelecimentos privados de uso coletivo.",
+        "legalBasis": "CTB, art. 80, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 80, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-cc-02",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-01",
+        "subject": "Adequação da sinalização antiga",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Pela Resolução CONTRAN nº 973/2022, as soluções de sinalização implementadas até 31 de julho de 2022 que não atendessem ao Regulamento deveriam ser substituídas ou adequadas até 31 de julho de 2024.",
+        "answer": false,
+        "comment": "Errado. O parágrafo único do art. 8º da Resolução nº 973/2022 fixou o prazo de 31 de julho de 2025 para substituir ou adequar as soluções implementadas até 31 de julho de 2022 que não atendessem ao Regulamento. O caput aplica o Regulamento às soluções implementadas a partir de 1º de agosto de 2022.",
+        "legalBasis": "Resolução CONTRAN nº 973/2022, art. 8º, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 973/2022, art. 8º, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-cc-03",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-01",
+        "subject": "Prazo de pagamento no free flow",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um motorista passou por pórtico de livre passagem (free flow). Pela regra atual, o prazo de trinta dias para pagar a tarifa conta-se da data em que o veículo passou pelo pedágio eletrônico.",
+        "answer": false,
+        "comment": "Errado. A redação original do art. 7º da Resolução nº 1.013/2024 contava os trinta dias da data da passagem. A Resolução nº 1.028/2026 (em vigor desde a publicação) deu nova redação: o prazo conta-se da data de confirmação do processamento do registro de passagem junto ao órgão máximo executivo de trânsito da União. A regra vigente, portanto, não parte do instante da passagem.",
+        "legalBasis": "Resolução CONTRAN nº 1.013/2024, art. 7º (redação da Resolução nº 1.028/2026, art. 4º).",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.013/2024, art. 7º (redação da Resolução nº 1.028/2026, art. 4º).",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-cc-04",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-01",
+        "subject": "Multa e tarifa no free flow",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um usuário deixa de pagar a tarifa do free flow no prazo e depois paga a multa da infração do art. 209-A do CTB. Pela Resolução CONTRAN nº 1.013/2024, o pagamento da multa não o desobriga de pagar a tarifa.",
+        "answer": true,
+        "comment": "Certo. O art. 9º da Resolução nº 1.013/2024 configura a inobservância do prazo do art. 7º como infração do art. 209-A do CTB e, no § 4º, dispõe que o pagamento da multa não desobriga o usuário de pagar as tarifas de pedágio devidas. São dois deveres distintos: a penalidade de trânsito e a cobrança da tarifa.",
+        "legalBasis": "Resolução CONTRAN nº 1.013/2024, art. 9º, caput e § 4º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.013/2024, art. 9º, caput e § 4º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-cc-05",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-02",
+        "subject": "Valor considerado da transmitância",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "No auto de infração por transmitância luminosa, o Valor Considerado (VC) é obtido somando-se 7% à Medição Realizada (MR) pelo medidor, nos termos da Resolução CONTRAN nº 960/2022.",
+        "answer": true,
+        "comment": "Certo. O art. 19, § 1º, da Resolução nº 960/2022 determina que, para obter o Valor Considerado (VC), se some à Medição Realizada (MR) o percentual de 7% (VC = MR + 7%). O auto deve trazer a medição, o valor considerado, o limite da área fiscalizada (art. 19, I a III) e a identificação da área envidraçada autuada (§ 2º).",
+        "legalBasis": "Resolução CONTRAN nº 960/2022, art. 19, §§ 1º e 2º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 960/2022, art. 19, §§ 1º e 2º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-cc-06",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-02",
+        "subject": "Faixa periférica do para-brisa",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Na faixa periférica de 2,5 cm de largura das bordas externas do para-brisa são admitidas trincas e fraturas circulares, desde que dentro dos limites de tamanho previstos na Resolução CONTRAN nº 960/2022.",
+        "answer": false,
+        "comment": "Errado. O art. 14 da Resolução nº 960/2022 dispõe que na área crítica de visão do condutor e na faixa periférica de 2,5 centímetros das bordas externas do para-brisa não devem existir trincas e fraturas de configuração circular e, caso ocorram, não podem ser recuperadas. Os limites de tamanho valem para os danos fora dessas regiões (arts. 15 e 16).",
+        "legalBasis": "Resolução CONTRAN nº 960/2022, arts. 14 a 16.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 960/2022, arts. 14 a 16.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-cc-07",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-02",
+        "subject": "Vidros do teto",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Os vidros de segurança situados no teto dos veículos ficam excluídos dos limites de transmitância luminosa fixados no art. 4º da Resolução CONTRAN nº 960/2022.",
+        "answer": true,
+        "comment": "Certo. O art. 4º, § 3º, da Resolução nº 960/2022 exclui os vidros de segurança situados no teto dos veículos dos limites fixados no próprio artigo. Já para o vidro traseiro (vigia), o § 2º aplica o inciso II, desde que o veículo tenha espelho retrovisor em ambos os lados.",
+        "legalBasis": "Resolução CONTRAN nº 960/2022, art. 4º, §§ 2º e 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 960/2022, art. 4º, §§ 2º e 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-cc-08",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-02",
+        "subject": "Danos no para-brisa de automóvel",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Em um automóvel comum, a Resolução CONTRAN nº 960/2022 permite até três danos no para-brisa, fora das regiões vedadas, com trinca de até 10 cm e fratura circular de até 4 cm.",
+        "answer": false,
+        "comment": "Errado. Nos veículos que não sejam ônibus, micro-ônibus e caminhões, o art. 16, parágrafo único, da Resolução nº 960/2022 permite no máximo dois danos, fora das regiões do art. 14, com trinca de até 10 cm e fratura circular de até 4 cm. O limite de três danos (trinca de até 20 cm) é o dos ônibus, micro-ônibus e caminhões (art. 15).",
+        "legalBasis": "Resolução CONTRAN nº 960/2022, arts. 15 e 16.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 960/2022, arts. 15 e 16.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-cc-09",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-03",
+        "subject": "Distância entre medidor fixo e portátil",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Em via urbana onde há medidor de velocidade fixo, o medidor portátil só pode ser usado a uma distância mínima de 500 metros dele, conforme a Resolução CONTRAN nº 798/2020.",
+        "answer": true,
+        "comment": "Certo. O art. 7º, § 3º, I, da Resolução nº 798/2020 estabelece que, onde houver medidor do tipo fixo, o portátil só pode ser usado a no mínimo 500 m, em vias urbanas e em trechos de vias rurais com características urbanas. Nos demais trechos de vias rurais a distância mínima é de 2.000 m (inciso II).",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 7º, § 3º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 7º, § 3º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m24-cc-10",
+        "moduleId": "ctb-24",
+        "chapterId": "ctb-24-cap-03",
+        "subject": "Levantamento técnico dos controladores",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Para os controladores de velocidade do tipo fixo, a Resolução CONTRAN nº 798/2020 exige Levantamento Técnico com periodicidade anual para verificar ou readequar a sinalização da via.",
+        "answer": false,
+        "comment": "Errado. O art. 6º, I, da Resolução nº 798/2020 exige, para os controladores de velocidade, Levantamento Técnico com periodicidade bienal, e não anual. A periodicidade anual é a do Estudo Técnico exigido dos redutores de velocidade (inciso II). Ambos devem ser refeitos nas situações do § 1º.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 6º, I e II, e § 1º.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 6º, I e II, e § 1º.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 89 e 90 (prevalência da sinalização e sinalização insuficiente ou incorreta)",
+      "text": "Art. 89. A sinalização terá a seguinte ordem de prevalência: I - as ordens do agente de trânsito sobre as normas de circulação e outros sinais; II - as indicações do semáforo sobre os demais sinais; III - as indicações dos sinais sobre as demais normas de trânsito. Art. 90. Não serão aplicadas as sanções previstas neste Código por inobservância à sinalização quando esta for insuficiente ou incorreta. § 1º O órgão ou entidade de trânsito com circunscrição sobre a via é responsável pela implantação da sinalização, respondendo pela sua falta, insuficiência ou incorreta colocação. § 2º O CONTRAN editará normas complementares no que se refere à interpretação, colocação e uso da sinalização.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido"
+    },
+    {
+      "article": "Resolução CONTRAN nº 973/2022, arts. 1º, 2º, 8º e 11 (Regulamento de Sinalização Viária)",
+      "text": "Art. 1º Esta Resolução institui o Regulamento de Sinalização Viária, com o objetivo de estabelecer as especificações e requisitos técnicos a serem adotados em todo o território nacional, por todos os órgãos e entidades do Sistema Nacional de Trânsito (SNT), quando da implementação das soluções adotadas pela Engenharia de Tráfego e Sinalização. Art. 2º Este Regulamento é constituído pelos volumes do Manual Brasileiro de Sinalização de Trânsito (MBST), os quais dispõem, especificamente, acerca das seguintes modalidades de sinalização: MBST Volume I - Sinalização Vertical de Regulamentação (Anexo I); MBST Volume II - Sinalização Vertical de Advertência (Anexo II); MBST Volume III - Sinalização Vertical de Indicação (Anexo III); MBST Volume IV - Sinalização Horizontal (Anexo IV); MBST Volume V - Sinalização Semafórica (Anexo V); MBST Volume VI - Dispositivos auxiliares (Anexo VI); MBST Volume VII - Sinalização Temporária (Anexo VII); MBST Volume VIII - Sinalização Cicloviária (Anexo VIII); e MBST Volume IX - Sinalização de cruzamento rodoferroviário (Anexo IX). Art. 8º As disposições contidas no presente Regulamento aplicam-se a todas as soluções de Engenharia de Tráfego e Sinalização implementadas a partir de 1º de agosto de 2022. Parágrafo único. As soluções de Engenharia de Tráfego e Sinalização implementadas até 31 de julho de 2022 que não atenderem às especificações do presente Regulamento deverão ser substituídas ou adequadas até 31 de julho de 2025. Art. 11. Esta Resolução entra em vigor em 1º de agosto de 2022.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9732022.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "O art. 10, II, da Resolução nº 973/2022 revogou, entre outras, a Resolução CONTRAN nº 160/2004. A Resolução foi alterada pelas Resoluções CONTRAN nº 986/2022, 1.012/2024 e 1.013/2024 (esta última, nos Anexos III e IV, arts. 10 e 11)."
+    },
+    {
+      "article": "Resolução CONTRAN nº 960/2022, arts. 3º, 4º, 8º, 10, 12 e 19 (vidros e transmitância luminosa; texto com as alterações da Resolução nº 989/2022)",
+      "text": "Art. 3º Para circulação nas vias públicas do território nacional é obrigatório o uso de vidro de segurança laminado no para-brisa de todos os veículos e de vidro de segurança temperado, uniformemente protendido, ou laminado, nas demais partes envidraçadas. Art. 4º A transmitância luminosa das áreas envidraçadas: I - não poderá ser inferior a 70% para os vidros dos para-brisas e das demais áreas envidraçadas indispensáveis à dirigibilidade do veículo; e II - poderá ser inferior à transmitância luminosa definida no inciso I para os vidros que não interferem nas áreas envidraçadas indispensáveis à dirigibilidade do veículo dotado de espelhos retrovisores externos em ambos os lados. § 1º Consideram-se áreas envidraçadas indispensáveis à dirigibilidade do veículo, conforme ilustrado no Anexo I desta resolução: I - a área do para-brisa, excluídas a faixa periférica de serigrafia destinada a dar acabamento ao vidro, a área ocupada pela banda degradê, caso existente, conforme estabelece a ABNT NBR 9491, e a faixa de 20 centímetros na parte inferior do para-brisa dos veículos de carga com Peso Bruto Total (PBT) superior a 3.500 kg e dos micro-ônibus e ônibus; e II - as áreas envidraçadas situadas nas laterais dianteiras do veículo, respeitando o campo de visão do condutor. § 2º Aplica-se ao vidro de segurança traseiro (vigia) o disposto no inciso II do caput, desde que o veículo esteja dotado de espelho retrovisor em ambos os lados, conforme a legislação vigente. § 3º Os vidros de segurança situados no teto dos veículos ficam excluídos dos limites fixados neste artigo. Art. 8º A aplicação de película não refletiva nas áreas envidraçadas dos veículos automotores, definidas no artigo 2º, será permitida desde que atendidas as mesmas condições de transmitância para o conjunto vidro-película estabelecidas no artigo 4º. § 1º A marca do instalador e o índice de transmitância luminosa existentes em cada conjunto vidro-película localizadas nas áreas envidraçadas dos veículos indispensáveis à dirigibilidade serão gravados indelevelmente na película por meio de chancela. § 2º As informações inscritas na chancela devem ser legíveis pelos lados externos dos vidros. Art. 10. São vedados: I - a aplicação de películas refletivas nas áreas envidraçadas do veículo; II - a manutenção de películas com bolhas na área crítica de visão do condutor e nas áreas indispensáveis à dirigibilidade do veículo; III - o uso de qualquer inscrição, adesivo, legenda ou símbolo pintados ou afixados nas áreas envidraçadas dos veículos indispensáveis à dirigibilidade; IV - o uso de cortinas, persianas fechadas ou similares nos veículos em movimento, salvo nas áreas não indispensáveis à dirigibilidade, desde que possuam espelhos retrovisores em ambos os lados; V - o uso de painéis luminosos que reproduzam mensagens dinâmicas ou estáticas, excetuando-se as utilizadas em transporte coletivo de passageiro com finalidade de informar o serviço ao usuário da linha. Art. 12. Os veículos blindados são isentos do uso dos vidros de segurança exigidos no art. 2º e dos requisitos do inciso I do art. 4º, aplicando-se às suas áreas envidraçadas o estabelecido na NBR 16218 da ABNT. Parágrafo único. A isenção prevista no caput aplica-se também aos vidros destinados a reposição. Art. 19. O auto de infração lavrado com base na medição da transmitância luminosa e a respectiva notificação da autuação, além do disposto no CTB, e na legislação complementar, deverão conter, expressas em termos percentuais: I - a medição realizada pelo instrumento; II - o valor considerado para fins de aplicação de penalidade; e III - o limite regulamentado para a área envidraçada fiscalizada. § 1º Para obtenção do Valor Considerado (VC), deverá ser somado à Medição Realizada (MR) o percentual de 7% (VC = MR + 7%). § 2º Além das demais disposições deste artigo, deve ser informada no auto de infração a identificação da área envidraçada objeto da autuação.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9602022.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "Redação dos arts. 4º, II, e 12 dada pela Resolução CONTRAN nº 989/2022 (em vigor em 2 de janeiro de 2023). Redação original do art. 4º, II: \"não poderá ser inferior a 28% para os vidros que não interferem nas áreas envidraçadas indispensáveis à dirigibilidade do veículo\". Na redação original, o art. 12 isentava os veículos blindados dos requisitos do \"artigo 4º\"; hoje a isenção é dos requisitos do inciso I do art. 4º."
+    },
+    {
+      "article": "Resolução CONTRAN nº 798/2020, arts. 2º, 7º, 8º e 10 (fiscalização de velocidade)",
+      "text": "Art. 2º A medição de velocidade que exceda o limite regulamentar para o local, desenvolvida pelos veículos automotores, elétricos, reboques e semirreboques nas vias terrestres abertas à circulação, deve ser efetuada por medidor de velocidade nos termos desta Resolução. § 1º Considera-se medidor de velocidade o instrumento ou equipamento de aferição destinado a fiscalizar o limite máximo de velocidade regulamentado para o local, que indique a velocidade medida e contenha dispositivo registrador de imagem que comprove o cometimento da infração. § 2º A medição de velocidade, por meio do medidor descrito no § 1º, é indispensável para a caracterização das infrações de trânsito de excesso de velocidade. Art. 7º O uso de medidores do tipo portátil para a fiscalização do excesso de velocidade é restrito às seguintes situações: I - nas vias urbanas e rurais com características urbanas, quando a velocidade máxima permitida for igual ou superior a 60 km/h (sessenta quilômetros por hora); e II - nas vias rurais, quando a velocidade máxima permitida for igual ou superior a: a) 80 km/h (oitenta quilômetros por hora), em rodovia; e b) 60 km/h (sessenta quilômetros por hora), em estrada. § 1º Para utilização do equipamento portátil, deve ser realizado planejamento operacional prévio em trechos ou locais: I - com potencial ocorrência de acidentes de trânsito; II - que tenham histórico de acidentes de trânsito que geraram mortes ou lesões; ou III - em que haja recorrente inobservância dos limites de velocidade previstos para a referida via ou trecho. § 2º O órgão ou entidade com circunscrição sobre a via deve mapear e publicar em seu site na rede mundial de computadores relação de trechos ou locais em que está apto a ser fiscalizado o excesso de velocidade por meio de equipamento portátil. § 3º Nos locais em que houver instalado medidor de velocidade do tipo fixo, os medidores de velocidade portáteis somente podem ser utilizados a uma distância mínima de: I - 500 m (quinhentos metros), em vias urbanas e em trechos de vias rurais com características de via urbana; e II - 2.000 m (dois mil metros), para os demais trechos de vias rurais. § 4º Os medidores de velocidade do tipo portátil somente devem ser utilizados por autoridade de trânsito ou seu agente, no exercício regular de suas funções, devidamente uniformizados, em ações de fiscalização, não podendo haver obstrução da visibilidade, do equipamento e de seu operador, por placas, árvores, postes, passarelas, pontes, viadutos, marquises, ou qualquer outra forma que impeça a sua ostensividade. Art. 8º Para caracterização de infrações de trânsito de excesso de velocidade, a velocidade considerada para aplicação da penalidade é o resultado da subtração da velocidade medida pelo instrumento ou equipamento pelo erro máximo admitido previsto na legislação metrológica em vigor, conforme tabela de valores referenciais de velocidade e tabela para enquadramento infracional constantes do ANEXO III. Art. 10. Os locais em que houver fiscalização de excesso de velocidade por meio de medidores do tipo fixo devem ser precedidos de sinalização com placa R-19, na forma estabelecida nesta Resolução e no Manual Brasileiro de Sinalização de Trânsito - Volume I (MBST-I), de forma a garantir a segurança viária e informar aos condutores dos veículos a velocidade máxima permitida para o local. § 1º Onde houver redução de velocidade, deve ser observada a existência de placas R-19, informando a redução gradual do limite de velocidade conforme MBST-I. § 2º Deve ser instalada a placa R-19 junto a cada medidor de velocidade do tipo fixo.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao7982020.pdf",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "A Resolução nº 798/2020 foi alterada pela Resolução CONTRAN nº 804/2020 (arts. 4º, 9º e 13); os dispositivos transcritos não foram alterados. Texto reproduzido do PDF oficial com correção de caracteres perdidos na extração."
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.013/2024, arts. 7º e 9º (free flow: prazo de pagamento e infração)",
+      "text": "Art. 7º Será concedido ao usuário o prazo de trinta dias, contado da data de confirmação do processamento do registro de passagem do veículo pelo pedágio eletrônico junto ao órgão máximo executivo de trânsito da União, nos termos do art. 6º, caput, para efetuar o pagamento da tarifa de pedágio. § 1º Caso a data limite para pagamento não seja considerada dia útil, nos termos desta Resolução, o prazo máximo de que trata o caput será estendido até o próximo dia útil. § 2º O usuário poderá pagar as tarifas de pedágio utilizando quaisquer canais válidos de recebimento. § 3º Deverão ser disponibilizados ao usuário canais para contestação das passagens ou dos valores cobrados que julgar indevidos. § 4º O registro da contestação de que trata o § 3º não interrompe o prazo previsto no caput, garantidos o direito de defesa prévia e de interposição de recursos, em caso de infração de trânsito, nos termos da Lei nº 9.503, de 1997, e dos regulamentos do Conselho Nacional de Trânsito - CONTRAN. Art. 9º A inobservância ao disposto no art. 7º desta Resolução configura infração de trânsito prevista no art. 209-A da Lei nº 9.503, de 1997, a ser verificada pelo órgão ou entidade executivo de trânsito ou rodoviário competente. § 1º A infração disposta no caput será verificada por meio de sistemas automáticos não metrológicos de fiscalização, conforme Resolução CONTRAN nº 920, de 28 de março de 2022. § 2º O órgão ou entidade executivo de trânsito ou rodoviário competente deve observar as condições e procedimentos estabelecidos na Lei nº 9.503, de 1997, na Resolução CONTRAN nº 985, de 15 de dezembro de 2022, e nos demais regulamentos do CONTRAN e do órgão máximo executivo de trânsito da União. § 3º O órgão ou entidade executivo de trânsito ou rodoviário competente deverá ter acesso direto e integrado às informações necessárias para a constatação da infração de trânsito e lavratura do auto de infração de trânsito. § 4º O pagamento da multa de trânsito decorrente da infração de que trata o caput não desobriga o usuário de realizar o pagamento das tarifas de pedágio devidas.",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10132024.pdf/@@display-file/file",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "A redação do caput do art. 7º foi dada pelo art. 4º da Resolução CONTRAN nº 1.028/2026. Redação anterior: \"Será concedido ao usuário o prazo de trinta dias, contados da data da passagem do veículo pelo pedágio eletrônico, para o pagamento da tarifa de pedágio.\""
+    },
+    {
+      "article": "Resolução CONTRAN nº 1.028/2026, arts. 2º e 4º, e Deliberação CONTRAN nº 277/2026, art. 2º, caput (transição do free flow)",
+      "text": "Deliberação nº 277/2026: Art. 2º Fica estabelecido o prazo excepcional de duzentos dias, contados da publicação desta Deliberação, para regularização do pagamento das tarifas de pedágio decorrentes da utilização de sistemas de livre passagem (free flow) em vias urbanas e rurais, incluídas as estradas e rodovias federais, estaduais, distritais e municipais, em todo o território nacional. § 1º Para as passagens realizadas durante o prazo de que trata o caput, o pagamento das tarifas de pedágio poderá ser efetuado até o término desse prazo ou no prazo previsto no art. 7º, da Resolução Contran nº 1.013, de 2024, prevalecendo o que for mais favorável ao usuário. Resolução nº 1.028/2026: Art. 2º Fica ratificado o prazo estabelecido pela Deliberação nº 277 para regularização do pagamento das tarifas de pedágio decorrentes da utilização de sistemas de livre passagem (free flow) em vias urbanas e rurais, incluídas as estradas e rodovias federais, estaduais, distritais e municipais, em todo o território nacional. § 1º Para as passagens realizadas durante o prazo de que trata o caput, o pagamento das tarifas de pedágio poderá ser efetuado até o término desse prazo ou no prazo previsto no art. 7º, da Resolução Contran nº 1.013, de 2024, prevalecendo o que for mais favorável ao usuário. Art. 4º A Resolução Contran nº 1.013, de 2024, passa a vigorar com as seguintes alterações: \"Art. 3º […] […] § 2º Fica concedido o prazo de cem dias, contados da publicação da Deliberação Contran nº 277, de 28 de abril de 2026, para homologação junto ao órgão máximo executivo de trânsito da União dos sistemas de livre passagem (free flow). […]\" (NR) \"Art. 7º Será concedido ao usuário o prazo de trinta dias, contado da data de confirmação do processamento do registro de passagem do veículo pelo pedágio eletrônico junto ao órgão máximo executivo de trânsito da União, nos termos do art. 6º, caput, para efetuar o pagamento da tarifa de pedágio. […]\" (NR)",
+      "source": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10282026.pdf/@@display-file/file",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": "O prazo excepcional de duzentos dias da Deliberação nº 277/2026 (publicada no DOU em 29/04/2026), ratificado pela Resolução nº 1.028/2026 (em vigor desde a publicação, em 25/08/2026), terminou em meados de novembro de 2026 (200 dias a partir de 29/04/2026); a regra ordinária do art. 7º da Resolução nº 1.013/2024 (trinta dias do processamento confirmado do registro de passagem) é a que se aplica atualmente. Observação: o cabeçalho do DOU data a Deliberação de 26/03/2026, enquanto o art. 1º da Resolução nº 1.028/2026 e o art. 4º (§ 2º do art. 3º da Resolução nº 1.013/2024) a citam como \"de 28 de abril de 2026\"."
+    }
+  ]
+}

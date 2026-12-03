@@ -38,3 +38,10 @@ Os arquivos `content/questoes/<disciplina>/mNN.js` agora são lidos **só pelo s
 o navegador recebe os enunciados sem gabarito e a correção só depois que o aluno responde. O plano Gratuito tem
 limite diário (veja `docs/QUESTOES_LIMITE_DIARIO_20261113.md`). O formato dos arquivos não mudou: continue
 acrescentando questões como antes e rode `npm run questoes:check` e `npm run questoes:index`.
+
+## Trânsito (disciplina `ctb`) — questões de Certo/Errado
+- Os 33 módulos da biblioteca de Trânsito (`content/transito/transito-mNN.json`, fonte) trazem `questions.review` (10) e `questions.complete` (10) de Certo/Errado e `leiEmDia`. **Esses JSON-fonte nunca são entregues ao navegador** (`lib/protected-content.js` e `sw.js`).
+- `node scripts/build-transito-questoes.mjs` gera `content/questoes/ctb/mNN.js` (20 questões por módulo; ids `ctb-mNN-rg-NN` e `ctb-mNN-cc-NN`; alternativas fixas `Certo`/`Errado`; `answer` 0 = Certo, 1 = Errado). Depois rode `npm run questoes:index` e confira os títulos em `titulos.js`.
+- `node scripts/build-transito-lei-em-dia.mjs` gera `content/transito/lei-em-dia/transito-mNN-lei-em-dia.json` (aba Lei em Dia do leitor; exige a teoria completa). `npm run build:transito` gera as projeções públicas e a Lei em Dia.
+- O validador trata módulos `certo_errado` à parte (`validarCertoErrado` em `tools/questoes-lib.mjs`): 20 questões, 10 de revisão e 10 do completo, 8 a 12 certas.
+- O servidor aceita escolha 0/1 nessas questões; qualquer outra dá 400 sem gastar a cota diária do plano Gratuito.

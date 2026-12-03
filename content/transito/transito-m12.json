@@ -1,0 +1,662 @@
+{
+  "id": "ctb-12",
+  "uid": "transito-ctb-12",
+  "title": "Infrações de circulação e velocidade",
+  "discipline": "Legislação de Trânsito",
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-01",
+  "status": "in_preparation",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  ],
+  "legalScope": {
+    "articles": [
+      "184",
+      "185",
+      "186",
+      "187",
+      "188",
+      "189",
+      "190",
+      "191",
+      "192",
+      "193",
+      "194",
+      "195",
+      "196",
+      "197",
+      "198",
+      "199",
+      "200",
+      "201",
+      "202",
+      "203",
+      "204",
+      "205",
+      "206",
+      "207",
+      "208",
+      "209",
+      "209-A",
+      "210",
+      "211",
+      "212",
+      "213",
+      "214",
+      "215",
+      "216",
+      "217",
+      "218",
+      "219",
+      "220"
+    ],
+    "coverageMap": [
+      [
+        "184–190",
+        "cap-01"
+      ],
+      [
+        "191–200",
+        "cap-02"
+      ],
+      [
+        "201–205",
+        "cap-03"
+      ],
+      [
+        "206–211",
+        "cap-04"
+      ],
+      [
+        "212–220",
+        "cap-05"
+      ]
+    ],
+    "note": "Escopo distribuído conforme inventário granular do CTB. Conteúdo pedagógico do módulo, sem declarar auditoria individual de todos os incisos e redações históricas além dos pontos expressamente identificados."
+  },
+  "review": [
+    {
+      "id": "ctb-12-cap-01",
+      "title": "Faixas, circulação e obediência à sinalização",
+      "html": "<section><h3>Faixas, circulação e obediência à sinalização</h3><p>O capítulo de infrações de circulação converte regras de comportamento em tipos administrativos. Infrações dos arts. 184 a 190 tratam de circulação em faixa ou pista exclusiva, posição na faixa, contramão, locais e horários não permitidos, circulação lado a lado e prioridade de veículos de urgência. A tipificação depende de elementos concretos: local, sinalização, modalidade de circulação e exceção legal. A faixa exclusiva pode ter circulação autorizada por sinalização ou regra específica; não se presume que qualquer faixa seja exclusiva. <strong>Fiscalização:</strong> registre o trecho, a sinalização visível, o veículo e o sentido/horário, sobretudo quando houver restrição temporal. <strong>Referências:</strong> CTB, arts. 184–190 e Anexo II.</p><p><strong>Para resolver:</strong> confira qual faixa a sinalização reservou, a quem se destina, o trecho e o horário; depois verifique a exceção legal aplicável.</p><p><strong>Referências:</strong> CTB, arts. 184 a 190; CTB, Anexo II — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 184 a 190",
+        "CTB, Anexo II"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-02",
+      "title": "Condutas perigosas, distâncias e manobras",
+      "html": "<section><h3>Condutas perigosas, distâncias e manobras</h3><p>Os arts. 191 a 200 abrangem forçar passagem em ultrapassagem, distância de segurança, circulação sobre calçada/passeio/ciclovia, marcha à ré, desobediência a ordens do agente, indicação de manobra, posicionamento, passagem pela esquerda e ultrapassagem pela direita. A natureza e a gravidade variam por tipo. O art. 191 pune forçar passagem entre veículos que, em sentidos opostos, estejam na iminência de passar um pelo outro ao realizar ultrapassagem; há suspensão do direito de dirigir e multa agravada em reincidência no período legal. O art. 192 pune deixar de guardar distância lateral/frontal. O art. 193 alcança passeio, calçada e ciclovia/ciclofaixa fora de acesso permitido, com gravidade elevada e multiplicador. Diferencie “passar por” de “ultrapassar” pelo Anexo I e pelo deslocamento lateral. <strong>Referências:</strong> CTB, arts. 191–200; Anexo I.</p><p><strong>Para resolver:</strong> identifique a posição relativa dos veículos e a manobra observada; não confunda circulação lado a lado, marcha à ré e ultrapassagem.</p><p><strong>Referências:</strong> CTB, arts. 191 a 200; CTB, Anexo I — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 191 a 200",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-03",
+      "title": "Ultrapassagem e preferência",
+      "html": "<section><h3>Ultrapassagem e preferência</h3><p>Os arts. 201 a 205 estabelecem deveres para ultrapassagem: distância lateral ao passar ou ultrapassar bicicleta, ultrapassagem pelo acostamento ou em interseções e passagens de nível, ultrapassagem pela contramão em locais proibidos, parada no acostamento para aguardar a oportunidade de cruzar a pista ou entrar à esquerda e ultrapassagem de cortejo, préstito, desfile ou formação militar. A regra geral de ultrapassagem é pela esquerda, salvo exceções legais, com segurança e visibilidade; acostamento não é faixa ordinária de ultrapassagem. A infração do art. 203 é gravíssima e prevê fator multiplicador, com agravamento em reincidência conforme o texto vigente. Em prova, a presença de linha contínua ou placa deve ser associada ao ponto exato e à manobra executada. <strong>Referências:</strong> CTB, arts. 201–205; arts. 29–35.</p><p><strong>Para resolver:</strong> localize o dispositivo aplicável ao cenário — bicicleta, acostamento, passagem de nível, linha contínua ou fila — e confira a exceção expressa antes de classificar.</p><p><strong>Referências:</strong> CTB, arts. 201 a 205; CTB, arts. 29 a 35 — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 201 a 205",
+        "CTB, arts. 29 a 35"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-04",
+      "title": "Conversões, retorno e circulação em locais proibidos",
+      "html": "<section><h3>Conversões, retorno e circulação em locais proibidos</h3><p>Os arts. 206 a 211 punem retorno e conversões em locais proibidos, ultrapassagem de fila parada junto a semáforo/cancelas e passagem por bloqueio viário. O art. 208 pune avançar sinal vermelho ou parada obrigatória, ressalvada conversão à direita autorizada por sinalização (art. 44-A). O art. 209 trata de transpor bloqueio viário sem autorização e de deixar de adentrar as áreas destinadas à pesagem de veículos; a evasão de pedágio é o art. 209-A. A conduta deve ser descrita com precisão: avançar a linha de retenção, realizar conversão autorizada ou transpor bloqueio são fatos distintos. <strong>Referências:</strong> CTB, arts. 206–211; art. 44-A.</p><p><strong>Para resolver:</strong> separe conversão/retorno, avanço do sinal, bloqueio viário, pesagem e evasão de pedágio; fatos parecidos podem corresponder a artigos diferentes.</p><p><strong>Referências:</strong> CTB, arts. 206 a 211; CTB, art. 44-A — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 206 a 211",
+        "CTB, art. 44-A"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-05",
+      "title": "Velocidade, prudência e deveres em circulação",
+      "html": "<section><h3>Velocidade, prudência e deveres em circulação</h3><p>O art. 218 classifica excesso de velocidade conforme a proporção acima do limite: até 20% (média); mais de 20% até 50% (grave); mais de 50% (gravíssima, multa multiplicada por três e suspensão). A velocidade deve ser medida por instrumento ou equipamento hábil; a aferição e eventual margem de tolerância seguem a regulamentação do CONTRAN. O art. 219 pune transitar abaixo da metade da máxima quando isso prejudica o trânsito, salvo condições de tráfego/tempo. O art. 220 prevê infrações por deixar de reduzir a velocidade de forma compatível com a segurança, como na aproximação de passeatas e aglomerações, em interseção não sinalizada, em curva, sob chuva ou neblina, ao ultrapassar ciclista e nas proximidades de escolas e hospitais; a classificação varia conforme o inciso (gravíssima nos incisos I, XIII e XIV; grave nos demais). Arts. 212–217 cobrem parada antes de linha férrea, parada diante de agrupamentos de pessoas ou veículos, preferência de passagem a pedestres e a outros veículos e entrada ou saída de áreas lindeiras e de fila de estacionados. <strong>Exemplo:</strong> em fiscalização rodoviária, primeiro se identifica limite regulamentado e velocidade medida; só então se classifica a faixa percentual. <strong>Referências:</strong> CTB, arts. 212–220; regulamentação do CONTRAN sobre fiscalização de velocidade.</p><p><strong>Para resolver:</strong> no art. 218, compare o limite regulamentado à velocidade medida por instrumento ou equipamento hábil; nos demais, identifique o inciso e o risco concreto descrito.</p><p><strong>Referências:</strong> CTB, arts. 212 a 220; Resolução CONTRAN vigente sobre fiscalização de velocidade — <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">Planalto</a>.</p></section>",
+      "references": [
+        "CTB, arts. 212 a 220",
+        "Resolução CONTRAN vigente sobre fiscalização de velocidade"
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "id": "ctb-12-cap-01",
+      "title": "1. Faixas, circulação e obediência à sinalização",
+      "html": "<p>O capítulo de infrações de circulação converte regras de comportamento em tipos administrativos. Infrações dos arts. 184 a 190 tratam de circulação em faixa ou pista exclusiva, posição na faixa, contramão, locais e horários não permitidos, circulação lado a lado e prioridade de veículos de urgência. A tipificação depende de elementos concretos: local, sinalização, modalidade de circulação e exceção legal. A faixa exclusiva pode ter circulação autorizada por sinalização ou regra específica; não se presume que qualquer faixa seja exclusiva. <strong>Fiscalização:</strong> registre o trecho, a sinalização visível, o veículo e o sentido/horário, sobretudo quando houver restrição temporal. <strong>Referências:</strong> CTB, arts. 184–190 e Anexo II. A leitura deve separar modalidade de circulação, via e sinalização. Art.184 tem enquadramentos distintos conforme a faixa ou pista: direita exclusiva (leve), esquerda exclusiva (grave) e faixa ou via exclusiva de transporte público coletivo (gravíssima). Arts.185–190 não compartilham um único enquadramento; posição na faixa, contramão, locais e horários, circulação lado a lado e prioridade exigem elementos próprios. O art.189 protege a passagem de veículos de emergência em serviço e com dispositivos acionados conforme o CTB.</p><h4>Quadro individualizado das infrações</h4><div class=\"table-responsive\"><table><thead><tr><th>Artigo/inciso</th><th>Conduta que define o enquadramento</th><th>Natureza; multa-base e pontos</th><th>Multiplicador e valor resultante</th><th>Penalidade e medida administrativa expressas</th><th>Reincidência, exceções e notas</th></tr></thead><tbody><tr><td>184, I</td><td>Transitar em faixa/pista da direita exclusiva a certo tipo de veículo.</td><td>leve<br>R$ 88,38 · 3</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Exceção: acesso a imóvel lindeiro ou conversão à direita.</td></tr><tr><td>184, II</td><td>Transitar em faixa/pista da esquerda exclusiva a certo tipo de veículo.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>184, III</td><td>Transitar em faixa/via exclusiva de transporte público coletivo.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa e apreensão do veículo; medida administrativa: remoção do veículo.</td><td>Exceção legal: força maior e autorização do poder público competente.</td></tr><tr><td>185, I</td><td>Com veículo em movimento, deixar de conservar-se na faixa destinada pela sinalização.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Exceção expressa: situação de emergência.</td></tr><tr><td>185, II</td><td>Veículo lento ou de maior porte deixar de circular na faixa da direita.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>186, I</td><td>Transitar pela contramão em via de duplo sentido fora da ultrapassagem permitida.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Ressalva: ultrapassar pelo tempo estritamente necessário, respeitada a preferência do sentido contrário.</td></tr><tr><td>186, II</td><td>Transitar pela contramão em via sinalizada para sentido único.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>187, I</td><td>Transitar em local/horário vedado pela regulamentação para todos os veículos.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>187, II</td><td>Inciso revogado.</td><td>Inciso revogado; sem natureza, multa ou pontuação vigentes.</td><td>Sem multiplicador específico</td><td>Não constitui infração vigente neste inciso.</td><td>Redação histórica; revogado pela Lei nº 9.602/1998.</td></tr><tr><td>188</td><td>Transitar ao lado de outro veículo de modo a interromper ou perturbar o trânsito.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>189</td><td>Deixar de dar passagem aos veículos precedidos de batedores, de socorro de incêndio e salvamento, de polícia, de operação e fiscalização de trânsito e às ambulâncias, em serviço de urgência e identificados por alarme sonoro e iluminação intermitente.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>190</td><td>Seguir veículo em serviço de urgência com prioridade identificada por alarme sonoro e iluminação intermitente.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr></tbody></table></div><p>Arts.184–190 não formam uma infração única. O art.184 distingue circulação em faixa/pista exclusiva e suas gradações; art.185 trata da posição do veículo na faixa; art.186 da contramão em situações distintas; art.187 da circulação em locais/horários proibidos; art.188 de transitar ao lado de outro veículo, interrompendo ou perturbando o trânsito; art.189 de deixar de dar passagem a veículo de emergência com dispositivos acionados; art.190 de seguir veículo de emergência em serviço. A mesma filmagem pode comprovar mais de um comportamento, mas a autuação requer tipificação individual sem duplicar o mesmo fato.</p><p><strong>Referências oficiais:</strong> CTB, arts. 184 a 190; CTB, Anexo II; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 184 a 190",
+        "CTB, Anexo II"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-02",
+      "title": "2. Condutas perigosas, distâncias e manobras",
+      "html": "<p>Os arts. 191 a 200 abrangem forçar passagem em ultrapassagem, distância de segurança, circulação sobre calçada/passeio/ciclovia, marcha à ré, desobediência a ordens do agente, indicação de manobra, posicionamento, passagem pela esquerda e ultrapassagem pela direita. A natureza e a gravidade variam por tipo. O art. 191 pune forçar passagem entre veículos que, em sentidos opostos, estejam na iminência de passar um pelo outro ao realizar ultrapassagem; há suspensão do direito de dirigir e multa agravada em reincidência no período legal. O art. 192 pune deixar de guardar distância lateral/frontal. O art. 193 alcança passeio, calçada e ciclovia/ciclofaixa fora de acesso permitido, com gravidade elevada e multiplicador. Diferencie “passar por” de “ultrapassar” pelo Anexo I e pelo deslocamento lateral. <strong>Referências:</strong> CTB, arts. 191–200; Anexo I. O art.191 tem gravíssima, multiplicador dez e suspensão; reincidência em 12 meses implica multa em dobro. Art.192 é grave e tutela distância. Arts.193 e 194 alcançam calçada/passeio e marcha à ré fora de pequenas manobras. Arts.195–200 tratam de ordens do agente, indicação de manobra, posicionamento, passagem pela esquerda e ultrapassagem pela direita; cada um tem gravidade própria. Não inferir fator multiplicador de regra geral: consulte tipo e parágrafo.</p><h4>Quadro individualizado das infrações</h4><div class=\"table-responsive\"><table><thead><tr><th>Artigo/inciso</th><th>Conduta que define o enquadramento</th><th>Natureza; multa-base e pontos</th><th>Multiplicador e valor resultante</th><th>Penalidade e medida administrativa expressas</th><th>Reincidência, exceções e notas</th></tr></thead><tbody><tr><td>191</td><td>Forçar passagem entre veículos em sentidos opostos que estão prestes a se cruzar durante ultrapassagem.</td><td>gravíssima<br>R$ 293,47 · sem pontos</td><td>10x: R$ 2.934,70; reincidência específica dobra para R$ 5.869,40.</td><td>Multa e suspensão do direito de dirigir.</td><td>Reincidência no período de até 12 meses dobra a multa.</td></tr><tr><td>192</td><td>Deixar de guardar distância lateral/frontal segura dos demais veículos ou do bordo, considerados velocidade e condições da via, clima e veículo.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>193</td><td>Transitar sobre calçada, passeio, passarela, ciclovia/ciclofaixa, ilhas/refúgios, canteiros, acostamento, marcas de canalização, gramados ou jardins públicos.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>3x: R$ 880,41.</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>194</td><td>Transitar em marcha à ré além do necessário a pequenas manobras ou de modo a criar risco.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Pequena manobra é ressalvada apenas se não causar risco à segurança.</td></tr><tr><td>195</td><td>Desobedecer ordem de autoridade ou agente de trânsito competente.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>196</td><td>Deixar de sinalizar com antecedência início da marcha, parada, mudança de direção ou mudança de faixa, por gesto ou indicador de direção.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>197</td><td>Não posicionar o veículo com antecedência na faixa adequada para manobrar à esquerda ou direita.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>198</td><td>Deixar de dar passagem pela esquerda quando solicitado.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>199</td><td>Ultrapassar pela direita.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Exceção: veículo à frente posicionado na faixa apropriada e sinalizando que entrará à esquerda.</td></tr><tr><td>200</td><td>Ultrapassar pela direita veículo de transporte coletivo ou de escolares parado para embarque ou desembarque de passageiros.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Exceção: existência de refúgio de segurança para o pedestre.</td></tr></tbody></table></div><p>Art.191 exige forçar passagem entre veículos que, em sentidos opostos, estejam na iminência de passar um pelo outro ao realizar ultrapassagem: gravíssima, multa multiplicada por dez e suspensão; reincidência em 12 meses dobra o valor. Arts.192–194 tutelam distância segura, circulação sobre áreas de pedestres/ciclistas e marcha à ré fora de pequenas manobras. Art.195 pune desobedecer ordem legal de agente; arts.196–200 cuidam de indicação de manobra, posicionamento, passagem pela esquerda e ultrapassagem pela direita. A desobediência deve corresponder a ordem válida e claramente emitida, e a identificação do agente/conduta deve constar no registro.</p><p><strong>Referências oficiais:</strong> CTB, arts. 191 a 200; CTB, Anexo I; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 191 a 200",
+        "CTB, Anexo I"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-03",
+      "title": "3. Ultrapassagem e preferência",
+      "html": "<p>Os arts. 201 a 205 estabelecem deveres para ultrapassagem: distância lateral ao passar ou ultrapassar bicicleta, ultrapassagem pelo acostamento ou em interseções e passagens de nível, ultrapassagem pela contramão em locais proibidos, parada no acostamento para aguardar a oportunidade de cruzar a pista ou entrar à esquerda e ultrapassagem de cortejo, préstito, desfile ou formação militar. A regra geral de ultrapassagem é pela esquerda, salvo exceções legais, com segurança e visibilidade; acostamento não é faixa ordinária de ultrapassagem. A infração do art. 203 é gravíssima e prevê fator multiplicador, com agravamento em reincidência conforme o texto vigente. Em prova, a presença de linha contínua ou placa deve ser associada ao ponto exato e à manobra executada. <strong>Referências:</strong> CTB, arts. 201–205; arts. 29–35. Arts.201–205: distância lateral ao passar ou ultrapassar bicicleta, ultrapassagem pelo acostamento ou em interseção/passagem de nível, ultrapassagem pela contramão, parada no acostamento para cruzar a pista ou entrar à esquerda e ultrapassagem de cortejo ou desfile. Art.203 contém hipóteses de ultrapassagem pela contramão em local proibido e fator multiplicador legal. Em fiscalização rodoviária, a delimitação do trecho e da marca viária e o sentido das correntes são essenciais.</p><h4>Quadro individualizado das infrações</h4><div class=\"table-responsive\"><table><thead><tr><th>Artigo/inciso</th><th>Conduta que define o enquadramento</th><th>Natureza; multa-base e pontos</th><th>Multiplicador e valor resultante</th><th>Penalidade e medida administrativa expressas</th><th>Reincidência, exceções e notas</th></tr></thead><tbody><tr><td>201</td><td>Passar ou ultrapassar bicicleta sem manter distância lateral mínima de 1,5 m.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>202, I</td><td>Ultrapassar outro veículo pelo acostamento.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>5x: R$ 1.467,35.</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>202, II</td><td>Ultrapassar outro veículo em interseção ou passagem de nível.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>5x: R$ 1.467,35.</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>203, I</td><td>Ultrapassar pela contramão em curva, aclive ou declive sem visibilidade suficiente.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>5x: R$ 1.467,35; em reincidência específica: 10x, R$ 2.934,70.</td><td>Multa agravada pelo fator do caput; sem suspensão expressa neste artigo.</td><td>Reincidência em até 12 meses dobra a multa.</td></tr><tr><td>203, II</td><td>Ultrapassar pela contramão sobre faixa de pedestres.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>5x: R$ 1.467,35; em reincidência específica: 10x, R$ 2.934,70.</td><td>Multa agravada pelo fator do caput; sem suspensão expressa neste artigo.</td><td>Reincidência em até 12 meses dobra a multa.</td></tr><tr><td>203, III</td><td>Ultrapassar pela contramão em ponte, viaduto ou túnel.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>5x: R$ 1.467,35; em reincidência específica: 10x, R$ 2.934,70.</td><td>Multa agravada pelo fator do caput; sem suspensão expressa neste artigo.</td><td>Reincidência em até 12 meses dobra a multa.</td></tr><tr><td>203, IV</td><td>Ultrapassar pela contramão veículo parado em fila junto a sinal, cancela, cruzamento ou impedimento à circulação.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>5x: R$ 1.467,35; em reincidência específica: 10x, R$ 2.934,70.</td><td>Multa agravada pelo fator do caput; sem suspensão expressa neste artigo.</td><td>Reincidência em até 12 meses dobra a multa.</td></tr><tr><td>203, V</td><td>Ultrapassar pela contramão sobre linha amarela simples contínua ou dupla contínua.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>5x: R$ 1.467,35; em reincidência específica: 10x, R$ 2.934,70.</td><td>Multa agravada pelo fator do caput; sem suspensão expressa neste artigo.</td><td>Reincidência em até 12 meses dobra a multa.</td></tr><tr><td>204</td><td>Não parar no acostamento à direita para aguardar cruzar a pista ou entrar à esquerda onde não exista local apropriado para retorno.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>205</td><td>Ultrapassar veículo em movimento integrante de cortejo, préstito, desfile ou formação militar.</td><td>leve<br>R$ 88,38 · 3</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Exceção: autorização da autoridade de trânsito ou de seus agentes.</td></tr></tbody></table></div><p>Arts.201–205 têm elementos particulares: distância lateral mínima de 1,5 m ao passar ou ultrapassar bicicleta (201); ultrapassagem pelo acostamento ou em interseção/passagem de nível (202); ultrapassagem pela contramão em curva, faixa de pedestres, ponte, fila ou linha contínua (203); parada no acostamento à direita para cruzar a pista ou entrar à esquerda (204); e ultrapassagem de cortejo, préstito, desfile ou formação militar, salvo autorização (205). A infração e multiplicador dependem do inciso. Em rodovia, local proibido deve ser demonstrável por sinalização, geometria, marca longitudinal ou hipótese legal; as exceções são apenas as expressas no dispositivo.</p><p><strong>Referências oficiais:</strong> CTB, arts. 201 a 205; CTB, arts. 29 a 35; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 201 a 205",
+        "CTB, arts. 29 a 35"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-04",
+      "title": "4. Conversões, retorno e circulação em locais proibidos",
+      "html": "<p>Os arts. 206 a 211 punem retorno e conversões em locais proibidos, ultrapassagem de fila parada junto a semáforo/cancelas e passagem por bloqueio viário. O art. 208 pune avançar sinal vermelho ou parada obrigatória, ressalvada conversão à direita autorizada por sinalização (art. 44-A). O art. 209 trata de transpor bloqueio viário sem autorização e de deixar de adentrar as áreas destinadas à pesagem de veículos; a evasão de pedágio é o art. 209-A. A conduta deve ser descrita com precisão: avançar a linha de retenção, realizar conversão autorizada ou transpor bloqueio são fatos distintos. <strong>Referências:</strong> CTB, arts. 206–211; art. 44-A. Arts.206–211 abrangem retorno proibido, conversão proibida, fila, sinal vermelho, bloqueio e passagem por veículo em fila. Art.208 possui exceção para conversão à direita autorizada pelo art.44-A; não se estende a seguir em frente ou virar à esquerda. A manobra deve ser descrita com posição, sinal e sentido.</p><h4>Quadro individualizado das infrações</h4><div class=\"table-responsive\"><table><thead><tr><th>Artigo/inciso</th><th>Conduta que define o enquadramento</th><th>Natureza; multa-base e pontos</th><th>Multiplicador e valor resultante</th><th>Penalidade e medida administrativa expressas</th><th>Reincidência, exceções e notas</th></tr></thead><tbody><tr><td>206, I</td><td>Executar retorno em local proibido por sinalização.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>206, II</td><td>Executar retorno em curva, aclive, declive, ponte, viaduto ou túnel.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>206, III</td><td>Executar retorno sobre calçada/passeio, ilha, ajardinamento, canteiro, refúgio, faixa de pedestres ou faixa de não motorizados.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>206, IV</td><td>Executar retorno em interseção ingressando na contramão da via transversal.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>206, V</td><td>Executar retorno que prejudique circulação livre ou segurança, mesmo em local permitido.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>207</td><td>Converter à direita ou à esquerda em local proibido pela sinalização.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>208</td><td>Avançar sinal vermelho ou parada obrigatória.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Exceção: local com sinalização que autoriza livre conversão à direita nos termos do art. 44-A.</td></tr><tr><td>209</td><td>Transpor bloqueio viário sem autorização ou deixar de entrar em área destinada à pesagem.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>209-A</td><td>Evitar ou deixar de pagar pedágio/cobrança pelo uso da via na forma definida.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>210</td><td>Transpor bloqueio viário policial sem autorização.</td><td>gravíssima<br>R$ 293,47 · sem pontos</td><td>Sem multiplicador específico</td><td>Multa, apreensão do veículo e suspensão do direito de dirigir; medidas administrativas: remoção do veículo e recolhimento do documento de habilitação.</td><td>Apreensão (penalidade) e remoção (medida administrativa) são coisas distintas; sem pontos por haver suspensão específica (art. 259, § 4º, III).</td></tr><tr><td>211</td><td>Ultrapassar veículos em fila parados por semáforo, cancela, bloqueio parcial ou outro obstáculo.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Excluem-se veículos não motorizados.</td></tr></tbody></table></div><p>Arts.206–211 abrangem retorno e conversões, ultrapassagem de fila, avanço do vermelho, bloqueio viário e pesagem. A redação atual do art.208 contém ressalva expressa para conversão à direita autorizada por sinalização, em consonância com art.44-A. Art.209 pune transpor bloqueio viário sem autorização ou deixar de adentrar as áreas destinadas à pesagem de veículos. Art.209-A pune evadir-se da cobrança pelo uso de rodovias e vias urbanas para não efetuar o pagamento, ou deixar de efetuá-lo na forma estabelecida.</p><p><strong>Referências oficiais:</strong> CTB, arts. 206 a 211; CTB, art. 44-A; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p>",
+      "references": [
+        "CTB, arts. 206 a 211",
+        "CTB, art. 44-A"
+      ]
+    },
+    {
+      "id": "ctb-12-cap-05",
+      "title": "5. Velocidade, prudência e deveres em circulação",
+      "html": "<p>O art. 218 classifica excesso de velocidade conforme a proporção acima do limite: até 20% (média); mais de 20% até 50% (grave); mais de 50% (gravíssima, multa multiplicada por três e suspensão). A velocidade deve ser medida por instrumento ou equipamento hábil; a aferição e eventual margem de tolerância seguem a regulamentação do CONTRAN. O art. 219 pune transitar abaixo da metade da máxima quando isso prejudica o trânsito, salvo condições de tráfego/tempo. O art. 220 prevê infrações por deixar de reduzir a velocidade de forma compatível com a segurança, como na aproximação de passeatas e aglomerações, em interseção não sinalizada, em curva, sob chuva ou neblina, ao ultrapassar ciclista e nas proximidades de escolas e hospitais; a classificação varia conforme o inciso (gravíssima nos incisos I, XIII e XIV; grave nos demais). Arts. 212–217 cobrem parada antes de linha férrea, parada diante de agrupamentos de pessoas ou veículos, preferência de passagem a pedestres e a outros veículos e entrada ou saída de áreas lindeiras e de fila de estacionados. <strong>Exemplo:</strong> em fiscalização rodoviária, primeiro se identifica limite regulamentado e velocidade medida; só então se classifica a faixa percentual. <strong>Referências:</strong> CTB, arts. 212–220; regulamentação do CONTRAN sobre fiscalização de velocidade. Art.218: até 20% acima do limite é média; superior a 20% e até 50% é grave; superior a 50% é gravíssima, multa triplicada e suspensão. A velocidade deve ser medida por instrumento ou equipamento hábil, conforme a regulamentação do CONTRAN. Art.219 exige simultaneamente velocidade inferior à metade e prejuízo ao trânsito; há exceção por condições de tráfego/tempo. Art.220 tem gradações por cenário e potencial de risco.</p><h4>Quadro individualizado das infrações</h4><div class=\"table-responsive\"><table><thead><tr><th>Artigo/inciso</th><th>Conduta que define o enquadramento</th><th>Natureza; multa-base e pontos</th><th>Multiplicador e valor resultante</th><th>Penalidade e medida administrativa expressas</th><th>Reincidência, exceções e notas</th></tr></thead><tbody><tr><td>212</td><td>Não parar antes de transpor linha férrea.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>213, I</td><td>Não parar quando a marcha for interceptada por agrupamento de pessoas (passeata, desfile, préstito etc.).</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>213, II</td><td>Não parar quando a marcha for interceptada por agrupamento de veículos (cortejo, formação militar etc.).</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>214, I</td><td>Não dar preferência a pedestre/não motorizado na faixa destinada.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>214, II</td><td>Não dar preferência a pedestre que não terminou a travessia, ainda que o sinal fique verde para veículos.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>214, III</td><td>Não dar preferência a pessoa com deficiência, criança, idoso ou gestante.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>214, IV</td><td>Não dar preferência a pedestre/não motorizado que iniciou travessia mesmo sem sinal específico.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>214, V</td><td>Não dar preferência a pedestre que atravessa a via transversal para a qual o veículo vai virar.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>215, I, a</td><td>Em interseção não sinalizada, não dar preferência a veículo que circula por rodovia ou rotatória.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>215, I, b</td><td>Em interseção não sinalizada, não dar preferência ao veículo que vem pela direita.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>215, II</td><td>Em interseção com placa “Dê a Preferência”, não ceder a passagem.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>216</td><td>Entrar/sair de área lindeira sem posicionamento adequado e sem cautela com pedestres e veículos.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>217</td><td>Entrar/sair da fila de veículos estacionados sem preferência a pedestres e outros veículos.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>218, I</td><td>Exceder o limite regulamentado em até 20%, medido por equipamento/instrumento hábil.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>218, II</td><td>Exceder o limite em mais de 20% até 50%.</td><td>grave<br>R$ 195,23 · 5</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>218, III</td><td>Exceder o limite em mais de 50%.</td><td>gravíssima<br>R$ 293,47 · sem pontos</td><td>3x: R$ 880,41.</td><td>Multa e suspensão do direito de dirigir.</td><td>Suspensão específica; não é mera contagem de pontos.</td></tr><tr><td>219</td><td>Circular abaixo da metade da velocidade máxima, retardando/obstruindo o trânsito.</td><td>média<br>R$ 130,16 · 4</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Exceções: condições de tráfego/meteorologia que não permitam e circulação na faixa da direita.</td></tr><tr><td>220, I</td><td>Não reduzir a velocidade ao aproximar-se de passeata, aglomeração, cortejo, préstito ou desfile.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>220, II</td><td>Não reduzir onde o trânsito é controlado por agente mediante sinais sonoros ou gestos.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, III</td><td>Não reduzir ao aproximar-se da guia da calçada ou acostamento.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, IV</td><td>Não reduzir ao aproximar-se de ou passar por interseção não sinalizada.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, V</td><td>Não reduzir em via rural sem cerca na faixa de domínio.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, VI</td><td>Não reduzir em curva de pequeno raio.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, VII</td><td>Não reduzir ao aproximar-se de obras/trabalhadores sinalizados na pista.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, VIII</td><td>Não reduzir sob chuva, neblina, cerração ou ventos fortes.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, IX</td><td>Não reduzir quando houver má visibilidade.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, X</td><td>Não reduzir quando pavimento estiver escorregadio, defeituoso ou avariado.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, XI</td><td>Não reduzir ao aproximar-se de animais na pista.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, XII</td><td>Não reduzir em declive.</td><td>grave<br>R$ 195,23 · 5 pontos</td><td>—</td><td>Multa.</td><td>Sem reincidência específica prevista no dispositivo.</td></tr><tr><td>220, XIII</td><td>Não reduzir ao ultrapassar ciclista.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr><tr><td>220, XIV</td><td>Não reduzir perto de escola, hospital, ponto de embarque/desembarque ou local com intenso fluxo de pedestres.</td><td>gravíssima<br>R$ 293,47 · 7</td><td>Sem multiplicador específico</td><td>Multa; sem medida administrativa específica no dispositivo</td><td>Sem reincidência específica ou exceção expressa no dispositivo</td></tr></tbody></table></div><p>Para art.218, compare a velocidade medida com o limite regulamentado: ≤20% acima, média; >20% e ≤50%, grave; >50%, gravíssima com multa triplicada e suspensão. A medição requer instrumento ou equipamento hábil e limite regulamentado conforme a regra. Art.219 só se aperfeiçoa se a velocidade estiver abaixo da metade do limite e prejudicar o trânsito; exclui condições adversas justificadas. Art.220 gradua a falta de redução segundo circunstâncias e proteção exigida, incluindo aproximação de escolas, hospitais, interseções não sinalizadas, aglomerações e curvas de pequeno raio.</p><p><strong>Referências oficiais:</strong> CTB, arts. 212 a 220; Resolução CONTRAN vigente sobre fiscalização de velocidade; <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\">CTB compilado no Planalto</a>.</p><h4>Critérios jurídicos usados nas tabelas</h4><p>Valores-base e pontos decorrem dos arts. 258 e 259 do CTB. Multiplicadores incidem sobre a multa gravíssima de R$ 293,47. A Lei nº 13.281/2016 revogou o art. 256, IV, e o art. 262, mas o texto compilado de alguns tipos (como os arts. 184, III e 210) ainda traz “multa e apreensão do veículo”; registre o que consta do dispositivo. A remoção é medida administrativa distinta, prevista nos arts. 269, II e 271. Não há pontos nas infrações puníveis de forma específica com suspensão do direito de dirigir (art. 259, § 4º, III). O art. 187, II, está revogado e foi mantido apenas como nota histórica, fora da cobertura vigente.</p><h4>Referências oficiais</h4><ul><li><a href=\"https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm\" target=\"_blank\" rel=\"noopener\">CTB compilado, arts. 184–220, 258–259, 269 e 271</a>.</li><li><a href=\"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13281.htm\" target=\"_blank\" rel=\"noopener\">Lei nº 13.281/2016, arts. 6º e 7º</a>.</li><li>Conferência do texto vigente em 30/11/2026.</li></ul>",
+      "references": [
+        "CTB, arts. 212 a 220",
+        "Resolução CONTRAN vigente sobre fiscalização de velocidade"
+      ]
+    }
+  ],
+  "reviewCheck": {
+    "title": "Check Final de Compreensão",
+    "items": [
+      "Como diferenciar circulação em faixa exclusiva de uso irregular de acostamento?",
+      "Que elementos integram a infração de forçar passagem do art. 191?",
+      "Quais faixas de excesso de velocidade constam do art. 218 e quais efeitos podem acompanhar a faixa superior?",
+      "Quando avançar sinal vermelho deixa de ser infração diante da regra de conversão à direita?",
+      "Por que a velocidade medida e a velocidade considerada não são necessariamente iguais?"
+    ],
+    "scope": "Revisão Guiada — M12"
+  },
+  "reviewCheckItems": [
+    "Como diferenciar circulação em faixa exclusiva de uso irregular de acostamento?",
+    "Que elementos integram a infração de forçar passagem do art. 191?",
+    "Quais faixas de excesso de velocidade constam do art. 218 e quais efeitos podem acompanhar a faixa superior?",
+    "Quando avançar sinal vermelho deixa de ser infração diante da regra de conversão à direita?",
+    "Por que a velocidade medida e a velocidade considerada não são necessariamente iguais?"
+  ],
+  "questions": {
+    "review": [
+      {
+        "id": "transito-m12-rg-01",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-01",
+        "subject": "Conservar a faixa indicada pela sinalização",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um condutor com o veículo em movimento deixa de se manter na faixa destinada pela sinalização de regulamentação, sem que haja situação de emergência. A conduta se enquadra na infração do art. 185, inciso I.",
+        "answer": true,
+        "comment": "Certo. O art. 185, I, pune quem, com o veículo em movimento, deixa de conservá-lo na faixa a ele destinada pela sinalização de regulamentação, exceto em situações de emergência. É infração média, punida com multa. Sem emergência, a conduta narrada é típica.",
+        "legalBasis": "CTB, art. 185, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 185, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-rg-02",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-01",
+        "subject": "Passagem a veículos de urgência",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um motorista não cede passagem a uma ambulância em serviço de urgência, que usa alarme sonoro e iluminação intermitente. A infração, nesse caso, é de natureza média, punida com multa.",
+        "answer": false,
+        "comment": "Errado. Deixar de dar passagem a veículos precedidos de batedores, de socorro de incêndio e salvamento, de polícia, de operação e fiscalização de trânsito e a ambulâncias em serviço de urgência, devidamente identificados por alarme sonoro e luz intermitente, é infração gravíssima (art. 189), e não média.",
+        "legalBasis": "CTB, art. 189.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 189.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-rg-03",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-02",
+        "subject": "Marcha à ré",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Transitar em marcha à ré é infração de trânsito em qualquer situação, inclusive quando o condutor a faz apenas na distância necessária a uma pequena manobra e sem causar risco à segurança.",
+        "answer": false,
+        "comment": "Errado. O art. 194 pune transitar em marcha à ré, salvo na distância necessária a pequenas manobras e de forma a não causar riscos à segurança. Portanto, a pequena manobra feita sem risco é a ressalva expressa e não configura a infração grave prevista no dispositivo.",
+        "legalBasis": "CTB, art. 194.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 194.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-rg-04",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-02",
+        "subject": "Distância de segurança",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Ao conduzir em chuva forte, um motorista deixa de guardar distância de segurança lateral e frontal em relação aos demais veículos. Ao avaliar a conduta, consideram-se a velocidade, as condições climáticas do local e as do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 192 pune deixar de guardar distância de segurança lateral e frontal entre o veículo e os demais, bem como em relação ao bordo da pista, considerando-se, no momento, a velocidade, as condições climáticas do local da circulação e do veículo. A infração é grave.",
+        "legalBasis": "CTB, art. 192.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 192.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-rg-05",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-03",
+        "subject": "Ultrapassagem pela direita",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um motorista ultrapassa pela direita um veículo que estava posicionado na faixa apropriada e dava sinal de que entraria à esquerda. Nessa situação específica, a ultrapassagem pela direita não configura a infração do art. 199.",
+        "answer": true,
+        "comment": "Certo. O art. 199 proíbe ultrapassar pela direita, salvo quando o veículo da frente estiver colocado na faixa apropriada e der sinal de que vai entrar à esquerda. Presentes esses dois requisitos, a ressalva legal afasta a infração média.",
+        "legalBasis": "CTB, art. 199.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 199.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-rg-06",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-03",
+        "subject": "Ultrapassagem pelo acostamento",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Em rodovia congestionada, um condutor ultrapassa os demais veículos pelo acostamento. Por haver lentidão no fluxo, a lei admite essa ultrapassagem, que não configura infração do art. 202.",
+        "answer": false,
+        "comment": "Errado. O art. 202, I, pune ultrapassar outro veículo pelo acostamento sem prever qualquer ressalva por lentidão ou congestionamento. A infração é gravíssima, com multa de cinco vezes o valor-base. O acostamento não é faixa de ultrapassagem.",
+        "legalBasis": "CTB, art. 202, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 202, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-rg-07",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-04",
+        "subject": "Retorno",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um condutor faz retorno em local em que a sinalização o permite, mas a manobra prejudica a livre circulação e a segurança dos demais. Por estar em local permitido, a conduta não configura infração do art. 206.",
+        "answer": false,
+        "comment": "Errado. O art. 206, V, pune executar operação de retorno com prejuízo da livre circulação ou da segurança, ainda que em locais permitidos. O local autorizado não afasta a infração gravíssima quando a manobra gera prejuízo à circulação ou à segurança.",
+        "legalBasis": "CTB, art. 206, V.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 206, V.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-rg-08",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-04",
+        "subject": "Conversão em local proibido",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Um condutor converte à esquerda em local em que a sinalização proíbe a conversão. Essa conduta é infração de natureza média, punida com multa, conforme o art. 207.",
+        "answer": false,
+        "comment": "Errado. O art. 207 pune executar operação de conversão à direita ou à esquerda em locais proibidos pela sinalização, e a infração é de natureza grave, não média. A multa é de R$ 195,23 e a conduta acarreta cinco pontos.",
+        "legalBasis": "CTB, art. 207; art. 258, II; art. 259, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 207; art. 258, II; art. 259, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-rg-09",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-05",
+        "subject": "Excesso de velocidade",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Em via com limite de 60 km/h, a velocidade aferida e considerada pelo equipamento é de 78 km/h, ou seja, 30% acima do limite. Essa conduta é infração grave, conforme o art. 218, inciso II.",
+        "answer": true,
+        "comment": "Certo. O art. 218, II, enquadra como grave a velocidade superior à máxima em mais de 20% até 50%. No caso, 78 km/h é 30% acima de 60 km/h, faixa que cabe nesse inciso. Até 20% seria média; acima de 50%, gravíssima.",
+        "legalBasis": "CTB, art. 218, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 218, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-rg-10",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-05",
+        "subject": "Preferência do pedestre",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O semáforo abre para os veículos, mas um pedestre ainda não concluiu a travessia. Deixar de dar preferência a esse pedestre configura infração gravíssima, mesmo havendo sinal verde para o veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 214, II, pune deixar de dar preferência de passagem a pedestre que não haja concluído a travessia, mesmo que ocorra sinal verde para o veículo. A infração é gravíssima, com multa de R$ 293,47.",
+        "legalBasis": "CTB, art. 214, II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 214, II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "complete": [
+      {
+        "id": "transito-m12-cc-01",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-01",
+        "subject": "Contramão em via de sentido único",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Transitar pela contramão de direção em via sinalizada com regulamentação de sentido único de circulação é infração de natureza grave, punida com multa, conforme o art. 186.",
+        "answer": false,
+        "comment": "Errado. O art. 186, II, classifica como gravíssima a contramão em vias com sinalização de regulamentação de sentido único. Já a contramão em via de duplo sentido, fora da ultrapassagem permitida (inciso I), é infração grave.",
+        "legalBasis": "CTB, art. 186, I e II.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 186, I e II.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-cc-02",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-01",
+        "subject": "Faixa exclusiva da direita",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Um condutor transita na faixa da direita regulamentada como exclusiva para determinado tipo de veículo apenas para acessar imóvel lindeiro. Por essa razão, a conduta não se enquadra na infração do art. 184, inciso I.",
+        "answer": true,
+        "comment": "Certo. O art. 184, I, pune transitar na faixa ou pista da direita regulamentada como de circulação exclusiva, exceto para acesso a imóveis lindeiros ou conversões à direita. O acesso a imóvel lindeiro é ressalva expressa e afasta a infração leve.",
+        "legalBasis": "CTB, art. 184, I.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 184, I.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-cc-03",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-02",
+        "subject": "Forçar passagem em ultrapassagem",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um condutor pratica a infração do art. 191 (forçar passagem entre veículos em sentidos opostos que ultrapassam) e reincide dentro de 12 meses da infração anterior. Nesse caso, a multa é aplicada em dobro.",
+        "answer": true,
+        "comment": "Certo. O parágrafo único do art. 191 manda aplicar em dobro a multa do caput em caso de reincidência no período de até 12 meses da infração anterior. O caput prevê multa de dez vezes e suspensão do direito de dirigir.",
+        "legalBasis": "CTB, art. 191, caput e parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 191, caput e parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-cc-04",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-02",
+        "subject": "Trânsito em calçadas e ciclovias",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Transitar com o veículo em calçadas, passeios, ciclovias e ciclofaixas é infração gravíssima, punida com multa de cinco vezes o valor-base da infração gravíssima, conforme o art. 193.",
+        "answer": false,
+        "comment": "Errado. O art. 193 prevê, para a infração gravíssima de transitar em calçadas, passeios, passarelas, ciclovias, ciclofaixas e outros locais listados, multa de três vezes, e não de cinco. A multa de cinco vezes aparece nos arts. 202 e 203.",
+        "legalBasis": "CTB, art. 193.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 193.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-cc-05",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-03",
+        "subject": "Distância lateral de bicicleta",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Ao passar ou ultrapassar uma bicicleta, o condutor deve guardar distância lateral de um metro e cinquenta centímetros. Deixar de fazê-lo configura infração de natureza média, punida com multa.",
+        "answer": true,
+        "comment": "Certo. O art. 201 pune deixar de guardar a distância lateral de um metro e cinquenta centímetros ao passar ou ultrapassar bicicleta. A infração é média, com multa de R$ 130,16 e quatro pontos.",
+        "legalBasis": "CTB, art. 201; art. 258, III; art. 259, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 201; art. 258, III; art. 259, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-cc-06",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-03",
+        "subject": "Reincidência na ultrapassagem pela contramão",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Quem comete a infração do art. 203 (ultrapassar pela contramão em local proibido) e reincide no período de até 6 meses da infração anterior sofre aplicação da multa em dobro.",
+        "answer": false,
+        "comment": "Errado. O parágrafo único do art. 203 manda aplicar em dobro a multa de cinco vezes em caso de reincidência no período de até 12 (doze) meses da infração anterior, e não de 6 meses. O prazo correto é de 12 meses.",
+        "legalBasis": "CTB, art. 203, parágrafo único.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 203, parágrafo único.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-cc-07",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-04",
+        "subject": "Avanço de sinal e conversão à direita",
+        "difficulty": "fácil",
+        "type": "certo_errado",
+        "statement": "Avançar o sinal vermelho do semáforo é infração gravíssima, salvo onde houver sinalização que permita a livre conversão à direita prevista no art. 44-A. Nesse local sinalizado, a conversão não configura a infração do art. 208.",
+        "answer": true,
+        "comment": "Certo. O art. 208 pune avançar o sinal vermelho ou o de parada obrigatória, exceto onde houver sinalização que permita a livre conversão à direita prevista no art. 44-A, conforme redação da Lei nº 14.071/2020. A ressalva se limita à conversão à direita.",
+        "legalBasis": "CTB, art. 208; art. 44-A.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 208; art. 44-A.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-cc-08",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-04",
+        "subject": "Bloqueio viário policial",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Transpor, sem autorização, bloqueio viário policial é infração de natureza grave, punida apenas com multa, sem previsão de suspensão do direito de dirigir.",
+        "answer": false,
+        "comment": "Errado. O art. 210 classifica como gravíssima a transposição, sem autorização, de bloqueio viário policial e prevê multa, apreensão do veículo e suspensão do direito de dirigir, além das medidas administrativas de remoção do veículo e recolhimento do documento de habilitação. Não é grave nem se limita à multa.",
+        "legalBasis": "CTB, art. 210.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 210.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-cc-09",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-05",
+        "subject": "Excesso de velocidade acima de 50%",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Transitar em velocidade superior à máxima permitida em mais de 50% é infração gravíssima punida apenas com multa de uma vez o valor-base, sem suspensão do direito de dirigir (art. 218, III).",
+        "answer": false,
+        "comment": "Errado. O art. 218, III, prevê, para a velocidade superior à máxima em mais de 50%, multa de três vezes e suspensão do direito de dirigir. Há, portanto, multiplicador e penalidade de suspensão, o que a afirmativa omite.",
+        "legalBasis": "CTB, art. 218, III.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 218, III.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-cc-10",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-05",
+        "subject": "Velocidade abaixo da metade da máxima",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Um condutor trafega abaixo da metade da velocidade máxima da via, retardando o trânsito, sem que as condições de tráfego ou meteorológicas o exijam e fora da faixa da direita. A conduta se enquadra no art. 219.",
+        "answer": true,
+        "comment": "Certo. O art. 219 pune transitar em velocidade inferior à metade da máxima estabelecida para a via, retardando ou obstruindo o trânsito, salvo se as condições de tráfego e meteorológicas não o permitirem ou se estiver na faixa da direita. É infração média.",
+        "legalBasis": "CTB, art. 219.",
+        "reviewedAt": "2026-12-02",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 219.",
+          "pedagogicalCheck": "Questão e comentário confrontados individualmente com o conteúdo do capítulo e o dispositivo indicado.",
+          "secondPass": "Segunda conferência independente contra o texto compilado do CTB no Planalto (02/12/2026): gabarito, comentário, dispositivo citado e conteúdo didático.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ],
+    "auditSummary": {
+      "review": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "complete": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-02"
+      },
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
+    }
+  },
+  "leiEmDia": [
+    {
+      "article": "CTB, arts. 184 a 186",
+      "text": "Art. 184. Transitar com o veículo: I - na faixa ou pista da direita, regulamentada como de circulação exclusiva para determinado tipo de veículo, exceto para acesso a imóveis lindeiros ou conversões à direita: Infração - leve; Penalidade - multa; II - na faixa ou pista da esquerda regulamentada como de circulação exclusiva para determinado tipo de veículo: Infração - grave; Penalidade - multa. III - na faixa ou via de trânsito exclusivo, regulamentada com circulação destinada aos veículos de transporte público coletivo de passageiros, salvo casos de força maior e com autorização do poder público competente: (Incluído pela Lei nº 13.154, de 2015) Infração - gravíssima; (Incluído pela Lei nº 13.154, de 2015) Penalidade - multa e apreensão do veículo; (Incluído pela Lei nº 13.154, de 2015) Medida Administrativa - remoção do veículo. (Incluído pela Lei nº 13.154, de 2015) Art. 185. Quando o veículo estiver em movimento, deixar de conservá-lo: I - na faixa a ele destinada pela sinalização de regulamentação, exceto em situações de emergência; II - nas faixas da direita, os veículos lentos e de maior porte: Infração - média; Penalidade - multa. Art. 186. Transitar pela contramão de direção em: I - vias com duplo sentido de circulação, exceto para ultrapassar outro veículo e apenas pelo tempo necessário, respeitada a preferência do veículo que transitar em sentido contrário: Infração - grave; Penalidade - multa; II - vias com sinalização de regulamentação de sentido único de circulação: Infração - gravíssima; Penalidade - multa.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 184, III incluído pela Lei nº 13.154/2015; o compilado mantém no inciso III a expressão 'multa e apreensão do veículo'."
+      ]
+    },
+    {
+      "article": "CTB, arts. 189 a 191",
+      "text": "Art. 189. Deixar de dar passagem aos veículos precedidos de batedores, de socorro de incêndio e salvamento, de polícia, de operação e fiscalização de trânsito e às ambulâncias, quando em serviço de urgência e devidamente identificados por dispositivos regulamentados de alarme sonoro e iluminação intermitente: (Redação dada pela Lei nº 14.440, de 2022) Infração - gravíssima; Penalidade - multa. Art. 190. Seguir veículo em serviço de urgência, estando este com prioridade de passagem devidamente identificada por dispositivos regulamentares de alarme sonoro e iluminação intermitente: (Redação dada pela Lei nº 14.440, de 2022) Infração - grave; Penalidade - multa. Art. 191. Forçar passagem entre veículos que, transitando em sentidos opostos, estejam na iminência de passar um pelo outro ao realizar operação de ultrapassagem: Infração - gravíssima; Penalidade - multa (dez vezes) e suspensão do direito de dirigir. (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Parágrafo único. Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de até 12 (doze) meses da infração anterior. (Incluído pela Lei nº 12.971, de 2014) (Vigência)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Arts. 189 e 190: redação dada pela Lei nº 14.440/2022. Art. 191: penalidade e parágrafo único conforme Lei nº 12.971/2014."
+      ]
+    },
+    {
+      "article": "CTB, arts. 202 e 203",
+      "text": "Art. 202. Ultrapassar outro veículo: I - pelo acostamento; II - em interseções e passagens de nível; Infração - gravíssima; (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Penalidade - multa (cinco vezes). (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Art. 203. Ultrapassar pela contramão outro veículo: I - nas curvas, aclives e declives, sem visibilidade suficiente; II - nas faixas de pedestre; III - nas pontes, viadutos ou túneis; IV - parado em fila junto a sinais luminosos, porteiras, cancelas, cruzamentos ou qualquer outro impedimento à livre circulação; V - onde houver marcação viária longitudinal de divisão de fluxos opostos do tipo linha dupla contínua ou simples contínua amarela: Infração - gravíssima; (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Penalidade - multa (cinco vezes). (Redação dada pela Lei nº 12.971, de 2014) (Vigência) Parágrafo único. Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de até 12 (doze) meses da infração anterior. (Incluído pela Lei nº 12.971, de 2014) (Vigência)",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Redação do caput dada pela Lei nº 12.971/2014; parágrafo único do art. 203 incluído pela mesma Lei."
+      ]
+    },
+    {
+      "article": "CTB, arts. 208 a 210",
+      "text": "Art. 208. Avançar o sinal vermelho do semáforo ou o de parada obrigatória, exceto onde houver sinalização que permita a livre conversão à direita prevista no art. 44-A deste Código: (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Infração - gravíssima; Penalidade - multa. Art. 209. Transpor, sem autorização, bloqueio viário com ou sem sinalização ou dispositivos auxiliares, ou deixar de adentrar as áreas destinadas à pesagem de veículos: (Redação dada pela Lei nº 14.157, de 2021) Infração - grave; Penalidade - multa. Art. 209-A. Evadir-se da cobrança pelo uso de rodovias e vias urbanas para não efetuar o seu pagamento, ou deixar de efetuá-lo na forma estabelecida: (Incluído pela Lei nº 14.157, de 2021) Infração  grave; Penalidade  multa. Art. 210. Transpor, sem autorização, bloqueio viário policial: Infração - gravíssima; Penalidade - multa, apreensão do veículo e suspensão do direito de dirigir; Medida administrativa - remoção do veículo e recolhimento do documento de habilitação.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 208: redação dada pela Lei nº 14.071/2020. Art. 209: redação dada pela Lei nº 14.157/2021. Art. 209-A: incluído pela Lei nº 14.157/2021."
+      ]
+    },
+    {
+      "article": "CTB, arts. 218 a 220",
+      "text": "Art. 218. Transitar em velocidade superior à máxima permitida para o local, medida por instrumento ou equipamento hábil, em rodovias, vias de trânsito rápido, vias arteriais e demais vias: (Redação dada pela Lei nº 11.334, de 2006) (Vide ADI n º 3951) I - quando a velocidade for superior à máxima em até 20% (vinte por cento): (Redação dada pela Lei nº 11.334, de 2006) Infração - média; (Redação dada pela Lei nº 11.334, de 2006) Penalidade - multa; (Redação dada pela Lei nº 11.334, de 2006) II - quando a velocidade for superior à máxima em mais de 20% (vinte por cento) até 50% (cinqüenta por cento): (Redação dada pela Lei nº 11.334, de 2006) Infração - grave; (Redação dada pela Lei nº 11.334, de 2006) Penalidade - multa; (Redação dada pela Lei nº 11.334, de 2006) III - quando a velocidade for superior à máxima em mais de 50% (cinqüenta por cento): (Incluído pela Lei nº 11.334, de 2006) Infração - gravíssima; (Redação dada pela Lei nº 14.071, de 2020) Penalidade - multa (três vezes) e suspensão do direito de dirigir. (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Art. 219. Transitar com o veículo em velocidade inferior à metade da velocidade máxima estabelecida para a via, retardando ou obstruindo o trânsito, a menos que as condições de tráfego e meteorológicas não o permitam, salvo se estiver na faixa da direita: Infração - média; Penalidade - multa. Art. 220. Deixar de reduzir a velocidade do veículo de forma compatível com a segurança do trânsito: I - quando se aproximar de passeatas, aglomerações, cortejos, préstitos e desfiles: Infração - gravíssima; Penalidade - multa; II - nos locais onde o trânsito esteja sendo controlado pelo agente da autoridade de trânsito, mediante sinais sonoros ou gestos; III - ao aproximar-se da guia da calçada (meio-fio) ou acostamento; IV - ao aproximar-se de ou passar por interseção não sinalizada; V - nas vias rurais cuja faixa de domínio não esteja cercada; VI - nos trechos em curva de pequeno raio; VII - ao aproximar-se de locais sinalizados com advertência de obras ou trabalhadores na pista; VIII - sob chuva, neblina, cerração ou ventos fortes; IX - quando houver má visibilidade; X - quando o pavimento se apresentar escorregadio, defeituoso ou avariado; XI - à aproximação de animais na pista; XII - em declive; Infração - grave; (Incluído pela Lei nº 14.071, de 2020) (Vigência) Penalidade - multa; (Incluído pela Lei nº 14.071, de 2020) (Vigência) XIII - ao ultrapassar ciclista: Infração - gravíssima; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) Penalidade - multa; (Redação dada pela Lei nº 14.071, de 2020) (Vigência) XIV - nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros ou onde haja intensa movimentação de pedestres: Infração - gravíssima; Penalidade - multa.",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "checkedAt": "2026-12-02",
+      "status": "conferido",
+      "historicalNotes": [
+        "Art. 218: redação dada pela Lei nº 11.334/2006; inciso III e penalidade com redação da Lei nº 14.071/2020. Art. 220, incisos XIII e XIV: gravíssima."
+      ]
+    }
+  ]
+}
