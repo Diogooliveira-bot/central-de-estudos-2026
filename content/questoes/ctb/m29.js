@@ -191,7 +191,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
         "Errado"
       ],
       "answer": 0,
-      "explanation": "Certo. O § 3º do art. 67-C obriga o condutor a observar, dentro do período de 24 horas, o mínimo de 11 horas de descanso. A mesma obrigação consta do art. 3º, V, da Resolução 525/2015, e seu descumprimento leva à retenção do veículo por 11 horas (art. 6º, § 1º, II). Neste ponto vale apenas o mínimo diário; o fracionamento do descanso tem regra própria.",
+      "explanation": "Certo. O § 3º do art. 67-C obriga o condutor a observar, dentro do período de 24 horas, o mínimo de 11 horas de descanso. A mesma obrigação consta do art. 3º, V, da Resolução 525/2015, e seu descumprimento leva à retenção do veículo por 11 horas (art. 6º, § 1º, II). Neste ponto vale apenas o mínimo diário: a parte final do § 3º (fracionamento, descanso no veículo) foi declarada inconstitucional pelo STF na ADI 5.322.",
       "lawRef": "CTB, art. 67-C, § 3º; Resolução CONTRAN nº 525/2015, art. 3º, V.",
       "moduleId": "ctb-29",
       "chapterId": "ctb-29-cap-01",
