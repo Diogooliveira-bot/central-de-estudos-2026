@@ -1,4 +1,4 @@
-/* Base Completa — leitura de apostilas PDF de Português M01–M24 e RLM M01–M15. */
+/* Base Completa — leitura de apostilas PDF de Português M01–M24. (As apostilas PDF de RLM foram removidas: a teoria de RLM é lida dentro da Central.) */
 (function (global) {
   'use strict';
   if (global.BaseApostilasPdf) return;
@@ -8,9 +8,9 @@
   function path(subject, module) {
     var num = Number(module);
     var isPt = subject === 'pt';
-    if ((!isPt && subject !== 'rlm') || !Number.isInteger(num) || num < 1 || num > (isPt ? 24 : 15)) return null;
+    if (!isPt || !Number.isInteger(num) || num < 1 || num > 24) return null;
     var n = String(num).padStart(2, '0');
-    return isPt ? '/apostilas/portugues/pt-m' + n + '.pdf' : '/apostilas/rlm/rlm-m' + n + '.pdf';
+    return '/apostilas/portugues/pt-m' + n + '.pdf';
   }
 
   function ensureStyle() {

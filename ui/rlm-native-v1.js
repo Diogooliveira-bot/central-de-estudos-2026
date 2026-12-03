@@ -45,9 +45,8 @@ function toggleModule(id){
 }
 function materialCard(id,stage,label,description,icon){
  const action=stage==='theory'?'Estudar conteúdo':stage==='recap'?'Revisar conteúdo':
-  stage==='map'?'Visualizar mapa':stage==='pdf'?'Ler apostila':'Iniciar treino';
- const target=stage==='pdf'?'return BaseApostilasPdf.open(\'rlm\','+Number(id.slice(1))+')':
-  'return RlmNative.open(\''+id+'\',\''+stage+'\')';
+  stage==='map'?'Visualizar mapa':'Iniciar treino';
+ const target='return RlmNative.open(\''+id+'\',\''+stage+'\')';
  return '<article class="cf-study-card bc-rlm-study-card bc-rlm-study-'+stage+'">'+
   '<span class="cf-study-icon" aria-hidden="true">'+icon+'</span>'+
   '<b>'+esc(label)+'</b><small>'+esc(description)+'</small>'+
@@ -63,10 +62,8 @@ function card(m){
  const openState=isModuleOpen(m.id);
  const percent=done?100:p;
  const cards=m.id==='M01'?
-  materialCard(m.id,'speed','Treino de velocidade','Seis treinos cronometrados, sem sair da Central.','⏱')+
-  materialCard(m.id,'pdf','Apostila teórica (PDF)','Síntese do módulo de cálculo rápido, com exemplos.','PDF'):
+  materialCard(m.id,'speed','Treino de velocidade','Seis treinos cronometrados, sem sair da Central.','⏱'):
   materialCard(m.id,'recap','Versão de revisão','Fórmulas, métodos e erros frequentes.','↺')+
-  materialCard(m.id,'pdf','Apostila teórica (PDF)','Material para leitura e download em PDF.','PDF')+
   materialCard(m.id,'theory','Teoria completa','Conceitos, fórmulas e resoluções guiadas.','📖');
  const sub=m.id==='M01'?'Treino de cálculo rápido':m.eixo;
  return '<section class="cf-module ds-module bc-rlm-module'+(openState?' open':'')+'" data-rlm-module="'+m.id+'">'+
@@ -97,7 +94,6 @@ function renderMaster(){
  '<span class="bc-rlm-kicker">Base Completa · Preparação para concursos</span>'+
  '<h3>Raciocínio Lógico-Matemático</h3><p>Teoria completa, leitura guiada e revisão de conteúdos. As questões ficam na área Questões, com o atalho dentro de cada módulo.</p>'+
  '<div class="bc-rlm-stats"><span class="bc-rlm-stat"><strong>15</strong> módulos</span>'+
- '<span class="bc-rlm-stat"><strong>15</strong> apostilas</span>'+
  '<span class="bc-rlm-stat"><strong>'+done+'/15</strong> módulos concluídos</span></div>'+
  '</section>'+
  groups.map(([name,arr])=>'<section class="bc-rlm-group"><h4>'+esc(name)+'</h4><div class="cf-modules bc-rlm-modules">'+arr.map(card).join('')+'</div></section>').join('')+'</div>';
