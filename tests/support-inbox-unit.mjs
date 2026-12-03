@@ -64,7 +64,7 @@ test('quick replies are admin-only and persist',async()=>{
 test('scripts parse and both sides are wired',()=>{
  const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
  const page=read('usuarios.html');
- for(const match of page.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi))new Function(match[1]);
+ for(const match of page.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script\s*>/gi))new Function(match[1]);
  new Function(read('ui/study-communication-v1.js'));
  assert.match(page,/admin-support-thread/);
  assert.match(read('ui/study-communication-v1.js'),/student-support-reply/);
