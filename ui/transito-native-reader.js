@@ -138,6 +138,10 @@
    if(mode==='glossary'){await renderGlossary(host);return}
    if(mode==='law'){renderLaw(host,data);return}
    if(mode==='questions'){renderQuestions(host,data);return}
+   if(mode==='complete'&&!(data.complete||[]).length){
+    host.querySelector('.transito-reading-layout').innerHTML='<article class="transito-chapter-content transito-wide"><h2>Conteúdo Completo</h2><p class="transito-production" role="status">O Conteúdo Completo é exclusivo de quem tem a teoria completa. A Revisão Guiada continua disponível.</p><p><a href="/planos.html" target="_blank" rel="noopener">Ver os planos</a></p></article>';
+    return;
+   }
    const id=args.chapterId||get(key('last:'+mode+':'+moduleId),moduleId+'-cap-01');renderChapter(host,data,mode,id);
   };
   host.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>setTab(b)));

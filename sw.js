@@ -25,6 +25,7 @@ function protectedContentPath(path){
     ||/^\/content\/cf\/editorial\/m\d{2}-(?:apostila\.txt|didatico\.md|questions\.json)$/i.test(path)
     ||/^\/content\/rlm-tjce-2026\/(?:aulas-[a-z-]+\.js|complementos-teoria\.js|aprofundamento\.js)$/i.test(path)
     ||/^\/content\/transito\/transito-m(?:0[1-9]|[12]\d|3[0-3])\.json$/i.test(path)
+    ||/^\/content\/transito\/transito-m(?:0[1-9]|[12]\d|3[0-3])-study-content\.json$/i.test(path)
     ||/^\/content\/transito\/lei-em-dia\/transito-m(?:0[1-9]|[12]\d|3[0-3])-lei-em-dia\.json$/i.test(path)
     ||path==='/content/civil/civil-native-images.js'||path==='/content/civil/civil-teoria-guiada-lei-seca.js'
     ||path==='/content/adm/adm-sharing-links.js'

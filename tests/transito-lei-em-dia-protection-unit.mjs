@@ -51,3 +51,29 @@ test('Trânsito: arquivos de Lei em Dia têm 33 módulos, 170 itens e nada de ga
   }
   assert.equal(total, 170);
 });
+
+import { projectTransitoStudySummary } from '../lib/protected-content.js';
+
+test('Trânsito: Conteúdo Completo é só de quem paga — o Gratuito recebe a Revisão e complete vazio', () => {
+  for (const c of codes) {
+    assert.deepEqual(protectedAsset(`/content/transito/transito-m${c}-study-content.json`), { kind: 'transito-study', feature: 'theory.summary' }, c);
+    const real = JSON.parse(fs.readFileSync(path.join(root, `content/transito/transito-m${c}-study-content.json`), 'utf8'));
+    assert.ok(real.complete.length > 0, `${c}: o arquivo completo tem teoria`);
+    const safe = projectTransitoStudySummary(real);
+    assert.equal(safe.complete.length, 0, `${c}: complete vazio`);
+    assert.equal(safe.completeLocked, true);
+    assert.equal(safe.review.length, real.review.length, `${c}: revisão preservada`);
+    const json = JSON.stringify(safe);
+    for (const ch of real.complete) assert.ok(!json.includes(JSON.stringify(ch.html).slice(1, -1)), `${c}: capítulo completo vazou na projeção`);
+  }
+  assert.equal(projectTransitoStudySummary({ review: [] }), null);
+  assert.equal(projectTransitoStudySummary(null), null);
+});
+
+test('Service worker não guarda as projeções de Trânsito (dependem do plano)', () => {
+  const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  const m = sw.match(/function protectedContentPath\([^)]*\)\{[\s\S]*?\n\}/);
+  const fn = new Function('path', m[0].replace(/^function protectedContentPath\([^)]*\)/, '').replace(/^\{/, '').replace(/\}$/, ''));
+  for (const c of codes) assert.equal(!!fn(`/content/transito/transito-m${c}-study-content.json`), true, c);
+  assert.equal(!!fn('/content/transito/transito-native-index.json'), false);
+});
