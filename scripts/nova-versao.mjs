@@ -8,6 +8,7 @@
  * A versão nova tem o formato AAAAMMDD + "r" + número (ex.: 20261118r1). */
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { disciplinaDoArquivo, subirGeracao, GEN_FILE } from './geracao-conteudo.mjs';
 
 const args = process.argv.slice(2);
 const align = args.includes('--alinhar');
@@ -62,5 +63,14 @@ for (const path of list) {
 }
 if (!only) {
   for (const f of changedFiles) writeFileSync(f, texts.get(f));
+  // Conteúdo de disciplina mudou: sobe a "geração" dela, para edições antigas do Editor Premium não esconderem a correção.
+  const codigos = (align ? [] : list).map(disciplinaDoArquivo).filter(Boolean);
+  if (codigos.length) {
+    const subiu = subirGeracao(codigos);
+    if (subiu.length) {
+      console.log(`GERAÇÃO  conteúdo de ${subiu.join(', ')} mudou: edições antigas do Editor Premium dessas disciplinas deixam de sobrepor (ficam no histórico).`);
+      execFileSync('node', ['scripts/nova-versao.mjs', GEN_FILE], { stdio: 'inherit' });
+    }
+  }
   console.log(changedFiles.size ? `\nArquivos atualizados: ${[...changedFiles].join(', ')}\nPróximo passo: npm run verificar -- --base origin/main  e  npm test` : '\nNenhum arquivo precisou mudar.');
 }
