@@ -2,6 +2,7 @@
 /* Auditoria das questões do GMF (content/questoes/{atual,fortaleza,legesp,dh}/mNN.js).
  *   npm run auditar-questoes-gmf              → resumo em português + lista do que precisa de olho humano
  *   npm run auditar-questoes-gmf -- --json    → mesma coisa em JSON
+ *   npm run auditar-questoes-amc              → mesma auditoria para Ética e Trânsito da AMC
  * Regras que BLOQUEIAM (erro): estrutura, gabarito, duplicadas, marcador de rascunho. As demais são AVISOS para revisão humana
  * (risco jurídico/atualidade, gabarito "mais longo", opção que combina mais com a explicação, assunto fora da teoria do módulo). */
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -10,6 +11,11 @@ import { pathToFileURL } from 'node:url';
 import vm from 'node:vm';
 
 const DISCIPLINAS = ['atual', 'fortaleza', 'legesp', 'dh'];
+// Outros conjuntos (ex.: AMC): mesma auditoria, com o padrão de id e a teoria próprios. Use --amc na linha de comando.
+export const CONJUNTOS = {
+  gmf: { disciplinas: DISCIPLINAS, idOk: (d, n, id) => new RegExp(`^${d}-m${String(n).padStart(2, '0')}-autoral-\\d{2}$`).test(id), teoria: true },
+  amc: { disciplinas: ['etica', 'transito'], idOk: (d, n, id) => d === 'transito' ? /^amc-(?:transito-m\d{2}|ctb)-[rc]\d{2}$/.test(id) : new RegExp(`^${d}-m${String(n).padStart(2, '0')}-autoral-\\d{2}$`).test(id), teoria: false },
+};
 const plain = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const palavras = (s) => new Set(plain(s).match(/[a-z0-9]{5,}/g) || []);
 const jaccard = (a, b) => { const i = [...a].filter((x) => b.has(x)).length; return i / (a.size + b.size - i || 1); };
@@ -39,20 +45,19 @@ function textoTeoria(root, d, n) {
   return partes.join(' ');
 }
 
-export function auditar(root = process.cwd()) {
+export function auditar(root = process.cwd(), conjunto = CONJUNTOS.gmf) {
   const erros = []; const avisos = []; const resumo = []; const todas = [];
-  for (const d of DISCIPLINAS) {
+  for (const d of conjunto.disciplinas) {
     const dir = join(root, 'content', 'questoes', d);
     for (const f of readdirSync(dir).sort()) {
       const n = Number(f.match(/m(\d+)/)[1]);
       const lista = lerQuestoes(root, d, n);
-      const teoria = palavras(textoTeoria(root, d, n));
+      const teoria = palavras(conjunto.teoria ? textoTeoria(root, d, n) : '');
       const letras = [0, 0, 0, 0, 0]; let maisLonga = 0;
       lista.forEach((q, i) => {
         const onde = `${d}/m${String(n).padStart(2, '0')} #${i + 1} (${q.id})`;
         todas.push({ ...q, d, n, onde });
-        const esperado = new RegExp(`^${d}-m${String(n).padStart(2, '0')}-autoral-\\d{2}$`);
-        if (!esperado.test(String(q.id || ''))) erros.push(`${onde}: id fora do padrão`);
+        if (!conjunto.idOk(d, n, String(q.id || ''))) erros.push(`${onde}: id fora do padrão`);
         if (String(q.q || '').trim().length < 20) erros.push(`${onde}: enunciado muito curto`);
         if (!Array.isArray(q.options) || q.options.length !== 5 || q.options.some((o) => !String(o || '').trim())) { erros.push(`${onde}: precisa de 5 alternativas preenchidas`); return; }
         if (new Set(q.options.map((o) => plain(o).trim())).size !== 5) erros.push(`${onde}: alternativas repetidas`);
@@ -92,9 +97,9 @@ export function auditar(root = process.cwd()) {
 }
 
 async function main() {
-  const r = auditar(process.cwd());
+  const r = auditar(process.cwd(), process.argv.includes('--amc') ? CONJUNTOS.amc : CONJUNTOS.gmf);
   if (process.argv.includes('--json')) { console.log(JSON.stringify({ ...r, questoes: undefined }, null, 1)); process.exit(r.erros.length ? 1 : 0); }
-  console.log(`Questões do GMF: ${r.total} · gabaritos A..E: ${r.geral.join(' / ')}`);
+  console.log(`Questões auditadas: ${r.total} · gabaritos A..E: ${r.geral.join(' / ')}`);
   for (const x of r.resumo) console.log(`  ${x.d}/m${String(x.n).padStart(2, '0')}: ${x.total} questões · gabaritos ${x.letras.join('/')}`);
   console.log(`\nERROS (bloqueiam): ${r.erros.length}`); r.erros.slice(0, 40).forEach((e) => console.log('  - ' + e));
   console.log(`\nAVISOS (olho humano): ${r.avisos.length}`); r.avisos.slice(0, 60).forEach((e) => console.log('  - ' + e));
