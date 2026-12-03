@@ -76,7 +76,7 @@ test('over-limit audience requires refinement and expired previews cannot send',
 });
 test('UI parses and both preference and campaign endpoints are connected',()=>{
  const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
- for(const match of read('usuarios.html').matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi))new Function(match[1]);
+ for(const match of read('usuarios.html').matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script\s*>/gi))new Function(match[1]);
  new Function(read('ui/study-communication-v1.js'));
  assert.match(read('usuarios.html'),/admin-campaign-send/);
  assert.match(read('ui/study-communication-v1.js'),/student-campaign-preference-save/);
