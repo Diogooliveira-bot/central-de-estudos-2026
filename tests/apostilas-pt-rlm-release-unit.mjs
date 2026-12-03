@@ -5,13 +5,15 @@ import { runInNewContext } from 'node:vm';
 import { protectedAsset } from '../lib/protected-content.js';
 
 const read = filename => readFileSync(filename, 'utf8');
+import { existsSync } from 'node:fs';
+const fs_existsRlm = () => existsSync('apostilas/rlm') && existsSync('apostilas/rlm/rlm-m01.pdf');
 const pdfPath = (subject, number) =>
   '/apostilas/' + (subject === 'pt' ? 'portugues/pt' : 'rlm/rlm')
   + '-m' + String(number).padStart(2, '0') + '.pdf';
 
-test('Português M01–M24 e RLM M01–M15: todos os 39 arquivos são PDFs válidos', () => {
+test('Português M01–M24: todos os 24 arquivos são PDFs válidos (as apostilas PDF de RLM foram removidas)', () => {
   let total = 0;
-  for (const [subject, max] of [['pt', 24], ['rlm', 15]]) {
+  for (const [subject, max] of [['pt', 24]]) {
     for (let number = 1; number <= max; number++) {
       const file = pdfPath(subject, number);
       const disk = '.' + file;
@@ -22,7 +24,8 @@ test('Português M01–M24 e RLM M01–M15: todos os 39 arquivos são PDFs váli
       total++;
     }
   }
-  assert.equal(total, 39);
+  assert.equal(total, 24);
+  assert.equal(fs_existsRlm(), false, 'os PDFs de RLM não devem existir');
 });
 
 test('Não amplia acesso a outras apostilas ou materiais Premium', () => {
@@ -37,13 +40,13 @@ test('Leitor de PDF abre apenas módulos válidos, sem alterar estado do curso',
   const reader = window.BaseApostilasPdf;
   assert.ok(reader);
   for (let n = 1; n <= 24; n++) assert.equal(reader.path('pt', n), pdfPath('pt', n));
-  for (let n = 1; n <= 15; n++) assert.equal(reader.path('rlm', n), pdfPath('rlm', n));
+  for (let n = 1; n <= 15; n++) assert.equal(reader.path('rlm', n), null, 'RLM não tem mais apostila PDF');
   for (const [sub,n] of [['pt',0],['pt',25],['rlm',0],['rlm',16],['other',1]]) {
     assert.equal(reader.path(sub,n),null);
   }
 });
 
-test('Cards de Português e RLM oferecem PDF sem substituir aulas, questões e progresso', () => {
+test('Cards de Português e RLM: sem apostila PDF; teoria, revisão e progresso preservados', () => {
   const pt = read('ui/current-courses.js');
   const rlm = read('ui/rlm-native-v1.js');
   const index = read('index.html');
@@ -52,10 +55,10 @@ test('Cards de Português e RLM oferecem PDF sem substituir aulas, questões e p
   assert.match(pt, /CentralPortugueseReader\.open/);
   // Português: o card de apostila PDF foi retirado de propósito (só Teoria e questões internas); o leitor continua disponível para outros usos.
   assert.doesNotMatch(pt, /card\(m\.id,'pdf'/);
-  assert.match(rlm, /stage==='pdf'/);
-  assert.match(rlm, /BaseApostilasPdf\.open/);
+  assert.doesNotMatch(rlm, /Apostila teórica \(PDF\)/);
+  assert.doesNotMatch(rlm, /BaseApostilasPdf/);
   assert.match(rlm, /RlmNative\.open/);
-  assert.match(rlm, /<strong>15<\/strong> apostilas/);
+  assert.doesNotMatch(rlm, /apostilas<\/span>/);
   assert.match(index, /\/ui\/apostilas-pdf-v1\.js/);
   assert.match(index, /\/ui\/current-courses\.js\?v=\d{8}[a-z0-9-]+/);
   assert.match(index, /\/ui\/rlm-native-v1\.js\?v=\d{8}[a-z0-9-]+/);

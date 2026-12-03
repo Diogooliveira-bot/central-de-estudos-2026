@@ -101,7 +101,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
         "Errado"
       ],
       "answer": 0,
-      "explanation": "Certo. O art. 67-C, § 3º, obriga o condutor, dentro do período de 24 horas, a observar o mínimo de 11 horas de descanso. O compilado do Planalto traz esse parágrafo com a anotação \"Vide ADI 5322\", o que indica discussão no STF sobre trechos finais do dispositivo; a regra do mínimo de 11 horas em cada 24 horas permanece.",
+      "explanation": "Certo. O art. 67-C, § 3º, obriga o condutor, dentro do período de 24 horas, a observar o mínimo de 11 horas de descanso. O compilado do Planalto traz esse parágrafo com a anotação \"Vide ADI 5322\", porque o STF, na ADI 5.322, declarou inconstitucional a expressão final do dispositivo (fracionamento, descanso no veículo e coincidência com os intervalos do § 1º); a regra do mínimo de 11 horas em cada 24 horas permanece.",
       "lawRef": "CTB, art. 67-C, § 3º.",
       "moduleId": "ctb-05",
       "chapterId": "ctb-05-cap-03",
