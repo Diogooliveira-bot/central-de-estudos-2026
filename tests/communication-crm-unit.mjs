@@ -91,7 +91,7 @@ test('pagination limits exposure per request without truncating global totals',a
 });
 test('UI scripts parse and API is connected',()=>{
  const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
- for(const match of read('usuarios.html').matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi))new Function(match[1]);
+ for(const match of read('usuarios.html').matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script\s*>/gi))new Function(match[1]);
  assert.match(read('usuarios.html'),/admin-crm-list/);
  assert.match(read('lib/study-communication.js'),/handlesCrmAction\(action\)/);
 });
