@@ -85,6 +85,7 @@ async function startPreviewDemo(res) {
 function communicationPreviewAccessEnabled(env=process.env){
   if(env.VERCEL_ENV!=='preview'||env.VERCEL_GIT_COMMIT_REF!=='codex/central-comunicacao-alunos'||
      env.BC_PREVIEW_NEON_GUARD!=='YES'||env.BC_COMMUNICATION_PREVIEW_ISOLATED!=='YES'||
+     env.BC_PREVIEW_NEON_EXPECTED_DATABASE!=='bc_communication_test'||
      String(env.AUTH_SECRET||'').length<32)return false;
   try{
     const url=new URL(env.DATABASE_URL||'');
