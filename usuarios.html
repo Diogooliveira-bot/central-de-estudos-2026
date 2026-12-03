@@ -10,7 +10,7 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}.shell{max-width:1200px;margin:auto;padding:28px 20px 64px}
 .top{display:flex;gap:14px;align-items:center;justify-content:space-between;margin-bottom:20px}.top h1{margin:0;font:600 30px/1.15 Georgia,serif}.top p{margin:5px 0 0;color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap}
 button,.btn{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:9px;padding:9px 12px;font-weight:750;cursor:pointer;text-decoration:none}.primary{background:var(--purple);border-color:var(--purple);color:#fff}
-.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:18px}.metric{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}.metric small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.06em}.metric b{display:block;font-size:24px;margin-top:3px}.metric span{display:block;color:var(--muted);font-size:10px;margin-top:3px}
+.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:18px}.metric{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}.metric small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.06em}.metric b{display:block;font-size:24px;margin-top:3px;overflow-wrap:anywhere}.metric{min-width:0}.toolbar{flex-wrap:wrap}.metric span{display:block;color:var(--muted);font-size:10px;margin-top:3px}
 .grid{display:grid;grid-template-columns:340px minmax(0,1fr);gap:18px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 12px 30px rgba(69,56,45,.05)}h2{font-size:15px;margin:0 0 14px}
 label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f5751}input,select{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px;background:#fff;color:var(--ink)}.hint{font-size:11px;color:var(--muted);margin-top:8px}.status{min-height:20px;margin-top:10px;font-size:12px;color:var(--muted)}.status.err{color:var(--red)}.status.ok{color:var(--green)}
 .toolbar{display:flex;gap:8px;align-items:center;margin-bottom:12px}.toolbar input{margin:0}.toolbar select{max-width:160px}
@@ -25,7 +25,7 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="shell">
 <header class="top">
 <div><h1>Administração de usuários</h1><p>Controle os acessos e acompanhe o progresso dos usuários da Base Completa.</p></div>
-<div class="actions"><a class="btn primary" href="#cadastrosPublicos">Cadastros públicos</a><a class="btn" href="#convites">Convites de alunos</a><a class="btn" href="/vade-admin.html">Controle do Vade</a><a class="btn" href="/planos.html">Gerenciar planos</a><a class="btn" href="/admin-email-ops.html">Histórico de e-mails</a><a class="btn" href="/">← Voltar à Central</a><button id="refresh">Atualizar</button><button id="logout">Sair</button></div>
+<div class="actions"><a class="btn primary" href="#crmCenter">CRM</a><a class="btn" href="#automationCenter">Automações</a><a class="btn" href="#campaignCenter">Campanhas</a><a class="btn" href="#reportCenter">Relatórios</a><a class="btn" href="#supportCenter">Atendimentos</a><a class="btn" href="#cadastrosPublicos">Cadastros públicos</a><a class="btn" href="#convites">Convites de alunos</a><a class="btn" href="/vade-admin.html">Controle do Vade</a><a class="btn" href="/planos.html">Gerenciar planos</a><a class="btn" href="/admin-email-ops.html">Histórico de e-mails</a><a class="btn" href="/">← Voltar à Central</a><button id="refresh">Atualizar</button><button id="logout">Sair</button></div>
 </header>
 
 <section class="metrics" id="metrics">
@@ -34,6 +34,75 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 <div class="metric"><small>Alunos</small><b>—</b><span>perfil de estudo</span></div>
 <div class="metric"><small>Editores</small><b>—</b><span>podem editar conteúdo</span></div>
 <div class="metric"><small>Com atividade</small><b>—</b><span>já enviaram progresso</span></div>
+</section>
+
+<section class="panel" id="reportCenter" style="margin-bottom:18px" aria-labelledby="reportTitle">
+<h2 id="reportTitle">Relatórios de comunicação</h2>
+<p class="hint">Indicadores agregados, sem informações pessoais. Período de Fortaleza; o dia atual ainda está em andamento.</p>
+<div class="toolbar"><select id="reportDays" aria-label="Período do relatório"><option value="7">7 dias</option><option value="30" selected>30 dias</option><option value="90">90 dias</option></select><button id="reportRefresh" type="button">Carregar relatório</button><button id="reportExport" type="button" disabled>Exportar CSV</button></div>
+<p id="reportStatus" class="status" role="status" aria-live="polite"></p>
+<div id="reportContent"></div>
+</section>
+<section class="panel" id="campaignCenter" style="margin-bottom:18px" aria-labelledby="campaignTitle">
+<h2 id="campaignTitle">Campanhas segmentadas</h2>
+<p class="hint">Divulgação dentro da Central para alunos que autorizaram campanhas. Sem envio por WhatsApp ou e-mail. Limite de 100 destinatários por campanha e um aviso de campanha por aluno/dia.</p>
+<div class="row-actions" style="justify-content:flex-start"><button type="button" id="campaignRefresh">Carregar campanhas</button></div>
+<form id="campaignForm" hidden>
+<label>Título interno<input id="campaignName" maxlength="100" required placeholder="Ex.: Novos materiais GMF"></label>
+<label>Mensagem<textarea id="campaignMessage" maxlength="1500" required rows="4" style="width:100%;padding:10px" placeholder="Digite o aviso que os alunos receberão"></textarea></label>
+<label>Link da Base (opcional)<input id="campaignLink" type="url" maxlength="1000"></label>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px">
+<label>Objetivo ou edital<select id="campaignObjective"><option value="all">Todos</option></select></label>
+<label>Plano<select id="campaignPlan"><option value="all">Todos</option><option value="free">Gratuito</option><option value="premium">Premium</option><option value="unassigned">Sem plano</option></select></label>
+<label>Último login<select id="campaignActivity"><option value="all">Todos</option><option value="recent">Últimos 7 dias</option><option value="inactive">Mais de 7 dias</option><option value="never">Sem login</option></select></label>
+<label>Interesse registrado<select id="campaignStage"><option value="all">Todos elegíveis</option><option value="unclassified">Não classificado</option><option value="interested">Interesse registrado</option><option value="negotiation">Em negociação</option><option value="follow_up">Acompanhar</option></select></label>
+</div>
+<button type="submit" style="margin-top:10px">Gerar prévia</button>
+</form>
+<div id="campaignPreview" aria-live="polite"></div>
+<p id="campaignStatus" role="status" class="status" aria-live="polite"></p>
+<div id="campaignHistory" class="list"></div>
+</section>
+<section class="panel" id="automationCenter" style="margin-bottom:18px" aria-labelledby="automationTitle">
+<h2 id="automationTitle">Automações de relacionamento</h2>
+<p class="hint">Avisos internos de estudo e serviço. Regras desligadas por padrão. Execução diária prevista às 9h de Fortaleza, quando o agendamento for habilitado. Não envia WhatsApp ou e-mail.</p>
+<div class="row-actions" style="justify-content:flex-start"><button type="button" id="automationRefresh">Carregar regras</button><button type="button" id="automationPreview" disabled>Simular destinatários</button><button type="button" id="automationRun" disabled>Executar avisos internos</button></div>
+<p id="automationStatus" class="status" aria-live="polite"></p>
+<div id="automationRules" class="list"></div>
+</section>
+<section class="panel" id="crmCenter" style="margin-bottom:18px" aria-labelledby="crmTitle">
+<h2 id="crmTitle">CRM · Relacionamento com alunos</h2>
+<p class="hint">Dados de contas e planos efetivos. Interesse comercial é registrado manualmente; não é uma previsão de compra.</p>
+<div class="row-actions" style="justify-content:flex-start"><button id="crmRefresh" type="button">Carregar CRM</button></div>
+<div id="crmMetrics" class="metrics" style="margin-top:12px"></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px">
+<input id="crmSearch" aria-label="Buscar aluno" placeholder="Nome ou e-mail">
+<select id="crmPlan" aria-label="Plano"><option value="">Todos os planos</option><option value="free">Gratuito</option><option value="premium">Premium</option><option value="unassigned">Sem plano</option><option value="inactive">Conta desativada</option></select>
+<select id="crmActivity" aria-label="Último acesso"><option value="">Qualquer acesso</option><option value="recent">Últimos 7 dias</option><option value="inactive">Mais de 7 dias sem login</option><option value="never">Sem login registrado</option></select>
+<select id="crmStage" aria-label="Etapa comercial"><option value="">Todas as etapas</option><option value="unclassified">Não classificado</option><option value="interested">Interesse registrado</option><option value="negotiation">Em negociação</option><option value="follow_up">Acompanhar</option><option value="not_interested">Sem interesse</option></select>
+<select id="crmConsent" aria-label="Autorização comercial"><option value="">Qualquer autorização</option><option value="any">Algum canal autorizado</option><option value="whatsapp">WhatsApp autorizado</option><option value="email">E-mail autorizado</option><option value="none">Sem autorização</option></select>
+<label style="display:flex;align-items:center;gap:6px;margin:0"><input id="crmDue" type="checkbox" style="width:auto"> Retornos para hoje ou atrasados</label>
+</div>
+<p id="crmStatus" class="status" role="status" aria-live="polite"></p>
+<div id="crmList" class="list"></div>
+<div class="row-actions" style="justify-content:flex-start;margin-top:10px"><button id="crmPrev" type="button" disabled>Anterior</button><button id="crmNext" type="button" disabled>Próxima página</button></div>
+</section>
+<section class="panel" id="supportCenter" style="margin-bottom:18px" aria-labelledby="supportTitle">
+<h2 id="supportTitle">Central de atendimentos</h2>
+<p class="hint">Conversas internas dos alunos. WhatsApp e controle real do Léo ainda não sincronizados.</p>
+<div class="toolbar"><select id="supportFilter" aria-label="Situação"><option value="open">Abertos</option><option value="closed">Resolvidos</option><option value="">Todos</option></select><button type="button" id="supportRefresh">Carregar atendimentos</button></div>
+<div id="supportStatus" class="status" aria-live="polite"></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px">
+<div id="supportList" class="list" style="align-content:start;max-height:550px;overflow:auto"></div>
+<div id="supportThread" style="min-width:0"><p class="hint">Selecione um atendimento.</p></div>
+</div>
+</section>
+<section class="panel" id="leoCommunication" style="margin-bottom:18px" aria-labelledby="leoTitle">
+<h2 id="leoTitle">Comunicação · Léo</h2>
+<div class="row-actions" style="justify-content:flex-start"><button type="button" id="leoRefresh">Atualizar situação</button></div>
+<p class="status" id="leoConnection" role="status" aria-live="polite">Consulte a situação da integração.</p>
+<div id="leoQueue" class="list"></div>
+<p class="hint">O registro de envio depende do retorno do transporte. Não confirma leitura ou entrega ao destinatário.</p>
 </section>
 
 <div class="grid">
@@ -102,7 +171,7 @@ label{display:block;font-size:11px;font-weight:800;margin:12px 0 5px;color:#5f57
 var host=document.getElementById('users'),formStatus=document.getElementById('formStatus'),currentUserId='',users=[],activityMap={};
 function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function status(el,text,type){el.textContent=text||'';el.className='status'+(type?' '+type:'')}
-function dt(value){if(!value)return 'Nunca';try{return new Intl.DateTimeFormat('pt-BR',{dateStyle:'short',timeStyle:'short'}).format(new Date(value))}catch(_){return '—'}}
+function dt(value){if(!value)return 'Nunca';try{return new Intl.DateTimeFormat('pt-BR',{dateStyle:'short',timeStyle:'short',timeZone:'America/Fortaleza'}).format(new Date(value))}catch(_){return '—'}}
 function duration(seconds){seconds=Math.max(0,Number(seconds)||0);var h=Math.floor(seconds/3600),m=Math.floor((seconds%3600)/60);if(h)return h+'h '+String(m).padStart(2,'0')+'min';return m+' min'}
 function bytes(n){n=Number(n||0);if(n<1024)return n+' B';if(n<1048576)return (n/1024).toFixed(1)+' KB';return (n/1048576).toFixed(1)+' MB'}
 async function fetchJson(url,opt){var r=await fetch(url,opt||{}),j={};try{j=await r.json()}catch(_){}if(!r.ok){if(r.status===401)location.replace('/login.html?next=/usuarios.html');throw new Error(j.error||('HTTP '+r.status))}return j}
@@ -199,6 +268,69 @@ function render(){
     if(!confirm('O WhatsApp abrirá com um resumo preenchido. Confira o destinatário antes de enviar.'))return;
     window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(adminWhatsappText(u,p)),'_blank','noopener,noreferrer');
   };
+  if(u.role==='aluno'&&u.active){
+    var communication=document.createElement('details');
+    communication.className='progress-box';
+    communication.innerHTML='<summary style="cursor:pointer;font-weight:700;padding:12px">Comunicação com o aluno</summary>'+
+      '<form style="padding:12px;display:grid;gap:10px"><label>Mensagem<textarea required maxlength="1500" rows="3" style="width:100%;box-sizing:border-box"></textarea></label>'+
+      '<label>Link rápido<select><option value="">Sem link</option><option value="https://app.basecompleta.com.br/">Central de Estudos</option><option value="https://basecompleta.com.br/">Apresentação e planos</option><option value="https://app.basecompleta.com.br/login.html">Acessar conta</option><option value="custom">Outro conteúdo da Base</option></select></label>'+
+      '<label class="custom-link" hidden>Link do material<input type="url" maxlength="1000" placeholder="https://app.basecompleta.com.br/..." style="width:100%;box-sizing:border-box"></label>'+
+      '<div class="row-actions"><button type="submit">Preparar WhatsApp</button><button type="button" class="send-notice">Enviar na Central</button><a class="btn primary" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" hidden>Abrir WhatsApp</a></div>'+
+      '<p class="hint" role="status" aria-live="polite">O WhatsApp exige autorização do aluno. O envio na Central é um aviso interno.</p></form>'+
+      '<div style="padding:12px"><button type="button" class="load-history">Histórico de comunicação</button><div class="communication-history" aria-live="polite"></div></div>';
+    var form=communication.querySelector('form'),msg=form.querySelector('textarea'),choice=form.querySelector('select'),custom=form.querySelector('input'),customLabel=form.querySelector('.custom-link'),open=form.querySelector('a'),note=form.querySelector('[role=status]'),button=form.querySelector('button[type=submit]'),noticeButton=form.querySelector('.send-notice'),history=communication.querySelector('.communication-history');
+    var revision=0,noticeId=null,whatsappId=null,busy=false;
+    msg.value='Olá, '+String(u.name||'estudante').trim().split(/\s+/)[0]+'! Aqui é da Base Completa.';
+    function invalidateContact(){revision++;noticeId=null;whatsappId=null;open.hidden=true;open.style.display='none';open.removeAttribute('href');note.textContent='O WhatsApp exige autorização do aluno. O envio na Central é um aviso interno.'}
+    function lock(value){busy=value;button.disabled=value;noticeButton.disabled=value;msg.disabled=value;choice.disabled=value;custom.disabled=value}
+    function payload(eventId){return {userId:u.id,eventId:eventId,message:msg.value,link:choice.value==='custom'?custom.value:choice.value}}
+    function call(action,body){return fetchJson('/api/study-communication?action='+action,{method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})}
+    async function loadHistory(){
+      history.textContent='Carregando histórico…';
+      try{
+        var r=await fetchJson('/api/study-communication?action=admin-communication-history&userId='+encodeURIComponent(u.id),{cache:'no-store'});
+        history.replaceChildren();
+        if(!r.events.length){history.textContent='Nenhum registro.';return}
+        r.events.forEach(function(item){
+          var p=document.createElement('p');
+          p.style.whiteSpace='pre-wrap';
+          p.textContent=dt(item.created_at)+' · '+(item.channel==='whatsapp'?'WhatsApp preparado (envio não confirmado)':'Aviso interno · '+(item.read_at?'Lido em '+dt(item.read_at):'Não lido')+'\n'+item.message+(item.link?'\n'+item.link:''));
+          history.appendChild(p);
+        });
+      }catch(error){history.textContent=error.message||'Histórico indisponível.'}
+    }
+    communication.querySelector('.load-history').addEventListener('click',loadHistory);
+    open.style.display='none';
+    form.addEventListener('input',invalidateContact);
+    choice.addEventListener('change',function(){customLabel.hidden=choice.value!=='custom';custom.required=choice.value==='custom';invalidateContact()});
+    form.addEventListener('submit',async function(event){
+      event.preventDefault();if(busy)return;
+      open.hidden=true;open.style.display='none';open.removeAttribute('href');
+      lock(true);note.textContent='Verificando autorização…';
+      try{
+        whatsappId=whatsappId||crypto.randomUUID();
+        var result=await call('admin-whatsapp-prepare',payload(whatsappId));
+        var url=new URL(result.url);
+        if(url.origin!=='https://wa.me'||url.username||url.password||url.hash||!/^\/55[0-9]{10,11}$/.test(url.pathname)||!url.searchParams.has('text'))throw Error('Link de contato inválido.');
+        open.href=url.href;open.hidden=false;open.style.display='inline-flex';note.textContent='Mensagem preparada. Abra o WhatsApp e confirme o envio.';
+      }catch(error){note.textContent=error.message||'Contato indisponível.'}
+      finally{lock(false)}
+    });
+    noticeButton.addEventListener('click',async function(){
+      if(busy||!form.reportValidity()||!confirm('Enviar este aviso interno para '+u.name+'?'))return;
+      lock(true);note.textContent='Registrando aviso…';
+      try{
+        noticeId=noticeId||crypto.randomUUID();
+        await call('admin-send-notice',payload(noticeId));
+        note.textContent='Aviso registrado na Central. Consulte o histórico para verificar a leitura.';
+        noticeButton.disabled=true;
+        await loadHistory();
+      }catch(error){note.textContent=error.message||'Aviso indisponível.'}
+      finally{lock(false)}
+    });
+    open.addEventListener('click',function(){note.textContent='WhatsApp aberto. O painel não confirma entrega nem envio.'});
+    row.appendChild(communication);
+  }
   row.querySelector('.progress-toggle').onclick=function(){var box=row.querySelector('.progress-detail');box.classList.toggle('open');this.querySelector('b').textContent=Number(p.overallPct||0)+'% '+(box.classList.contains('open')?'▴':'▾')};
   host.appendChild(row);
  })
@@ -319,6 +451,356 @@ document.getElementById('inviteCopy').onclick=async function(){
   status(msg,'Link copiado. Envie apenas à pessoa convidada.','ok');
  }catch(e){field.focus();field.select();status(msg,'Não foi possível copiar automaticamente. Selecione o link e copie.','err')}
 };
+(function(){
+ const list=document.getElementById('supportList'),thread=document.getElementById('supportThread'),status=document.getElementById('supportStatus'),filter=document.getElementById('supportFilter');
+ const cats=['geral','acesso','pagamento','material','estudos','tecnico','comercial'];
+ let selected=null,requestSeq=0,listSeq=0,templates=[],busy=false;
+ const el=(tag,text,parent)=>{const x=document.createElement(tag);if(text!=null)x.textContent=text;if(parent)parent.appendChild(x);return x};
+ const btn=(parent,label,fn)=>{const b=el('button',label,parent);b.type='button';b.addEventListener('click',fn);return b};
+ function api(action,body,query=''){return fetchJson('/api/study-communication?action='+action+query,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),cache:'no-store'}:{cache:'no-store'})}
+ function ticketQuery(id){return '&ticketId='+encodeURIComponent(id)}
+ async function refresh(){
+   const seq=++listSeq;status.textContent='Carregando…';
+   try{
+     const data=await api('admin-support-list',null,'&status='+encodeURIComponent(filter.value));
+     if(seq!==listSeq)return;
+     list.replaceChildren();
+     for(const t of data.tickets){
+       const b=btn(list,t.user_name+' · '+t.subject+'\n'+(t.status==='closed'?'Resolvido':t.last_kind==='student'?'Aguardando equipe':'Respondido')+' · '+t.category,()=>openTicket(t.ticket_id));
+       b.style.cssText='text-align:left;white-space:pre-wrap;overflow-wrap:anywhere';
+     }
+     if(!data.tickets.length)el('p','Nenhum atendimento.',list);
+     status.textContent=data.tickets.length+' atendimento(s) exibido(s)';
+   }catch(e){if(seq===listSeq)status.textContent=e.message}
+ }
+ async function openTicket(id){
+   if(busy)return;
+   selected=id;const seq=++requestSeq;
+   thread.textContent='Carregando conversa…';
+   try{
+     const data=await api('admin-support-thread',null,ticketQuery(id));
+     if(seq!==requestSeq)return;
+     try{templates=(await api('admin-support-templates')).templates||[]}catch{templates=[]}
+     if(seq!==requestSeq)return;
+     paint(data);
+   }catch(e){if(seq===requestSeq)thread.textContent=e.message}
+ }
+ function paint(data){
+   const t=data.ticket,id=t.ticket_id;
+   thread.replaceChildren();el('h3',t.user_name+' · '+t.subject,thread);
+   el('p',(t.status==='open'?'Aberto':'Resolvido')+' · '+(t.assigned_to?'Com responsável':'Sem responsável')+' · Preferência: '+(t.preferred_mode==='leo'?'Léo (ainda não conectado)':'Humano'),thread).className='hint';
+   const actions=el('div',null,thread);actions.className='row-actions';actions.style.justifyContent='flex-start';
+   async function mutate(action,payload){
+     if(busy||selected!==id)return false;
+     busy=true;for(const x of thread.querySelectorAll('button,textarea,select,input'))x.disabled=true;
+     let ok=false;
+     try{await api(action,{ticketId:id,...payload});ok=true;status.textContent='Registro salvo.'}
+     catch(e){status.textContent=e.message}
+     finally{busy=false;for(const x of thread.querySelectorAll('button,textarea,select,input'))x.disabled=false}
+     if(ok){await openTicket(id);await refresh()}
+     return ok;
+   }
+   const control=(command,category)=>mutate('admin-support-control',{command,category});
+   btn(actions,'Assumir',()=>control('claim'));
+   btn(actions,'Liberar',()=>control('release'));
+   btn(actions,t.status==='open'?'Resolver':'Reabrir',()=>control(t.status==='open'?'close':'reopen'));
+   btn(actions,'Preferir humano',()=>control('prefer-human'));
+   btn(actions,'Preferir Léo (futuro)',()=>control('prefer-leo'));
+   const cat=el('select',null,thread);cat.setAttribute('aria-label','Categoria');
+   for(const c of cats){const o=el('option',c,cat);o.value=c}cat.value=t.category;
+   cat.addEventListener('change',()=>control('category',cat.value));
+   const messages=el('div',null,thread);messages.style.cssText='display:grid;gap:8px;max-height:420px;overflow:auto;padding:12px 0';
+   function message(kind,text,time){
+     const box=el('article',null,messages);
+     box.style.cssText='border:1px solid var(--line);border-radius:10px;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere;background:'+(kind==='note'?'#fff4de':kind==='admin'?'#e8f3ed':'#faf7f2');
+     el('small',(kind==='note'?'Nota privada':kind==='admin'?'Equipe':'Aluno')+' · '+dt(time),box);
+     el('p',text,box).style.margin='5px 0';
+   }
+   message('student',t.message,t.created_at);
+   for(const m of data.messages)message(m.kind,m.message,m.created_at);
+   messages.scrollTop=messages.scrollHeight;
+   const input=el('textarea',null,thread);input.rows=4;input.maxLength=3000;input.placeholder='Digite uma resposta ou observação';input.style.cssText='width:100%;padding:10px';input.setAttribute('aria-label','Mensagem');
+   const quick=el('select',null,thread);quick.setAttribute('aria-label','Resposta rápida');el('option','Selecionar resposta rápida',quick).value='';
+   for(const t of templates)el('option',t.title,quick).value=t.template_id;
+   quick.addEventListener('change',()=>{const t=templates.find(x=>x.template_id===quick.value);if(t){input.value=t.message;input.dispatchEvent(new Event('input'))}});
+   const controls=el('div',null,thread);controls.className='row-actions';controls.style.justifyContent='flex-start';
+   let pendingId=null,pendingKind=null;
+   input.addEventListener('input',()=>{pendingId=null;pendingKind=null});
+   async function post(kind){
+     if(!input.value.trim()||busy)return;
+     if(kind==='reply'&&t.status==='closed'){status.textContent='Reabra o atendimento antes de responder.';return}
+     if(!pendingId||pendingKind!==kind){pendingId=crypto.randomUUID();pendingKind=kind}
+     await mutate('admin-support-'+kind,{messageId:pendingId,message:input.value});
+   }
+   btn(controls,'Responder na Central',()=>post('reply'));
+   btn(controls,'Salvar nota privada',()=>post('note'));
+   btn(controls,'Salvar como resposta rápida',async()=>{
+     if(!input.value.trim()||busy)return;
+     const title=prompt('Título da resposta rápida:');if(!title||!title.trim())return;
+     await mutate('admin-support-template-save',{templateId:crypto.randomUUID(),title,message:input.value});
+   });
+ }
+ document.getElementById('supportRefresh').addEventListener('click',refresh);
+ filter.addEventListener('change',refresh);
+})();
+(function(){
+ const get=id=>document.getElementById(id),host=get('crmList'),status=get('crmStatus'),metrics=get('crmMetrics');
+ const stages={unclassified:'Não classificado',interested:'Interesse registrado',negotiation:'Em negociação',follow_up:'Acompanhar',not_interested:'Sem interesse'};
+ const plans={free:'Gratuito',premium:'Premium',unassigned:'Sem plano',inactive:'Conta desativada'};
+ let seq=0,stack=[null],next=null,loaded=false,busy=false,searchTimer;
+ function el(tag,text,parent){const x=document.createElement(tag);if(text!=null)x.textContent=text;if(parent)parent.appendChild(x);return x}
+ function button(parent,label,fn){const b=el('button',label,parent);b.type='button';b.addEventListener('click',fn);return b}
+ function api(action,body,params){
+   return fetchJson('/api/study-communication?action='+action+(params?'&'+params.toString():''),body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),cache:'no-store'}:{cache:'no-store'});
+ }
+ async function load(reset=false){
+   if(busy)return;
+   if(reset)stack=[null];loaded=true;const n=++seq;
+   get('crmPrev').disabled=true;get('crmNext').disabled=true;next=null;status.textContent='Consultando dados…';
+   const params=new URLSearchParams({search:get('crmSearch').value,plan:get('crmPlan').value,activity:get('crmActivity').value,stage:get('crmStage').value,consent:get('crmConsent').value,due:get('crmDue').checked?'1':'0'});
+   if(stack.at(-1))params.set('cursor',stack.at(-1));
+   try{
+     const r=await api('admin-crm-list',null,params);if(n!==seq)return;
+     metrics.replaceChildren();host.replaceChildren();const m=r.metrics||{};
+     const items=[['Alunos',m.total],['Gratuito',m.free],['Premium',m.premium],['Sem login > 7 dias',m.inactiveLogin],['Sem login registrado',m.neverLoggedIn],['Histórico Premium / gratuito',m.pastPremium],['Com autorização comercial',m.contactable],['Retornos vencidos ou hoje',m.followUpDue],['Cadastros em 30 dias',m.new30],['Premium atual entre novos',m.new30Premium]];
+     for(const [label,value] of items){const box=el('div',null,metrics);box.className='metric';el('small',label,box);el('b',String(Number(value||0)),box)}
+     const ratio=m.new30?((m.new30Premium/m.new30)*100).toFixed(1).replace('.',',')+'%':'Sem cadastros no período';
+     const box=el('div',null,metrics);box.className='metric';el('small','Proporção Premium entre cadastros recentes',box);el('b',ratio,box);el('span','Não representa vendas confirmadas',box);
+     for(const s of r.students)paint(s);
+     if(!r.students.length)el('p','Nenhum aluno encontrado.',host);
+     next=r.nextCursor;get('crmPrev').disabled=stack.length<2;get('crmNext').disabled=!next;
+     status.textContent=r.totalFiltered+' aluno(s) no filtro · página '+stack.length;
+   }catch(e){if(n===seq){host.replaceChildren();metrics.replaceChildren();status.textContent=e.message}}
+ }
+ function paint(s){
+   const card=el('details',null,host);card.className='user';
+   const summary=el('summary',s.name+' · '+(plans[s.plan]||'Sem plano')+' · '+(stages[s.stage]||'Não classificado'),card);summary.style.cursor='pointer';
+   const info=el('p',s.email+' · Cadastro: '+dt(s.created_at)+' · Último login: '+dt(s.last_login),card);info.className='hint';
+   el('p','Objetivo: '+(s.objective||'Não registrado')+' · Questões registradas: '+(s.questions??'Sem registro')+' · Tempo registrado: '+(s.studySeconds==null?'Sem registro':duration(s.studySeconds)),card).className='hint';
+   el('p','WhatsApp comercial: '+(s.whatsapp_opt_in?'Autorizado':'Não autorizado')+' · E-mail comercial: '+(s.email_opt_in?'Autorizado':'Não autorizado'),card).className='hint';
+   const form=el('form',null,card);
+   const stage=el('select',null,el('label','Etapa comercial',form));stage.setAttribute('aria-label','Etapa comercial');
+   for(const [value,label] of Object.entries(stages))el('option',label,stage).value=value;stage.value=s.stage;
+   const date=el('input',null,el('label','Data de retorno (lembrete no painel)',form));date.type='date';date.min='2000-01-01';date.max='2100-12-31';date.value=s.follow_up_on?String(s.follow_up_on).slice(0,10):'';
+   const note=el('textarea',null,el('label','Observação comercial privada',form));note.maxLength=1000;note.rows=3;note.value=s.note||'';note.style.cssText='width:100%;padding:10px';note.placeholder='Somente informações necessárias ao relacionamento.';
+   const result=el('p','',card);result.className='status';
+   const save=el('button','Salvar ficha',form);save.type='submit';
+   form.addEventListener('submit',async e=>{
+     e.preventDefault();if(busy)return;busy=true;save.disabled=true;
+     try{await api('admin-crm-update',{userId:s.user_id,changeId:crypto.randomUUID(),stage:stage.value,note:note.value,followUpOn:date.value||null});result.textContent='Ficha salva.';summary.textContent=s.name+' · '+(plans[s.plan]||'Sem plano')+' · '+stages[stage.value]}
+     catch(e){result.textContent=e.message}finally{busy=false;save.disabled=false}
+   });
+   const history=el('div',null,card);
+   button(card,'Histórico comercial',async()=>{
+     history.textContent='Consultando…';
+     try{const data=await api('admin-crm-history',null,new URLSearchParams({userId:s.user_id}));history.replaceChildren();
+       for(const item of data.events)el('p',dt(item.created_at)+' · '+(stages[item.stage]||item.stage)+' · Retorno: '+(item.follow_up_on||'—')+' · '+(item.actor_name||'Equipe'),history).className='hint';
+       if(!data.events.length)history.textContent='Sem alterações registradas.';
+     }catch(e){history.textContent=e.message}
+   });
+ }
+ get('crmRefresh').addEventListener('click',()=>load(true));
+ get('crmPrev').addEventListener('click',()=>{if(!busy&&stack.length>1){stack.pop();load()}});
+ get('crmNext').addEventListener('click',()=>{if(!busy&&next){stack.push(next);load()}});
+ for(const id of ['crmPlan','crmActivity','crmStage','crmConsent','crmDue'])get(id).addEventListener('change',()=>{if(loaded)load(true)});
+ get('crmSearch').addEventListener('input',()=>{clearTimeout(searchTimer);if(loaded)searchTimer=setTimeout(()=>load(true),350)});
+})();
+(function(){
+ const get=id=>document.getElementById(id),host=get('automationRules'),status=get('automationStatus');
+ let busy=false,canRun=false,previewed=false;
+ function el(tag,text,parent){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+ function api(action,body){return fetchJson('/api/study-communication?action='+action,body?{method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'})}
+ function controls(){get('automationRefresh').disabled=busy;get('automationPreview').disabled=busy||!host.children.length;get('automationRun').disabled=busy||!canRun||!previewed}
+ async function load(){
+   if(busy)return;busy=true;previewed=false;controls();status.textContent='Carregando…';
+   try{
+     const r=await api('admin-automation-list');host.replaceChildren();canRun=r.executionEnabled===true;
+     el('p','Retornos comerciais vencidos ou para hoje: '+Number(r.followUps||0)+' · Consulte o CRM.',host).className='hint';
+     for(const rule of r.rules){
+       const card=el('details',null,host);card.className='user';
+       const summary=el('summary',rule.title+' · '+(rule.enabled?'Ativada':'Desativada'),card);summary.style.cursor='pointer';
+       el('p','Avisos internos registrados: '+Number(rule.total||0)+' · Último: '+dt(rule.lastRun),card).className='hint';
+       const form=el('form',null,card),label=el('label',' Habilitar regra',form);
+       const enabled=el('input',null,label);enabled.type='checkbox';enabled.checked=rule.enabled;enabled.style.width='auto';
+       const message=el('textarea',null,el('label','Mensagem (orientação de estudo ou serviço)',form));message.value=rule.message;message.required=true;message.rows=3;message.maxLength=1500;message.style.cssText='width:100%;padding:10px';
+       const link=el('input',null,el('label','Link opcional da Base',form));link.type='url';link.maxLength=1000;link.value=rule.link||'';
+       const save=el('button','Salvar regra',form);save.type='submit';
+       form.addEventListener('input',()=>{previewed=false;controls()});
+       form.addEventListener('submit',async e=>{
+         e.preventDefault();if(busy)return;
+         busy=true;save.disabled=true;previewed=false;controls();
+         try{await api('admin-automation-save',{ruleId:rule.id,enabled:enabled.checked,message:message.value,link:link.value});summary.textContent=rule.title+' · '+(enabled.checked?'Ativada':'Desativada');status.textContent='Regra salva. Simule antes de executar.'}
+         catch(error){status.textContent=error.message}
+         finally{busy=false;save.disabled=false;controls()}
+       });
+     }
+     status.textContent=canRun?'Execução interna habilitada neste ambiente.':'Somente configuração e simulação; execução bloqueada.';
+   }catch(e){canRun=false;host.replaceChildren();status.textContent=e.message}
+   finally{busy=false;controls()}
+ }
+ async function evaluate(run){
+   if(busy||run&&(!previewed||!canRun))return;
+   if(run&&!confirm('Registrar avisos internos para os alunos elegíveis? Não haverá envio externo.'))return;
+   busy=true;controls();status.textContent=run?'Registrando avisos…':'Simulando…';
+   try{
+     const r=await api(run?'admin-automation-run':'admin-automation-preview',run?{confirm:true}:{});
+     previewed=!run;
+     const breakdown=Object.entries(r.by_rule||{}).map(([key,value])=>key+': '+value).join(' · ');
+     status.textContent=(run?'Registrados: '+r.posted:'Simulação: nenhum aviso registrado')+' · Elegíveis: '+r.eligible+' · Lote: '+r.selected+' · '+breakdown;
+   }catch(e){previewed=false;status.textContent=e.message}
+   finally{busy=false;controls()}
+ }
+ get('automationRefresh').addEventListener('click',load);
+ get('automationPreview').addEventListener('click',()=>evaluate(false));
+ get('automationRun').addEventListener('click',()=>evaluate(true));
+})();
+(function(){
+ const get=id=>document.getElementById(id),form=get('campaignForm'),preview=get('campaignPreview'),history=get('campaignHistory'),status=get('campaignStatus');
+ let busy=false,allowed=false,draft=null;
+ function el(tag,text,parent){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+ function api(action,body){return fetchJson('/api/study-communication?action='+action,body?{method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'})}
+ function lock(v){busy=v;get('campaignRefresh').disabled=v;for(const x of form.querySelectorAll('input,select,textarea,button'))x.disabled=v;for(const x of preview.querySelectorAll('button'))x.disabled=v||x.dataset.blocked==='1';for(const x of history.querySelectorAll('button'))x.disabled=v}
+ function resetPreview(){draft=null;preview.replaceChildren()}
+ async function refresh(){
+  if(busy)return;lock(true);
+  try{
+   const data=await api('admin-campaign-list');allowed=data.executionEnabled===true;
+   const select=get('campaignObjective'),previous=select.value;select.replaceChildren();el('option','Todos',select).value='all';
+   for(const id of data.objectives){el('option',id,select).value=id}
+   if([...select.options].some(o=>o.value===previous))select.value=previous;
+   history.replaceChildren();
+   for(const c of data.campaigns){
+    const row=el('article',null,history);row.className='user';
+    el('b',c.title,row);el('p',dt(c.created_at)+' · '+(c.status==='sent'?'Publicada':c.status==='cancelled'?'Cancelada':c.valid_preview?'Prévia aguardando confirmação':'Prévia expirada')+' · Revisados: '+c.reviewed_count+' · Registrados: '+c.posted+' · Marcados como lidos: '+c.read_count,row).className='hint';
+    if(c.status==='draft'&&c.valid_preview){
+     const b=el('button','Cancelar prévia',row);b.type='button';
+     b.addEventListener('click',async()=>{if(busy)return;lock(true);try{await api('admin-campaign-cancel',{campaignId:c.campaign_id});if(draft?.campaignId===c.campaign_id)resetPreview();status.textContent='Prévia cancelada.'}catch(e){status.textContent=e.message}finally{lock(false)}await refresh()});
+    }
+   }
+   form.hidden=false;
+   status.textContent=allowed?'Campanhas internas habilitadas.':'Somente criação de prévias; publicação bloqueada.';
+  }catch(e){allowed=false;form.hidden=true;resetPreview();history.replaceChildren();status.textContent=e.message}
+  finally{lock(false)}
+ }
+ function paint(d){
+  preview.replaceChildren();const box=el('div',null,preview);box.className='user';box.style.marginTop='12px';
+  el('b','Prévia · '+d.reviewed+' aluno(s) autorizados',box);
+  const text=el('p',d.preview.message,box);text.style.whiteSpace='pre-wrap';text.style.overflowWrap='anywhere';
+  if(d.preview.link)el('p',d.preview.link,box).style.overflowWrap='anywhere';
+  el('p','Canal: notificações internas. Prévia válida por 15 minutos. Alterações de elegibilidade podem reduzir o público.',box).className='hint';
+  const b=el('button','Confirmar publicação interna',box);b.type='button';b.dataset.blocked=allowed?'0':'1';b.disabled=!allowed;
+  b.addEventListener('click',async()=>{
+   if(busy||!allowed||draft!==d||!confirm('Publicar esta mensagem para até '+d.reviewed+' alunos autorizados?'))return;
+   lock(true);let sent=false;
+   try{const r=await api('admin-campaign-send',{campaignId:d.campaignId,confirm:true});resetPreview();status.textContent='Avisos registrados: '+r.posted+' · Excluídos na revalidação: '+r.skipped;sent=true}
+   catch(e){status.textContent=e.message}
+   finally{lock(false)}
+   if(sent){const message=status.textContent;await refresh();status.textContent=message}
+  });
+ }
+ form.addEventListener('input',resetPreview);
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();if(busy)return;
+  resetPreview();lock(true);status.textContent='Conferindo público…';
+  try{
+   draft=await api('admin-campaign-preview',{campaignId:crypto.randomUUID(),title:get('campaignName').value,message:get('campaignMessage').value,link:get('campaignLink').value,filters:{objective:get('campaignObjective').value,plan:get('campaignPlan').value,activity:get('campaignActivity').value,stage:get('campaignStage').value}});
+   paint(draft);status.textContent='Prévia criada. Revise antes de confirmar.';
+  }catch(error){status.textContent=error.message}
+  finally{lock(false)}
+ });
+ get('campaignRefresh').addEventListener('click',async()=>{resetPreview();await refresh()});
+})();
+(function(){
+ const get=id=>document.getElementById(id),host=get('reportContent'),status=get('reportStatus'),period=get('reportDays'),exportButton=get('reportExport');
+ const nf=new Intl.NumberFormat('pt-BR'),labels={welcome:'Boas-vindas',premium_welcome:'Novo Premium',not_started:'Primeiro acesso',inactive_3:'3 dias sem login',inactive_7:'7 dias sem login',expiry_7:'Vencimento Premium',unclassified:'Não classificado',interested:'Interesse registrado',negotiation:'Em negociação',follow_up:'Acompanhar',not_interested:'Sem interesse',queued:'Pendente',leased:'Reservado',sending:'Em processamento',sent:'Envio reportado',simulated:'Simulado',failed:'Falha antes do envio',unknown:'Resultado incerto',expired:'Expirado'};
+ let busy=false,loaded=false,rows=[],reportRange=null;
+ function el(tag,text,parent){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+ const number=v=>v==null?'Indisponível':nf.format(Number(v));
+ const percent=(n,d)=>d>0?new Intl.NumberFormat('pt-BR',{style:'percent',maximumFractionDigits:1}).format(n/d):'Sem base';
+ function group(title,data,items,note){
+   el('h3',title,host).style.margin='20px 0 8px';
+   if(note)el('p',note,host).className='hint';
+   if(!data){el('p','Fonte de dados ainda indisponível.',host).className='hint';rows.push([title,'Disponibilidade','Indisponível']);return}
+   const grid=el('div',null,host);grid.className='metrics';
+   for(const [label,value] of items){
+     const box=el('div',null,grid);box.className='metric';
+     el('small',label,box);el('b',typeof value==='string'?value:number(value),box).style.overflowWrap='anywhere';
+     rows.push([title,label,value==null?'Indisponível':value]);
+   }
+ }
+ function chart(title,items){
+   el('h3',title,host).style.margin='20px 0 8px';
+   if(!items.length){el('p','Nenhum registro no período.',host);return}
+   const wrap=el('div',null,host);wrap.style.cssText='max-height:300px;overflow:auto;display:grid;gap:6px';
+   const max=Math.max(1,...items.map(x=>Number(x.value)||0));
+   for(const item of items){
+     const row=el('div',null,wrap);row.style.cssText='display:grid;grid-template-columns:minmax(95px,1fr) minmax(70px,2fr) 48px;align-items:center;gap:8px';
+     el('span',item.label,row).style.overflowWrap='anywhere';
+     const bar=el('div',null,row);bar.className='bar';const fill=el('i',null,bar);fill.style.width=(Math.max(0,Number(item.value)||0)/max*100)+'%';
+     el('span',number(item.value),row).style.textAlign='right';
+     rows.push([title,item.label,item.value]);
+   }
+ }
+ function paint(d){
+   host.replaceChildren();rows=[];reportRange=d.range;
+   const a=d.accounts,p=d.plans,n=d.notices,c=d.campaigns,s=d.support,m=d.crm,l=d.leo,t=d.automations;
+   el('p',d.range.start+' a '+d.range.end+' · '+d.range.zone,host).className='hint';
+   group('Alunos',a,[['Total atual',a.total],['Contas ativas',a.active],['Novos cadastros',a.new_accounts],['Último login no período',a.recent_login],['Sem login registrado',a.no_login],['Mais de 7 dias sem login',a.inactive_login]],'Contagens atuais e novos cadastros no período. Contas excluídas não permanecem na série.');
+   chart('Cadastros por dia',d.growth.map(x=>({label:x.day,value:x.count})));
+   group('Planos efetivos',p,p?[['Gratuito atual',p.free],['Premium vigente',p.premium],['Sem plano',p.unassigned],['Novos alunos com Premium vigente',p.new_premium],['Proporção Premium entre novos',percent(p.new_premium,a.new_accounts)]]:[],'Premium pode ser concedido manualmente; não é receita nem conversão financeira.');
+   group('Notificações e WhatsApp',n,n?[['Avisos internos registrados',n.registered],['Marcados como lidos',n.marked_read],['Proporção marcada como lida',percent(n.marked_read,n.registered)],['Alunos destinatários',n.recipients],['WhatsApp preparado manualmente',n.whatsapp_prepared]]:[],'Avisos criados no período, com estado de leitura atual. Preparar WhatsApp não confirma envio.');
+   group('Campanhas',c,c?[['Campanhas publicadas',c.published],['Rascunhos',c.drafts],['Canceladas',c.cancelled],['Avisos registrados',c.totals?.registered],['Marcados como lidos',c.totals?.marked_read],['Proporção marcada como lida',c.totals?percent(c.totals.marked_read,c.totals.registered):'Indisponível']]:[],'Campanhas criadas no período; avisos registrados no período. Leitura é uma ação explícita do aluno.');
+   if(c)chart('Campanhas com mais marcações de leitura (até 10)',c.items.map(x=>({label:x.title,value:x.marked_read})));
+   group('Atendimentos',s,s?[['Total atual',s.total],['Abertos agora',s.open],['Resolvidos agora',s.closed],['Abertos no período',s.opened_period],['Respostas internas da equipe',s.replies],['Tempo médio até primeira resposta (min)',s.avg_first_reply_minutes]]:[],'Tempo médio apenas para chamados abertos no período que receberam resposta interna; não inclui WhatsApp.');
+   group('CRM',m,m?[['Retornos devidos hoje ou atrasados',m.due]]:[],'Classificação manual atual de alunos ativos.');
+   if(m)chart('Etapas comerciais',m.stages.map(x=>({label:labels[x.stage]||x.stage,value:x.count})));
+   group('Automações',t,t?[['Alunos que receberam aviso de inatividade',t.inactivity_recipients],['Login posterior ao aviso',t.later_login]]:[],'Login posterior é associação, não prova de reativação causada pela automação.');
+   if(t)chart('Avisos por regra',t.byRule.map(x=>({label:labels[x.rule_id]||x.rule_id,value:x.registered})));
+   group('Léo',l,l?[['Conexão recente',l.service?l.service.online?'Conectado':'Sem sinal recente':'Sem registro'],['Último sinal',l.service?.last_seen?dt(l.service.last_seen):'Sem registro'],['Transporte informado',l.service?.online&&l.service.transport_ready?'Pronto':'Não confirmado']]:[],'Estados atuais de alertas criados no período. Não indica entrega, leitura ou resolução de atendimentos no WhatsApp.');
+   if(l)chart('Estados da fila Léo',l.counts.map(x=>({label:labels[x.status]||x.status,value:x.count})));
+ }
+ async function load(){
+   if(busy)return;
+   busy=true;period.disabled=true;get('reportRefresh').disabled=true;exportButton.disabled=true;status.textContent='Consultando indicadores…';host.replaceChildren();rows=[];reportRange=null;
+   try{const d=await fetchJson('/api/study-communication?action=admin-communication-report&days='+encodeURIComponent(period.value),{cache:'no-store'});paint(d);loaded=true;status.textContent='Relatório atualizado.';exportButton.disabled=false}
+   catch(e){status.textContent=e.message;host.replaceChildren()}
+   finally{busy=false;period.disabled=false;get('reportRefresh').disabled=false}
+ }
+ get('reportRefresh').addEventListener('click',load);
+ period.addEventListener('change',()=>{if(loaded)load()});
+ exportButton.addEventListener('click',()=>{
+   if(busy||!reportRange)return;
+   // Quote every cell and neutralize spreadsheet formulas (including campaign titles).
+   const cell=v=>{let s=String(v??'');if(/^[\s\uFEFF]*[=+\-@]/.test(s)||/^[\t\r\n]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
+   const data=[['Período inicial',reportRange.start],['Período final',reportRange.end],['Fuso',reportRange.zone],['Grupo','Indicador','Valor'],...rows].map(r=>r.map(cell).join(';')).join('\r\n');
+   const url=URL.createObjectURL(new Blob(['\uFEFF'+data],{type:'text/csv;charset=utf-8'}));
+   const a=document.createElement('a');a.href=url;a.download='base-completa-comunicacao-'+reportRange.end+'.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ });
+})();
+async function refreshLeoStatus(){
+  var host=document.getElementById('leoQueue'),connection=document.getElementById('leoConnection'),button=document.getElementById('leoRefresh');
+  button.disabled=true;connection.textContent='Consultando…';host.replaceChildren();
+  try{
+    var data=await fetchJson('/api/study-communication?action=admin-leo-dashboard',{cache:'no-store'});
+    if(!data.configured){connection.textContent='Integração ainda não habilitada.';return}
+    var service=data.service||{};
+    connection.textContent=(service.online?'Léo conectado':'Léo sem conexão recente')+' · '+(service.online&&service.transport_ready?'Transporte pronto':'Transporte não confirmado')+' · '+(data.dryRun?'Modo simulação':'Modo real habilitado')+' · Último sinal: '+dt(service.last_seen);
+    var labels={queued:'Pendente',leased:'Reservada',sending:'Em processamento',sent:'Envio reportado pelo Léo',simulated:'Simulada',failed:'Falhou antes do envio',unknown:'Resultado incerto — verificar manualmente',expired:'Expirada'};
+    var summary=document.createElement('p');
+    summary.textContent=Object.keys(labels).map(function(key){
+      var item=(data.counts||[]).find(function(c){return c.status===key});
+      return labels[key]+': '+Number(item?.count||0)
+    }).join(' · ');
+    host.appendChild(summary);
+    for(var event of (data.events||[])){
+      var row=document.createElement('p');row.className='hint';
+      row.textContent=dt(event.updated_at)+' · '+(labels[event.status]||'Desconhecido')+' · Tentativas: '+Number(event.attempts||0);
+      host.appendChild(row);
+    }
+  }catch(error){connection.textContent=error.message||'Consulta indisponível.'}
+  finally{button.disabled=false}
+}
+document.getElementById('leoRefresh').addEventListener('click',refreshLeoStatus);
 document.getElementById('search').addEventListener('input',render);
 document.getElementById('filter').addEventListener('change',render);
 document.getElementById('refresh').onclick=function(){load();loadPublicSignups();loadExamRequests();loadInvites()};
