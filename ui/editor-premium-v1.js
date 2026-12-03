@@ -31,7 +31,10 @@ function stableIdentity(o){
  const aliases={'direito constitucional':'constitucional','direito administrativo':'administrativo','direito civil':'civil','direito penal':'penal','direito processual civil':'processo civil','direito processual penal':'processo penal','raciocinio logico matematico':'rlm'};
  const discipline=aliases[titleKey]||titleKey;
  const reader=o.matches('.cf-native-overlay')?'cf':'native';
- return 'base-completa:module:v2|'+discipline+'|'+Number(match[1])+'|'+reader;
+ // Revisão e teoria completa do MESMO módulo são textos diferentes: cada uma tem a sua edição salva.
+ const kindText=(subtitle+' '+(o.getAttribute('aria-label')||'')).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const kind=/revis|resum/.test(kindText)?'review':(/complet|integral|apostila|teoria/.test(kindText)?'full':'');
+ return 'base-completa:module:v2|'+discipline+'|'+Number(match[1])+'|'+reader+(kind?'|'+kind:'');
 }
 function legacyContentId(o){return 'reader:'+hash(identity(o))}
 function contentId(o){return 'reader:'+hash(stableIdentity(o))}

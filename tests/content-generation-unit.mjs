@@ -128,3 +128,22 @@ test('o app aplica a regra: espera o padrão do leitor, ignora edição antiga e
   assert.ok(boot.indexOf('content-generation-v1.js') > 0 && boot.indexOf('content-generation-v1.js') < boot.indexOf('visual-editor-v1.js'), 'geração carrega antes do editor');
   assert.ok(JSON.parse(readFileSync(new URL('../central-offline-files-v66172.json', import.meta.url), 'utf8')).files.some((f) => f.startsWith('/ui/content-generation-v1.js')));
 });
+
+test('revisão e teoria completa do mesmo módulo têm chaves de edição diferentes (sem mostrar uma na outra)', () => {
+  for (const arquivo of ['../ui/visual-editor-v1.js', '../ui/editor-premium-v1.js']) {
+    const src = readFileSync(new URL(arquivo, import.meta.url), 'utf8');
+    const corpo = /function stableIdentity\(o\)\s*\{[\s\S]*?\n\}/.exec(src)[0];
+    const identidade = new Function('hash', `${corpo.replace(/identity\(o\)/g, 'location.pathname')}; return stableIdentity;`);
+    const dom = new JSDOM('<body></body>', { url: 'https://app.test/x' });
+    global.location = dom.window.location;
+    const chave = (sub, aria = '') => {
+      const d = new JSDOM(`<body><div class="bc-native-reader-overlay" aria-label="${aria}"><div class="bc-native-reader-title"><b>Direito Penal</b><small>${sub}</small></div></div></body>`).window.document.querySelector('div');
+      return identidade()(d);
+    };
+    const rev = chave('DIREITO PENAL · MÓDULO 03 · VERSÃO DE REVISÃO'), comp = chave('DIREITO PENAL · MÓDULO 03 · TEORIA COMPLETA');
+    assert.notEqual(rev, comp, arquivo);
+    assert.match(rev, /\|review$/); assert.match(comp, /\|full$/);
+    assert.notEqual(chave('Módulo 3 · Conteúdo resumido'), chave('Módulo 3 · Conteúdo completo'), arquivo);
+    assert.equal(chave('DIREITO PENAL · MÓDULO 03 · VERSÃO DE REVISÃO'), rev, 'estável');
+  }
+});
