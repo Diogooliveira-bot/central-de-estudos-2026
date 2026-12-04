@@ -33,3 +33,11 @@ Para tarefas de implementação: primeiro entenda o código existente, peça an�
 - Não devolver tarefas técnicas ao proprietário nem pedir que ele repasse comandos a outros chats; resolver aqui.
 - Quando precisar de algo dele, pedir **uma coisa de cada vez**, com o passo a passo curto.
 - Publicar na `main`/produção **somente** com um "pode publicar/mesclar" explícito dele (isso não muda).
+
+## Flashcards para Anki (preferência do proprietário)
+- Formato: arquivo TXT separado por TAB (`#separator:tab`, `#html:true`, coluna de tags), em `data/flashcards_<disciplina>_<modulo>_anki.txt`.
+- **Evitar** cartões de memorização seca, como "O que diz a Súmula 610?", "O que tem no art. X?" ou perguntas
+  de sim/não sem raciocínio (ex.: "O ius puniendi é um poder absoluto?"). Eles não ensinam nada ao estudante.
+- **Preferir** cartões que exijam entender: aplicar a regra a um caso curto, distinguir dois institutos,
+  dizer o porquê, identificar o erro de uma afirmação de prova ou completar a ideia (cloze). Se citar súmula/artigo,
+  perguntar pela **situação** que ele resolve, não pelo número. Cada cartão com uma ideia só e resposta curta.
