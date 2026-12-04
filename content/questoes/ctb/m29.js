@@ -191,7 +191,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
         "Errado"
       ],
       "answer": 0,
-      "explanation": "Certo. O § 3º do art. 67-C obriga o condutor a observar, dentro do período de 24 horas, o mínimo de 11 horas de descanso. A mesma obrigação consta do art. 3º, V, da Resolução 525/2015, e seu descumprimento leva à retenção do veículo por 11 horas (art. 6º, § 1º, II). Neste ponto vale apenas o mínimo diário: a parte final do § 3º (fracionamento, descanso no veículo) foi declarada inconstitucional pelo STF na ADI 5.322.",
+      "explanation": "Certo. O § 3º do art. 67-C obriga o condutor a observar, dentro do período de 24 horas, o mínimo de 11 horas de descanso. A mesma obrigação consta do art. 3º, V, da Resolução 525/2015, e seu descumprimento leva à retenção do veículo por 11 horas (art. 6º, § 1º, II). Aqui vale apenas o mínimo diário de 11 horas; a parte final do parágrafo, que o compilado marca com \"Vide ADI 5322\", não é cobrada nesta afirmativa.",
       "lawRef": "CTB, art. 67-C, § 3º; Resolução CONTRAN nº 525/2015, art. 3º, V.",
       "moduleId": "ctb-29",
       "chapterId": "ctb-29-cap-01",
@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Pontos de parada indisponíveis",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m29-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nos termos do art. 67-A do CTB, o disposto no Capítulo sobre tempo de direção aplica-se aos motoristas profissionais de transporte rodoviário coletivo de passageiros, de transporte rodoviário de cargas e de transporte escolar.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 67-A prevê: \"O disposto neste Capítulo aplica-se aos motoristas profissionais: I - de transporte rodoviário coletivo de passageiros; II - de transporte rodoviário de cargas.\" O transporte escolar não consta do rol do dispositivo; o detalhe trocado foi o acréscimo desse terceiro grupo.",
+      "lawRef": "CTB, art. 67-A, I e II.",
+      "moduleId": "ctb-29",
+      "chapterId": "ctb-29-cap-01",
+      "set": "lei",
+      "subject": "Destinatários do Capítulo do tempo de direção",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m29-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A Resolução CONTRAN nº 525/2015 estabelece procedimentos de fiscalização do tempo de direção para veículos de transporte de passageiros com mais de 10 lugares e de carga com peso bruto total superior a 3.500 quilogramas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 1º da Resolução 525/2015 trata dos veículos \"de transporte de passageiros com mais de 10 (dez lugares) e de carga com peso bruto total superior a 4.536 (quatro mil e quinhentos e trinta e seis) quilogramas\". O limite de peso trocado (3.500 kg) é o ponto da pegadinha.",
+      "lawRef": "Resolução CONTRAN nº 525/2015, art. 1º, caput.",
+      "moduleId": "ctb-29",
+      "chapterId": "ctb-29-cap-01",
+      "set": "lei",
+      "subject": "Veículos alcançados pela Res. 525/2015",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m29-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na fiscalização feita por análise do disco ou fita diagrama do registrador, deve ser descontado da medição o erro máximo admitido de 2 minutos a cada 24 horas e de 10 minutos a cada 7 dias.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. A Resolução 525/2015 dispõe: \"deverá ser descontado da medição realizada, o erro máximo admitido de 2 (dois) minutos a cada 24 (vinte e quatro) horas e 10 (dez) minutos a cada 7 (sete) dias\". A pegadinha estava em decorar corretamente as duas faixas de tempo e as respectivas margens.",
+      "lawRef": "Resolução CONTRAN nº 525/2015, art. 2º, § 4º.",
+      "moduleId": "ctb-29",
+      "chapterId": "ctb-29-cap-02",
+      "set": "lei",
+      "subject": "Erro máximo admitido na medição do registrador",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m29-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pela Resolução 525/2015, o diário de bordo, a papeleta ou ficha de trabalho externo e a ficha de trabalho do autônomo servem como autorização de transporte desde que contenham o carimbo e a assinatura do agente de trânsito que fiscalizou.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 2º, § 5º, estabelece que tais documentos servirão como autorização de transporte da LC nº 121/2006 \"desde que contenham o carimbo e assinatura do representante legal da empresa\". O erro está no sujeito: quem carimba e assina é o representante da empresa, não o agente.",
+      "lawRef": "Resolução CONTRAN nº 525/2015, art. 2º, § 5º.",
+      "moduleId": "ctb-29",
+      "chapterId": "ctb-29-cap-02",
+      "set": "lei",
+      "subject": "Diário de bordo e ficha como autorização de transporte",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m29-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo o art. 67-C do CTB, entende-se como início de viagem a partida do veículo na ida ou no retorno, com ou sem carga, considerando-se como sua continuação as partidas nos dias subsequentes até o destino.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O § 5º do art. 67-C diz: \"Entende-se como início de viagem a partida do veículo na ida ou no retorno, com ou sem carga, considerando-se como sua continuação as partidas nos dias subsequentes até o destino.\" O texto é fiel, inclusive quanto à expressão \"com ou sem carga\".",
+      "lawRef": "CTB, art. 67-C, § 5º.",
+      "moduleId": "ctb-29",
+      "chapterId": "ctb-29-cap-01",
+      "set": "lei",
+      "subject": "Conceito de início de viagem",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m29-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Incide nas mesmas penas previstas para o descumprimento dos tempos de direção e descanso o condutor que deixar de apresentar ao agente de trânsito qualquer um dos meios de fiscalização previstos no art. 2º da Resolução 525/2015.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 6º, § 5º, determina: \"Incide nas mesmas penas previstas neste artigo o condutor que deixar de apresentar ao agente de trânsito qualquer um dos meios de fiscalização previstos no art. 2º.\" Não é preciso provar excesso de direção para a sanção.",
+      "lawRef": "Resolução CONTRAN nº 525/2015, art. 6º, § 5º.",
+      "moduleId": "ctb-29",
+      "chapterId": "ctb-29-cap-02",
+      "set": "lei",
+      "subject": "Não apresentação dos meios de fiscalização",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m29-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pela Resolução 525/2015, a retenção do veículo por desrespeito aos descansos de 30 minutos dos incisos II e III do art. 3º é aplicada pelo período de 30 minutos, observadas as disposições do inciso IV do mesmo artigo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 6º, § 1º, I, prevê a retenção \"por desrespeito aos incisos II e III do art. 3º, pelo período de 30 minutos, observadas as disposições do inciso IV do mesmo artigo\". O inciso IV trata das situações excepcionais, ressalva que o texto reproduz fielmente.",
+      "lawRef": "Resolução CONTRAN nº 525/2015, art. 6º, § 1º, I.",
+      "moduleId": "ctb-29",
+      "chapterId": "ctb-29-cap-03",
+      "set": "lei",
+      "subject": "Prazo da retenção por descumprimento do descanso de 30 minutos",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m29-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Não se aplicam os procedimentos de retenção do veículo se for apresentado outro condutor habilitado, mesmo que ele não tenha observado o tempo de direção e descanso, para dar continuidade à viagem.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 6º, § 3º, afasta a retenção \"caso se apresente outro condutor habilitado que tenha observado o tempo de direção e descanso para dar continuidade à viagem\". A exigência de que o substituto tenha observado o descanso é requisito, e a afirmativa a eliminou.",
+      "lawRef": "Resolução CONTRAN nº 525/2015, art. 6º, § 3º.",
+      "moduleId": "ctb-29",
+      "chapterId": "ctb-29-cap-03",
+      "set": "lei",
+      "subject": "Afastamento da retenção com outro condutor",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m29-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A critério do agente, no caso de desrespeito ao descanso de 11 horas, não se dará a retenção imediata de veículos de transporte coletivo de passageiros, carga perecível e produtos perigosos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 6º, § 6º, diz: \"A critério do agente, no caso do inciso I do § 1º deste artigo, não se dará a retenção imediata de veículos de transporte coletivo de passageiros, carga perecível e produtos perigosos\". O inciso I trata do descanso de 30 minutos, e não do de 11 horas (inciso II).",
+      "lawRef": "Resolução CONTRAN nº 525/2015, art. 6º, § 6º, c/c § 1º, I.",
+      "moduleId": "ctb-29",
+      "chapterId": "ctb-29-cap-03",
+      "set": "lei",
+      "subject": "Retenção não imediata de veículos específicos",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m29-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Compete ao órgão ou entidade de trânsito com circunscrição sobre a via em que ocorrer a abordagem do veículo a fiscalização das condutas previstas na Resolução 525/2015.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 5º dispõe: \"Compete ao órgão ou entidade de trânsito com circunscrição sobre a via em que ocorrer a abordagem do veículo a fiscalização das condutas previstas nesta Resolução.\" O critério é a via da abordagem, não o local de registro do veículo.",
+      "lawRef": "Resolução CONTRAN nº 525/2015, art. 5º.",
+      "moduleId": "ctb-29",
+      "chapterId": "ctb-29-cap-02",
+      "set": "lei",
+      "subject": "Competência para fiscalizar",
+      "difficulty": "intermediário"
     }
   ];

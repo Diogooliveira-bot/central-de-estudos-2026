@@ -244,7 +244,7 @@ test('ctb (Certo/Errado): lista pública sem gabarito; escolha 0/1 corrige; esco
   const lista = await call({ method: 'GET', query: { action: 'modulo', disc: 'ctb', n: '1' }, userId: id });
   assert.equal(lista.statusCode, 200);
   const itens = lista.body.items || lista.body.questoes || lista.body.questions;
-  assert.equal(itens.length, 20);
+  assert.equal(itens.length, 30);
   assert.ok(!/"answer"|"explanation"|"lawRef"|"legalBasis"|"comment"/.test(JSON.stringify(itens)));
   assert.deepEqual(itens[0].options, ['Certo', 'Errado']);
   const banco = await loadModule('ctb', 1);

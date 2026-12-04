@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Multa por obra sem permissão",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m07-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O Ministério da Educação, mediante proposta do Contran e do Conselho de Reitores das Universidades Brasileiras, diretamente ou mediante convênio, promoverá a adoção, em todos os níveis de ensino, de currículo interdisciplinar com conteúdo programático sobre segurança de trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 76, parágrafo único, diz que o Ministério da Educação, \"mediante proposta do Contran e do Conselho de Reitores das Universidades Brasileiras, diretamente ou mediante convênio, promoverá\" a \"adoção, em todos os níveis de ensino, de um currículo interdisciplinar\". O detalhe cobrado é quem propõe e a abrangência a todos os níveis de ensino.",
+      "lawRef": "CTB, art. 76, parágrafo único, I.",
+      "moduleId": "ctb-07",
+      "chapterId": "ctb-07-cap-01",
+      "set": "lei",
+      "subject": "Educação: currículo e ensino",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m07-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os Ministérios da Saúde, da Educação, do Trabalho e Emprego, dos Transportes e das Cidades, por intermédio do Contran, desenvolverão e implementarão programas destinados à prevenção de sinistros.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 78 dispõe: \"Os Ministérios da Saúde, da Educação, do Trabalho e Emprego, dos Transportes e da Justiça e Segurança Pública, por intermédio do Contran, desenvolverão e implementarão programas destinados à prevenção de sinistros\". O quinto ministério é o da Justiça e Segurança Pública, e não o das Cidades.",
+      "lawRef": "CTB, art. 78, caput.",
+      "moduleId": "ctb-07",
+      "chapterId": "ctb-07-cap-01",
+      "set": "lei",
+      "subject": "Programas de prevenção de sinistros",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m07-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os mecanismos instituídos nos arts. 77-B a 77-E para veiculação de mensagens educativas de trânsito em todo o território nacional substituem as campanhas previstas nos arts. 75 e 77.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 77-A assegura os mecanismos dos arts. 77-B a 77-E \"em caráter suplementar às campanhas previstas nos arts. 75 e 77\". A mensagem na publicidade complementa as campanhas; não as substitui.",
+      "lawRef": "CTB, art. 77-A.",
+      "moduleId": "ctb-07",
+      "chapterId": "ctb-07-cap-02",
+      "set": "lei",
+      "subject": "Mensagens educativas: caráter suplementar",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m07-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A responsabilidade pela instalação da sinalização nas vias internas dos condomínios constituídos por unidades autônomas e nas áreas de estacionamento de estabelecimentos privados de uso coletivo é do órgão de trânsito com circunscrição sobre a via.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 80, § 3º, estabelece que a responsabilidade pela instalação da sinalização nessas vias internas e áreas de estacionamento \"é de seu proprietário\". A regra geral do art. 90, § 1º, não alcança esses espaços privados.",
+      "lawRef": "CTB, art. 80, § 3º.",
+      "moduleId": "ctb-07",
+      "chapterId": "ctb-07-cap-03",
+      "set": "lei",
+      "subject": "Sinalização em vias internas e estacionamentos privados",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m07-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As vagas de estacionamento regulamentado de que trata o inciso XVII do art. 181 devem ser sinalizadas com placas indicativas de destinação e também com placas que informem os dados sobre a infração por estacionamento indevido.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 86-A determina que as vagas \"deverão ser sinalizadas com as respectivas placas indicativas de destinação e com placas informando os dados sobre a infração por estacionamento indevido\". São duas placas, somadas pela conjunção \"e\", e não apenas a de destinação.",
+      "lawRef": "CTB, art. 86-A.",
+      "moduleId": "ctb-07",
+      "chapterId": "ctb-07-cap-03",
+      "set": "lei",
+      "subject": "Vagas regulamentadas: placas",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m07-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Sem prejuízo das sanções do art. 77-E, qualquer infração às condições dos arts. 77-A a 77-D acarreta a imediata suspensão da veiculação da peça publicitária até que as exigências sejam cumpridas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 77-E, § 2º, prevê: \"Sem prejuízo do disposto no caput deste artigo, qualquer infração acarretará a imediata suspensão da veiculação da peça publicitária até que sejam cumpridas as exigências fixadas nos arts. 77-A a 77-D\". A suspensão da peça soma-se às sanções do caput.",
+      "lawRef": "CTB, art. 77-E, § 2º.",
+      "moduleId": "ctb-07",
+      "chapterId": "ctb-07-cap-02",
+      "set": "lei",
+      "subject": "Suspensão imediata da peça publicitária",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m07-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A proibição de colocar luzes, publicidade, inscrições, vegetação e mobiliário que possam gerar confusão ou interferir na visibilidade da sinalização alcança apenas as vias públicas, e não os imóveis.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 81 dispõe: \"Nas vias públicas e nos imóveis é proibido colocar luzes, publicidade, inscrições, vegetação e mobiliário que possam gerar confusão, interferir na visibilidade da sinalização e comprometer a segurança do trânsito\". A vedação vale tanto nas vias públicas quanto nos imóveis, ligados pela conjunção \"e\".",
+      "lawRef": "CTB, art. 81.",
+      "moduleId": "ctb-07",
+      "chapterId": "ctb-07-cap-03",
+      "set": "lei",
+      "subject": "Proibição de elementos que confundam a sinalização",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m07-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nenhum projeto de edificação que possa transformar-se em polo atrativo de trânsito poderá ser aprovado sem prévia anuência do órgão com circunscrição sobre a via, bastando que conste do projeto área para estacionamento ou indicação das vias de acesso adequadas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 93 exige a anuência prévia \"e sem que do projeto conste área para estacionamento e indicação das vias de acesso adequadas\". Os dois elementos são exigidos cumulativamente; o conectivo é \"e\", não \"ou\".",
+      "lawRef": "CTB, art. 93.",
+      "moduleId": "ctb-07",
+      "chapterId": "ctb-07-cap-05",
+      "set": "lei",
+      "subject": "Polo atrativo: estacionamento e acessos",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m07-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Qualquer obstáculo à livre circulação e à segurança de veículos e pedestres, tanto na via quanto na calçada, caso não possa ser retirado, deve ser devida e imediatamente sinalizado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. É a redação literal do art. 94, caput: \"Qualquer obstáculo à livre circulação e à segurança de veículos e pedestres, tanto na via quanto na calçada, caso não possa ser retirado, deve ser devida e imediatamente sinalizado\". A regra alcança também a calçada e só vale se o obstáculo não puder ser retirado.",
+      "lawRef": "CTB, art. 94, caput.",
+      "moduleId": "ctb-07",
+      "chapterId": "ctb-07-cap-05",
+      "set": "lei",
+      "subject": "Obstáculo na via e na calçada",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m07-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Ao servidor público responsável pela inobservância das normas do art. 95 e dos arts. 93 e 94, a autoridade de trânsito aplicará multa diária na base de cinquenta por cento do dia de vencimento ou remuneração devida enquanto permanecer a irregularidade.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 95, § 4º, prevê que \"ao servidor público responsável pela inobservância de qualquer das normas previstas neste e nos arts. 93 e 94, a autoridade de trânsito aplicará multa diária na base de cinqüenta por cento do dia de vencimento ou remuneração devida enquanto permanecer a irregularidade\".",
+      "lawRef": "CTB, art. 95, § 4º.",
+      "moduleId": "ctb-07",
+      "chapterId": "ctb-07-cap-06",
+      "set": "lei",
+      "subject": "Multa diária ao servidor público",
+      "difficulty": "difícil"
     }
   ];

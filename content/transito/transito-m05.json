@@ -252,7 +252,7 @@
         "type": "certo_errado",
         "statement": "Dentro de cada período de 24 horas, o condutor profissional é obrigado a observar o mínimo de 11 horas de descanso.",
         "answer": true,
-        "comment": "Certo. O art. 67-C, § 3º, obriga o condutor, dentro do período de 24 horas, a observar o mínimo de 11 horas de descanso. O compilado do Planalto traz esse parágrafo com a anotação \"Vide ADI 5322\", porque o STF, na ADI 5.322, declarou inconstitucional a expressão final do dispositivo (fracionamento, descanso no veículo e coincidência com os intervalos do § 1º); a regra do mínimo de 11 horas em cada 24 horas permanece.",
+        "comment": "Certo. O art. 67-C, § 3º, obriga o condutor, dentro do período de 24 horas, a observar o mínimo de 11 horas de descanso. A regra do mínimo diário é a que vale; o compilado do Planalto indica no parágrafo a anotação \"Vide ADI 5322\" quanto à parte final do dispositivo, que não é objeto desta afirmativa.",
         "legalBasis": "CTB, art. 67-C, § 3º.",
         "reviewedAt": "2026-12-02",
         "audit": {
@@ -559,8 +559,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m05-ll-01",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-03",
+        "subject": "Continuação da viagem",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Segundo o art. 67-C, § 5º, cada partida do veículo nos dias subsequentes, até o destino, constitui novo início de viagem.",
+        "answer": false,
+        "comment": "Errado. O § 5º define início de viagem como \"a partida do veículo na ida ou no retorno, com ou sem carga, considerando-se como sua continuação as partidas nos dias subsequentes até o destino\". As partidas dos dias seguintes são continuação da mesma viagem, e não novas viagens.",
+        "legalBasis": "CTB, art. 67-C, § 5º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 5º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-ll-02",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-04",
+        "subject": "Penalidades pela inobservância do descanso",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A inobservância dos períodos de descanso do art. 67-C sujeita o motorista profissional às penalidades daí decorrentes, previstas no próprio CTB.",
+        "answer": true,
+        "comment": "Certo. O art. 67-E, § 1º, dispõe: \"A não observância dos períodos de descanso estabelecidos no art. 67-C sujeitará o motorista profissional às penalidades daí decorrentes, previstas neste Código\". A regra geral é a sujeição às penalidades; a exceção é a do § 1º-A, para o transporte de cargas.",
+        "legalBasis": "CTB, art. 67-E, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-ll-03",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-01",
+        "subject": "Dispositivos vetados do capítulo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "No capítulo dos motoristas profissionais, o § 8º do art. 67-A e os arts. 67-B e 67-D constam do texto do CTB como vetados e não contêm regra vigente.",
+        "answer": true,
+        "comment": "Certo. No texto compilado, o art. 67-A traz \"§ 8º ( VETADO )\", e os arts. 67-B e 67-D aparecem como \"( VETADO )\". As regras vigentes do capítulo estão no caput do art. 67-A, no art. 67-C e no art. 67-E.",
+        "legalBasis": "CTB, art. 67-A, § 8º, e arts. 67-B e 67-D (vetados).",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-A, § 8º, e arts. 67-B e 67-D (vetados).",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-ll-04",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-02",
+        "subject": "Elevação excepcional do tempo de direção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Em situações excepcionais de inobservância justificada, devidamente registradas, o tempo de direção poderá ser elevado pelo período necessário para que condutor, veículo e carga cheguem ao destino final da viagem.",
+        "answer": false,
+        "comment": "Errado. O art. 67-C, § 2º, permite a elevação \"pelo período necessário para que o condutor, o veículo e a carga cheguem a um lugar que ofereça a segurança e o atendimento demandados\". O limite é um local seguro e com atendimento, e não o destino final da viagem.",
+        "legalBasis": "CTB, art. 67-C, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-ll-05",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-03",
+        "subject": "Objeto da ordem vedada",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O § 7º do art. 67-C proíbe as pessoas ali listadas de ordenar a qualquer motorista a seu serviço que conduza veículo referido no caput sem a observância do disposto no § 6º do mesmo artigo.",
+        "answer": true,
+        "comment": "Certo. O § 7º veda ordenar a qualquer motorista a seu serviço \"que conduza veículo referido no caput sem a observância do disposto no § 6º\". O § 6º é a regra de que o condutor \"somente iniciará uma viagem após o cumprimento integral do intervalo de descanso\", e a remissão é a esse parágrafo.",
+        "legalBasis": "CTB, art. 67-C, § 7º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 7º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-ll-06",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-03",
+        "subject": "Lei citada na relação de pontos de parada",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A relação dos pontos de parada e descanso é publicada e revisada periodicamente, especialmente entre os previstos no art. 5º da Lei nº 13.103, de 2 de março de 2015.",
+        "answer": false,
+        "comment": "Errado. O art. 67-C, § 9º, manda publicar e revisar a relação dos espaços de parada e descanso, \"especialmente entre os previstos no art. 10 da Lei nº 13.103, de 2 de março de 2015\". O dispositivo remetido é o art. 10, e não o art. 5º.",
+        "legalBasis": "CTB, art. 67-C, § 9º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 9º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-ll-07",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-04",
+        "subject": "Ordem a motorista subcontratado",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A vedação de ordenar a condução sem o descanso previsto no § 6º do art. 67-C não alcança o motorista subcontratado, que responde apenas perante o transportador que o contratou.",
+        "answer": false,
+        "comment": "Errado. O art. 67-C, § 7º, veda a ordem \"a qualquer motorista a seu serviço, ainda que subcontratado\". A expressão \"ainda que subcontratado\" estende a proibição ao motorista subcontratado.",
+        "legalBasis": "CTB, art. 67-C, § 7º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 7º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-ll-08",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-04",
+        "subject": "Exceção às penalidades do § 1º-A",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O afastamento de penalidades previsto no art. 67-E, § 1º-A, em razão da situação excepcional do § 8º do art. 67-C, alcança o motorista de transporte rodoviário de cargas, e não o de transporte coletivo de passageiros.",
+        "answer": true,
+        "comment": "Certo. O art. 67-E, § 1º-A, diz que \"não estará sujeito às penalidades previstas neste Código o motorista profissional condutor de veículos ou composições de transporte rodoviário de cargas\" na situação do § 8º do art. 67-C. O texto menciona só o transporte de cargas.",
+        "legalBasis": "CTB, art. 67-E, § 1º-A.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, § 1º-A.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-ll-09",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-04",
+        "subject": "Meios de controle do tempo de direção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O tempo de direção será controlado exclusivamente mediante registrador instantâneo inalterável de velocidade e tempo, não se admitindo diário de bordo, papeleta, ficha de trabalho externo ou meios eletrônicos.",
+        "answer": false,
+        "comment": "Errado. O art. 67-E, § 2º, prevê o controle \"mediante registrador instantâneo inalterável de velocidade e tempo e, ou por meio de anotação em diário de bordo, ou papeleta ou ficha de trabalho externo, ou por meios eletrônicos instalados no veículo, conforme norma do Contran\". O registrador não é o único meio admitido.",
+        "legalBasis": "CTB, art. 67-E, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-E, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m05-ll-10",
+        "moduleId": "ctb-05",
+        "chapterId": "ctb-05-cap-02",
+        "subject": "Requisitos da elevação do tempo de direção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A elevação excepcional do tempo de direção exige situação de inobservância justificada, devidamente registrada, e só é admitida desde que não haja comprometimento da segurança rodoviária.",
+        "answer": true,
+        "comment": "Certo. O art. 67-C, § 2º, trata de \"situações excepcionais de inobservância justificada do tempo de direção, devidamente registradas\", e acrescenta \"desde que não haja comprometimento da segurança rodoviária\". Os requisitos são cumulativos: justificativa, registro e segurança.",
+        "legalBasis": "CTB, art. 67-C, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 67-C, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

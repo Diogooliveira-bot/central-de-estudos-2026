@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Documentos do condutor estrangeiro",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m27-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo a Resolução CONTRAN nº 1.020/2025, além dos condutores com Autorização para Conduzir Ciclomotor, apenas os habilitados nas categorias A e B estão aptos a conduzir ciclomotores.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 5º, § 1º, dispõe: \"Além dos condutores com Autorização para Conduzir Ciclomotor, apenas os habilitados na categoria A estão aptos a conduzirem ciclomotores.\" A categoria B não foi incluída no dispositivo; o detalhe trocado foi o acréscimo dela.",
+      "lawRef": "Resolução CONTRAN nº 1.020/2025, art. 5º, § 1º.",
+      "moduleId": "ctb-27",
+      "chapterId": "ctb-27-cap-01",
+      "set": "lei",
+      "subject": "Quem pode conduzir ciclomotor",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m27-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O candidato que optar pela obtenção concomitante da habilitação nas categorias A e B deve cumprir carga horária mínima de duas horas de aulas práticas para cada categoria.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 38, § 3º, prevê: \"Os candidatos que optarem pela obtenção concomitante da habilitação nas categorias A e B, deverão cumprir carga horária mínima de duas horas de aulas práticas para cada categoria.\" A exigência de duas horas é por categoria, e não um total único para as duas.",
+      "lawRef": "Resolução CONTRAN nº 1.020/2025, art. 38, § 3º.",
+      "moduleId": "ctb-27",
+      "chapterId": "ctb-27-cap-02",
+      "set": "lei",
+      "subject": "Aulas práticas em A e B concomitantes",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m27-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A Licença de Aprendizagem é expedida exclusivamente em meio digital e tem validade até o término do processo de formação do candidato, podendo ser cassada nas hipóteses previstas na Resolução 1.020/2025.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 35, § 2º, diz que a licença \"será expedida exclusivamente em meio digital\" e o § 3º que \"terá validade até o término do processo de formação do candidato, podendo, contudo, ser cassada nas hipóteses previstas nesta Resolução\". Não há prazo fixo de validade.",
+      "lawRef": "Resolução CONTRAN nº 1.020/2025, art. 35, §§ 2º e 3º.",
+      "moduleId": "ctb-27",
+      "chapterId": "ctb-27-cap-02",
+      "set": "lei",
+      "subject": "Licença de Aprendizagem",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m27-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pela Resolução 1.020/2025, a categoria pretendida pode ser alterada pelo candidato até a realização do exame teórico, sendo admitida, depois disso, apenas a desistência de uma das categorias em habilitação conjunta.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 18, § 2º, permite a alteração \"até a realização da avaliação psicológica e dos exames de aptidão física e mental\"; depois desses exames, só se admite \"a desistência de uma das categorias, quando se tratar de habilitação em categorias conjuntas\". O marco trocado foi o exame teórico.",
+      "lawRef": "Resolução CONTRAN nº 1.020/2025, art. 18, § 2º.",
+      "moduleId": "ctb-27",
+      "chapterId": "ctb-27-cap-01",
+      "set": "lei",
+      "subject": "Alteração da categoria pretendida",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m27-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A avaliação do exame de direção veicular cabe à comissão designada pelo órgão de trânsito, composta por três membros, todos com habilitação na categoria igual ou superior à pretendida pelo candidato.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 43, § 1º, fala em comissão \"composta por três membros, sendo que pelo menos um deles deverá possuir habilitação na categoria igual ou superior à pretendida pelo candidato\". A afirmativa trocou \"pelo menos um\" por \"todos\".",
+      "lawRef": "Resolução CONTRAN nº 1.020/2025, art. 43, § 1º.",
+      "moduleId": "ctb-27",
+      "chapterId": "ctb-27-cap-02",
+      "set": "lei",
+      "subject": "Composição da comissão de exame de direção",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m27-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O candidato reprovado no exame de direção veicular terá direito a nova tentativa no mesmo dia, desde que haja disponibilidade operacional para sua realização.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 47, § 3º, estabelece: \"O candidato terá direito a nova tentativa no mesmo dia, desde que haja disponibilidade operacional para sua realização.\" O direito fica condicionado à disponibilidade operacional.",
+      "lawRef": "Resolução CONTRAN nº 1.020/2025, art. 47, § 3º.",
+      "moduleId": "ctb-27",
+      "chapterId": "ctb-27-cap-02",
+      "set": "lei",
+      "subject": "Nova tentativa no exame de direção",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m27-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Cabe ao CONTRAN informar aos demais órgãos e entidades do Sistema Nacional de Trânsito a que países se aplica a condução por estrangeiro amparado por convenção ou reciprocidade, nos termos do art. 102 da Resolução 1.020/2025.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 102, § 2º, dispõe: \"O órgão máximo executivo de trânsito da União informará aos demais órgãos ou entidades do Sistema Nacional de Trânsito a que países se aplica o disposto neste artigo.\" O sujeito é o órgão máximo executivo de trânsito da União, e não o CONTRAN.",
+      "lawRef": "Resolução CONTRAN nº 1.020/2025, art. 102, § 2º.",
+      "moduleId": "ctb-27",
+      "chapterId": "ctb-27-cap-03",
+      "set": "lei",
+      "subject": "Países amparados por convenção ou reciprocidade",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m27-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As disposições dos §§ 1º a 5º do art. 102 da Resolução 1.020/2025, sobre o condutor estrangeiro amparado por convenção ou reciprocidade, não têm caráter de obrigatoriedade para diplomatas ou cônsules de carreira e equiparados.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 102, § 6º, estabelece: \"O disposto nos §§ 1º ao 5º não terá caráter de obrigatoriedade aos diplomatas ou cônsules de carreira e àqueles a eles equiparados.\" O texto abrange todos os parágrafos anteriores.",
+      "lawRef": "Resolução CONTRAN nº 1.020/2025, art. 102, § 6º.",
+      "moduleId": "ctb-27",
+      "chapterId": "ctb-27-cap-03",
+      "set": "lei",
+      "subject": "Dispensa para diplomatas e cônsules",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m27-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O condutor estrangeiro em estada regular, com habilitação não reconhecida pelo governo brasileiro, pode dirigir no Brasil mediante a troca de sua habilitação, após aprovação nos exames de aptidão física e mental e de direção veicular.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 103 exige aprovação \"nos exames de aptidão física e mental, avaliação psicológica e de direção veicular, respeitada a sua categoria\". A afirmativa omitiu a avaliação psicológica, etapa prevista no dispositivo.",
+      "lawRef": "Resolução CONTRAN nº 1.020/2025, art. 103.",
+      "moduleId": "ctb-27",
+      "chapterId": "ctb-27-cap-03",
+      "set": "lei",
+      "subject": "Troca de habilitação não reconhecida",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m27-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Não será reconhecida a habilitação estrangeira do cidadão brasileiro que possuir, pendente de cumprimento no Brasil, penalidade de suspensão do direito de dirigir ou de cassação da CNH.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 104, § 2º, dispõe: \"Não será reconhecida a habilitação estrangeira do cidadão brasileiro que possuir, pendente de cumprimento no Brasil, penalidade de suspensão do direito de dirigir ou cassação da CNH\", e também se estiver proibido por decisão judicial de obter a habilitação.",
+      "lawRef": "Resolução CONTRAN nº 1.020/2025, art. 104, § 2º.",
+      "moduleId": "ctb-27",
+      "chapterId": "ctb-27-cap-03",
+      "set": "lei",
+      "subject": "Brasileiro habilitado no exterior e penalidade pendente",
+      "difficulty": "intermediário"
     }
   ];

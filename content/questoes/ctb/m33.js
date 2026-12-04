@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Remoção do veículo determinada por agente (art. 176, IV)",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m33-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "No art. 176 do CTB, a ressalva \"podendo fazê-lo\" qualifica as condutas de prestar ou providenciar socorro à vítima (inciso I) e de adotar providências para evitar perigo para o trânsito no local (inciso II), mas não consta do inciso III, relativo à preservação do local.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O inciso I fala em \"prestar ou providenciar socorro à vítima, podendo fazê-lo\" e o inciso II em \"adotar providências, podendo fazê-lo, no sentido de evitar perigo para o trânsito no local\". O inciso III apenas diz \"preservar o local, de forma a facilitar os trabalhos da polícia e da perícia\", sem a ressalva.",
+      "lawRef": "CTB, art. 176, I, II e III.",
+      "moduleId": "ctb-33",
+      "chapterId": "ctb-33-cap-03",
+      "set": "lei",
+      "subject": "Expressão \"podendo fazê-lo\" no art. 176",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m33-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O art. 176 do CTB alcança o condutor ou o proprietário do veículo envolvido em sinistro com vítima que deixe de prestar ou providenciar socorro à vítima, podendo fazê-lo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O caput do art. 176 pune quem \"Deixar o condutor envolvido em sinistro com vítima\" de adotar as condutas dos incisos. O sujeito da infração é o condutor envolvido; o dispositivo não menciona o proprietário do veículo.",
+      "lawRef": "CTB, art. 176, caput e inciso I.",
+      "moduleId": "ctb-33",
+      "chapterId": "ctb-33-cap-03",
+      "set": "lei",
+      "subject": "Sujeito da infração do art. 176",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m33-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O art. 176 do CTB relaciona cinco condutas omissivas do condutor envolvido em sinistro com vítima, e todas se sujeitam à mesma infração gravíssima, à mesma penalidade e à mesma medida administrativa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Os incisos I a V do art. 176 listam cinco omissões do condutor envolvido em sinistro com vítima (socorro, providências contra o perigo, preservação do local, remoção do veículo e identificação) e o dispositivo fecha com um único preceito: \"Infração - gravíssima; Penalidade - multa (cinco vezes) e suspensão do direito de dirigir; Medida administrativa - recolhimento do documento de habilitação\".",
+      "lawRef": "CTB, art. 176, I a V e preceito sancionador.",
+      "moduleId": "ctb-33",
+      "chapterId": "ctb-33-cap-03",
+      "set": "lei",
+      "subject": "Número de condutas do art. 176",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m33-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Configura infração do art. 178 do CTB, de natureza média, deixar o condutor envolvido em sinistro sem vítima de adotar providências para remover o veículo do local, quando determinadas por policial ou agente da autoridade de trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 178 pune o condutor que deixa \"de adotar providências para remover o veículo do local, quando necessária tal medida para assegurar a segurança e a fluidez do trânsito\". A expressão \"quando determinadas por policial ou agente da autoridade de trânsito\" pertence ao art. 176, IV, que trata de sinistro com vítima.",
+      "lawRef": "CTB, art. 178, em confronto com o art. 176, IV.",
+      "moduleId": "ctb-33",
+      "chapterId": "ctb-33-cap-03",
+      "set": "lei",
+      "subject": "Art. 178 e a determinação de policial",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m33-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Constitui a conduta do art. 176, II, do CTB deixar o condutor envolvido em sinistro com vítima de adotar providências, podendo fazê-lo, no sentido de evitar perigo para a vítima no local.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 176, II, refere-se a \"adotar providências, podendo fazê-lo, no sentido de evitar perigo para o trânsito no local\". O perigo a ser evitado é o perigo para o trânsito; o socorro à vítima é a conduta distinta do inciso I.",
+      "lawRef": "CTB, art. 176, II.",
+      "moduleId": "ctb-33",
+      "chapterId": "ctb-33-cap-03",
+      "set": "lei",
+      "subject": "Objeto das providências do art. 176, II",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m33-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pela Lei nº 5.970/1973, a remoção é autorizada pela autoridade ou agente policial que primeiro tomar conhecimento do acidente; já o art. 176, IV, do CTB fala em remoção determinada por policial ou agente da autoridade de trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 1º da Lei 5.970/1973 diz que \"a autoridade ou agente policial que primeiro tomar conhecimento do fato poderá autorizar\" a remoção, e o art. 176, IV, do CTB trata de providências para remover o veículo \"quando determinadas por policial ou agente da autoridade de trânsito\". As expressões dos dois textos são diferentes.",
+      "lawRef": "Lei nº 5.970/1973, art. 1º, caput; CTB, art. 176, IV.",
+      "moduleId": "ctb-33",
+      "chapterId": "ctb-33-cap-01",
+      "set": "lei",
+      "subject": "Quem autoriza a remoção: Lei 5.970 e art. 176, IV",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m33-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Aplicam-se à remoção de veículo em estado de abandono ou sinistrado as disposições do art. 328 do CTB, ficando afastadas, nessa hipótese, as demais disposições do Código.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 279-A, § 2º, manda aplicar as disposições do art. 328 \"sem prejuízo das demais disposições deste Código\". A remissão ao art. 328 soma-se às demais regras do CTB e não as afasta.",
+      "lawRef": "CTB, art. 279-A, § 2º.",
+      "moduleId": "ctb-33",
+      "chapterId": "ctb-33-cap-03",
+      "set": "lei",
+      "subject": "Ressalva final do art. 279-A, § 2º",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m33-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Constitui conduta do art. 176 do CTB deixar o condutor envolvido em sinistro com vítima de preservar o local, de forma a facilitar os trabalhos da polícia e da perícia.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 176, III, descreve a omissão de \"preservar o local, de forma a facilitar os trabalhos da polícia e da perícia\". A finalidade da preservação é facilitar o trabalho da polícia e da perícia.",
+      "lawRef": "CTB, art. 176, III.",
+      "moduleId": "ctb-33",
+      "chapterId": "ctb-33-cap-02",
+      "set": "lei",
+      "subject": "Finalidade da preservação do local",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m33-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A Lei nº 5.970/1973 exclui, nos casos de acidente de trânsito, a aplicação do disposto nos arts. 6º, inciso I, 64 e 159 do Código de Processo Penal.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. A ementa da lei informa que ela \"exclui da aplicação do disposto nos artigos 6º, inciso I, 64 e 169, do Código de Processo Penal, os casos de acidente de trânsito\". O terceiro dispositivo afastado é o art. 169, e não o art. 159.",
+      "lawRef": "Lei nº 5.970/1973, ementa.",
+      "moduleId": "ctb-33",
+      "chapterId": "ctb-33-cap-02",
+      "set": "lei",
+      "subject": "Dispositivos do CPP afastados",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m33-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A infração do art. 176 do CTB prevê, como medida administrativa, o recolhimento do documento de habilitação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 176 do CTB indica, ao final do dispositivo: \"Medida administrativa - recolhimento do documento de habilitação\". A medida acompanha a penalidade de multa (cinco vezes) e a suspensão do direito de dirigir, e não há previsão de remoção do veículo nesse dispositivo.",
+      "lawRef": "CTB, art. 176, caput (medida administrativa).",
+      "moduleId": "ctb-33",
+      "chapterId": "ctb-33-cap-03",
+      "set": "lei",
+      "subject": "Medida administrativa do art. 176",
+      "difficulty": "intermediário"
     }
   ];

@@ -598,8 +598,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m10-ll-01",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "Transferência de domicílio: licenciamento de origem",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "No caso de transferência de residência ou domicílio, é válido, durante o exercício, o licenciamento de origem.",
+        "answer": true,
+        "comment": "Certo. O art. 130, § 2º, dispõe: \"No caso de transferência de residência ou domicílio, é válido, durante o exercício, o licenciamento de origem\". O licenciamento feito no órgão de origem continua válido até o fim do exercício.",
+        "legalBasis": "CTB, art. 130, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 130, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-ll-02",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "Primeiro licenciamento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O primeiro licenciamento do veículo será feito no prazo de trinta dias contado do registro.",
+        "answer": false,
+        "comment": "Errado. O art. 131, § 1º, estabelece que \"o primeiro licenciamento será feito simultaneamente ao registro\". Não há prazo posterior de trinta dias para o primeiro licenciamento.",
+        "legalBasis": "CTB, art. 131, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 131, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-ll-03",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "CLA: campanhas anteriores à data do § 4º",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O Contran regulamentará a inserção, no Certificado de Licenciamento Anual, dos dados referentes às campanhas de chamamento de consumidores realizadas antes da data prevista no § 4º do art. 131.",
+        "answer": true,
+        "comment": "Certo. O art. 131, § 6º, prevê: \"O Contran regulamentará a inserção dos dados no Certificado de Licenciamento Anual referentes às campanhas de chamamento de consumidores para substituição ou reparo de veículos realizadas antes da data prevista no § 4º deste artigo\". As campanhas anteriores à data do § 4º dependem de regulamento do Contran.",
+        "legalBasis": "CTB, art. 131, § 6º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 131, § 6º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-ll-04",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "CLA: meio físico e/ou digital",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O Certificado de Licenciamento Anual é expedido ao veículo licenciado, vinculado ao Certificado de Registro de Veículo, em meio físico e/ou digital, à escolha do proprietário, de acordo com o modelo e as especificações estabelecidos pelo Contran.",
+        "answer": true,
+        "comment": "Certo. O art. 131, caput, dispõe que o CLA \"será expedido ao veículo licenciado, vinculado ao Certificado de Registro de Veículo, em meio físico e/ou digital, à escolha do proprietário, de acordo com o modelo e com as especificações estabelecidos pelo Contran\". A escolha do meio é do proprietário, e o modelo é fixado pelo Contran.",
+        "legalBasis": "CTB, art. 131, caput.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 131, caput.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-ll-05",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "Bicicletas motorizadas e equiparados",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O Contran especificará as bicicletas motorizadas e equiparados não sujeitos apenas ao registro, ficando todos eles obrigados ao licenciamento e ao emplacamento para circulação nas vias.",
+        "answer": false,
+        "comment": "Errado. O art. 134-A diz que o Contran especificará as bicicletas motorizadas e equiparados \"não sujeitos ao registro, ao licenciamento e ao emplacamento para circulação nas vias\". A dispensa alcança os três atos, e não apenas o registro.",
+        "legalBasis": "CTB, art. 134-A.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 134-A.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-ll-06",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-03",
+        "subject": "Veículo escolar: espécie de registro",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para circular com autorização para a condução coletiva de escolares, o veículo deve estar registrado como veículo da categoria de aluguel.",
+        "answer": false,
+        "comment": "Errado. O art. 136, I, exige \"registro como veículo de passageiros\". Aluguel é categoria (art. 96, III); passageiros é espécie. A exigência do inciso I é o registro na espécie passageiros.",
+        "legalBasis": "CTB, art. 136, I.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 136, I.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-ll-07",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-03",
+        "subject": "Faixa e dístico do veículo escolar",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Em veículo de carroçaria pintada na cor amarela destinado à condução coletiva de escolares, as cores da faixa horizontal e do dístico ESCOLAR devem ser invertidas em relação às indicadas na regra geral.",
+        "answer": true,
+        "comment": "Certo. O art. 136, III, prevê faixa amarela com o dístico ESCOLAR em preto, \"sendo que, em caso de veículo de carroçaria pintada na cor amarela, as cores aqui indicadas devem ser invertidas\".",
+        "legalBasis": "CTB, art. 136, III.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 136, III.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-ll-08",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-03",
+        "subject": "Lanternas do veículo escolar",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O veículo de condução coletiva de escolares deve ter lanternas de luz vermelha nas extremidades da parte superior dianteira e lanternas de luz branca, fosca ou amarela na extremidade superior da parte traseira.",
+        "answer": false,
+        "comment": "Errado. O art. 136, V, exige \"lanternas de luz branca, fosca ou amarela dispostas nas extremidades da parte superior dianteira e lanternas de luz vermelha dispostas na extremidade superior da parte traseira\". As cores foram trocadas de posição no enunciado.",
+        "legalBasis": "CTB, art. 136, V.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 136, V.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-ll-09",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-01",
+        "subject": "Comprovante de transferência: documento eletrônico",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O comprovante de transferência de propriedade de que trata o art. 134 poderá ser substituído por documento eletrônico com assinatura eletrônica válida, na forma regulamentada pelo órgão máximo executivo de trânsito da União.",
+        "answer": false,
+        "comment": "Errado. O art. 134, parágrafo único, dispõe: \"O comprovante de transferência de propriedade de que trata o caput deste artigo poderá ser substituído por documento eletrônico com assinatura eletrônica válida, na forma regulamentada pelo Contran\". Quem regulamenta é o Contran, e não o órgão máximo executivo de trânsito da União.",
+        "legalBasis": "CTB, art. 134, parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 134, parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m10-ll-10",
+        "moduleId": "ctb-10",
+        "chapterId": "ctb-10-cap-05",
+        "subject": "Moto-frete: dispositivos de carga",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A instalação ou incorporação de dispositivos para transporte de cargas nas motocicletas e motonetas de moto-frete deve estar de acordo com a regulamentação do Contran.",
+        "answer": true,
+        "comment": "Certo. O art. 139-A, § 1º, determina: \"A instalação ou incorporação de dispositivos para transporte de cargas deve estar de acordo com a regulamentação do Contran\". A matéria é regulamentada pelo Contran, e não por cada órgão local.",
+        "legalBasis": "CTB, art. 139-A, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 139-A, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

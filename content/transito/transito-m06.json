@@ -548,8 +548,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m06-ll-01",
+        "moduleId": "ctb-06",
+        "chapterId": "ctb-06-cap-01",
+        "subject": "Onde o pedestre circula",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "É assegurada ao pedestre a utilização dos passeios ou passagens apropriadas das vias rurais e dos acostamentos das vias urbanas para circulação.",
+        "answer": false,
+        "comment": "Errado. O art. 68, caput, assegura ao pedestre \"a utilização dos passeios ou passagens apropriadas das vias urbanas e dos acostamentos das vias rurais para circulação\". Passeios e passagens são das vias urbanas; acostamentos, das vias rurais. A afirmativa inverteu os dois.",
+        "legalBasis": "CTB, art. 68, caput.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 68, caput.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m06-ll-02",
+        "moduleId": "ctb-06",
+        "chapterId": "ctb-06-cap-02",
+        "subject": "Passagem sem foco de pedestres",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para atravessar passagem sinalizada para pedestres ou delimitada por marcas na pista, onde não houver foco de pedestres, o pedestre deve aguardar que o semáforo ou o agente de trânsito interrompa o fluxo de veículos.",
+        "answer": true,
+        "comment": "Certo. O art. 69, II, \"b\", dispõe que, onde não houver foco de pedestres, o pedestre deve \"aguardar que o semáforo ou o agente de trânsito interrompa o fluxo de veículos\". Com foco de pedestres, a regra é obedecer às luzes (alínea \"a\"); sem foco, aguarda-se a interrupção do fluxo.",
+        "legalBasis": "CTB, art. 69, II, \"b\".",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 69, II, \"b\".",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m06-ll-03",
+        "moduleId": "ctb-06",
+        "chapterId": "ctb-06-cap-01",
+        "subject": "Exceções à circulação pelos bordos da pista",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Nas áreas urbanas, sem passeio utilizável, os pedestres circulam na pista com prioridade, pelos bordos e em fila única, exceto em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida.",
+        "answer": true,
+        "comment": "Certo. O art. 68, § 2º, prevê a circulação \"com prioridade sobre os veículos, pelos bordos da pista, em fila única, exceto em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida\". As duas exceções constam do texto.",
+        "legalBasis": "CTB, art. 68, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 68, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m06-ll-04",
+        "moduleId": "ctb-06",
+        "chapterId": "ctb-06-cap-01",
+        "subject": "Via rural sem acostamento",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Nas vias rurais, quando não houver passeio ou não for possível utilizá-lo, os pedestres circulam na pista de rolamento com prioridade sobre os veículos, pelos bordos, em fila única, em sentido contrário ao deslocamento dos veículos.",
+        "answer": false,
+        "comment": "Errado. O art. 68, § 3º, condiciona a circulação na pista, nas vias rurais, ao caso em que \"não houver acostamento ou quando não for possível a utilização dele\". A condição nas vias rurais é a falta de acostamento, e não de passeio.",
+        "legalBasis": "CTB, art. 68, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 68, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m06-ll-05",
+        "moduleId": "ctb-06",
+        "chapterId": "ctb-06-cap-02",
+        "subject": "Precauções na travessia",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para cruzar a pista, o pedestre tomará precauções de segurança, levando em conta, principalmente, a visibilidade, a distância e o tipo dos veículos que se aproximam.",
+        "answer": false,
+        "comment": "Errado. O art. 69, caput, manda levar em conta, \"principalmente, a visibilidade, a distância e a velocidade dos veículos\". O terceiro fator é a velocidade, e não o tipo do veículo.",
+        "legalBasis": "CTB, art. 69, caput.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 69, caput.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m06-ll-06",
+        "moduleId": "ctb-06",
+        "chapterId": "ctb-06-cap-02",
+        "subject": "Entrada na pista em interseção sem faixa",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Nas interseções e proximidades sem faixas de travessia, os pedestres não devem adentrar na pista sem antes se certificar de que podem fazê-lo sem obstruir o trânsito de veículos.",
+        "answer": true,
+        "comment": "Certo. O art. 69, III, \"a\", determina que os pedestres \"não deverão adentrar na pista sem antes se certificar de que podem fazê-lo sem obstruir o trânsito de veículos\". A regra faz parte das normas para travessia pela continuação da calçada.",
+        "legalBasis": "CTB, art. 69, III, \"a\".",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 69, III, \"a\".",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m06-ll-07",
+        "moduleId": "ctb-06",
+        "chapterId": "ctb-06-cap-01",
+        "subject": "Passeio em obras de arte",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Nas obras de arte a serem construídas, deverá ser previsto passeio destinado à circulação dos pedestres, que não deverão, nessas condições, usar o acostamento.",
+        "answer": true,
+        "comment": "Certo. O art. 68, § 5º, estabelece: \"Nos trechos urbanos de vias rurais e nas obras de arte a serem construídas, deverá ser previsto passeio destinado à circulação dos pedestres, que não deverão, nessas condições, usar o acostamento\". A previsão vale para obras de arte a construir.",
+        "legalBasis": "CTB, art. 68, § 5º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 68, § 5º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m06-ll-08",
+        "moduleId": "ctb-06",
+        "chapterId": "ctb-06-cap-04",
+        "subject": "Quem pode solicitar",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O direito de solicitar, por escrito, sinalização, fiscalização e equipamentos de segurança aos órgãos do SNT é do cidadão, não se estendendo às entidades civis.",
+        "answer": false,
+        "comment": "Errado. O art. 72 diz: \"Todo cidadão ou entidade civil tem o direito de solicitar, por escrito, aos órgãos ou entidades do Sistema Nacional de Trânsito, sinalização, fiscalização e implantação de equipamentos de segurança\". As entidades civis também têm esse direito.",
+        "legalBasis": "CTB, art. 72.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 72.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m06-ll-09",
+        "moduleId": "ctb-06",
+        "chapterId": "ctb-06-cap-03",
+        "subject": "Conservação de faixas e passagens",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O órgão ou entidade com circunscrição sobre a via manterá, obrigatoriamente, as faixas e passagens de pedestres em boas condições de visibilidade, higiene, segurança e iluminação.",
+        "answer": false,
+        "comment": "Errado. O art. 71 fala em \"boas condições de visibilidade, higiene, segurança e sinalização\". O quarto requisito é a sinalização, e não a iluminação; a obrigação é do órgão ou entidade com circunscrição sobre a via.",
+        "legalBasis": "CTB, art. 71.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 71.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m06-ll-10",
+        "moduleId": "ctb-06",
+        "chapterId": "ctb-06-cap-04",
+        "subject": "Sugestões do cidadão",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Todo cidadão ou entidade civil pode, além de solicitar providências, sugerir aos órgãos do SNT alterações em normas, legislação e outros assuntos pertinentes ao Código de Trânsito.",
+        "answer": true,
+        "comment": "Certo. O art. 72 acrescenta ao direito de solicitar o de \"sugerir alterações em normas, legislação e outros assuntos pertinentes a este Código\". O direito do cidadão não se limita a pedir sinalização, fiscalização e equipamentos.",
+        "legalBasis": "CTB, art. 72.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 72.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

@@ -538,8 +538,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m18-ll-01",
+        "moduleId": "ctb-18",
+        "chapterId": "ctb-18-cap-01",
+        "subject": "Documentos de habilitação",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "São documentos de habilitação, para os fins do art. 269, a Carteira Nacional de Habilitação, a Permissão para Dirigir e o Certificado de Registro do veículo.",
+        "answer": false,
+        "comment": "Errado. O art. 269, § 3º dispõe: “São documentos de habilitação: I - a Carteira Nacional de Habilitação; II - a Permissão para Dirigir; e III - a Autorização para Conduzir Ciclomotor.” O Certificado de Registro é documento do veículo, não de habilitação.",
+        "legalBasis": "CTB, art. 269, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 269, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m18-ll-02",
+        "moduleId": "ctb-18",
+        "chapterId": "ctb-18-cap-01",
+        "subject": "Documentos em meio digital",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Tratando-se de documentos em meio digital, as medidas de recolhimento da CNH, da Permissão para Dirigir, do Certificado de Registro e do Certificado de Licenciamento Anual são realizadas por registro no Renach ou no Renavam, conforme o caso.",
+        "answer": true,
+        "comment": "Certo. O art. 269, § 5º prevê: “No caso de documentos em meio digital, as medidas administrativas previstas nos incisos III, IV, V e VI do caput deste artigo serão realizadas por meio de registro no Renach ou Renavam, conforme o caso, na forma estabelecida pelo Contran.”",
+        "legalBasis": "CTB, art. 269, § 5º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 269, § 5º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m18-ll-03",
+        "moduleId": "ctb-18",
+        "chapterId": "ctb-18-cap-01",
+        "subject": "Restrição administrativa no Renavam",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Não efetuada a regularização no prazo assinalado na retenção (art. 270, § 2º), será feito registro de restrição administrativa no Renavam por órgão ou entidade executivo de trânsito da União.",
+        "answer": false,
+        "comment": "Errado. O art. 270, § 6º prevê o registro “por órgão ou entidade executivo de trânsito dos Estados e do Distrito Federal, que será retirada após comprovada a regularização”. O registro compete aos órgãos estaduais e distrital, e não à União.",
+        "legalBasis": "CTB, art. 270, § 6º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 270, § 6º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m18-ll-04",
+        "moduleId": "ctb-18",
+        "chapterId": "ctb-18-cap-01",
+        "subject": "Retenção não imediata",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A critério do agente, não se dará a retenção imediata de veículo de transporte coletivo transportando passageiros ou de veículo transportando produto perigoso ou perecível, desde que ofereça condições de segurança para circulação em via pública.",
+        "answer": true,
+        "comment": "Certo. Art. 270, § 5º: “A critério do agente, não se dará a retenção imediata, quando se tratar de veículo de transporte coletivo transportando passageiros ou veículo transportando produto perigoso ou perecível, desde que ofereça condições de segurança para circulação em via pública.”",
+        "legalBasis": "CTB, art. 270, § 5º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 270, § 5º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m18-ll-05",
+        "moduleId": "ctb-18",
+        "chapterId": "ctb-18-cap-01",
+        "subject": "Exceções ao prazo de 15 dias",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A liberação do veículo com prazo para regularização prevista no art. 271, § 9º-A, não se aplica às infrações previstas no inciso V do art. 230 (veículo não registrado e licenciado) e no inciso VIII do art. 231 (transporte remunerado sem licença).",
+        "answer": true,
+        "comment": "Certo. O § 9º-B do art. 271 dispõe: “O disposto no § 9º-A deste artigo não se aplica às infrações previstas no inciso V do caput do art. 230 e no inciso VIII do caput do art. 231 deste Código.” Nesses casos, não há liberação com prazo de 15 dias.",
+        "legalBasis": "CTB, art. 271, § 9º-B.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 271, § 9º-B.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m18-ll-06",
+        "moduleId": "ctb-18",
+        "chapterId": "ctb-18-cap-01",
+        "subject": "Contratação do serviço de remoção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os serviços de remoção, depósito e guarda de veículo podem ser realizados por órgão público, diretamente, ou por particular contratado por dispensa de licitação, sendo o proprietário o responsável pelo pagamento.",
+        "answer": false,
+        "comment": "Errado. O § 4º do art. 271 admite a realização “por órgão público, diretamente, ou por particular contratado por licitação pública, sendo o proprietário do veículo o responsável pelo pagamento dos custos desses serviços”. A contratação do particular exige licitação pública.",
+        "legalBasis": "CTB, art. 271, § 4º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 271, § 4º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m18-ll-07",
+        "moduleId": "ctb-18",
+        "chapterId": "ctb-18-cap-02",
+        "subject": "Veículo depositado por excesso de peso",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Não sendo possível desde logo realizar o transbordo da carga com peso excedente, o veículo será recolhido ao depósito, sendo liberado após sanada a irregularidade e pagas as despesas de remoção e estada.",
+        "answer": true,
+        "comment": "Certo. O parágrafo único do art. 275 dispõe: “Não sendo possível desde logo atender ao disposto neste artigo, o veículo será recolhido ao depósito, sendo liberado após sanada a irregularidade e pagas as despesas de remoção e estada.” O caput trata do transbordo às expensas do proprietário.",
+        "legalBasis": "CTB, art. 275, parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 275, parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m18-ll-08",
+        "moduleId": "ctb-18",
+        "chapterId": "ctb-18-cap-02",
+        "subject": "Quem pode ser submetido a teste",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O condutor de veículo automotor somente poderá ser submetido a teste, exame clínico ou perícia para certificar influência de álcool ou outra substância psicoativa quando estiver envolvido em sinistro de trânsito.",
+        "answer": false,
+        "comment": "Errado. O art. 277 alcança o condutor “envolvido em sinistro de trânsito ou que for alvo de fiscalização de trânsito”. A fiscalização, por si só, autoriza o procedimento; o sinistro não é requisito exclusivo. O texto diz “poderá”, na forma disciplinada pelo Contran.",
+        "legalBasis": "CTB, art. 277, caput.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 277, caput.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m18-ll-09",
+        "moduleId": "ctb-18",
+        "chapterId": "ctb-18-cap-03",
+        "subject": "Suspensão cautelar no art. 278-A",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "No caso do condutor preso em flagrante por receptação, descaminho ou contrabando praticados com veículo, a suspensão cautelar da habilitação, ou a proibição de obtê-la, pode ser decretada pela autoridade de trânsito, mediante decisão motivada.",
+        "answer": false,
+        "comment": "Errado. O art. 278-A, § 2º diz que “poderá o juiz, em qualquer fase da investigação ou da ação penal, [...] de ofício, ou a requerimento do Ministério Público ou ainda mediante representação da autoridade policial, decretar, em decisão motivada, a suspensão”. A competência é do juiz.",
+        "legalBasis": "CTB, art. 278-A, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 278-A, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m18-ll-10",
+        "moduleId": "ctb-18",
+        "chapterId": "ctb-18-cap-01",
+        "subject": "Notificação de remoção devolvida",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A notificação da remoção do veículo devolvida por desatualização do endereço do proprietário ou por recusa deste de recebê-la será considerada recebida para todos os efeitos.",
+        "answer": true,
+        "comment": "Certo. O art. 271, § 7º dispõe: “A notificação devolvida por desatualização do endereço do proprietário do veículo ou por recusa desse de recebê-la será considerada recebida para todos os efeitos.” O § 8º manda notificar por edital o veículo licenciado no exterior.",
+        "legalBasis": "CTB, art. 271, § 7º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 271, § 7º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

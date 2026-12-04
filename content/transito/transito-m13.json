@@ -521,8 +521,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m13-ll-01",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Acostamento e gravidade",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Estacionar nos acostamentos, salvo motivo de força maior, é infração grave, com medida administrativa de remoção do veículo.",
+        "answer": false,
+        "comment": "Errado. O art. 181, VII prevê: “nos acostamentos, salvo motivo de força maior: Infração - leve; Penalidade - multa; Medida administrativa - remoção do veículo”. A ressalva e a remoção estão corretas no enunciado; o erro é a gravidade, que é leve (R$ 88,38 e 3 pontos), não grave.",
+        "legalBasis": "CTB, art. 181, VII; art. 258, IV; art. 259, IV.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, VII; art. 258, IV; art. 259, IV.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-ll-02",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Guia rebaixada",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Estacionar onde houver guia de calçada (meio-fio) rebaixada destinada à entrada ou saída de veículos é infração média, com medida administrativa de remoção do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 181, IX prevê o estacionamento “onde houver guia de calçada (meio-fio) rebaixada destinada à entrada ou saída de veículos: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo”. O detalhe é a remoção, prevista no inciso (R$ 130,16 e 4 pontos).",
+        "legalBasis": "CTB, art. 181, IX; art. 258, III; art. 259, III.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, IX; art. 258, III; art. 259, III.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-ll-03",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Hidrante e identificação",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Estacionar junto ou sobre hidrante de incêndio, registro de água ou tampa de poço de visita de galeria subterrânea configura a infração do art. 181, VI, ainda que o equipamento não esteja devidamente identificado.",
+        "answer": false,
+        "comment": "Errado. O inciso VI alcança o estacionamento “junto ou sobre hidrantes de incêndio, registro de água ou tampas de poços de visita de galerias subterrâneas, desde que devidamente identificados, conforme especificação do CONTRAN”. A identificação é requisito do tipo. Presente, é infração média (R$ 130,16 e 4 pontos), com remoção.",
+        "legalBasis": "CTB, art. 181, VI.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, VI.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-ll-04",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-02",
+        "subject": "Viadutos, pontes e túneis",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Estacionar nos viadutos, pontes e túneis é infração grave com remoção do veículo (art. 181, XIV); parar nesses mesmos locais é infração média, sem previsão de remoção (art. 182, VIII).",
+        "answer": true,
+        "comment": "Certo. Art. 181, XIV: “nos viadutos, pontes e túneis: Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo”. Art. 182, VIII: “nos viadutos, pontes e túneis: Infração - média; Penalidade - multa”, sem medida administrativa. Em pontos, 5 (grave) contra 4 (média).",
+        "legalBasis": "CTB, art. 181, XIV; art. 182, VIII; art. 259, II e III.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, XIV; art. 182, VIII; art. 259, II e III.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-ll-05",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-02",
+        "subject": "Parar x estacionar no passeio",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Parar o veículo no passeio ou sobre faixa destinada a pedestres é infração leve (art. 182, VI), ao passo que estacionar nesses locais é infração grave (art. 181, VIII), esta com medida administrativa de remoção.",
+        "answer": true,
+        "comment": "Certo. O art. 182, VI traz “no passeio ou sobre faixa destinada a pedestres” como “Infração - leve; Penalidade - multa”. Já o art. 181, VIII, para o estacionamento “no passeio ou sobre faixa destinada a pedestre”, prevê “Infração - grave” e “Medida administrativa - remoção do veículo”. A gravidade muda conforme o verbo.",
+        "legalBasis": "CTB, art. 182, VI; art. 181, VIII.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 182, VI; art. 181, VIII.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-ll-06",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Fila dupla: valor e pontos",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Estacionar ao lado de outro veículo em fila dupla é infração grave, punida com multa de R$ 130,16 e remoção do veículo, computando-se cinco pontos.",
+        "answer": false,
+        "comment": "Errado. O art. 181, XI classifica a conduta como “Infração - grave”, com “Medida administrativa - remoção do veículo”. Pelos arts. 258, II e 259, II, a infração grave tem multa de R$ 195,23 e cinco pontos; R$ 130,16 é o valor da infração média (art. 258, III).",
+        "legalBasis": "CTB, art. 181, XI; art. 258, II e III; art. 259, II.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, XI; art. 258, II e III; art. 259, II.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-ll-07",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Pista de rolamento com acostamento",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Estacionar na pista de rolamento de via dotada de acostamento é infração de natureza grave, a mesma natureza prevista para parar nessa situação (art. 182, V).",
+        "answer": false,
+        "comment": "Errado. O art. 181, V trata o estacionamento “na pista de rolamento das estradas, das rodovias, das vias de trânsito rápido e das vias dotadas de acostamento” como “Infração - gravíssima”, com remoção. Grave é a natureza de parar nesses locais (art. 182, V). Estacionar: R$ 293,47 e 7 pontos.",
+        "legalBasis": "CTB, art. 181, V; art. 182, V.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, V; art. 182, V.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-ll-08",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Posições do CTB: estacionar x parar",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Estacionar em desacordo com as posições estabelecidas no CTB é infração média, com remoção do veículo; parar em desacordo com essas posições é infração leve, sem previsão de remoção.",
+        "answer": true,
+        "comment": "Certo. Art. 181, IV: “em desacordo com as posições estabelecidas neste Código: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo”. Art. 182, IV, com a mesma descrição: “Infração - leve; Penalidade - multa”, sem medida administrativa. A redação é igual; a gravidade depende do verbo.",
+        "legalBasis": "CTB, art. 181, IV; art. 182, IV.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, IV; art. 182, IV.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-ll-09",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Estacionamento regulamentado",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Estacionar em desacordo com as condições regulamentadas especificamente pela sinalização (placa Estacionamento Regulamentado) é infração grave, com medida administrativa de remoção do veículo.",
+        "answer": true,
+        "comment": "Certo. O art. 181, XVII pune estacionar “em desacordo com as condições regulamentadas especificamente pela sinalização (placa - Estacionamento Regulamentado): Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo”. Atenção: a natureza é grave (R$ 195,23 e 5 pontos), e não média como no Proibido Estacionar.",
+        "legalBasis": "CTB, art. 181, XVII; art. 258, II; art. 259, II.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, XVII; art. 258, II; art. 259, II.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m13-ll-10",
+        "moduleId": "ctb-13",
+        "chapterId": "ctb-13-cap-01",
+        "subject": "Área de cruzamento",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Estacionar na área de cruzamento de vias configura a infração grave do art. 181, XII, ainda que a circulação de veículos e pedestres não seja prejudicada.",
+        "answer": false,
+        "comment": "Errado. O inciso XII exige o estacionamento “na área de cruzamento de vias, prejudicando a circulação de veículos e pedestres”. O prejuízo à circulação integra o tipo; sem ele, não se configura essa infração. Presente o requisito, é grave, com remoção do veículo.",
+        "legalBasis": "CTB, art. 181, XII.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 181, XII.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

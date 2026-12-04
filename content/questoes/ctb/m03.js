@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Uso da buzina",
       "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m03-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os veículos de transporte coletivo, quando circularem em faixas ou pistas a eles destinadas, e as motocicletas, motonetas e ciclomotores devem utilizar farol de luz baixa durante o dia e à noite.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 40, § 1º, determina que esses veículos \"deverão utilizar-se de farol de luz baixa durante o dia e à noite\". O detalhe é que, para o transporte coletivo, a exigência vale quando circula em faixas ou pistas a ele destinadas; para motos, motonetas e ciclomotores, vale sempre.",
+      "lawRef": "CTB, art. 40, § 1º.",
+      "moduleId": "ctb-03",
+      "chapterId": "ctb-03-cap-03",
+      "set": "lei",
+      "subject": "Farol baixo de coletivos e motocicletas",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m03-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A prerrogativa de livre estacionamento dos veículos de socorro, polícia e fiscalização será aplicada somente quando estiverem identificados por dispositivos regulamentares de alarme sonoro e iluminação intermitente.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 29, VII, \"f\", diz que a prerrogativa de livre estacionamento \"será aplicada somente quando os veículos estiverem identificados por dispositivos regulamentares de iluminação intermitente\". A exigência do alarme sonoro conjugado com a iluminação vale para livre circulação e parada (alínea \"e\").",
+      "lawRef": "CTB, art. 29, VII, \"e\" e \"f\".",
+      "moduleId": "ctb-03",
+      "chapterId": "ctb-03-cap-02",
+      "set": "lei",
+      "subject": "Livre estacionamento de veículos de emergência",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m03-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Ao sair da via pelo lado esquerdo, o condutor deve se aproximar o máximo possível do eixo ou da linha divisória da pista, se ela tiver dois sentidos, ou do bordo esquerdo, se for de um só sentido.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 38, II, determina aproximar-se \"o máximo possível de seu eixo ou da linha divisória da pista, quando houver, caso se trate de uma pista com circulação nos dois sentidos, ou do bordo esquerdo, tratando-se de uma pista de um só sentido\". O ponto de referência muda conforme o sentido da pista.",
+      "lawRef": "CTB, art. 38, II.",
+      "moduleId": "ctb-03",
+      "chapterId": "ctb-03-cap-03",
+      "set": "lei",
+      "subject": "Saída pela esquerda em pista de dois sentidos",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m03-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Antes de efetuar uma ultrapassagem, o condutor deve certificar-se de que nenhum condutor que venha atrás haja começado manobra para ultrapassá-lo e de que quem o precede na mesma faixa não haja indicado o propósito de ultrapassar um terceiro.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 29, X, manda o condutor certificar-se de que \"nenhum condutor que venha atrás haja começado uma manobra para ultrapassá-lo\" (alínea \"a\") e de que \"quem o precede na mesma faixa de trânsito não haja indicado o propósito de ultrapassar um terceiro\" (alínea \"b\"). As duas verificações são exigidas antes da manobra, além da alínea \"c\" sobre a faixa livre.",
+      "lawRef": "CTB, art. 29, X, \"a\" e \"b\".",
+      "moduleId": "ctb-03",
+      "chapterId": "ctb-03-cap-02",
+      "set": "lei",
+      "subject": "Verificações antes da ultrapassagem",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m03-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os veículos que não dispuserem de luzes de rodagem diurna devem manter acesos os faróis, mesmo durante o dia, nas rodovias de pista dupla situadas fora dos perímetros urbanos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 40, § 2º, refere-se às \"rodovias de pista simples situadas fora dos perímetros urbanos\". A exigência diurna para veículos sem luz de rodagem diurna vale em rodovias de pista simples, e não de pista dupla.",
+      "lawRef": "CTB, art. 40, § 2º.",
+      "moduleId": "ctb-03",
+      "chapterId": "ctb-03-cap-03",
+      "set": "lei",
+      "subject": "Farol aceso sem luz de rodagem diurna",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m03-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os usuários das vias terrestres devem abster-se de todo ato que possa constituir perigo ou obstáculo ao trânsito ou causar danos a propriedades públicas, não alcançando esse dever os danos a propriedades privadas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 26, I, manda abster-se de todo ato que possa constituir perigo ou obstáculo \"ou ainda causar danos a propriedades públicas ou privadas\". O dever alcança as propriedades privadas, e não só as públicas.",
+      "lawRef": "CTB, art. 26, I.",
+      "moduleId": "ctb-03",
+      "chapterId": "ctb-03-cap-01",
+      "set": "lei",
+      "subject": "Deveres gerais dos usuários",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m03-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nas vias urbanas, o retorno deve ser feito nos locais determinados por sinalização ou nos locais apropriados, ou ainda em outros locais que ofereçam condições de segurança e fluidez, observadas as características da via e do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 39 admite a operação de retorno \"nos locais para isto determinados, quer por meio de sinalização, quer pela existência de locais apropriados, ou, ainda, em outros locais que ofereçam condições de segurança e fluidez\", observadas as características da via, do veículo, do clima e da movimentação de pedestres e ciclistas.",
+      "lawRef": "CTB, art. 39.",
+      "moduleId": "ctb-03",
+      "chapterId": "ctb-03-cap-03",
+      "set": "lei",
+      "subject": "Retorno em vias urbanas",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m03-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os veículos prestadores de serviços de utilidade pública, quando em atendimento na via, gozam de livre parada e estacionamento no local, desde que devidamente sinalizados e identificados na forma estabelecida pelo órgão executivo de trânsito com circunscrição.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 29, VIII, diz \"devendo estar identificados na forma estabelecida pelo CONTRAN\". A identificação dos veículos de utilidade pública é fixada pelo CONTRAN, e não pelo órgão executivo de trânsito com circunscrição sobre a via.",
+      "lawRef": "CTB, art. 29, VIII.",
+      "moduleId": "ctb-03",
+      "chapterId": "ctb-03-cap-02",
+      "set": "lei",
+      "subject": "Veículos de utilidade pública",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m03-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O condutor manterá acesas, em qualquer horário, as luzes de posição quando o veículo estiver parado para fins de embarque ou desembarque de passageiros e carga ou descarga de mercadorias.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 40, VII, determina: \"o condutor manterá acesas, à noite, as luzes de posição quando o veículo estiver parado para fins de embarque ou desembarque de passageiros e carga ou descarga de mercadorias\". A obrigação é noturna, não em qualquer horário.",
+      "lawRef": "CTB, art. 40, VII.",
+      "moduleId": "ctb-03",
+      "chapterId": "ctb-03-cap-03",
+      "set": "lei",
+      "subject": "Luzes de posição em parada",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m03-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A troca intermitente de luz baixa e alta, por curto período, só pode ser usada para indicar a intenção de ultrapassar o veículo à frente ou para indicar risco à segurança dos veículos que circulam em sentido contrário.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 40, III, restringe essa troca de luzes, usada para advertir outros motoristas, que \"só poderá ser utilizada para indicar a intenção de ultrapassar o veículo que segue à frente ou para indicar a existência de risco à segurança para os veículos que circulam no sentido contrário\".",
+      "lawRef": "CTB, art. 40, III.",
+      "moduleId": "ctb-03",
+      "chapterId": "ctb-03-cap-03",
+      "set": "lei",
+      "subject": "Troca de luz baixa e alta",
+      "difficulty": "intermediário"
     }
   ];

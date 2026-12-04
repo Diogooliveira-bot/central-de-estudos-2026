@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Conversão à direita com sinal vermelho",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m04-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Onde não existir sinalização regulamentadora, a velocidade máxima nas vias urbanas é de oitenta km/h nas vias de trânsito rápido, sessenta nas arteriais, cinquenta nas coletoras e trinta nas locais.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 61, § 1º, I, fixa: \"oitenta quilômetros por hora, nas vias de trânsito rápido\", \"sessenta quilômetros por hora, nas vias arteriais\", \"quarenta quilômetros por hora, nas vias coletoras\" e \"trinta quilômetros por hora, nas vias locais\". O valor trocado é o das coletoras, que é de 40 km/h.",
+      "lawRef": "CTB, art. 61, § 1º, I, \"a\" a \"d\".",
+      "moduleId": "ctb-04",
+      "chapterId": "ctb-04-cap-05",
+      "set": "lei",
+      "subject": "Velocidade padrão em vias urbanas",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m04-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nas vias providas de acostamento, os veículos parados, estacionados ou em operação de carga ou descarga devem estar situados fora da pista de rolamento.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 48, § 1º, dispõe: \"Nas vias providas de acostamento, os veículos parados, estacionados ou em operação de carga ou descarga deverão estar situados fora da pista de rolamento\". A regra alcança as três situações, inclusive a carga e descarga, e não apenas o estacionamento.",
+      "lawRef": "CTB, art. 48, § 1º.",
+      "moduleId": "ctb-04",
+      "chapterId": "ctb-04-cap-02",
+      "set": "lei",
+      "subject": "Veículo parado em via com acostamento",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m04-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A circulação de bicicletas nos passeios somente é permitida desde que autorizada e devidamente sinalizada pelo órgão ou entidade com circunscrição sobre a via.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 59 prevê: \"Desde que autorizado e devidamente sinalizado pelo órgão ou entidade com circunscrição sobre a via, será permitida a circulação de bicicletas nos passeios\". A permissão depende de dois requisitos cumulativos, autorização e sinalização, e não é regra geral.",
+      "lawRef": "CTB, art. 59.",
+      "moduleId": "ctb-04",
+      "chapterId": "ctb-04-cap-05",
+      "set": "lei",
+      "subject": "Bicicletas nos passeios",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m04-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A autoridade de trânsito com circunscrição sobre a via poderá autorizar a circulação de bicicletas no sentido contrário ao fluxo dos veículos automotores, desde que dotado o trecho com ciclovia.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 58, parágrafo único, exige que o trecho seja \"dotado com ciclofaixa\" para a autorização do sentido contrário ao fluxo dos veículos automotores. A palavra trocada foi ciclofaixa por ciclovia.",
+      "lawRef": "CTB, art. 58, parágrafo único.",
+      "moduleId": "ctb-04",
+      "chapterId": "ctb-04-cap-05",
+      "set": "lei",
+      "subject": "Bicicletas em sentido contrário",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m04-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Quando a faixa da direita for destinada ao uso exclusivo de outro tipo de veículo, os ciclomotores devem circular pela faixa mais à esquerda da via, que comporte duas ou mais faixas de trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 57, parágrafo único, determina que os ciclomotores \"deverão circular pela faixa adjacente à da direita\". Eles ocupam a faixa vizinha à direita exclusiva, e não a mais à esquerda.",
+      "lawRef": "CTB, art. 57, parágrafo único.",
+      "moduleId": "ctb-04",
+      "chapterId": "ctb-04-cap-04",
+      "set": "lei",
+      "subject": "Ciclomotores com faixa direita exclusiva",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m04-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O estacionamento dos veículos sem abandono do condutor poderá ser feito somente nos locais previstos no CTB ou naqueles regulamentados por sinalização específica.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 48, § 3º, diz: \"O estacionamento dos veículos sem abandono do condutor poderá ser feito somente nos locais previstos neste Código ou naqueles regulamentados por sinalização específica.\" A ausência do condutor não afasta a necessidade de local permitido.",
+      "lawRef": "CTB, art. 48, § 3º.",
+      "moduleId": "ctb-04",
+      "chapterId": "ctb-04-cap-02",
+      "set": "lei",
+      "subject": "Estacionamento sem abandono do condutor",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m04-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O embarque e o desembarque devem ocorrer sempre do lado da calçada, inclusive para o condutor.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 49, parágrafo único, estabelece: \"O embarque e o desembarque devem ocorrer sempre do lado da calçada, exceto para o condutor.\" O condutor fica de fora da regra, por ocupar o lado da pista.",
+      "lawRef": "CTB, art. 49, parágrafo único.",
+      "moduleId": "ctb-04",
+      "chapterId": "ctb-04-cap-02",
+      "set": "lei",
+      "subject": "Embarque e desembarque",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m04-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Ao aproximar-se de qualquer tipo de cruzamento, o condutor deve demonstrar prudência especial, em velocidade moderada, de modo a deter o veículo com segurança para dar passagem a pedestre e a veículos com direito de preferência.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 44 impõe, \"ao aproximar-se de qualquer tipo de cruzamento\", prudência especial e velocidade moderada para \"deter seu veículo com segurança para dar passagem a pedestre e a veículos que tenham o direito de preferência\". A expressão \"qualquer tipo\" afasta a restrição a cruzamentos não sinalizados.",
+      "lawRef": "CTB, art. 44.",
+      "moduleId": "ctb-04",
+      "chapterId": "ctb-04-cap-07",
+      "set": "lei",
+      "subject": "Aproximação de cruzamentos",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m04-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os animais que circularem pela pista de rolamento devem ser mantidos junto ao eixo da pista, e os rebanhos devem ser divididos em grupos de tamanho moderado, separados por espaços suficientes para não obstruir o trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 53, II, prevê que os animais na pista de rolamento \"deverão ser mantidos junto ao bordo da pista\". A divisão dos rebanhos em grupos moderados (inciso I) está correta; o erro é o eixo, no lugar do bordo.",
+      "lawRef": "CTB, art. 53, I e II.",
+      "moduleId": "ctb-04",
+      "chapterId": "ctb-04-cap-03",
+      "set": "lei",
+      "subject": "Animais na pista de rolamento",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m04-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Sempre que for necessária a imobilização temporária de veículo no leito viário, em situação de emergência, deve ser providenciada a imediata sinalização de advertência, na forma estabelecida pelo CONTRAN.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 46 determina que, em situação de emergência, \"deverá ser providenciada a imediata sinalização de advertência, na forma estabelecida pelo CONTRAN\". Dois pontos cobráveis: a sinalização é imediata e sua forma é fixada pelo CONTRAN, e não pelo órgão com circunscrição sobre a via.",
+      "lawRef": "CTB, art. 46.",
+      "moduleId": "ctb-04",
+      "chapterId": "ctb-04-cap-02",
+      "set": "lei",
+      "subject": "Imobilização em situação de emergência",
+      "difficulty": "difícil"
     }
   ];

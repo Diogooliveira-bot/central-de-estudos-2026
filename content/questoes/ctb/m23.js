@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Violação do cronotacógrafo",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m23-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O cinto de segurança é equipamento obrigatório dos veículos, com exceção dos veículos destinados ao transporte de passageiros em percursos em que seja permitido viajar em pé.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 105, I, do CTB prevê: \"cinto de segurança, conforme regulamentação específica do CONTRAN, com exceção dos veículos destinados ao transporte de passageiros em percursos em que seja permitido viajar em pé\". A dispensa depende do percurso em que se permite viajar em pé.",
+      "lawRef": "CTB, art. 105, I.",
+      "moduleId": "ctb-23",
+      "chapterId": "ctb-23-cap-01",
+      "set": "lei",
+      "subject": "Cinto de segurança e exceção",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m23-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo a Resolução CONTRAN nº 993/2023, regulamentação específica do CONTRAN deve indicar os equipamentos obrigatórios para circulação dos veículos inacabados ou incompletos e dos equipamentos de mobilidade individual autopropelidos e bicicletas com motor elétrico auxiliar.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 4º da Resolução 993/2023 estabelece: \"Regulamentação específica do CONTRAN deve indicar os equipamentos obrigatórios para circulação dos seguintes veículos: I - inacabados ou incompletos; e II - equipamento de mobilidade individual autopropelidos e bicicletas com motor elétrico auxiliar.\" O Anexo I da resolução não os esgota.",
+      "lawRef": "Resolução CONTRAN nº 993/2023, art. 4º, I e II.",
+      "moduleId": "ctb-23",
+      "chapterId": "ctb-23-cap-01",
+      "set": "lei",
+      "subject": "Equipamentos para outros veículos",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m23-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pela Resolução CONTRAN nº 993/2023, os proprietários ou condutores cujos veículos circularem em vias públicas desprovidos dos requisitos nela estabelecidos ficam sujeitos às penalidades constantes no art. 232 do CTB, no que couber.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 8º da Resolução 993/2023 diz que ficam sujeitos \"às penalidades constantes no art. 230 do CTB, no que couber, respeitadas as exceções e situações particulares previstas nesta Resolução\". O art. 232 trata de conduzir veículo sem os documentos de porte obrigatório, e não de equipamentos.",
+      "lawRef": "Resolução CONTRAN nº 993/2023, art. 8º.",
+      "moduleId": "ctb-23",
+      "chapterId": "ctb-23-cap-01",
+      "set": "lei",
+      "subject": "Sanção por falta de equipamentos",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m23-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O dispositivo luminoso de identificação dos veículos tipo táxi terá dimensões máximas de 30 cm de comprimento por 10 cm de altura e não poderá ser na cor vermelha.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O parágrafo único do art. 12 da Resolução 970/2022 prevê: \"O dispositivo luminoso de que trata o caput terá dimensões máximas de 25 cm de comprimento por 10 cm de altura e não poderá ser na cor vermelha.\" O comprimento máximo é de 25 cm.",
+      "lawRef": "Resolução CONTRAN nº 970/2022, art. 12, parágrafo único.",
+      "moduleId": "ctb-23",
+      "chapterId": "ctb-23-cap-02",
+      "set": "lei",
+      "subject": "Dispositivo luminoso do táxi",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m23-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Fica proibido o acionamento do dispositivo luminoso dos veículos prestadores de serviço de utilidade pública durante o deslocamento, exceto no caso dos veículos destinados à manutenção e reparo de redes de energia elétrica.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O parágrafo único do art. 7º da Resolução 970/2022 proíbe o acionamento durante o deslocamento, \"exceto nos casos previstos nos incisos III, V e VI do § 1º do art. 6º\": guindastes, guinchos ou plataformas de socorro veicular, escolta de cargas superdimensionadas e recolhimento de lixo a serviço da Administração Pública. Os veículos de redes de energia (inciso I) não estão na exceção.",
+      "lawRef": "Resolução CONTRAN nº 970/2022, art. 7º, parágrafo único, c/c art. 6º, § 1º, III, V e VI.",
+      "moduleId": "ctb-23",
+      "chapterId": "ctb-23-cap-02",
+      "set": "lei",
+      "subject": "Acionamento da lanterna âmbar em deslocamento",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m23-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A substituição de lâmpadas originais dos sistemas de iluminação ou sinalização por outras de potência ou tecnologia diferentes somente pode ocorrer se o uso dessas lâmpadas estiver previsto em manual ou literatura oficial do fabricante do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 11 da Resolução 970/2022 dispõe que a substituição ou a instalação de novos dispositivos \"somente pode ocorrer se o uso dessas lâmpadas estiver previsto em manual ou literatura oficial do fabricante do veículo\". O parâmetro é o documento do fabricante.",
+      "lawRef": "Resolução CONTRAN nº 970/2022, art. 11.",
+      "moduleId": "ctb-23",
+      "chapterId": "ctb-23-cap-02",
+      "set": "lei",
+      "subject": "Troca de lâmpadas originais",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m23-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A troca de luz baixa e alta, de forma intermitente e por curto período de tempo, só poderá ser utilizada para indicar a intenção de ultrapassar o veículo que segue à frente ou para advertir sobre a presença de fiscalização de trânsito adiante.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 40, III, do CTB admite o sinal \"só poderá ser utilizada para indicar a intenção de ultrapassar o veículo que segue à frente ou para indicar a existência de risco à segurança para os veículos que circulam no sentido contrário\". Não há previsão para advertir sobre fiscalização.",
+      "lawRef": "CTB, art. 40, III.",
+      "moduleId": "ctb-23",
+      "chapterId": "ctb-23-cap-02",
+      "set": "lei",
+      "subject": "Luz alta e baixa intermitente",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m23-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nas operações de fiscalização do cronotacógrafo, o agente fiscalizador deverá identificar-se e assinar o verso do disco ou fita diagrama, bem como mencionar o local, a data e o horário em que ocorreu a fiscalização.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 6º, § 2º, da Resolução 938/2022 determina: \"o agente fiscalizador deverá identificar-se e assinar o verso do disco ou fita diagrama, bem como mencionar o local, a data e o horário em que ocorreu a fiscalização\". O verso do disco ou fita é o campo exigido.",
+      "lawRef": "Resolução CONTRAN nº 938/2022, art. 6º, § 2º.",
+      "moduleId": "ctb-23",
+      "chapterId": "ctb-23-cap-03",
+      "set": "lei",
+      "subject": "Assinatura do agente no disco",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m23-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para a apuração dos períodos de trabalho e de repouso diário dos condutores, a autoridade competente utilizará as informações do cronotacógrafo sobre tempo de movimentação e interrupções, data e hora de início da operação, identificação do veículo e identificação dos condutores.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O parágrafo único do art. 3º da Resolução 938/2022 prevê que a autoridade \"utilizará as informações previstas nos incisos III, IV, V e VI\": tempo de movimentação e interrupções, data e hora de início da operação, identificação do veículo e dos condutores. Velocidade e distância (incisos I e II) ficam de fora.",
+      "lawRef": "Resolução CONTRAN nº 938/2022, art. 3º, parágrafo único.",
+      "moduleId": "ctb-23",
+      "chapterId": "ctb-23-cap-03",
+      "set": "lei",
+      "subject": "Dados para jornada do condutor",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m23-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo a Resolução CONTRAN nº 938/2022, a inobservância de suas disposições constitui infração de trânsito prevista no art. 238 e nos incisos IX, X e XII do art. 230 do CTB, sem excluir outras penalidades.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 10 da Resolução 938/2022 diz que a inobservância constitui infração \"prevista no art. 238 e nos incisos IX, X e XIV do art. 230 do CTB\". O inciso XIV é o do registrador viciado ou defeituoso; o XII trata de equipamento ou acessório proibido.",
+      "lawRef": "Resolução CONTRAN nº 938/2022, art. 10, caput.",
+      "moduleId": "ctb-23",
+      "chapterId": "ctb-23-cap-03",
+      "set": "lei",
+      "subject": "Infrações da resolução do cronotacógrafo",
+      "difficulty": "difícil"
     }
   ];

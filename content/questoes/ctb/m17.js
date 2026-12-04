@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Reciclagem e avaliação psicológica",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m17-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O embarcador é responsável pela infração de excesso de peso nos eixos ou no peso bruto total quando, simultaneamente, for o único remetente da carga e o peso declarado na nota fiscal, fatura ou manifesto for superior àquele aferido.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O § 4º do art. 257 diz que o embarcador responde “quando simultaneamente for o único remetente da carga e o peso declarado na nota fiscal, fatura ou manifesto for inferior àquele aferido”. A responsabilidade surge quando o declarado é inferior ao aferido, não superior.",
+      "lawRef": "CTB, art. 257, § 4º.",
+      "moduleId": "ctb-17",
+      "chapterId": "ctb-17-cap-01",
+      "set": "lei",
+      "subject": "Embarcador e peso declarado",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m17-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O transportador é o responsável pela infração relativa ao transporte de carga com excesso de peso nos eixos ou quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 257, § 5º: “O transportador é o responsável pela infração relativa ao transporte de carga com excesso de peso nos eixos ou quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total.” O § 6º trata da responsabilidade solidária pelo peso bruto total declarado a maior.",
+      "lawRef": "CTB, art. 257, § 5º.",
+      "moduleId": "ctb-17",
+      "chapterId": "ctb-17-cap-01",
+      "set": "lei",
+      "subject": "Responsabilidade do transportador",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m17-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Incorre na infração prevista no inciso II do art. 162 o condutor que, notificado da penalidade de suspensão do direito de dirigir por excesso de pontos ou por infração com essa penalidade específica, dirigir veículo automotor em via pública.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 261, § 9º dispõe: “Incorrerá na infração prevista no inciso II do art. 162 o condutor que, notificado da penalidade de que trata este artigo, dirigir veículo automotor em via pública.” A infração do art. 162, II é gravíssima, com multa (três vezes).",
+      "lawRef": "CTB, art. 261, § 9º; art. 162, II.",
+      "moduleId": "ctb-17",
+      "chapterId": "ctb-17-cap-02",
+      "set": "lei",
+      "subject": "Dirigir após notificação da suspensão",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m17-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O principal condutor somente é excluído do Renavam mediante requerimento do proprietário do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O § 11 do art. 257 lista três hipóteses: “I - quando houver transferência de propriedade do veículo; II - mediante requerimento próprio ou do proprietário do veículo; III - a partir da indicação de outro principal condutor”. O requerimento pode ser do próprio condutor.",
+      "lawRef": "CTB, art. 257, § 11.",
+      "moduleId": "ctb-17",
+      "chapterId": "ctb-17-cap-01",
+      "set": "lei",
+      "subject": "Exclusão do principal condutor",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m17-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na suspensão do direito de dirigir por infração que preveja de forma específica essa penalidade, o prazo é de 2 a 8 meses, exceto se o dispositivo infracional fixar prazo próprio, e, na reincidência em 12 meses, de 8 a 24 meses.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 261, § 1º, II fixa “de 2 (dois) a 8 (oito) meses, exceto para as infrações com prazo descrito no dispositivo infracional, e, no caso de reincidência no período de 12 (doze) meses, de 8 (oito) a 18 (dezoito) meses”. O teto na reincidência é 18 meses.",
+      "lawRef": "CTB, art. 261, § 1º, II.",
+      "moduleId": "ctb-17",
+      "chapterId": "ctb-17-cap-02",
+      "set": "lei",
+      "subject": "Suspensão por infração específica: prazo",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m17-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Quando a infração for cometida com veículo licenciado no exterior, em trânsito no território nacional, a multa deverá ser paga antes de sua saída do País, respeitado o princípio de reciprocidade.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 260, § 4º: “Quando a infração for cometida com veículo licenciado no exterior, em trânsito no território nacional, a multa respectiva deverá ser paga antes de sua saída do País, respeitado o princípio de reciprocidade.” O pagamento é condição prévia à saída do País.",
+      "lawRef": "CTB, art. 260, § 4º.",
+      "moduleId": "ctb-17",
+      "chapterId": "ctb-17-cap-01",
+      "set": "lei",
+      "subject": "Multa de veículo licenciado no exterior",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m17-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A cassação do documento de habilitação dar-se-á no caso de reincidência, no prazo de doze meses, das infrações previstas no inciso I do art. 162 e nos arts. 163, 164, 165, 173, 174 e 175.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 263, II alcança a reincidência “das infrações previstas no inciso III do art. 162 e nos arts. 163, 164, 165, 173, 174 e 175”. O inciso é o III (categoria diferente), e não o I (sem habilitação).",
+      "lawRef": "CTB, art. 263, II.",
+      "moduleId": "ctb-17",
+      "chapterId": "ctb-17-cap-02",
+      "set": "lei",
+      "subject": "Reincidência e cassação",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m17-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O infrator será submetido a curso de reciclagem quando se envolver em sinistro grave para o qual haja contribuído, desde que exista processo judicial a respeito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 268, III prevê o curso de reciclagem “quando se envolver em sinistro grave para o qual haja contribuído, independentemente de processo judicial”. O erro é exigir processo judicial: a lei dispensa esse requisito.",
+      "lawRef": "CTB, art. 268, III.",
+      "moduleId": "ctb-17",
+      "chapterId": "ctb-17-cap-03",
+      "set": "lei",
+      "subject": "Curso de reciclagem por sinistro grave",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m17-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O motorista que exerce atividade remunerada ao veículo e opta pelo curso preventivo de reciclagem, ao atingir 30 pontos em 12 meses, não poderá fazer nova opção no período de 12 meses.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 261, § 7º: “O motorista que optar pelo curso previsto no § 5º não poderá fazer nova opção no período de 12 (doze) meses.” O curso é facultado ao atingir 30 pontos e, concluído, elimina os pontos (§ 6º).",
+      "lawRef": "CTB, art. 261, §§ 5º a 7º.",
+      "moduleId": "ctb-17",
+      "chapterId": "ctb-17-cap-02",
+      "set": "lei",
+      "subject": "Nova opção pelo curso preventivo",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m17-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Após a abertura do cadastro no RNPC, que depende de autorização prévia e expressa do potencial cadastrado, a anotação de informação independe de autorização e de comunicação ao cadastrado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 268-A, § 2º: “A abertura de cadastro requer autorização prévia e expressa do potencial cadastrado.” § 3º: “Após a abertura do cadastro, a anotação de informação no RNPC independe de autorização e de comunicação ao cadastrado.”",
+      "lawRef": "CTB, art. 268-A, §§ 2º e 3º.",
+      "moduleId": "ctb-17",
+      "chapterId": "ctb-17-cap-03",
+      "set": "lei",
+      "subject": "RNPC: anotação de informações",
+      "difficulty": "intermediário"
     }
   ];

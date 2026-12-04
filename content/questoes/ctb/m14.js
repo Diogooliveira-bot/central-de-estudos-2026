@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Socorro solicitado pela autoridade",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m14-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Dirigir com a CNH cassada ou com suspensão do direito de dirigir é infração gravíssima punida com multa (duas vezes), recolhimento do documento de habilitação e retenção do veículo até a apresentação de condutor habilitado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 162, II prevê, para dirigir com a habilitação “cassada ou com suspensão do direito de dirigir”, “Penalidade - multa (três vezes)”, com recolhimento do documento e retenção do veículo. A multa em dobro (duas vezes) é a do inciso III, categoria diferente.",
+      "lawRef": "CTB, art. 162, II.",
+      "moduleId": "ctb-14",
+      "chapterId": "ctb-14-cap-01",
+      "set": "lei",
+      "subject": "CNH cassada ou suspensa: multa",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m14-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Dirigir sem usar as lentes corretoras de visão, o aparelho auxiliar de audição, a prótese física ou as adaptações do veículo impostas na concessão ou renovação da licença é infração gravíssima, com retenção do veículo até o saneamento da irregularidade ou apresentação de condutor habilitado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 162, VI: “Infração - gravíssima; Penalidade - multa; Medida administrativa - retenção do veículo até o saneamento da irregularidade ou apresentação de condutor habilitado.” A retenção tem duas saídas alternativas, ao contrário de outros incisos, que só pedem condutor habilitado.",
+      "lawRef": "CTB, art. 162, VI.",
+      "moduleId": "ctb-14",
+      "chapterId": "ctb-14-cap-01",
+      "set": "lei",
+      "subject": "Lentes corretoras e adaptações",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m14-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nas infrações do art. 163 (entregar a direção do veículo a pessoa nas condições do art. 162), a medida administrativa é a prevista no inciso III do art. 162, isto é, retenção do veículo até a apresentação de condutor habilitado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 163 dispõe: “Infração - as mesmas previstas no artigo anterior; Penalidade - as mesmas previstas no artigo anterior; Medida administrativa - a mesma prevista no inciso III do artigo anterior.” Só a infração e a penalidade acompanham o art. 162; a medida é uma só, a do inciso III.",
+      "lawRef": "CTB, art. 163.",
+      "moduleId": "ctb-14",
+      "chapterId": "ctb-14-cap-01",
+      "set": "lei",
+      "subject": "Medida administrativa do art. 163",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m14-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Quem se recusa a ser submetido a teste, exame clínico, perícia ou outro procedimento que permita certificar influência de álcool tem a multa do art. 165-A aplicada em dobro em caso de reincidência no período de até 24 meses.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O parágrafo único do art. 165-A prevê: “Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de até 12 (doze) meses.” O prazo da reincidência é de 12 meses, não 24. A multa-base é de dez vezes, com suspensão por 12 meses.",
+      "lawRef": "CTB, art. 165-A, parágrafo único.",
+      "moduleId": "ctb-14",
+      "chapterId": "ctb-14-cap-02",
+      "set": "lei",
+      "subject": "Reincidência na recusa ao teste",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m14-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na infração de promover, na via, competição, eventos organizados ou exibição de perícia em manobra de veículo sem permissão da autoridade de trânsito, as penalidades são aplicáveis aos promotores e aos condutores participantes.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 174, § 1º dispõe: “As penalidades são aplicáveis aos promotores e aos condutores participantes.” O caput prevê multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo; a multa dobra na reincidência em 12 meses (§ 2º).",
+      "lawRef": "CTB, art. 174, caput e § 1º.",
+      "moduleId": "ctb-14",
+      "chapterId": "ctb-14-cap-04",
+      "set": "lei",
+      "subject": "Promotores e participantes de competição",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m14-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A infração do art. 178, de deixar de adotar providências para remover o veículo do local quando necessária tal medida para assegurar a segurança e a fluidez do trânsito, aplica-se ao condutor envolvido em sinistro com vítima.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 178 pune “deixar o condutor envolvido em sinistro sem vítima de adotar providências para remover o veículo do local, quando necessária tal medida para assegurar a segurança e a fluidez do trânsito: Infração - média; Penalidade - multa”. Com vítima, aplica-se o art. 176, IV, que exige determinação da autoridade.",
+      "lawRef": "CTB, art. 178.",
+      "moduleId": "ctb-14",
+      "chapterId": "ctb-14-cap-04",
+      "set": "lei",
+      "subject": "Sinistro sem vítima: remoção do veículo",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m14-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Utilizar-se de veículo para demonstrar ou exibir manobra perigosa, mediante arrancada brusca, derrapagem ou frenagem com deslizamento ou arrastamento de pneus, sujeita o infrator a multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 175: “Infração - gravíssima; Penalidade - multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo; Medida administrativa - recolhimento do documento de habilitação e remoção do veículo.” As três penalidades são cumulativas, e a multa dobra na reincidência em 12 meses.",
+      "lawRef": "CTB, art. 175.",
+      "moduleId": "ctb-14",
+      "chapterId": "ctb-14-cap-04",
+      "set": "lei",
+      "subject": "Manobra perigosa: arrancada e derrapagem",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m14-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O art. 166 pune confiar ou entregar a direção de veículo a pessoa não habilitada que, por seu estado físico ou psíquico, não esteja em condições de dirigi-lo com segurança.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 166 se refere a “pessoa que, mesmo habilitada, por seu estado físico ou psíquico, não estiver em condições de dirigi-lo com segurança”. O tipo pressupõe pessoa habilitada; a entrega a quem não tem habilitação é tratada nos arts. 162 e 163.",
+      "lawRef": "CTB, art. 166.",
+      "moduleId": "ctb-14",
+      "chapterId": "ctb-14-cap-03",
+      "set": "lei",
+      "subject": "Entrega a pessoa habilitada sem condições",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m14-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Incorre na infração do art. 176 o condutor envolvido em sinistro com vítima que deixa de adotar providências para remover o veículo do local, ainda que a remoção não tenha sido determinada por policial ou agente da autoridade de trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 176, IV pune deixar “de adotar providências para remover o veículo do local, quando determinadas por policial ou agente da autoridade de trânsito”. A determinação da autoridade é elemento do tipo; sem ela, o inciso IV não se aplica.",
+      "lawRef": "CTB, art. 176, IV.",
+      "moduleId": "ctb-14",
+      "chapterId": "ctb-14-cap-04",
+      "set": "lei",
+      "subject": "Providências para remover o veículo",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m14-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Fazer ou deixar que se faça reparo em veículo na via pública é infração grave, com remoção do veículo, quando em pista de rolamento de rodovias e vias de trânsito rápido; nas demais vias, é infração leve, sem medida administrativa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 179 pune o reparo na via, “salvo nos casos de impedimento absoluto de sua remoção e em que o veículo esteja devidamente sinalizado”. Inciso I, rodovias e vias de trânsito rápido: “Infração - grave; ... remoção do veículo”. Inciso II, “nas demais vias: Infração - leve; Penalidade - multa”.",
+      "lawRef": "CTB, art. 179, I e II.",
+      "moduleId": "ctb-14",
+      "chapterId": "ctb-14-cap-04",
+      "set": "lei",
+      "subject": "Reparo na via: rodovia x demais vias",
+      "difficulty": "difícil"
     }
   ];

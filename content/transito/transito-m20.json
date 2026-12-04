@@ -569,8 +569,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m20-ll-01",
+        "moduleId": "ctb-20",
+        "chapterId": "ctb-20-cap-01",
+        "subject": "Fixação da pena-base",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Nos crimes de trânsito, o juiz fixará a pena-base segundo as diretrizes do art. 59 do Código Penal, dando especial atenção à culpabilidade do agente e às circunstâncias e consequências do crime.",
+        "answer": true,
+        "comment": "Certo. O art. 291, § 4º, determina: \"O juiz fixará a pena-base segundo as diretrizes previstas no art. 59 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), dando especial atenção à culpabilidade do agente e às circunstâncias e consequências do crime.\" Os três elementos destacados são exatamente esses.",
+        "legalBasis": "CTB, art. 291, § 4º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 291, § 4º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m20-ll-02",
+        "moduleId": "ctb-20",
+        "chapterId": "ctb-20-cap-01",
+        "subject": "Recurso contra a medida cautelar",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Da decisão que decretar a suspensão ou a medida cautelar de proibição de obter a habilitação, ou da que indeferir o requerimento do Ministério Público, caberá recurso em sentido estrito, sem efeito suspensivo.",
+        "answer": true,
+        "comment": "Certo. O parágrafo único do art. 294 diz: \"Da decisão que decretar a suspensão ou a medida cautelar, ou da que indeferir o requerimento do Ministério Público, caberá recurso em sentido estrito, sem efeito suspensivo.\" O detalhe é que o recurso cabe contra as duas decisões, e sem efeito suspensivo.",
+        "legalBasis": "CTB, art. 294, parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 294, parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m20-ll-03",
+        "moduleId": "ctb-20",
+        "chapterId": "ctb-20-cap-03",
+        "subject": "Direção sem habilitação e direito cassado",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Comete o crime do art. 309 quem dirige veículo automotor, em via pública, sem a devida Permissão para Dirigir ou Habilitação ou, ainda, se suspenso o direito de dirigir, gerando perigo de dano, com pena de detenção de seis meses a um ano, ou multa.",
+        "answer": false,
+        "comment": "Errado. O art. 309 tipifica: \"Dirigir veículo automotor, em via pública, sem a devida Permissão para Dirigir ou Habilitação ou, ainda, se cassado o direito de dirigir, gerando perigo de dano\". O tipo fala em direito \"cassado\"; o condutor com direito \"suspenso\" aparece no art. 310, como destinatário de quem lhe entrega a direção.",
+        "legalBasis": "CTB, art. 309.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 309.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m20-ll-04",
+        "moduleId": "ctb-20",
+        "chapterId": "ctb-20-cap-01",
+        "subject": "Reincidência e suspensão",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Se o réu for reincidente na prática de crime previsto no CTB, o juiz poderá, a seu critério, aplicar a penalidade de suspensão da permissão ou habilitação para dirigir, sem prejuízo das demais sanções penais cabíveis.",
+        "answer": false,
+        "comment": "Errado. O art. 296 estabelece: \"Se o réu for reincidente na prática de crime previsto neste Código, o juiz aplicará a penalidade de suspensão da permissão ou habilitação para dirigir veículo automotor, sem prejuízo das demais sanções penais cabíveis.\" O verbo é imperativo (\"aplicará\"), e não faculdade.",
+        "legalBasis": "CTB, art. 296.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 296.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m20-ll-05",
+        "moduleId": "ctb-20",
+        "chapterId": "ctb-20-cap-01",
+        "subject": "Agravante por dano potencial",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "São circunstâncias que sempre agravam as penalidades dos crimes de trânsito ter o condutor cometido a infração com dano potencial para três ou mais pessoas ou com grande risco de grave dano patrimonial a terceiros.",
+        "answer": false,
+        "comment": "Errado. O art. 298, I, prevê a agravante quando a infração é cometida \"com dano potencial para duas ou mais pessoas ou com grande risco de grave dano patrimonial a terceiros\". O número trocado de duas para três descaracteriza o texto.",
+        "legalBasis": "CTB, art. 298, I.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 298, I.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m20-ll-06",
+        "moduleId": "ctb-20",
+        "chapterId": "ctb-20-cap-02",
+        "subject": "Aumento de pena no homicídio culposo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "No homicídio culposo cometido na direção de veículo automotor, a pena é aumentada de 1/3 à metade se o agente, no exercício de sua profissão ou atividade, estiver conduzindo veículo de transporte de passageiros ou de carga.",
+        "answer": false,
+        "comment": "Errado. O art. 302, § 1º, IV, aumenta a pena se o agente, \"no exercício de sua profissão ou atividade, estiver conduzindo veículo de transporte de passageiros\". O texto não menciona o transporte de carga; o acréscimo é indevido.",
+        "legalBasis": "CTB, art. 302, § 1º, IV.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 302, § 1º, IV.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m20-ll-07",
+        "moduleId": "ctb-20",
+        "chapterId": "ctb-20-cap-02",
+        "subject": "Aumento de pena na lesão culposa",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Na lesão corporal culposa na direção de veículo automotor, aumenta-se a pena de 1/3 à metade se ocorrer qualquer das hipóteses previstas no § 1º do art. 302 do CTB.",
+        "answer": true,
+        "comment": "Certo. O art. 303, § 1º, dispõe: \"Aumenta-se a pena de 1/3 (um terço) à metade, se ocorrer qualquer das hipóteses do § 1º do art. 302.\" A causa de aumento da lesão corporal remete às mesmas hipóteses do homicídio culposo.",
+        "legalBasis": "CTB, art. 303, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 303, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m20-ll-08",
+        "moduleId": "ctb-20",
+        "chapterId": "ctb-20-cap-02",
+        "subject": "Aparelhos para aferição",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para se determinar a alteração da capacidade psicomotora prevista no caput do art. 306, poderá ser empregado qualquer aparelho homologado pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO).",
+        "answer": true,
+        "comment": "Certo. O art. 306, § 4º, estabelece: \"Poderá ser empregado qualquer aparelho homologado pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO - para se determinar o previsto no caput.\" O órgão que homologa o aparelho é o INMETRO.",
+        "legalBasis": "CTB, art. 306, § 4º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 306, § 4º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m20-ll-09",
+        "moduleId": "ctb-20",
+        "chapterId": "ctb-20-cap-03",
+        "subject": "Racha com resultado morte",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Se da prática do crime de racha resultar morte e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena privativa de liberdade é de reclusão de cinco a dez anos, sem prejuízo das outras penas previstas no artigo.",
+        "answer": true,
+        "comment": "Certo. O art. 308, § 2º, prevê, em caso de morte e sem dolo, \"a pena privativa de liberdade é de reclusão de 5 (cinco) a 10 (dez) anos, sem prejuízo das outras penas previstas neste artigo\". Não confundir com o § 1º (lesão grave: reclusão de 3 a 6 anos).",
+        "legalBasis": "CTB, art. 308, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 308, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m20-ll-10",
+        "moduleId": "ctb-20",
+        "chapterId": "ctb-20-cap-03",
+        "subject": "Pena restritiva de direitos",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Para os crimes relacionados nos arts. 302 a 310 do CTB, se o juiz aplicar a substituição da pena privativa de liberdade por restritiva de direitos, esta deverá ser prestação de serviço à comunidade ou a entidades públicas em atividades relacionadas a vítimas de trânsito.",
+        "answer": false,
+        "comment": "Errado. O art. 312-A refere-se aos \"crimes relacionados nos arts. 302 a 312 deste Código\", e não apenas até o art. 310. A substituição, nesses casos, deve ser prestação de serviço à comunidade ou a entidades públicas nas atividades listadas nos incisos I a IV.",
+        "legalBasis": "CTB, art. 312-A, caput.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 312-A, caput.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

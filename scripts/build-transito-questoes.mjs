@@ -1,4 +1,4 @@
-/* Gera o banco de questões de Certo/Errado da biblioteca de Trânsito (disciplina 'ctb') a partir dos JSON-fonte.
+/* Gera o banco de questões de Certo/Errado da biblioteca de Trânsito (disciplina 'ctb') a partir dos JSON-fonte: 10 da Revisão Guiada (rg), 10 do Conteúdo Completo (cc) e 10 de Letra da lei, nível médio (ll).
  * Saída: content/questoes/ctb/mNN.js (lido só pelo servidor; gabarito nunca vai ao navegador) e o bloco de títulos.
  * Não leva auditoria nem datas de revisão para o arquivo servido. Depois rode: npm run questoes:index */
 import fs from 'node:fs';
@@ -14,7 +14,7 @@ for(let n=1;n<=33;n++){
  const code=String(n).padStart(2,'0');
  const source=JSON.parse(fs.readFileSync(path.join(src,`transito-m${code}.json`),'utf8'));
  const list=[];
- for(const [key,prefix] of [['review','rg'],['complete','cc']]){
+ for(const [key,prefix] of [['review','rg'],['complete','cc'],['lei','ll']]){
   const qs=source.questions?.[key];
   if(!Array.isArray(qs)||qs.length!==10)throw new Error(`M${code}: ${key} precisa de 10 questões`);
   qs.forEach((q,i)=>{

@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Omissão da baixa (art. 240)",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m31-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os órgãos com circunscrição sobre a via poderão disponibilizar formulário eletrônico para o registro de acidentes sem vítimas por declaração do próprio cidadão, que, independentemente de validação pela autoridade de trânsito ou seu agente, poderá substituir a lavratura do BAT.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 1º, § 2º, da Resolução 810/2020 permite o formulário, \"o qual mediante validação pela autoridade de trânsito ou seu agente poderá substituir a lavratura do Boletim de Ocorrência de Acidente de Trânsito (BAT)\". A substituição depende da validação, e não ocorre automaticamente.",
+      "lawRef": "Resolução CONTRAN nº 810/2020, art. 1º, § 2º.",
+      "moduleId": "ctb-31",
+      "chapterId": "ctb-31-cap-01",
+      "set": "lei",
+      "subject": "Declaração do cidadão em sinistro sem vítima",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m31-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na avaliação do dano do veículo, consideram-se os danos provocados diretamente pela dinâmica do acidente, os advindos do atendimento ao acidente (como resgate, remoção e desobstrução da via) e outros danos preexistentes, sem relação direta com o acidente, estes últimos identificados adicionalmente no campo observações.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 3º, § 5º, manda considerar \"I - os danos provocados diretamente pela dinâmica do acidente; II - os danos advindos do atendimento ao acidente, tais como resgate, remoção, desobstrução da via, entre outros; e III - outros danos preexistentes\", e o § 6º exige que os preexistentes sejam identificados \"adicionalmente no campo observações do relatório de avarias\".",
+      "lawRef": "Resolução CONTRAN nº 810/2020, art. 3º, §§ 5º e 6º.",
+      "moduleId": "ctb-31",
+      "chapterId": "ctb-31-cap-02",
+      "set": "lei",
+      "subject": "Danos considerados na avaliação",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m31-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O registro da transferência de propriedade de veículo sinistrado para a companhia seguradora ou para empresas privadas de compra e venda de veículos sinistrados deve observar o prazo previsto no § 1º do art. 123 do CTB, que é de trinta dias.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 14, § 5º, da Resolução 810/2020, na redação da Resolução 851/2021, dispõe: \"deve observar o prazo previsto no § 1º do art. 123 do CTB\". O art. 123, § 1º, fixa \"trinta dias\" para as providências na transferência de propriedade. A redação original remetia ao inciso I do art. 123.",
+      "lawRef": "Resolução CONTRAN nº 810/2020, art. 14, § 5º (redação da Resolução nº 851/2021); CTB, art. 123, § 1º.",
+      "moduleId": "ctb-31",
+      "chapterId": "ctb-31-cap-03",
+      "set": "lei",
+      "subject": "Prazo de transferência para seguradora ou empresa",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m31-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Lançada a restrição administrativa à circulação do veículo, o órgão executivo de trânsito do Estado ou do Distrito Federal deve notificar o proprietário no prazo de dez dias úteis, conforme modelo do Anexo VI, informando as providências para a regularização ou a baixa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 6º da Resolução 810/2020 determina: \"Imediatamente após o lançamento da restrição administrativa à circulação do veículo, o órgão executivo de trânsito do Estado ou do Distrito Federal deve notificar o proprietário\". O prazo de dez dias úteis é o do art. 5º, para incluir a restrição, e não o da notificação.",
+      "lawRef": "Resolução CONTRAN nº 810/2020, art. 6º.",
+      "moduleId": "ctb-31",
+      "chapterId": "ctb-31-cap-03",
+      "set": "lei",
+      "subject": "Notificação do proprietário",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m31-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para o desbloqueio de veículo de média monta exige-se o Certificado de Segurança Veicular (CSV), expedido por Instituição Técnica Licenciada (ITL) devidamente licenciada pelo Inmetro e acreditada pelo órgão máximo executivo de trânsito da União.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 7º, § 2º, III, exige CSV expedido por ITL \"devidamente licenciada pelo órgão máximo executivo de trânsito da União e acreditada pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO)\". O enunciado inverteu quem licencia e quem acredita.",
+      "lawRef": "Resolução CONTRAN nº 810/2020, art. 7º, § 2º, III.",
+      "moduleId": "ctb-31",
+      "chapterId": "ctb-31-cap-03",
+      "set": "lei",
+      "subject": "Instituição que expede o CSV",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m31-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O ofício que encaminha ao órgão de registro os danos de média ou grande monta deve conter, de forma visível, o nome e a matrícula da autoridade de trânsito, do agente que o emitiu ou de seu superior hierárquico, sendo dispensável a assinatura se os sistemas permitirem autenticidade dos registros.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 4º, § 2º, prevê que o ofício deve conter \"de forma visível, o nome e a matrícula da autoridade de trânsito, do agente de fiscalização que o emitiu ou de seu superior hierárquico, sendo, dispensável a assinatura se os sistemas permitirem autenticidade dos registros\". A dispensa da assinatura é condicionada.",
+      "lawRef": "Resolução CONTRAN nº 810/2020, art. 4º, § 2º.",
+      "moduleId": "ctb-31",
+      "chapterId": "ctb-31-cap-02",
+      "set": "lei",
+      "subject": "Ofício ao órgão de registro",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m31-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "No recurso de reenquadramento, a requisição de apresentação do veículo para avaliação interrompe o prazo de apreciação e deve ser atendida pelo proprietário no prazo de quinze dias úteis.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 9º, § 3º, dispõe: \"A requisição tratada no § 1º deste artigo interrompe o prazo de apreciação e deve ser atendida pelo proprietário no prazo de 10 (dez) dias úteis\". Os quinze dias úteis são o prazo do órgão para apreciar o recurso (§ 1º).",
+      "lawRef": "Resolução CONTRAN nº 810/2020, art. 9º, § 3º.",
+      "moduleId": "ctb-31",
+      "chapterId": "ctb-31-cap-03",
+      "set": "lei",
+      "subject": "Requisição do veículo no recurso",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m31-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo não impede a baixa do registro do veículo irrecuperável ou destinado à desmontagem.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 126, § 2º, do CTB estabelece: \"A existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo não impede a baixa do registro\". O § 1º ainda transfere a obrigação à seguradora ou ao adquirente do veículo destinado à desmontagem, quando sucederem ao proprietário.",
+      "lawRef": "CTB, art. 126, §§ 1º e 2º.",
+      "moduleId": "ctb-31",
+      "chapterId": "ctb-31-cap-03",
+      "set": "lei",
+      "subject": "Débitos e baixa do registro",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m31-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Atendidas as exigências do art. 9º, I a VI, nos casos de peças e componentes assinalados como \"NA\" é possível o reenquadramento do dano do item e a posterior reavaliação do somatório, inclusive para reenquadramento para \"dano de pequena monta\".",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 9º, § 6º, prevê que, atendidas as exigências dos incisos I ao VI, \"nos casos de itens de peças e componentes assinalados com a opção NA é possível o reenquadramento do dano do item e posterior reavaliação do somatório para a classificação da categoria de monta do veículo, inclusive para reenquadramento para dano de pequena monta\".",
+      "lawRef": "Resolução CONTRAN nº 810/2020, art. 9º, § 6º.",
+      "moduleId": "ctb-31",
+      "chapterId": "ctb-31-cap-03",
+      "set": "lei",
+      "subject": "Itens assinalados como NA no recurso",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m31-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Aplicam-se as disposições da Resolução também aos veículos que sofreram acidentes antes de serem cadastrados, cabendo o envio de ofício com a classificação de danos ao órgão executivo de trânsito do Estado, para bloqueio administrativo no pré-cadastro da BIN.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 11 manda enviar o ofício \"ao órgão máximo executivo de trânsito da União, para bloqueio administrativo no pré-cadastro da BIN\". Como o veículo ainda não tem registro estadual, o destinatário é o órgão máximo executivo da União, e não o órgão do Estado.",
+      "lawRef": "Resolução CONTRAN nº 810/2020, art. 11.",
+      "moduleId": "ctb-31",
+      "chapterId": "ctb-31-cap-02",
+      "set": "lei",
+      "subject": "Acidente anterior ao cadastro do veículo",
+      "difficulty": "intermediário"
     }
   ];

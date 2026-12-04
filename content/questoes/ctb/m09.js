@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Circulação internacional",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m09-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para a expedição do Certificado de Registro de Veículo, o órgão executivo de trânsito consultará o cadastro do RENAVAM e exigirá do proprietário nota fiscal fornecida exclusivamente pelo fabricante do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 122, I, exige \"nota fiscal fornecida pelo fabricante ou revendedor, ou documento equivalente expedido por autoridade competente\". A nota não precisa ser do fabricante, pois o revendedor também a fornece, e há documento equivalente como alternativa.",
+      "lawRef": "CTB, art. 122, I.",
+      "moduleId": "ctb-09",
+      "chapterId": "ctb-09-cap-01",
+      "set": "lei",
+      "subject": "Documentos para o CRV: nota fiscal",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m09-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para a expedição do novo Certificado de Registro de Veículo, quando houver alteração das características originais de fábrica, exige-se comprovante de procedência e justificativa da propriedade dos componentes e agregados adaptados ou montados no veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 124, V, exige \"comprovante de procedência e justificativa da propriedade dos componentes e agregados adaptados ou montados no veículo, quando houver alteração das características originais de fábrica\". Não se confunde com o inciso IV, que trata do certificado de segurança veicular e de emissão de poluentes e ruído.",
+      "lawRef": "CTB, art. 124, V.",
+      "moduleId": "ctb-09",
+      "chapterId": "ctb-09-cap-03",
+      "set": "lei",
+      "subject": "Novo CRV: componentes e agregados",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m09-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na transferência de propriedade em meio eletrônico, o contrato de compra e venda do veículo deverá conter exclusivamente assinaturas eletrônicas qualificadas, na forma da Lei nº 14.063/2020 e das normas do Contran.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 123, § 4º, I, exige que o contrato \"conter as assinaturas eletrônicas qualificadas ou avançadas, na forma da Lei nº 14.063\". São admitidas as duas modalidades; a avançada, conforme o inciso III, é feita em plataforma homologada.",
+      "lawRef": "CTB, art. 123, § 4º, I.",
+      "moduleId": "ctb-09",
+      "chapterId": "ctb-09-cap-02",
+      "set": "lei",
+      "subject": "Assinatura eletrônica na transferência",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m09-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Em caso de mudança de domicílio ou residência do proprietário, a expedição de novo Certificado de Registro de Veículo é obrigatória somente quando ele mudar de Estado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 123, II, torna obrigatório o novo CRV quando \"o proprietário mudar o Município de domicílio ou residência\". O critério é a mudança de Município, e não apenas de Estado.",
+      "lawRef": "CTB, art. 123, II.",
+      "moduleId": "ctb-09",
+      "chapterId": "ctb-09-cap-02",
+      "set": "lei",
+      "subject": "Novo CRV: mudança de Município",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m09-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para a expedição do novo Certificado de Registro de Veículo, exige-se autorização do Ministério das Relações Exteriores no caso de veículo da categoria de missões diplomáticas, de repartições consulares de carreira, de representações de organismos internacionais e de seus integrantes.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 124, VI, exige \"autorização do Ministério das Relações Exteriores, no caso de veículo da categoria de missões diplomáticas, de repartições consulares de carreira, de representações de organismos internacionais e de seus integrantes\".",
+      "lawRef": "CTB, art. 124, VI.",
+      "moduleId": "ctb-09",
+      "chapterId": "ctb-09-cap-03",
+      "set": "lei",
+      "subject": "CRV novo: veículo diplomático",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m09-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para a expedição do novo Certificado de Registro de Veículo, exige-se o Certificado de Segurança Veicular e de emissão de poluentes e ruído em toda transferência de propriedade, ainda que o veículo mantenha as características originais.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 124, IV, exige esse certificado \"quando houver adaptação ou alteração de características do veículo\". A exigência depende da adaptação ou alteração, e não de toda transferência.",
+      "lawRef": "CTB, art. 124, IV.",
+      "moduleId": "ctb-09",
+      "chapterId": "ctb-09-cap-03",
+      "set": "lei",
+      "subject": "CRV novo: certificado de segurança",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m09-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O órgão executivo de trânsito competente só efetuará a baixa do registro após prévia consulta ao cadastro do RENAVAM, e a baixa efetuada deverá ser comunicada, de imediato, ao RENAVAM.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 127 dispõe que o órgão \"só efetuará a baixa do registro após prévia consulta ao cadastro do RENAVAM\" e, no parágrafo único, que efetuada a baixa \"deverá ser esta comunicada, de imediato, ao RENAVAM\".",
+      "lawRef": "CTB, art. 127, caput e parágrafo único.",
+      "moduleId": "ctb-09",
+      "chapterId": "ctb-09-cap-04",
+      "set": "lei",
+      "subject": "Baixa do registro: consulta ao RENAVAM",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m09-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O registro e o licenciamento dos veículos de propulsão humana e dos veículos de tração animal obedecerão à regulamentação estabelecida em legislação municipal do domicílio ou residência de seus proprietários.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 129 estabelece que o registro e o licenciamento desses veículos \"obedecerão à regulamentação estabelecida em legislação municipal do domicílio ou residência de seus proprietários\". A competência é municipal, e não do órgão estadual.",
+      "lawRef": "CTB, art. 129.",
+      "moduleId": "ctb-09",
+      "chapterId": "ctb-09-cap-04",
+      "set": "lei",
+      "subject": "Veículos de propulsão humana e tração animal",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m09-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O registro de contratos de garantias de alienação fiduciária, consórcio, arrendamento mercantil, reserva de domínio ou penhor será realizado no órgão máximo executivo de trânsito da União, por empresas registradoras credenciadas por ele.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 129-B diz que o registro \"será realizado nos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal\", e o parágrafo único prevê credenciamento das empresas registradoras por esses mesmos órgãos estaduais e distrital.",
+      "lawRef": "CTB, art. 129-B, caput e parágrafo único.",
+      "moduleId": "ctb-09",
+      "chapterId": "ctb-09-cap-04",
+      "set": "lei",
+      "subject": "Registro de contratos de garantia",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m09-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As informações recebidas pelo RENAVAM sobre o chassi, o monobloco, os agregados e as características originais do veículo serão repassadas ao órgão executivo de trânsito responsável pelo registro, devendo este comunicar ao RENAVAM tão logo o veículo seja registrado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 125, parágrafo único, dispõe: \"As informações recebidas pelo RENAVAM serão repassadas ao órgão executivo de trânsito responsável pelo registro, devendo este comunicar ao RENAVAM, tão logo seja o veículo registrado\". O fluxo é de ida e volta: o RENAVAM repassa e o órgão de registro comunica o registro.",
+      "lawRef": "CTB, art. 125, parágrafo único.",
+      "moduleId": "ctb-09",
+      "chapterId": "ctb-09-cap-01",
+      "set": "lei",
+      "subject": "RENAVAM: repasse ao órgão de registro",
+      "difficulty": "difícil"
     }
   ];

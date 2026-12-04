@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Validade da credencial física",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m32-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As bicicletas elétricas podem ser dotadas de modo de assistência a pé, função que permite ao condutor ativar a assistência do motor elétrico sem pedalar, com limite de velocidade de até 6 km/h.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 2º, § 4º, da Resolução 996/2023 dispõe: \"As bicicletas elétricas podem ser dotadas de modo de assistência a pé, função que permite ao condutor ativar a assistência do motor elétrico sem pedalar, com um limite de velocidade de até 6 km/h\". É a única hipótese de motor sem pedalar, e tem teto de 6 km/h.",
+      "lawRef": "Resolução CONTRAN nº 996/2023, art. 2º, § 4º.",
+      "moduleId": "ctb-32",
+      "chapterId": "ctb-32-cap-01",
+      "set": "lei",
+      "subject": "Modo de assistência a pé",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m32-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Quando o veículo estiver imobilizado na via, a viseira do capacete pode ser totalmente levantada somente se a parada decorrer de semáforo ou de congestionamento, devendo ser restabelecida à posição frontal aos olhos quando o veículo for colocado em movimento.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 4º, § 3º, I, da Resolução 940/2022 prevê que, \"quando o veículo estiver imobilizado na via, independentemente do motivo, a viseira pode ser totalmente levantada, devendo ser imediatamente restabelecida à posição frontal aos olhos quando o veículo for colocado em movimento\". A norma não limita o motivo da parada.",
+      "lawRef": "Resolução CONTRAN nº 940/2022, art. 4º, § 3º, I.",
+      "moduleId": "ctb-32",
+      "chapterId": "ctb-32-cap-01",
+      "set": "lei",
+      "subject": "Viseira com veículo imobilizado",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m32-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para circular em vias públicas, o quadriciclo deve ser conduzido por pessoa habilitada na categoria A ou na categoria B da Carteira Nacional de Habilitação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 9º, II, da Resolução 1.022/2026 exige \"condução por pessoa habilitada na categoria B da Carteira Nacional de Habilitação\". O art. 14, II, ainda remete ao art. 162, III, do CTB para o condutor \"habilitado somente na categoria A\".",
+      "lawRef": "Resolução CONTRAN nº 1.022/2026, art. 9º, II, e art. 14, II.",
+      "moduleId": "ctb-32",
+      "chapterId": "ctb-32-cap-01",
+      "set": "lei",
+      "subject": "Categoria de habilitação do quadriciclo",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m32-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os requisitos de fiscalização relativos ao dispositivo retrorrefletivo nas partes laterais e traseira do capacete e ao selo ou etiqueta de conformidade do Inmetro aplicam-se aos capacetes fabricados a partir de 1º de agosto de 2007.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O parágrafo único do art. 3º da Resolução 940/2022 estabelece: \"Os requisitos descritos nos incisos III e IV aplicam-se aos capacetes fabricados a partir de 1º de agosto de 2007\". Esses incisos tratam do dispositivo retrorrefletivo e do selo ou etiqueta de identificação da conformidade do Inmetro.",
+      "lawRef": "Resolução CONTRAN nº 940/2022, art. 3º, III, IV e parágrafo único.",
+      "moduleId": "ctb-32",
+      "chapterId": "ctb-32-cap-01",
+      "set": "lei",
+      "subject": "Requisitos aplicáveis a capacetes antigos",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m32-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A isenção das exigências relativas ao sistema de retenção no transporte de crianças com até sete anos e meio aplica-se aos veículos de transporte remunerado individual de passageiros em qualquer situação de uso, inclusive fora da prestação do serviço.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 2º, § 3º, da Resolução 819/2021 diz que a isenção do § 2º \"se aplica aos veículos de transporte remunerado individual de passageiros durante a efetiva prestação do serviço\". Fora da prestação efetiva do serviço, o veículo não se beneficia da isenção.",
+      "lawRef": "Resolução CONTRAN nº 819/2021, art. 2º, § 3º.",
+      "moduleId": "ctb-32",
+      "chapterId": "ctb-32-cap-02",
+      "set": "lei",
+      "subject": "Transporte remunerado individual e isenção de DRC",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m32-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Excepcionalmente, as crianças com idade superior a quatro anos e inferior a sete anos e meio podem ser transportadas com cinto de segurança de dois pontos, sem o assento de elevação, nos bancos traseiros, quando o veículo for dotado originalmente desses cintos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O parágrafo único do art. 3º da Resolução 819/2021 prevê: \"Excepcionalmente, as crianças com idade superior a quatro anos e inferior a sete anos e meio podem ser transportadas utilizando cinto de segurança de dois pontos sem o dispositivo denominado assento de elevação, nos bancos traseiros, quando o veículo for dotado originalmente destes cintos\".",
+      "lawRef": "Resolução CONTRAN nº 819/2021, art. 3º, parágrafo único.",
+      "moduleId": "ctb-32",
+      "chapterId": "ctb-32-cap-02",
+      "set": "lei",
+      "subject": "Cinto de dois pontos sem assento de elevação",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m32-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Quando do falecimento do beneficiário de credencial emitida com base na Resolução, o órgão máximo executivo de trânsito da União fará o cancelamento da credencial digital, de modo a evitar a utilização indevida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 13, § 3º, da Resolução 965/2022, na redação da Resolução 1.012/2024, dispõe: \"Quando do falecimento do beneficiário de credencial emitida com base nesta Resolução, o órgão máximo executivo de trânsito da União fará o cancelamento da credencial digital, de modo a evitar a utilização indevida\".",
+      "lawRef": "Resolução CONTRAN nº 965/2022, art. 13, § 3º (redação da Resolução nº 1.012/2024).",
+      "moduleId": "ctb-32",
+      "chapterId": "ctb-32-cap-03",
+      "set": "lei",
+      "subject": "Cancelamento da credencial digital por falecimento",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m32-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Quando o fabricante ou o importador do veículo estabelecer condições ou restrições específicas para o uso do dispositivo de retenção para crianças, deve comunicá-las ao CONTRAN no requerimento de concessão da marca/modelo/versão e do Certificado de Adequação à Legislação de Trânsito (CAT).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O parágrafo único do art. 5º da Resolução 819/2021 determina que o fabricante ou importador \"deve comunicar a restrição ao órgão máximo executivo de trânsito da União no requerimento de concessão da marca/modelo/versão e do Certificado de Adequação à Legislação de Trânsito (CAT)\". O destinatário não é o CONTRAN.",
+      "lawRef": "Resolução CONTRAN nº 819/2021, art. 5º, parágrafo único.",
+      "moduleId": "ctb-32",
+      "chapterId": "ctb-32-cap-02",
+      "set": "lei",
+      "subject": "Restrição do fabricante ao uso do DRC",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m32-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A área de segurança, parte da via necessária à segurança das edificações públicas ou consideradas especiais, é estabelecida pelo órgão ou entidade executivo de trânsito com circunscrição sobre a via.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 6º, § 1º, da Resolução 965/2022 dispõe que a área \"é estabelecida pelas autoridades máximas locais representativas da União, dos Estados, Distrito Federal e dos Municípios, vinculadas à Segurança Pública\". O órgão de trânsito apenas faz o projeto, a implantação, a sinalização e a fiscalização (§ 2º).",
+      "lawRef": "Resolução CONTRAN nº 965/2022, art. 6º, §§ 1º e 2º.",
+      "moduleId": "ctb-32",
+      "chapterId": "ctb-32-cap-03",
+      "set": "lei",
+      "subject": "Área de segurança",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m32-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As vagas reservadas para pessoa com deficiência com comprometimento de mobilidade em áreas de estacionamento de estabelecimentos privados de uso coletivo devem ser numeradas sequencialmente, sem repetição de números.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 7º, § 3º, da Resolução 965/2022 prevê: \"As vagas reservadas em áreas de estacionamento de estabelecimentos privados de uso coletivo devem ser numeradas sequencialmente, sem repetição de números\". A mesma regra consta do art. 9º, § 3º, para as vagas de pessoa idosa.",
+      "lawRef": "Resolução CONTRAN nº 965/2022, art. 7º, § 3º.",
+      "moduleId": "ctb-32",
+      "chapterId": "ctb-32-cap-03",
+      "set": "lei",
+      "subject": "Numeração das vagas reservadas em áreas privadas",
+      "difficulty": "intermediário"
     }
   ];

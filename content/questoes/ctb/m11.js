@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Condenado por delito de trânsito",
       "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m11-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A autorização para conduzir veículos de propulsão humana e de tração animal ficará a cargo dos Estados.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 141, § 1º, dispõe: \"A autorização para conduzir veículos de propulsão humana e de tração animal ficará a cargo dos Municípios\". O ente competente é o Município, e não o Estado.",
+      "lawRef": "CTB, art. 141, § 1º.",
+      "moduleId": "ctb-11",
+      "chapterId": "ctb-11-cap-01",
+      "set": "lei",
+      "subject": "Autorização para veículos de propulsão humana e tração animal",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m11-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Aplica-se a exigência da categoria E ao condutor da combinação de veículos com mais de uma unidade tracionada, independentemente da capacidade de tração ou do peso bruto total.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 143, § 3º, estabelece: \"Aplica-se o disposto no inciso V ao condutor da combinação de veículos com mais de uma unidade tracionada, independentemente da capacidade de tração ou do peso bruto total\". Os limites de 6.000 kg do inciso V não são necessários nesse caso.",
+      "lawRef": "CTB, art. 143, § 3º.",
+      "moduleId": "ctb-11",
+      "chapterId": "ctb-11-cap-01",
+      "set": "lei",
+      "subject": "Categoria E: mais de uma unidade tracionada",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m11-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O trator de esteira e o trator de roda, bem como os equipamentos automotores destinados a executar trabalhos agrícolas, podem ser conduzidos em via pública também por condutor habilitado na categoria B.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 144 exige as categorias C, D ou E, e o parágrafo único abre a exceção só para \"o trator de roda e os equipamentos automotores destinados a executar trabalhos agrícolas\", que também podem ser conduzidos por condutor da categoria B. O trator de esteira não está na exceção.",
+      "lawRef": "CTB, art. 144, caput e parágrafo único.",
+      "moduleId": "ctb-11",
+      "chapterId": "ctb-11-cap-01",
+      "set": "lei",
+      "subject": "Trator esteira: categorias de habilitação",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m11-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os condutores das categorias C, D e E com idade inferior a 70 anos serão submetidos a novo exame toxicológico a cada período de dois anos e seis meses, a partir da obtenção ou renovação da CNH, independentemente da validade dos demais exames do art. 147, I.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 148-A, § 2º, prevê que esses condutores \"com idade inferior a 70 (setenta) anos serão submetidos a novo exame a cada período de 2 (dois) anos e 6 (seis) meses, a partir da obtenção ou renovação da Carteira Nacional de Habilitação, independentemente da validade dos demais exames\".",
+      "lawRef": "CTB, art. 148-A, § 2º.",
+      "moduleId": "ctb-11",
+      "chapterId": "ctb-11-cap-02",
+      "set": "lei",
+      "subject": "Exame toxicológico periódico",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m11-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O CONTRAN poderá dispensar os tripulantes de aeronaves que apresentarem o cartão de saúde expedido pelas Forças Armadas ou pelo Departamento de Aeronáutica Civil, respectivamente, da prestação do exame de aptidão física e mental.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 148, § 5º, dispõe: \"O Conselho Nacional de Trânsito - CONTRAN poderá dispensar os tripulantes de aeronaves que apresentarem o cartão de saúde expedido pelas Forças Armadas ou pelo Departamento de Aeronáutica Civil, respectivamente, da prestação do exame de aptidão física e mental\".",
+      "lawRef": "CTB, art. 148, § 5º.",
+      "moduleId": "ctb-11",
+      "chapterId": "ctb-11-cap-02",
+      "set": "lei",
+      "subject": "Dispensa para tripulantes de aeronaves",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m11-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os exames de habilitação, inclusive os de direção veicular, poderão ser aplicados por entidades públicas ou privadas credenciadas pelo órgão executivo de trânsito dos Estados e do Distrito Federal, de acordo com as normas do CONTRAN.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 148, caput, dispõe: \"Os exames de habilitação, exceto os de direção veicular, poderão ser aplicados por entidades públicas ou privadas credenciadas pelo órgão executivo de trânsito dos Estados e do Distrito Federal\". O exame de direção veicular fica fora da possibilidade de aplicação por entidades credenciadas.",
+      "lawRef": "CTB, art. 148, caput.",
+      "moduleId": "ctb-11",
+      "chapterId": "ctb-11-cap-02",
+      "set": "lei",
+      "subject": "Exames de habilitação: entidades credenciadas",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m11-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Ao aprendiz será expedida autorização para aprendizagem após aprovação nos exames de aptidão física, mental, de primeiros socorros, sobre legislação de trânsito e de direção veicular.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 155, parágrafo único, exige \"aprovação nos exames de aptidão física, mental, de primeiros socorros e sobre legislação de trânsito\". O exame de direção veicular não é pré-requisito, pois é realizado depois, na via pública.",
+      "lawRef": "CTB, art. 155, parágrafo único.",
+      "moduleId": "ctb-11",
+      "chapterId": "ctb-11-cap-03",
+      "set": "lei",
+      "subject": "Autorização para aprendizagem",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m11-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A formação de condutor de veículo automotor será realizada por instrutor autorizado pelo órgão executivo de trânsito dos Estados ou do Distrito Federal, pertencente ou não à entidade credenciada.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 155, caput, dispõe: \"será realizada por instrutor autorizado pelo órgão executivo de trânsito dos Estados ou do Distrito Federal, pertencente ou não à entidade credenciada\". O instrutor pode ou não integrar a entidade credenciada.",
+      "lawRef": "CTB, art. 155, caput.",
+      "moduleId": "ctb-11",
+      "chapterId": "ctb-11-cap-03",
+      "set": "lei",
+      "subject": "Instrutor: autorização",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m11-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A renovação da validade da Carteira Nacional de Habilitação ou a emissão de uma nova via somente será realizada após quitação de débitos constantes do prontuário do condutor.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 159, § 8º, diz: \"A renovação da validade da Carteira Nacional de Habilitação ou a emissão de uma nova via somente será realizada após quitação de débitos constantes do prontuário do condutor\". A exigência vale para a renovação e para a nova via.",
+      "lawRef": "CTB, art. 159, § 8º.",
+      "moduleId": "ctb-11",
+      "chapterId": "ctb-11-cap-04",
+      "set": "lei",
+      "subject": "Renovação da CNH e débitos do prontuário",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m11-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os órgãos executivos de trânsito dos Estados e do Distrito Federal enviarão por meio eletrônico, com sessenta dias de antecedência, aviso de vencimento da validade da CNH a todos os condutores cadastrados no Renach com endereço na respectiva unidade da Federação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 159, § 12, prevê o envio eletrônico \"com 30 (trinta) dias de antecedência\". O prazo legal de antecedência é de trinta dias, e não sessenta; trocar o número era o único elemento errado do enunciado, que repete fielmente o restante do parágrafo.",
+      "lawRef": "CTB, art. 159, § 12.",
+      "moduleId": "ctb-11",
+      "chapterId": "ctb-11-cap-04",
+      "set": "lei",
+      "subject": "Aviso de vencimento da CNH",
+      "difficulty": "intermediário"
     }
   ];

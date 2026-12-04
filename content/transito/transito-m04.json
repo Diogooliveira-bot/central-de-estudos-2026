@@ -640,8 +640,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m04-ll-01",
+        "moduleId": "ctb-04",
+        "chapterId": "ctb-04-cap-05",
+        "subject": "Velocidade padrão em vias urbanas",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Onde não existir sinalização regulamentadora, a velocidade máxima nas vias urbanas é de oitenta km/h nas vias de trânsito rápido, sessenta nas arteriais, cinquenta nas coletoras e trinta nas locais.",
+        "answer": false,
+        "comment": "Errado. O art. 61, § 1º, I, fixa: \"oitenta quilômetros por hora, nas vias de trânsito rápido\", \"sessenta quilômetros por hora, nas vias arteriais\", \"quarenta quilômetros por hora, nas vias coletoras\" e \"trinta quilômetros por hora, nas vias locais\". O valor trocado é o das coletoras, que é de 40 km/h.",
+        "legalBasis": "CTB, art. 61, § 1º, I, \"a\" a \"d\".",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 61, § 1º, I, \"a\" a \"d\".",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m04-ll-02",
+        "moduleId": "ctb-04",
+        "chapterId": "ctb-04-cap-02",
+        "subject": "Veículo parado em via com acostamento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Nas vias providas de acostamento, os veículos parados, estacionados ou em operação de carga ou descarga devem estar situados fora da pista de rolamento.",
+        "answer": true,
+        "comment": "Certo. O art. 48, § 1º, dispõe: \"Nas vias providas de acostamento, os veículos parados, estacionados ou em operação de carga ou descarga deverão estar situados fora da pista de rolamento\". A regra alcança as três situações, inclusive a carga e descarga, e não apenas o estacionamento.",
+        "legalBasis": "CTB, art. 48, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 48, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m04-ll-03",
+        "moduleId": "ctb-04",
+        "chapterId": "ctb-04-cap-05",
+        "subject": "Bicicletas nos passeios",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A circulação de bicicletas nos passeios somente é permitida desde que autorizada e devidamente sinalizada pelo órgão ou entidade com circunscrição sobre a via.",
+        "answer": true,
+        "comment": "Certo. O art. 59 prevê: \"Desde que autorizado e devidamente sinalizado pelo órgão ou entidade com circunscrição sobre a via, será permitida a circulação de bicicletas nos passeios\". A permissão depende de dois requisitos cumulativos, autorização e sinalização, e não é regra geral.",
+        "legalBasis": "CTB, art. 59.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 59.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m04-ll-04",
+        "moduleId": "ctb-04",
+        "chapterId": "ctb-04-cap-05",
+        "subject": "Bicicletas em sentido contrário",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A autoridade de trânsito com circunscrição sobre a via poderá autorizar a circulação de bicicletas no sentido contrário ao fluxo dos veículos automotores, desde que dotado o trecho com ciclovia.",
+        "answer": false,
+        "comment": "Errado. O art. 58, parágrafo único, exige que o trecho seja \"dotado com ciclofaixa\" para a autorização do sentido contrário ao fluxo dos veículos automotores. A palavra trocada foi ciclofaixa por ciclovia.",
+        "legalBasis": "CTB, art. 58, parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 58, parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m04-ll-05",
+        "moduleId": "ctb-04",
+        "chapterId": "ctb-04-cap-04",
+        "subject": "Ciclomotores com faixa direita exclusiva",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Quando a faixa da direita for destinada ao uso exclusivo de outro tipo de veículo, os ciclomotores devem circular pela faixa mais à esquerda da via, que comporte duas ou mais faixas de trânsito.",
+        "answer": false,
+        "comment": "Errado. O art. 57, parágrafo único, determina que os ciclomotores \"deverão circular pela faixa adjacente à da direita\". Eles ocupam a faixa vizinha à direita exclusiva, e não a mais à esquerda.",
+        "legalBasis": "CTB, art. 57, parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 57, parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m04-ll-06",
+        "moduleId": "ctb-04",
+        "chapterId": "ctb-04-cap-02",
+        "subject": "Estacionamento sem abandono do condutor",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O estacionamento dos veículos sem abandono do condutor poderá ser feito somente nos locais previstos no CTB ou naqueles regulamentados por sinalização específica.",
+        "answer": true,
+        "comment": "Certo. O art. 48, § 3º, diz: \"O estacionamento dos veículos sem abandono do condutor poderá ser feito somente nos locais previstos neste Código ou naqueles regulamentados por sinalização específica.\" A ausência do condutor não afasta a necessidade de local permitido.",
+        "legalBasis": "CTB, art. 48, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 48, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m04-ll-07",
+        "moduleId": "ctb-04",
+        "chapterId": "ctb-04-cap-02",
+        "subject": "Embarque e desembarque",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O embarque e o desembarque devem ocorrer sempre do lado da calçada, inclusive para o condutor.",
+        "answer": false,
+        "comment": "Errado. O art. 49, parágrafo único, estabelece: \"O embarque e o desembarque devem ocorrer sempre do lado da calçada, exceto para o condutor.\" O condutor fica de fora da regra, por ocupar o lado da pista.",
+        "legalBasis": "CTB, art. 49, parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 49, parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m04-ll-08",
+        "moduleId": "ctb-04",
+        "chapterId": "ctb-04-cap-07",
+        "subject": "Aproximação de cruzamentos",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Ao aproximar-se de qualquer tipo de cruzamento, o condutor deve demonstrar prudência especial, em velocidade moderada, de modo a deter o veículo com segurança para dar passagem a pedestre e a veículos com direito de preferência.",
+        "answer": true,
+        "comment": "Certo. O art. 44 impõe, \"ao aproximar-se de qualquer tipo de cruzamento\", prudência especial e velocidade moderada para \"deter seu veículo com segurança para dar passagem a pedestre e a veículos que tenham o direito de preferência\". A expressão \"qualquer tipo\" afasta a restrição a cruzamentos não sinalizados.",
+        "legalBasis": "CTB, art. 44.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 44.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m04-ll-09",
+        "moduleId": "ctb-04",
+        "chapterId": "ctb-04-cap-03",
+        "subject": "Animais na pista de rolamento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os animais que circularem pela pista de rolamento devem ser mantidos junto ao eixo da pista, e os rebanhos devem ser divididos em grupos de tamanho moderado, separados por espaços suficientes para não obstruir o trânsito.",
+        "answer": false,
+        "comment": "Errado. O art. 53, II, prevê que os animais na pista de rolamento \"deverão ser mantidos junto ao bordo da pista\". A divisão dos rebanhos em grupos moderados (inciso I) está correta; o erro é o eixo, no lugar do bordo.",
+        "legalBasis": "CTB, art. 53, I e II.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 53, I e II.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m04-ll-10",
+        "moduleId": "ctb-04",
+        "chapterId": "ctb-04-cap-02",
+        "subject": "Imobilização em situação de emergência",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Sempre que for necessária a imobilização temporária de veículo no leito viário, em situação de emergência, deve ser providenciada a imediata sinalização de advertência, na forma estabelecida pelo CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 46 determina que, em situação de emergência, \"deverá ser providenciada a imediata sinalização de advertência, na forma estabelecida pelo CONTRAN\". Dois pontos cobráveis: a sinalização é imediata e sua forma é fixada pelo CONTRAN, e não pelo órgão com circunscrição sobre a via.",
+        "legalBasis": "CTB, art. 46.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 46.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {
