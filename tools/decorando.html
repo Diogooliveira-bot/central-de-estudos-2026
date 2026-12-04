@@ -1566,7 +1566,7 @@ function originBadge(article){
   const q=article.question||{};
   const source=String(q.meta||q.source||"");
   const explicitContest=["contest","exam","concurso","banca"].includes(String(article.origin||q.origin||"").toLowerCase());
-  const contestPattern=/(\\b(?:CESPE|CEBRASPE|FGV|FCC|VUNESP|IBFC|IDECAN|AOCP|QUADRIX|CONSULPLAN|IADES|FUNDATEC|COPEVE|CETREDE|UECE|FEPESE|FUMARC|ESAF|CESGRANRIO|NC[- ]?UFPR)\\b|\\b(?:PRF|PF|TJ[A-Z]{2,}|TRF\\d|TRT\\d|MP[A-Z]{2,}|PC[A-Z]{2,}|GMF|AMC)\\b|\\b20\\d{2}\\b)/i;
+  const contestPattern=/(\b(?:CESPE|CEBRASPE|FGV|FCC|VUNESP|IBFC|IDECAN|AOCP|QUADRIX|CONSULPLAN|IADES|FUNDATEC|COPEVE|CETREDE|UECE|FEPESE|FUMARC|ESAF|CESGRANRIO|NC[- ]?UFPR)\b|\b(?:PRF|PF|TJ[A-Z]{2,}|TRF\d|TRT\d|MP[A-Z]{2,}|PC[A-Z]{2,}|GMF|AMC)\b|\b20\d{2}\b)/i;
   const identified=explicitContest||contestPattern.test(source);
   const label=identified?"CONCURSO":"QUESTÃO DA BASE COMPLETA";
   return `<span class="origin-badge ${identified?"real":"authorial"}" title="${esc(identified?source:"Questão sem concurso identificado")}">${label}</span>`;
