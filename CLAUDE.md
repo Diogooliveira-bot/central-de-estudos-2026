@@ -41,3 +41,7 @@ Para tarefas de implementação: primeiro entenda o código existente, peça an�
 - **Preferir** cartões que exijam entender: aplicar a regra a um caso curto, distinguir dois institutos,
   dizer o porquê, identificar o erro de uma afirmação de prova ou completar a ideia (cloze). Se citar súmula/artigo,
   perguntar pela **situação** que ele resolve, não pelo número. Cada cartão com uma ideia só e resposta curta.
+- **Objetivo único dos cartões: acertar questões de concurso.** Nada de cartão sobre a organização da Central
+  ("o que fica fora do M1?", "qual módulo trata de X?", "frase-fecho do módulo"). Só conteúdo jurídico que cai em prova.
+- Cada cartão deve lembrar uma questão real de banca: afirmação para julgar certo/errado (com o motivo), caso
+  curto para aplicar a regra, pegadinha clássica ou diferença entre institutos que as bancas trocam.
