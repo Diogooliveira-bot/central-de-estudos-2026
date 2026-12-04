@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O relaxamento é o instituto da prisão ilegal: a situação de João não se enquadra em nenhuma das hipóteses do art. 302 do CPP (não está cometendo, não acabou de cometer, não foi perseguido, não foi encontrado com objetos), e, sem ordem judicial, a prisão é ilegal. Pedro está em flagrante regular, de modo que não há ilegalidade; falta, porém, fundamento para uma prisão cautelar autônoma, e o caso é de liberdade provisória (art. 310, III, do CPP), com ou sem fiança e com as cautelares do art. 319 se necessárias. Lucas tem uma prisão preventiva válida na origem, que perdeu o fundamento: o art. 316 diz que o juiz poderá revogar a prisão preventiva se verificar a falta de motivo para que ela subsista, bem como decretá-la de novo se sobrevierem razões que a justifiquem. A conversão (alternativa E) exigiria os requisitos do art. 312, e a revogação não se aplica ao flagrante.",
   "lawRef": "Código de Processo Penal, arts. 302, 310 e 316 (relaxamento, liberdade provisória e revogação)"
+ },
+ {
+   "id": "cpp-m13-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre os critérios e o procedimento gerais das medidas cautelares previstas no Título IX do Código de Processo Penal (arts. 282 e seguintes), assinale a alternativa INCORRETA.",
+   "options": [
+     "As medidas cautelares poderão ser aplicadas isolada ou cumulativamente, conforme as circunstâncias do caso.",
+     "No curso da investigação criminal, as medidas serão decretadas pelo juiz por representação da autoridade policial ou mediante requerimento do Ministério Público.",
+     "A prisão preventiva somente será determinada quando não for cabível sua substituição por outra medida cautelar, sendo dispensável justificar esse não cabimento caso a decisão já indique o crime.",
+     "O juiz poderá, de ofício ou a pedido das partes, revogar a medida cautelar ou substituí-la quando verificar a falta de motivo para que subsista, bem como voltar a decretá-la se sobrevierem razões que a justifiquem.",
+     "A aplicação das medidas deve observar a necessidade para a aplicação da lei penal, para a investigação ou a instrução criminal e, nos casos expressamente previstos, para evitar a prática de infrações penais."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a C. O art. 282, § 6º, diz que a preventiva “somente será determinada quando não for cabível a sua substituição por outra medida cautelar” e que “o não cabimento da substituição por outra medida cautelar deverá ser justificado de forma fundamentada nos elementos presentes do caso concreto, de forma individualizada”. Não existe dispensa de justificativa. A alternativa A reproduz o § 1º; a B, o § 2º (representação da autoridade policial ou requerimento do Ministério Público na investigação); a D, o § 5º; a E, o inciso I do caput.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 282, caput, I, e §§ 1º, 2º, 5º e 6º"
+ },
+ {
+   "id": "cpp-m13-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Um investigado descumpre a obrigação imposta por uma medida cautelar diversa da prisão. Nos termos do art. 282, § 4º, do CPP, o juiz, mediante requerimento, poderá adotar qual providência?",
+   "options": [
+     "A requerimento do Ministério Público, de seu assistente ou do querelante, substituir a medida, impor outra em cumulação ou, em último caso, decretar a prisão preventiva.",
+     "A requerimento do Ministério Público, de seu assistente ou do querelante, decretar desde logo a prisão preventiva, sem necessidade de antes cogitar substituição ou cumulação.",
+     "A requerimento exclusivo do Ministério Público, substituir a medida ou impor outra em cumulação, sendo vedada a prisão preventiva nessa hipótese.",
+     "A requerimento do Ministério Público ou da autoridade policial, substituir a medida, impor outra em cumulação ou, em último caso, decretar a prisão preventiva.",
+     "A requerimento da defesa ou do Ministério Público, substituir a medida, impor outra em cumulação ou, em último caso, decretar a prisão preventiva."
+   ],
+   "answer": 0,
+   "explanation": "Segundo o art. 282, § 4º, “no caso de descumprimento de qualquer das obrigações impostas, o juiz, mediante requerimento do Ministério Público, de seu assistente ou do querelante, poderá substituir a medida, impor outra em cumulação, ou, em último caso, decretar a prisão preventiva”. A B erra ao eliminar a ordem gradual (“em último caso”); a C erra ao excluir assistente e querelante e vedar a preventiva, que o próprio § 4º e o art. 312, § 1º admitem; a D troca os legitimados incluindo a autoridade policial, que não consta do § 4º; a E inclui a defesa, que não tem interesse em requerer medida mais gravosa.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 282, § 4º; art. 312, § 1º"
+ },
+ {
+   "id": "cpp-m13-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o mandado de prisão (arts. 285 e 286 do CPP).\nI. O mandado será lavrado pela autoridade e assinado pelo escrivão.\nII. O mandado será passado em duplicata, e o executor entregará ao preso, logo depois da prisão, um dos exemplares com declaração do dia, hora e lugar da diligência.\nIII. Se o preso se recusar a passar recibo no outro exemplar, ou não souber ou não puder escrever, o fato será mencionado em declaração assinada por duas testemunhas.\nIV. O mandado declarará o valor da fiança arbitrada, quando afiançável a infração.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, II e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O item I está errado: pelo art. 285, parágrafo único, a, o mandado “será lavrado pelo escrivão e assinado pela autoridade”, e não o contrário. O item II reproduz o art. 286 (“passado em duplicata”, com “declaração do dia, hora e lugar da diligência”). O item III também: se o preso “recusar, não souber ou não puder escrever, o fato será mencionado em declaração, assinada por duas testemunhas”. O item IV repete o art. 285, parágrafo único, d (“declarará o valor da fiança arbitrada, quando afiançável a infração”). Corretos: II, III e IV.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 285, parágrafo único, a e d, e 286"
+ },
+ {
+   "id": "cpp-m13-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Um foragido, com mandado de prisão expedido por crime inafiançável, é localizado por policiais que não portam o mandado. Quanto a essa situação, aplica-se o art. 287 do CPP. Assinale a alternativa correta.",
+   "options": [
+     "A prisão não pode ser efetuada, pois a exibição do mandado ao preso é condição de validade em qualquer hipótese.",
+     "A prisão pode ser efetuada, e o preso será imediatamente apresentado ao juiz que tiver expedido o mandado, para a realização de audiência de custódia.",
+     "A prisão pode ser efetuada, e o preso permanecerá na delegacia até que o mandado seja apresentado, no prazo máximo de 24 horas.",
+     "A prisão pode ser efetuada, e o preso será apresentado em até 48 horas ao juiz do local da prisão, que decidirá sobre a manutenção da custódia.",
+     "A prisão pode ser efetuada somente durante o dia, e o preso será apresentado ao Ministério Público para a realização de audiência de custódia."
+   ],
+   "answer": 1,
+   "explanation": "Art. 287: “Se a infração for inafiançável, a falta de exibição do mandado não obstará a prisão, e o preso, em tal caso, será imediatamente apresentado ao juiz que tiver expedido o mandado, para a realização de audiência de custódia.” A alternativa A contraria a regra de que a falta de exibição não obsta a prisão; C, D e E inventam prazos, destinatários ou restrições de horário que o artigo não prevê (quem recebe o preso é o juiz que expediu o mandado, e o art. 283, § 2º, permite a prisão em qualquer dia e hora).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 287"
+ },
+ {
+   "id": "cpp-m13-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a prisão de acusado que se encontra no território nacional, fora da jurisdição do juiz processante (art. 289 do CPP), assinale a alternativa INCORRETA.",
+   "options": [
+     "Será deprecada a sua prisão, devendo constar da precatória o inteiro teor do mandado.",
+     "Havendo urgência, o juiz poderá requisitar a prisão por qualquer meio de comunicação, do qual deverá constar o motivo da prisão e o valor da fiança, se arbitrada.",
+     "A autoridade a quem se fizer a requisição tomará as precauções necessárias para averiguar a autenticidade da comunicação.",
+     "O juiz processante deverá providenciar a remoção do preso no prazo máximo de 10 (dez) dias, contados da efetivação da medida.",
+     "A providência de remoção do preso incumbe ao juiz processante, e não ao juízo do local em que a prisão foi cumprida."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a D. O art. 289, § 3º, estabelece que “o juiz processante deverá providenciar a remoção do preso no prazo máximo de 30 (trinta) dias, contados da efetivação da medida”, e não 10 dias. As demais seguem o artigo: o caput exige o “inteiro teor do mandado” na precatória; o § 1º trata da requisição urgente por qualquer meio de comunicação, com o motivo e o valor da fiança; o § 2º impõe à autoridade requisitada averiguar a autenticidade; e o § 3º atribui a remoção ao juiz processante.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 289, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpp-m13-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o registro e o cumprimento de mandados de prisão (art. 289-A do CPP).\nI. O juiz competente providenciará o imediato registro do mandado de prisão em banco de dados mantido pelo Conselho Nacional de Justiça.\nII. Qualquer agente policial poderá efetuar a prisão determinada em mandado registrado no CNJ, ainda que fora da competência territorial do juiz que o expediu.\nIII. O mandado que não tenha sido registrado no CNJ não pode ser cumprido, devendo ser reexpedido após o registro.\nIV. A prisão será imediatamente comunicada ao juiz do local de cumprimento da medida, o qual providenciará a certidão extraída do registro do CNJ e informará ao juízo que a decretou.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O item III é falso. O art. 289-A, § 2º, dispõe que “qualquer agente policial poderá efetuar a prisão decretada, ainda que sem registro no Conselho Nacional de Justiça, adotando as precauções necessárias para averiguar a autenticidade do mandado e comunicando ao juiz que a decretou”, o qual providenciará o registro em seguida. Os itens I (caput), II (§ 1º) e IV (§ 3º) reproduzem o texto legal. Logo, o gabarito é “I, II e IV, apenas”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 289-A, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpp-m13-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 290, § 1º, do CPP, entende-se que o executor vai em perseguição do réu, podendo prendê-lo no lugar onde o alcançar ainda que em outro município ou comarca, quando:",
+   "options": [
+     "tendo-o avistado, for perseguindo-o sem interrupção, embora depois o tenha perdido de vista.",
+     "tendo-o avistado, for perseguindo-o, desde que jamais o perca de vista até o momento da captura.",
+     "sabendo, por qualquer informação, ainda que sem fundamento, que o réu passou pelo lugar, for no seu encalço.",
+     "sabendo, por indícios ou informações fidedignas, que o réu passou há mais de 24 horas pelo lugar em que o procure, for no seu encalço.",
+     "tiver recebido ordem verbal da autoridade policial da outra comarca para segui-lo até o local do alcance."
+   ],
+   "answer": 0,
+   "explanation": "O art. 290, § 1º, a, considera perseguição quando o executor, “tendo-o avistado, for perseguindo-o sem interrupção, embora depois o tenha perdido de vista”. A B acrescenta uma exigência que a lei não faz (não perder de vista). A C dispensa a qualidade da informação, mas o § 1º, b, exige “indícios ou informações fidedignas”. A D troca o requisito temporal: a lei fala em passagem “há pouco tempo”, não há mais de 24 horas. A E cria uma hipótese inexistente.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 290, § 1º, a e b"
+ },
+ {
+   "id": "cpp-m13-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o emprego de força, a resistência à prisão e o uso de algemas, é correto afirmar, nos termos do CPP:",
+   "options": [
+     "Só se justifica o emprego dos meios necessários para vencer a resistência quando ela partir do próprio preso, e não de terceiros.",
+     "Do emprego dos meios necessários para vencer a resistência lavrar-se-á auto subscrito também por uma testemunha, no mínimo.",
+     "É vedado o uso de algemas em mulheres grávidas durante o trabalho de parto, mas é permitido nos atos médico-hospitalares preparatórios.",
+     "Havendo resistência, ainda que por parte de terceiros, o executor e quem o auxiliar poderão usar os meios necessários para defender-se ou vencer a resistência, lavrando-se auto subscrito também por duas testemunhas.",
+     "É vedado o uso de algemas em mulheres grávidas apenas durante o trabalho de parto, não se estendendo ao período de puerpério imediato."
+   ],
+   "answer": 3,
+   "explanation": "O art. 292, caput, prevê que, “se houver, ainda que por parte de terceiros, resistência à prisão em flagrante ou à determinada por autoridade competente, o executor e as pessoas que o auxiliarem poderão usar dos meios necessários para defender-se ou para vencer a resistência, do que tudo se lavrará auto subscrito também por duas testemunhas”. A A ignora “ainda que por parte de terceiros”; a B reduz para uma testemunha. O parágrafo único veda algemas “em mulheres grávidas durante os atos médico-hospitalares preparatórios para a realização do parto e durante o trabalho de parto, bem como em mulheres durante o período de puerpério imediato”, o que torna C e E incorretas.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 292, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m13-autoral-19",
+   "origem": "autoral-ia",
+   "q": "A respeito da prisão especial prevista no art. 295 do CPP, assinale a alternativa correta.",
+   "options": [
+     "Consiste no recolhimento em local distinto da prisão comum e em regime próprio de direitos e deveres, mais favorável que o do preso comum.",
+     "Não havendo estabelecimento específico, o preso especial será recolhido em cela distinta do mesmo estabelecimento, que não poderá ser alojamento coletivo.",
+     "O preso especial poderá ser transportado juntamente com o preso comum, desde que em compartimentos distintos do mesmo veículo.",
+     "Aplica-se às pessoas listadas no artigo quando sujeitas a prisão depois de condenação definitiva, em razão do cargo ou da função exercida.",
+     "Os demais direitos e deveres do preso especial serão os mesmos do preso comum, e ele não será transportado juntamente com o preso comum."
+   ],
+   "answer": 4,
+   "explanation": "Pelo art. 295, § 5º, “os demais direitos e deveres do preso especial serão os mesmos do preso comum”, e, pelo § 4º, “o preso especial não será transportado juntamente com o preso comum”. A A contraria o § 1º (a prisão especial consiste “exclusivamente no recolhimento em local distinto da prisão comum”). A B contraria o § 3º (“a cela especial poderá consistir em alojamento coletivo”, atendidos os requisitos de salubridade). A C contraria o § 4º. A D inverte o caput, que trata da prisão “antes de condenação definitiva”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 295, §§ 1º a 5º"
+ },
+ {
+   "id": "cpp-m13-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a custódia e o auto de prisão em flagrante (arts. 300, 305 e 309 do CPP).\nI. As pessoas presas provisoriamente ficarão separadas das que já estiverem definitivamente condenadas, nos termos da lei de execução penal.\nII. O militar preso em flagrante delito, após a lavratura dos procedimentos legais, será recolhido a cela separada em estabelecimento prisional comum, à disposição das autoridades competentes.\nIII. Na falta ou no impedimento do escrivão, qualquer pessoa designada pela autoridade lavrará o auto, depois de prestado o compromisso legal.\nIV. Se o réu se livrar solto, deverá ser posto em liberdade, depois de lavrado o auto de prisão em flagrante.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e IV, apenas."
+   ],
+   "answer": 2,
+   "explanation": "O item II é falso: segundo o parágrafo único do art. 300, o militar preso em flagrante “será recolhido a quartel da instituição a que pertencer, onde ficará preso à disposição das autoridades competentes”. O item I reproduz o caput do art. 300 (separação entre presos provisórios e condenados). O item III reproduz o art. 305 (“qualquer pessoa designada pela autoridade lavrará o auto, depois de prestado o compromisso legal”). O item IV reproduz o art. 309 (“deverá ser posto em liberdade, depois de lavrado o auto de prisão em flagrante”). Corretos: I, III e IV.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 300, caput e parágrafo único, 305 e 309"
  }
 ];

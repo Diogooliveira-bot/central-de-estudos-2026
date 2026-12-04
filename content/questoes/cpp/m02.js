@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 3º do CPP diz que a lei processual penal admitirá interpretação extensiva e aplicação analógica, bem como o suplemento dos princípios gerais de direito. A interpretação extensiva pressupõe norma existente aplicável ao caso: o intérprete reconhece que o texto disse menos do que queria dizer e amplia o seu alcance. A analogia pressupõe lacuna: não há norma para o caso, e o intérprete empresta a disciplina de hipótese semelhante. As alternativas A e B trocam os conceitos (a pegadinha clássica). A D é falsa: os princípios gerais do direito suplementam a disciplina, mas em compatibilidade com a Constituição. A E é falsa: não são sinônimas, pois a distinção é a existência ou não de norma aplicável. Para memorizar: art. 1º trata do espaço; art. 2º, do tempo; art. 3º, da interpretação e integração.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), art. 3º (interpretação extensiva, analogia e princípios gerais de direito)"
+ },
+ {
+   "id": "cpp-m02-autoral-11",
+   "origem": "autoral-ia",
+   "q": "O art. 1º do Código de Processo Penal enumera hipóteses ressalvadas do regime do Código. Quanto aos processos referidos nos incisos IV e V do art. 1º, o parágrafo único do mesmo artigo estabelece que o Código se aplicará a eles:",
+   "options": [
+     "somente quando as leis especiais que os regulam o determinarem expressamente",
+     "quando o juiz da causa, em decisão fundamentada, assim entender necessário",
+     "apenas quanto aos prazos, ainda que as leis especiais disponham de modo diverso",
+     "quando as leis especiais que os regulam não dispuserem de modo diverso",
+     "quando as leis especiais forem anteriores à entrada em vigor do Código"
+   ],
+   "answer": 3,
+   "explanation": "O parágrafo único do art. 1º do CPP diz: “Aplicar-se-á, entretanto, este Código aos processos referidos nos nos. IV e V, quando as leis especiais que os regulam não dispuserem de modo diverso”. A aplicação é, portanto, supletiva: vale o Código enquanto a lei especial não disciplinar a matéria de outro modo. As demais alternativas exigem previsão expressa, decisão judicial, limitam a prazos ou criam critério de anterioridade da lei, nada disso previsto no texto.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 1º, parágrafo único"
+ },
+ {
+   "id": "cpp-m02-autoral-12",
+   "origem": "autoral-ia",
+   "q": "O art. 22, I, da Constituição Federal atribui à União competência privativa para legislar sobre direito processual. A respeito do parágrafo único do mesmo artigo, é correto afirmar que:",
+   "options": [
+     "lei ordinária federal poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas no artigo",
+     "lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas no artigo",
+     "lei complementar poderá autorizar os Estados e os Municípios a legislar sobre as matérias relacionadas no artigo",
+     "lei complementar poderá autorizar os Estados a legislar sobre normas gerais das matérias relacionadas no artigo",
+     "emenda à constituição estadual poderá autorizar a Assembleia Legislativa a legislar sobre as matérias do artigo"
+   ],
+   "answer": 1,
+   "explanation": "O art. 22 da CF diz que compete privativamente à União legislar sobre “direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho” e, no parágrafo único, que “lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo”. A autorização exige lei complementar (não lei ordinária), alcança os Estados (não os Municípios) e se limita a questões específicas, e não a normas gerais.",
+   "lawRef": "Constituição Federal, art. 22, I e parágrafo único"
+ },
+ {
+   "id": "cpp-m02-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 24, XI, da Constituição Federal inclui “procedimentos em matéria processual” na competência concorrente da União, dos Estados e do Distrito Federal. Segundo o § 1º do mesmo artigo, no âmbito da legislação concorrente:",
+   "options": [
+     "a competência da União limitar-se-á a estabelecer normas gerais",
+     "a competência da União será ilimitada, cabendo aos Estados apenas regulamentar a lei federal",
+     "a competência da União abrangerá normas gerais e específicas, e a dos Estados será meramente complementar",
+     "a competência da União limitar-se-á a normas gerais, e os Estados só legislarão após autorização por lei complementar",
+     "a competência dos Estados limitar-se-á a estabelecer normas gerais, cabendo à União legislar sobre as peculiaridades"
+   ],
+   "answer": 0,
+   "explanation": "O art. 24, XI, da CF coloca os “procedimentos em matéria processual” na competência concorrente, e o § 1º diz: “No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais”. As alternativas erradas ampliam a competência da União, invertem os papéis ou exigem lei complementar, exigência que pertence ao parágrafo único do art. 22 e não ao regime da competência concorrente.",
+   "lawRef": "Constituição Federal, art. 24, XI e § 1º"
+ },
+ {
+   "id": "cpp-m02-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre a competência legislativa concorrente, conforme os §§ 2º a 4º do art. 24 da Constituição Federal.\nI. A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados.\nII. Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades.\nIII. A superveniência de lei federal sobre normas gerais revoga a lei estadual anterior, ainda que compatível com ela.\nIV. A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "III e IV, apenas.",
+     "I, II e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "Estão corretos I (art. 24, § 2º: “a competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados”), II (§ 3º: “inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades”) e IV (§ 4º: “a superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário”). O item III erra: o texto fala em suspensão da eficácia e apenas no que for contrário, não em revogação integral.",
+   "lawRef": "Constituição Federal, art. 24, §§ 2º a 4º"
+ },
+ {
+   "id": "cpp-m02-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Complete o art. 5º, § 3º, da Constituição Federal: os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em ______, por ______, serão equivalentes ______.",
+   "options": [
+     "dois turnos; dois terços dos votos dos respectivos membros; às emendas constitucionais",
+     "um turno; três quintos dos votos dos respectivos membros; às emendas constitucionais",
+     "dois turnos; três quintos dos votos dos respectivos membros; às emendas constitucionais",
+     "dois turnos; três quintos dos votos dos respectivos membros; às leis complementares",
+     "dois turnos; maioria absoluta dos votos dos respectivos membros; às leis ordinárias"
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, § 3º, da CF diz que “os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais”. O quórum é o mesmo das emendas (três quintos), em dois turnos; trocar por dois terços, um turno, maioria absoluta ou equiparar a leis complementares ou ordinárias contraria o texto.",
+   "lawRef": "Constituição Federal, art. 5º, § 3º"
+ },
+ {
+   "id": "cpp-m02-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas conforme a Constituição Federal.\nI. As normas definidoras dos direitos e garantias fundamentais dependem de regulamentação em lei para terem aplicação (art. 5º, § 1º).\nII. Os direitos e garantias expressos na Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que o Brasil seja parte (art. 5º, § 2º).\nIII. O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão (art. 5º, § 4º).\nIV. A União, no Distrito Federal e nos Territórios, e os Estados criarão juizados especiais para infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssimo (art. 98, I).\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e III, apenas.",
+     "I e IV, apenas.",
+     "II e III, apenas.",
+     "I, II, III e IV.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "Estão corretos II (art. 5º, § 2º: os direitos expressos “não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte”), III (§ 4º: “o Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão”) e IV (art. 98, I: juizados especiais competentes para “infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssimo”). O item I erra: o art. 5º, § 1º, diz que as normas definidoras dos direitos e garantias fundamentais “têm aplicação imediata”.",
+   "lawRef": "Constituição Federal, art. 5º, §§ 1º, 2º e 4º, e art. 98, I"
+ },
+ {
+   "id": "cpp-m02-autoral-17",
+   "origem": "autoral-ia",
+   "q": "O art. 1º do Código de Processo Penal estabelece que o processo penal reger-se-á, em todo o território brasileiro, por esse Código, ressalvadas certas hipóteses. Assinale a alternativa INCORRETA, ou seja, a que traz hipótese que NÃO consta das ressalvas do artigo.",
+   "options": [
+     "Os tratados, as convenções e regras de direito internacional.",
+     "Os processos da competência da Justiça Eleitoral.",
+     "As prerrogativas constitucionais do Presidente da República, dos ministros de Estado, nos crimes conexos com os do Presidente da República, e dos ministros do Supremo Tribunal Federal, nos crimes de responsabilidade.",
+     "Os processos da competência da Justiça Militar.",
+     "Os processos da competência do tribunal especial."
+   ],
+   "answer": 1,
+   "explanation": "O art. 1º do CPP diz que o processo penal reger-se-á por esse Código, “ressalvados: I - os tratados, as convenções e regras de direito internacional; II - as prerrogativas constitucionais do Presidente da República, dos ministros de Estado, nos crimes conexos com os do Presidente da República, e dos ministros do Supremo Tribunal Federal, nos crimes de responsabilidade”, além dos processos “da competência da Justiça Militar” (III) e “da competência do tribunal especial” (IV). Os processos da Justiça Eleitoral não constam desse rol de ressalvas, por isso a alternativa B é a incorreta.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 1º, I a IV"
+ },
+ {
+   "id": "cpp-m02-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Quanto aos efeitos do tempo sobre as situações já consolidadas, o art. 5º, XXXVI, da Constituição Federal estabelece que a lei não prejudicará:",
+   "options": [
+     "o direito adquirido, o ato jurídico perfeito e a coisa julgada",
+     "o direito adquirido, o ato processual já praticado e a coisa julgada",
+     "o direito adquirido, o ato jurídico perfeito e a prescrição consumada",
+     "a expectativa de direito, o ato jurídico perfeito e a coisa julgada",
+     "o direito adquirido e a coisa julgada, mas não o ato jurídico perfeito"
+   ],
+   "answer": 0,
+   "explanation": "O art. 5º, XXXVI, da CF diz que “a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada”. As alternativas trocam “ato jurídico perfeito” por “ato processual já praticado”, substituem a “coisa julgada” pela “prescrição consumada”, falam em “expectativa de direito” (que não é direito adquirido) ou excluem um dos três elementos.",
+   "lawRef": "Constituição Federal, art. 5º, XXXVI"
+ },
+ {
+   "id": "cpp-m02-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre a competência constitucional em matéria de cooperação jurídica internacional, conforme a Constituição Federal.\nI. Compete ao Supremo Tribunal Federal processar e julgar, originariamente, a extradição solicitada por Estado estrangeiro.\nII. Compete ao Superior Tribunal de Justiça processar e julgar, originariamente, a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias.\nIII. Compete aos juízes federais processar e julgar a execução de sentença estrangeira, após a homologação.\nIV. Compete ao Supremo Tribunal Federal processar e julgar, originariamente, a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos I (art. 102, I, g: ao Supremo Tribunal Federal compete “a extradição solicitada por Estado estrangeiro”), II (art. 105, I, i: ao Superior Tribunal de Justiça compete “a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias”) e III (art. 109, X: aos juízes federais compete a execução de “sentença estrangeira, após a homologação”). O item IV erra: a homologação de sentenças estrangeiras e o exequatur são do Superior Tribunal de Justiça (art. 105, I, i), e não do Supremo Tribunal Federal.",
+   "lawRef": "Constituição Federal, art. 102, I, g; art. 105, I, i; art. 109, X"
+ },
+ {
+   "id": "cpp-m02-autoral-20",
+   "origem": "autoral-ia",
+   "q": "O art. 24 da Constituição Federal enumera matérias sobre as quais a União, os Estados e o Distrito Federal legislam concorrentemente. Assinale a alternativa INCORRETA, ou seja, a que traz matéria que NÃO consta desse rol.",
+   "options": [
+     "Direito penitenciário.",
+     "Procedimentos em matéria processual.",
+     "Direito processual.",
+     "Assistência jurídica e Defensoria pública.",
+     "Criação, funcionamento e processo do juizado de pequenas causas."
+   ],
+   "answer": 2,
+   "explanation": "O art. 24 da CF diz que compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre “direito tributário, financeiro, penitenciário, econômico e urbanístico” (I), “criação, funcionamento e processo do juizado de pequenas causas” (X), “procedimentos em matéria processual” (XI) e “assistência jurídica e Defensoria pública” (XIII). O “direito processual”, em si, está no art. 22, I, que o atribui privativamente à União; só os procedimentos em matéria processual são concorrentes.",
+   "lawRef": "Constituição Federal, art. 24, I, X, XI e XIII, e art. 22, I"
  }
 ];

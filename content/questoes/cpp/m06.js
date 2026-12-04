@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 82 do CPP (Decreto-Lei 3.689/1941, Código de Processo Penal) diz que, se forem instaurados processos diferentes apesar da conexão ou continência, a autoridade de jurisdição prevalente deverá avocar os processos que corram perante os outros juízes, salvo se já estiverem com sentença definitiva; neste caso, a unidade só se dará ulteriormente, para efeito de soma ou unificação das penas. A Súmula 235 do STJ diz que a conexão não determina a reunião dos processos se um deles já foi julgado, e o STJ a aplica também ao processo penal. Assim, a alternativa A ignora a exceção do art. 82, B e C criam reunião inexistente, e E nega o alcance da súmula ao processo penal. A consequência prática do art. 82 é a soma ou unificação das penas perante o juízo da execução.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), art. 82; Súmula 235 do STJ"
+ },
+ {
+   "id": "cpp-m06-autoral-11",
+   "origem": "autoral-ia",
+   "q": "O art. 69 do Código de Processo Penal enumera os critérios que determinam a competência jurisdicional. Assinale a alternativa INCORRETA, ou seja, a que traz critério que NÃO consta do rol do artigo.",
+   "options": [
+     "O lugar da infração, quando conhecido.",
+     "O domicílio ou residência do réu.",
+     "A natureza da infração penal apurada.",
+     "O lugar da apreensão do objeto do crime.",
+     "A conexão ou continência de infrações."
+   ],
+   "answer": 3,
+   "explanation": "O art. 69 do CPP diz que determinará a competência jurisdicional: “I - o lugar da infração; II - o domicílio ou residência do réu; III - a natureza da infração; IV - a distribuição; V - a conexão ou continência; VI - a prevenção; VII - a prerrogativa de função”. O lugar da apreensão do objeto do crime não consta do rol, e por isso é a alternativa incorreta; as demais reproduzem critérios literais do artigo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 69, I a VII"
+ },
+ {
+   "id": "cpp-m06-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre a competência pelo lugar da infração, conforme o art. 70 do Código de Processo Penal.\nI. A competência será, de regra, determinada pelo lugar em que se consumar a infração, ou, no caso de tentativa, pelo lugar em que for praticado o último ato de execução.\nII. Se, iniciada a execução no território nacional, a infração se consumar fora dele, a competência será determinada pelo lugar em que o crime produziu ou devia produzir seu resultado.\nIII. Quando o último ato de execução for praticado fora do território nacional, será competente o juiz do lugar em que o crime, embora parcialmente, tenha produzido ou devia produzir seu resultado.\nIV. Quando incerto o limite territorial entre duas ou mais jurisdições, ou quando a infração for consumada ou tentada nas divisas de duas ou mais jurisdições, a competência firmar-se-á pela prevenção.\nEstão corretas:",
+   "options": [
+     "I, III e IV, apenas.",
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "Estão corretos I (art. 70, caput: lugar da consumação ou, na tentativa, “o lugar em que for praticado o último ato de execução”), III (§ 2º: último ato de execução fora do território nacional, competente “o juiz do lugar em que o crime, embora parcialmente, tenha produzido ou devia produzir seu resultado”) e IV (§ 3º: “a competência firmar-se-á pela prevenção”). O item II erra: no § 1º, iniciada a execução no Brasil e consumada a infração fora dele, a competência é do lugar “em que tiver sido praticado, no Brasil, o último ato de execução”; o lugar do resultado é critério do § 2º.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 70, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpp-m06-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre a competência quando o lugar da infração é desconhecido e sobre a separação de processos, conforme o Código de Processo Penal.\nI. Não sendo conhecido o lugar da infração, a competência regular-se-á pelo domicílio ou residência do réu (art. 72, caput).\nII. Se o réu tiver mais de uma residência, a competência firmar-se-á pela prevenção (art. 72, § 1º).\nIII. Se o réu não tiver residência certa ou for ignorado o seu paradeiro, será competente o juiz que primeiro tomar conhecimento do fato (art. 72, § 2º).\nIV. A separação dos processos será obrigatória quando as infrações tiverem sido praticadas em circunstâncias de tempo ou de lugar diferentes (art. 80).\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos I, II e III, que reproduzem o art. 72 do CPP: “não sendo conhecido o lugar da infração, a competência regular-se-á pelo domicílio ou residência do réu”; “se o réu tiver mais de uma residência, a competência firmar-se-á pela prevenção”; e “se o réu não tiver residência certa ou for ignorado o seu paradeiro, será competente o juiz que primeiro tomar conhecimento do fato”. O item IV erra: o art. 80 diz que “será facultativa a separação dos processos” quando as infrações tiverem sido praticadas em circunstâncias de tempo ou de lugar diferentes, e não obrigatória.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 72, caput e §§ 1º e 2º, e art. 80"
+ },
+ {
+   "id": "cpp-m06-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Em processo iniciado perante determinado juiz, o fato é desclassificado para infração da competência de outro juiz. Segundo o art. 74, § 2º, do Código de Processo Penal:",
+   "options": [
+     "o processo permanecerá sempre com o primeiro juiz, que terá sua competência prorrogada, qualquer que seja o grau de sua jurisdição",
+     "o processo será remetido ao outro juiz, ainda que mais graduada a jurisdição do primeiro, que perderá a competência",
+     "o processo será extinto sem julgamento do mérito, devendo o Ministério Público oferecer nova denúncia perante o juiz competente",
+     "o processo será remetido ao outro juiz, salvo se menos graduada for a jurisdição do primeiro, que terá sua competência prorrogada",
+     "o processo será remetido ao outro juiz, salvo se mais graduada for a jurisdição do primeiro, que, em tal caso, terá sua competência prorrogada"
+   ],
+   "answer": 4,
+   "explanation": "O art. 74, § 2º, do CPP diz que, “se, iniciado o processo perante um juiz, houver desclassificação para infração da competência de outro, a este será remetido o processo, salvo se mais graduada for a jurisdição do primeiro, que, em tal caso, terá sua competência prorrogada”. A regra é a remessa ao juiz competente; a exceção ocorre quando o primeiro juiz tem jurisdição mais graduada, e não menos graduada, caso em que sua competência é prorrogada. O texto não prevê extinção do processo nem nova denúncia.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 74, § 2º"
+ },
+ {
+   "id": "cpp-m06-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Quanto à competência por distribuição, prevista no art. 75 do Código de Processo Penal, é correto afirmar que:",
+   "options": [
+     "a distribuição realizada para o efeito da decretação de prisão preventiva previne a ação penal, mas a feita para a concessão de fiança não",
+     "a distribuição feita para a fiança, a prisão preventiva ou qualquer diligência anterior à denúncia ou queixa prevenirá a da ação penal",
+     "a precedência da distribuição fixa a competência quando houver mais de um juiz igualmente competente em circunscrições judiciárias diferentes",
+     "a distribuição de diligência anterior à denúncia ou queixa não previne, pois só a distribuição da própria ação penal fixa a competência",
+     "a precedência da distribuição fixa a competência somente se não houver prevenção, ainda que haja mais de um juiz igualmente competente"
+   ],
+   "answer": 1,
+   "explanation": "O art. 75 do CPP diz que “a precedência da distribuição fixará a competência quando, na mesma circunscrição judiciária, houver mais de um juiz igualmente competente”, e o parágrafo único acrescenta que “a distribuição realizada para o efeito da concessão de fiança ou da decretação de prisão preventiva ou de qualquer diligência anterior à denúncia ou queixa prevenirá a da ação penal”. O critério vale na mesma circunscrição (não em circunscrições diferentes), e tanto a fiança quanto a prisão preventiva e as diligências anteriores à denúncia previnem a ação penal.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 75, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m06-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre a conexão e a continência, conforme os arts. 76 e 77 do Código de Processo Penal.\nI. Há conexão se duas ou mais infrações houverem sido praticadas, ao mesmo tempo, por várias pessoas reunidas, ou por várias pessoas em concurso, embora diverso o tempo e o lugar, ou por várias pessoas, umas contra as outras.\nII. Há conexão se, no mesmo caso, umas infrações houverem sido praticadas para facilitar ou ocultar as outras, ou para conseguir impunidade ou vantagem em relação a qualquer delas.\nIII. Há continência quando duas ou mais pessoas forem acusadas por infrações diversas.\nIV. Há continência no caso de infração cometida nas condições previstas nos arts. 51, § 1º, 53, segunda parte, e 54 do Código Penal.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos I (art. 76, I), II (art. 76, II) e IV (art. 77, II: continência “no caso de infração cometida nas condições previstas nos arts. 51, § 1º, 53, segunda parte, e 54 do Código Penal”). O item III erra: o art. 77, I, diz que a competência será determinada pela continência quando “duas ou mais pessoas forem acusadas pela mesma infração”, e não por infrações diversas, hipótese em que se cogita de conexão.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 76, I e II, e art. 77, I e II"
+ },
+ {
+   "id": "cpp-m06-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Na determinação da competência por conexão ou continência, o art. 78 do Código de Processo Penal estabelece que:",
+   "options": [
+     "no concurso de jurisdições da mesma categoria, prevalecerá a do lugar do maior número de infrações, se as penas forem de igual gravidade",
+     "no concurso de jurisdições de diversas categorias, predominará a de menor graduação, para facilitar a instrução e a colheita da prova",
+     "no concurso entre a jurisdição comum e a especial, prevalecerá a comum, por ser a regra geral do sistema",
+     "no concurso de jurisdições da mesma categoria, nos demais casos, firmar-se-á a competência pelo sorteio entre os juízes",
+     "no concurso de jurisdições da mesma categoria, se as penas forem de igual gravidade, prevalecerá a do domicílio do réu"
+   ],
+   "answer": 0,
+   "explanation": "O art. 78 do CPP diz, no inciso II, b, que, no concurso de jurisdições da mesma categoria, “prevalecerá a do lugar em que houver ocorrido o maior número de infrações, se as respectivas penas forem de igual gravidade”; na alínea c, “firmar-se-á a competência pela prevenção, nos outros casos”; no inciso III, “no concurso de jurisdições de diversas categorias, predominará a de maior graduação”; e no inciso IV, “no concurso entre a jurisdição comum e a especial, prevalecerá esta”. Todas as demais alternativas invertem ou inventam o critério.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 78, II, b e c, III e IV"
+ },
+ {
+   "id": "cpp-m06-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre os §§ 1º e 2º do art. 79 do Código de Processo Penal, que tratam de exceções à unidade do processo e do julgamento na conexão e na continência, é correto afirmar que:",
+   "options": [
+     "a unidade do processo importará sempre a do julgamento, ainda que haja corréu foragido que não possa ser julgado à revelia",
+     "cessará a unidade do processo se algum corréu for declarado revel, prosseguindo-se quanto aos demais em processos distintos",
+     "a unidade do processo cessará apenas por decisão do juiz, a requerimento do Ministério Público, quando sobrevier o caso do art. 152",
+     "cessará, em qualquer caso, a unidade do processo se, em relação a algum corréu, sobrevier o caso previsto no art. 152",
+     "a unidade do processo não importará a do julgamento somente na hipótese do art. 461, e não quando houver corréu foragido"
+   ],
+   "answer": 3,
+   "explanation": "O art. 79, § 1º, do CPP diz que “cessará, em qualquer caso, a unidade do processo, se, em relação a algum co-réu, sobrevier o caso previsto no art. 152” (doença mental superveniente à infração). O § 2º diz que “a unidade do processo não importará a do julgamento, se houver co-réu foragido que não possa ser julgado à revelia, ou ocorrer a hipótese do art. 461”. As demais alternativas ignoram o foragido, tratam a revelia como causa de separação, exigem decisão a requerimento do Ministério Público ou restringem o § 2º à hipótese do art. 461.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 79, §§ 1º e 2º"
+ },
+ {
+   "id": "cpp-m06-autoral-19",
+   "origem": "autoral-ia",
+   "q": "No processo por crimes praticados fora do território brasileiro, o art. 88 do Código de Processo Penal estabelece que será competente:",
+   "options": [
+     "o juízo da Capital da República, em qualquer caso, por ser a sede dos poderes da União",
+     "o juízo do domicílio da vítima ou, sendo esta estrangeira, o juízo da Capital da República",
+     "o juízo da comarca do último domicílio conhecido do acusado e, se nunca residiu no Brasil, o do primeiro porto em que desembarcar",
+     "o juízo da Capital do Estado onde o acusado houver residido por mais tempo e, se nunca residiu no Brasil, o da Capital do Estado onde for encontrado",
+     "o juízo da Capital do Estado onde houver por último residido o acusado e, se este nunca residiu no Brasil, o juízo da Capital da República"
+   ],
+   "answer": 4,
+   "explanation": "O art. 88 do CPP diz que, “no processo por crimes praticados fora do território brasileiro, será competente o juízo da Capital do Estado onde houver por último residido o acusado. Se este nunca tiver residido no Brasil, será competente o juízo da Capital da República”. O critério é o último local de residência (não o de maior tempo nem o domicílio da vítima), a competência é da Capital do Estado (não da comarca) e o foro supletivo é o da Capital da República, e não o do local onde o acusado for encontrado.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 88"
+ },
+ {
+   "id": "cpp-m06-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a competência nos crimes praticados a bordo de embarcações e aeronaves (arts. 89 a 91 do Código de Processo Penal), assinale a alternativa INCORRETA.",
+   "options": [
+     "Os crimes cometidos em embarcação nas águas territoriais da República serão julgados pela justiça do primeiro porto brasileiro em que tocar a embarcação, após o crime.",
+     "Os crimes praticados a bordo de aeronave estrangeira, dentro do espaço aéreo do território nacional, serão julgados pela justiça da Capital da República.",
+     "Os crimes cometidos em embarcação que se afastar do País serão julgados pela justiça do último porto brasileiro em que a embarcação houver tocado.",
+     "Os crimes praticados a bordo de aeronave nacional, dentro do espaço aéreo do território brasileiro, serão julgados pela justiça da comarca do pouso após o crime ou da comarca de onde partiu a aeronave.",
+     "Quando incerta e não se determinar de acordo com os arts. 89 e 90, a competência se firmará pela prevenção."
+   ],
+   "answer": 1,
+   "explanation": "O art. 90 do CPP diz que os crimes praticados a bordo de aeronave nacional ou estrangeira, no espaço aéreo correspondente ao território nacional, “serão processados e julgados pela justiça da comarca em cujo território se verificar o pouso após o crime, ou pela da comarca de onde houver partido a aeronave”, e não pela Capital da República. As demais alternativas reproduzem o art. 89 (primeiro porto brasileiro em que tocar a embarcação, ou o último, quando se afastar do País), o art. 90 (pouso ou partida) e o art. 91 (prevenção).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 89, 90 e 91"
  }
 ];

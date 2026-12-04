@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 66 do CPP (Código de Processo Penal) diz que, não obstante a sentença absolutória no juízo criminal, a ação civil poderá ser proposta quando não tiver sido, categoricamente, reconhecida a inexistência material do fato. A absolvição por falta de prova suficiente (art. 386, VII) não reconhece a inexistência do fato: só diz que a acusação não provou o suficiente para condenar. No cível, o padrão de prova e os requisitos da responsabilidade são outros, e a reparação ainda é possível. O art. 67 acrescenta que não impedem a propositura da ação civil o arquivamento do inquérito, a decisão que julga extinta a punibilidade e a sentença que decide que o fato não constitui crime. Já o art. 64, parágrafo único, diz que, intentada a ação penal, o juiz cível poderá suspender o curso da ação civil até o julgamento definitivo daquela; não é, pois, requisito que a ação civil seja anterior ao trânsito (C). As alternativas A e B ignoram os arts. 66 e 67; E cria uma distinção sem base legal.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), arts. 64, parágrafo único, 66, 67 e 386, VII"
+ },
+ {
+   "id": "cpp-m04-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre as hipóteses em que NÃO se aplica o acordo de não persecução penal, conforme o art. 28-A, § 2º, do Código de Processo Penal.\nI. Se for cabível transação penal de competência dos Juizados Especiais Criminais, nos termos da lei.\nII. Se o investigado for reincidente ou houver elementos que indiquem conduta criminal habitual, reiterada ou profissional, exceto se insignificantes as infrações penais pretéritas.\nIII. Se o agente tiver sido beneficiado, nos 10 anos anteriores ao cometimento da infração, em acordo de não persecução penal, transação penal ou suspensão condicional do processo.\nIV. Nos crimes praticados no âmbito de violência doméstica ou familiar, ou contra a mulher por razões da condição de sexo feminino, em favor do agressor.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos I, II e IV, que reproduzem os incisos I, II e IV do § 2º do art. 28-A do CPP (inclusive a ressalva “exceto se insignificantes as infrações penais pretéritas”). O item III erra no prazo: o inciso III do § 2º fala em ter sido o agente beneficiado “nos 5 (cinco) anos anteriores ao cometimento da infração, em acordo de não persecução penal, transação penal ou suspensão condicional do processo”, e não em 10 anos.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 28-A, § 2º, I a IV"
+ },
+ {
+   "id": "cpp-m04-autoral-12",
+   "origem": "autoral-ia",
+   "q": "O art. 28-A do Código de Processo Penal prevê condições que podem ser ajustadas, cumulativa e alternativamente, no acordo de não persecução penal. Assinale a alternativa INCORRETA.",
+   "options": [
+     "Reparar o dano ou restituir a coisa à vítima, exceto na impossibilidade de fazê-lo.",
+     "Renunciar voluntariamente a bens e direitos indicados pelo Ministério Público como instrumentos, produto ou proveito do crime.",
+     "Pagar prestação pecuniária a entidade pública ou de interesse social, a ser indicada pelo juízo da execução, nos termos do art. 45 do Código Penal.",
+     "Cumprir, por prazo determinado, outra condição indicada pelo Ministério Público, desde que proporcional e compatível com a infração penal imputada.",
+     "Prestar serviço à comunidade ou a entidades públicas por período correspondente à pena mínima cominada ao delito diminuída de um a dois terços, em local a ser indicado pelo Ministério Público."
+   ],
+   "answer": 4,
+   "explanation": "O art. 28-A, III, do CPP prevê “prestar serviço à comunidade ou a entidades públicas por período correspondente à pena mínima cominada ao delito diminuída de um a dois terços, em local a ser indicado pelo juízo da execução”, e não pelo Ministério Público; por isso essa alternativa é a incorreta. As demais reproduzem os incisos I (reparar o dano ou restituir a coisa), II (renunciar a bens e direitos), IV (prestação pecuniária a entidade indicada pelo juízo da execução) e V (outra condição, “por prazo determinado”, “proporcional e compatível com a infração penal imputada”).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 28-A, I a V"
+ },
+ {
+   "id": "cpp-m04-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a formalização e a homologação do acordo de não persecução penal, previstas nos §§ 3º a 8º do art. 28-A do Código de Processo Penal, é correto afirmar que:",
+   "options": [
+     "se o juiz considerar inadequadas, insuficientes ou abusivas as condições, devolverá os autos ao Ministério Público para reformular a proposta, com concordância do investigado e do defensor",
+     "o acordo será formalizado por escrito e firmado pelo membro do Ministério Público e pelo investigado, dispensada a assinatura do defensor, por tratar-se de ato pré-processual e de natureza consensual entre as partes",
+     "a homologação dispensa audiência, bastando que o juiz verifique nos autos a voluntariedade e a legalidade do acordo, por ser ato consensual",
+     "homologado o acordo, o próprio juiz que o homologou dará início à sua execução, perante o juízo da execução penal, de ofício",
+     "recusada a homologação, o juiz receberá desde logo a denúncia, sem necessidade de devolver os autos ao Ministério Público para análise"
+   ],
+   "answer": 0,
+   "explanation": "O art. 28-A, § 5º, do CPP diz que, se o juiz considerar “inadequadas, insuficientes ou abusivas as condições dispostas no acordo”, devolverá os autos ao Ministério Público “para que seja reformulada a proposta de acordo, com concordância do investigado e seu defensor”. As demais erram: o § 3º exige a assinatura do “investigado e por seu defensor”; o § 4º exige “audiência” para verificar voluntariedade e legalidade; o § 6º manda devolver os autos ao Ministério Público para iniciar a execução; o § 8º manda devolver os autos ao Ministério Público para análise de complementação das investigações ou oferecimento da denúncia.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 28-A, §§ 3º a 8º"
+ },
+ {
+   "id": "cpp-m04-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre o acordo de não persecução penal, conforme os §§ 9º a 12 do art. 28-A do Código de Processo Penal.\nI. A vítima será intimada da homologação do acordo e de seu descumprimento.\nII. Descumpridas quaisquer das condições, o Ministério Público deverá comunicar ao juízo, para fins de rescisão do acordo e posterior oferecimento de denúncia.\nIII. A celebração e o cumprimento do acordo não constarão de certidão de antecedentes criminais, exceto para os fins previstos no inciso III do § 2º.\nIV. O descumprimento do acordo impede, em qualquer caso, o oferecimento de suspensão condicional do processo.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos I (§ 9º: “a vítima será intimada da homologação do acordo de não persecução penal e de seu descumprimento”), II (§ 10: o Ministério Público “deverá comunicar ao juízo, para fins de sua rescisão e posterior oferecimento de denúncia”) e III (§ 12: a celebração e o cumprimento do acordo “não constarão de certidão de antecedentes criminais, exceto para os fins previstos no inciso III do § 2º”). O item IV erra: o § 11 diz que o descumprimento “também poderá ser utilizado pelo Ministério Público como justificativa para o eventual não oferecimento de suspensão condicional do processo”, o que é uma faculdade de justificativa, e não um impedimento em qualquer caso.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 28-A, §§ 9º a 12"
+ },
+ {
+   "id": "cpp-m04-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 24 do Código de Processo Penal, que trata da promoção da ação penal pública, é correto afirmar que:",
+   "options": [
+     "nos crimes de ação pública, esta será promovida por queixa do ofendido, dependendo, quando a lei o exigir, de requisição do Ministro da Justiça",
+     "seja qual for o crime, quando praticado em detrimento do patrimônio ou interesse da União, Estado e Município, a ação penal será pública",
+     "quando o crime for praticado em detrimento do patrimônio da União, Estado e Município, a ação será pública condicionada à representação do ente lesado",
+     "no caso de morte do ofendido, o direito de representação passará apenas ao cônjuge e aos descendentes, excluídos ascendentes e irmãos",
+     "no caso de ausência do ofendido declarada por decisão judicial, o direito de representação passará a qualquer parente até o terceiro grau"
+   ],
+   "answer": 1,
+   "explanation": "O art. 24, § 2º, do CPP diz que, “seja qual for o crime, quando praticado em detrimento do patrimônio ou interesse da União, Estado e Município, a ação penal será pública”. O caput diz que, nos crimes de ação pública, a ação “será promovida por denúncia do Ministério Público”, e não por queixa; o § 1º, em caso de morte do ofendido ou de ausência declarada por decisão judicial, passa a representação “ao cônjuge, ascendente, descendente ou irmão”, e não só ao cônjuge e descendentes nem a qualquer parente até o 3º grau.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 24, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpp-m04-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 27 do Código de Processo Penal, qualquer pessoa do povo poderá provocar a iniciativa do Ministério Público, nos casos em que caiba a ação pública:",
+   "options": [
+     "fornecendo-lhe, verbalmente ou por escrito, informações sobre o fato e a autoria e indicando o tempo, o lugar e os elementos de convicção",
+     "desde que o faça por escrito, por intermédio de advogado, indicando o tempo, o lugar e os elementos de convicção",
+     "fornecendo-lhe, por escrito, informações sobre o fato e a autoria, ficando o Ministério Público obrigado a denunciar em quinze dias",
+     "fornecendo-lhe, por escrito, informações sobre o fato e a autoria e indicando o tempo, o lugar e os elementos de convicção",
+     "fornecendo-lhe, por escrito, informações sobre o fato e a autoria e nomeando testemunhas, com indicação de profissão e residência"
+   ],
+   "answer": 3,
+   "explanation": "O art. 27 do CPP diz que qualquer pessoa do povo poderá provocar a iniciativa do Ministério Público, “fornecendo-lhe, por escrito, informações sobre o fato e a autoria e indicando o tempo, o lugar e os elementos de convicção”. A forma é escrita (a comunicação “verbalmente ou por escrito” é a do art. 5º, § 3º, dirigida à autoridade policial), não se exige advogado, não há prazo nem dever de denunciar, e o rol de testemunhas com profissão e residência é elemento do art. 5º, § 1º, e não do art. 27.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 27"
+ },
+ {
+   "id": "cpp-m04-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a nomeação de advogado para promover a ação penal privada ao ofendido pobre, prevista no art. 32 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "O juiz nomeará advogado ao ofendido pobre de ofício, independentemente de requerimento da parte.",
+     "Será prova suficiente de pobreza o atestado da autoridade policial em cuja circunscrição residir o ofendido.",
+     "Considerar-se-á pobre somente a pessoa que perceber renda mensal inferior a três salários mínimos.",
+     "Será prova suficiente de pobreza a declaração firmada pelo próprio ofendido perante o juiz competente para o processo.",
+     "O advogado nomeado deverá oferecer a queixa no prazo de quinze dias, contado da sua nomeação."
+   ],
+   "answer": 1,
+   "explanation": "O art. 32, § 2º, do CPP diz que “será prova suficiente de pobreza o atestado da autoridade policial em cuja circunscrição residir o ofendido”. As demais erram: o caput exige “requerimento da parte que comprovar a sua pobreza”; o § 1º define pobre como quem “não puder prover às despesas do processo, sem privar-se dos recursos indispensáveis ao próprio sustento ou da família”, sem valor fixo de renda; e a lei não fixa prazo de quinze dias para a queixa pelo advogado nomeado.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 32, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpp-m04-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre a titularidade e o exercício da ação penal, conforme o Código de Processo Penal.\nI. Se comparecer mais de uma pessoa com direito de queixa, terá preferência o parente mais próximo e, em seguida, o cônjuge (art. 36).\nII. As fundações, associações ou sociedades legalmente constituídas poderão exercer a ação penal, devendo ser representadas por quem os contratos ou estatutos designarem ou, no silêncio destes, pelos seus diretores ou sócios-gerentes (art. 37).\nIII. A queixa poderá ser dada por procurador com poderes especiais, devendo constar do mandato o nome do querelante e a menção do fato criminoso, salvo quando esses esclarecimentos dependerem de diligências previamente requeridas no juízo criminal (art. 44).\nIV. O Ministério Público não poderá desistir da ação penal (art. 42).\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e IV, apenas.",
+     "II e III, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "Estão corretos II (art. 37, que trata das fundações, associações ou sociedades), III (art. 44: a queixa por procurador exige “poderes especiais” e menção ao nome do querelante e ao fato criminoso) e IV (art. 42: “o Ministério Público não poderá desistir da ação penal”). O item I inverte a ordem: o art. 36 diz que, havendo mais de uma pessoa com direito de queixa, “terá preferência o cônjuge, e, em seguida, o parente mais próximo na ordem de enumeração constante do art. 31”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 36, 37, 42 e 44"
+ },
+ {
+   "id": "cpp-m04-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Quanto ao conteúdo da denúncia ou queixa, previsto no art. 41 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "Deve conter o requerimento de citação do acusado.",
+     "Deve conter a exposição do fato criminoso, com todas as suas circunstâncias.",
+     "Deve conter a qualificação do acusado ou esclarecimentos pelos quais se possa identificá-lo.",
+     "Deve conter a classificação do crime.",
+     "Deve conter, quando necessário, o rol das testemunhas."
+   ],
+   "answer": 0,
+   "explanation": "O art. 41 do CPP diz que “a denúncia ou queixa conterá a exposição do fato criminoso, com todas as suas circunstâncias, a qualificação do acusado ou esclarecimentos pelos quais se possa identificá-lo, a classificação do crime e, quando necessário, o rol das testemunhas”. O requerimento de citação não integra esse rol de requisitos, por isso a primeira alternativa é a incorreta; as demais reproduzem o texto legal.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 41"
+ },
+ {
+   "id": "cpp-m04-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o requerimento de declaração de extinção da punibilidade, previsto nos arts. 61 e 62 do Código de Processo Penal, é correto afirmar que:",
+   "options": [
+     "havendo requerimento do réu, o juiz concederá dez dias para a prova, decidindo no mesmo prazo, sem poder reservar-se para a sentença final",
+     "no caso de morte do acusado, o juiz declarará extinta a punibilidade à vista de simples notícia do falecimento, dispensada a oitiva do Ministério Público",
+     "o requerimento do réu será autuado em apartado, ouvida a parte contrária, com cinco dias para a prova e decisão em cinco dias ou na sentença final",
+     "o juiz só poderá declarar extinta a punibilidade se houver requerimento do Ministério Público, do querelante ou do réu, sendo vedada a declaração de ofício",
+     "o requerimento será processado nos próprios autos, sem ouvir a parte contrária, e decidido na própria sentença final, nunca antes dela"
+   ],
+   "answer": 2,
+   "explanation": "O art. 61, parágrafo único, do CPP diz que, “no caso de requerimento do Ministério Público, do querelante ou do réu, o juiz mandará autuá-lo em apartado, ouvirá a parte contrária e, se o julgar conveniente, concederá o prazo de cinco dias para a prova, proferindo a decisão dentro de cinco dias ou reservando-se para apreciar a matéria na sentença final”. O caput permite ao juiz declarar a extinção “de ofício”; e o art. 62 exige, em caso de morte, “certidão de óbito” e oitiva prévia do Ministério Público, não bastando simples notícia.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 61, caput e parágrafo único, e art. 62"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "Em regra, o efeito devolutivo é delimitado pelo recurso: tantum devolutum quantum appellatum. Há, porém, matérias cognoscíveis de ofício. O art. 61 do CPP diz que, em qualquer fase do processo, o juiz, se reconhecer extinta a punibilidade, deverá declará-lo de ofício. A regra alcança o tribunal no julgamento do recurso, e a prescrição da pretensão punitiva prejudica o exame do regime. Declarada a extinção, não há mais o que discutir sobre a execução da pena. A alternativa A limita indevidamente a devolução. A B e a C exigem iniciativa de parte, o que o art. 61 dispensa. A E cria um híbrido (manter a condenação sem pena) incompatível com a extinção da punibilidade, que impede o prosseguimento da pretensão estatal.",
   "lawRef": "CPP (Código de Processo Penal), art. 61 (extinção da punibilidade de ofício); efeito devolutivo"
+ },
+ {
+   "id": "cpp-m19-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a legitimidade e o interesse para recorrer no processo penal, nos termos do Código de Processo Penal, julgue os itens.\nI. O recurso poderá ser interposto pelo Ministério Público, pelo querelante, pelo réu, seu procurador ou seu defensor.\nII. Não se admitirá recurso da parte que não tiver interesse na reforma ou modificação da decisão.\nIII. O recurso somente poderá ser interposto por petição, sendo vedada a interposição por termo nos autos.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas II.",
+     "Apenas I e II.",
+     "Apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 2,
+   "explanation": "Os itens I e II reproduzem o art. 577: “O recurso poderá ser interposto pelo Ministério Público, ou pelo querelante, ou pelo réu, seu procurador ou seu defensor” e, no parágrafo único, “Não se admitirá, entretanto, recurso da parte que não tiver interesse na reforma ou modificação da decisão”. O item III erra porque o art. 578 diz que “O recurso será interposto por petição ou por termo nos autos, assinado pelo recorrente ou por seu representante”, ou seja, as duas formas são admitidas.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 577, caput e parágrafo único; art. 578, caput"
+ },
+ {
+   "id": "cpp-m19-autoral-12",
+   "origem": "autoral-ia",
+   "q": "No tocante à interposição do recurso por petição ou por termo, assinale a alternativa INCORRETA, de acordo com o Código de Processo Penal.",
+   "options": [
+     "Interposto o recurso por termo, o escrivão fará conclusos os autos ao juiz até o décimo dia seguinte ao último do prazo.",
+     "Não sabendo ou não podendo o réu assinar o nome, o termo será assinado por alguém, a seu rogo, na presença de duas testemunhas.",
+     "A petição de interposição, com o despacho do juiz, será entregue ao escrivão até o dia seguinte ao último do prazo, certificando-se a data da entrega.",
+     "O escrivão que não fizer conclusos os autos no prazo legal estará sujeito à pena de suspensão por dez a trinta dias.",
+     "O recurso será interposto por petição ou por termo nos autos, assinado pelo recorrente ou por seu representante."
+   ],
+   "answer": 0,
+   "explanation": "A alternativa A é a incorreta. O art. 578, § 3º, determina que, interposto o recurso por termo, o escrivão, “sob pena de suspensão por dez a trinta dias, fará conclusos os autos ao juiz, até o dia seguinte ao último do prazo”, e não até o décimo dia. As demais reproduzem o texto: o § 1º (assinatura “a seu rogo, na presença de duas testemunhas”), o § 2º (entrega ao escrivão “até o dia seguinte ao último do prazo”), a suspensão de dez a trinta dias e o caput do art. 578.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 578, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpp-m19-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Findos os prazos para razões da apelação, os autos serão remetidos à instância superior, com as razões ou sem elas, no prazo de ____ dias. Se houver mais de um réu e não houverem todos sido julgados, ou não tiverem todos apelado, caberá ao apelante promover a extração do traslado dos autos, que deverá ser remetido à instância superior no prazo de ____ dias, contado da data da entrega das últimas razões de apelação ou do vencimento do prazo para as do apelado. Assinale a alternativa que preenche correta e respectivamente as lacunas.",
+   "options": [
+     "dez; trinta.",
+     "três; quinze.",
+     "cinco; quinze.",
+     "oito; sessenta.",
+     "cinco; trinta."
+   ],
+   "answer": 4,
+   "explanation": "O art. 601, caput, dispõe que, findos os prazos para razões, os autos serão remetidos à instância superior, “com as razões ou sem elas, no prazo de 5 (cinco) dias”. Já o § 1º trata do caso de mais de um réu não julgado ou não apelante: o traslado “deverá ser remetido à instância superior no prazo de trinta dias, contado da data da entrega das últimas razões de apelação, ou do vencimento do prazo para a apresentação das do apelado”. Logo, cinco e trinta dias.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 601, caput e § 1º"
+ },
+ {
+   "id": "cpp-m19-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Acerca dos efeitos da apelação de sentença absolutória no Código de Processo Penal, julgue os itens.\nI. A apelação da sentença absolutória não impedirá que o réu seja posto imediatamente em liberdade.\nII. A apelação da sentença absolutória terá efeito suspensivo quanto à liberdade do réu até o julgamento do recurso.\nIII. A apelação não suspenderá a execução da medida de segurança aplicada provisoriamente.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas I e III.",
+     "Apenas II.",
+     "Apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "O art. 596, caput, estabelece que “A apelação da sentença absolutória não impedirá que o réu seja posto imediatamente em liberdade” (item I correto, item II errado, pois a lei afasta o efeito suspensivo quanto à liberdade). O parágrafo único completa: “A apelação não suspenderá a execução da medida de segurança aplicada provisoriamente” (item III correto). Só I e III estão certos.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 596, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m19-autoral-15",
+   "origem": "autoral-ia",
+   "q": "A respeito das hipóteses de cabimento da apelação previstas no art. 593 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "A apelação caberá no prazo de cinco dias.",
+     "Cabe apelação das sentenças definitivas de condenação ou absolvição proferidas por juiz singular.",
+     "Cabe apelação das decisões definitivas, ou com força de definitivas, proferidas por juiz singular nos casos não previstos no capítulo do recurso em sentido estrito.",
+     "Cabe apelação das decisões definitivas proferidas por juiz singular em qualquer hipótese, inclusive nas previstas para o recurso em sentido estrito.",
+     "Cabe apelação das decisões do Tribunal do Júri nas hipóteses elencadas no inciso III do art. 593."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa D é a incorreta. O art. 593, II, prevê apelação das “decisões definitivas, ou com força de definitivas, proferidas por juiz singular nos casos não previstos no Capítulo anterior”, isto é, no capítulo do recurso em sentido estrito. A apelação, portanto, é residual e não alcança as hipóteses do art. 581. As demais alternativas repetem o caput (“no prazo de 5 (cinco) dias”) e os incisos I e III.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 593, caput, I, II e III"
+ },
+ {
+   "id": "cpp-m19-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Segundo o § 4º do art. 593 do Código de Processo Penal, quando cabível a apelação:",
+   "options": [
+     "poderá ser usado, cumulativamente, o recurso em sentido estrito quanto à parte da decisão.",
+     "não poderá ser usado o recurso em sentido estrito, ainda que somente de parte da decisão se recorra.",
+     "o recurso em sentido estrito será admitido se a impugnação se limitar a parte da decisão.",
+     "o juiz escolherá de ofício o recurso a ser processado, independentemente da vontade da parte.",
+     "o recurso em sentido estrito será admitido se interposto pelo Ministério Público."
+   ],
+   "answer": 1,
+   "explanation": "O art. 593, § 4º, dispõe: “Quando cabível a apelação, não poderá ser usado o recurso em sentido estrito, ainda que somente de parte da decisão se recorra”. A alternativa A admite cumulação inexistente; C e E criam exceções (impugnação parcial ou recorrente ministerial) que o texto não contém; D inventa uma escolha de ofício do juiz, que a lei não prevê nesse dispositivo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 593, § 4º"
+ },
+ {
+   "id": "cpp-m19-autoral-17",
+   "origem": "autoral-ia",
+   "q": "De acordo com o art. 600 do Código de Processo Penal, que trata das razões na apelação, assinale a alternativa correta.",
+   "options": [
+     "Se a ação penal for movida pela parte ofendida, o Ministério Público terá vista dos autos no prazo de três dias.",
+     "Quando forem dois ou mais os apelantes ou apelados, os prazos serão sucessivos.",
+     "Se o apelante declarar, ao interpor a apelação, que deseja arrazoar na superior instância, o juiz indeferirá o pedido.",
+     "Se o apelante declarar que deseja arrazoar na superior instância, as partes serão intimadas pessoalmente para as razões.",
+     "Se houver assistente, este arrazoará no prazo de oito dias, antes do Ministério Público."
+   ],
+   "answer": 0,
+   "explanation": "Pelo art. 600, § 2º, “Se a ação penal for movida pela parte ofendida, o Ministério Público terá vista dos autos, no prazo do parágrafo anterior”, que é de três dias. Errado: B, pois o § 3º diz que os prazos serão “comuns”; C, pois o § 4º manda remeter os autos ao tribunal quando o apelante assim declara; D, pois as partes serão “notificadas as partes pela publicação oficial”; E, pois o assistente arrazoa “no prazo de três dias, após o Ministério Público”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 600, §§ 1º a 4º"
+ },
+ {
+   "id": "cpp-m19-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Quanto ao efeito do recurso extraordinário e ao destino dos autos no processo penal, o Código de Processo Penal estabelece que o recurso extraordinário:",
+   "options": [
+     "tem efeito suspensivo, baixando os originais à primeira instância somente após o seu julgamento.",
+     "tem efeito suspensivo quando interposto pela defesa, e devolutivo apenas quando interposto pelo Ministério Público.",
+     "não tem efeito suspensivo, e os originais baixarão ao tribunal de apelação para a execução da sentença.",
+     "não tem efeito suspensivo, e os originais permanecerão no tribunal até a decisão sobre sua admissibilidade.",
+     "não tem efeito suspensivo, e, arrazoados pelo recorrido os autos do traslado, os originais baixarão à primeira instância para a execução da sentença."
+   ],
+   "answer": 4,
+   "explanation": "O art. 637 dispõe: “O recurso extraordinário não tem efeito suspensivo, e uma vez arrazoados pelo recorrido os autos do traslado, os originais baixarão à primeira instância, para a execução da sentença”. As alternativas A e B atribuem efeito suspensivo que a lei não prevê; C troca o destino (tribunal de apelação) e D mantém os originais no tribunal, contrariando o texto.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 637"
+ },
+ {
+   "id": "cpp-m19-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o julgamento colegiado dos recursos no Código de Processo Penal (art. 615), julgue os itens.\nI. O tribunal decidirá por maioria de votos.\nII. Em todos os julgamentos em matéria penal ou processual penal em órgãos colegiados, havendo empate, prevalecerá a decisão mais favorável ao indivíduo imputado.\nIII. Havendo empate, o julgamento ficará suspenso até que o colegiado seja recomposto em sua totalidade.\nIV. O acórdão será apresentado à conferência na primeira sessão seguinte à do julgamento, ou no prazo de duas sessões, pelo juiz incumbido de lavrá-lo.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas II e III.",
+     "Apenas I, II e IV.",
+     "Apenas I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Estão certos I, II e IV. O art. 615 diz: “O tribunal decidirá por maioria de votos”; o § 1º, que havendo empate “prevalecerá a decisão mais favorável ao indivíduo imputado, proclamando-se de imediato esse resultado”, mesmo que o julgamento tenha sido tomado sem a totalidade dos integrantes; e o § 2º, que “O acórdão será apresentado à conferência na primeira sessão seguinte à do julgamento, ou no prazo de duas sessões”. O item III é falso: o empate é resolvido de imediato, sem suspensão.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 615, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpp-m19-autoral-20",
+   "origem": "autoral-ia",
+   "q": "O recurso extraordinário e o recurso especial, quando interpostos em matéria penal, serão processados e julgados no Supremo Tribunal Federal e no Superior Tribunal de Justiça, segundo o art. 638 do Código de Processo Penal, na forma estabelecida:",
+   "options": [
+     "exclusivamente pelo regimento interno de cada um desses tribunais.",
+     "por leis especiais, exclusivamente, afastada a aplicação da lei processual civil.",
+     "pelo próprio Código de Processo Penal, nos prazos do recurso em sentido estrito.",
+     "por leis especiais, pela lei processual civil e pelos respectivos regimentos internos.",
+     "por leis especiais e pela lei processual civil, vedada a aplicação dos regimentos internos."
+   ],
+   "answer": 3,
+   "explanation": "O art. 638 estabelece que o recurso extraordinário e o recurso especial “serão processados e julgados no Supremo Tribunal Federal e no Superior Tribunal de Justiça na forma estabelecida por leis especiais, pela lei processual civil e pelos respectivos regimentos internos”. As demais alternativas suprimem uma das fontes (A, B, E) ou a substituem por regra do próprio Código (C), o que o texto não prevê.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 638"
  }
 ];

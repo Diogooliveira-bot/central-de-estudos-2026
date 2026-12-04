@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 4,
   "explanation": "O art. 5º, III, da Lei 12.016/2009 (Lei do Mandado de Segurança) diz que não se concederá mandado de segurança de decisão judicial transitada em julgado, e a Súmula 268 do STF diz o mesmo. O prazo de cento e vinte dias do art. 23 da mesma lei é prazo para impetrar, mas não torna cabível o mandado contra decisão já coberta pela coisa julgada. A Súmula 625 do STF diz apenas que a controvérsia sobre matéria de direito não impede a concessão da segurança, não afastando o requisito do trânsito. Contra a coisa julgada penal, a via é a revisão criminal: o art. 621 do CPP (Código de Processo Penal) enumera as hipóteses, e o art. 622 diz que a revisão pode ser requerida em qualquer tempo, antes da extinção da pena ou após. A alternativa C inventa prazo de trinta dias, e a D restringe a revisão ao período de cumprimento, o que o art. 622 afasta.",
   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), arts. 5º, III, e 23; Súmulas 268 e 625 do STF; Decreto-Lei 3.689/1941 (Código de Processo Penal), arts. 621 e 622"
+ },
+ {
+   "id": "cpp-m22-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o cabimento do habeas corpus no Código de Processo Penal, julgue os itens.\nI. Dar-se-á habeas corpus mesmo nos casos de punição disciplinar, desde que haja violência ou coação ilegal.\nII. Qualquer autoridade judicial poderá expedir de ofício ordem de habeas corpus, individual ou coletivo, no âmbito de sua competência, quando, no curso de qualquer processo judicial, verificar que alguém sofre ou se acha ameaçado de sofrer coação em sua liberdade de locomoção.\nIII. A ordem de habeas corpus poderá ser concedida de ofício pelo juiz ou pelo tribunal em processo de competência originária ou recursal, ainda que não conhecidos a ação ou o recurso em que veiculado o pedido.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas I e II.",
+     "Apenas I e III.",
+     "Apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 3,
+   "explanation": "O item I erra: o art. 647 admite o habeas corpus contra violência ou coação ilegal na liberdade de ir e vir, “salvo nos casos de punição disciplinar”. O item II reproduz o art. 647-A: “qualquer autoridade judicial poderá expedir de ofício ordem de habeas corpus, individual ou coletivo”. O item III reproduz o parágrafo único do mesmo artigo: a ordem poderá ser concedida de ofício “ainda que não conhecidos a ação ou o recurso em que veiculado o pedido de cessação de coação ilegal”. Corretos II e III.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 647 e art. 647-A, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m22-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 648 do Código de Processo Penal, a coação considerar-se-á ilegal:\nI. quando não houver justa causa;\nII. quando quem ordenar a coação não tiver competência para fazê-lo;\nIII. quando o acusado for primário e tiver bons antecedentes;\nIV. quando não for alguém admitido a prestar fiança, nos casos em que a lei a autoriza.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas I, II e IV.",
+     "Apenas II, III e IV.",
+     "Apenas III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 648 considera ilegal a coação “I - quando não houver justa causa”, “III - quando quem ordenar a coação não tiver competência para fazê-lo” e “V - quando não for alguém admitido a prestar fiança, nos casos em que a lei a autoriza”, entre outras hipóteses (prisão por mais tempo que a lei determina, cessação do motivo, processo manifestamente nulo, punibilidade extinta). A primariedade e os bons antecedentes do acusado, citados no item III, não constam do rol. Estão certos I, II e IV.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 648, I, III e V"
+ },
+ {
+   "id": "cpp-m22-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Em habeas corpus de competência originária do Tribunal de Apelação, se o presidente entender que a ordem deva ser indeferida in limine, o Código de Processo Penal estabelece, no art. 663, que:",
+   "options": [
+     "o presidente indeferirá a petição por decisão própria, sem submetê-la ao colegiado.",
+     "o presidente ordenará antes as diligências do artigo anterior e só então decidirá sozinho.",
+     "o presidente remeterá a petição ao Ministério Público, que decidirá sobre o indeferimento.",
+     "o presidente determinará a intimação da autoridade coatora para se manifestar em dois dias e, depois, levará a petição ao colegiado.",
+     "as diligências do artigo anterior não serão ordenadas, e o presidente levará a petição ao tribunal, câmara ou turma, para que delibere a respeito."
+   ],
+   "answer": 4,
+   "explanation": "O art. 663 diz: “As diligências do artigo anterior não serão ordenadas, se o presidente entender que o habeas corpus deva ser indeferido in limine. Nesse caso, levará a petição ao tribunal, câmara ou turma, para que delibere a respeito”. As diligências do art. 662 são a requisição de informações por escrito à autoridade coatora e o preenchimento de requisitos faltantes. As demais alternativas atribuem ao presidente ou ao Ministério Público uma decisão que a lei reserva ao colegiado, ou impõem diligência que o texto dispensa.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 663 (c/c art. 662)"
+ },
+ {
+   "id": "cpp-m22-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Ordenada a soltura do paciente em virtude de habeas corpus, será condenada nas custas a autoridade que, por ____, tiver determinado a coação. Nesse caso, será remetida ao ____ cópia das peças necessárias para ser promovida a responsabilidade da autoridade. Assinale a alternativa que preenche correta e respectivamente as lacunas.",
+   "options": [
+     "má-fé ou evidente abuso de poder; Ministério Público.",
+     "dolo ou culpa grave; Ministério Público.",
+     "má-fé ou evidente abuso de poder; Conselho Nacional de Justiça.",
+     "simples erro de interpretação; órgão correicional do tribunal.",
+     "má-fé ou evidente abuso de poder; Tribunal de Contas."
+   ],
+   "answer": 0,
+   "explanation": "O art. 653 dispõe: “Ordenada a soltura do paciente em virtude de habeas corpus, será condenada nas custas a autoridade que, por má-fé ou evidente abuso de poder, tiver determinado a coação”, e o parágrafo único: “Neste caso, será remetida ao Ministério Público cópia das peças necessárias para ser promovida a responsabilidade da autoridade”. B e D trocam o requisito subjetivo por outro que a lei não menciona; C e E trocam o destinatário das peças.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 653, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m22-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Quanto à apresentação do paciente preso no habeas corpus, assinale a alternativa INCORRETA, de acordo com os arts. 656 e 657 do Código de Processo Penal.",
+   "options": [
+     "Se o paciente estiver preso, nenhum motivo escusará a sua apresentação, salvo as hipóteses legais, entre elas a grave enfermidade do paciente.",
+     "Se o paciente estiver preso, será escusada a apresentação quando ele não estiver sob a guarda da pessoa a quem se atribui a detenção.",
+     "Se o paciente não puder ser apresentado por motivo de doença, o juiz deverá indeferir a ordem por impossibilidade material.",
+     "Será escusada a apresentação se o comparecimento não tiver sido determinado pelo juiz ou pelo tribunal.",
+     "Em caso de desobediência à ordem de apresentação, será expedido mandado de prisão contra o detentor, que será processado na forma da lei."
+   ],
+   "answer": 2,
+   "explanation": "A alternativa C é a incorreta. O parágrafo único do art. 657 diz que, não podendo o paciente ser apresentado por motivo de doença, “O juiz poderá ir ao local em que o paciente se encontrar”, e não indeferir a ordem. As demais correspondem ao art. 657, I a III (“grave enfermidade do paciente”, “não estar ele sob a guarda da pessoa a quem se atribui a detenção”, comparecimento não determinado pelo juiz ou tribunal) e ao parágrafo único do art. 656 (“será expedido mandado de prisão contra o detentor”).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 656, parágrafo único; art. 657, I a III e parágrafo único"
+ },
+ {
+   "id": "cpp-m22-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Acerca da decisão no habeas corpus, de acordo com o art. 660 do Código de Processo Penal, julgue os itens.\nI. Efetuadas as diligências, e interrogado o paciente, o juiz decidirá, fundamentadamente, dentro de 24 horas.\nII. Se a decisão for favorável ao paciente, será logo posto em liberdade, salvo se por outro motivo dever ser mantido na prisão.\nIII. Se a ordem for concedida para evitar ameaça de violência ou coação ilegal, dar-se-á ao paciente salvo-conduto assinado pelo juiz.\nIV. Se a ilegalidade decorrer de o paciente não ter sido admitido a prestar fiança, o juiz determinará a soltura sem arbitrar o valor da fiança.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas II e IV.",
+     "Apenas III e IV.",
+     "Apenas I, II e IV.",
+     "Apenas I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "Estão certos I, II e III, que reproduzem o art. 660: “o juiz decidirá, fundamentadamente, dentro de 24 (vinte e quatro) horas” (caput); “será logo posto em liberdade, salvo se por outro motivo dever ser mantido na prisão” (§ 1º); “dar-se-á ao paciente salvo-conduto assinado pelo juiz” (§ 4º). O item IV erra: pelo § 3º, se a ilegalidade decorrer da falta de admissão à fiança, “o juiz arbitrará o valor desta, que poderá ser prestada perante ele”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 660, caput e §§ 1º, 3º e 4º"
+ },
+ {
+   "id": "cpp-m22-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre o julgamento do habeas corpus de competência originária dos tribunais, conforme os arts. 664 e 665 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Recebidas as informações, o habeas corpus será julgado em até três sessões, vedado o julgamento na primeira.",
+     "O habeas corpus será julgado na sessão seguinte ao recebimento das informações, e a ordem será lavrada pelo presidente do tribunal.",
+     "Recebidas as informações, ou dispensadas, o habeas corpus será julgado na primeira sessão, podendo adiar-se para a seguinte; a ordem será lavrada pelo secretário do tribunal e assinada pelo presidente.",
+     "Recebidas as informações, o habeas corpus será julgado na primeira sessão, vedado qualquer adiamento, e a ordem será lavrada pelo relator e assinada pelo secretário do tribunal, sem participação do presidente do órgão.",
+     "O habeas corpus será julgado após parecer escrito do Ministério Público, e a ordem será lavrada pelo secretário e assinada pelo relator."
+   ],
+   "answer": 2,
+   "explanation": "O art. 664 diz: “Recebidas as informações, ou dispensadas, o habeas corpus será julgado na primeira sessão, podendo, entretanto, adiar-se o julgamento para a sessão seguinte”. O art. 665 completa: “O secretário do tribunal lavrará a ordem que, assinada pelo presidente do tribunal, câmara ou turma, será dirigida, por ofício ou telegrama, ao detentor, ao carcereiro ou autoridade que exercer ou ameaçar exercer o constrangimento”. As demais alternativas alteram o número de sessões, proíbem o adiamento, exigem parecer ou trocam quem lavra e quem assina a ordem.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 664, caput; art. 665, caput"
+ },
+ {
+   "id": "cpp-m22-autoral-18",
+   "origem": "autoral-ia",
+   "q": "No tocante à indenização na revisão criminal, assinale a alternativa INCORRETA, conforme os arts. 630 e 631 do Código de Processo Penal.",
+   "options": [
+     "O tribunal, se o interessado o requerer, poderá reconhecer o direito a uma justa indenização pelos prejuízos sofridos.",
+     "Pela indenização, que será liquidada no juízo cível, responderá sempre a União, qualquer que seja a justiça que tenha proferido a condenação.",
+     "A indenização não será devida se a acusação houver sido meramente privada.",
+     "A indenização não será devida se o erro ou a injustiça da condenação proceder de ato ou falta imputável ao próprio impetrante, como a confissão ou a ocultação de prova em seu poder.",
+     "Falecendo a pessoa cuja condenação tiver de ser revista, no curso da revisão, o presidente do tribunal nomeará curador para a defesa."
+   ],
+   "answer": 1,
+   "explanation": "A alternativa B é a incorreta. O art. 630, § 1º, diz que responderá a União “se a condenação tiver sido proferida pela justiça do Distrito Federal ou de Território, ou o Estado, se o tiver sido pela respectiva justiça”. O § 2º, “a” e “b”, traz as hipóteses em que a indenização não é devida (ato ou falta imputável ao impetrante; acusação meramente privada), e o art. 631 manda o presidente do tribunal nomear curador para a defesa se falecer a pessoa cuja condenação for revista.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 630, caput, §§ 1º e 2º; art. 631"
+ },
+ {
+   "id": "cpp-m22-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Quanto ao processamento da revisão criminal, segundo o art. 625 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "O requerimento será distribuído a um relator e a um revisor, devendo funcionar como relator um desembargador que não tenha pronunciado decisão em qualquer fase do processo.",
+     "O relator será sempre um desembargador que tenha proferido decisão no processo de conhecimento, por já conhecer os autos.",
+     "O requerimento será instruído apenas com a certidão de trânsito em julgado, dispensadas as peças comprobatórias dos fatos arguidos.",
+     "Se o requerimento não for indeferido in limine, abrir-se-á vista dos autos ao procurador-geral, que dará parecer no prazo de cinco dias, seguindo-se o exame sucessivo pelo relator e pelo revisor em igual prazo.",
+     "Se o relator indeferir in limine o pedido insuficientemente instruído, a decisão será irrecorrível."
+   ],
+   "answer": 0,
+   "explanation": "O art. 625, caput, dispõe que o requerimento “será distribuído a um relator e a um revisor, devendo funcionar como relator um desembargador que não tenha pronunciado decisão em qualquer fase do processo”. B contraria esse impedimento; C ignora o § 1º, que exige também “as peças necessárias à comprovação dos fatos argüidos”; D erra o prazo, pois o § 5º fixa “dez dias”; E erra porque o § 3º dá recurso “para as câmaras reunidas ou para o tribunal, conforme o caso”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 625, caput e §§ 1º, 3º e 5º"
+ },
+ {
+   "id": "cpp-m22-autoral-20",
+   "origem": "autoral-ia",
+   "q": "De acordo com o art. 5º, LXX, da Constituição Federal, o mandado de segurança coletivo pode ser impetrado por:",
+   "options": [
+     "partido político com representação na Assembleia Legislativa de qualquer Estado, ou entidade de classe com mais de cinco anos de existência, em defesa do interesse público primário e dos direitos difusos e coletivos em geral, de forma ampla e irrestrita.",
+     "organização sindical, entidade de classe ou associação, independentemente do tempo de constituição, em defesa de interesses difusos.",
+     "qualquer cidadão, em defesa do patrimônio público, ficando isento de custas judiciais e do ônus da sucumbência.",
+     "partido político com representação no Congresso Nacional, ou organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados.",
+     "partido político com representação no Congresso Nacional, ou associação funcionando há pelo menos dois anos, em defesa de interesses difusos."
+   ],
+   "answer": 3,
+   "explanation": "O art. 5º, LXX, da Constituição prevê que o mandado de segurança coletivo pode ser impetrado por “a) partido político com representação no Congresso Nacional; b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados”. A alternativa C descreve a ação popular (inciso LXXIII), e as demais alteram o âmbito de representação do partido, o tempo de funcionamento ou o objeto da defesa.",
+   "lawRef": "Constituição da República Federativa do Brasil de 1988, art. 5º, LXX, “a” e “b”"
  }
 ];

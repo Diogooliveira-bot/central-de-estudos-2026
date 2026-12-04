@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 314 diz que a prisão preventiva em nenhum caso será decretada se o juiz verificar, pelas provas constantes dos autos, ter o agente praticado o fato nas condições previstas nos incisos I, II e III do caput do art. 23 do Código Penal (Decreto-Lei 2.848/1940): estado de necessidade, legítima defesa e estrito cumprimento do dever legal ou exercício regular de direito. A regra vale para qualquer fase da investigação ou do processo. Está errado dizer que só a sentença analisa as excludentes: o art. 314 manda considerar as provas dos autos já na fase cautelar. Também está errada a conclusão de que a vedação alcança só a legítima defesa, pois os três incisos do art. 23 estão incluídos. E o art. 314 não converte a preventiva em domiciliar: ele impede a prisão. A domiciliar é a substituição do art. 318, por razões pessoais do preso.",
   "lawRef": "Código de Processo Penal, art. 314; Decreto-Lei 2.848/1940 (Código Penal), art. 23, I a III"
+ },
+ {
+   "id": "cpp-m14-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 311 do CPP, em qualquer fase da investigação policial ou do processo penal, caberá a prisão preventiva decretada pelo juiz, a requerimento",
+   "options": [
+     "do Ministério Público, do querelante ou da vítima, ou por representação da autoridade policial.",
+     "do Ministério Público, do querelante ou do assistente, ou por representação da Defensoria Pública.",
+     "do Ministério Público ou do querelante, apenas, ou por representação da autoridade policial.",
+     "do Ministério Público, do querelante ou do assistente, ou por representação da autoridade policial.",
+     "do Ministério Público, do querelante ou do assistente, ou por representação da autoridade policial, ou de ofício pelo juiz no curso da ação penal."
+   ],
+   "answer": 3,
+   "explanation": "O art. 311 dispõe que “em qualquer fase da investigação policial ou do processo penal, caberá a prisão preventiva decretada pelo juiz, a requerimento do Ministério Público, do querelante ou do assistente, ou por representação da autoridade policial”. A A troca assistente por vítima; a B coloca a Defensoria Pública como legitimada; a C omite o assistente; a E acrescenta a decretação de ofício, que deixou de constar do texto atual do artigo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 311"
+ },
+ {
+   "id": "cpp-m14-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a admissibilidade da prisão preventiva (art. 313 do CPP).\nI. Também será admitida a prisão preventiva quando houver dúvida sobre a identidade civil da pessoa ou quando esta não fornecer elementos suficientes para esclarecê-la, devendo o preso ser colocado imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção da medida.\nII. Não será admitida a decretação da prisão preventiva como decorrência imediata de investigação criminal ou da apresentação ou recebimento de denúncia.\nIII. Será admitida nos crimes que envolvam violência doméstica e familiar contra a mulher, criança, adolescente, idoso, enfermo ou pessoa com deficiência, para garantir a execução das medidas protetivas de urgência.\nIV. Será admitida com a finalidade de antecipação de cumprimento de pena, quando o crime for hediondo.\nEstão corretos:",
+   "options": [
+     "I e IV, apenas.",
+     "I, II e III, apenas.",
+     "II e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas."
+   ],
+   "answer": 1,
+   "explanation": "O item IV é falso: o art. 313, § 2º, diz que “não será admitida a decretação da prisão preventiva com a finalidade de antecipação de cumprimento de pena ou como decorrência imediata de investigação criminal ou da apresentação ou recebimento de denúncia”, sem exceção para crime hediondo. O item I reproduz o § 1º; o item II, a primeira parte do § 2º; o item III, o inciso III do caput. Corretos: I, II e III.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 313, III, e §§ 1º e 2º"
+ },
+ {
+   "id": "cpp-m14-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 312, caput, do CPP autoriza a decretação da prisão preventiva como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal, quando houver",
+   "options": [
+     "prova da existência do crime e indício suficiente de autoria e de perigo gerado pelo estado de liberdade do imputado.",
+     "indício da existência do crime e prova suficiente de autoria e de perigo gerado pelo estado de liberdade do imputado.",
+     "prova da existência do crime e indício suficiente de autoria, dispensado o perigo gerado pelo estado de liberdade se o crime for grave.",
+     "prova da existência do crime e indício suficiente de autoria, bem como fundado receio de reiteração delitiva comprovado nos autos.",
+     "indício suficiente da existência do crime e da autoria e de perigo gerado pela gravidade abstrata do delito imputado."
+   ],
+   "answer": 0,
+   "explanation": "Art. 312, caput: a preventiva poderá ser decretada “quando houver prova da existência do crime e indício suficiente de autoria e de perigo gerado pelo estado de liberdade do imputado”. A B inverte os graus de exigência (prova da materialidade, indício de autoria); a C dispensa o requisito do perigo, que é cumulativo; a D troca esse requisito por outro (reiteração) que não é o texto do caput; a E exige apenas indício da materialidade e liga o perigo à gravidade abstrata, que não é o requisito legal.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 312, caput"
+ },
+ {
+   "id": "cpp-m14-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a substituição da prisão preventiva pela domiciliar (art. 318 do CPP). Poderá o juiz fazê-lo quando o agente for:\nI. maior de 80 (oitenta) anos;\nII. imprescindível aos cuidados especiais de pessoa menor de 7 (sete) anos de idade ou com deficiência;\nIII. mulher com filho de até 12 (doze) anos de idade incompletos;\nIV. extremamente debilitado por motivo de doença grave.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, II e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O item II está errado: o art. 318, III, fala em pessoa “menor de 6 (seis) anos de idade ou com deficiência”, e não de 7. Os demais reproduzem o texto: inciso I (“maior de 80 (oitenta) anos”), inciso V (“mulher com filho de até 12 (doze) anos de idade incompletos”) e inciso II (“extremamente debilitado por motivo de doença grave”). Corretos: I, III e IV. O parágrafo único acrescenta que o juiz exigirá “prova idônea dos requisitos”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 318, I, II, III e V, e parágrafo único"
+ },
+ {
+   "id": "cpp-m14-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a substituição da prisão preventiva por prisão domiciliar nos arts. 318-A e 318-B do CPP, assinale a alternativa correta.",
+   "options": [
+     "A substituição alcança a gestante e a mãe ou responsável por crianças ou pessoas com deficiência que não tenham cometido crime com violência ou grave ameaça, ainda que o crime tenha sido contra o filho ou dependente.",
+     "A substituição prevista nos arts. 318 e 318-A afasta a aplicação concomitante das medidas alternativas previstas no art. 319, que ficam reservadas aos casos de liberdade provisória.",
+     "A prisão preventiva da gestante, mãe ou responsável por crianças ou pessoas com deficiência será substituída por domiciliar se ela não tiver cometido crime com violência ou grave ameaça nem contra seu filho ou dependente, podendo ser aplicadas, concomitantemente, medidas do art. 319.",
+     "A substituição obrigatória do art. 318-A abrange apenas a mulher gestante, ficando a situação da mãe ou responsável por pessoa com deficiência sujeita ao art. 318, que a trata como mera faculdade.",
+     "A substituição do art. 318-A exige que a mulher tenha cometido crime sem violência ou grave ameaça, mas dispensa que o crime não tenha sido praticado contra seu filho ou dependente."
+   ],
+   "answer": 2,
+   "explanation": "O art. 318-A manda substituir a preventiva “à mulher gestante ou que for mãe ou responsável por crianças ou pessoas com deficiência”, desde que “não tenha cometido crime com violência ou grave ameaça a pessoa” e “não tenha cometido o crime contra seu filho ou dependente” (requisitos cumulativos, incisos I e II). O art. 318-B prevê que a substituição “poderá ser efetuada sem prejuízo da aplicação concomitante das medidas alternativas previstas no art. 319”. A A e a E ignoram o inciso II; a B contraria o art. 318-B; a D restringe indevidamente o alcance do caput.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 318-A, I e II, e 318-B"
+ },
+ {
+   "id": "cpp-m14-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre as medidas cautelares diversas da prisão (art. 319 do CPP), assinale a alternativa correta.",
+   "options": [
+     "O comparecimento periódico em juízo será feito em prazo fixo de 30 dias, previsto em lei, para informar e justificar atividades.",
+     "A proibição de acesso ou frequência a determinados lugares cabe sempre que o crime tenha sido praticado ali, independentemente de risco de novas infrações.",
+     "É medida cautelar a proibição de manter contato com pessoa determinada quando, por circunstâncias relacionadas ao fato, deva o indiciado ou acusado dela permanecer distante.",
+     "A fiança, nas infrações que a admitem, serve apenas para assegurar o comparecimento a atos do processo.",
+     "A fiança será aplicada conforme o Capítulo VI do Título, não podendo ser cumulada com outras medidas cautelares."
+   ],
+   "answer": 2,
+   "explanation": "Art. 319, III: “proibição de manter contato com pessoa determinada quando, por circunstâncias relacionadas ao fato, deva o indiciado ou acusado dela permanecer distante”. A A erra: o comparecimento é “no prazo e nas condições fixadas pelo juiz” (inciso I). A B ignora que o inciso II exige que o acusado deva permanecer distante “para evitar o risco de novas infrações”. A D restringe o inciso VIII, que prevê também “evitar a obstrução do seu andamento ou em caso de resistência injustificada à ordem judicial”. A E contraria o § 4º, que admite a fiança “cumulada com outras medidas cautelares”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 319, I, II, III, VIII e § 4º"
+ },
+ {
+   "id": "cpp-m14-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Quanto às hipóteses em que não se concede fiança (arts. 323 e 324 do CPP), assinale a alternativa INCORRETA. Não será concedida fiança:",
+   "options": [
+     "nos crimes de racismo.",
+     "nos crimes de tortura, tráfico ilícito de entorpecentes e drogas afins, terrorismo e nos definidos como crimes hediondos.",
+     "aos que, no mesmo processo, tiverem quebrado fiança anteriormente concedida ou infringido, sem motivo justo, qualquer das obrigações a que se referem os arts. 327 e 328.",
+     "quando presentes os motivos que autorizam a decretação da prisão preventiva (art. 312).",
+     "nos crimes contra a administração pública praticados por funcionário público no exercício da função."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a E: o art. 323 não prevê vedação de fiança por crimes contra a administração pública. O art. 323 veda a fiança nos crimes de “racismo” (I), de “tortura, tráfico ilícito de entorpecentes e drogas afins, terrorismo” e hediondos (II) e nos cometidos por grupos armados contra a ordem constitucional e o Estado Democrático (III). O art. 324 veda a fiança, entre outros casos, a quem tiver quebrado fiança anterior no mesmo processo (I) e “quando presentes os motivos que autorizam a decretação da prisão preventiva (art. 312)” (IV).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 323, I a III, e 324, I, II e IV"
+ },
+ {
+   "id": "cpp-m14-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Quanto à forma e ao recolhimento da fiança (arts. 330 e 331 do CPP), assinale a alternativa correta.",
+   "options": [
+     "A fiança, que será sempre definitiva, consistirá em depósito de dinheiro, pedras, objetos ou metais preciosos, títulos da dívida pública, ou em hipoteca inscrita em primeiro lugar.",
+     "A fiança poderá ser provisória enquanto não forem avaliados os bens oferecidos, convertendo-se em definitiva após a avaliação pelo juiz.",
+     "A hipoteca oferecida como fiança poderá estar inscrita em qualquer grau, desde que o valor do imóvel cubra o da fiança arbitrada.",
+     "Onde o depósito não se puder fazer de pronto, o valor será entregue ao escrivão ou pessoa abonada, devendo ter o destino legal em até 10 dias.",
+     "A avaliação de imóvel, de pedras, objetos ou metais preciosos será feita imediatamente pelo próprio juiz, dispensada a nomeação de perito."
+   ],
+   "answer": 0,
+   "explanation": "Art. 330, caput: “A fiança, que será sempre definitiva, consistirá em depósito de dinheiro, pedras, objetos ou metais preciosos, títulos da dívida pública, federal, estadual ou municipal, ou em hipoteca inscrita em primeiro lugar.” A B contraria o “sempre definitiva”; a C, a exigência de primeiro lugar; a D troca o prazo do art. 331, parágrafo único (“dentro de três dias”); a E contraria o § 1º, pelo qual a avaliação “será feita imediatamente por perito nomeado pela autoridade”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 330, caput e § 1º; art. 331, parágrafo único"
+ },
+ {
+   "id": "cpp-m14-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a cassação e o reforço da fiança (arts. 338 a 340 do CPP).\nI. A fiança que se reconheça não ser cabível na espécie será cassada em qualquer fase do processo.\nII. Será também cassada a fiança quando reconhecida a existência de delito inafiançável, no caso de inovação na classificação do delito.\nIII. Será exigido o reforço da fiança quando for inovada a classificação do delito.\nIV. Se a fiança não for reforçada, nas hipóteses de reforço, ela subsistirá e o réu aguardará solto, sendo apenas advertido pelo juiz.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e III, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O item IV é falso: o parágrafo único do art. 340 diz que “a fiança ficará sem efeito e o réu será recolhido à prisão, quando, na conformidade deste artigo, não for reforçada”. Os itens I e II reproduzem os arts. 338 (“será cassada em qualquer fase do processo”) e 339 (inovação da classificação para delito inafiançável). O item III reproduz o art. 340, III. Corretos: I, II e III.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 338, 339 e 340, III e parágrafo único"
+ },
+ {
+   "id": "cpp-m14-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Quanto ao quebramento da fiança (art. 341 do CPP), assinale a alternativa INCORRETA. Julgar-se-á quebrada a fiança quando o acusado:",
+   "options": [
+     "regularmente intimado para ato do processo, deixar de comparecer, sem motivo justo.",
+     "deliberadamente praticar ato de obstrução ao andamento do processo.",
+     "descumprir medida cautelar imposta cumulativamente com a fiança.",
+     "praticar nova infração penal, ainda que de natureza culposa.",
+     "resistir injustificadamente a ordem judicial."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a D. O art. 341, V, considera quebrada a fiança quando o acusado “praticar nova infração penal dolosa”; a infração culposa não está prevista. As demais reproduzem os incisos: I (“regularmente intimado para ato do processo, deixar de comparecer, sem motivo justo”), II (“deliberadamente praticar ato de obstrução ao andamento do processo”), III (“descumprir medida cautelar imposta cumulativamente com a fiança”) e IV (“resistir injustificadamente a ordem judicial”).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 341, I a V"
  }
 ];

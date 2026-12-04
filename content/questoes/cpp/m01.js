@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "A Constituição Federal, no art. 5º, LV, diz que aos litigantes e aos acusados em geral são assegurados o contraditório e a ampla defesa, com os meios e recursos a ela inerentes. Contraditório é ciência dos atos e possibilidade real de reação. A Súmula 707 do STF diz que \"constitui nulidade a falta de intimação do denunciado para oferecer contrarrazões ao recurso interposto da rejeição da denúncia, não a suprindo a nomeação de defensor dativo\". Embora a denúncia ainda não tenha sido recebida e o réu não tenha sido citado, o recurso pode reverter a decisão em seu desfavor, e a participação do próprio denunciado (com o defensor que ele escolher) é indispensável. Por isso, a alternativa A, que admite o suprimento pelo dativo, contraria o enunciado; a B ignora que a súmula se refere justamente a esse momento; a D transforma a nulidade em questão de prejuízo, e a E mantém o recebimento viciado.",
   "lawRef": "Constituição Federal, art. 5º, LV; Súmula 707 do STF (contrarrazões do denunciado no recurso contra a rejeição da denúncia)"
+ },
+ {
+   "id": "cpp-m01-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Complete o art. 5º, XII, da Constituição Federal: é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ______, nas hipóteses e na forma que a lei estabelecer para fins de ______.",
+   "options": [
+     "ordem judicial ou requisição do Ministério Público; investigação criminal ou instrução processual penal",
+     "ordem judicial; investigação criminal, apenas",
+     "ordem judicial; investigação criminal ou instrução processual penal",
+     "autorização da autoridade policial; investigação criminal ou instrução processual penal",
+     "ordem judicial; instrução processual penal, vedada a investigação criminal"
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, XII, da CF diz que “é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal”. A exceção exige ordem judicial (não basta requisição do Ministério Público nem autorização policial) e alcança as duas finalidades, investigação criminal e instrução processual penal, sem excluir nenhuma delas.",
+   "lawRef": "Constituição Federal, art. 5º, XII"
+ },
+ {
+   "id": "cpp-m01-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre a prisão, conforme o art. 5º da Constituição Federal.\nI. A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada.\nII. O preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial.\nIII. A prisão ilegal será relaxada pela autoridade judiciária no prazo de quarenta e oito horas.\nIV. Ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança.\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e IV, apenas.",
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I e III, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "Estão corretos os itens I (art. 5º, LXII: a prisão e o local onde se encontre serão “comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada”), II (LXIV: “o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial”) e IV (LXVI: “ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança”). O item III erra porque o art. 5º, LXV, diz que “a prisão ilegal será imediatamente relaxada pela autoridade judiciária”, sem prazo de 48 horas.",
+   "lawRef": "Constituição Federal, art. 5º, LXII, LXIV, LXV e LXVI"
+ },
+ {
+   "id": "cpp-m01-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Paulo, civilmente identificado por carteira de identidade, é conduzido à delegacia por suspeita de furto. Quanto à identificação criminal, o art. 5º, LVIII, da Constituição Federal estabelece que o civilmente identificado:",
+   "options": [
+     "não será submetido a identificação criminal, salvo se a autoridade policial a entender conveniente",
+     "poderá ser submetido a identificação criminal, a critério do juiz, ouvido o Ministério Público",
+     "será submetido a identificação criminal nos crimes inafiançáveis, por previsão constitucional expressa",
+     "não será submetido a identificação criminal em hipótese alguma, nem mesmo se a lei a previr",
+     "não será submetido a identificação criminal, salvo nas hipóteses previstas em lei"
+   ],
+   "answer": 4,
+   "explanation": "O art. 5º, LVIII, da CF diz que “o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei”. A exceção, portanto, depende de previsão legal, e não da conveniência da autoridade policial nem de decisão discricionária do juiz. Também não há previsão constitucional automática para os crimes inafiançáveis, e a regra não é absoluta: a própria Constituição remete à lei as hipóteses excepcionais.",
+   "lawRef": "Constituição Federal, art. 5º, LVIII"
+ },
+ {
+   "id": "cpp-m01-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Quanto à instituição do júri, assinale a alternativa INCORRETA, conforme o art. 5º, XXXVIII, da Constituição Federal.",
+   "options": [
+     "É reconhecida a instituição do júri, com a organização que lhe der a lei.",
+     "É assegurada a ampla defesa, com os meios e recursos a ela inerentes, no julgamento pelo júri.",
+     "É assegurada a plenitude de defesa.",
+     "É assegurado o sigilo das votações.",
+     "É assegurada a competência para o julgamento dos crimes dolosos contra a vida."
+   ],
+   "answer": 1,
+   "explanation": "O art. 5º, XXXVIII, da CF reconhece o júri “com a organização que lhe der a lei, assegurados: a) a plenitude de defesa; b) o sigilo das votações; c) a soberania dos veredictos; d) a competência para o julgamento dos crimes dolosos contra a vida”. A incorreta troca a “plenitude de defesa” pela “ampla defesa, com os meios e recursos a ela inerentes”, fórmula do inciso LV, e não do inciso que trata do júri. As demais repetem o texto constitucional.",
+   "lawRef": "Constituição Federal, art. 5º, XXXVIII, a a d"
+ },
+ {
+   "id": "cpp-m01-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre direitos do acusado e do condenado previstos no art. 5º da Constituição Federal.\nI. O Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos.\nII. O Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença.\nIII. São gratuitas as ações de habeas corpus e habeas data, e, na forma da lei, os atos necessários ao exercício da cidadania.\nIV. São gratuitos para os reconhecidamente pobres, na forma da lei, o registro civil de nascimento e a certidão de casamento.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos os itens I (art. 5º, LXXIV: “o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos”), II (LXXV: “o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença”) e III (LXXVII: “são gratuitas as ações de habeas-corpus e habeas-data, e, na forma da lei, os atos necessários ao exercício da cidadania”). O item IV erra: o art. 5º, LXXVI, torna gratuitos para os pobres o registro civil de nascimento e a “certidão de óbito”, não a de casamento.",
+   "lawRef": "Constituição Federal, art. 5º, LXXIV a LXXVII"
+ },
+ {
+   "id": "cpp-m01-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Complete, conforme o art. 5º da Constituição Federal: “não haverá ______ de exceção” (XXXVII) e “ninguém será processado nem sentenciado senão pela ______” (LIII).",
+   "options": [
+     "juízo ou tribunal; autoridade competente",
+     "juízo ou tribunal; autoridade judiciária",
+     "tribunal ou comissão; autoridade competente",
+     "juízo ou tribunal; autoridade territorialmente competente",
+     "tribunal ou órgão administrativo; autoridade anteriormente designada em lei"
+   ],
+   "answer": 0,
+   "explanation": "O art. 5º, XXXVII, da CF diz que “não haverá juízo ou tribunal de exceção”, e o inciso LIII diz que “ninguém será processado nem sentenciado senão pela autoridade competente”. As alternativas trocam “competente” por “judiciária” ou por “territorialmente competente”, restringindo ou alterando o texto, e inserem “comissão” ou “órgão administrativo”, expressões que não constam do inciso XXXVII.",
+   "lawRef": "Constituição Federal, art. 5º, XXXVII e LIII"
+ },
+ {
+   "id": "cpp-m01-autoral-17",
+   "origem": "autoral-ia",
+   "q": "O art. 5º, LXXVIII, da Constituição Federal, incluído pela Emenda Constitucional 45/2004, dispõe que a todos, no âmbito judicial e administrativo, são assegurados:",
+   "options": [
+     "a duração do processo em prazo máximo de um ano e os meios que garantam sua publicidade",
+     "a razoável duração do processo, apenas no âmbito judicial, e a prioridade absoluta na tramitação",
+     "a razoável duração do processo e os meios que garantam a celeridade de sua tramitação",
+     "o julgamento em prazo certo fixado em lei e a gratuidade das custas processuais",
+     "a celeridade de tramitação, ficando a duração do processo a critério de cada juiz"
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, LXXVIII, da CF diz que “a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação”. A Constituição não fixa prazo máximo em anos nem em lei, não limita a garantia ao âmbito judicial e não a deixa ao critério de cada juiz: o texto abrange também o processo administrativo.",
+   "lawRef": "Constituição Federal, art. 5º, LXXVIII"
+ },
+ {
+   "id": "cpp-m01-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas conforme o art. 5º da Constituição Federal.\nI. A lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito.\nII. Ninguém será privado da liberdade ou de seus bens sem o devido processo legal e sem prévia indenização.\nIII. São inadmissíveis, no processo, as provas obtidas por meios ilícitos.\nIV. Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I e IV, apenas.",
+     "I, II, III e IV.",
+     "I, III e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "Estão corretos I (art. 5º, XXXV: “a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito”), III (LVI: “são inadmissíveis, no processo, as provas obtidas por meios ilícitos”) e IV (XXXIX: “não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal”). O item II erra ao acrescentar “prévia indenização”: o art. 5º, LIV, diz apenas que “ninguém será privado da liberdade ou de seus bens sem o devido processo legal”.",
+   "lawRef": "Constituição Federal, art. 5º, XXXV, XXXIX, LIV e LVI"
+ },
+ {
+   "id": "cpp-m01-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as garantias relativas à pena e ao preso, previstas no art. 5º, XLVI a L, da Constituição Federal, assinale a alternativa INCORRETA.",
+   "options": [
+     "A pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado.",
+     "Às presidiárias serão asseguradas condições para que possam permanecer com seus filhos até os seis anos de idade destes.",
+     "É assegurado aos presos o respeito à integridade física e moral.",
+     "Não haverá penas de caráter perpétuo.",
+     "A lei regulará a individualização da pena."
+   ],
+   "answer": 1,
+   "explanation": "O art. 5º, L, da CF diz que “às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação”; a referência a seis anos de idade não consta do texto, e por isso a alternativa é a incorreta. As demais reproduzem o inciso XLVIII (“a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado”), o XLIX (“é assegurado aos presos o respeito à integridade física e moral”), o XLVII, b (penas “de caráter perpétuo”, vedadas) e o XLVI (“a lei regulará a individualização da pena”).",
+   "lawRef": "Constituição Federal, art. 5º, XLVI a L"
+ },
+ {
+   "id": "cpp-m01-autoral-20",
+   "origem": "autoral-ia",
+   "q": "O art. 5º, XLV, da Constituição Federal diz que nenhuma pena passará da pessoa do condenado, mas admite que a obrigação de reparar o dano e a decretação do perdimento de bens sejam, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do:",
+   "options": [
+     "valor do dano efetivamente causado pelo crime",
+     "valor da pena de multa fixada na sentença",
+     "dobro do valor do patrimônio transferido",
+     "valor do patrimônio transferido",
+     "quinhão de cada sucessor, ainda que superior ao patrimônio transferido"
+   ],
+   "answer": 3,
+   "explanation": "O art. 5º, XLV, da CF diz que “nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido”. O limite, portanto, é o patrimônio efetivamente recebido pelos sucessores, e não o valor do dano, o da multa ou um múltiplo do que foi transferido.",
+   "lawRef": "Constituição Federal, art. 5º, XLV"
  }
 ];

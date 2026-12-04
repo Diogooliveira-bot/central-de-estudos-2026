@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 492, I, \"e\", do CPP, na redação da Lei 13.964/2019 (Pacote Anticrime), diz que o juiz presidente, na condenação, mandará o acusado recolher-se ou o recomendará à prisão em que se encontra, se presentes os requisitos da preventiva, ou, no caso de condenação a pena igual ou superior a 15 anos de reclusão, determinará a execução provisória das penas. Com base no texto, a primeira alternativa pareceria certa. O STF, porém, no Tema 1.068 da repercussão geral, fixou que a soberania dos veredictos autoriza a imediata execução da condenação imposta pelo corpo de jurados, independentemente do total da pena aplicada. O fundamento é a soberania dos veredictos (CF, art. 5º, XXXVIII, c), e não a regra geral de execução antecipada, que é outra discussão e exige o trânsito em julgado. A execução não depende de prisão preventiva prévia, de confirmação pelo tribunal ou dos requisitos do art. 312.",
   "lawRef": "STF, Tema 1.068; Código de Processo Penal, art. 492, I, \"e\"; Lei 13.964/2019 (Pacote Anticrime)"
+ },
+ {
+   "id": "cpp-m16-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a fase de acusação e instrução preliminar do procedimento do Tribunal do Júri (art. 406 do CPP), assinale a alternativa correta.",
+   "options": [
+     "O juiz, ao receber a denúncia ou a queixa, ordenará a citação do acusado para responder à acusação, por escrito, no prazo de 15 (quinze) dias.",
+     "No caso de citação por edital, o prazo da resposta é contado da juntada do edital aos autos, independentemente do comparecimento do acusado.",
+     "A acusação deverá arrolar testemunhas na denúncia ou na queixa, até o máximo de 5 (cinco), e a defesa, na resposta, até 3 (três).",
+     "Na resposta, o acusado poderá arrolar testemunhas até o máximo de 5 (cinco), sendo vedado oferecer documentos nessa oportunidade.",
+     "A acusação deverá arrolar até 8 testemunhas na denúncia ou na queixa, e o acusado poderá arrolar também até 8 na resposta."
+   ],
+   "answer": 4,
+   "explanation": "Pelo art. 406, § 2º, “a acusação deverá arrolar testemunhas, até o máximo de 8 (oito), na denúncia ou na queixa”, e, pelo § 3º, na resposta o acusado poderá “oferecer documentos e justificações, especificar as provas pretendidas e arrolar testemunhas, até o máximo de 8 (oito)”. O caput fixa o prazo de 10 dias, e o § 1º manda contá-lo “a partir do efetivo cumprimento do mandado ou do comparecimento, em juízo, do acusado ou de defensor constituído, no caso de citação inválida ou por edital”. As alternativas A, B, C e D erram prazo, termo inicial ou número de testemunhas.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 406, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpp-m16-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre prazos da fase de instrução preliminar do júri.\nI. Apresentada a defesa, o juiz ouvirá o Ministério Público ou o querelante sobre preliminares e documentos, em 5 (cinco) dias (art. 409).\nII. O juiz determinará a inquirição das testemunhas e a realização das diligências requeridas pelas partes, no prazo máximo de 10 (dez) dias (art. 410).\nIII. Encerrados os debates na audiência de instrução, o juiz proferirá a sua decisão ou o fará em 10 (dez) dias, ordenando que os autos lhe sejam conclusos (art. 411, § 9º).\nIV. O procedimento será concluído no prazo máximo de 60 (sessenta) dias (art. 412).\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I e IV, apenas.",
+     "I, II e III, apenas.",
+     "II, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O item IV é falso: o art. 412 diz que “o procedimento será concluído no prazo máximo de 90 (noventa) dias”. Os demais reproduzem o texto: art. 409 (“em 5 (cinco) dias”), art. 410 (“no prazo máximo de 10 (dez) dias”) e art. 411, § 9º (“Encerrados os debates, o juiz proferirá a sua decisão, ou o fará em 10 (dez) dias”). Corretos: I, II e III.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 409, 410, 411, § 9º, e 412"
+ },
+ {
+   "id": "cpp-m16-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a intimação da decisão de pronúncia e a sua preclusão (arts. 420 e 421 do CPP), assinale a alternativa correta.",
+   "options": [
+     "Pessoalmente ao acusado, defensor nomeado e MP; defensor constituído, querelante e assistente, na forma do § 1º do art. 370; por edital, o acusado solto não encontrado.",
+     "A intimação será feita pessoalmente ao acusado, ao defensor constituído e ao Ministério Público; o defensor nomeado e o assistente serão intimados na forma do § 1º do art. 370.",
+     "O acusado solto que não for encontrado para intimação da pronúncia terá o processo suspenso até a sua localização, não se admitindo a intimação por edital.",
+     "Preclusa a decisão de pronúncia, os autos serão encaminhados ao Ministério Público para ratificação da denúncia antes de seguirem ao juiz presidente.",
+     "Preclusa a decisão de pronúncia, circunstância superveniente que altere a classificação do crime não poderá mais ser considerada pelo juiz presidente."
+   ],
+   "answer": 0,
+   "explanation": "O art. 420 manda intimar a pronúncia “pessoalmente ao acusado, ao defensor nomeado e ao Ministério Público” (I) e “ao defensor constituído, ao querelante e ao assistente do Ministério Público, na forma do disposto no § 1º do art. 370” (II); o parágrafo único acrescenta: “Será intimado por edital o acusado solto que não for encontrado.” O art. 421, caput, manda encaminhar os autos ao juiz presidente, e o § 1º prevê que, havendo circunstância superveniente que altere a classificação do crime, “o juiz ordenará a remessa dos autos ao Ministério Público”, ainda que preclusa a pronúncia.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 420, I, II e parágrafo único, e 421, caput e § 1º"
+ },
+ {
+   "id": "cpp-m16-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 425 do CPP, anualmente serão alistados pelo presidente do Tribunal do Júri de 800 a 1.500 jurados nas comarcas de mais de 1.000.000 de habitantes. Quanto às demais comarcas, o número é de:",
+   "options": [
+     "300 a 700 nas comarcas de mais de 100.000 habitantes e de 80 a 200 nas de menor população.",
+     "500 a 1.000 nas comarcas de mais de 100.000 habitantes e de 100 a 500 nas de menor população.",
+     "200 a 600 nas comarcas de mais de 100.000 habitantes e de 80 a 400 nas de menor população.",
+     "300 a 700 nas comarcas de mais de 100.000 habitantes e de 80 a 400 nas de menor população.",
+     "80 a 400 nas comarcas de mais de 100.000 habitantes e de 300 a 700 nas de menor população."
+   ],
+   "answer": 3,
+   "explanation": "O art. 425, caput, prevê o alistamento anual “de 800 (oitocentos) a 1.500 (um mil e quinhentos) jurados nas comarcas de mais de 1.000.000 (um milhão) de habitantes, de 300 (trezentos) a 700 (setecentos) nas comarcas de mais de 100.000 (cem mil) habitantes e de 80 (oitenta) a 400 (quatrocentos) nas comarcas de menor população”. As demais alternativas alteram os limites ou invertem as faixas. O § 1º permite aumentar o número de jurados e organizar lista de suplentes onde for necessário.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 425, caput e § 1º"
+ },
+ {
+   "id": "cpp-m16-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a lista geral de jurados (art. 426 do CPP), assinale a alternativa INCORRETA.",
+   "options": [
+     "A lista geral, com indicação das respectivas profissões, será publicada pela imprensa até o dia 10 de outubro de cada ano e divulgada em editais afixados à porta do Tribunal do Júri.",
+     "A lista poderá ser alterada, de ofício ou mediante reclamação de qualquer do povo ao juiz presidente, até o dia 10 de dezembro, data de sua publicação definitiva.",
+     "O jurado que tiver integrado o Conselho de Sentença nos 12 (doze) meses que antecederem à publicação da lista geral fica dela excluído.",
+     "Juntamente com a lista, serão transcritos os arts. 436 a 446 do Código.",
+     "Os nomes e endereços dos alistados, em cartões iguais, após verificados na presença do Ministério Público, de advogado indicado pela Seção local da OAB e de defensor indicado pelas Defensorias Públicas, ficam guardados em urna fechada a chave, sob responsabilidade do juiz presidente."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a B. O art. 426, § 1º, diz que “a lista poderá ser alterada, de ofício ou mediante reclamação de qualquer do povo ao juiz presidente até o dia 10 de novembro, data de sua publicação definitiva”, e não 10 de dezembro. As demais seguem o texto: A (caput: “até o dia 10 de outubro”), C (§ 4º: “12 (doze) meses”), D (§ 2º) e E (§ 3º).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 426, caput e §§ 1º a 4º"
+ },
+ {
+   "id": "cpp-m16-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre as isenções do serviço do júri (art. 437 do CPP), assinale a alternativa INCORRETA. Estão isentos:",
+   "options": [
+     "os Governadores e seus respectivos Secretários.",
+     "os servidores do Poder Judiciário, do Ministério Público e da Defensoria Pública.",
+     "os militares em serviço ativo.",
+     "os cidadãos maiores de 60 (sessenta) anos, independentemente de requerimento.",
+     "os membros do Congresso Nacional, das Assembleias Legislativas e das Câmaras Distrital e Municipais."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a D. O art. 437, IX, isenta “os cidadãos maiores de 70 (setenta) anos que requeiram sua dispensa”: a idade é 70, e a dispensa depende de requerimento. As demais estão no rol: II (“os Governadores e seus respectivos Secretários”), VI (servidores do Judiciário, do Ministério Público e da Defensoria Pública), VIII (“os militares em serviço ativo”) e III (membros do Congresso Nacional, das Assembleias Legislativas e das Câmaras Distrital e Municipais).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 437, II, III, VI, VIII e IX"
+ },
+ {
+   "id": "cpp-m16-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre os impedimentos de jurados no mesmo Conselho de Sentença (arts. 448 e 450 do CPP).\nI. São impedidos de servir no mesmo Conselho marido e mulher, ascendente e descendente, e sogro e genro ou nora.\nII. São impedidos de servir no mesmo Conselho irmãos e cunhados, durante o cunhadio, e tio e sobrinho.\nIII. O impedimento por parentesco não alcança as pessoas que mantenham união estável reconhecida como entidade familiar.\nIV. Dos impedidos entre si por parentesco ou relação de convivência, servirá o que houver sido sorteado em primeiro lugar.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e IV, apenas.",
+     "II e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O item III é falso: o § 1º do art. 448 dispõe que “o mesmo impedimento ocorrerá em relação às pessoas que mantenham união estável reconhecida como entidade familiar”. O item I reproduz os incisos I a III do art. 448; o item II, os incisos IV (“irmãos e cunhados, durante o cunhadio”) e V (“tio e sobrinho”); o item IV, o art. 450 (“servirá o que houver sido sorteado em primeiro lugar”). Corretos: I, II e IV.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 448, I a V e § 1º, e 450"
+ },
+ {
+   "id": "cpp-m16-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o adiamento do julgamento em plenário por ausências (arts. 456 e 457 do CPP), assinale a alternativa correta.",
+   "options": [
+     "Se faltar, sem escusa legítima, o advogado do acusado e outro não for constituído, o julgamento será adiado só uma vez, intimada a Defensoria Pública.",
+     "O julgamento será adiado pelo não comparecimento do acusado solto regularmente intimado, para o primeiro dia desimpedido da mesma reunião.",
+     "Se o acusado preso não for conduzido, o julgamento prosseguirá normalmente, com representação por defensor, em qualquer hipótese.",
+     "Não havendo escusa legítima do advogado do acusado, o julgamento será adiado quantas vezes forem necessárias até que o acusado constitua novo defensor.",
+     "O julgamento será adiado pelo não comparecimento do assistente regularmente intimado, para o primeiro dia desimpedido da mesma reunião."
+   ],
+   "answer": 0,
+   "explanation": "O art. 456, § 1º, dispõe que, “não havendo escusa legítima, o julgamento será adiado somente uma vez, devendo o acusado ser julgado quando chamado novamente”; o § 2º manda o juiz intimar a Defensoria Pública, com adiamento “para o primeiro dia desimpedido, observado o prazo mínimo de 10 (dez) dias”. O art. 457, caput, diz que o julgamento “não será adiado pelo não comparecimento do acusado solto, do assistente ou do advogado do querelante, que tiver sido regularmente intimado”, e o § 2º adia o julgamento se o acusado preso não for conduzido, salvo pedido de dispensa subscrito por ele e seu defensor.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 456, §§ 1º e 2º; art. 457, caput e § 2º"
+ },
+ {
+   "id": "cpp-m16-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 477 do CPP, no plenário do júri, o tempo destinado à acusação e à defesa e o da réplica e da tréplica, bem como o acréscimo quando houver mais de um acusado, são, respectivamente:",
+   "options": [
+     "duas horas para cada, uma hora para réplica e uma para tréplica, e acréscimo de 1 hora quando houver mais de um acusado.",
+     "uma hora e meia para cada, trinta minutos para réplica e tréplica, e acréscimo de 1 hora quando houver mais de um acusado.",
+     "uma hora e meia para cada, uma hora para réplica e tréplica, e acréscimo de 30 minutos quando houver mais de um acusado.",
+     "uma hora para cada, trinta minutos para réplica e tréplica, e acréscimo de 30 minutos quando houver mais de um acusado.",
+     "uma hora e meia para cada, uma hora para réplica e tréplica, e acréscimo de 1 hora, elevados ao dobro réplica e tréplica."
+   ],
+   "answer": 4,
+   "explanation": "Art. 477, caput: “O tempo destinado à acusação e à defesa será de uma hora e meia para cada, e de uma hora para a réplica e outro tanto para a tréplica.” Pelo § 2º, havendo mais de um acusado, “o tempo para a acusação e a defesa será acrescido de 1 (uma) hora e elevado ao dobro o da réplica e da tréplica”. As demais alternativas alteram o tempo principal, o da réplica ou o acréscimo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 477, caput e § 2º"
+ },
+ {
+   "id": "cpp-m16-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a recusa de jurados e a formação do Conselho de Sentença (arts. 468 e 469 do CPP).\nI. À medida que as cédulas forem retiradas da urna, o Ministério Público e, depois dele, a defesa poderão recusar os jurados sorteados, até 3 (três) cada parte, sem motivar a recusa.\nII. O jurado recusado imotivadamente por qualquer das partes será excluído daquela sessão de instrução e julgamento, prosseguindo-se o sorteio com os jurados remanescentes.\nIII. Se forem 2 (dois) ou mais os acusados, as recusas poderão ser feitas por um só defensor.\nIV. A separação dos julgamentos somente ocorrerá se, em razão das recusas, não for obtido o número mínimo de 7 (sete) jurados para compor o Conselho de Sentença.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e III, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O item I é falso: o art. 468 diz que “a defesa e, depois dela, o Ministério Público poderão recusar os jurados sorteados, até 3 (três) cada parte, sem motivar a recusa”; a ordem é inversa à do item. O item II reproduz o parágrafo único do art. 468. O item III reproduz o caput do art. 469 (“as recusas poderão ser feitas por um só defensor”) e o item IV, o § 1º (“somente ocorrerá se... não for obtido o número mínimo de 7 (sete) jurados”). Corretos: II, III e IV.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 468, caput e parágrafo único, e 469, caput e § 1º"
  }
 ];

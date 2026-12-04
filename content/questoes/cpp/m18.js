@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 312, § 2º, do Código Penal diz que, se o funcionário concorre culposamente para o crime de outrem, a pena é de detenção de três meses a um ano. O § 3º diz que, nesse caso, a reparação do dano, se precede a sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta. Como a reparação veio depois do trânsito em julgado, o efeito é a redução pela metade. A alternativa A esquece a diferença de momento: só a reparação anterior extingue a punibilidade. A B aplica o arrependimento posterior do art. 16 do Código Penal (redução de um a dois terços até o recebimento da denúncia), que não é a regra específica do peculato culposo. A C ignora o texto do § 3º, e a E inventa uma conversão que a lei não prevê.",
   "lawRef": "Código Penal, art. 312, §§ 2º e 3º (peculato culposo e reparação do dano)"
+ },
+ {
+   "id": "cpp-m18-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre os requisitos do mandado de citação (art. 352 do CPP). O mandado de citação indicará:\nI. o nome do juiz;\nII. o nome do querelante, nas ações iniciadas por queixa;\nIII. a profissão do réu, se for conhecida;\nIV. a subscrição do escrivão e a rubrica do juiz.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O item III é falso: o art. 352 não exige a profissão do réu no mandado; exige “o nome do réu, ou, se for desconhecido, os seus sinais característicos” (III) e “a residência do réu, se for conhecida” (IV). A profissão consta do edital (art. 365, II), não do mandado. Os demais itens reproduzem o art. 352: “o nome do juiz” (I), “o nome do querelante nas ações iniciadas por queixa” (II) e “a subscrição do escrivão e a rubrica do juiz” (VII). Corretos: I, II e IV.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 352, I, II, III, IV e VII"
+ },
+ {
+   "id": "cpp-m18-autoral-12",
+   "origem": "autoral-ia",
+   "q": "A respeito do conteúdo da precatória de citação (art. 354 do CPP), assinale a alternativa INCORRETA. A precatória indicará:",
+   "options": [
+     "o nome do querelante, nas ações iniciadas por queixa.",
+     "o juiz deprecado e o juiz deprecante.",
+     "a sede da jurisdição de um e de outro.",
+     "o fim para que é feita a citação, com todas as especificações.",
+     "o juízo do lugar, o dia e a hora em que o réu deverá comparecer."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a A. O art. 354 lista apenas: “I - o juiz deprecado e o juiz deprecante; II - a sede da jurisdição de um e de outro; III - o fim para que é feita a citação, com todas as especificações; IV - o juízo do lugar, o dia e a hora em que o réu deverá comparecer”. O nome do querelante e a subscrição do escrivão são elementos do mandado de citação (art. 352, II e VII), não da precatória. As alternativas B, C, D e E reproduzem os incisos I a IV do art. 354.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 354, I a IV (e art. 352, II e VII)"
+ },
+ {
+   "id": "cpp-m18-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 357 do CPP, são requisitos da citação por mandado:",
+   "options": [
+     "a leitura do mandado ao citando pelo escrivão e a entrega da contrafé, com menção apenas do dia da citação, sem exigência de certidão do oficial sobre o ato.",
+     "a leitura do mandado ao citando pelo oficial, dispensada a entrega de contrafé, e a assinatura do citando na certidão como prova do ato.",
+     "a leitura do mandado ao citando pelo oficial e a entrega da contrafé, com menção a dia e hora, e a declaração do oficial, na certidão, de sua entrega e aceitação ou recusa.",
+     "a entrega da contrafé ao citando e a declaração de duas testemunhas, na certidão, de que ele a aceitou ou a recusou, dispensada a leitura do mandado pelo oficial.",
+     "a leitura do mandado ao citando pelo oficial e a entrega da contrafé, sendo a recusa do citando em recebê-la causa de citação por edital imediata."
+   ],
+   "answer": 2,
+   "explanation": "Art. 357: “São requisitos da citação por mandado: I - leitura do mandado ao citando pelo oficial e entrega da contrafé, na qual se mencionarão dia e hora da citação; II - declaração do oficial, na certidão, da entrega da contrafé, e sua aceitação ou recusa”. A A atribui a leitura ao escrivão e omite a hora e a certidão; a B dispensa a contrafé e cria assinatura do citando; a D substitui o oficial por testemunhas e dispensa a leitura; a E cria consequência (edital) que o artigo não prevê.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 357, I e II"
+ },
+ {
+   "id": "cpp-m18-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a formação do processo e a citação por edital, nos termos do art. 363 do CPP, assinale a alternativa correta.",
+   "options": [
+     "O processo terá completada a sua formação quando oferecida a denúncia ou a queixa, antes mesmo da citação do acusado.",
+     "Não sendo encontrado o acusado, será nomeado defensor dativo para acompanhar o processo, dispensada a citação por edital nesses casos.",
+     "Comparecendo o acusado citado por edital, em qualquer tempo, o processo observará o disposto nos arts. 406 e seguintes.",
+     "Comparecendo o acusado citado por edital, o processo recomeçará do seu comparecimento, anulados os atos anteriores praticados sem ele.",
+     "O processo se forma com a citação do acusado; se não for encontrado, cita-se por edital, e, comparecendo, aplicam-se os arts. 394 e seguintes."
+   ],
+   "answer": 4,
+   "explanation": "Art. 363: “O processo terá completada a sua formação quando realizada a citação do acusado”; o § 1º dispõe que, “não sendo encontrado o acusado, será procedida a citação por edital”; e o § 4º, que, “comparecendo o acusado citado por edital, em qualquer tempo, o processo observará o disposto nos arts. 394 e seguintes deste Código”. A A antecipa a formação para o oferecimento da denúncia; a B troca o edital por defensor dativo; a C troca a remissão (arts. 406 e seguintes, que são do Tribunal do Júri); a D inventa recomeço do processo com anulação dos atos anteriores.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 363, caput, § 1º e § 4º"
+ },
+ {
+   "id": "cpp-m18-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna conforme o art. 518 do CPP: na instrução criminal e nos demais termos do processo dos crimes de responsabilidade dos funcionários públicos, observar-se-á o disposto nos Capítulos ______, Título I, do Livro II.",
+   "options": [
+     "I e II.",
+     "I e III.",
+     "II e III.",
+     "I, II e III.",
+     "III e IV."
+   ],
+   "answer": 1,
+   "explanation": "Art. 518: “Na instrução criminal e nos demais termos do processo, observar-se-á o disposto nos Capítulos I e III, Título I, deste Livro.” A mesma remissão aparece nos arts. 519 (calúnia e injúria) e 524 (propriedade imaterial). O Capítulo II do Título I trata do procedimento do Tribunal do Júri e não é a remissão do art. 518.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 518"
+ },
+ {
+   "id": "cpp-m18-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre o cumprimento da citação por precatória (arts. 355 e 356 do CPP), assinale a alternativa INCORRETA.",
+   "options": [
+     "A precatória será devolvida ao juiz deprecante, independentemente de traslado, depois de lançado o “cumpra-se” e de feita a citação por mandado do juiz deprecado.",
+     "Verificado que o réu se encontra em território de outro juiz, o juiz deprecado lhe remeterá os autos para efetivação da diligência, desde que haja tempo para a citação.",
+     "Certificado pelo oficial de justiça que o réu se oculta para não ser citado, a precatória será imediatamente devolvida, para o fim previsto no art. 362.",
+     "Havendo urgência, a precatória poderá ser expedida por via telegráfica, dispensado o reconhecimento da firma do juiz, bastando que a estação expedidora o mencione.",
+     "A precatória urgente, expedida por via telegráfica, conterá em resumo os requisitos enumerados no art. 354."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a D. O art. 356 diz que, “se houver urgência, a precatória, que conterá em resumo os requisitos enumerados no art. 354, poderá ser expedida por via telegráfica, depois de reconhecida a firma do juiz, o que a estação expedidora mencionará”; o reconhecimento da firma é exigido, e não dispensado. As demais reproduzem o art. 355, caput (“independentemente de traslado”), § 1º (“desde que haja tempo para fazer-se a citação”) e § 2º (“imediatamente devolvida”), e a parte inicial do art. 356 (alternativa E).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 355, caput, §§ 1º e 2º, e 356"
+ },
+ {
+   "id": "cpp-m18-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Complete conforme os arts. 360 e 361 do CPP: se o réu estiver preso, será ______ citado; se o réu não for encontrado, será citado por ______, com o prazo de ______.",
+   "options": [
+     "pessoalmente; edital; 15 (quinze) dias.",
+     "pessoalmente; edital; 30 (trinta) dias.",
+     "por precatória; edital; 15 (quinze) dias.",
+     "pessoalmente; hora certa; 15 (quinze) dias.",
+     "pessoalmente; edital; 10 (dez) dias."
+   ],
+   "answer": 0,
+   "explanation": "Art. 360: “Se o réu estiver preso, será pessoalmente citado.” Art. 361: “Se o réu não for encontrado, será citado por edital, com o prazo de 15 (quinze) dias.” As alternativas B e E trocam o prazo (30 e 10 dias); a C troca a forma de citação do preso por precatória; a D troca o edital pela citação com hora certa, que o art. 362 reserva para quando o réu se oculta para não ser citado.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 360 e 361"
+ },
+ {
+   "id": "cpp-m18-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o procedimento dos crimes de responsabilidade dos funcionários públicos (arts. 513, 515 e 517 do CPP).\nI. O processo e o julgamento desses crimes competirão aos juízes federais.\nII. Durante o prazo concedido para a resposta, os autos permanecerão em cartório, onde poderão ser examinados pelo acusado ou por seu defensor.\nIII. A resposta poderá ser instruída com documentos e justificações.\nIV. Recebida a denúncia ou a queixa, será o acusado citado, na forma estabelecida no Capítulo I do Título X do Livro I.\nEstão corretos:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "II, III e IV.",
+     "I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O item I é falso: o art. 513 diz que o processo e julgamento dos crimes de responsabilidade dos funcionários públicos “competirão aos juízes de direito”. O item II reproduz o art. 515 (“os autos permanecerão em cartório, onde poderão ser examinados pelo acusado ou por seu defensor”); o item III, o parágrafo único do art. 515 (“a resposta poderá ser instruída com documentos e justificações”); o item IV, o art. 517 (“recebida a denúncia ou a queixa, será o acusado citado, na forma estabelecida no Capítulo I do Título X do Livro I”). Corretos: II, III e IV.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 513, 515, caput e parágrafo único, e 517"
+ },
+ {
+   "id": "cpp-m18-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a citação de militares e de funcionários públicos acusados (arts. 358 e 359 do CPP), assinale a alternativa correta.",
+   "options": [
+     "A citação do militar far-se-á por mandado entregue diretamente ao militar, sem intermediação de seu chefe, que será apenas comunicado depois da diligência.",
+     "O dia designado para o funcionário público comparecer em juízo, como acusado, será notificado apenas ao chefe de sua repartição, e não ao próprio funcionário.",
+     "O funcionário público acusado será notificado do dia designado para comparecer em juízo, sendo dispensada a ciência de seu chefe e de sua repartição.",
+     "A citação do militar far-se-á por intermédio do chefe do respectivo serviço, e a do funcionário público acusado, por edital afixado na própria repartição pública.",
+     "A citação do militar far-se-á por intermédio do chefe do serviço; o dia de comparecimento do funcionário acusado será notificado a ele e ao chefe da repartição."
+   ],
+   "answer": 4,
+   "explanation": "O art. 358 dispõe: “A citação do militar far-se-á por intermédio do chefe do respectivo serviço.” O art. 359 completa: “O dia designado para funcionário público comparecer em juízo, como acusado, será notificado assim a ele como ao chefe de sua repartição.” As demais alternativas suprimem a intermediação do chefe, excluem o acusado ou o chefe da notificação, ou criam citação por edital na repartição, o que não está no texto.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 358 e 359"
+ },
+ {
+   "id": "cpp-m18-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a citação por mandado e por precatória (arts. 351, 352 e 353 do CPP).\nI. A citação inicial far-se-á por mandado, quando o réu estiver no território sujeito à jurisdição do juiz que a houver ordenado.\nII. Quando o réu estiver fora do território da jurisdição do juiz processante, será citado mediante precatória.\nIII. O mandado de citação indicará o fim para que é feita a citação.\nIV. Estando o réu fora do território do juiz processante, a citação far-se-á desde logo por edital, dispensada a precatória.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e III, apenas.",
+     "II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 1,
+   "explanation": "O item IV é falso: o art. 353 estabelece que, “quando o réu estiver fora do território da jurisdição do juiz processante, será citado mediante precatória”; não há citação por edital desde logo. O item I reproduz o art. 351 (“a citação inicial far-se-á por mandado, quando o réu estiver no território sujeito à jurisdição do juiz que a houver ordenado”); o item II, o art. 353; o item III, o art. 352, V (“o fim para que é feita a citação”). Corretos: I, II e III.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 351, 352, V, e 353"
  }
 ];
