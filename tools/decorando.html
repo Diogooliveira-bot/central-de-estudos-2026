@@ -789,7 +789,29 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 </style>
 <script>try{history.scrollRestoration='manual'}catch(e){};window.addEventListener('pageshow',()=>{scrollTo(0,0);setTimeout(()=>scrollTo(0,0),30)});</script>
 <script>window.__CENTRAL_EMBEDDED__=true;</script><link rel="stylesheet" href="../ui/lei-em-dia-slim-v1.css?v=20261204r1">
-<link rel="stylesheet" href="../ui/tool-navigation.css?v=20261001fix1"><link rel="stylesheet" href="/ui/lei-em-dia-v1.css?v=20261118r1"><link rel="stylesheet" href="/ui/tool-header-v1.css?v=20261118r1"></head>
+<link rel="stylesheet" href="../ui/tool-navigation.css?v=20261001fix1"><link rel="stylesheet" href="/ui/lei-em-dia-v1.css?v=20261118r1"><link rel="stylesheet" href="/ui/tool-header-v1.css?v=20261118r1">
+<style id="lei-em-dia-clean-preview">
+/* Prévia de limpeza visual: foco na questão e no texto legal. */
+.qc-title .qc-mascote{display:none!important}
+.qc-title p{display:none!important}
+.qc-opts{display:none!important}
+.decorando-supplement-notice{display:none!important}
+.dom-badge,.importance,.marker-tools,.law-legend{display:none!important}
+.legal-basis{padding:clamp(16px,2.5vw,26px)!important;background:#fff!important;border:1px solid #dce5e9!important;border-radius:10px!important}
+.legal-basis .article-header{margin-bottom:12px!important;padding-bottom:10px!important}
+.legal-basis .article-header h2{font-size:clamp(22px,2.2vw,27px)!important;margin:0!important}
+.legal-basis .article-header p{display:none!important}
+.legal-basis .law-text{font-size:clamp(17px,1.55vw,20px)!important;line-height:1.8!important;color:#263943!important}
+.legal-basis .law-part{cursor:default!important}
+.legal-basis .legal-source{display:block;margin-top:12px;color:#75848b;font-size:10px}
+.topbar .daily-goal,.topbar .sync-indicator,.topbar .topbar-audit{display:none!important}
+.topbar{min-height:64px!important;padding-block:10px!important}
+.topbar h1{font-size:clamp(17px,1.8vw,22px)!important}
+.answer-reveal{margin-top:16px!important}
+.feedback{padding:12px 14px!important}
+@media(max-width:700px){.legal-basis{padding:15px!important}.legal-basis .law-text{font-size:17px!important}.topbar{gap:8px!important}.topbar .breadcrumb{display:none!important}}
+</style>
+</head>
 <body>
 <div id="app"></div>
 <script>
@@ -1448,7 +1470,7 @@ function renderFilters(){
     <section class="compact-filter-content qc-content">
       <div class="qc-title"><img class="qc-mascote" src="/assets/mascote/mascote-marcando-folha.webp" alt="" aria-hidden="true" loading="lazy"><div><span class="qc-eyebrow">Lei em Dia</span><h1>Monte seu caderno</h1><p>Escolha a disciplina e ajuste os filtros que deseja usar.</p></div>
         <div class="qc-count ${picked?"":"idle"}" aria-live="polite"><strong>${picked?total.toLocaleString("pt-BR"):"—"}</strong><span>${picked?(total===1?"questão disponível":"questões disponíveis"):"Escolha uma disciplina"}</span></div></div>
-      ${picked&&d.supplementNotice?`<aside class="decorando-supplement-notice"><strong>Complementação necessária</strong><p>${esc(d.supplementNotice)}</p></aside>`:""}
+
       <section class="qc-card bc-accordion" aria-label="Filtros do caderno">
         <div class="bc-discipline-step"><div class="bc-step-title"><span>01</span><strong>Disciplina</strong></div>${field("disc")}</div>
         <details class="bc-filter-section" ${ui.filterOpen.subjects?"open":""} ontoggle="rememberFilterSection('subjects',this.open)">
@@ -1513,15 +1535,10 @@ function lawLegend(){
 }
 
 function legalBasis(article){
-  const marks=saved.highlights[article.id]||{};
   return `<section class="legal-basis">
-    <div class="article-header"><div><span class="eyebrow">FUNDAMENTO LEGAL</span><h2>${esc(article.number)}${domBadge(article.id)}</h2><p>${esc(article.title)}</p></div>
-      <label class="importance"><span>Importância</span><select onchange="updateImportance('${article.id}',this.value)"><option value="">Não definida</option><option value="alta" ${saved.importance[article.id]==="alta"?"selected":""}>Alta</option><option value="media" ${saved.importance[article.id]==="media"?"selected":""}>Média</option><option value="baixa" ${saved.importance[article.id]==="baixa"?"selected":""}>Baixa</option></select></label>
-    </div>
-    <div class="marker-tools"><span>Marcador:</span>${HIGHLIGHT_COLORS.map(c=>`<button class="${c} ${ui.marker===c?"selected":""}" onclick="ui.marker='${c}';render()" aria-label="Marcador ${c}"></button>`).join("")}<small>Selecione palavras na explicação ou no texto legal</small></div>
-    <div class="law-text">${article.parts.map((p,i)=>`<span role="button" tabindex="0" aria-label="Marcar trecho legal inteiro" data-highlight-id="${esc(article.id)}" data-highlight-scope="part:${i}" onmouseup="captureTextSelection()" onkeyup="captureTextSelection()" onclick="toggleWholeLawPart(event,'${article.id}',${i})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleHighlight('${article.id}',${i})}" class="law-part ${HIGHLIGHT_COLORS.includes(marks[i])?`marked ${marks[i]}`:""}">${renderMarkedText(article.id,`part:${i}`,p,true)}</span>`).join("")}</div>
-    ${lawLegend()}
-    <small class="legal-source">${esc(article.question.source||"")}</small>
+    <div class="article-header"><div><span class="eyebrow">FUNDAMENTO LEGAL</span><h2>${esc(article.number)}</h2></div></div>
+    <div class="law-text">${article.parts.map((p,i)=>`<span class="law-part">${renderMarkedText(article.id,`part:${i}`,p,true)}</span>`).join("")}</div>
+    ${article.question.source?`<small class="legal-source">${esc(article.question.source)}</small>`:""}
   </section>`
 }
 function historyBlock(article,open){
@@ -1534,7 +1551,7 @@ function historyBlock(article,open){
 }
 function studyHeader(){
   const d=currentDiscipline(),module=ui.selectedModules.size===1?disciplineModules().find(m=>ui.selectedModules.has(m.id)):null;
-  return `<header class="topbar"><button class="menu-button" onclick="setScreen('filters')" aria-label="Abrir filtros de questões" title="Abrir filtros de questões">☰ Filtrar questões</button><div><span class="breadcrumb">Biblioteca / ${d.badge}${module?.number?" / M"+String(module.number).padStart(2,"0"):""}</span><h1>${esc(module?.title||d.law)}</h1></div><div class="study-header-actions"><span class="sync-indicator saved">✓ Salvo</span><button class="theme-toggle" onclick="setPref('theme','${saved.preferences.theme==="light"?"dark":"light"}')">${saved.preferences.theme==="light"?"☾":"☀"}</button><button class="topbar-audit" onclick="setScreen('audit')">Auditoria</button></div><div class="daily-goal"><span>Meta de hoje</span><strong>${Math.min(todayAttempts(),20)} / 20 questões</strong></div></header>`
+  return `<header class="topbar"><button class="menu-button" onclick="setScreen('filters')" aria-label="Voltar aos filtros" title="Voltar aos filtros">← Questões</button><div><span class="breadcrumb">${esc(d.law)}${module?.number?" · M"+String(module.number).padStart(2,"0"):""}</span><h1>${esc(module?.title||d.law)}</h1></div><div class="study-header-actions"><button class="theme-toggle" onclick="setPref('theme','${saved.preferences.theme==="light"?"dark":"light"}')">${saved.preferences.theme==="light"?"☾":"☀"}</button></div></header>`
 }
 function sidebar(){
   const d=currentDiscipline();
@@ -1546,9 +1563,13 @@ function sidebar(){
 
 var adminEditor=window.leiAdminEditor||{canEdit:false};
 function originBadge(article){
-  if(!["civil","cf","penal","cpc","cpp","adm","consumidor"].includes(article.discipline))return "";
-  const a=article.origin==="authorial"||article.question?.origin==="authorial";
-  return `<span class="origin-badge ${a?"authorial":"real"}" title="${a?"Questão autoral identificada; não é questão real de banca":"Questão real de banca preservada no banco"}">${a?"AUTORAL":"QUESTÃO REAL"}</span>`;
+  const q=article.question||{};
+  const source=String(q.meta||q.source||"");
+  const explicitContest=["contest","exam","concurso","banca"].includes(String(article.origin||q.origin||"").toLowerCase());
+  const contestPattern=/(\\b(?:CESPE|CEBRASPE|FGV|FCC|VUNESP|IBFC|IDECAN|AOCP|QUADRIX|CONSULPLAN|IADES|FUNDATEC|COPEVE|CETREDE|UECE|FEPESE|FUMARC|ESAF|CESGRANRIO|NC[- ]?UFPR)\\b|\\b(?:PRF|PF|TJ[A-Z]{2,}|TRF\\d|TRT\\d|MP[A-Z]{2,}|PC[A-Z]{2,}|GMF|AMC)\\b|\\b20\\d{2}\\b)/i;
+  const identified=explicitContest||contestPattern.test(source);
+  const label=identified?"CONCURSO":"QUESTÃO DA BASE COMPLETA";
+  return `<span class="origin-badge ${identified?"real":"authorial"}" title="${esc(identified?source:"Questão sem concurso identificado")}">${label}</span>`;
 }
 function renderFocus(){
   const v=visible(),article=v[ui.articleIndex];
@@ -1557,7 +1578,7 @@ function renderFocus(){
   const attempts=saved.attempts[article.id]||[];
   return `<div class="study-grid question-first">
     <article class="exercise-card">
-      <div class="exercise-heading"><div><span class="question-number">QUESTÃO ${ui.articleIndex+1}</span>${originBadge(article)}${domBadge(article.id)}<h2>Julgue o item a seguir</h2>${article.question.meta?`<small class="question-meta">${esc(article.question.meta)}</small>`:""}</div>
+      <div class="exercise-heading"><div><span class="question-number">QUESTÃO ${ui.articleIndex+1}</span>${originBadge(article)}<h2>Julgue o item a seguir</h2>${article.question.meta?`<small class="question-meta">${esc(article.question.meta)}</small>`:""}</div>
         <div class="question-actions"><span class="question-type">Certo ou errado</span><button onclick="ui.commentOpen=!ui.commentOpen;render()">▢ Comentário</button>${adminEditor.canEdit?`<button class="admin-edit-button" onclick="editQuestion('${article.id}')">✎ Editar</button>`:""}<button class="delete-action" onclick="deleteQuestion('${article.id}')">Excluir</button></div>
       </div>
       ${ui.commentOpen?`<div class="comment-box"><div><strong>Comentário da questão</strong><small>Salvo automaticamente</small></div><textarea autofocus oninput="updateNote('${article.id}',this.value)" placeholder="Registre uma pegadinha, observação ou lembrete...">${esc(saved.notes[article.id]||"")}</textarea></div>`:""}
