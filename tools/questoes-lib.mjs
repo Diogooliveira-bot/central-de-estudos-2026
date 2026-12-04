@@ -25,11 +25,11 @@ export function validarCertoErrado(disc, n, items) {
   const erros = [];
   const nn = String(n).padStart(2, '0');
   const E = (i, msg) => erros.push(`${disc} M${nn}${i == null ? '' : ' Q' + (i + 1)}: ${msg}`);
-  if (!Array.isArray(items) || items.length !== 20) { E(null, 'módulo Certo/Errado precisa de exatamente 20 questões'); return erros; }
-  const vistos = new Set(); let certas = 0; const grupos = { review: 0, complete: 0 };
+  if (!Array.isArray(items) || items.length !== 30) { E(null, 'módulo Certo/Errado precisa de exatamente 30 questões'); return erros; }
+  const vistos = new Set(); let certas = 0; const grupos = { review: 0, complete: 0, lei: 0 };
   items.forEach((x, i) => {
     if (x.type !== 'certo_errado') E(i, 'tipo deve ser certo_errado (não misture tipos no mesmo módulo)');
-    if (!new RegExp(`^${disc}-m${nn}-(rg|cc)-\\d{2}$`).test(x.id || '')) E(i, `id inválido (use ${disc}-m${nn}-rg|cc-NN): ${x.id}`);
+    if (!new RegExp(`^${disc}-m${nn}-(rg|cc|ll)-\\d{2}$`).test(x.id || '')) E(i, `id inválido (use ${disc}-m${nn}-rg|cc|ll-NN): ${x.id}`);
     if (vistos.has(x.id)) E(i, 'id repetido'); vistos.add(x.id);
     if (x.origem !== 'autoral-ia') E(i, 'origem deve ser autoral-ia');
     for (const k of ['banca', 'ano', 'orgao', 'cargo', 'prova']) if (x[k]) E(i, `questão autoral não pode ter ${k}`);
@@ -40,11 +40,11 @@ export function validarCertoErrado(disc, n, items) {
     else if (!/^(Certo|Errado)\./.test(x.explanation) || /^Certo/.test(x.explanation) !== (x.answer === 0)) E(i, 'comentário deve começar com Certo. ou Errado. e concordar com o gabarito');
     if (typeof x.lawRef !== 'string' || !x.lawRef.trim()) E(i, 'lawRef (base legal) obrigatório');
     if (!new RegExp(`^ctb-${nn}-cap-\\d{2}$`).test(x.chapterId || '') ) E(i, 'chapterId inválido');
-    if (x.set !== 'review' && x.set !== 'complete') E(i, "set deve ser 'review' ou 'complete'"); else grupos[x.set]++;
+    if (x.set !== 'review' && x.set !== 'complete' && x.set !== 'lei') E(i, "set deve ser 'review', 'complete' ou 'lei'"); else grupos[x.set]++;
     if (/\b(FCC|FGV|Cebraspe|CESPE|Vunesp)\b/i.test(x.q || '')) E(i, 'não atribuir questão autoral a banca');
   });
-  if (grupos.review !== 10 || grupos.complete !== 10) E(null, `precisa de 10 de revisão e 10 do completo (tem ${grupos.review} e ${grupos.complete})`);
-  if (certas < 8 || certas > 12) E(null, `gabarito desequilibrado: ${certas} Certo em 20 (de 8 a 12)`);
+  if (grupos.review !== 10 || grupos.complete !== 10 || grupos.lei !== 10) E(null, `precisa de 10 de revisão, 10 do completo e 10 de letra da lei (tem ${grupos.review}, ${grupos.complete} e ${grupos.lei})`);
+  if (certas < 12 || certas > 18) E(null, `gabarito desequilibrado: ${certas} Certo em 30 (de 12 a 18)`);
   return erros;
 }
 

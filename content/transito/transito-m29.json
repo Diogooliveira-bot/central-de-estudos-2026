@@ -303,7 +303,7 @@
         "type": "certo_errado",
         "statement": "Dentro de qualquer período de 24 horas, o condutor de veículo de transporte rodoviário de cargas ou coletivo de passageiros é obrigado, pelo art. 67-C do CTB, a observar o mínimo de 11 horas de descanso.",
         "answer": true,
-        "comment": "Certo. O § 3º do art. 67-C obriga o condutor a observar, dentro do período de 24 horas, o mínimo de 11 horas de descanso. A mesma obrigação consta do art. 3º, V, da Resolução 525/2015, e seu descumprimento leva à retenção do veículo por 11 horas (art. 6º, § 1º, II). Neste ponto vale apenas o mínimo diário: a parte final do § 3º (fracionamento, descanso no veículo) foi declarada inconstitucional pelo STF na ADI 5.322.",
+        "comment": "Certo. O § 3º do art. 67-C obriga o condutor a observar, dentro do período de 24 horas, o mínimo de 11 horas de descanso. A mesma obrigação consta do art. 3º, V, da Resolução 525/2015, e seu descumprimento leva à retenção do veículo por 11 horas (art. 6º, § 1º, II). Aqui vale apenas o mínimo diário de 11 horas; a parte final do parágrafo, que o compilado marca com \"Vide ADI 5322\", não é cobrada nesta afirmativa.",
         "legalBasis": "CTB, art. 67-C, § 3º; Resolução CONTRAN nº 525/2015, art. 3º, V.",
         "reviewedAt": "2026-12-02",
         "audit": {
