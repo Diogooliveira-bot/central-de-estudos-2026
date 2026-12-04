@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 1.510-D do Código Civil diz que, na alienação de qualquer das unidades sobrepostas, têm direito de preferência, em igualdade de condições com terceiros, os titulares da construção-base e da laje, nessa ordem, que serão cientificados por escrito para se manifestar em trinta dias, salvo se o contrato dispuser de modo diverso. Por isso a alternativa B está errada, e os trinta dias correm da ciência, e não da alienação, como sugere A. O § 1º do mesmo artigo diz que o titular da construção-base ou da laje a quem não se der conhecimento da alienação poderá, mediante depósito do preço, haver para si a parte alienada a terceiros, se o requerer no prazo decadencial de cento e oitenta dias, contado da data da alienação, e não da ciência (E). Isso afasta a conclusão de que restariam apenas perdas e danos (C). A laje é unidade autônoma, mas isso não elimina a preferência.",
   "lawRef": "Código Civil, art. 1.510-D e § 1º (preferência na alienação de unidades sobrepostas, direito real de laje)"
+ },
+ {
+   "id": "civil-m13-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Quanto ao direito de retenção do credor anticrético sobre o imóvel recebido em garantia, o Código Civil estabelece que:",
+   "options": [
+     "o direito persiste enquanto a dívida não for paga, sem limite de tempo, porque a retenção é da essência dessa garantia real.",
+     "esse direito se extingue decorridos quinze anos da data de sua constituição, ainda que a dívida não tenha sido paga integralmente.",
+     "esse direito se extingue decorridos dez anos da data de sua constituição, prazo máximo de qualquer garantia real sobre imóvel.",
+     "esse direito se extingue decorridos trinta anos da data de sua constituição, salvo reconstituição por novo título e novo registro.",
+     "esse direito se extingue decorridos vinte anos da data de sua constituição, podendo ser prorrogado por averbação requerida por ambas as partes."
+   ],
+   "answer": 1,
+   "explanation": "O art. 1.423 do Código Civil diz que “o credor anticrético tem direito a reter em seu poder o bem, enquanto a dívida não for paga; extingue-se esse direito decorridos quinze anos da data de sua constituição”. Logo, B está certa. A erra ao negar qualquer limite de tempo, pois a lei fixa o teto de quinze anos. C (dez anos) e E (vinte anos) trocam o prazo. D mistura o prazo de trinta anos da hipoteca (art. 1.485) com a anticrese.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.423"
+ },
+ {
+   "id": "civil-m13-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre as despesas e reparações no usufruto, segundo o Código Civil, julgue os itens.\n\nI. Incumbem ao usufrutuário as reparações extraordinárias e as que não forem de custo módico.\nII. Não se consideram módicas as despesas superiores a dois terços do líquido rendimento em um ano.\nIII. Se o dono não fizer as reparações indispensáveis à conservação da coisa, o usufrutuário pode realizá-las, cobrando daquele a importância despendida.\nIV. O usufrutuário paga ao dono os juros do capital despendido com as reparações necessárias à conservação ou que aumentarem o rendimento da coisa usufruída.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas I e III.",
+     "apenas III e IV.",
+     "apenas II, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O item I está errado: o art. 1.404 diz que “incumbem ao dono as reparações extraordinárias e as que não forem de custo módico”, e o art. 1.403 reserva ao usufrutuário apenas as despesas ordinárias de conservação. O item II repete o § 1º: “não se consideram módicas as despesas superiores a dois terços do líquido rendimento em um ano”. O item III reproduz o § 2º. O item IV reproduz o caput, pois o usufrutuário “lhe pagará os juros do capital despendido” com as reparações necessárias à conservação ou que aumentarem o rendimento. Portanto, II, III e IV.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.404, caput, §§ 1º e 2º"
+ },
+ {
+   "id": "civil-m13-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Quanto à extinção do usufruto, nos termos do art. 1.410 do Código Civil, assinale a INCORRETA.",
+   "options": [
+     "Quando constituído em favor de pessoa jurídica que perdure, o usufruto se extingue pelo decurso de vinte anos da data em que começou a ser exercido.",
+     "O usufruto se extingue pela renúncia ou morte do usufrutuário, cancelando-se o registro no Cartório de Registro de Imóveis.",
+     "O usufruto se extingue por culpa do usufrutuário que aliena, deteriora ou deixa arruinar os bens, não lhes acudindo com os reparos de conservação.",
+     "O usufruto se extingue pelo não uso, ou não fruição, da coisa em que o usufruto recai, nos termos dos arts. 1.390 e 1.399.",
+     "O usufruto se extingue pela cessação do motivo de que se origina, e também pela consolidação."
+   ],
+   "answer": 0,
+   "explanation": "A alternativa A é a incorreta. O art. 1.410, III, diz que o usufruto se extingue “pela extinção da pessoa jurídica, em favor de quem o usufruto foi constituído, ou, se ela perdurar, pelo decurso de trinta anos da data em que se começou a exercer”; o prazo é de trinta anos, não vinte. As demais reproduzem o artigo: o inciso I (“renúncia ou morte do usufrutuário”), o VII (culpa do usufrutuário), o VIII (“não uso, ou não fruição”) e os incisos IV e VI (cessação do motivo e consolidação).",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.410, III"
+ },
+ {
+   "id": "civil-m13-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna: o penhor de veículos só se pode convencionar pelo prazo máximo de ___, prorrogável até o limite de ___, averbada a prorrogação à margem do registro respectivo, e se constitui mediante instrumento público ou particular registrado no ___ e anotado no certificado de propriedade.",
+   "options": [
+     "um ano; igual tempo; Cartório de Títulos e Documentos do domicílio do devedor",
+     "dois anos; o dobro desse prazo; Cartório de Títulos e Documentos do domicílio do devedor",
+     "dois anos; igual tempo; Cartório de Registro de Imóveis do domicílio do devedor",
+     "dois anos; igual tempo; Cartório de Títulos e Documentos do domicílio do credor",
+     "dois anos; igual tempo; Cartório de Títulos e Documentos do domicílio do devedor"
+   ],
+   "answer": 4,
+   "explanation": "O art. 1.466 diz que “o penhor de veículos só se pode convencionar pelo prazo máximo de dois anos, prorrogável até o limite de igual tempo, averbada a prorrogação à margem do registro respectivo”. O art. 1.462 acrescenta que o instrumento é “registrado no Cartório de Títulos e Documentos do domicílio do devedor, e anotado no certificado de propriedade”. A (um ano) e B (o dobro) erram o prazo; C troca o cartório de Títulos e Documentos pelo de Registro de Imóveis (este vale para o penhor rural, industrial e mercantil); D troca o domicílio do devedor pelo do credor.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.462 e 1.466"
+ },
+ {
+   "id": "civil-m13-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a prorrogação da hipoteca no tempo, de acordo com o Código Civil, julgue os itens.\n\nI. A hipoteca pode ser prorrogada mediante simples averbação, requerida por ambas as partes.\nII. O limite da prorrogação por simples averbação é de vinte anos da data do contrato.\nIII. Perfeito o prazo máximo, a hipoteca só subsiste se reconstituída por novo título e novo registro, mantida a precedência que então lhe competir.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "apenas I.",
+     "apenas II.",
+     "apenas I e III.",
+     "apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 2,
+   "explanation": "O art. 1.485 diz que “mediante simples averbação, requerida por ambas as partes, poderá prorrogar-se a hipoteca, até 30 (trinta) anos da data do contrato”. Por isso o item I está certo e o II errado, pois o limite não é de vinte anos. O item III também está certo: “desde que perfaça esse prazo, só poderá subsistir o contrato de hipoteca reconstituindo-se por novo título e novo registro; e, nesse caso, lhe será mantida a precedência, que então lhe competir”. Correta, portanto, a combinação I e III.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.485"
+ },
+ {
+   "id": "civil-m13-autoral-16",
+   "origem": "autoral-ia",
+   "q": "O adquirente de imóvel hipotecado que deseje remi-lo, na forma do Código Civil, deve:",
+   "options": [
+     "citar os credores hipotecários, dentro de sessenta dias contados do registro do título aquisitivo, propondo importância não inferior ao preço da aquisição.",
+     "citar os credores hipotecários, dentro de trinta dias contados da escritura de compra e venda, propondo importância não inferior ao preço da aquisição.",
+     "citar os credores hipotecários, dentro de trinta dias contados do registro do título aquisitivo, propondo importância igual ao saldo da dívida garantida.",
+     "citar somente o vendedor, dentro de trinta dias contados do registro do título aquisitivo, propondo importância não inferior ao preço da aquisição.",
+     "citar os credores hipotecários, dentro de trinta dias contados do registro do título aquisitivo, propondo importância não inferior ao preço da aquisição."
+   ],
+   "answer": 4,
+   "explanation": "O art. 1.481 diz que, “dentro em trinta dias, contados do registro do título aquisitivo, tem o adquirente do imóvel hipotecado o direito de remi-lo, citando os credores hipotecários e propondo importância não inferior ao preço por que o adquiriu”. A erra o prazo (sessenta dias) e B erra o termo inicial (a escritura, e não o registro). C troca o parâmetro da oferta, que é o preço da aquisição, e não o saldo da dívida. D cita o vendedor em vez dos credores hipotecários.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.481, caput"
+ },
+ {
+   "id": "civil-m13-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a constituição e o exercício das servidões, segundo o Código Civil, assinale a INCORRETA.",
+   "options": [
+     "A servidão constitui-se mediante declaração expressa dos proprietários, ou por testamento, e subsequente registro no Cartório de Registro de Imóveis.",
+     "O exercício incontestado e contínuo de servidão aparente por dez anos autoriza o registro em nome do interessado; se não tiver título, o prazo será de quinze anos.",
+     "Constituída para certo fim, a servidão não se pode ampliar a outro, restringindo-se o seu exercício às necessidades do prédio dominante.",
+     "A servidão pode ser removida de um local para outro pelo dono do prédio serviente e à sua custa, se em nada diminuir as vantagens do prédio dominante.",
+     "Se as necessidades da cultura ou da indústria do prédio dominante impuserem maior largueza à servidão, o dono do serviente deve suportá-la, com indenização pelo excesso."
+   ],
+   "answer": 1,
+   "explanation": "A alternativa B é a incorreta. O art. 1.379 diz que o exercício incontestado e contínuo de servidão aparente “por dez anos” autoriza o registro, e o parágrafo único completa: “se o possuidor não tiver título, o prazo da usucapião será de vinte anos”, e não quinze. As demais acompanham a lei: art. 1.378 (declaração expressa ou testamento, com registro), art. 1.385 e § 1º (não se amplia a outro fim), art. 1.384 (remoção pelo dono do serviente, à sua custa) e art. 1.385, § 3º (obrigado a sofrer a maior largueza, com indenização do excesso).",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.379 e parágrafo único"
+ },
+ {
+   "id": "civil-m13-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Apresentado ao oficial do registro título de hipoteca que mencione a constituição de anterior, não registrada, ele sobrestará na inscrição da nova, depois de a prenotar, por até ___, aguardando que o interessado inscreva a precedente; esgotado o prazo sem pedido de inscrição desta, a hipoteca ulterior será ___.",
+   "options": [
+     "trinta dias; registrada e obterá preferência",
+     "trinta dias; indeferida, devendo ser reapresentada",
+     "noventa dias; registrada e obterá preferência",
+     "sessenta dias; registrada, mas sem preferência sobre a anterior",
+     "quinze dias; indeferida e cancelada a prenotação"
+   ],
+   "answer": 0,
+   "explanation": "O art. 1.495 diz que o oficial “sobrestará ele na inscrição da nova, depois de a prenotar, até trinta dias, aguardando que o interessado inscreva a precedente; esgotado o prazo, sem que se requeira a inscrição desta, a hipoteca ulterior será registrada e obterá preferência”. As alternativas B e E fazem o título ser indeferido, o que a lei não prevê. C usa o prazo de noventa dias, que é o do art. 1.496, relativo à dúvida sobre a legalidade do registro. D inventa prazo e uma ressalva que o texto não traz.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.495"
+ },
+ {
+   "id": "civil-m13-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o direito de superfície, nos termos do Código Civil, julgue os itens.\n\nI. O direito de superfície pode transferir-se a terceiros e, por morte do superficiário, aos seus herdeiros.\nII. O concedente pode estipular pagamento pela transferência do direito de superfície, desde que a título de laudêmio.\nIII. Em caso de alienação do imóvel ou do direito de superfície, o superficiário ou o proprietário tem direito de preferência, em igualdade de condições.\nIV. O superficiário responde pelos encargos e tributos que incidirem sobre o imóvel.\n\nEstão corretos:",
+   "options": [
+     "apenas I e III.",
+     "apenas II e IV.",
+     "I, II e III.",
+     "apenas I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O item II é o único errado: o parágrafo único do art. 1.372 diz que “não poderá ser estipulado pelo concedente, a nenhum título, qualquer pagamento pela transferência”, o que inclui o laudêmio. Os demais estão certos: art. 1.372, caput (“pode transferir-se a terceiros e, por morte do superficiário, aos seus herdeiros”), art. 1.373 (“o superficiário ou o proprietário tem direito de preferência, em igualdade de condições”) e art. 1.371 (“o superficiário responderá pelos encargos e tributos que incidirem sobre o imóvel”).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.371, 1.372 e 1.373"
+ },
+ {
+   "id": "civil-m13-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o direito real de laje, conforme o art. 1.510-A do Código Civil, assinale a alternativa correta.",
+   "options": [
+     "A instituição do direito real de laje atribui ao titular da laje fração ideal do terreno, proporcional à área da unidade.",
+     "O direito real de laje contempla somente o espaço aéreo dos terrenos, não podendo ter por objeto o subsolo.",
+     "O titular do direito real de laje responderá pelos encargos e tributos que incidirem sobre a sua unidade.",
+     "O titular da laje não pode dispor da unidade, que permanece sempre vinculada à construção-base.",
+     "Um sucessivo direito real de laje depende apenas de autorização expressa do titular da construção-base."
+   ],
+   "answer": 2,
+   "explanation": "O § 2º do art. 1.510-A diz que “o titular do direito real de laje responderá pelos encargos e tributos que incidirem sobre a sua unidade”. A é falsa, pois o § 4º afirma que a instituição da laje “não implica a atribuição de fração ideal de terreno ao titular da laje”. B ignora o § 1º, que contempla “o espaço aéreo ou o subsolo”. D contraria o § 3º, que permite à laje “usar, gozar e dispor”. E omite parte do § 6º, que exige autorização expressa “dos titulares da construção-base e das demais lajes”.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.510-A, §§ 1º a 4º e 6º"
  }
 ];

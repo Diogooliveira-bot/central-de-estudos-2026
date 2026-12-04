@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 884 do Código Civil diz que aquele que, sem justa causa, se enriquecer à custa de outrem será obrigado a restituir o indevidamente auferido, feita a atualização monetária. Mas o art. 886 diz que não caberá a restituição por enriquecimento se a lei conferir ao lesado outros meios para se ressarcir do prejuízo sofrido. A ação de enriquecimento é, portanto, subsidiária. Marcos tem contrato válido e, com o inadimplemento, dispõe da ação de cobrança do preço (e das perdas e danos do art. 389); não pode recorrer ao enriquecimento. A alternativa A ignora a subsidiariedade; a B trata a ação como concorrente; a C acrescenta requisito (má-fé) que a lei não exige; a E restringe indevidamente o instituto, que também abrange outras situações além do pagamento indevido.",
   "lawRef": "Código Civil, arts. 884 e 886 (enriquecimento sem causa e subsidiariedade)"
+ },
+ {
+   "id": "civil-m06-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Em obrigação de dar coisa certa, antes da tradição, o devedor ainda detém a coisa. De acordo com o Código Civil, assinale a alternativa correta.",
+   "options": [
+     "A coisa pertence ao credor desde a celebração do contrato, cabendo-lhe os melhoramentos, os acrescidos e todos os frutos.",
+     "A coisa pertence ao devedor, mas os melhoramentos e acrescidos pertencem ao credor, sem aumento no preço.",
+     "A coisa pertence ao devedor, com os melhoramentos e acrescidos, e, se o credor não anuir ao aumento do preço, o devedor fica obrigado a entregá-la assim mesmo.",
+     "A coisa pertence ao devedor, com os melhoramentos e acrescidos, pelos quais pode exigir aumento no preço; os frutos percebidos são do devedor, e os pendentes, do credor.",
+     "A coisa pertence ao devedor, com os melhoramentos e acrescidos, mas os frutos percebidos e os pendentes cabem ao credor."
+   ],
+   "answer": 3,
+   "explanation": "O art. 237 diz: \"Até a tradição pertence ao devedor a coisa, com os seus melhoramentos e acrescidos, pelos quais poderá exigir aumento no preço; se o credor não anuir, poderá o devedor resolver a obrigação\". O parágrafo único completa: \"Os frutos percebidos são do devedor, cabendo ao credor os pendentes\". A A e a B atribuem a coisa ou seus acréscimos ao credor antes da tradição. A C erra porque, se o credor não anuir, o devedor \"poderá o devedor resolver a obrigação\", e não é forçado a entregar. A E inverte a regra dos frutos percebidos.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 237, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m06-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Analise as afirmativas sobre as obrigações alternativas, segundo o Código Civil.\n\nI. Quando a obrigação for de prestações periódicas, a faculdade de opção poderá ser exercida em cada período.\nII. O devedor pode obrigar o credor a receber parte em uma prestação e parte em outra, se o valor total corresponder ao da dívida.\nIII. Se o título deferir a opção a terceiro, e este não quiser ou não puder exercê-la, caberá ao juiz a escolha se não houver acordo entre as partes.\nIV. No caso de pluralidade de optantes, não havendo acordo unânime entre eles, prevalece a vontade da maioria.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "I e III, apenas.",
+     "II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 1,
+   "explanation": "O art. 252, § 2º, prevê que, em prestações periódicas, \"a faculdade de opção poderá ser exercida em cada período\" (I correta), e o § 4º manda o juiz escolher se o terceiro optante \"não quiser, ou não puder exercê-la\" e não houver acordo (III correta). O item II contraria o § 1º: \"não pode o devedor obrigar o credor a receber parte em uma prestação e parte em outra\". O item IV contraria o § 3º, segundo o qual, sem acordo unânime entre os optantes, \"decidirá o juiz, findo o prazo por este assinado para a deliberação\", e não a maioria.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 252, §§ 1º a 4º"
+ },
+ {
+   "id": "civil-m06-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Joana, sem ser interessada na dívida, pagou ao credor, em seu próprio nome, antes do vencimento, uma dívida de Lauro, que sabia do pagamento e não se opôs. Segundo o Código Civil, quanto à situação de Joana:",
+   "options": [
+     "ela se sub-roga nos direitos do credor, podendo exigir de Lauro o valor pago com as garantias da dívida.",
+     "ela não tem direito a reembolso, pois pagou em seu próprio nome sem autorização expressa do devedor.",
+     "ela tem direito a reembolsar-se e se sub-roga nos direitos do credor, mas apenas até a soma que desembolsou.",
+     "ela tem direito a reembolso imediato, ainda que a dívida não estivesse vencida, porque o pagamento extinguiu a obrigação.",
+     "ela tem direito a reembolsar-se do que pagou, mas não se sub-roga nos direitos do credor, e só poderá cobrar no vencimento."
+   ],
+   "answer": 4,
+   "explanation": "O art. 305 estabelece que \"o terceiro não interessado, que paga a dívida em seu próprio nome, tem direito a reembolsar-se do que pagar; mas não se sub-roga nos direitos do credor\". O parágrafo único acrescenta: \"Se pagar antes de vencida a dívida, só terá direito ao reembolso no vencimento\". Por isso a A e a C (sub-rogação) e a D (reembolso imediato) estão erradas. A B também erra: o art. 306 só afasta o reembolso quando o pagamento ocorre \"com desconhecimento ou oposição do devedor\", o que não é o caso, pois Lauro sabia e não se opôs.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 305, caput e parágrafo único; art. 306"
+ },
+ {
+   "id": "civil-m06-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA a respeito do tempo do pagamento e do vencimento antecipado da dívida, segundo o Código Civil.",
+   "options": [
+     "Nos casos de vencimento antecipado do art. 333, havendo solidariedade passiva, a dívida também se reputa vencida quanto aos demais devedores solventes.",
+     "Salvo disposição legal em contrário, não tendo sido ajustada época para o pagamento, pode o credor exigi-lo imediatamente.",
+     "As obrigações condicionais cumprem-se na data do implemento da condição, cabendo ao credor a prova de que deste teve ciência o devedor.",
+     "O credor pode cobrar a dívida antes de vencido o prazo se cessarem ou se tornarem insuficientes as garantias do débito, fidejussórias ou reais, e o devedor, intimado, negar-se a reforçá-las.",
+     "O credor pode cobrar a dívida antes de vencido o prazo no caso de falência do devedor, ou de concurso de credores."
+   ],
+   "answer": 0,
+   "explanation": "A errada é a A. O parágrafo único do art. 333 diz que, nos casos de vencimento antecipado, \"se houver, no débito, solidariedade passiva, não se reputará vencido quanto aos outros devedores solventes\". As demais acompanham o texto: art. 331 (\"pode o credor exigi-lo imediatamente\"), art. 332 (obrigações condicionais cumprem-se \"na data do implemento da condição\"), art. 333, III (garantias que cessam ou se tornam insuficientes, com devedor intimado que se nega a reforçá-las) e art. 333, I (falência ou concurso de credores).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 331, 332 e 333, I, III e parágrafo único"
+ },
+ {
+   "id": "civil-m06-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 324 do Código Civil, a entrega do título ao devedor firma a presunção do pagamento, mas ficará sem efeito a quitação assim operada se o credor provar, em determinado prazo, a falta do pagamento. Esse prazo é de:",
+   "options": [
+     "trinta dias.",
+     "quarenta e cinco dias.",
+     "sessenta dias.",
+     "noventa dias.",
+     "cento e oitenta dias."
+   ],
+   "answer": 2,
+   "explanation": "O art. 324 dispõe que \"a entrega do título ao devedor firma a presunção do pagamento\". O parágrafo único completa: \"Ficará sem efeito a quitação assim operada se o credor provar, em sessenta dias, a falta do pagamento\". Os prazos de trinta, quarenta e cinco, noventa e cento e oitenta dias não constam desse dispositivo, ainda que alguns deles apareçam em outras regras do Código Civil, como a notificação de trinta dias do art. 303 para impugnar a assunção de dívida.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 324, parágrafo único"
+ },
+ {
+   "id": "civil-m06-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Analise as afirmativas sobre a imputação do pagamento, segundo o Código Civil.\n\nI. Havendo capital e juros, o pagamento imputar-se-á primeiro nos juros vencidos e depois no capital, salvo estipulação em contrário ou se o credor passar a quitação por conta do capital.\nII. A pessoa obrigada por dois ou mais débitos da mesma natureza, a um só credor, tem o direito de indicar a qual deles oferece pagamento, se todos forem líquidos e vencidos.\nIII. Se as dívidas forem todas líquidas e vencidas ao mesmo tempo, e não houver indicação do devedor nem na quitação, a imputação far-se-á na mais antiga.\nIV. Se o devedor não declarou em qual dívida quer imputar o pagamento e aceitou a quitação de uma delas, não pode reclamar contra a imputação feita pelo credor, salvo provando violência ou dolo.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O art. 354 manda imputar o pagamento \"primeiro nos juros vencidos, e depois no capital\" (I). O art. 352 dá ao devedor \"o direito de indicar a qual deles oferece pagamento, se todos forem líquidos e vencidos\" (II), e o art. 353 o impede de reclamar da imputação feita pelo credor se aceitou a quitação, \"salvo provando haver ele cometido violência ou dolo\" (IV). O item III erra: pelo art. 355, se as dívidas forem todas líquidas e vencidas ao mesmo tempo, \"a imputação far-se-á na mais onerosa\", e não na mais antiga.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 352 a 355"
+ },
+ {
+   "id": "civil-m06-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre a sub-rogação, segundo o Código Civil.",
+   "options": [
+     "A sub-rogação é convencional quando o terceiro interessado paga a dívida pela qual era ou podia ser obrigado, no todo ou em parte.",
+     "A sub-rogação opera-se, de pleno direito, em favor do credor que paga a dívida do devedor comum.",
+     "A sub-rogação é convencional quando terceira pessoa empresta ao devedor a quantia precisa para solver a dívida, sob a condição expressa de ficar o mutuante sub-rogado nos direitos do credor satisfeito.",
+     "Na sub-rogação legal, o sub-rogado não poderá exercer os direitos e as ações do credor senão até à soma que tiver desembolsado para desobrigar o devedor.",
+     "O credor originário, só em parte reembolsado, terá preferência ao sub-rogado na cobrança da dívida restante, se os bens do devedor não chegarem para saldar o que a um e outro dever."
+   ],
+   "answer": 0,
+   "explanation": "A errada é a A: o pagamento feito pelo terceiro interessado que \"paga a dívida pela qual era ou podia ser obrigado\" gera sub-rogação legal, conforme o art. 346, III, e não convencional. As demais estão corretas: art. 346, I (a sub-rogação opera-se \"de pleno direito\" em favor \"do credor que paga a dívida do devedor comum\"); art. 347, II (empréstimo com cláusula expressa de sub-rogação); art. 350 (\"até à soma que tiver desembolsado\"); e art. 351 (preferência do credor originário só em parte reembolsado).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 346, I e III, 347, II, 350 e 351"
+ },
+ {
+   "id": "civil-m06-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a novação, de acordo com o Código Civil, assinale a alternativa correta.",
+   "options": [
+     "A novação por substituição do devedor só pode ser efetuada com o consentimento deste.",
+     "Se o novo devedor for insolvente, o credor que o aceitou tem sempre ação regressiva contra o primeiro devedor.",
+     "Importa exoneração do fiador a novação feita, sem o seu consenso, com o devedor principal.",
+     "Podem ser objeto de novação as obrigações nulas, mas não as simplesmente anuláveis.",
+     "Operada a novação entre o credor e um dos devedores solidários, subsistem as garantias do crédito novado sobre os bens de todos os devedores."
+   ],
+   "answer": 2,
+   "explanation": "O art. 366 diz: \"Importa exoneração do fiador a novação feita sem seu consenso com o devedor principal\". A A contraria o art. 362, que admite a novação por substituição do devedor \"independentemente de consentimento deste\". A B erra porque, pelo art. 363, \"não tem o credor, que o aceitou, ação regressiva contra o primeiro, salvo se este obteve por má-fé a substituição\". A D inverte o art. 367, que exclui as obrigações \"nulas ou extintas\", salvo as simplesmente anuláveis. A E contraria o art. 365: as garantias subsistem só sobre os bens do que contrair a nova obrigação, e os demais devedores solidários ficam exonerados.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 362, 363, 365, 366 e 367"
+ },
+ {
+   "id": "civil-m06-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o pagamento em consignação, segundo o Código Civil, assinale a alternativa correta.",
+   "options": [
+     "Julgado procedente o depósito, o devedor pode levantá-lo se o credor consentir, ainda que sem a anuência dos demais devedores e dos fiadores.",
+     "Enquanto o credor não declarar que aceita o depósito, ou não o impugnar, o devedor pode levantá-lo, ficando extinta a obrigação.",
+     "As despesas com o depósito, quando julgado procedente, correm à conta do devedor.",
+     "O depósito requer-se no domicílio do credor, cessando para o depositante os juros e os riscos, mesmo que o depósito seja julgado improcedente.",
+     "O credor que, depois de aceitar o depósito, aquiesce no levantamento perde a preferência e a garantia sobre a coisa consignada, ficando desobrigados os co-devedores e fiadores que não anuíram."
+   ],
+   "answer": 4,
+   "explanation": "O art. 340 prevê que o credor que, \"depois de contestar a lide ou aceitar o depósito, aquiescer no levantamento, perderá a preferência e a garantia que lhe competiam com respeito à coisa consignada, ficando para logo desobrigados os co-devedores e fiadores que não tenham anuído\". A A contraria o art. 339, que só permite levantar o depósito julgado procedente \"de acordo com os outros devedores e fiadores\". A B erra porque, no levantamento do art. 338, \"subsistindo a obrigação\". A C inverte o art. 343 (despesas do credor se procedente). A D erra: o art. 337 exige o depósito \"no lugar do pagamento\" e ressalva a hipótese de ser \"julgado improcedente\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 337, 338, 339, 340 e 343"
+ },
+ {
+   "id": "civil-m06-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Analise as afirmativas sobre a cláusula penal, segundo o Código Civil.\n\nI. Sendo indivisível a obrigação, caindo em falta um dos devedores, todos incorrem na pena, mas esta só se pode demandar integralmente do culpado, respondendo cada um dos outros somente pela sua quota.\nII. Aos devedores não culpados fica reservada a ação regressiva contra aquele que deu causa à aplicação da pena.\nIII. Quando a obrigação for divisível, todos os devedores incorrem na pena, proporcionalmente às suas partes, ainda que apenas um deles a tenha infringido.\n\nEstá(ão) correta(s):",
+   "options": [
+     "II, apenas.",
+     "I e II, apenas.",
+     "I e III, apenas.",
+     "II e III, apenas.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "O art. 414 diz que, sendo indivisível a obrigação, \"todos os devedores, caindo em falta um deles, incorrerão na pena; mas esta só se poderá demandar integralmente do culpado, respondendo cada um dos outros somente pela sua quota\" (I), e o parágrafo único reserva \"ação regressiva contra aquele que deu causa à aplicação da pena\" (II). O item III contraria o art. 415: sendo divisível a obrigação, \"só incorre na pena o devedor ou o herdeiro do devedor que a infringir, e proporcionalmente à sua parte na obrigação\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 414, caput e parágrafo único, e 415"
  }
 ];

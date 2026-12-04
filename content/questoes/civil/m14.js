@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "A Constituição Federal, no art. 226, § 6º, na redação da Emenda Constitucional 66/2010 (Emenda do Divórcio), diz que o casamento civil pode ser dissolvido pelo divórcio, sem exigir prévia separação judicial por mais de um ano nem comprovação de separação de fato por mais de dois anos, requisitos que constavam da redação anterior (A e B). Também não se exige discussão de culpa como requisito (E). O art. 1.581 do Código Civil diz que o divórcio pode ser concedido sem que haja prévia partilha de bens; a guarda e as demais questões acessórias seguem em discussão própria, sem impedir a dissolução do vínculo (C).",
   "lawRef": "Constituição Federal, art. 226, § 6º (Emenda Constitucional 66/2010); Código Civil, art. 1.581"
+ },
+ {
+   "id": "civil-m14-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna: o registro civil do casamento religioso deverá ser promovido dentro de ___ de sua realização, mediante comunicação do celebrante ao ofício competente ou por iniciativa de qualquer interessado, desde que previamente homologada a habilitação; após o referido prazo, o registro dependerá de ___.",
+   "options": [
+     "trinta dias; autorização judicial",
+     "sessenta dias; nova habilitação",
+     "noventa dias; nova habilitação",
+     "noventa dias; sentença judicial de ratificação",
+     "cento e oitenta dias; nova habilitação"
+   ],
+   "answer": 2,
+   "explanation": "O art. 1.516, § 1º, diz que “o registro civil do casamento religioso deverá ser promovido dentro de noventa dias de sua realização” e que, “após o referido prazo, o registro dependerá de nova habilitação”. As alternativas A, B e E trocam o prazo (trinta, sessenta ou cento e oitenta dias). A e D também erram a consequência, pois a lei não exige autorização nem sentença de ratificação, e sim nova habilitação.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.516, § 1º"
+ },
+ {
+   "id": "civil-m14-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre os prazos para a ação de anulação do casamento, a contar da data da celebração, nos termos do art. 1.560 do Código Civil, julgue os itens.\n\nI. É de dois anos, se incompetente a autoridade celebrante.\nII. É de quatro anos, se houver coação.\nIII. É de três anos, nos casos de erro essencial quanto à pessoa do outro cônjuge, enumerados no art. 1.557.\nIV. É de cento e oitenta dias, no caso de erro essencial quanto à pessoa do outro cônjuge.\n\nEstão corretos:",
+   "options": [
+     "apenas I, II e III.",
+     "apenas I e IV.",
+     "apenas II e IV.",
+     "apenas III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 1.560 diz que o prazo é de “dois anos, se incompetente a autoridade celebrante” (item I) e de “quatro anos, se houver coação” (item II). O inciso III do mesmo artigo fixa “três anos, nos casos dos incisos I a IV do art. 1.557”, que são as hipóteses de erro essencial quanto à pessoa do outro cônjuge (item III; o inciso IV do art. 1.557 hoje está revogado, mas o prazo do art. 1.560, III, permanece). O item IV está errado: o prazo de cento e oitenta dias do inciso I vale para o incapaz de consentir ou manifestar o consentimento (art. 1.550, IV), e não para o erro essencial.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.560, I a IV"
+ },
+ {
+   "id": "civil-m14-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Quando um dos contraentes estiver em iminente risco de vida e não se obtiver a presença da autoridade que deva presidir o ato nem a de seu substituto, o Código Civil dispõe que o casamento:",
+   "options": [
+     "poderá ser celebrado na presença de quatro testemunhas, que devem comparecer à autoridade judicial mais próxima em dez dias.",
+     "poderá ser celebrado na presença de seis testemunhas, sem parentesco em linha reta ou, na colateral, até terceiro grau, com comparecimento em dez dias.",
+     "poderá ser celebrado na presença de seis testemunhas, sem parentesco em linha reta ou, na colateral, até segundo grau, com comparecimento em trinta dias.",
+     "poderá ser celebrado na presença de seis testemunhas, sem parentesco em linha reta ou, na colateral, até segundo grau, com comparecimento à autoridade judicial mais próxima em dez dias.",
+     "poderá ser celebrado na presença de seis testemunhas, sem parentesco em linha reta ou, na colateral, até segundo grau, com comparecimento ao oficial do Registro Civil em dez dias."
+   ],
+   "answer": 3,
+   "explanation": "O art. 1.540 diz que “poderá o casamento ser celebrado na presença de seis testemunhas, que com os nubentes não tenham parentesco em linha reta, ou, na colateral, até segundo grau”. O art. 1.541 acrescenta que, realizado o casamento, as testemunhas devem comparecer “perante a autoridade judicial mais próxima, dentro em dez dias”. A erra o número de testemunhas, B erra o grau de parentesco, C o prazo e E a autoridade perante a qual as testemunhas comparecem.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.540 e 1.541, caput"
+ },
+ {
+   "id": "civil-m14-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre os impedimentos matrimoniais enumerados no art. 1.521 do Código Civil, assinale a INCORRETA.",
+   "options": [
+     "Não podem casar os ascendentes com os descendentes, seja o parentesco natural ou civil.",
+     "Não podem casar os irmãos, unilaterais ou bilaterais, e os demais colaterais, até o segundo grau inclusive.",
+     "Não podem casar os afins em linha reta.",
+     "Não podem casar o adotado com o filho do adotante.",
+     "Não podem casar o cônjuge sobrevivente com o condenado por homicídio ou tentativa de homicídio contra o seu consorte."
+   ],
+   "answer": 1,
+   "explanation": "A alternativa B é a incorreta. O art. 1.521, IV, diz que não podem casar “os irmãos, unilaterais ou bilaterais, e demais colaterais, até o terceiro grau inclusive”; o impedimento vai até o terceiro grau (alcançando, por exemplo, tio e sobrinha), e não só até o segundo. As demais reproduzem os incisos I (ascendentes e descendentes, parentesco natural ou civil), II (afins em linha reta), V (adotado com o filho do adotante) e VII (cônjuge sobrevivente com o condenado por homicídio ou tentativa contra o consorte).",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.521, I, II, IV, V e VII"
+ },
+ {
+   "id": "civil-m14-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Ressalvado o suprimento judicial da outorga, nenhum dos cônjuges pode, sem autorização do outro, exceto no regime da separação absoluta, praticar certos atos. Segundo o art. 1.647 do Código Civil, julgue os itens.\n\nI. Alienar ou gravar de ônus real os bens imóveis.\nII. Prestar fiança ou aval.\nIII. Comprar, ainda a crédito, as coisas necessárias à economia doméstica.\nIV. Fazer doação, não sendo remuneratória, de bens comuns ou dos que possam integrar futura meação.\n\nExigem a autorização do outro cônjuge os atos dos itens:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e III.",
+     "apenas I, III e IV.",
+     "I, II, III e IV.",
+     "apenas I, II e IV."
+   ],
+   "answer": 4,
+   "explanation": "O art. 1.647 exige autorização do outro cônjuge, salvo no regime da separação absoluta, para “alienar ou gravar de ônus real os bens imóveis” (I), “prestar fiança ou aval” (III do artigo, item II da questão) e “fazer doação, não sendo remuneratória, de bens comuns, ou dos que possam integrar futura meação” (IV). O item III da questão não exige outorga: o art. 1.643 diz que os cônjuges podem, “independentemente de autorização um do outro”, comprar, ainda a crédito, as coisas necessárias à economia doméstica.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.647, I, III e IV, e 1.643, I"
+ },
+ {
+   "id": "civil-m14-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a tutela, de acordo com o Código Civil, assinale a alternativa correta.",
+   "options": [
+     "A escusa deve ser apresentada nos trinta dias seguintes à designação, sob pena de entender-se renunciado o direito de alegá-la.",
+     "O tutor é obrigado a servir por cinco anos, sem poder continuar no exercício da tutela além desse prazo.",
+     "O tutor é obrigado a servir por dois anos, podendo continuar, se quiser e o juiz julgar conveniente ao menor.",
+     "Os tutores prestarão contas de cinco em cinco anos, e também quando deixarem o exercício da tutela.",
+     "Aos irmãos órfãos dar-se-á um tutor para cada um, de modo a evitar conflito de interesses entre eles."
+   ],
+   "answer": 2,
+   "explanation": "O art. 1.765 diz que “o tutor é obrigado a servir por espaço de dois anos” e, no parágrafo único, que “Pode o tutor continuar no exercício da tutela, além do prazo previsto neste artigo, se o quiser e o juiz julgar conveniente ao menor”. A erra o prazo da escusa: o art. 1.738 fala em “dez dias subseqüentes à designação”. D erra o intervalo de prestação de contas, pois o art. 1.757 fala em “dois em dois anos”. E contraria o art. 1.733: “aos irmãos órfãos dar-se-á um só tutor”.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.765 e parágrafo único"
+ },
+ {
+   "id": "civil-m14-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre as presunções de filiação na constância do casamento, nos termos do art. 1.597 do Código Civil, julgue os itens.\n\nI. Presumem-se concebidos na constância do casamento os filhos nascidos cento e vinte dias, pelo menos, depois de estabelecida a convivência conjugal.\nII. Presumem-se concebidos na constância do casamento os filhos nascidos nos trezentos dias subsequentes à dissolução da sociedade conjugal, por morte, separação judicial, nulidade e anulação do casamento.\nIII. Presumem-se concebidos na constância do casamento os filhos havidos por inseminação artificial heteróloga, desde que tenha prévia autorização do marido.\nIV. Presumem-se concebidos na constância do casamento os filhos havidos por fecundação artificial homóloga, desde que vivo o marido ao tempo da concepção.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas I e IV.",
+     "apenas II e IV.",
+     "apenas I, II e III.",
+     "apenas II e III."
+   ],
+   "answer": 4,
+   "explanation": "O item I está errado: o art. 1.597, I, fala em filhos “nascidos cento e oitenta dias, pelo menos, depois de estabelecida a convivência conjugal”, e não cento e vinte. O item II reproduz o inciso II (“nascidos nos trezentos dias subsequentes à dissolução da sociedade conjugal”) e o III reproduz o inciso V (inseminação heteróloga “desde que tenha prévia autorização do marido”). O item IV é falso, pois o inciso III presume concebidos os filhos “havidos por fecundação artificial homóloga, mesmo que falecido o marido”.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.597, I, II, III e V"
+ },
+ {
+   "id": "civil-m14-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Quanto aos bens dos filhos menores, o art. 1.693 do Código Civil exclui bens do usufruto e da administração dos pais. Assinale a alternativa INCORRETA.",
+   "options": [
+     "Os pais, enquanto no exercício do poder familiar, são usufrutuários dos bens dos filhos e têm a administração dos bens dos filhos menores sob sua autoridade.",
+     "Excluem-se os valores auferidos pelo filho maior de catorze anos, no exercício de atividade profissional, e os bens com tais recursos adquiridos.",
+     "Excluem-se os bens adquiridos pelo filho havido fora do casamento, antes do reconhecimento.",
+     "Excluem-se os bens deixados ou doados ao filho, sob a condição de não serem usufruídos, ou administrados, pelos pais.",
+     "Excluem-se os bens que aos filhos couberem na herança, quando os pais forem excluídos da sucessão."
+   ],
+   "answer": 1,
+   "explanation": "A alternativa B é a incorreta. O art. 1.693, II, exclui “os valores auferidos pelo filho maior de dezesseis anos, no exercício de atividade profissional e os bens com tais recursos adquiridos”; a idade é dezesseis, não catorze. A alternativa A reproduz o art. 1.689 (“são usufrutuários dos bens dos filhos” e “têm a administração dos bens dos filhos menores sob sua autoridade”). As demais reproduzem os incisos I, III e IV do art. 1.693.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.689 e 1.693, I a IV"
+ },
+ {
+   "id": "civil-m14-autoral-19",
+   "origem": "autoral-ia",
+   "q": "No regime de participação final nos aquestos, regulado pelo Código Civil, é correto afirmar que:",
+   "options": [
+     "cada cônjuge possui patrimônio próprio e, na dissolução da sociedade conjugal, tem direito à metade dos bens adquiridos pelo casal, a título oneroso, na constância do casamento.",
+     "as coisas móveis, em face de terceiros, presumem-se do domínio do cônjuge credor, salvo se o bem for de uso pessoal do outro.",
+     "o direito à meação é cessível e renunciável, mas não penhorável, na vigência do regime matrimonial.",
+     "pelas dívidas posteriores ao casamento, contraídas por um dos cônjuges, respondem ambos solidariamente, em qualquer hipótese.",
+     "os bens imóveis são do cônjuge que os tenha adquirido a título oneroso, ainda que conste do registro o nome do outro."
+   ],
+   "answer": 0,
+   "explanation": "O art. 1.672 diz que cada cônjuge “possui patrimônio próprio” e lhe cabe, na dissolução, “direito à metade dos bens adquiridos pelo casal, a título oneroso, na constância do casamento”. B erra no sujeito: o art. 1.680 presume as coisas móveis “do domínio do cônjuge devedor”. C contraria o art. 1.682, pelo qual o direito à meação “não é renunciável, cessível ou penhorável”. D ignora o art. 1.677: “somente este responderá, salvo prova de terem revertido, parcial ou totalmente, em benefício do outro”. E contraria o art. 1.681: “os bens imóveis são de propriedade do cônjuge cujo nome constar no registro”.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.672, 1.677, 1.680, 1.681 e 1.682"
+ },
+ {
+   "id": "civil-m14-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna: o casamento de brasileiro celebrado no estrangeiro, perante as respectivas autoridades ou os cônsules brasileiros, deverá ser registrado em ___, a contar da volta de um ou de ambos os cônjuges ao Brasil, no cartório do respectivo domicílio ou, em sua falta, no ___ da Capital do Estado em que passarem a residir.",
+   "options": [
+     "sessenta dias; 1º Ofício",
+     "noventa dias; 1º Ofício",
+     "cento e oitenta dias; 2º Ofício",
+     "cento e oitenta dias; 1º Ofício",
+     "um ano; 1º Ofício"
+   ],
+   "answer": 3,
+   "explanation": "O art. 1.544 diz que o casamento de brasileiro celebrado no estrangeiro “deverá ser registrado em cento e oitenta dias, a contar da volta de um ou de ambos os cônjuges ao Brasil, no cartório do respectivo domicílio, ou, em sua falta, no 1º Ofício da Capital do Estado em que passarem a residir”. As alternativas A, B e E trocam o prazo (sessenta dias, noventa dias, um ano), e C troca o ofício (2º em vez de 1º).",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.544"
  }
 ];

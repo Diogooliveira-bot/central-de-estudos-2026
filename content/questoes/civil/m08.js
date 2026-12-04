@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 4º, § 2º, da Lei 9.307/1996 (Lei de Arbitragem) diz que, nos contratos de adesão, a cláusula compromissória só terá eficácia se o aderente tomar a iniciativa de instituir a arbitragem ou concordar expressamente com a sua instituição, desde que por escrito em documento anexo ou em negrito, com a assinatura ou visto especialmente para essa cláusula. Nada disso ocorreu: a cláusula é ineficaz, e o processo judicial segue. A arbitragem não é vedada em contratos de adesão (alternativa B): a lei apenas exige as cautelas. O art. 852 do Código Civil diz que é vedado compromisso para solução de questões de estado, de direito pessoal de família e de outras que não tenham caráter estritamente patrimonial; contrato de prestação de serviços é patrimonial (E). A alternativa A ignora o formalismo protetivo; a C o substitui por informação verbal.",
   "lawRef": "Lei 9.307/1996 (Lei de Arbitragem), art. 4º, § 2º; Código Civil, arts. 851 e 852"
+ },
+ {
+   "id": "civil-m08-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Analise as afirmativas sobre quem não pode comprar, sob pena de nulidade, ainda que em hasta pública, segundo o Código Civil.\n\nI. Os tutores, curadores, testamenteiros e administradores, os bens confiados à sua guarda ou administração.\nII. Os servidores públicos em geral, os bens ou direitos da pessoa jurídica a que servirem, ou que estejam sob sua administração direta ou indireta.\nIII. Os juízes, secretários de tribunais, arbitradores e peritos, quaisquer bens do município em que servirem.\nIV. Os leiloeiros e seus prepostos, os bens de cuja venda estejam encarregados.\n\nEstão corretas:",
+   "options": [
+     "I, II e IV, apenas.",
+     "I e III, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 497 proíbe, sob pena de nulidade, a compra: pelos tutores, curadores, testamenteiros e administradores, dos bens \"confiados à sua guarda ou administração\" (I); pelos servidores públicos, dos bens ou direitos da pessoa jurídica a que servirem (II); e pelos leiloeiros e seus prepostos, dos bens \"de cuja venda estejam encarregados\" (IV). O item III erra porque o inciso III proíbe aos juízes, serventuários e auxiliares da justiça apenas os bens ou direitos \"sobre que se litigar\" no lugar onde servirem, e não quaisquer bens do município.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 497, I a IV"
+ },
+ {
+   "id": "civil-m08-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a venda de parte de coisa indivisível em condomínio, segundo o Código Civil, assinale a alternativa correta.",
+   "options": [
+     "O condômino a quem não se der conhecimento da venda poderá, depositando o preço, haver para si a parte vendida a estranhos, se o requerer no prazo de noventa dias, sob pena de decadência.",
+     "O condômino a quem não se der conhecimento da venda poderá haver para si a parte vendida a estranhos, se o requerer no prazo de um ano, sob pena de prescrição.",
+     "Sendo muitos os condôminos, preferirá o de quinhão maior e, apenas na falta deste, o que tiver benfeitorias de maior valor.",
+     "O condômino sem conhecimento da venda poderá, depositando o preço, haver para si a parte vendida a estranhos, se o requerer no prazo de cento e oitenta dias, sob pena de decadência.",
+     "Sendo iguais as partes dos condôminos, a parte vendida a estranhos é adjudicada ao condômino mais antigo."
+   ],
+   "answer": 3,
+   "explanation": "O art. 504 diz que o condômino sem conhecimento da venda \"poderá, depositando o preço, haver para si a parte vendida a estranhos, se o requerer no prazo de cento e oitenta dias, sob pena de decadência\". As alternativas A e B trocam o prazo (e a B ainda fala em prescrição e omite o depósito do preço). A C inverte a ordem do parágrafo único: preferirá \"o que tiver benfeitorias de maior valor e, na falta de benfeitorias, o de quinhão maior\". A E erra: se as partes forem iguais, \"haverão a parte vendida os comproprietários, que a quiserem, depositando previamente o preço\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 504, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m08-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a preempção ou preferência na compra e venda, segundo o Código Civil, assinale a alternativa correta.",
+   "options": [
+     "O prazo para exercer o direito de preferência não poderá exceder a noventa dias, se a coisa for móvel, ou a um ano, se imóvel.",
+     "Sem prazo estipulado, a preempção caduca, se a coisa for móvel, não se exercendo nos três dias, e, se imóvel, nos sessenta dias seguintes à notificação do vendedor pelo comprador.",
+     "O direito de preferência pode ser cedido a terceiros, mas não passa aos herdeiros do preferente.",
+     "Aquele que exerce a preferência pode pagar em condições diversas das ajustadas, desde que ofereça preço superior ao encontrado.",
+     "O comprador que alienar a coisa sem dar ciência do preço e das vantagens ao vendedor responde por perdas e danos, e o adquirente, ainda que de má-fé, não responde solidariamente com ele."
+   ],
+   "answer": 1,
+   "explanation": "O art. 516 dispõe que, inexistindo prazo estipulado, o direito de preempção \"caducará, se a coisa for móvel, não se exercendo nos três dias, e, se for imóvel, não se exercendo nos sessenta dias subseqüentes à data em que o comprador tiver notificado o vendedor\". A A erra: o art. 513, parágrafo único, fixa o teto em \"cento e oitenta dias, se a coisa for móvel, ou a dois anos, se imóvel\". A C contraria o art. 520 (\"não se pode ceder nem passa aos herdeiros\"). A D contraria o art. 515 (\"em condições iguais\"). A E contraria o art. 518, que prevê responsabilidade solidária do adquirente de má-fé.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 513, parágrafo único, 515, 516, 518 e 520"
+ },
+ {
+   "id": "civil-m08-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre a venda com reserva de domínio, segundo o Código Civil.",
+   "options": [
+     "A cláusula de reserva de domínio será estipulada por escrito e depende de registro no domicílio do comprador para valer contra terceiros.",
+     "O vendedor somente poderá executar a cláusula de reserva de domínio após constituir o comprador em mora, mediante protesto do título ou interpelação judicial.",
+     "Verificada a mora, o vendedor poderá mover ação de cobrança das prestações vencidas e vincendas e o mais que lhe for devido, ou recuperar a posse da coisa vendida.",
+     "A transferência da propriedade ao comprador dá-se quando o preço esteja integralmente pago, mas pelos riscos da coisa responde o comprador desde que lhe foi entregue.",
+     "Se o vendedor recuperar a posse da coisa, deverá devolver ao comprador todas as prestações pagas, sem poder reter qualquer valor."
+   ],
+   "answer": 4,
+   "explanation": "A errada é a E. O art. 527 diz que, recuperada a posse, \"é facultado ao vendedor reter as prestações pagas até o necessário para cobrir a depreciação da coisa, as despesas feitas e o mais que de direito lhe for devido\", devolvendo apenas o excedente. As demais seguem o texto: art. 522 (por escrito e registro \"no domicílio do comprador\" para valer contra terceiros); art. 525 (mora por \"protesto do título ou interpelação judicial\"); art. 526 (cobrança ou recuperação da posse); e art. 524 (propriedade com o pagamento integral, riscos do comprador desde a entrega).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 522 a 527"
+ },
+ {
+   "id": "civil-m08-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Analise as afirmativas sobre a prestação de serviço, segundo o Código Civil.\n\nI. A prestação de serviço não se poderá convencionar por mais de quatro anos, ainda que se destine à execução de certa e determinada obra; decorridos os quatro anos, dá-se por findo o contrato, mesmo que não concluída a obra.\nII. Não havendo prazo estipulado nem sendo possível inferi-lo, qualquer das partes pode resolver o contrato mediante prévio aviso, com antecedência de oito dias se o salário se houver fixado por tempo de um mês ou mais.\nIII. O contrato de prestação de serviço não acaba com a morte de qualquer das partes, transmitindo-se aos herdeiros.\nIV. Se o prestador for despedido sem justa causa, a outra parte pagará por inteiro a retribuição vencida e por inteiro a que lhe tocaria até o termo legal do contrato.\n\nEstão corretas:",
+   "options": [
+     "I, apenas.",
+     "II e III, apenas.",
+     "I e II, apenas.",
+     "I, II e IV, apenas.",
+     "III e IV, apenas."
+   ],
+   "answer": 2,
+   "explanation": "O art. 598 veda convencionar a prestação por mais de quatro anos, e decorrido esse prazo \"dar-se-á por findo o contrato, ainda que não concluída a obra\" (I). O art. 599, parágrafo único, I, fixa o aviso \"com antecedência de oito dias, se o salário se houver fixado por tempo de um mês, ou mais\" (II). O item III contraria o art. 607: o contrato \"acaba com a morte de qualquer das partes\". O item IV erra pelo art. 603, que manda pagar \"por inteiro a retribuição vencida, e por metade a que lhe tocaria de então ao termo legal do contrato\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 598, 599, parágrafo único, I, 603 e 607"
+ },
+ {
+   "id": "civil-m08-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Nos contratos de empreitada de edifícios ou outras construções consideráveis, o empreiteiro de materiais e execução responde pela solidez e segurança do trabalho. Segundo o Código Civil:",
+   "options": [
+     "o prazo é irredutível de cinco anos, tanto em razão dos materiais quanto do solo, e decai do direito o dono da obra que não propuser a ação nos cento e oitenta dias seguintes ao aparecimento do vício ou defeito.",
+     "o prazo é irredutível de dez anos, tanto em razão dos materiais quanto do solo, e decai do direito o dono da obra que não propuser a ação nos cento e oitenta dias seguintes ao aparecimento do vício ou defeito.",
+     "o prazo é irredutível de cinco anos, apenas em razão dos materiais, e decai do direito o dono da obra que não propuser a ação nos cento e oitenta dias seguintes ao aparecimento do vício ou defeito.",
+     "o prazo é irredutível de cinco anos, tanto em razão dos materiais quanto do solo, e decai do direito o dono da obra que não propuser a ação nos noventa dias seguintes ao aparecimento do vício ou defeito.",
+     "o prazo é de cinco anos, tanto em razão dos materiais quanto do solo, podendo ser reduzido por cláusula expressa, e decai o dono da obra que não agir em cento e oitenta dias."
+   ],
+   "answer": 0,
+   "explanation": "O art. 618 diz que o empreiteiro \"responderá, durante o prazo irredutível de cinco anos, pela solidez e segurança do trabalho, assim em razão dos materiais, como do solo\". O parágrafo único acrescenta que decairá o dono da obra que não propuser a ação \"nos cento e oitenta dias seguintes ao aparecimento do vício ou defeito\". A B troca o prazo para dez anos. A C exclui o solo, que a lei inclui. A D altera o prazo decadencial para noventa dias. A E contraria o caráter \"irredutível\" do prazo de cinco anos.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 618, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m08-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Ainda que o contrato fixe prazo à restituição, o depositário entregará o depósito logo que se lhe exija. Assinale a alternativa INCORRETA sobre as ressalvas a essa regra no Código Civil.",
+   "options": [
+     "Se o depositário tiver o direito de retenção a que se refere o art. 644.",
+     "Se o objeto for judicialmente embargado.",
+     "Se o depositário alegar que a coisa não pertence ao depositante.",
+     "Se sobre o objeto pender execução, notificada ao depositário.",
+     "Se houver motivo razoável de suspeitar que a coisa foi dolosamente obtida."
+   ],
+   "answer": 2,
+   "explanation": "A errada é a C, que não traz ressalva legal. O art. 638 diz que, salvo os casos dos arts. 633 e 634, \"não poderá o depositário furtar-se à restituição do depósito, alegando não pertencer a coisa ao depositante, ou opondo compensação, exceto se noutro depósito se fundar\". As demais são as ressalvas do art. 633: retenção do art. 644, objeto \"judicialmente embargado\", execução \"notificada ao depositário\" e \"motivo razoável de suspeitar que a coisa foi dolosamente obtida\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 633 e 638"
+ },
+ {
+   "id": "civil-m08-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o mandato e o substabelecimento, segundo o Código Civil, assinale a alternativa correta.",
+   "options": [
+     "Se, apesar da proibição do mandante, o mandatário se fizer substituir, não responde por prejuízos decorrentes de caso fortuito ocorridos sob a gerência do substituto.",
+     "Havendo poderes de substabelecer, o mandatário responde sempre pelos danos causados pelo substabelecido, independentemente de culpa.",
+     "Se a proibição de substabelecer constar da procuração, os atos do substabelecido obrigam o mandante mesmo sem ratificação.",
+     "Sendo omissa a procuração quanto ao substabelecimento, o procurador não responde pelos atos do substabelecido.",
+     "Havendo proibição do mandante e fazendo-se o mandatário substituir, responde pelos prejuízos sob a gerência do substituto, ainda que por caso fortuito, salvo provando que ocorreriam sem o substabelecimento."
+   ],
+   "answer": 4,
+   "explanation": "O art. 667, § 1º, prevê que, \"não obstante proibição do mandante, o mandatário se fizer substituir na execução do mandato, responderá ao seu constituinte pelos prejuízos ocorridos sob a gerência do substituto, embora provenientes de caso fortuito, salvo provando que o caso teria sobrevindo, ainda que não tivesse havido substabelecimento\". A A contradiz isso. A B erra pelo § 2º: só há responsabilidade se agiu \"com culpa na escolha deste ou nas instruções\". A C contraria o § 3º, que exige \"ratificação expressa\". A D contraria o § 4º: sendo omissa a procuração, \"o procurador será responsável se o substabelecido proceder culposamente\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 667, §§ 1º a 4º"
+ },
+ {
+   "id": "civil-m08-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o contrato de comissão, segundo o Código Civil, assinale a alternativa correta.",
+   "options": [
+     "O comissário responde pela insolvência das pessoas com quem tratar, salvo dispensa expressa do comitente.",
+     "Havendo cláusula del credere, o comissário responde solidariamente com as pessoas com que tratou em nome do comitente e, salvo estipulação em contrário, tem remuneração mais elevada.",
+     "O comissário fica diretamente obrigado perante terceiros, mas o comitente tem ação direta contra eles, salvo cláusula em sentido contrário prevista no próprio contrato de comissão.",
+     "A cláusula del credere deve ser total, não se admitindo que seja parcial, ainda que as partes assim convencionem.",
+     "O comissário despedido sem justa causa tem direito apenas à remuneração dos trabalhos já prestados, sem ressarcimento de perdas e danos pela dispensa."
+   ],
+   "answer": 1,
+   "explanation": "O art. 698 diz que, constando a cláusula del credere, \"responderá o comissário solidariamente com as pessoas com que houver tratado em nome do comitente, caso em que, salvo estipulação em contrário, o comissário tem direito a remuneração mais elevada\". A A contraria o art. 697 (\"não responde pela insolvência das pessoas com quem tratar, exceto em caso de culpa e no do artigo seguinte\"). A C contraria o art. 694 (terceiros não têm ação contra o comitente, nem este contra eles). A D contraria o parágrafo único do art. 698 (\"poderá ser parcial\"). A E contraria o art. 705, que garante também o ressarcimento \"ressarcido pelas perdas e danos resultantes de sua dispensa\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 694, 697, 698, caput e parágrafo único, e 705"
+ },
+ {
+   "id": "civil-m08-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Analise as afirmativas sobre a doação, segundo o Código Civil.\n\nI. A doação a entidade futura caducará se, em dois anos, esta não estiver constituída regularmente.\nII. A doação do cônjuge adúltero ao seu cúmplice pode ser anulada pelo outro cônjuge, ou por seus herdeiros necessários, até dois anos depois de dissolvida a sociedade conjugal.\nIII. A revogação da doação por ingratidão deverá ser pleiteada dentro de dois anos, a contar de quando chegue ao conhecimento do doador o fato que a autorizar.\nIV. O direito de revogar a doação não se transmite aos herdeiros do doador, nem prejudica os do donatário.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 3,
+   "explanation": "O art. 554 prevê que \"a doação a entidade futura caducará se, em dois anos, esta não estiver constituída regularmente\" (I). O art. 550 permite ao outro cônjuge ou aos herdeiros necessários anular a doação ao cúmplice \"até dois anos depois de dissolvida a sociedade conjugal\" (II). O art. 560 diz que o direito de revogar \"não se transmite aos herdeiros do doador, nem prejudica os do donatário\" (IV). O item III erra: o art. 559 fixa o prazo de \"um ano, a contar de quando chegue ao conhecimento do doador o fato que a autorizar\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 550, 554, 559 e 560"
  }
 ];

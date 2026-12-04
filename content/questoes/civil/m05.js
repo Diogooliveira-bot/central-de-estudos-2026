@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 231 do Código Civil diz que aquele que se nega a se submeter a exame médico necessário não poderá aproveitar-se de sua recusa. O art. 232 diz que a recusa à perícia médica ordenada pelo juiz poderá suprir a prova que se pretendia obter com o exame. Em consonância, a Súmula 301 do STJ diz que, em ação investigatória, a recusa do suposto pai a submeter-se ao exame de DNA induz presunção juris tantum (relativa) de paternidade. Presunção relativa significa que é apreciada com o conjunto probatório e admite prova em contrário. A alternativa A transforma a presunção em absoluta; a B desconsidera o efeito previsto no art. 232; a D confunde o efeito probatório com coerção física, que a lei não prevê; a E mistura a recusa à perícia com a revelia, instituto distinto.",
   "lawRef": "Código Civil, arts. 231 e 232 (recusa à perícia médica); Súmula 301 do STJ"
+ },
+ {
+   "id": "civil-m05-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Analise as afirmativas sobre prescrição, de acordo com o Código Civil.\n\nI. A prescrição iniciada contra uma pessoa continua a correr contra o seu sucessor.\nII. Os relativamente incapazes e as pessoas jurídicas têm ação contra os seus assistentes ou representantes legais que derem causa à prescrição ou não a alegarem oportunamente.\nIII. A prescrição somente pode ser interrompida pelo próprio credor, sendo vedado a outro interessado promover a interrupção.\nIV. A apresentação do título de crédito em juízo de inventário ou em concurso de credores interrompe a prescrição.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 196 diz que \"a prescrição iniciada contra uma pessoa continua a correr contra o seu sucessor\" (I correta). O art. 195 dá aos relativamente incapazes e às pessoas jurídicas \"ação contra os seus assistentes ou representantes legais, que derem causa à prescrição, ou não a alegarem oportunamente\" (II correta). O art. 202, IV, prevê a interrupção \"pela apresentação do título de crédito em juízo de inventário ou em concurso de credores\" (IV correta). O item III erra: o art. 203 estabelece que \"a prescrição pode ser interrompida por qualquer interessado\", e não só pelo credor.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 195, 196, 202, IV, e 203"
+ },
+ {
+   "id": "civil-m05-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o Código Civil, além dos incapazes de que trata o art. 3º, também não corre a prescrição contra:",
+   "options": [
+     "os ausentes do País em serviço público da União, dos Estados ou dos Municípios, e os que se acharem servindo nas Forças Armadas, em tempo de guerra.",
+     "os ausentes do País por qualquer motivo, e os que se acharem servindo nas Forças Armadas, em tempo de guerra.",
+     "os ausentes do País em serviço público da União, dos Estados ou dos Municípios, e os que se acharem servindo nas Forças Armadas, em qualquer tempo.",
+     "os ausentes do País em serviço público ou privado, e os que se acharem servindo nas Forças Armadas, em tempo de guerra.",
+     "os ausentes do País em serviço público da União, e os que se acharem servindo nas Forças Armadas, em tempo de guerra."
+   ],
+   "answer": 0,
+   "explanation": "O art. 198 diz que também não corre a prescrição \"contra os ausentes do País em serviço público da União, dos Estados ou dos Municípios\" (inciso II) e \"contra os que se acharem servindo nas Forças Armadas, em tempo de guerra\" (inciso III). A alternativa B amplia a hipótese a qualquer ausência do País, e a D inclui o serviço privado, o que a lei não prevê. A C erra ao trocar \"em tempo de guerra\" por \"em qualquer tempo\". A E restringe o serviço público apenas à União, quando o texto inclui também Estados e Municípios.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 198, II e III"
+ },
+ {
+   "id": "civil-m05-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA quanto às causas que impedem ou suspendem a prescrição, segundo o Código Civil.",
+   "options": [
+     "Não corre a prescrição pendendo condição suspensiva.",
+     "Não corre a prescrição entre os cônjuges, na constância da sociedade conjugal.",
+     "Quando a ação se originar de fato que deva ser apurado no juízo criminal, não corre a prescrição antes da respectiva sentença definitiva.",
+     "Não corre a prescrição, igualmente, quando não estiver vencido o prazo.",
+     "Não corre a prescrição pendendo ação de reivindicação da coisa objeto da obrigação."
+   ],
+   "answer": 4,
+   "explanation": "A única errada é a E. O art. 199 lista três hipóteses: \"pendendo condição suspensiva\", \"não estando vencido o prazo\" e \"pendendo ação de evicção\"; não há previsão de ação de reivindicação. As demais estão no texto: art. 199, I (A) e II (D); art. 197, I, \"entre os cônjuges, na constância da sociedade conjugal\" (B); e art. 200, \"não correrá a prescrição antes da respectiva sentença definitiva\" quando a ação se originar de fato a apurar no juízo criminal (C).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 197, I, 199 e 200"
+ },
+ {
+   "id": "civil-m05-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Analise as afirmativas sobre a interrupção da prescrição, segundo o Código Civil.\n\nI. A interrupção produzida contra o principal devedor prejudica o fiador.\nII. A interrupção operada contra um dos herdeiros do devedor solidário não prejudica os outros herdeiros ou devedores, senão quando se trate de obrigações e direitos indivisíveis.\nIII. A interrupção operada contra um dos herdeiros do devedor solidário prejudica sempre os demais herdeiros e devedores, seja a obrigação divisível ou indivisível.\n\nEstá(ão) correta(s):",
+   "options": [
+     "I, apenas.",
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I e III, apenas.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "O art. 204, § 3º, dispõe que \"a interrupção produzida contra o principal devedor prejudica o fiador\" (I correta). O § 2º do mesmo artigo diz que a interrupção contra um dos herdeiros do devedor solidário \"não prejudica os outros herdeiros ou devedores, senão quando se trate de obrigações e direitos indivisíveis\" (II correta). O item III contradiz o § 2º, porque a regra geral é a ausência de prejuízo aos demais, com a ressalva apenas das obrigações indivisíveis, e não um efeito sempre extensivo.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 204, §§ 2º e 3º"
+ },
+ {
+   "id": "civil-m05-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA quanto aos prazos de prescrição previstos no art. 206 do Código Civil.",
+   "options": [
+     "Prescreve em um ano a pretensão dos hospedeiros ou fornecedores de víveres destinados a consumo no próprio estabelecimento, para o pagamento da hospedagem ou dos alimentos.",
+     "Prescreve em quatro anos a pretensão relativa à tutela, a contar da data da aprovação das contas.",
+     "Prescreve em cinco anos a pretensão do vencedor para haver do vencido o que despendeu em juízo.",
+     "Prescreve em três anos a pretensão dos profissionais liberais em geral, procuradores judiciais, curadores e professores pelos seus honorários.",
+     "Prescreve em três anos a pretensão para haver o pagamento de título de crédito, a contar do vencimento, ressalvadas as disposições de lei especial."
+   ],
+   "answer": 3,
+   "explanation": "A errada é a D. O art. 206, § 5º, II, fixa em cinco anos (e não em três) \"a pretensão dos profissionais liberais em geral, procuradores judiciais, curadores e professores pelos seus honorários\", contado o prazo da conclusão dos serviços, da cessação dos contratos ou do mandato. As demais reproduzem o texto: § 1º, I (um ano, hospedeiros); § 4º (\"em quatro anos, a pretensão relativa à tutela, a contar da data da aprovação das contas\"); § 5º, III (cinco anos, vencedor contra o vencido); e § 3º, VIII (três anos, título de crédito).",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 206, § 1º, I, § 3º, VIII, § 4º e § 5º, II e III"
+ },
+ {
+   "id": "civil-m05-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Analise as afirmativas sobre a decadência, segundo o Código Civil.\n\nI. Aplica-se à decadência o disposto nos arts. 195 e 198, inciso I.\nII. A renúncia à decadência fixada em lei é válida, desde que expressa e posterior à consumação do prazo.\nIII. Os relativamente incapazes e as pessoas jurídicas têm ação contra seus assistentes ou representantes legais que derem causa à decadência ou não a alegarem oportunamente.\n\nEstão corretas:",
+   "options": [
+     "I e III, apenas.",
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, apenas.",
+     "I, II e III."
+   ],
+   "answer": 0,
+   "explanation": "O art. 208 diz: \"Aplica-se à decadência o disposto nos arts. 195 e 198, inciso I\". Por isso o item I está certo, e o III também, pois o art. 195 (ação contra assistentes ou representantes que derem causa à prescrição \"ou não a alegarem oportunamente\") passa a valer para a decadência. O item II erra: o art. 209 afirma que \"é nula a renúncia à decadência fixada em lei\", sem ressalva para renúncia posterior à consumação.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 195, 208 e 209"
+ },
+ {
+   "id": "civil-m05-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a escritura pública, o art. 215 do Código Civil estabelece que, salvo quando exigidos por lei outros requisitos, ela deve observar o seguinte:",
+   "options": [
+     "se algum comparecente não puder ou não souber escrever, o próprio tabelião assinará por ele, a seu rogo.",
+     "se algum comparecente não for conhecido do tabelião nem puder identificar-se por documento, bastará uma testemunha que o conheça.",
+     "se algum comparecente não souber a língua nacional e o tabelião não entender seu idioma, comparecerá tradutor público ou, não o havendo na localidade, outra pessoa capaz.",
+     "a escritura será redigida na língua nacional ou, se as partes preferirem, em idioma estrangeiro, com tradução posterior.",
+     "a escritura deve conter a assinatura das partes e demais comparecentes, sendo dispensada a do tabelião, que apenas a lavra em suas notas."
+   ],
+   "answer": 2,
+   "explanation": "Conforme o art. 215, § 4º, se qualquer dos comparecentes \"não souber a língua nacional e o tabelião não entender o idioma em que se expressa, deverá comparecer tradutor público para servir de intérprete, ou, não o havendo na localidade, outra pessoa capaz\" que tenha idoneidade e conhecimento bastantes. A A erra porque, pelo § 2º, \"outra pessoa capaz assinará por ele, a seu rogo\". A B erra porque o § 5º exige \"pelo menos duas testemunhas\". A D contraria o § 3º (\"redigida na língua nacional\"). A E contraria o § 1º, VII, que exige também a assinatura do tabelião.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 215, §§ 1º, VII, 2º a 5º"
+ },
+ {
+   "id": "civil-m05-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O instrumento particular, feito e assinado ou somente assinado por quem esteja na livre disposição e administração de seus bens, prova as obrigações convencionais em que extensão, e quando seus efeitos passam a operar a respeito de terceiros, segundo o Código Civil?",
+   "options": [
+     "Apenas as de valor até trinta salários mínimos; após o registro no registro público.",
+     "De qualquer valor; após o reconhecimento de firma em cartório.",
+     "Apenas as de valor até dez salários mínimos; após o reconhecimento de firma em cartório.",
+     "De qualquer valor; desde a assinatura, independentemente de registro.",
+     "De qualquer valor; somente depois de registrado no registro público."
+   ],
+   "answer": 4,
+   "explanation": "O art. 221 diz que o instrumento particular \"prova as obrigações convencionais de qualquer valor; mas os seus efeitos, bem como os da cessão, não se operam, a respeito de terceiros, antes de registrado no registro público\". Assim, a limitação por faixa de valor (A e C) não existe no texto, o reconhecimento de firma (B e C) não é a condição legal para atingir terceiros, e a D contraria a ressalva do registro. O parágrafo único acrescenta que a prova do instrumento particular \"pode suprir-se pelas outras de caráter legal\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 221, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m05-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Segundo o Código Civil, os livros e fichas dos empresários e sociedades:",
+   "options": [
+     "provam contra as pessoas a que pertencem e, em seu favor, sempre que regularmente escriturados, independentemente de outros subsídios.",
+     "provam contra as pessoas a que pertencem e, em seu favor, quando escriturados sem vício extrínseco ou intrínseco, forem confirmados por outros subsídios.",
+     "provam apenas em favor das pessoas a que pertencem, desde que escriturados sem vício extrínseco ou intrínseco.",
+     "bastam para provar o negócio mesmo nos casos em que a lei exige escritura pública, se escriturados sem vício extrínseco ou intrínseco.",
+     "não admitem prova de falsidade ou inexatidão dos lançamentos, quando escriturados sem vício extrínseco ou intrínseco."
+   ],
+   "answer": 1,
+   "explanation": "O art. 226 estabelece que os livros e fichas \"provam contra as pessoas a que pertencem, e, em seu favor, quando, escriturados sem vício extrínseco ou intrínseco, forem confirmados por outros subsídios\". A A dispensa a confirmação por outros subsídios, e a C inverte o sentido da regra, que vale primeiro contra o dono. O parágrafo único afasta a D e a E: \"a prova resultante dos livros e fichas não é bastante nos casos em que a lei exige escritura pública, ou escrito particular revestido de requisitos especiais, e pode ser ilidida pela comprovação da falsidade ou inexatidão dos lançamentos\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 226, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m05-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA a respeito das pessoas que não podem ser admitidas como testemunhas e das regras correlatas, segundo o Código Civil.",
+   "options": [
+     "Os menores de dezesseis anos não podem ser admitidos como testemunhas.",
+     "O interessado no litígio, o amigo íntimo ou o inimigo capital das partes não podem ser admitidos como testemunhas.",
+     "Os cônjuges, os ascendentes, os descendentes e os colaterais, até o terceiro grau de alguma das partes, por consanguinidade ou afinidade, não podem ser admitidos como testemunhas.",
+     "Para a prova de fatos que só elas conheçam, o juiz não pode admitir o depoimento das pessoas impedidas, sob pena de nulidade da prova.",
+     "A pessoa com deficiência poderá testemunhar em igualdade de condições com as demais pessoas, sendo-lhe assegurados todos os recursos de tecnologia assistiva."
+   ],
+   "answer": 3,
+   "explanation": "A errada é a D. O art. 228, § 1º, diz que \"para a prova de fatos que só elas conheçam, pode o juiz admitir o depoimento das pessoas a que se refere este artigo\", ou seja, há permissão e não proibição sob pena de nulidade. As demais repetem o texto: inciso I (menores de dezesseis anos), inciso IV (interessado no litígio, amigo íntimo ou inimigo capital), inciso V (cônjuges, ascendentes, descendentes e colaterais até o terceiro grau) e § 2º (a pessoa com deficiência \"poderá testemunhar em igualdade de condições com as demais pessoas\").",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 228, I, IV, V e §§ 1º e 2º"
  }
 ];

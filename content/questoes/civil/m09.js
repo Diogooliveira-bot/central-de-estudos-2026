@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "Na perda de uma chance, o dano indenizável não é o resultado final que a vítima talvez obtivesse, mas a oportunidade perdida de obtê-lo, desde que a chance fosse séria e real, e não mera esperança. Por isso a indenização é proporcional à probabilidade de êxito e menor que o benefício integral (B errada). O dano não é hipotético: a perda da oportunidade é concreta e atual (A errada). Exigir certeza do resultado desfiguraria a teoria, que existe justamente para a incerteza do desfecho; além disso, a responsabilidade do advogado é subjetiva, obrigação de meio, e depende de culpa (C errada). A chance perdida pode ter natureza patrimonial, ligada ao art. 402 do Código Civil, que diz que as perdas e danos abrangem, além do que o credor efetivamente perdeu, o que razoavelmente deixou de lucrar, e eventual dano moral é cumulável, de modo que a E é incorreta ao limitar a espécie e fixar o valor pelos honorários. A base do dever de reparar é o art. 186, que diz que comete ato ilícito quem, por ação ou omissão voluntária, negligência ou imprudência, viola direito e causa dano a outrem.",
   "lawRef": "Código Civil, arts. 186 e 402 (perda de uma chance; dano indenizável e proporcional)"
+ },
+ {
+   "id": "civil-m09-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna conforme o art. 931 do Código Civil: “Ressalvados outros casos previstos em lei especial, os empresários individuais e as empresas respondem ______ pelos danos causados pelos produtos postos em circulação.”",
+   "options": [
+     "somente havendo culpa, que a vítima deve provar",
+     "subsidiariamente ao fabricante original do produto",
+     "independentemente de culpa",
+     "apenas se conhecessem o defeito do produto",
+     "solidariamente com quem adquiriu o produto"
+   ],
+   "answer": 2,
+   "explanation": "O art. 931 diz que os empresários individuais e as empresas “respondem independentemente de culpa pelos danos causados pelos produtos postos em circulação”, ressalvados outros casos de lei especial. Por isso a exigência de culpa provada pela vítima, a ciência do defeito pelo empresário, a responsabilidade apenas subsidiária ou a divisão com o adquirente não aparecem no texto, que não traz nenhuma dessas condições.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 931"
+ },
+ {
+   "id": "civil-m09-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Um cão é conduzido por um passeador contratado pelo dono e morde um pedestre que caminhava normalmente na calçada. Quanto ao dever de ressarcir o dano causado pelo animal, o Código Civil dispõe que:",
+   "options": [
+     "o dono, ou detentor, do animal ressarcirá o dano, se não provar culpa da vítima ou força maior",
+     "só o dono responde, e se exime ao provar que não teve culpa na guarda do animal",
+     "apenas o dono responde, não alcançando o dever de ressarcir quem detém o animal",
+     "o dono ou detentor responde, mas se exime provando culpa de terceiro ou ausência de culpa sua",
+     "o dono ou detentor responde sempre, sem nenhuma excludente, pois a responsabilidade é integral"
+   ],
+   "answer": 0,
+   "explanation": "O art. 936 estabelece: “O dono, ou detentor, do animal ressarcirá o dano por este causado, se não provar culpa da vítima ou força maior”. Logo, respondem tanto o dono quanto o detentor (o passeador), e só as duas excludentes citadas afastam o dever. Erram as alternativas que limitam a responsabilidade ao dono, que aceitam a prova de ausência de culpa ou de culpa de terceiro, ou que negam qualquer excludente.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 936"
+ },
+ {
+   "id": "civil-m09-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a responsabilidade por danos causados por coisas, segundo o Código Civil.\nI. O dono de edifício ou construção responde pelos danos que resultarem de sua ruína, se esta provier de falta de reparos cuja necessidade fosse manifesta.\nII. Aquele que habitar prédio, ou parte dele, responde pelo dano proveniente das coisas que dele caírem ou forem lançadas em lugar indevido.\nIII. O dono de edifício responde pelos danos de sua ruína ainda que ela não decorra de falta de reparos, bastando o nexo com a construção.\nIV. A responsabilidade pelas coisas lançadas em lugar indevido recai apenas sobre o proprietário do imóvel, nunca sobre quem o habita.\nEstão corretos:",
+   "options": [
+     "somente I",
+     "somente I e III",
+     "somente II e IV",
+     "somente III e IV",
+     "I e II"
+   ],
+   "answer": 4,
+   "explanation": "Os itens I e II reproduzem os arts. 937 e 938. O art. 937 diz que o dono “responde pelos danos que resultarem de sua ruína, se esta provier de falta de reparos, cuja necessidade fosse manifesta”; o item III erra ao dispensar esse requisito. O art. 938 atribui o dever a “aquele que habitar prédio, ou parte dele”, e não ao proprietário apenas, o que derruba o item IV.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 937 e 938"
+ },
+ {
+   "id": "civil-m09-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Um credor propõe ação de cobrança contra o devedor antes de vencida a dívida, em situação que a lei não autoriza. Nessa hipótese, o art. 939 do Código Civil determina que o credor ficará obrigado a:",
+   "options": [
+     "pagar ao devedor o dobro do que houver cobrado",
+     "esperar o tempo que faltava, descontar os juros correspondentes, embora estipulados, e pagar as custas em dobro",
+     "perder o crédito, que se extingue por ter sido exigido antes do tempo",
+     "esperar o tempo que faltava, sem descontar os juros estipulados, e pagar as custas simples",
+     "restituir o dobro das custas, mas sem precisar aguardar o vencimento da dívida"
+   ],
+   "answer": 1,
+   "explanation": "Segundo o art. 939, o credor que demandar antes de vencida a dívida, fora dos casos em que a lei o permita, “ficará obrigado a esperar o tempo que faltava para o vencimento, a descontar os juros correspondentes, embora estipulados, e a pagar as custas em dobro”. O dobro do valor cobrado é sanção do art. 940 (dívida já paga); as demais alternativas alteram a espera, o desconto dos juros ou as custas.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 939"
+ },
+ {
+   "id": "civil-m09-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre as penas para quem cobra o que não é devido (arts. 939 a 941 do Código Civil), assinale a alternativa INCORRETA.",
+   "options": [
+     "Quem demanda por dívida já paga, no todo ou em parte, sem ressalvar as quantias recebidas, fica obrigado a pagar ao devedor o dobro do que houver cobrado.",
+     "Quem pede mais do que for devido fica obrigado a pagar ao devedor o equivalente do que dele exigir, salvo se houver prescrição.",
+     "Se o autor desistir da ação antes de contestada a lide, as penas dos arts. 939 e 940 não se aplicam, salvo o direito do réu à indenização do prejuízo que provar.",
+     "As penas dos arts. 939 e 940 deixam de ser aplicadas se o autor desistir da ação depois de contestada a lide, ressalvada a indenização por prejuízo provado.",
+     "Quem demanda antes de vencida a dívida, fora dos casos em que a lei o permita, deve pagar as custas em dobro."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa incorreta é a que fala em desistência depois da contestação. O art. 941 afasta as penas apenas quando o autor desistir da ação “antes de contestada a lide”, salvo ao réu o direito de haver indenização por prejuízo provado. As demais reproduzem os arts. 939 (custas em dobro) e 940 (“o dobro do que houver cobrado” e “o equivalente do que dele exigir, salvo se houver prescrição”).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 939, 940 e 941"
+ },
+ {
+   "id": "civil-m09-autoral-16",
+   "origem": "autoral-ia",
+   "q": "No caso de homicídio, o art. 948 do Código Civil define o conteúdo da indenização. Assinale a alternativa que o descreve corretamente.",
+   "options": [
+     "alimentos às pessoas a quem o morto os devia, pelo prazo de duração provável da vida do beneficiário, além do funeral",
+     "despesas com tratamento da vítima, funeral e luto da família, e alimentos a quem o morto os devia, pela duração provável da vida da vítima",
+     "apenas despesas de tratamento e funeral, não cabendo alimentos nem o custo do luto da família",
+     "as verbas do art. 948, que esgotam a indenização e excluem outras reparações cabíveis ao caso",
+     "alimentos devidos somente aos filhos menores da vítima, até que completem dezoito anos"
+   ],
+   "answer": 1,
+   "explanation": "O art. 948 prevê, “sem excluir outras reparações”: I - o pagamento das despesas com o tratamento da vítima, seu funeral e o luto da família; II - a prestação de alimentos às pessoas a quem o morto os devia, “levando-se em conta a duração provável da vida da vítima”. Erram a alternativa que usa a vida do beneficiário como parâmetro, a que suprime os alimentos ou o luto, a que exclui outras reparações e a que restringe os alimentos a filhos menores.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 948, I e II"
+ },
+ {
+   "id": "civil-m09-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o art. 951 do Código Civil, que estende aos profissionais a indenização por morte e por lesão.\nI. Os arts. 948, 949 e 950 aplicam-se à indenização devida por quem, no exercício de atividade profissional, por negligência, imprudência ou imperícia, causar a morte do paciente.\nII. A mesma regra vale para o profissional que, por negligência, imprudência ou imperícia, agravar o mal do paciente, causar-lhe lesão ou inabilitá-lo para o trabalho.\nIII. A regra só incide se o profissional tiver agido sem negligência, imprudência ou imperícia, bastando o resultado danoso.\nIV. A regra se limita aos casos de morte do paciente, não alcançando lesão nem inabilitação para o trabalho.\nEstão corretos:",
+   "options": [
+     "somente I",
+     "somente II",
+     "I e III",
+     "I e II",
+     "II e IV"
+   ],
+   "answer": 3,
+   "explanation": "O art. 951 manda aplicar os arts. 948, 949 e 950 à indenização devida por quem, “no exercício de atividade profissional, por negligência, imprudência ou imperícia, causar a morte do paciente, agravar-lhe o mal, causar-lhe lesão, ou inabilitá-lo para o trabalho”. Os itens I e II acompanham o texto. O item III elimina as três formas de culpa que o artigo exige, e o IV restringe indevidamente a regra à morte.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 951"
+ },
+ {
+   "id": "civil-m09-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Um bem alheio foi esbulhado e deixou de existir, de modo que o esbulhador deve reembolsar o seu equivalente ao prejudicado. De acordo com o parágrafo único do art. 952 do Código Civil, a coisa será estimada:",
+   "options": [
+     "pelo seu preço ordinário e pelo de afeição, contanto que este não se avantaje àquele",
+     "pelo preço de afeição, ainda que supere o ordinário, pois o valor sentimental prevalece",
+     "somente pelo preço ordinário, sendo vedado considerar qualquer valor de afeição",
+     "pelo maior entre o preço ordinário e o de afeição, à escolha do prejudicado",
+     "pelo preço de afeição, limitado ao dobro do preço ordinário do bem"
+   ],
+   "answer": 0,
+   "explanation": "O parágrafo único do art. 952 diz que, para restituir o equivalente, “estimar-se-á ela pelo seu preço ordinário e pelo de afeição, contanto que este não se avantaje àquele”. Assim, o valor de afeição entra na conta, mas não pode superar o preço ordinário. Estão erradas as alternativas que o excluem, que o põem acima do ordinário, que dão ao prejudicado a escolha do maior valor ou que inventam um teto de dobro.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 952, parágrafo único"
+ },
+ {
+   "id": "civil-m09-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a indenização por injúria, difamação ou calúnia, prevista no art. 953 do Código Civil, assinale a alternativa INCORRETA.",
+   "options": [
+     "A indenização consiste na reparação do dano que delas resulte ao ofendido.",
+     "Se o ofendido não puder provar prejuízo material, o juiz fixará equitativamente o valor da indenização.",
+     "Se o ofendido não puder provar prejuízo material, nada lhe é devido, pois o dano deve ser sempre demonstrado.",
+     "O valor fixado pelo juiz, na falta de prova do prejuízo material, deve atender às circunstâncias do caso.",
+     "A regra alcança as três modalidades de ofensa, sem distinguir entre injúria, difamação e calúnia."
+   ],
+   "answer": 2,
+   "explanation": "O parágrafo único do art. 953 prevê: “Se o ofendido não puder provar prejuízo material, caberá ao juiz fixar, eqüitativamente, o valor da indenização, na conformidade das circunstâncias do caso”. Por isso é incorreto dizer que nada é devido sem prova do prejuízo material. As demais alternativas repetem o caput (“reparação do dano que delas resulte ao ofendido”) e o parágrafo único.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 953, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m09-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre as condutas que o art. 954, parágrafo único, do Código Civil considera ofensivas da liberdade pessoal.\nI. O cárcere privado.\nII. A prisão por queixa ou denúncia falsa e de má-fé.\nIII. A prisão ilegal.\nIV. A abertura de inquérito policial contra o ofendido, ainda que de boa-fé.\nEstão corretos:",
+   "options": [
+     "somente I e II",
+     "somente II e III",
+     "I, II e IV",
+     "II, III e IV",
+     "I, II e III"
+   ],
+   "answer": 4,
+   "explanation": "O parágrafo único do art. 954 considera ofensivos da liberdade pessoal: “I - o cárcere privado; II - a prisão por queixa ou denúncia falsa e de má-fé; III - a prisão ilegal”. A abertura de inquérito, mesmo de boa-fé, não consta do rol, e por isso o item IV é falso. O caput manda pagar as perdas e danos que sobrevierem ao ofendido, aplicando-se, se ele não provar prejuízo, o parágrafo único do art. 953.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 954, parágrafo único"
  }
 ];

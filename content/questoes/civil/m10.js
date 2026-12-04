@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 1.155 do Código Civil diz que se considera nome empresarial a firma ou a denominação adotada para o exercício de empresa. O art. 1.156 diz que o empresário opera sob firma constituída por seu nome, completo ou abreviado, aditando-lhe, se quiser, designação mais precisa da sua pessoa ou do gênero de atividade. O art. 1.158 diz que a sociedade limitada pode adotar firma ou denominação, integradas pela palavra final \"limitada\" ou sua abreviatura (E errada). O art. 1.160 diz que a sociedade anônima opera sob denominação designativa do objeto da empresa, integrada pela expressão \"sociedade anônima\" ou \"companhia\", por extenso ou abreviadamente: não adota firma (A errada). A B inverte a regra do empresário individual, que usa firma baseada no próprio nome. A C confunde institutos: o nome empresarial identifica o empresário ou a sociedade e se protege pelo arquivamento no registro empresarial (Junta Comercial); a marca identifica produtos ou serviços e é registrada no INPI.",
   "lawRef": "Código Civil, arts. 1.155, 1.156, 1.158 e 1.160 (firma, denominação e nome empresarial)"
+ },
+ {
+   "id": "civil-m10-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o empresário incapaz, segundo o art. 974 do Código Civil.\nI. O incapaz pode, por meio de representante ou devidamente assistido, continuar a empresa antes exercida por ele enquanto capaz, por seus pais ou pelo autor da herança.\nII. Nesses casos, precede autorização judicial, após exame das circunstâncias e dos riscos da empresa e da conveniência em continuá-la.\nIII. Concedida a autorização judicial, ela não pode mais ser revogada pelo juiz.\nIV. Os bens que o incapaz já possuía ao tempo da sucessão ou da interdição, ainda que estranhos ao acervo da empresa, ficam sujeitos ao resultado desta.\nEstão corretos:",
+   "options": [
+     "somente I",
+     "I e II",
+     "II e III",
+     "somente III e IV",
+     "I, III e IV"
+   ],
+   "answer": 1,
+   "explanation": "Os itens I e II reproduzem o art. 974 e o seu § 1º: precede “autorização judicial, após exame das circunstâncias e dos riscos da empresa, bem como da conveniência em continuá-la”. O item III erra porque o mesmo § 1º diz que a autorização pode ser revogada pelo juiz, sem prejuízo dos direitos adquiridos por terceiros. O IV contraria o § 2º: “Não ficam sujeitos ao resultado da empresa os bens que o incapaz já possuía [...] desde que estranhos ao acervo daquela”.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 974, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "civil-m10-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna conforme o art. 977 do Código Civil: “Faculta-se aos cônjuges contratar sociedade, entre si ou com terceiros, desde que não tenham casado no regime ______.”",
+   "options": [
+     "da comunhão parcial de bens, ou no da participação final nos aquestos",
+     "da separação convencional de bens, ou no da comunhão parcial",
+     "da comunhão universal de bens, ou no da separação convencional",
+     "da comunhão universal de bens, ou no da separação obrigatória",
+     "da separação obrigatória, ou no da participação final nos aquestos"
+   ],
+   "answer": 3,
+   "explanation": "O art. 977 permite que os cônjuges contratem sociedade entre si ou com terceiros, “desde que não tenham casado no regime da comunhão universal de bens, ou no da separação obrigatória”. A separação convencional, a comunhão parcial e a participação final nos aquestos não constam da vedação, e por isso as demais alternativas trocam ou acrescentam regimes que o texto não menciona.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 977"
+ },
+ {
+   "id": "civil-m10-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o aval, segundo o Código Civil.\nI. O avalista equipara-se àquele cujo nome indicar; na falta de indicação, ao emitente ou devedor final.\nII. Pagando o título, tem o avalista ação de regresso contra o seu avalizado e demais coobrigados anteriores.\nIII. Subsiste a responsabilidade do avalista ainda que nula a obrigação daquele a quem se equipara, inclusive quando a nulidade decorra de vício de forma.\nIV. É permitido o aval parcial, desde que o valor garantido conste do título.\nEstão corretos:",
+   "options": [
+     "somente I e II",
+     "somente II e III",
+     "I, II e IV",
+     "II, III e IV",
+     "I, II e III"
+   ],
+   "answer": 0,
+   "explanation": "Os itens I e II correspondem ao art. 899, caput e § 1º. O item III omite a exceção do § 2º: a responsabilidade do avalista subsiste, ainda que nula a obrigação do avalizado, “a menos que a nulidade decorra de vício de forma”. O item IV contraria o parágrafo único do art. 897, segundo o qual “é vedado o aval parcial”.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 897, parágrafo único, e 899, caput, §§ 1º e 2º"
+ },
+ {
+   "id": "civil-m10-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o endosso, segundo o Código Civil, assinale a alternativa INCORRETA.",
+   "options": [
+     "Considera-se não escrita no endosso qualquer condição a que o subordine o endossante.",
+     "É nulo o endosso parcial.",
+     "Ressalvada cláusula expressa em contrário, o endossante não responde pelo cumprimento da prestação constante do título.",
+     "O endossatário de endosso em branco pode mudá-lo para endosso em preto, completando-o com o seu nome ou de terceiro.",
+     "A condição imposta pelo endossante torna nulo o endosso e invalida a transferência do título."
+   ],
+   "answer": 4,
+   "explanation": "O art. 912 dispõe que, no endosso, “considera-se não escrita” qualquer condição imposta pelo endossante; a condição é ignorada, e o endosso permanece válido, o que torna incorreta a última alternativa. As demais estão certas: o parágrafo único do art. 912 (“É nulo o endosso parcial”), o art. 914 (o endossante não responde, salvo cláusula expressa) e o art. 913 (endosso em branco que pode virar endosso em preto).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 912, 913 e 914"
+ },
+ {
+   "id": "civil-m10-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Em uma sociedade simples, o contrato nada estipulou sobre a divisão de resultados. Cláudio contribuiu com quotas de valor elevado, Marta com quotas de valor menor e Otávio apenas com a prestação de serviços. Quanto à participação nos lucros e nas perdas, o Código Civil estabelece que:",
+   "options": [
+     "todos participam em partes iguais, pois o Código só admite divisão proporcional às quotas se o contrato assim dispuser",
+     "o sócio de serviços participa dos lucros e das perdas na proporção da média do valor das quotas",
+     "o sócio de serviços somente participa dos lucros, na proporção da média do valor das quotas",
+     "o sócio de serviços participa dos lucros na proporção da maior quota subscrita pelos demais sócios",
+     "o sócio de serviços participa apenas das perdas, na proporção da média do valor das quotas"
+   ],
+   "answer": 2,
+   "explanation": "Segundo o art. 1.007, “salvo estipulação em contrário, o sócio participa dos lucros e das perdas, na proporção das respectivas quotas, mas aquele, cuja contribuição consiste em serviços, somente participa dos lucros na proporção da média do valor das quotas”. O sócio de serviços não suporta perdas, a base é a média das quotas (e não a maior) e a regra supletiva é a proporcionalidade às quotas, não a divisão por cabeça.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.007"
+ },
+ {
+   "id": "civil-m10-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Numa sociedade simples, os bens sociais não bastam para pagar as dívidas, e o contrato não traz cláusula sobre responsabilidade dos sócios. Segundo o art. 1.023 do Código Civil, os sócios:",
+   "options": [
+     "respondem pelo saldo, na proporção em que participem das perdas sociais, salvo cláusula de responsabilidade solidária",
+     "respondem solidariamente pelo saldo, ainda que o contrato não preveja essa solidariedade",
+     "respondem pelo saldo em partes iguais, qualquer que seja a participação de cada um nas perdas",
+     "respondem somente até o valor de suas quotas, ficando sem pagamento o saldo remanescente",
+     "não respondem pelo saldo, que deve ser suportado apenas pelo administrador com seu patrimônio"
+   ],
+   "answer": 0,
+   "explanation": "O art. 1.023 diz que, se os bens da sociedade não lhe cobrirem as dívidas, “respondem os sócios pelo saldo, na proporção em que participem das perdas sociais, salvo cláusula de responsabilidade solidária”. Portanto, sem cláusula expressa não há solidariedade; também não se divide por igual, nem se limita ao valor das quotas, nem se transfere ao administrador.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.023"
+ },
+ {
+   "id": "civil-m10-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Numa sociedade limitada cujo contrato é omisso sobre cessão de quotas, os sócios Ana (30%), Bia (30%), Caio (20%) e Davi (20%) têm o capital integralizado. Davi pretende ceder sua quota a um estranho à sociedade, e apenas Caio se opõe. Segundo o Código Civil:",
+   "options": [
+     "a cessão é impedida, pois qualquer oposição de sócio basta para barrar a entrada de estranho na sociedade",
+     "a cessão é impedida, pois depende da aprovação de titulares de mais da metade do capital social",
+     "a cessão exige o consentimento unânime dos demais sócios, e a oposição de Caio a inviabiliza",
+     "a cessão é possível, pois a oposição de titulares de apenas 20% do capital não ultrapassa um quarto dele",
+     "a cessão é possível apenas se a oposição de Caio for superada por titulares de mais de três quartos do capital"
+   ],
+   "answer": 3,
+   "explanation": "O art. 1.057 prevê que, na omissão do contrato, o sócio pode ceder sua quota “a estranho, se não houver oposição de titulares de mais de um quarto do capital social”. Caio, com 20%, não alcança esse patamar, de modo que a cessão pode ser feita. As alternativas que exigem unanimidade, maioria absoluta ou três quartos criam quóruns que o artigo não prevê.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.057, caput"
+ },
+ {
+   "id": "civil-m10-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna conforme o art. 1.078 do Código Civil: “A assembleia dos sócios deve realizar-se ao menos uma vez por ano, nos ______ seguintes ao término do exercício social, com o objetivo de tomar as contas dos administradores e deliberar sobre o balanço patrimonial e o de resultado econômico, entre outros.”",
+   "options": [
+     "dois meses",
+     "três meses",
+     "quatro meses",
+     "seis meses",
+     "cento e vinte dias úteis"
+   ],
+   "answer": 2,
+   "explanation": "O art. 1.078 manda realizar a assembleia dos sócios ao menos uma vez por ano, “nos quatro meses seguintes” ao término do exercício social, para tomar as contas dos administradores, deliberar sobre o balanço e o resultado econômico e designar administradores, quando for o caso. Os prazos de dois, três e seis meses e a contagem em dias úteis não constam do dispositivo. O § 1º ainda exige que os documentos fiquem à disposição dos sócios não administradores até trinta dias antes da data marcada.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.078, caput e § 1º"
+ },
+ {
+   "id": "civil-m10-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o nome empresarial, segundo os arts. 1.163 a 1.168 do Código Civil, assinale a alternativa INCORRETA.",
+   "options": [
+     "O empresário com nome idêntico ao de outros já inscritos deve acrescentar designação que o distinga.",
+     "O nome empresarial não pode ser alienado, mas o adquirente do estabelecimento pode usar o nome do alienante, se o contrato permitir.",
+     "O prejudicado pode, a qualquer tempo, ajuizar ação para anular a inscrição do nome feita com violação da lei ou do contrato.",
+     "A inscrição do nome será cancelada, a requerimento de qualquer interessado, ao cessar a atividade para a qual foi adotado.",
+     "O nome do sócio que falecer, for excluído ou se retirar pode ser conservado na firma social, se os demais sócios concordarem."
+   ],
+   "answer": 4,
+   "explanation": "O art. 1.165 afirma que o nome de sócio que vier a falecer, for excluído ou se retirar “não pode ser conservado na firma social”; não há exceção por concordância dos demais. As outras alternativas seguem o texto: art. 1.163, parágrafo único (acrescentar designação que distinga), art. 1.164 (nome inalienável, com uso pelo adquirente se o contrato permitir), art. 1.167 (ação “a qualquer tempo”) e art. 1.168 (cancelamento ao cessar a atividade).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.163 a 1.168"
+ },
+ {
+   "id": "civil-m10-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre as causas de dissolução da sociedade previstas no art. 1.033 do Código Civil.\nI. O vencimento do prazo de duração, salvo se, vencido este e sem oposição de sócio, a sociedade não entrar em liquidação, caso em que se prorrogará por tempo indeterminado.\nII. O consenso unânime dos sócios.\nIII. A deliberação dos sócios, por maioria absoluta, na sociedade de prazo indeterminado.\nIV. A deliberação dos sócios, por maioria simples, na sociedade de prazo determinado.\nEstão corretos:",
+   "options": [
+     "somente I e II",
+     "I, II e III",
+     "II, III e IV",
+     "somente III e IV",
+     "I, II, III e IV"
+   ],
+   "answer": 1,
+   "explanation": "O art. 1.033 dissolve a sociedade pelo vencimento do prazo (com prorrogação por tempo indeterminado se, sem oposição de sócio, ela não entrar em liquidação), pelo “consenso unânime dos sócios” e pela “deliberação dos sócios, por maioria absoluta, na sociedade de prazo indeterminado”. Os itens I, II e III estão corretos. O IV erra ao prever maioria simples e ao falar em prazo determinado, hipótese que o inciso III não contempla.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.033, I, II e III"
  }
 ];
