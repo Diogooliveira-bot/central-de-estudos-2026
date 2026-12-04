@@ -45,3 +45,6 @@ acrescentando questões como antes e rode `npm run questoes:check` e `npm run qu
 - `node scripts/build-transito-lei-em-dia.mjs` gera `content/transito/lei-em-dia/transito-mNN-lei-em-dia.json` (aba Lei em Dia do leitor; exige a teoria completa). `npm run build:transito` gera as projeções públicas e a Lei em Dia.
 - O validador trata módulos `certo_errado` à parte (`validarCertoErrado` em `tools/questoes-lib.mjs`): 20 questões, 10 de revisão e 10 do completo, 8 a 12 certas.
 - O servidor aceita escolha 0/1 nessas questões; qualquer outra dá 400 sem gastar a cota diária do plano Gratuito.
+
+## Direito Penal — série de letra da lei (dez/2026)
+Cada um dos 17 módulos de `penal` tem 20 questões: as 10 autorais originais e 10 de letra da lei (ids `penal-mNN-autoral-11` a `-20`), de nível médio, sem jurisprudência nem doutrina, conferidas contra o texto oficial.

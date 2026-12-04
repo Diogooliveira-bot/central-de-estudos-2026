@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "Depois da Lei 14.155/2021 (Lei das Fraudes Eletrônicas), o art. 154-A do Código Penal diz: \"Invadir dispositivo informático de uso alheio, conectado ou não à rede de computadores, com o fim de obter, adulterar ou destruir dados ou informações sem autorização expressa ou tácita do usuário do dispositivo ou de instalar vulnerabilidades para obter vantagem ilícita\". A redação original, de 2012, exigia \"violação indevida de mecanismo de segurança\"; essa exigência foi retirada (erro da A). O texto atual alcança também o aparelho desconectado (erro da B). A finalidade exigida é obter, adulterar ou destruir dados; a vantagem ilícita só aparece na hipótese de instalar vulnerabilidades (erro da E). Quanto à ação penal, o art. 154-B diz que \"somente se procede mediante representação, salvo se o crime é cometido contra a administração pública direta ou indireta de qualquer dos Poderes da União, Estados, Distrito Federal ou Municípios ou contra empresas concessionárias de serviços públicos\". Vítima particular: ação condicionada (erro da D).",
   "lawRef": "Código Penal, arts. 154-A e 154-B (redação da Lei 14.155/2021 — Lei das Fraudes Eletrônicas)"
+ },
+ {
+   "id": "penal-m09-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o homicídio culposo e as regras do art. 121 do Código Penal, julgue os itens.\n\nI. O homicídio culposo é punido com detenção, de um a três anos.\nII. No homicídio culposo, a pena é aumentada de metade se o agente foge para evitar prisão em flagrante.\nIII. No homicídio culposo, o juiz pode deixar de aplicar a pena se as consequências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária.\nIV. No homicídio doloso, a pena é aumentada de 1/3 se o crime é praticado contra pessoa menor de 14 ou maior de 65 anos.\n\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "II e IV, apenas.",
+     "I e III, apenas.",
+     "III e IV, apenas.",
+     "I, II e IV, apenas."
+   ],
+   "answer": 2,
+   "explanation": "O art. 121, § 3º, diz: \"Se o homicídio é culposo: Pena - detenção, de um a três anos\" (item I correto). O § 5º diz que, \"na hipótese de homicídio culposo, o juiz poderá deixar de aplicar a pena, se as consequências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária\" (item III correto). O item II erra a fração: o § 4º fala em aumento \"de 1/3 (um terço)\", e não de metade, quando o agente \"deixa de prestar imediato socorro à vítima, não procura diminuir as conseqüências do seu ato, ou foge para evitar prisão em flagrante\". O item IV erra a idade: o § 4º, parte final, trata do doloso \"contra pessoa menor de 14 (quatorze) ou maior de 60 (sessenta) anos\", e não de 65.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 121, §§ 3º, 4º e 5º"
+ },
+ {
+   "id": "penal-m09-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA a respeito das hipóteses do art. 142 do Código Penal (exclusão do crime nos delitos contra a honra).",
+   "options": [
+     "A opinião desfavorável da crítica literária, artística ou científica nunca constitui injúria ou difamação punível, ainda que seja inequívoca a intenção de injuriar ou difamar.",
+     "A ofensa irrogada em juízo, na discussão da causa, pela parte ou por seu procurador não constitui injúria ou difamação punível.",
+     "O conceito desfavorável emitido por funcionário público, em apreciação ou informação que preste no cumprimento de dever do ofício, não constitui injúria ou difamação punível.",
+     "Nos casos de ofensa irrogada em juízo e de conceito emitido por funcionário público, responde pela injúria ou pela difamação quem lhe dá publicidade.",
+     "O rol do art. 142 refere-se apenas à injúria e à difamação; a calúnia não consta entre as hipóteses de exclusão do crime."
+   ],
+   "answer": 0,
+   "explanation": "A alternativa A está errada porque o art. 142, II, exclui \"a opinião desfavorável da crítica literária, artística ou científica, salvo quando inequívoca a intenção de injuriar ou difamar\"; a ressalva final afasta a ideia de que a exclusão vale sempre. As alternativas B e C reproduzem os incisos I (\"a ofensa irrogada em juízo, na discussão da causa, pela parte ou por seu procurador\") e III (\"o conceito desfavorável emitido por funcionário público, em apreciação ou informação que preste no cumprimento de dever do ofício\"). O parágrafo único diz: \"Nos casos dos ns. I e III, responde pela injúria ou pela difamação quem lhe dá publicidade\" (D). Por fim, o caput do artigo fala só em \"injúria ou difamação punível\", sem mencionar a calúnia (E).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 142, I a III e parágrafo único"
+ },
+ {
+   "id": "penal-m09-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 133, § 3º, do Código Penal, as penas do crime de abandono de incapaz aumentam-se de um terço:",
+   "options": [
+     "se o abandono ocorre em lugar ermo, se o agente é ascendente, descendente, cônjuge, irmão, tutor ou curador da vítima, ou se a vítima é maior de 65 anos.",
+     "se o abandono ocorre em lugar ermo ou se o agente é ascendente, descendente, cônjuge, companheiro, irmão, tutor ou curador da vítima, e de metade se a vítima é maior de 60 anos.",
+     "se o abandono ocorre em lugar ermo, se o agente é ascendente ou descendente da vítima, ou se a vítima é menor de 14 anos ou maior de 60 anos.",
+     "se o abandono ocorre em lugar ermo ou durante a noite, ou se o agente é ascendente, descendente, cônjuge, irmão, tutor ou curador da vítima.",
+     "se o abandono ocorre em lugar ermo, se o agente é ascendente, descendente, cônjuge, irmão, tutor ou curador da vítima, ou se a vítima é maior de 60 anos."
+   ],
+   "answer": 4,
+   "explanation": "O art. 133, § 3º, diz que as penas \"aumentam-se de um terço: I - se o abandono ocorre em lugar ermo; II - se o agente é ascendente ou descendente, cônjuge, irmão, tutor ou curador da vítima; III - se a vítima é maior de 60 (sessenta) anos\". A alternativa A erra a idade (65). A B inclui o companheiro, que não consta do inciso II, e muda a fração do inciso III para metade, sendo que todas as hipóteses são de um terço. A C faz restrição indevida do inciso II e acrescenta a vítima menor de 14 anos, que não está no § 3º. A D inventa a circunstância \"durante a noite\", ausente do texto.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 133, § 3º, I a III"
+ },
+ {
+   "id": "penal-m09-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna conforme o art. 135 do Código Penal: a omissão de socorro é punida com detenção, de _____, ou multa, e a pena é aumentada _____ se da omissão resulta lesão corporal de natureza grave, e _____ se resulta a morte.",
+   "options": [
+     "de três meses a um ano; de metade; triplicada",
+     "de um a seis meses; de metade; triplicada",
+     "de um a seis meses; de um terço; duplicada",
+     "de um a seis meses; de metade; duplicada",
+     "de quinze dias a dois meses; de um terço; triplicada"
+   ],
+   "answer": 1,
+   "explanation": "O art. 135 prevê \"Pena - detenção, de um a seis meses, ou multa\", e o parágrafo único diz: \"A pena é aumentada de metade, se da omissão resulta lesão corporal de natureza grave, e triplicada, se resulta a morte\". A alternativa A troca a pena-base pela do perigo para a vida ou saúde de outrem (art. 132: \"detenção, de três meses a um ano\"). A C e a E usam fração de um terço, que não aparece no dispositivo. A D acerta a primeira parte, mas fala em pena duplicada para o resultado morte, quando a lei diz \"triplicada\" (a duplicação é do art. 127, no aborto).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 135, caput e parágrafo único"
+ },
+ {
+   "id": "penal-m09-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre as disposições comuns aos crimes contra a honra (art. 141 do Código Penal), julgue os itens.\n\nI. As penas aumentam-se de um terço se qualquer dos crimes é cometido contra o Presidente da República ou contra chefe de governo estrangeiro.\nII. Se o crime é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro.\nIII. Se o crime é cometido ou divulgado em quaisquer modalidades das redes sociais da rede mundial de computadores, aplica-se a pena em dobro.\nIV. Se o crime é cometido contra a mulher por razões da condição do sexo feminino, aplica-se a pena em triplo.\n\nEstão corretos:",
+   "options": [
+     "I e III, apenas.",
+     "II e IV, apenas.",
+     "III e IV, apenas.",
+     "I e II, apenas.",
+     "I, II e III, apenas."
+   ],
+   "answer": 3,
+   "explanation": "O art. 141, I, diz que as penas \"aumentam-se de um terço, se qualquer dos crimes é cometido: I - contra o Presidente da República, ou contra chefe de governo estrangeiro\" (item I correto). O § 1º diz: \"Se o crime é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro\" (item II correto). O item III erra a medida: o § 2º diz que, se o crime é cometido ou divulgado em redes sociais, \"aplica-se em triplo a pena\". O item IV inverte a regra do § 3º, que prevê \"a pena em dobro\" quando o crime é cometido contra a mulher por razões da condição do sexo feminino.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 141, I, §§ 1º, 2º e 3º"
+ },
+ {
+   "id": "penal-m09-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA. De acordo com o art. 148 do Código Penal, no crime de sequestro e cárcere privado, a pena é de reclusão, de dois a cinco anos, se:",
+   "options": [
+     "a vítima é ascendente, descendente, cônjuge ou companheiro do agente ou maior de 60 anos.",
+     "a privação da liberdade dura mais de trinta dias.",
+     "o crime é praticado contra menor de 18 anos.",
+     "o crime é praticado com fins libidinosos.",
+     "o crime é praticado mediante internação da vítima em casa de saúde ou hospital."
+   ],
+   "answer": 1,
+   "explanation": "O art. 148, § 1º, III, qualifica o crime \"se a privação da liberdade dura mais de quinze dias\", e não trinta, por isso a alternativa B é a incorreta. As demais reproduzem o parágrafo: o inciso I (\"se a vítima é ascendente, descendente, cônjuge ou companheiro do agente ou maior de 60 (sessenta) anos\"), o II (\"se o crime é praticado mediante internação da vítima em casa de saúde ou hospital\"), o IV (\"se o crime é praticado contra menor de 18 (dezoito) anos\") e o V (\"se o crime é praticado com fins libidinosos\"). Já o § 2º, que prevê reclusão de dois a oito anos, trata do grave sofrimento físico ou moral decorrente de maus-tratos ou da natureza da detenção.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 148, § 1º, I a V"
+ },
+ {
+   "id": "penal-m09-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a violação de domicílio (art. 150 do Código Penal), julgue os itens.\n\nI. A expressão \"casa\" compreende qualquer compartimento habitado, aposento ocupado de habitação coletiva e compartimento não aberto ao público onde alguém exerce profissão ou atividade.\nII. Não se compreendem na expressão \"casa\" a hospedaria, a estalagem ou qualquer outra habitação coletiva, enquanto aberta, ressalvado o compartimento não aberto ao público onde alguém exerce profissão ou atividade.\nIII. Não constitui crime a entrada em casa alheia, durante a noite, com observância das formalidades legais, para efetuar prisão ou outra diligência.\nIV. Não constitui crime a entrada ou permanência em casa alheia, a qualquer hora do dia ou da noite, quando algum crime está sendo ali praticado ou na iminência de o ser.\n\nEstão corretos:",
+   "options": [
+     "I, II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II e III, apenas.",
+     "III, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O § 4º do art. 150 diz que \"casa\" compreende \"qualquer compartimento habitado\", \"aposento ocupado de habitação coletiva\" e \"compartimento não aberto ao público, onde alguém exerce profissão ou atividade\" (item I correto). O § 5º, I, exclui a \"hospedaria, estalagem ou qualquer outra habitação coletiva, enquanto aberta, salvo a restrição do n.º II do parágrafo anterior\" (item II correto). O § 3º, II, afasta o crime \"a qualquer hora do dia ou da noite, quando algum crime está sendo ali praticado ou na iminência de o ser\" (item IV correto). O item III erra o horário: o § 3º, I, só autoriza a entrada para prisão ou diligência \"durante o dia, com observância das formalidades legais\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 150, §§ 3º, 4º e 5º"
+ },
+ {
+   "id": "penal-m09-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o crime de maus-tratos (art. 136 do Código Penal), com a redação em vigor, assinale a alternativa correta.",
+   "options": [
+     "A pena é de reclusão, de 3 a 7 anos; se resulta a morte, de 8 a 14 anos; e aumenta-se de metade se a vítima é menor de 14 anos.",
+     "A pena é de detenção, de dois meses a um ano; se resulta lesão grave, de um a três anos; e aumenta-se de um terço se a vítima é menor de 14 anos.",
+     "A pena é de reclusão, de 2 a 5 anos; se resulta lesão grave, de 1 a 4 anos; e aumenta-se de um terço se a vítima é menor de 18 anos.",
+     "A pena é de reclusão, de 2 a 5 anos; se resulta lesão grave, de 3 a 7 anos; se resulta a morte, de 8 a 14 anos; e aumenta-se de um terço se a vítima é menor de 14 anos.",
+     "A pena é de reclusão, de 2 a 5 anos; se resulta a morte, de 6 a 12 anos; e aumenta-se de metade se a vítima é menor de 14 anos."
+   ],
+   "answer": 3,
+   "explanation": "O art. 136 pune com \"reclusão, de 2 (dois) a 5 (cinco) anos\" quem expõe a perigo a vida ou a saúde de pessoa sob sua autoridade, guarda ou vigilância, para fim de educação, ensino, tratamento ou custódia. O § 1º prevê \"reclusão, de 3 (três) a 7 (sete) anos\" se resulta lesão corporal de natureza grave; o § 2º, \"reclusão, de 8 (oito) a 14 (quatorze) anos\" se resulta a morte; e o § 3º manda aumentar a pena \"de um terço, se o crime é praticado contra pessoa menor de 14 (catorze) anos\". A alternativa A parte da pena do § 1º como se fosse a do caput e usa metade no aumento. A B traz pena de detenção, que não existe no tipo. A C troca a pena do § 1º e a idade (18). A E erra a pena do § 2º e a fração do § 3º.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 136, caput e §§ 1º a 3º (redação da Lei 15.163/2025)"
+ },
+ {
+   "id": "penal-m09-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o crime de divulgação de segredo (art. 153 do Código Penal), assinale a alternativa correta.",
+   "options": [
+     "O crime do caput só pode ser praticado pelo destinatário do documento ou da correspondência, não pelo mero detentor.",
+     "O crime do caput é de ação penal privada, só se procedendo mediante queixa do ofendido.",
+     "Divulgar, sem justa causa, informações sigilosas ou reservadas, assim definidas em lei, é punido com detenção, de três meses a um ano, e multa.",
+     "Mesmo havendo prejuízo para a Administração Pública, a ação penal do crime de divulgação de informações sigilosas depende de representação.",
+     "Se resulta prejuízo para a Administração Pública na divulgação de informações sigilosas ou reservadas, a ação penal é incondicionada."
+   ],
+   "answer": 4,
+   "explanation": "O art. 153, § 2º, diz: \"Quando resultar prejuízo para a Administração Pública, a ação penal será incondicionada\", o que torna a alternativa E correta (a divulgação de informações sigilosas é a figura do § 1º-A). A alternativa A erra porque o caput pune quem divulga documento particular ou correspondência confidencial \"de que é destinatário ou detentor\". A B erra porque o § 1º diz: \"Somente se procede mediante representação\". A C troca a pena do § 1º-A, que é \"detenção, de 1 (um) a 4 (quatro) anos, e multa\". A D contraria o § 2º, pois o prejuízo para a Administração torna a ação incondicionada.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 153, caput, §§ 1º, 1º-A e 2º"
+ },
+ {
+   "id": "penal-m09-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o crime de rixa (art. 137 do Código Penal), assinale a alternativa correta.",
+   "options": [
+     "Pune-se a participação na rixa mesmo de quem atua para separar os contendores, com a pena de detenção, de quinze dias a dois meses, ou multa.",
+     "A pena da participação na rixa é de detenção, de um a seis meses, ou multa, e a ocorrência de morte ou lesão leve a qualifica.",
+     "Participar de rixa, salvo para separar os contendores, é punido com detenção, de quinze dias a dois meses, ou multa; se ocorre morte ou lesão corporal de natureza grave, a pena é de detenção, de seis meses a dois anos.",
+     "Se ocorre morte ou lesão corporal de natureza grave, a pena é de reclusão, de seis meses a dois anos, aplicada apenas ao autor do resultado.",
+     "Participar de rixa, salvo para separar os contendores, é punido com detenção, de quinze dias a dois meses, ou multa; a pena de seis meses a dois anos só se aplica se ocorre morte, e não se ocorre lesão corporal de natureza grave."
+   ],
+   "answer": 2,
+   "explanation": "O art. 137 diz: \"Participar de rixa, salvo para separar os contendores: Pena - detenção, de quinze dias a dois meses, ou multa\". O parágrafo único completa: \"Se ocorre morte ou lesão corporal de natureza grave, aplica-se, pelo fato da participação na rixa, a pena de detenção, de seis meses a dois anos\". A alternativa A ignora a ressalva \"salvo para separar os contendores\". A B erra a pena-base e fala em lesão leve, quando a qualificação exige lesão de natureza grave ou morte. A D troca a detenção por reclusão e restringe a pena ao autor do resultado, mas a lei aplica a pena qualificada \"pelo fato da participação\". A E afirma que a pena qualificada só se aplica na hipótese de morte, mas o parágrafo único menciona também a \"lesão corporal de natureza grave\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 137, caput e parágrafo único"
  }
 ];

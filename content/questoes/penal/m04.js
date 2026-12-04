@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 23, parágrafo único, do Código Penal diz: \"O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo\". Até Bento cair, a reação estava justificada. Depois que a agressão cessou, os golpes não são mais defesa: houve excesso extensivo (no tempo, além do momento em que a justificante existia), e não intensivo, que ocorre durante a agressão, com meio ou intensidade além do necessário. Como Aldo sabia que a agressão havia terminado e prosseguiu por raiva, o excesso é doloso, e ele responde pelo resultado causado pelos golpes posteriores, o homicídio doloso. O excesso culposo pressupõe ultrapassagem por imprudência ou erro evitável, o que não ocorreu. A legítima defesa sucessiva é a de quem reage contra o excesso alheio, e o risco hipotético de Bento acordar não é agressão atual ou iminente.",
   "lawRef": "Código Penal, art. 23, parágrafo único (excesso doloso extensivo)"
+ },
+ {
+   "id": "penal-m04-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre as hipóteses em que o art. 23 do Código Penal diz que não há crime, assinale a alternativa INCORRETA.",
+   "options": [
+     "Não há crime quando o agente pratica o fato em estado de necessidade.",
+     "Não há crime quando o agente pratica o fato em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico.",
+     "Não há crime quando o agente pratica o fato em legítima defesa.",
+     "Não há crime quando o agente pratica o fato em estrito cumprimento de dever legal ou no exercício regular de direito.",
+     "O estrito cumprimento de dever legal e o exercício regular de direito constam do mesmo inciso do art. 23."
+   ],
+   "answer": 1,
+   "explanation": "O art. 23 diz que \"não há crime quando o agente pratica o fato: I - em estado de necessidade; II - em legítima defesa; III - em estrito cumprimento de dever legal ou no exercício regular de direito\". O inciso III reúne, num só item, o estrito cumprimento de dever legal e o exercício regular de direito. A obediência a ordem não manifestamente ilegal de superior hierárquico não está no rol: é tratada no art. 22, que diz que, nesse caso, \"só é punível o autor da coação ou da ordem\", isto é, afasta a punição do subordinado, e não torna lícito o fato.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 23, I a III; art. 22"
+ },
+ {
+   "id": "penal-m04-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre o estado de necessidade (art. 24, caput, do Código Penal), considere: I. o perigo deve ser atual; II. o perigo não pode ter sido provocado por vontade do agente; III. o agente não podia, de outro modo, evitar o perigo; IV. o direito salvo deve ser sempre próprio, não se admitindo o salvamento de direito alheio. Estão corretos apenas:",
+   "options": [
+     "I, II e III",
+     "I e II",
+     "II, III e IV",
+     "I, III e IV",
+     "I, II, III e IV"
+   ],
+   "answer": 0,
+   "explanation": "O art. 24 diz que \"considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se\". Os itens I, II e III repetem esses requisitos. O item IV erra: a lei fala em \"direito próprio ou alheio\", de modo que também se justifica quem sacrifica um bem para salvar direito de outra pessoa.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 24, caput"
+ },
+ {
+   "id": "penal-m04-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a legítima defesa (art. 25, caput, do Código Penal) em comparação com o estado de necessidade (art. 24), considere: I. a legítima defesa pode ser exercida em favor de direito de outrem; II. o estado de necessidade salva de perigo atual; III. a legítima defesa protege apenas direito do próprio agressor; IV. na legítima defesa, o agente usa moderadamente dos meios necessários. Estão corretos apenas:",
+   "options": [
+     "I e II",
+     "II, III e IV",
+     "I, III e IV",
+     "I, II e IV",
+     "III e IV"
+   ],
+   "answer": 3,
+   "explanation": "O art. 25 diz que \"entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem\". O item I e o item IV reproduzem o texto, e o item II reproduz o art. 24, que fala em \"perigo atual\". O item III está errado: a legítima defesa protege \"direito seu ou de outrem\", ou seja, o direito do próprio agente ou de terceiro, e não o do agressor.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 25, caput, e art. 24, caput"
+ },
+ {
+   "id": "penal-m04-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 37 da Lei 9.605/1998 (Lei dos Crimes Ambientais), não é crime o abate de animal quando realizado: I. em estado de necessidade, para saciar a fome do agente ou de sua família; II. para proteger lavouras, pomares e rebanhos da ação predatória ou destruidora de animais, desde que legal e expressamente autorizado pela autoridade competente; III. por ser nocivo o animal, bastando que o próprio agente assim o repute; IV. para proteger lavouras, pomares e rebanhos, independentemente de autorização, se o dano for iminente. Estão corretos apenas:",
+   "options": [
+     "I e III",
+     "II e IV",
+     "I e II",
+     "I, II e IV",
+     "II, III e IV"
+   ],
+   "answer": 2,
+   "explanation": "O art. 37 da Lei 9.605/1998 (Lei dos Crimes Ambientais) diz que \"não é crime o abate de animal, quando realizado: I - em estado de necessidade, para saciar a fome do agente ou de sua família; II - para proteger lavouras, pomares e rebanhos da ação predatória ou destruidora de animais, desde que legal e expressamente autorizado pela autoridade competente; III - (VETADO); IV - por ser nocivo o animal, desde que assim caracterizado pelo órgão competente\". Estão certos os itens I e II. O item III troca o órgão competente pela opinião do próprio agente, e o item IV dispensa a autorização, que o inciso II exige de forma expressa.",
+   "lawRef": "Lei 9.605/1998 (Lei de Crimes Ambientais), art. 37, I, II e IV"
+ },
+ {
+   "id": "penal-m04-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna do art. 25, caput, do Código Penal: \"Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, ______, a direito seu ou de outrem.\"",
+   "options": [
+     "simultaneamente atual e iminente",
+     "atual ou futura, desde que provável",
+     "real, ainda que já cessada",
+     "iminente, não bastando que seja atual",
+     "atual ou iminente"
+   ],
+   "answer": 4,
+   "explanation": "O art. 25 diz que \"entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem\". Basta que a agressão seja atual ou iminente: a conjunção é alternativa, e não cumulativa. As demais trocam um elemento: exigem as duas qualidades ao mesmo tempo, admitem agressão futura ou já cessada ou afastam a agressão atual. O art. 24, ao contrário, fala em \"perigo atual\" para o estado de necessidade.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 25, caput"
+ },
+ {
+   "id": "penal-m04-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 128 do Código Penal, que trata dos casos em que não se pune o aborto, assinale a alternativa INCORRETA.",
+   "options": [
+     "Não se pune o aborto praticado por médico se não há outro meio de salvar a vida da gestante.",
+     "Não se pune o aborto praticado por médico se há risco à saúde da gestante, ainda que não haja risco de vida.",
+     "Não se pune o aborto praticado por médico se a gravidez resulta de estupro e o aborto é precedido de consentimento da gestante ou, quando incapaz, de seu representante legal.",
+     "O art. 128 refere-se ao aborto praticado por médico, e não a qualquer pessoa que o pratique.",
+     "O artigo prevê o aborto necessário (inciso I) e o aborto no caso de gravidez resultante de estupro (inciso II)."
+   ],
+   "answer": 1,
+   "explanation": "O art. 128 diz que \"não se pune o aborto praticado por médico: I - se não há outro meio de salvar a vida da gestante; II - se a gravidez resulta de estupro e o aborto é precedido de consentimento da gestante ou, quando incapaz, de seu representante legal\". A alternativa incorreta troca \"salvar a vida da gestante\" por risco à saúde, hipótese que o inciso I não prevê. As demais repetem o texto: o inciso II com o consentimento da gestante ou de seu representante legal, a referência ao médico e as duas hipóteses (incisos I e II).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 128, I e II"
+ },
+ {
+   "id": "penal-m04-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre o estado de necessidade, nos termos do art. 24 do Código Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "O § 1º impede a alegação do estado de necessidade por quem tinha o dever legal de enfrentar o perigo.",
+     "O § 2º permite reduzir a pena de um a dois terços quando era razoável exigir-se o sacrifício do direito ameaçado.",
+     "A redução de pena do § 2º é uma faculdade, pois a lei diz que a pena \"poderá\" ser reduzida.",
+     "Quem tinha o dever legal de enfrentar o perigo pode alegar estado de necessidade, desde que a pena seja reduzida de um a dois terços.",
+     "O caput define o estado de necessidade pelo salvamento, de perigo atual, de direito próprio ou alheio."
+   ],
+   "answer": 3,
+   "explanation": "O art. 24, § 1º, diz que \"não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo\"; a alternativa incorreta mistura esse parágrafo com o § 2º e faz do dever legal uma hipótese de redução de pena, quando ele impede a própria alegação. O § 2º diz que, \"embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena poderá ser reduzida de um a dois terços\", e o verbo \"poderá\" indica faculdade. O caput trata de quem salva \"de perigo atual\" \"direito próprio ou alheio\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 24, caput, §§ 1º e 2º"
+ },
+ {
+   "id": "penal-m04-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna do parágrafo único do art. 23 do Código Penal: \"O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso ______.\"",
+   "options": [
+     "doloso ou culposo",
+     "apenas doloso, quando houver ânimo de lesar",
+     "apenas culposo, se previsto em lei",
+     "doloso, salvo na legítima defesa",
+     "culposo, salvo no estrito cumprimento de dever legal"
+   ],
+   "answer": 0,
+   "explanation": "O parágrafo único do art. 23 diz que \"o agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo\". A regra vale para as três hipóteses do caput (estado de necessidade, legítima defesa e estrito cumprimento de dever legal ou exercício regular de direito), sem exceção. As demais alternativas restringem a modalidade do excesso ou criam ressalvas por hipótese, o que o texto não prevê.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 23, parágrafo único"
+ },
+ {
+   "id": "penal-m04-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas sobre o dever legal no Código Penal: I. não há crime quando o agente pratica o fato em estrito cumprimento de dever legal; II. não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo; III. quem age em estrito cumprimento de dever legal não responde pelo excesso, ainda que doloso ou culposo; IV. quem tinha o dever legal de enfrentar o perigo pode alegar estado de necessidade se o perigo for atual. Estão corretas apenas:",
+   "options": [
+     "II e III",
+     "I, II e IV",
+     "III e IV",
+     "I, III e IV",
+     "I e II"
+   ],
+   "answer": 4,
+   "explanation": "O art. 23, III, diz que não há crime quando o agente pratica o fato \"em estrito cumprimento de dever legal ou no exercício regular de direito\" (item I correto), e o art. 24, § 1º, diz que \"não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo\" (item II correto). O item III erra: o parágrafo único do art. 23 diz que o agente, \"em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo\". O item IV erra porque a atualidade do perigo não afasta a regra do § 1º.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 23, III e parágrafo único; art. 24, § 1º"
+ },
+ {
+   "id": "penal-m04-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna do art. 5º, XI, da Constituição Federal: \"a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, ______, por determinação judicial\".",
+   "options": [
+     "a qualquer hora do dia ou da noite",
+     "durante a noite, em caso de urgência",
+     "durante o dia",
+     "entre as seis e as dezoito horas",
+     "durante o dia ou a noite, conforme a gravidade do crime"
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, XI, diz que \"a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial\". Flagrante delito, desastre e socorro valem a qualquer hora; a ordem judicial só autoriza o ingresso durante o dia. As demais alternativas ampliam esse horário ou criam critérios (urgência, gravidade do crime, faixa de horas) ausentes do texto.",
+   "lawRef": "Constituição Federal, art. 5º, XI"
  }
 ];

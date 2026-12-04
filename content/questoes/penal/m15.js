@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 1º, caput, da Lei 9.613/1998 (Lei de Lavagem de Dinheiro) diz que o crime consiste em ocultar ou dissimular a natureza, origem, localização, disposição, movimentação ou propriedade de bens provenientes de infração penal. O § 1º, II, diz que incorre na mesma pena quem, para ocultar ou dissimular a utilização desses bens, os recebe, guarda, movimenta ou transfere. Colocação, estratificação e integração são fases descritas pela doutrina, e não requisitos cumulativos do tipo. Depositar o dinheiro em conta de terceiro, para esconder a origem, já é ato de ocultação suficiente para a consumação. Estão erradas as alternativas que exigem o ciclo completo ou a reintegração, que veem mero exaurimento e que condicionam o crime a valor mínimo fixado para comunicação de operações.",
   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), art. 1º, caput e § 1º, II (consumação; fases da lavagem)"
+ },
+ {
+   "id": "penal-m15-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre as condutas equiparadas à lavagem de dinheiro e a tentativa, segundo a Lei 9.613/1998 (Lei de Lavagem de Dinheiro), julgue os itens.\nI. Incorre na mesma pena quem, para ocultar ou dissimular a utilização de bens, direitos ou valores provenientes de infração penal, os converte em ativos lícitos.\nII. Incorre na mesma pena quem, para ocultar ou dissimular a utilização desses bens, importa ou exporta bens com valores não correspondentes aos verdadeiros.\nIII. Incorre na mesma pena quem participa de grupo, associação ou escritório tendo conhecimento de que sua atividade principal ou secundária é dirigida à prática de crimes previstos na Lei.\nIV. A tentativa é punida com a pena do crime consumado, sem a redução prevista no parágrafo único do art. 14 do Código Penal.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e III, apenas.",
+     "I, III e IV, apenas.",
+     "II e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 1º, § 1º, da Lei 9.613/1998 (Lei de Lavagem de Dinheiro) equipara ao crime de lavagem quem, para ocultar ou dissimular a utilização de bens provenientes de infração penal, \"I - os converte em ativos lícitos\" e \"III - importa ou exporta bens com valores não correspondentes aos verdadeiros\" (itens I e II). O § 2º, II, pune quem \"participa de grupo, associação ou escritório tendo conhecimento de que sua atividade principal ou secundária é dirigida à prática de crimes previstos nesta Lei\" (item III). O item IV erra porque o § 3º diz: \"A tentativa é punida nos termos do parágrafo único do art. 14 do Código Penal\", isto é, com a pena do crime consumado diminuída de um a dois terços.",
+   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), art. 1º, §§ 1º, I e III, 2º, II, e 3º"
+ },
+ {
+   "id": "penal-m15-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna. O crime de lavagem de dinheiro é punido com ___; e, para a apuração do crime, a lei admite a utilização de ___.",
+   "options": [
+     "reclusão, de três a dez anos, e multa; somente a ação controlada, vedada a infiltração de agentes.",
+     "reclusão, de dois a dez anos, e multa; ação controlada e infiltração de agentes.",
+     "reclusão, de três a doze anos, e multa; ação controlada e infiltração de agentes.",
+     "reclusão, de três a dez anos, e multa; ação controlada e infiltração de agentes.",
+     "reclusão, de três a dez anos, ou multa; ação controlada e infiltração de agentes."
+   ],
+   "answer": 3,
+   "explanation": "O art. 1º da Lei 9.613/1998 (Lei de Lavagem de Dinheiro) comina \"Pena: reclusão de três a dez anos e multa\" ao crime de ocultar ou dissimular a natureza, origem, localização, disposição, movimentação ou propriedade de bens, direitos ou valores provenientes de infração penal. O § 6º completa: \"Para a apuração do crime de que trata este artigo, admite-se a utilização da ação controlada e da infiltração de agentes\". As alternativas A, B, C e E alteram o mínimo ou o máximo da reclusão, transformam a multa em pena alternativa ou excluem a infiltração de agentes, que a lei admite expressamente.",
+   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), art. 1º, caput (preceito secundário) e § 6º"
+ },
+ {
+   "id": "penal-m15-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 4º, caput, da Lei 9.613/1998 (Lei de Lavagem de Dinheiro), que trata das medidas assecuratórias, assinale a alternativa correta.",
+   "options": [
+     "O juiz, de ofício, a requerimento do Ministério Público ou mediante representação do delegado de polícia, ouvido o Ministério Público em 24 horas, havendo indícios suficientes de infração penal, pode decretar medidas assecuratórias sobre bens que sejam instrumento, produto ou proveito dos crimes da lei ou das infrações antecedentes.",
+     "O juiz só pode decretar as medidas assecuratórias a requerimento do Ministério Público, sendo vedada a atuação de ofício ou mediante representação do delegado de polícia.",
+     "As medidas assecuratórias dependem de prévia oitiva do Ministério Público em 48 horas, e não em 24 horas, havendo indícios suficientes de infração penal.",
+     "As medidas assecuratórias recaem somente sobre bens, direitos ou valores em nome do investigado ou acusado, não alcançando os existentes em nome de interpostas pessoas.",
+     "As medidas assecuratórias só podem ser decretadas depois de iniciada a ação penal, não sendo cabíveis no curso da investigação."
+   ],
+   "answer": 0,
+   "explanation": "O art. 4º diz que \"O juiz, de ofício, a requerimento do Ministério Público ou mediante representação do delegado de polícia, ouvido o Ministério Público em 24 (vinte e quatro) horas, havendo indícios suficientes de infração penal, poderá decretar medidas assecuratórias de bens, direitos ou valores do investigado ou acusado, ou existentes em nome de interpostas pessoas, que sejam instrumento, produto ou proveito dos crimes previstos nesta Lei ou das infrações penais antecedentes\". Assim, a decretação de ofício é permitida (B), o prazo é de 24 horas (C), os bens de interpostas pessoas estão alcançados (D) e a medida cabe no curso da investigação, pois o texto fala em \"investigado ou acusado\" (E).",
+   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), art. 4º, caput"
+ },
+ {
+   "id": "penal-m15-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre as medidas assecuratórias e a alienação antecipada de bens na Lei 9.613/1998 (Lei de Lavagem de Dinheiro), julgue os itens.\nI. O juiz determinará a liberação total ou parcial dos bens quando comprovada a licitude de sua origem, sem ressalva alguma quanto à reparação dos danos.\nII. Nenhum pedido de liberação será conhecido sem o comparecimento pessoal do acusado ou de interposta pessoa, podendo o juiz determinar a prática de atos necessários à conservação dos bens.\nIII. Os bens serão alienados em leilão ou pregão, preferencialmente eletrônico, por valor não inferior a 75% da avaliação.\nIV. Procede-se à alienação antecipada sempre que os bens estiverem sujeitos a qualquer grau de deterioração ou depreciação, ou quando houver dificuldade para sua manutenção.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e III, apenas.",
+     "I, II e IV, apenas.",
+     "II, III e IV, apenas.",
+     "III e IV, apenas.",
+     "I, II, III e IV, todos."
+   ],
+   "answer": 2,
+   "explanation": "O item I está errado: o art. 4º, § 2º, manda liberar os bens quando comprovada a licitude da origem, \"mantendo-se a constrição dos bens, direitos e valores necessários e suficientes à reparação dos danos e ao pagamento de prestações pecuniárias, multas e custas decorrentes da infração penal\". O § 3º confirma o item II: \"Nenhum pedido de liberação será conhecido sem o comparecimento pessoal do acusado ou de interposta pessoa\". O art. 4º-A, § 3º, confirma o item III (leilão ou pregão \"por valor não inferior a 75% (setenta e cinco por cento) da avaliação\"). E o § 1º do art. 4º confirma o item IV: \"Proceder-se-á à alienação antecipada para preservação do valor dos bens sempre que estiverem sujeitos a qualquer grau de deterioração ou depreciação\".",
+   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), art. 4º, §§ 1º a 3º, e art. 4º-A, § 3º"
+ },
+ {
+   "id": "penal-m15-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 7º da Lei 9.613/1998 (Lei de Lavagem de Dinheiro), são efeitos da condenação, além dos previstos no Código Penal, a perda de bens e a interdição do exercício de cargo ou função pública. Assinale a alternativa correta.",
+   "options": [
+     "A interdição de cargo ou função pública e de cargos de direção das pessoas jurídicas do art. 9º dura metade do tempo da pena privativa de liberdade aplicada.",
+     "A interdição de cargo ou função pública e de cargos de direção das pessoas jurídicas do art. 9º é por prazo fixo de dez anos, qualquer que seja a pena aplicada.",
+     "A perda em favor da União alcança somente os bens que constituam produto direto do crime antecedente, excluídos os utilizados para prestar a fiança.",
+     "A perda em favor da União é afastada em qualquer caso em que o bem pertença a terceiro, mesmo que este esteja de má-fé.",
+     "A interdição do exercício de cargo ou função pública de qualquer natureza e de diretor, de membro de conselho de administração ou de gerência das pessoas jurídicas do art. 9º dura o dobro do tempo da pena privativa de liberdade aplicada."
+   ],
+   "answer": 4,
+   "explanation": "O art. 7º, II, diz que é efeito da condenação \"a interdição do exercício de cargo ou função pública de qualquer natureza e de diretor, de membro de conselho de administração ou de gerência das pessoas jurídicas referidas no art. 9º, pelo dobro do tempo da pena privativa de liberdade aplicada\". Não é metade (A) nem prazo fixo (B). Quanto à perda, o inciso I diz que alcança \"todos os bens, direitos e valores relacionados, direta ou indiretamente, à prática dos crimes previstos nesta Lei, inclusive aqueles utilizados para prestar a fiança, ressalvado o direito do lesado ou de terceiro de boa-fé\"; só o terceiro de boa-fé é ressalvado, o que afasta C e D.",
+   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), art. 7º, I e II"
+ },
+ {
+   "id": "penal-m15-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre as regras da Lei 9.613/1998 (Lei de Lavagem de Dinheiro) acerca de bens apreendidos e de cooperação internacional.",
+   "options": [
+     "Aplica-se a cooperação internacional prevista no art. 8º, independentemente de tratado ou convenção, quando o governo do país da autoridade solicitante prometer reciprocidade ao Brasil.",
+     "Havendo tratado ou convenção e solicitação de autoridade estrangeira competente, o juiz determinará medidas assecuratórias sobre bens, direitos ou valores oriundos dos crimes do art. 1º praticados no estrangeiro.",
+     "Na falta de tratado ou convenção, os bens privados sujeitos a medidas assecuratórias por solicitação de autoridade estrangeira ou os recursos de sua alienação são repartidos na proporção de dois terços para o Estado requerente e um terço para o Brasil.",
+     "Os instrumentos do crime sem valor econômico cuja perda em favor do ente público for decretada serão inutilizados ou doados a museu criminal ou a entidade pública, se houver interesse na sua conservação.",
+     "O administrador dos bens sujeitos a medidas assecuratórias faz jus a uma remuneração, fixada pelo juiz, satisfeita com o produto dos bens objeto da administração."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a C. O art. 8º, § 2º, diz que, na falta de tratado ou convenção, os bens privados ou o produto de sua alienação \"serão repartidos entre o Estado requerente e o Brasil, na proporção de metade, ressalvado o direito do lesado ou de terceiro de boa-fé\". As demais reproduzem a lei: o § 1º do art. 8º dispensa tratado quando houver promessa de reciprocidade; o caput impõe as medidas \"na hipótese de existência de tratado ou convenção internacional e por solicitação de autoridade estrangeira competente\"; o art. 7º, § 2º, manda inutilizar ou doar \"a museu criminal ou a entidade pública, se houver interesse na sua conservação\" os instrumentos do crime sem valor econômico; e o art. 6º, I, diz que o administrador \"fará jus a uma remuneração, fixada pelo juiz, que será satisfeita com o produto dos bens objeto da administração\".",
+   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), art. 6º, I, art. 7º, § 2º, e art. 8º, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "penal-m15-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre os deveres de identificação de clientes e manutenção de registros das pessoas referidas no art. 9º da Lei 9.613/1998 (Lei de Lavagem de Dinheiro), julgue os itens.\nI. Elas identificarão seus clientes e manterão cadastro atualizado, nos termos de instruções emanadas das autoridades competentes.\nII. Elas manterão registro de toda transação em moeda, títulos, metais ou qualquer ativo passível de ser convertido em dinheiro que ultrapassar limite fixado pela autoridade competente.\nIII. Os cadastros e registros deverão ser conservados durante o período mínimo de dez anos a partir do encerramento da conta ou da conclusão da transação.\nIV. O registro da transação será efetuado também quando as operações realizadas em um mesmo mês-calendário com uma mesma pessoa, conglomerado ou grupo, em seu conjunto, ultrapassarem o limite fixado.\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e IV, apenas.",
+     "I e III, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 10, I, impõe identificar clientes e manter cadastro atualizado, e o inciso II impõe manter registro de transações acima do limite fixado pela autoridade competente (itens I e II). O § 3º diz que o registro \"será efetuado também quando a pessoa física ou jurídica, seus entes ligados, houver realizado, em um mesmo mês-calendário, operações com uma mesma pessoa, conglomerado ou grupo que, em seu conjunto, ultrapassem o limite fixado pela autoridade competente\" (item IV). O item III erra o prazo: o § 2º diz que cadastros e registros serão conservados \"durante o período mínimo de cinco anos a partir do encerramento da conta ou da conclusão da transação\", prazo que pode ser ampliado pela autoridade competente.",
+   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), art. 10, I e II, e §§ 2º e 3º"
+ },
+ {
+   "id": "penal-m15-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre as sanções administrativas do art. 12 da Lei 9.613/1998 (Lei de Lavagem de Dinheiro), aplicáveis às pessoas do art. 9º e aos administradores das pessoas jurídicas que descumprirem os arts. 10 e 11, assinale a alternativa correta.",
+   "options": [
+     "A pena de advertência é aplicada por irregularidade no cumprimento das instruções referidas nos incisos III e IV do art. 10, relativas às políticas internas e ao cadastro no órgão regulador.",
+     "A multa pecuniária variável não pode ser superior ao valor de R$ 2.000.000,00, ao dobro do valor da operação ou ao dobro do lucro real obtido ou que presumivelmente seria obtido pela realização da operação.",
+     "A cassação ou suspensão da autorização é aplicada já na primeira infração grave, independentemente de reincidência.",
+     "A multa só é aplicada quando a pessoa obrigada age com dolo, sendo irrelevante a conduta culposa.",
+     "A inabilitação temporária, por até dez anos, para o cargo de administrador é aplicada quando verificadas infrações graves ou reincidência específica em transgressões anteriormente punidas com multa."
+   ],
+   "answer": 4,
+   "explanation": "O art. 12, III, prevê \"inabilitação temporária, pelo prazo de até dez anos, para o exercício do cargo de administrador das pessoas jurídicas referidas no art. 9º\", e o § 3º diz que ela \"será aplicada quando forem verificadas infrações graves quanto ao cumprimento das obrigações constantes desta Lei ou quando ocorrer reincidência específica, devidamente caracterizada em transgressões anteriormente punidas com multa\". O § 1º liga a advertência aos incisos I e II do art. 10 (e não III e IV). O inciso II, c, fixa o teto da multa em \"R$ 20.000.000,00 (vinte milhões de reais)\". O § 2º diz que a multa é aplicada \"por culpa ou dolo\". E o § 4º limita a cassação à \"reincidência específica de infrações anteriormente punidas\" com a inabilitação.",
+   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), art. 12, II, III, §§ 1º a 4º"
+ },
+ {
+   "id": "penal-m15-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as disposições gerais do Capítulo X da Lei 9.613/1998 (Lei de Lavagem de Dinheiro), assinale a alternativa correta.",
+   "options": [
+     "A autoridade policial e o Ministério Público têm acesso, independentemente de autorização judicial, aos dados cadastrais e à movimentação bancária do investigado mantidos pelas instituições financeiras e pelas administradoras de cartão de crédito.",
+     "A autoridade policial e o Ministério Público têm acesso, independentemente de autorização judicial, aos dados cadastrais do investigado que informam qualificação pessoal, filiação e endereço.",
+     "Em caso de indiciamento de servidor público, este será afastado, com redução de remuneração, até a sentença de primeiro grau.",
+     "A Secretaria da Receita Federal do Brasil conservará os dados fiscais dos contribuintes pelo prazo mínimo de dez anos, contado do pagamento do tributo.",
+     "Aplicam-se subsidiariamente à lei as disposições do Código de Processo Penal e do Código de Processo Civil, no que não forem incompatíveis."
+   ],
+   "answer": 1,
+   "explanation": "O art. 17-B diz que a autoridade policial e o Ministério Público terão acesso, \"exclusivamente, aos dados cadastrais do investigado que informam qualificação pessoal, filiação e endereço, independentemente de autorização judicial\", mantidos pela Justiça Eleitoral, empresas telefônicas, instituições financeiras, provedores de internet e administradoras de cartão de crédito. A palavra \"exclusivamente\" afasta a movimentação bancária (B). O art. 17-D manda afastar o servidor indiciado \"sem prejuízo de remuneração e demais direitos previstos em lei, até que o juiz competente autorize, em decisão fundamentada, o seu retorno\" (C). O art. 17-E fixa \"prazo mínimo de 5 (cinco) anos\" (D). E o art. 17-A manda aplicar subsidiariamente apenas o Código de Processo Penal (E).",
+   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), arts. 17-A, 17-B, 17-D e 17-E"
+ },
+ {
+   "id": "penal-m15-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna. Segundo o art. 4º-A da Lei 9.613/1998 (Lei de Lavagem de Dinheiro), sobrevindo o trânsito em julgado de sentença penal condenatória, o juiz decretará a perda dos bens não reclamados no prazo de ___ após o trânsito em julgado, ressalvado o direito de lesado ou de terceiro de boa-fé; e os recursos interpostos contra as decisões proferidas no curso do procedimento de alienação antecipada terão ___.",
+   "options": [
+     "trinta dias; efeito suspensivo e devolutivo.",
+     "sessenta dias; apenas efeito devolutivo.",
+     "noventa dias; efeito suspensivo e devolutivo.",
+     "noventa dias; apenas efeito devolutivo.",
+     "cento e vinte dias; apenas efeito devolutivo."
+   ],
+   "answer": 3,
+   "explanation": "O art. 4º-A, § 10, III, manda decretar \"a perda dos bens não reclamados no prazo de 90 (noventa) dias após o trânsito em julgado da sentença condenatória, ressalvado o direito de lesado ou terceiro de boa-fé\", e o § 9º diz: \"Terão apenas efeito devolutivo os recursos interpostos contra as decisões proferidas no curso do procedimento previsto neste artigo\". Estão erradas as alternativas que fixam prazo de 30, 60 ou 120 dias e as que atribuem também efeito suspensivo aos recursos.",
+   "lawRef": "Lei 9.613/1998 (Lei de Lavagem de Dinheiro), art. 4º-A, §§ 9º e 10, III"
  }
 ];
