@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 1.850 do Código Civil diz que, para excluir da sucessão os herdeiros colaterais, basta que o testador disponha de seu patrimônio sem os contemplar: o irmão de Paulo não é herdeiro necessário (o art. 1.845 diz que são necessários os descendentes, os ascendentes e o cônjuge), e Paulo, que não tem herdeiros necessários, pode dispor de tudo. A filha de Sílvia, ao contrário, é herdeira necessária e tem direito à legítima, que o art. 1.846 diz ser a metade dos bens da herança; só pode ser privada dela por deserdação. O art. 1.961 diz que os herdeiros necessários podem ser privados da legítima, ou deserdados, em todos os casos em que podem ser excluídos da sucessão, e o art. 1.964 diz que só com expressa declaração de causa pode a deserdação ser ordenada em testamento. As causas são as previstas em lei (arts. 1.814, 1.962 e 1.963), e não causas genéricas (C); o ônus de provar a veracidade da causa é do herdeiro instituído ou de quem se beneficia com a deserdação, conforme o art. 1.965, que diz que esse direito de provar se extingue em quatro anos, contados da abertura do testamento. Colateral não exige deserdação (A e E), e o herdeiro necessário não é afastado só por omissão no testamento (B e E).",
   "lawRef": "Código Civil, arts. 1.850 (exclusão de colaterais) e 1.961 a 1.965 (deserdação)"
+ },
+ {
+   "id": "civil-m15-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Um co-herdeiro cedeu a pessoa estranha à sucessão a sua quota hereditária, sem dar conhecimento da cessão a outro co-herdeiro. Segundo o Código Civil, esse outro co-herdeiro poderá:",
+   "options": [
+     "haver para si a quota cedida, depositado o preço, se o requerer até trinta dias após a transmissão.",
+     "haver para si a quota cedida, depositado o preço, se o requerer até noventa dias após a transmissão.",
+     "haver para si a quota cedida, depositado o preço, se o requerer até um ano após a transmissão.",
+     "haver para si a quota cedida, depositado o preço, se o requerer até cento e oitenta dias após a transmissão.",
+     "haver para si a quota cedida, sem necessidade de depositar o preço, se o requerer até cento e oitenta dias após a transmissão."
+   ],
+   "answer": 3,
+   "explanation": "O art. 1.795 diz que “o co-herdeiro, a quem não se der conhecimento da cessão, poderá, depositado o preço, haver para si a quota cedida a estranho, se o requerer até cento e oitenta dias após a transmissão”. As alternativas A, B e C trocam o prazo por trinta dias, noventa dias e um ano. A alternativa E acerta o prazo, mas dispensa o depósito do preço, que a lei exige. O parágrafo único acrescenta que, havendo vários co-herdeiros interessados, o quinhão se distribui na proporção das quotas hereditárias.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.795, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m15-autoral-12",
+   "origem": "autoral-ia",
+   "q": "O interessado em que o herdeiro declare se aceita, ou não, a herança poderá, segundo o Código Civil:",
+   "options": [
+     "logo após aberta a sucessão, requerer ao juiz prazo não maior de trinta dias para o herdeiro se pronunciar, sob pena de se haver a herança por renunciada.",
+     "vinte dias após aberta a sucessão, requerer ao juiz prazo razoável, não maior de trinta dias, para o herdeiro se pronunciar, sob pena de se haver a herança por aceita.",
+     "vinte dias após aberta a sucessão, requerer ao juiz prazo razoável, não maior de sessenta dias, para o herdeiro se pronunciar, sob pena de se haver a herança por aceita.",
+     "trinta dias após aberta a sucessão, requerer ao juiz prazo razoável, não maior de vinte dias, para o herdeiro se pronunciar, sob pena de se haver a herança por aceita.",
+     "vinte dias após aberta a sucessão, requerer ao juiz prazo razoável, não maior de trinta dias, para o herdeiro se pronunciar, sob pena de a herança ser declarada jacente."
+   ],
+   "answer": 1,
+   "explanation": "O art. 1.807 diz que o interessado “poderá, vinte dias após aberta a sucessão, requerer ao juiz prazo razoável, não maior de trinta dias, para, nele, se pronunciar o herdeiro, sob pena de se haver a herança por aceita”. A erra o momento e a consequência, pois o silêncio gera aceitação e não renúncia. C e D trocam os números (sessenta dias; trinta e vinte dias invertidos). E troca a consequência por herança jacente, que não é o efeito previsto para o silêncio do herdeiro.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.807"
+ },
+ {
+   "id": "civil-m15-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a validade e a capacidade no testamento, nos termos do Código Civil, julgue os itens.\n\nI. Extingue-se em cinco anos o direito de impugnar a validade do testamento, contado o prazo da data do seu registro.\nII. Extingue-se em cinco anos, contados da abertura da sucessão, o direito de anular a disposição testamentária inquinada de erro, dolo ou coação.\nIII. Podem testar os maiores de dezesseis anos.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "apenas I.",
+     "apenas II.",
+     "apenas II e III.",
+     "I, II e III.",
+     "apenas I e III."
+   ],
+   "answer": 4,
+   "explanation": "O item I reproduz o art. 1.859: “extingue-se em cinco anos o direito de impugnar a validade do testamento, contado o prazo da data do seu registro”. O item III reproduz o parágrafo único do art. 1.860: “podem testar os maiores de dezesseis anos”. O item II está errado: segundo o art. 1.909, parágrafo único, “extingue-se em quatro anos o direito de anular a disposição, contados de quando o interessado tiver conhecimento do vício”. O prazo é de quatro anos e o termo inicial é o conhecimento do vício, não a abertura da sucessão.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.859, 1.860, parágrafo único, e 1.909, parágrafo único"
+ },
+ {
+   "id": "civil-m15-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre os testamentos especiais, previstos no Código Civil, assinale a INCORRETA.",
+   "options": [
+     "Caducará o testamento marítimo ou aeronáutico se o testador não morrer na viagem, nem nos cento e oitenta dias subsequentes ao seu desembarque em terra onde possa testar na forma ordinária.",
+     "Quem estiver em viagem a bordo de navio nacional, de guerra ou mercante, pode testar perante o comandante, em presença de duas testemunhas.",
+     "Caduca o testamento militar se, depois dele, o testador estiver noventa dias seguidos em lugar onde possa testar na forma ordinária, salvo se observadas as solenidades do art. 1.894, parágrafo único.",
+     "Não se admitem outros testamentos especiais além dos contemplados no Código Civil: o marítimo, o aeronáutico e o militar.",
+     "Quem estiver em viagem a bordo de aeronave militar ou comercial pode testar perante pessoa designada pelo comandante."
+   ],
+   "answer": 0,
+   "explanation": "A alternativa A é a incorreta. O art. 1.891 diz que caducará o testamento marítimo ou aeronáutico “se o testador não morrer na viagem, nem nos noventa dias subseqüentes ao seu desembarque em terra, onde possa fazer, na forma ordinária, outro testamento”; o prazo é de noventa dias, não de cento e oitenta. As demais reproduzem os arts. 1.888 (testar perante o comandante, com duas testemunhas), 1.895 (caducidade do testamento militar em noventa dias), 1.886 e 1.887 (só há os três testamentos especiais) e 1.889 (aeronave, perante pessoa designada pelo comandante).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.886 a 1.889, 1.891 e 1.895"
+ },
+ {
+   "id": "civil-m15-autoral-15",
+   "origem": "autoral-ia",
+   "q": "O testamenteiro que não seja herdeiro ou legatário, quando o testador não tiver fixado o seu prêmio nem disposto em contrário, terá direito, segundo o Código Civil, a um prêmio de:",
+   "options": [
+     "um a dez por cento, arbitrado pelo juiz, sobre a herança bruta, conforme a importância dela e a dificuldade na execução do testamento.",
+     "dois a cinco por cento, arbitrado pelo juiz, sobre a herança líquida, conforme a importância dela e a dificuldade na execução do testamento.",
+     "um a cinco por cento, arbitrado pelo juiz, sobre a herança líquida, conforme a importância dela e a dificuldade na execução do testamento.",
+     "cinco por cento fixos, sobre a herança líquida, independentemente da importância dela e da dificuldade na execução do testamento.",
+     "um a cinco por cento, arbitrado pelo juiz, sobre a herança bruta, conforme a importância dela e a dificuldade na execução do testamento."
+   ],
+   "answer": 2,
+   "explanation": "O art. 1.987 diz que o testamenteiro que não seja herdeiro ou legatário “terá direito a um prêmio, que, se o testador não o houver fixado, será de um a cinco por cento, arbitrado pelo juiz, sobre a herança líquida, conforme a importância dela e maior ou menor dificuldade na execução do testamento”. As alternativas A e B erram os percentuais; A e E tomam a herança bruta, quando a base é a líquida; D fixa percentual único, ignorando o arbitramento. O parágrafo único completa que, havendo herdeiro necessário, o prêmio é pago à conta da parte disponível.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.987, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m15-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Quanto à anulação da partilha, o Código Civil dispõe que a partilha:",
+   "options": [
+     "é nula pelos vícios que invalidam os negócios jurídicos em geral, sendo imprescritível o direito de pleitear a sua nulidade.",
+     "é anulável pelos vícios e defeitos que invalidam, em geral, os negócios jurídicos, extinguindo-se em um ano o direito de anulá-la.",
+     "é anulável pelos vícios e defeitos que invalidam, em geral, os negócios jurídicos, extinguindo-se em dois anos o direito de anulá-la.",
+     "é anulável pelos vícios e defeitos que invalidam, em geral, os negócios jurídicos, extinguindo-se em quatro anos o direito de anulá-la.",
+     "é anulável somente por erro ou dolo, extinguindo-se em um ano o direito de anulá-la, contado da homologação."
+   ],
+   "answer": 1,
+   "explanation": "O art. 2.027 diz que “a partilha é anulável pelos vícios e defeitos que invalidam, em geral, os negócios jurídicos” e, no parágrafo único, que “extingue-se em um ano o direito de anular a partilha”. A errada A fala em nulidade e imprescritibilidade, quando a lei trata de anulabilidade com prazo. C e D trocam o prazo (dois e quatro anos). E restringe indevidamente os vícios a erro ou dolo, pois a lei remete a todos os vícios e defeitos dos negócios jurídicos em geral.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 2.027, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m15-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a vocação do filho ainda não concebido na sucessão testamentária, nos termos do Código Civil, julgue os itens.\n\nI. Na sucessão testamentária podem ser chamados a suceder os filhos, ainda não concebidos, de pessoas indicadas pelo testador, desde que vivas estas ao abrir-se a sucessão.\nII. Nesse caso, os bens da herança serão confiados, após a liquidação ou partilha, a curador nomeado pelo juiz.\nIII. Salvo disposição testamentária em contrário, a curatela caberá à pessoa cujo filho o testador esperava ter por herdeiro.\nIV. Se, decorridos cinco anos após a abertura da sucessão, não for concebido o herdeiro esperado, os bens reservados, salvo disposição em contrário, caberão aos herdeiros legítimos.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e III.",
+     "apenas I, III e IV.",
+     "apenas I, II e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O art. 1.799, I, diz que podem ser chamados “os filhos, ainda não concebidos, de pessoas indicadas pelo testador, desde que vivas estas ao abrir-se a sucessão” (item I). O art. 1.800 prevê que os bens “serão confiados, após a liquidação ou partilha, a curador nomeado pelo juiz” (item II) e, no § 1º, que, salvo disposição em contrário, a curatela caberá “à pessoa cujo filho o testador esperava ter por herdeiro” (item III). O item IV erra o prazo: o § 4º fala em “dois anos após a abertura da sucessão”, e não cinco.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.799, I, e 1.800, caput, §§ 1º e 4º"
+ },
+ {
+   "id": "civil-m15-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre os legados, de acordo com o Código Civil, assinale a INCORRETA.",
+   "options": [
+     "É ineficaz o legado de coisa certa que não pertença ao testador no momento da abertura da sucessão.",
+     "O legado de usufruto, sem fixação de tempo, entende-se deixado ao legatário por toda a sua vida.",
+     "Desde a abertura da sucessão, pertence ao legatário a coisa certa existente no acervo, que ele pode possuir por autoridade própria.",
+     "O legado de alimentos abrange o sustento, a cura, o vestuário e a casa, enquanto o legatário viver, além da educação, se ele for menor.",
+     "As despesas e os riscos da entrega do legado correm à conta do legatário, se não dispuser diversamente o testador."
+   ],
+   "answer": 2,
+   "explanation": "A alternativa C é a incorreta. O art. 1.923 diz que a coisa certa pertence ao legatário desde a abertura da sucessão, mas o § 1º acrescenta: “não se defere de imediato a posse da coisa, nem nela pode o legatário entrar por autoridade própria”. As demais reproduzem a lei: art. 1.912 (ineficaz o legado de coisa certa alheia), art. 1.921 (usufruto sem tempo vale “por toda a sua vida”), art. 1.920 (alimentos: “sustento, a cura, o vestuário e a casa”) e art. 1.936 (despesas e riscos por conta do legatário).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.912, 1.920, 1.921, 1.923, § 1º, e 1.936"
+ },
+ {
+   "id": "civil-m15-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a substituição fideicomissária, regulada no Código Civil, assinale a alternativa correta.",
+   "options": [
+     "Somente se permite em favor dos não concebidos ao tempo da morte do testador; se o fideicomissário já tiver nascido, adquire a propriedade dos bens, convertendo-se em usufruto o direito do fiduciário.",
+     "São nulos os fideicomissos além do terceiro grau, valendo a instituição sem o encargo resolutório.",
+     "O fiduciário tem a propriedade plena e irrestrita da herança ou do legado, podendo dispor livremente dos bens fideicometidos.",
+     "Caduca o fideicomisso se o fideicomissário morrer depois do fiduciário, consolidando-se a propriedade no fideicomissário.",
+     "Se o fideicomissário renunciar a herança ou o legado, o fideicomisso subsiste, passando os bens aos herdeiros legítimos do fiduciário."
+   ],
+   "answer": 0,
+   "explanation": "O art. 1.952 diz que a substituição fideicomissária “somente se permite em favor dos não concebidos ao tempo da morte do testador” e, no parágrafo único, que, se o fideicomissário já houver nascido, “adquirirá este a propriedade dos bens fideicometidos, convertendo-se em usufruto o direito do fiduciário”. B erra o grau, pois o art. 1.959 anula os fideicomissos “além do segundo grau”. C contraria o art. 1.953 (propriedade “restrita e resolúvel”). D inverte o art. 1.958 (caduca se o fideicomissário morrer antes do fiduciário). E contraria o art. 1.955: o fideicomisso caduca e a propriedade do fiduciário deixa de ser resolúvel.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.952, 1.953, 1.955, 1.958 e 1.959"
+ },
+ {
+   "id": "civil-m15-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Até o compromisso do inventariante, a administração da herança caberá, sucessivamente, segundo o Código Civil:",
+   "options": [
+     "ao herdeiro mais velho; ao cônjuge ou companheiro; ao testamenteiro; e a pessoa de confiança do juiz.",
+     "ao cônjuge ou companheiro, se convivia com o falecido; ao testamenteiro; ao herdeiro que estiver na posse dos bens; e a pessoa de confiança do juiz.",
+     "ao cônjuge ou companheiro, se convivia com o falecido; ao herdeiro na posse e administração dos bens, preferindo o mais novo; ao testamenteiro; e a pessoa de confiança do juiz.",
+     "ao cônjuge ou companheiro, ainda que não convivesse com o falecido; ao herdeiro na posse dos bens; ao testamenteiro; e ao juiz.",
+     "ao cônjuge ou companheiro, se convivia com o falecido; ao herdeiro na posse e administração dos bens, preferindo o mais velho; ao testamenteiro; e a pessoa de confiança do juiz."
+   ],
+   "answer": 4,
+   "explanation": "O art. 1.797 diz que a administração caberá, sucessivamente: “I - ao cônjuge ou companheiro, se com o outro convivia ao tempo da abertura da sucessão; II - ao herdeiro que estiver na posse e administração dos bens, e, se houver mais de um nessas condições, ao mais velho; III - ao testamenteiro; IV - a pessoa de confiança do juiz”. A inverte a ordem entre herdeiro e cônjuge; B inverte herdeiro e testamenteiro; C prefere o mais novo; D dispensa a convivência e atribui ao próprio juiz o último lugar.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.797, I a IV"
  }
 ];

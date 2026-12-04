@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 2º do Código Civil diz que a personalidade civil da pessoa começa do nascimento com vida, mas a lei põe a salvo, desde a concepção, os direitos do nascituro. O texto não exige tempo mínimo de sobrevida nem forma humana ou viabilidade: basta nascer com vida (a respiração é o sinal clássico). Lia nasceu com vida, tornou-se titular de direitos, herdou de Rui e, ao morrer, transmitiu seu patrimônio a seus herdeiros, aqui a mãe, único ascendente vivo. A A e a E criam requisitos que a lei não prevê. A B confunde proteção de direitos do nascituro com personalidade plena desde a concepção (teoria concepcionista), que o art. 2º não adotou em seu texto. A C trata a personalidade como condicional, tese doutrinária que contraria a clareza da regra do nascimento com vida.",
   "lawRef": "Código Civil, art. 2º (início da personalidade e direitos do nascituro)"
+ },
+ {
+   "id": "civil-m01-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Arnaldo desapareceu do seu domicílio sem dar notícia. Antes disso, deixou mandatário, mas este não quer continuar exercendo o mandato. Segundo o Código Civil, o que ocorre?",
+   "options": [
+     "Não se declara a ausência, porque ele deixou mandatário, e a existência do mandato basta para a administração dos bens",
+     "A ausência só pode ser declarada a requerimento do cônjuge ou dos herdeiros, sendo vedado ao Ministério Público requerê-la",
+     "Declara-se a ausência e nomeia-se curador, a requerimento de qualquer interessado ou do Ministério Público",
+     "A ausência só é declarada depois de um ano da arrecadação dos bens, quando já se abre provisoriamente a sucessão",
+     "A ausência é declarada de ofício pelo juiz, dispensado o requerimento, e o curador é sempre o cônjuge do ausente"
+   ],
+   "answer": 2,
+   "explanation": "O art. 23 diz que também se declarará a ausência, e se nomeará curador, \"quando o ausente deixar mandatário que não queira ou não possa exercer ou continuar o mandato, ou se os seus poderes forem insuficientes\". Pelo art. 22, o juiz age \"a requerimento de qualquer interessado ou do Ministério Público\", e daí a alternativa C. A A erra porque o mandatário não quer continuar. A B restringe a legitimidade, mas o art. 22 inclui qualquer interessado e o Ministério Público. A D mistura a curadoria com o art. 26, que trata da sucessão provisória e só vem depois, e a E inventa a declaração de ofício e o curador obrigatoriamente cônjuge (a ordem do art. 25 tem exceções).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 22 e 23"
+ },
+ {
+   "id": "civil-m01-autoral-12",
+   "origem": "autoral-ia",
+   "q": "O ausente Mário era casado com Helena, de quem estava separado de fato havia três anos antes da declaração da ausência. Mário tem pais vivos e dois filhos maiores. Segundo o Código Civil, quem será o curador legítimo dos bens dele?",
+   "options": [
+     "Os pais, porque, em falta do cônjuge, a curadoria incumbe aos pais ou aos descendentes, nesta ordem",
+     "Helena, pois o cônjuge é sempre o curador legítimo, qualquer que seja o tempo da separação de fato",
+     "Os filhos, pois os descendentes precedem os ascendentes, por serem os herdeiros mais próximos do ausente",
+     "A pessoa que o juiz escolher livremente, pois a lei não fixa nenhuma ordem de preferência para a curadoria",
+     "Os pais e os filhos conjuntamente, em condomínio, devendo o juiz repartir entre eles os poderes e obrigações"
+   ],
+   "answer": 0,
+   "explanation": "O art. 25 diz que o cônjuge do ausente, \"sempre que não esteja separado judicialmente, ou de fato por mais de dois anos antes da declaração da ausência\", será o seu legítimo curador. Como Helena está separada de fato há três anos, ela fica fora. O § 1º diz que, em falta do cônjuge, a curadoria incumbe \"aos pais ou aos descendentes, nesta ordem\", e por isso os pais precedem os filhos (C está errada). A B ignora a exceção da separação de fato por mais de dois anos. A D erra porque o § 3º só dá a escolha ao juiz \"na falta das pessoas mencionadas\". A E cria curadoria conjunta que a lei não prevê.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 25, caput e § 1º"
+ },
+ {
+   "id": "civil-m01-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre os interessados que podem requerer a abertura provisória da sucessão do ausente, nos termos do Código Civil, assinale a alternativa INCORRETA.",
+   "options": [
+     "O cônjuge não separado judicialmente é considerado interessado",
+     "Os herdeiros presumidos, legítimos ou testamentários, são considerados interessados",
+     "Quem tem sobre os bens do ausente direito dependente de sua morte é considerado interessado",
+     "Os credores de obrigações vencidas e não pagas são considerados interessados",
+     "Os credores de qualquer obrigação do ausente, ainda que não vencida, são considerados interessados"
+   ],
+   "answer": 4,
+   "explanation": "O art. 27 diz que somente se consideram interessados: \"I - o cônjuge não separado judicialmente; II - os herdeiros presumidos, legítimos ou testamentários; III - os que tiverem sobre os bens do ausente direito dependente de sua morte; IV - os credores de obrigações vencidas e não pagas\". O rol é restrito (\"somente\"), e o credor entra só se a obrigação estiver vencida e não paga. Por isso a E é a incorreta: ela estende a qualidade de interessado ao credor de dívida ainda não vencida. As alternativas A a D reproduzem os incisos I a IV.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 27, I a IV"
+ },
+ {
+   "id": "civil-m01-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a posse dos bens do ausente na sucessão provisória, conforme o Código Civil.\nI. Os herdeiros, para se imitirem na posse dos bens do ausente, darão garantias da restituição deles, mediante penhores ou hipotecas equivalentes aos quinhões respectivos.\nII. Quem tiver direito à posse provisória, mas não puder prestar a garantia exigida, será excluído, e os bens que lhe caberiam ficarão sob a administração do curador ou de outro herdeiro designado pelo juiz, que preste a garantia.\nIII. Os ascendentes, os descendentes e o cônjuge, provada a qualidade de herdeiros, só podem entrar na posse mediante hipoteca, dispensado o penhor.\nIV. Empossados nos bens, os sucessores provisórios não representam o ausente, e as ações pendentes contra ele ficam suspensas até a sucessão definitiva.\nEstão corretos:",
+   "options": [
+     "Apenas I.",
+     "Apenas I e II.",
+     "Apenas II e III.",
+     "Apenas I, II e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "Os itens I e II reproduzem o art. 30, caput e § 1º. O item III é falso: o § 2º diz que ascendentes, descendentes e cônjuge, provada a qualidade de herdeiros, \"poderão, independentemente de garantia, entrar na posse dos bens do ausente\". O item IV também é falso: o art. 32 diz que, empossados nos bens, os sucessores provisórios \"ficarão representando ativa e passivamente o ausente, de modo que contra eles correrão as ações pendentes e as que de futuro àquele forem movidas\". Não há suspensão das ações.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 30, caput, §§ 1º e 2º, e 32"
+ },
+ {
+   "id": "civil-m01-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre os frutos e rendimentos dos bens do ausente durante a sucessão provisória, assinale a alternativa correta.",
+   "options": [
+     "Todos os sucessores provisórios fazem seus os frutos e rendimentos dos bens que lhes couberem, sem dever de capitalizar parte alguma",
+     "Somente o cônjuge faz seus todos os frutos e rendimentos; os ascendentes e os descendentes devem capitalizar metade deles",
+     "O sucessor que não seja descendente, ascendente ou cônjuge deve capitalizar todos os frutos, ficando sem direito a nenhuma parte",
+     "O descendente, o ascendente ou o cônjuge faz seus todos os frutos; os demais capitalizam metade e prestam contas anualmente ao juiz",
+     "Se o ausente voltar e ficar provado que a ausência foi voluntária e injustificada, perderá, em favor do sucessor, a propriedade dos bens"
+   ],
+   "answer": 3,
+   "explanation": "O art. 33 diz que o descendente, ascendente ou cônjuge que for sucessor provisório \"fará seus todos os frutos e rendimentos dos bens que a este couberem; os outros sucessores, porém, deverão capitalizar metade desses frutos e rendimentos\" e \"prestar anualmente contas ao juiz competente\". Por isso as alternativas A, B e C erram na divisão: a regra de capitalização atinge só os demais sucessores, e apenas a metade. A E exagera a consequência do parágrafo único: se a ausência foi voluntária e injustificada, o ausente que aparece \"perderá ele, em favor do sucessor, sua parte nos frutos e rendimentos\", e não a propriedade dos bens.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 33, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m01-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 38 do Código Civil, pode-se requerer a sucessão definitiva, também, provando-se que o ausente conta ___ anos de idade e que de ___ anos datam as últimas notícias dele. Assinale a alternativa que completa corretamente as lacunas.",
+   "options": [
+     "oitenta; cinco",
+     "setenta; cinco",
+     "oitenta; dez",
+     "setenta; dez",
+     "noventa; três"
+   ],
+   "answer": 0,
+   "explanation": "O art. 38 diz: \"Pode-se requerer a sucessão definitiva, também, provando-se que o ausente conta oitenta anos de idade, e que de cinco datam as últimas notícias dele.\" É uma via alternativa ao art. 37, que exige dez anos do trânsito em julgado da sentença que abriu a sucessão provisória. As demais alternativas trocam um ou os dois números: setenta anos de idade, dez anos de notícias (confusão com o prazo do art. 37) ou três anos.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 38"
+ },
+ {
+   "id": "civil-m01-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o retorno do ausente após a sucessão definitiva, conforme o Código Civil.\nI. Regressando o ausente nos dez anos seguintes à abertura da sucessão definitiva, ele haverá só os bens existentes no estado em que se acharem, os sub-rogados em seu lugar ou o preço que os herdeiros houverem recebido pelos bens alienados depois daquele tempo.\nII. Nesse prazo, somente o próprio ausente pode reaver os bens; os descendentes e ascendentes dele não têm essa faculdade.\nIII. Se, nos dez anos, o ausente não regressar e nenhum interessado promover a sucessão definitiva, os bens arrecadados passam ao domínio do Município ou do Distrito Federal, se localizados nas respectivas circunscrições.\nIV. O ausente que regressa nesse prazo recupera todos os bens, inclusive os alienados, com restituição integral pelos terceiros adquirentes.\nEstão corretos:",
+   "options": [
+     "Apenas I.",
+     "Apenas I e II.",
+     "Apenas I e III.",
+     "Apenas II, III e IV.",
+     "Apenas I, II e III."
+   ],
+   "answer": 2,
+   "explanation": "O art. 39 diz que, regressando o ausente nos dez anos seguintes à abertura da sucessão definitiva, \"ou algum de seus descendentes ou ascendentes, aquele ou estes haverão só os bens existentes no estado em que se acharem, os sub-rogados em seu lugar, ou o preço que os herdeiros e demais interessados houverem recebido pelos bens alienados depois daquele tempo\". O item I está certo. O II é falso, porque a lei inclui descendentes e ascendentes. O IV é falso, porque o ausente recebe só o que restar, ou o preço, e não os bens alienados. O III está certo e reproduz o parágrafo único do art. 39, que ainda manda incorporar ao domínio da União os bens situados em território federal.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 39, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m01-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o que será levado a registro ou a averbação em registro público, segundo os arts. 9º e 10 do Código Civil, assinale a alternativa INCORRETA.",
+   "options": [
+     "Serão registrados em registro público os nascimentos, os casamentos e os óbitos",
+     "A emancipação por sentença do juiz é registrada, mas a dos pais dispensa registro",
+     "A sentença declaratória de ausência e de morte presumida será registrada em registro público",
+     "A sentença que decretar o divórcio será averbada em registro público",
+     "A interdição por incapacidade absoluta ou relativa será registrada em registro público"
+   ],
+   "answer": 1,
+   "explanation": "O art. 9º diz que serão registrados em registro público \"a emancipação por outorga dos pais ou por sentença do juiz\" (inciso II), de modo que a emancipação feita pelos pais também se registra, mesmo sendo por instrumento público; a alternativa B é a incorreta. O mesmo artigo registra os nascimentos, casamentos e óbitos (I), \"a interdição por incapacidade absoluta ou relativa\" (III) e \"a sentença declaratória de ausência e de morte presumida\" (IV). O art. 10, I, manda averbar as sentenças que decretarem a nulidade ou anulação do casamento, o divórcio, a separação judicial e o restabelecimento da sociedade conjugal.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 9º, I a IV, e 10, I"
+ },
+ {
+   "id": "civil-m01-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a disposição do próprio corpo e o tratamento médico, conforme o Código Civil.\nI. É válida, com objetivo científico ou altruístico, a disposição gratuita do próprio corpo, no todo ou em parte, para depois da morte.\nII. O ato de disposição do corpo para depois da morte pode ser livremente revogado a qualquer tempo.\nIII. Ninguém pode ser constrangido a submeter-se, com risco de vida, a tratamento médico ou a intervenção cirúrgica.\nIV. A disposição do corpo para depois da morte pode ser onerosa, desde que o objetivo seja científico.\nEstão corretos:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas II, III e IV.",
+     "Apenas I e IV.",
+     "Apenas III e IV.",
+     "Apenas I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "O art. 14 diz que \"é válida, com objetivo científico, ou altruístico, a disposição gratuita do próprio corpo, no todo ou em parte, para depois da morte\", e o parágrafo único diz que o ato \"pode ser livremente revogado a qualquer tempo\". Itens I e II certos. O art. 15 diz que \"ninguém pode ser constrangido a submeter-se, com risco de vida, a tratamento médico ou a intervenção cirúrgica\": item III certo. O item IV é falso, porque a disposição válida é a gratuita, e a finalidade científica não autoriza a onerosidade.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 14, caput e parágrafo único, e 15"
+ },
+ {
+   "id": "civil-m01-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Rogério, herdeiro de um ausente, foi excluído da posse provisória dos bens porque não pôde prestar a garantia exigida. Ele comprova que não tem meios para se sustentar. Segundo o Código Civil, o que ele pode fazer?",
+   "options": [
+     "Requerer que lhe sejam entregues todos os rendimentos do quinhão que lhe tocaria, por ser herdeiro",
+     "Requerer a imissão na posse mesmo sem garantia, porque a falta de meios dispensa a caução",
+     "Requerer a entrega antecipada do próprio quinhão, a título de adiantamento da herança do ausente",
+     "Requerer que lhe seja entregue metade dos rendimentos do quinhão que lhe tocaria, justificando a falta de meios",
+     "Nada, pois a exclusão da posse provisória o priva de qualquer rendimento até a sucessão definitiva"
+   ],
+   "answer": 3,
+   "explanation": "O art. 34 diz que o excluído da posse provisória, segundo o art. 30, \"poderá, justificando falta de meios, requerer lhe seja entregue metade dos rendimentos do quinhão que lhe tocaria\". A alternativa D reproduz a regra. A A erra na proporção: é metade, e não a totalidade. A B contraria o art. 30, § 1º, pois a falta de garantia leva à exclusão, e só ascendentes, descendentes e cônjuge ficam dispensados dela. A C cria adiantamento de quinhão que a lei não prevê, e a E ignora o próprio art. 34.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 34, e art. 30, § 1º"
  }
 ];

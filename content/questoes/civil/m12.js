@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 1.361 do Código Civil diz que se considera fiduciária a propriedade resolúvel de coisa móvel infungível que o devedor, com escopo de garantia, transfere ao credor. O § 1º diz que ela se constitui com o registro do contrato no Registro de Títulos e Documentos do domicílio do devedor (ou, para veículos, na repartição de licenciamento), e o § 2º diz que, com a constituição, dá-se o desdobramento da posse, tornando-se o devedor possuidor direto (o que afasta B e C). A propriedade do credor é resolúvel e vinculada à garantia: o art. 1.365 diz que é nula a cláusula que autoriza o proprietário fiduciário a ficar com a coisa alienada em garantia, se a dívida não for paga no vencimento (vedação ao pacto comissório). Vencida a dívida, o credor deve vender a coisa a terceiros, aplicar o preço no crédito e nas despesas de cobrança e entregar o saldo ao devedor (art. 1.364). A alternativa A trata como pleno um domínio resolúvel; a E cria uma distinção por forma do instrumento que a lei não faz, sendo a nulidade absoluta.",
   "lawRef": "Código Civil, arts. 1.361, 1.364 e 1.365 (propriedade fiduciária e vedação do pacto comissório)"
+ },
+ {
+   "id": "civil-m12-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a recompensa devida a quem restitui coisa achada, segundo o art. 1.234 do Código Civil.\nI. O descobridor que restituir a coisa terá direito a recompensa não inferior a cinco por cento do seu valor.\nII. Terá também direito à indenização pelas despesas com a conservação e o transporte da coisa, se o dono não preferir abandoná-la.\nIII. Na fixação da recompensa, considera-se o esforço do descobridor para encontrar o dono, as possibilidades que este teria de encontrar a coisa e a situação econômica de ambos.\nIV. A recompensa é fixa, em dez por cento do valor da coisa, sem margem de ajuste pelo juiz.\nEstão corretos:",
+   "options": [
+     "somente I e II",
+     "somente II e III",
+     "I, II e III",
+     "somente I e IV",
+     "II, III e IV"
+   ],
+   "answer": 2,
+   "explanation": "O art. 1.234 garante a quem restitui a coisa achada “uma recompensa não inferior a cinco por cento do seu valor” e a indenização das despesas de conservação e transporte, “se o dono não preferir abandoná-la”. O parágrafo único manda considerar o esforço do descobridor, as possibilidades de o dono achar a coisa e a situação econômica de ambos. Por isso I, II e III estão certos, e o item IV, que fixa percentual único, está errado.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.234, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m12-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Marcos comprou um trator de quem não era dono, ignorando o vício, e tem contrato escrito de compra e venda. Há quatro anos o possui como seu, de forma contínua e sem contestação de ninguém. Quanto à aquisição da propriedade do trator, segundo o Código Civil:",
+   "options": [
+     "ele não adquiriu, porque a usucapião de coisa móvel exige sempre cinco anos de posse",
+     "ele não adquiriu, porque a usucapião de coisa móvel exige dez anos, com justo título e boa-fé",
+     "ele não adquiriu, porque o possuidor de boa-fé só usucape coisa móvel após o registro do título",
+     "ele adquiriu, mas só ao completar cinco anos, pois o prazo de três anos vale apenas para a posse exercida sem boa-fé",
+     "ele adquiriu, pois bastam três anos de posse contínua e incontestada, com justo título e boa-fé"
+   ],
+   "answer": 4,
+   "explanation": "O art. 1.260 diz: “Aquele que possuir coisa móvel como sua, contínua e incontestadamente durante três anos, com justo título e boa-fé, adquirir-lhe-á a propriedade”. Marcos reúne esses requisitos e já passou dos três anos. Os prazos de cinco e dez anos, a exigência de registro e a ideia de que a boa-fé alongaria o prazo não correspondem ao texto desse artigo.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.260"
+ },
+ {
+   "id": "civil-m12-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Lúcia, dona de um terreno, ordenou ao pedreiro que escavasse o quintal em busca de um antigo depósito de moedas, e o pedreiro o encontrou. O dono do depósito é desconhecido, e não há memória dele. Segundo o Código Civil:",
+   "options": [
+     "o tesouro pertence por inteiro a Lúcia, por ter sido achado em pesquisa que ela ordenou",
+     "o tesouro é dividido por igual entre Lúcia e o pedreiro, que o achou",
+     "o tesouro pertence por inteiro ao pedreiro, que o achou com o seu trabalho",
+     "o tesouro é dividido ao meio entre Lúcia e o Município, por ser coisa de dono desconhecido",
+     "o pedreiro tem direito a recompensa de, no mínimo, cinco por cento do valor, e o restante é de Lúcia"
+   ],
+   "answer": 0,
+   "explanation": "O art. 1.264 manda dividir por igual o tesouro entre o proprietário do prédio e quem o achar “casualmente”. Já o art. 1.265 dispõe que o tesouro “pertencerá por inteiro ao proprietário do prédio, se for achado por ele, ou em pesquisa que ordenou, ou por terceiro não autorizado”. Como a escavação foi ordenada por Lúcia, o tesouro é todo dela. A recompensa mínima de cinco por cento é regra da coisa achada (art. 1.234), não do tesouro.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.264 e 1.265"
+ },
+ {
+   "id": "civil-m12-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o imóvel abandonado, segundo o art. 1.276 do Código Civil.\nI. O imóvel urbano abandonado, que não se encontre na posse de outrem, pode ser arrecadado como bem vago e passar, cinco anos depois, à propriedade do Município ou do Distrito Federal.\nII. O imóvel rural abandonado nas mesmas circunstâncias pode ser arrecadado como bem vago e passar, três anos depois, à propriedade da União, onde quer que se localize.\nIII. Presume-se de modo absoluto a intenção de abandonar quando, cessados os atos de posse, o proprietário deixa de satisfazer os ônus fiscais.\nIV. O imóvel rural abandonado passa, após três anos, à propriedade do Município em cuja circunscrição se situe.\nEstão corretos:",
+   "options": [
+     "somente I e II",
+     "somente I e IV",
+     "I, II e III",
+     "II e III",
+     "II, III e IV"
+   ],
+   "answer": 3,
+   "explanation": "O art. 1.276 fixa três anos (e não cinco) para o imóvel urbano abandonado passar ao Município ou ao Distrito Federal, o que torna falso o item I. Segundo o § 1º, o imóvel rural abandonado passa à “propriedade da União, onde quer que ele se localize”, e não ao Município (item IV falso). O § 2º é fiel ao item III: “Presumir-se-á de modo absoluto a intenção [...] quando, cessados os atos de posse, deixar o proprietário de satisfazer os ônus fiscais”.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.276, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "civil-m12-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Rubens concluiu uma varanda que invade o prédio de Sílvio, em desacordo com a distância mínima legal para aberturas e varandas. Sílvio só reclamou dois anos depois de concluída a obra. Segundo o art. 1.302 do Código Civil:",
+   "options": [
+     "ele pode exigir o desfazimento a qualquer tempo, pois o prazo só corre contra quem tem ciência da obra",
+     "ele já não pode exigir o desfazimento, pois o prazo é de ano e dia, e agora deve respeitar a distância legal ao edificar",
+     "ele já não pode exigir o desfazimento, mas pode edificar livremente, sem observar a distância legal em relação ao prédio de Rubens",
+     "ele ainda pode exigir o desfazimento, pois o prazo é de cinco anos após a conclusão da obra",
+     "ele já não pode exigir o desfazimento, pois o prazo é de seis meses após a conclusão da obra"
+   ],
+   "answer": 1,
+   "explanation": "O art. 1.302 permite ao proprietário, “no lapso de ano e dia após a conclusão da obra”, exigir que se desfaça janela, sacada, terraço ou goteira sobre o seu prédio; “escoado o prazo, não poderá, por sua vez, edificar sem atender ao disposto no artigo antecedente”. Passados dois anos, Sílvio perdeu a pretensão e fica sujeito à mesma distância. Os prazos de cinco anos ou seis meses e a ideia de prazo ilimitado não constam da lei.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.302, caput"
+ },
+ {
+   "id": "civil-m12-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Marta precisa de acesso ao imóvel do vizinho Jorge para reparar o muro divisório entre os dois prédios, e a medida é indispensável. Sobre o direito de entrar no prédio vizinho, o Código Civil dispõe que:",
+   "options": [
+     "o vizinho pode entrar a qualquer tempo, independentemente de aviso, para limpar o muro divisório",
+     "o vizinho só pode entrar, mediante aviso, para apoderar-se de coisas suas, e nunca para reparar a casa",
+     "entregues as coisas buscadas pelo vizinho, ele conserva o direito de entrar no imóvel sempre que desejar",
+     "o proprietário só é obrigado a tolerar a entrada se houver autorização judicial prévia ou consentimento do ocupante",
+     "o ocupante deve tolerar a entrada, com prévio aviso, para uso temporário indispensável à reparação da casa ou do muro"
+   ],
+   "answer": 4,
+   "explanation": "Conforme o art. 1.313, o proprietário ou ocupante “é obrigado a tolerar que o vizinho entre no prédio, mediante prévio aviso, para: I - dele temporariamente usar, quando indispensável à reparação, construção, reconstrução ou limpeza de sua casa ou do muro divisório”. O aviso prévio é exigido, a hipótese do inciso II (buscar coisas suas) é apenas uma das duas e, pelo § 2º, entregues as coisas, “poderá ser impedida a sua entrada”. Não se exige autorização judicial.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.313, caput, I e § 2º"
+ },
+ {
+   "id": "civil-m12-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a divisão da coisa comum (art. 1.320 do Código Civil), assinale a alternativa INCORRETA.",
+   "options": [
+     "A indivisão imposta pelo doador ou pelo testador pode exceder cinco anos, se o prazo constar do ato.",
+     "A divisão pode ser exigida a todo tempo, respondendo o quinhão de cada um pela sua parte nas despesas da divisão.",
+     "Os condôminos podem acordar que a coisa fique indivisa por prazo não maior de cinco anos.",
+     "O acordo de indivisão entre os condôminos é suscetível de prorrogação ulterior.",
+     "A requerimento de qualquer interessado e se graves razões o aconselharem, o juiz pode determinar a divisão antes do prazo."
+   ],
+   "answer": 0,
+   "explanation": "A primeira alternativa é a incorreta. O § 2º do art. 1.320 diz: “Não poderá exceder de cinco anos a indivisão estabelecida pelo doador ou pelo testador”. As demais seguem o artigo: a divisão “a todo tempo” (caput), o acordo de indivisão por prazo “não maior de cinco anos, suscetível de prorrogação ulterior” (§ 1º) e a divisão antecipada pelo juiz, havendo graves razões (§ 3º).",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.320, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "civil-m12-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre os deveres do condômino no condomínio edilício (art. 1.336 do Código Civil), assinale a alternativa INCORRETA.",
+   "options": [
+     "Deve contribuir para as despesas do condomínio na proporção das suas frações ideais, salvo disposição em contrário na convenção.",
+     "Não pode realizar obras que comprometam a segurança da edificação.",
+     "Não pode alterar a forma da fachada, mas pode alterar a sua cor.",
+     "Se não pagar a contribuição, sujeita-se a correção monetária, juros moratórios e multa de até 2% sobre o débito.",
+     "Deve dar às suas partes a mesma destinação da edificação, sem utilizá-las de modo prejudicial ao sossego, à salubridade e à segurança dos possuidores."
+   ],
+   "answer": 2,
+   "explanation": "O art. 1.336, III, impõe ao condômino “não alterar a forma e a cor da fachada, das partes e esquadrias externas”, de modo que a cor também não pode ser alterada. As outras alternativas estão de acordo com o artigo: inciso I (despesas na proporção das frações ideais), inciso II (obras que comprometam a segurança), § 1º (“multa de até 2% (dois por cento) sobre o débito”, na redação da Lei 14.905/2024 (lei que alterou o Código Civil)) e inciso IV (destinação e sossego).",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.336, I a IV e § 1º"
+ },
+ {
+   "id": "civil-m12-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Um condômino de edifício deixa de cumprir reiteradamente os seus deveres perante o condomínio, sem que haja comportamento anti-social. Segundo o art. 1.337, caput, do Código Civil, ele poderá ser constrangido a pagar:",
+   "options": [
+     "multa de até duas vezes a contribuição condominial, por deliberação da maioria simples dos presentes",
+     "multa de até o quíntuplo da contribuição, por deliberação de três quartos dos condôminos restantes",
+     "multa de até o décuplo da contribuição condominial, por deliberação de dois terços dos condôminos restantes",
+     "multa de até o quíntuplo da contribuição condominial, aplicada pelo síndico sem necessidade de deliberação",
+     "multa de até 2% sobre o débito, por deliberação de três quartos dos condôminos restantes"
+   ],
+   "answer": 1,
+   "explanation": "O art. 1.337 prevê que o condômino que “não cumpre reiteradamente com os seus deveres” poderá, “por deliberação de três quartos dos condôminos restantes”, ser constrangido a pagar multa de até o quíntuplo da contribuição condominial. O décuplo é reservado, pelo parágrafo único, ao reiterado comportamento anti-social que gere incompatibilidade de convivência. A multa de 2% é a do atraso no pagamento (art. 1.336, § 1º), e o síndico sozinho não a aplica.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.337, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m12-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a realização de obras no condomínio edilício, segundo o art. 1.341 do Código Civil.\nI. As obras voluptuárias dependem de voto de dois terços dos condôminos.\nII. As obras úteis dependem de voto da maioria dos condôminos.\nIII. As obras necessárias dependem sempre de autorização prévia da assembleia, ainda que o síndico as considere urgentes.\nIV. As obras úteis dependem de voto de dois terços dos condôminos.\nEstão corretos:",
+   "options": [
+     "somente I",
+     "somente II",
+     "I e III",
+     "I e II",
+     "II e IV"
+   ],
+   "answer": 3,
+   "explanation": "O art. 1.341 exige, para as obras voluptuárias, “voto de dois terços dos condôminos” e, para as úteis, “voto da maioria dos condôminos”; logo I e II estão certos e IV está errado. O item III contraria o § 1º: as obras ou reparações necessárias “podem ser realizadas, independentemente de autorização, pelo síndico, ou, em caso de omissão ou impedimento deste, por qualquer condômino”.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.341, I, II e § 1º"
  }
 ];

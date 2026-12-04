@@ -11,7 +11,7 @@ test('banco de questões: catálogo compartilhado e complementos autorais AMC', 
   const { erros, indice, total } = validarTudo(root);
   assert.deepEqual(erros, []);
   for (const d of Object.keys(DISCIPLINAS)) assert.equal(indice[d].length, MODULOS[d], `${d}: faltam módulos publicados`);
-  assert.equal(total, 3540); // 2550 (inclui Penal: 17 módulos × 20) + 990 questões de Certo/Errado de Trânsito (disciplina ctb: 33 módulos × 30: 10 revisão, 10 completo, 10 letra da lei); RLM M02–M15 tem 20 cada
+  assert.equal(total, 3690); // 2700 (inclui Penal: 17 módulos × 20 e Civil: 15 × 20) + 990 questões de Certo/Errado de Trânsito (disciplina ctb: 33 módulos × 30: 10 revisão, 10 completo, 10 letra da lei); RLM M02–M15 tem 20 cada
 });
 
 test('índice do banco confere com os arquivos (rode "npm run questoes:index" se falhar)', () => {

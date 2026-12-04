@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 171, I, do Código Civil diz que é anulável o negócio por incapacidade relativa do agente. O art. 178 diz que é de quatro anos o prazo de decadência para pleitear a anulação, contado, no caso de atos de incapazes (inciso III), do dia em que cessar a incapacidade. Pedro tornou-se capaz em 20 de setembro de 2025, e o prazo de quatro anos expira em 20 de setembro de 2029 (o art. 132, § 3º, diz que os prazos em anos expiram no dia de igual número do de início). As alternativas A e B contam o prazo da celebração, regra que o art. 178 reserva a erro, dolo, fraude contra credores, estado de perigo e lesão. A C usa o prazo residual de dois anos do art. 179, que só se aplica quando a lei não fixa prazo. A E é falsa porque a anulabilidade sujeita-se à decadência. Note-se ainda que, pelo art. 105, a incapacidade relativa de uma das partes não pode ser invocada pela outra em benefício próprio: Tales não poderia usá-la.",
   "lawRef": "Código Civil, arts. 171, I, 178, III, e 179 (anulabilidade por incapacidade relativa e decadência)"
+ },
+ {
+   "id": "civil-m04-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Davi, relativamente incapaz, vendeu sem assistência um bem a Elisa, que é maior e capaz e agora quer invocar a incapacidade dele para desfazer o negócio em proveito próprio. Segundo o art. 105 do Código Civil, assinale a alternativa correta.",
+   "options": [
+     "Elisa pode invocar a incapacidade, pois a anulabilidade por incapacidade relativa pode ser alegada por qualquer das partes do negócio",
+     "Elisa não pode invocar a incapacidade, que aproveita sempre aos co-interessados capazes, seja qual for o objeto do direito",
+     "Elisa não pode invocá-la em benefício próprio, e ela só aproveita aos co-interessados capazes se o objeto for indivisível",
+     "Elisa não pode invocar a incapacidade, que em hipótese alguma aproveita aos co-interessados capazes, ainda que o objeto seja indivisível",
+     "Elisa pode invocar a incapacidade, mas somente se provar que Davi ocultou dolosamente a sua idade quando ela o inquiriu"
+   ],
+   "answer": 2,
+   "explanation": "O art. 105 diz: \"A incapacidade relativa de uma das partes não pode ser invocada pela outra em benefício próprio, nem aproveita aos co-interessados capazes, salvo se, neste caso, for indivisível o objeto do direito ou da obrigação comum.\" A A e a E dão a Elisa uma faculdade que o artigo nega. A B generaliza o aproveitamento aos co-interessados, e a D o nega totalmente, quando o texto o admite no caso de objeto indivisível. Só podem alegar a anulabilidade os interessados protegidos pela lei, e não a contraparte capaz.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 105"
+ },
+ {
+   "id": "civil-m04-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Plínio declara ao vendedor que aceita comprar um automóvel, mas, em seu íntimo, reserva mentalmente o propósito de não querer o negócio. O vendedor não sabe da reserva. Segundo o Código Civil, a declaração de Plínio:",
+   "options": [
+     "subsiste, pois a reserva só impediria o efeito se o destinatário dela tivesse conhecimento",
+     "é nula, pois a falta de vontade real de contratar impede a formação do negócio jurídico",
+     "é anulável por erro, devendo Plínio provar que o vendedor deveria ter percebido a sua reserva",
+     "subsiste mesmo que o vendedor conhecesse a reserva, porque a vontade íntima do declarante é irrelevante",
+     "é ineficaz até que Plínio a confirme expressamente, depois de passado o prazo de decadência"
+   ],
+   "answer": 0,
+   "explanation": "O art. 110 diz: \"A manifestação de vontade subsiste ainda que o seu autor haja feito a reserva mental de não querer o que manifestou, salvo se dela o destinatário tinha conhecimento.\" Como o vendedor não sabia, a declaração vale e vincula Plínio. A B e a C tratam a reserva como causa de nulidade ou anulabilidade, o que a lei não faz. A D erra ao negar a exceção do conhecimento do destinatário, que afasta a manifestação. A E inventa uma ineficácia e uma confirmação que o artigo não prevê.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 110"
+ },
+ {
+   "id": "civil-m04-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Marcos recebeu procuração para vender o imóvel de Rita e o vende a si próprio, em nome dela, sem que a procuração ou a lei permitisse isso. Segundo o Código Civil, o negócio é:",
+   "options": [
+     "nulo de pleno direito, não podendo o representado permitir esse negócio nem em momento anterior",
+     "válido, pois o representante tem poderes para vender e a lei não o proíbe de ser o comprador",
+     "anulável, salvo se Marcos provar que o preço pago foi justo e o negócio foi vantajoso para Rita",
+     "anulável, mas a regra não alcança o negócio feito por quem recebeu os poderes por subestabelecimento",
+     "anulável, salvo se o permitir a lei ou o representado, e a regra vale também para o subestabelecido"
+   ],
+   "answer": 4,
+   "explanation": "O art. 117 diz: \"Salvo se o permitir a lei ou o representado, é anulável o negócio jurídico que o representante, no seu interesse ou por conta de outrem, celebrar consigo mesmo.\" O parágrafo único diz que \"tem-se como celebrado pelo representante o negócio realizado por aquele em quem os poderes houverem sido subestabelecidos\". Logo, a D erra ao excluir o subestabelecido, a A fala em nulidade, a B nega o vício, e a C inventa uma exceção pelo preço justo, que o texto não contém. A permissão do representado ou da lei é o que afasta a anulabilidade.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 117, caput e parágrafo único"
+ },
+ {
+   "id": "civil-m04-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre as condições no negócio jurídico, conforme os arts. 123 e 124 do Código Civil.\nI. Invalidam o negócio as condições física ou juridicamente impossíveis, quando suspensivas.\nII. Invalidam o negócio as condições ilícitas, ou de fazer coisa ilícita.\nIII. Têm-se por inexistentes as condições impossíveis, quando suspensivas.\nIV. Invalidam o negócio as condições incompreensíveis ou contraditórias.\nEstão corretos:",
+   "options": [
+     "Apenas I, II e III.",
+     "Apenas I, II e IV.",
+     "Apenas II e III.",
+     "Apenas III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 123 diz que invalidam os negócios jurídicos que lhes são subordinados \"I - as condições física ou juridicamente impossíveis, quando suspensivas; II - as condições ilícitas, ou de fazer coisa ilícita; III - as condições incompreensíveis ou contraditórias\". Os itens I, II e IV reproduzem esses incisos. O item III é falso: o art. 124 diz que \"têm-se por inexistentes as condições impossíveis, quando resolutivas, e as de não fazer coisa impossível\". A condição impossível suspensiva invalida o negócio, e a resolutiva é tida por inexistente, e é essa a troca feita no item.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 123 e 124"
+ },
+ {
+   "id": "civil-m04-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a contagem dos prazos no negócio jurídico, segundo o art. 132 do Código Civil, assinale a alternativa INCORRETA.",
+   "options": [
+     "Salvo disposição legal ou convencional em contrário, computam-se os prazos excluindo o dia do começo e incluindo o do vencimento",
+     "Se o dia do vencimento cair em feriado, considera-se prorrogado o prazo até o seguinte dia útil",
+     "Meado considera-se, em qualquer mês, o seu décimo quinto dia",
+     "Os prazos de meses e anos expiram no dia de igual número ao do início ou, se faltar correspondência, no último dia do mês",
+     "Os prazos fixados por hora contam-se de minuto a minuto"
+   ],
+   "answer": 3,
+   "explanation": "O art. 132 diz que, salvo disposição em contrário, \"computam-se os prazos, excluído o dia do começo, e incluído o do vencimento\" (caput); que, se o vencimento cair em feriado, o prazo é prorrogado \"até o seguinte dia útil\" (§ 1º); que \"meado considera-se, em qualquer mês, o seu décimo quinto dia\" (§ 2º); e que \"os prazos fixados por hora contar-se-ão de minuto a minuto\" (§ 4º). A alternativa D é a incorreta: o § 3º diz que os prazos de meses e anos expiram \"no dia de igual número do de início, ou no imediato, se faltar exata correspondência\", ou seja, no dia seguinte, e não no último dia do mês.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 132, caput e §§ 1º a 4º"
+ },
+ {
+   "id": "civil-m04-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Quanto ao prazo estipulado no negócio jurídico, o art. 133 do Código Civil estabelece a quem ele se presume em favor, em regra. Assinale a alternativa correta.",
+   "options": [
+     "Nos testamentos, em favor do testador; nos contratos, em proveito do credor, salvo se resultar do instrumento que foi em benefício do devedor",
+     "Nos testamentos, em favor do herdeiro; nos contratos, em proveito do credor, salvo se resultar das circunstâncias que foi em benefício do devedor",
+     "Nos testamentos, em favor do herdeiro; nos contratos, em proveito do devedor, salvo se o instrumento ou as circunstâncias apontarem o credor ou ambos",
+     "Nos testamentos, em favor do herdeiro; nos contratos, em favor de ambos os contratantes, sem que se admita prova em sentido contrário",
+     "Em qualquer caso, em favor do devedor, sem que o instrumento ou as circunstâncias possam indicar que foi estabelecido em benefício do credor"
+   ],
+   "answer": 2,
+   "explanation": "O art. 133 diz: \"Nos testamentos, presume-se o prazo em favor do herdeiro, e, nos contratos, em proveito do devedor, salvo, quanto a esses, se do teor do instrumento, ou das circunstâncias, resultar que se estabeleceu a benefício do credor, ou de ambos os contratantes.\" A presunção, portanto, não é absoluta nos contratos. A A e a B invertem o sujeito favorecido (testador ou credor), a D transforma a presunção em regra sem prova contrária, e a E ignora a ressalva expressa do artigo.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 133"
+ },
+ {
+   "id": "civil-m04-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o encargo no negócio jurídico, conforme os arts. 136 e 137 do Código Civil.\nI. O encargo não suspende a aquisição nem o exercício do direito, salvo quando expressamente imposto no negócio pelo disponente como condição suspensiva.\nII. Considera-se não escrito o encargo ilícito ou impossível, salvo se constituir o motivo determinante da liberalidade, caso em que se invalida o negócio jurídico.\nIII. O encargo suspende, como regra, a aquisição do direito até o seu cumprimento.\nIV. O encargo ilícito considera-se sempre não escrito, subsistindo o negócio mesmo quando for o motivo determinante da liberalidade.\nEstão corretos:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas I e III.",
+     "Apenas II e IV.",
+     "Apenas III e IV.",
+     "Apenas I, II e III."
+   ],
+   "answer": 0,
+   "explanation": "O art. 136 diz: \"O encargo não suspende a aquisição nem o exercício do direito, salvo quando expressamente imposto no negócio jurídico, pelo disponente, como condição suspensiva\" (item I certo; o item III inverte a regra). O art. 137 diz: \"Considera-se não escrito o encargo ilícito ou impossível, salvo se constituir o motivo determinante da liberalidade, caso em que se invalida o negócio jurídico\" (item II certo). O item IV omite essa ressalva e por isso está errado.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 136 e 137"
+ },
+ {
+   "id": "civil-m04-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o dolo nos negócios jurídicos, segundo o Código Civil, assinale a alternativa INCORRETA.",
+   "options": [
+     "O dolo acidental só obriga à satisfação das perdas e danos, e é acidental quando, a seu despeito, o negócio seria realizado, embora por outro modo",
+     "O negócio é sempre anulável por dolo de terceiro, ainda que a parte a quem aproveite não o conhecesse nem devesse conhecer",
+     "Se ambas as partes procederem com dolo, nenhuma pode alegá-lo para anular o negócio ou reclamar indenização",
+     "O dolo do representante legal só obriga o representado a responder civilmente até a importância do proveito que teve",
+     "Nos negócios bilaterais, o silêncio intencional sobre fato ou qualidade ignorados pela outra parte é omissão dolosa, se sem ele o negócio não se teria celebrado"
+   ],
+   "answer": 1,
+   "explanation": "O art. 148 diz que também pode ser anulado o negócio por dolo de terceiro \"se a parte a quem aproveite dele tivesse ou devesse ter conhecimento; em caso contrário, ainda que subsista o negócio jurídico, o terceiro responderá por todas as perdas e danos da parte a quem ludibriou\". A alternativa B está incorreta porque afirma que o negócio é sempre anulável. As demais reproduzem os arts. 146 (dolo acidental), 150 (dolo de ambas as partes), 149 (representante legal) e 147 (omissão dolosa).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 146 a 150"
+ },
+ {
+   "id": "civil-m04-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Um devedor insolvente paga a um credor quirografário uma dívida que ainda não tinha vencido. Segundo o Código Civil, o que acontece com o que o credor recebeu?",
+   "options": [
+     "O pagamento é válido, pois o credor apenas recebeu o que lhe era devido, mesmo antes do vencimento",
+     "O pagamento é nulo, e o credor só responde se tiver agido de má-fé ao recebê-lo",
+     "O credor deve repor o que recebeu em proveito do próprio devedor, para que ele reorganize o seu patrimônio",
+     "O credor perde o restante do crédito em favor dos demais credores quirografários do devedor",
+     "O credor deve repor o que recebeu, em proveito do acervo do concurso de credores"
+   ],
+   "answer": 4,
+   "explanation": "O art. 162 diz: \"O credor quirografário, que receber do devedor insolvente o pagamento da dívida ainda não vencida, ficará obrigado a repor, em proveito do acervo sobre que se tenha de efetuar o concurso de credores, aquilo que recebeu.\" A regra evita que um credor seja pago antes dos demais por antecipação de vencimento. A A nega o dever de repor; a B exige má-fé, requisito que a lei não traz nesse artigo; a C dirige a reposição ao devedor, e a D inventa perda do crédito remanescente, sem previsão legal.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 162"
+ },
+ {
+   "id": "civil-m04-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a confirmação do negócio anulável, conforme os arts. 172 a 175 do Código Civil.\nI. O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro.\nII. O ato de confirmação dispensa a vontade expressa de manter o negócio, bastando conter a sua substância.\nIII. É escusada a confirmação expressa quando o negócio já foi cumprido em parte pelo devedor, ciente do vício que o inquinava.\nIV. A confirmação expressa ou a execução voluntária do negócio anulável importa a extinção de todas as ações ou exceções de que contra ele dispusesse o devedor.\nEstão corretos:",
+   "options": [
+     "Apenas I, II e III.",
+     "Apenas II e IV.",
+     "Apenas I e III.",
+     "Apenas I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O art. 172 diz que \"o negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro\" (item I certo). O art. 173 diz que o ato de confirmação \"deve conter a substância do negócio celebrado e a vontade expressa de mantê-lo\", e por isso o item II está errado, pois a vontade expressa é exigida. O art. 174 diz que \"é escusada a confirmação expressa, quando o negócio já foi cumprido em parte pelo devedor, ciente do vício que o inquinava\" (III certo). O art. 175 diz que a confirmação expressa ou a execução voluntária importam \"a extinção de todas as ações, ou exceções, de que contra ele dispusesse o devedor\" (IV certo).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 172 a 175"
  }
 ];

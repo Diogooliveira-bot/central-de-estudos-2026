@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "A Súmula 619 do STJ diz que a ocupação indevida de bem público configura mera detenção, de natureza precária, insuscetível de retenção ou indenização por acessões e benfeitorias. Assim, quem ocupa sem título imóvel público não é possuidor, mas detentor, e o art. 1.219 do Código Civil, que diz que o possuidor de boa-fé tem direito à indenização das benfeitorias necessárias e úteis e à retenção por elas, não se aplica a ele (afastando A). A alternativa B concede a indenização, que a súmula também nega. A D erra porque os bens públicos não estão sujeitos a usucapião: o art. 102 do Código Civil diz que os bens públicos não estão sujeitos a usucapião, e a Constituição Federal (arts. 183, § 3º, e 191, parágrafo único) diz que os imóveis públicos não serão adquiridos por usucapião. A E é falsa, pois a finalidade social da ocupante não transforma detenção em posse sobre bem público.",
   "lawRef": "Súmula 619 do STJ; Código Civil, arts. 102 e 1.219; Constituição Federal, arts. 183, § 3º, e 191, parágrafo único"
+ },
+ {
+   "id": "civil-m11-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Duas irmãs são compossuidoras de uma chácara indivisa, e uma delas passa a usar livremente o terreno, plantando e colhendo, sem impedir que a outra também o faça. Segundo o Código Civil, em relação à posse da coisa indivisa:",
+   "options": [
+     "cada uma só pode exercer atos possessórios com a anuência da outra, pois a posse comum exige decisão conjunta",
+     "cada uma pode exercer atos possessórios, inclusive excluindo a outra, se tiver maior fração ideal da coisa",
+     "só a que primeiro ocupou a coisa pode exercer atos possessórios, restando à outra apenas o direito de ação",
+     "cada uma pode exercer atos possessórios sobre a coisa, contanto que não excluam os da outra compossuidora",
+     "a posse comum se extingue no momento em que uma delas pratica ato possessório isolado sobre a coisa"
+   ],
+   "answer": 3,
+   "explanation": "O art. 1.199 dispõe: “Se duas ou mais pessoas possuírem coisa indivisa, poderá cada uma exercer sobre ela atos possessórios, contanto que não excluam os dos outros compossuidores”. Não se exige anuência prévia, a maior fração ideal não autoriza exclusão, a ocupação anterior não dá preferência e o ato isolado não extingue a composse. O limite é só um: não excluir os atos dos demais.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.199"
+ },
+ {
+   "id": "civil-m11-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre os caracteres da posse (arts. 1.200 a 1.203 do Código Civil), assinale a alternativa INCORRETA.",
+   "options": [
+     "É justa a posse que não for violenta ou clandestina, ainda que seja precária.",
+     "É de boa-fé a posse, se o possuidor ignora o vício, ou o obstáculo que impede a aquisição da coisa.",
+     "O possuidor com justo título tem por si a presunção de boa-fé, salvo prova em contrário ou quando a lei não admite a presunção.",
+     "A posse de boa-fé só perde esse caráter desde o momento em que as circunstâncias façam presumir que o possuidor não ignora que possui indevidamente.",
+     "Salvo prova em contrário, entende-se que a posse mantém o mesmo caráter com que foi adquirida."
+   ],
+   "answer": 0,
+   "explanation": "Está incorreta a primeira alternativa. O art. 1.200 diz: “É justa a posse que não for violenta, clandestina ou precária”, de modo que a precariedade também tira a justiça da posse. As demais reproduzem os arts. 1.201 (boa-fé e presunção do justo título), 1.202 (a boa-fé só se perde quando as circunstâncias façam presumir que o possuidor não ignora que possui indevidamente) e 1.203 (a posse mantém o caráter com que foi adquirida, salvo prova em contrário).",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.200 a 1.203"
+ },
+ {
+   "id": "civil-m11-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna conforme o art. 1.204 do Código Civil: “Adquire-se a posse desde o momento em que ______.”",
+   "options": [
+     "o título aquisitivo é registrado no cartório competente",
+     "o adquirente passa a exercer, de fato, a totalidade dos poderes inerentes à propriedade",
+     "o possuidor anterior manifesta, por escrito, a vontade de transmiti-la",
+     "o adquirente paga o preço, ainda que não possa exercer poder algum sobre a coisa",
+     "se torna possível o exercício, em nome próprio, de qualquer dos poderes inerentes à propriedade"
+   ],
+   "answer": 4,
+   "explanation": "O art. 1.204 afirma que se adquire a posse “desde o momento em que se torna possível o exercício, em nome próprio, de qualquer dos poderes inerentes à propriedade”. Basta, portanto, um dos poderes, e não a totalidade deles; não se exige registro, declaração escrita do antigo possuidor, nem o simples pagamento do preço sem poder de fato sobre a coisa.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.204"
+ },
+ {
+   "id": "civil-m11-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Rita exerce a posse de uma casa, na qual se encontram móveis e utensílios. Ninguém contesta, por ora, a posse desses bens móveis. Quanto a eles, o Código Civil estabelece que:",
+   "options": [
+     "nada se presume, devendo Rita provar a posse de cada móvel individualmente",
+     "a posse da casa faz presumir, de modo absoluto, a posse de todos os móveis",
+     "a posse do imóvel faz presumir, até prova contrária, a das coisas móveis que nele estiverem",
+     "a posse dos móveis só se presume se estiverem registrados em nome de Rita",
+     "a presunção da posse dos móveis só existe se Rita for proprietária do imóvel"
+   ],
+   "answer": 2,
+   "explanation": "Segundo o art. 1.209, “a posse do imóvel faz presumir, até prova contrária, a das coisas móveis que nele estiverem”. A presunção é relativa, o que exclui a alternativa do caráter absoluto, e independe de registro dos móveis, da propriedade do imóvel ou de prova individual de cada bem.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.209"
+ },
+ {
+   "id": "civil-m11-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a aquisição da posse, segundo o art. 1.205 do Código Civil.\nI. A posse pode ser adquirida pela própria pessoa que a pretende ou por seu representante.\nII. A posse pode ser adquirida por terceiro sem mandato, dependendo de ratificação.\nIII. A posse adquirida por terceiro sem mandato produz efeitos imediatos, independentemente de ratificação.\nIV. A posse só pode ser adquirida pela própria pessoa, sendo vedada a aquisição por representante.\nEstão corretos:",
+   "options": [
+     "somente I",
+     "I e II",
+     "II e III",
+     "III e IV",
+     "somente IV"
+   ],
+   "answer": 1,
+   "explanation": "O art. 1.205 prevê que a posse pode ser adquirida “I - pela própria pessoa que a pretende ou por seu representante; II - por terceiro sem mandato, dependendo de ratificação”. Os itens I e II são fiéis ao texto. O item III suprime a dependência de ratificação, e o IV proíbe a aquisição por representante, que o inciso I expressamente admite.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.205, I e II"
+ },
+ {
+   "id": "civil-m11-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Dois vizinhos, Mauro e Nélio, dizem-se possuidores da mesma gleba. Mauro é quem está com a coisa, e não está manifesto que a tenha obtido de Nélio por modo vicioso. Enquanto não se resolve a disputa, o Código Civil determina que:",
+   "options": [
+     "mantém-se provisoriamente a posse de quem tiver a coisa, se não for manifesto que a obteve da outra por modo vicioso",
+     "mantém-se a posse de quem tiver o título de propriedade registrado, ainda que não esteja com a coisa",
+     "a coisa deve ser depositada com terceiro até a decisão, pois a lei veda a manutenção provisória",
+     "mantém-se a posse de quem a exerça há mais tempo, desde que o faça de boa-fé",
+     "a posse é dividida em partes iguais entre os litigantes até a decisão final"
+   ],
+   "answer": 0,
+   "explanation": "O art. 1.211 prevê: “Quando mais de uma pessoa se disser possuidora, manter-se-á provisoriamente a que tiver a coisa, se não estiver manifesto que a obteve de alguma das outras por modo vicioso”. Assim, o critério provisório é quem detém a coisa, e não o título, o tempo de posse ou a boa-fé. Também não há depósito obrigatório nem divisão da posse.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.211"
+ },
+ {
+   "id": "civil-m11-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 1.215 do Código Civil, os frutos naturais e industriais reputam-se colhidos e percebidos, e os frutos civis reputam-se percebidos, respectivamente:",
+   "options": [
+     "ao serem separados; ao final de cada ano",
+     "ao serem consumidos; no vencimento da obrigação",
+     "ao serem alienados; mês a mês",
+     "ao serem separados; apenas no vencimento de cada prestação",
+     "logo que são separados; dia por dia"
+   ],
+   "answer": 4,
+   "explanation": "O art. 1.215 diz: “Os frutos naturais e industriais reputam-se colhidos e percebidos, logo que são separados; os civis reputam-se percebidos dia por dia”. Portanto, os naturais e industriais contam desde a separação (não da alienação ou do consumo) e os civis, como juros e aluguéis, são percebidos diariamente, e não por ano, por mês ou só no vencimento.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.215"
+ },
+ {
+   "id": "civil-m11-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a responsabilidade do possuidor de má-fé pela perda ou deterioração da coisa, segundo o art. 1.218 do Código Civil.\nI. Ele responde pela perda ou deterioração da coisa, ainda que acidentais.\nII. Ele se exime se provar que a perda ou deterioração se teriam dado de igual modo, estando a coisa na posse do reivindicante.\nIII. Ele só responde se agiu com culpa, pois a deterioração acidental nunca lhe é imputável.\nIV. Ele se exime se provar que a perda decorreu de culpa do reivindicante.\nEstão corretos:",
+   "options": [
+     "somente I",
+     "I e II",
+     "somente II",
+     "I, III e IV",
+     "II e IV"
+   ],
+   "answer": 1,
+   "explanation": "O art. 1.218 estabelece que o possuidor de má-fé “responde pela perda, ou deterioração da coisa, ainda que acidentais, salvo se provar que de igual modo se teriam dado, estando ela na posse do reivindicante”. Os itens I e II reproduzem essa regra e a única exceção. O item III reintroduz a exigência de culpa, que o texto dispensa, e o IV cria uma excludente (culpa do reivindicante) que o artigo não contém.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.218"
+ },
+ {
+   "id": "civil-m11-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a indenização das benfeitorias na reivindicação da coisa (arts. 1.221 e 1.222 do Código Civil), assinale a alternativa INCORRETA.",
+   "options": [
+     "As benfeitorias compensam-se com os danos.",
+     "As benfeitorias só obrigam ao ressarcimento se ao tempo da evicção ainda existirem.",
+     "Ao possuidor de boa-fé, o reivindicante indenizará as benfeitorias pelo valor atual.",
+     "Ao possuidor de boa-fé, o reivindicante pode optar entre o valor atual e o custo das benfeitorias.",
+     "Ao possuidor de má-fé, quando obrigado a indenizar, o reivindicante pode optar entre o valor atual e o custo das benfeitorias."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa incorreta atribui a opção ao reivindicante diante do possuidor de boa-fé. O art. 1.222 dá essa opção “entre o seu valor atual e o seu custo” apenas em relação ao possuidor de má-fé; “ao possuidor de boa-fé indenizará pelo valor atual”. As demais repetem o art. 1.221: as benfeitorias “compensam-se com os danos, e só obrigam ao ressarcimento se ao tempo da evicção ainda existirem”.",
+   "lawRef": "Código Civil (Lei 10.406/2002), arts. 1.221 e 1.222"
+ },
+ {
+   "id": "civil-m11-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a perda da posse por quem não presenciou o esbulho, segundo o art. 1.224 do Código Civil.\nI. A posse só se considera perdida quando o possuidor, tendo notícia do esbulho, se abstém de retornar a coisa.\nII. A posse também se considera perdida quando o possuidor, tentando recuperar a coisa, é violentamente repelido.\nIII. A posse se considera perdida no próprio momento do esbulho, ainda que o possuidor o ignore.\nIV. A posse só se considera perdida se o possuidor, tendo notícia do esbulho, aguardar ano e dia sem agir.\nEstão corretos:",
+   "options": [
+     "somente I",
+     "somente II",
+     "I e II",
+     "II e III",
+     "III e IV"
+   ],
+   "answer": 2,
+   "explanation": "O art. 1.224 diz que “só se considera perdida a posse para quem não presenciou o esbulho, quando, tendo notícia dele, se abstém de retornar a coisa, ou, tentando recuperá-la, é violentamente repelido”. Os itens I e II descrevem as duas hipóteses. O item III antecipa a perda ao instante do esbulho, sem exigir notícia, e o IV inventa um prazo de ano e dia que o dispositivo não traz.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 1.224"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 103 do Código Civil diz que o uso comum dos bens públicos pode ser gratuito ou retribuído, conforme as leis da entidade a cuja administração pertencerem. A cobrança (por exemplo, estacionamento rotativo ou pedágio) não muda a categoria do bem, de modo que a E está errada. O art. 98 diz que são públicos os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno, categoria que inclui as autarquias (C). O art. 100 diz que os bens de uso comum do povo e os de uso especial são inalienáveis enquanto conservarem a sua qualificação, na forma que a lei determinar (A), e o art. 101 diz que os dominicais podem ser alienados, observadas as exigências da lei (B).",
   "lawRef": "Código Civil, arts. 98, 100, 101 e 103 (bens públicos)"
+ },
+ {
+   "id": "civil-m03-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Segundo o conceito de bens imóveis dado pelo art. 79 do Código Civil, são bens imóveis:",
+   "options": [
+     "o solo e as edificações nele construídas, não se incluindo os acréscimos naturais",
+     "o solo e tudo quanto se lhe incorporar natural ou artificialmente",
+     "o solo e o que se lhe incorporar artificialmente, não se incluindo as incorporações naturais",
+     "somente os bens inscritos no registro de imóveis, ainda que não estejam incorporados ao solo",
+     "o solo e o que nele se encontre, mesmo que não incorporado, como máquinas e equipamentos"
+   ],
+   "answer": 1,
+   "explanation": "O art. 79 diz: \"São bens imóveis o solo e tudo quanto se lhe incorporar natural ou artificialmente.\" Entram, portanto, tanto as acessões naturais (como árvores e aluvião) quanto as artificiais (construções, plantações). As alternativas A e C excluem uma das duas formas de incorporação. A D condiciona a qualidade de imóvel ao registro, que o artigo não exige. A E inclui bens que não estão incorporados ao solo, e o que não se incorpora a ele não é imóvel pelo art. 79.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 79"
+ },
+ {
+   "id": "civil-m03-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 81, I, do Código Civil, não perdem o caráter de imóveis as edificações que, separadas do solo, mas conservando a sua ___, forem removidas para outro local. Assinale a alternativa que completa corretamente a lacuna.",
+   "options": [
+     "estrutura",
+     "destinação",
+     "unidade",
+     "substância",
+     "utilidade"
+   ],
+   "answer": 2,
+   "explanation": "O art. 81, I, diz que não perdem o caráter de imóveis \"as edificações que, separadas do solo, mas conservando a sua unidade, forem removidas para outro local\". É o caso da casa que é transportada inteira de um terreno para outro: continua sendo imóvel. O termo \"substância\" aparece em outros dispositivos do Código (arts. 82, 86 e 87), mas não no art. 81, I. O inciso II do mesmo artigo trata de outra hipótese, a dos materiais provisoriamente separados de um prédio para nele se reempregarem.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 81, I"
+ },
+ {
+   "id": "civil-m03-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre o conceito de bens móveis no art. 82 do Código Civil, assinale a alternativa INCORRETA.",
+   "options": [
+     "São móveis os bens suscetíveis de movimento próprio, como os semoventes em geral",
+     "São móveis os bens suscetíveis de remoção por força alheia, sem alteração da substância",
+     "Para ser móvel, o bem removido não pode ter alterada a sua destinação econômico-social",
+     "A remoção do bem, mesmo alterando sua destinação econômico-social, não lhe retira o caráter de móvel",
+     "O bem suscetível de movimento próprio, como um animal, é móvel"
+   ],
+   "answer": 3,
+   "explanation": "O art. 82 diz que \"são móveis os bens suscetíveis de movimento próprio, ou de remoção por força alheia, sem alteração da substância ou da destinação econômico-social\". A alternativa D contraria a parte final do dispositivo: a remoção só mantém o caráter de móvel se não alterar a substância nem a destinação econômico-social. As alternativas A, B, C e E reproduzem ou decorrem diretamente do texto, que inclui expressamente os bens com movimento próprio, como os semoventes.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 82"
+ },
+ {
+   "id": "civil-m03-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Um produtor rural vende em março, a um comprador, a safra de café que ainda está nos pés, para ser colhida em maio. Sobre a validade da venda, segundo o Código Civil, assinale a alternativa correta.",
+   "options": [
+     "É possível, pois os frutos e produtos, ainda que não separados do bem principal, podem ser objeto de negócio jurídico",
+     "É impossível, pois frutos pendentes são partes integrantes do imóvel e só podem ser negociados junto com ele",
+     "Só é possível mediante escritura pública, pois os frutos ainda ligados ao solo são considerados bens imóveis",
+     "Só é possível se o negócio também transferir a propriedade do bem principal, do qual os frutos são acessórios",
+     "Só vale quanto a frutos, e não quanto a produtos, que somente podem ser negociados depois de separados do principal"
+   ],
+   "answer": 0,
+   "explanation": "O art. 95 diz: \"Apesar de ainda não separados do bem principal, os frutos e produtos podem ser objeto de negócio jurídico.\" A venda da safra pendente é, então, possível. A B e a D criam exigências inexistentes (negociar junto com o imóvel ou com o bem principal). A C inventa a exigência de escritura pública, que o art. 108 reserva aos negócios sobre direitos reais imóveis acima de certo valor, e a E separa frutos e produtos, quando o artigo trata dos dois do mesmo modo.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 95"
+ },
+ {
+   "id": "civil-m03-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre os bens principais e acessórios, segundo o art. 92 do Código Civil, assinale a alternativa INCORRETA.",
+   "options": [
+     "Principal é o bem que existe sobre si, abstrata ou concretamente",
+     "Acessório é o bem cuja existência supõe a do principal",
+     "O bem principal pode ter existência abstrata, e não apenas concreta",
+     "A existência do principal não depende da existência de outro bem",
+     "Acessório é o bem de menor valor, que pode existir sozinho mas serve a outro"
+   ],
+   "answer": 4,
+   "explanation": "O art. 92 diz: \"Principal é o bem que existe sobre si, abstrata ou concretamente; acessório, aquele cuja existência supõe a do principal.\" A alternativa E erra ao definir o acessório pelo valor e ao dizer que ele pode existir sozinho: pelo texto, o acessório só existe se existir o principal, e o valor não é critério. As alternativas A e B reproduzem a lei; a C decorre da expressão \"abstrata ou concretamente\"; e a D decorre da ideia de que o principal \"existe sobre si\".",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 92"
+ },
+ {
+   "id": "civil-m03-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre os bens singulares, conforme o art. 89 do Código Civil.\nI. São singulares os bens que, embora reunidos, se consideram de per si, independentemente dos demais.\nII. Reunidos, os bens singulares perdem a individualidade e passam a ser considerados um só bem.\nIII. É singular apenas o bem que não esteja reunido a outros, pois a reunião lhe retira essa qualidade.\nIV. O bem reunido a outros pode continuar sendo singular, se se considerar de per si, independentemente dos demais.",
+   "options": [
+     "Apenas I.",
+     "Apenas I e IV.",
+     "Apenas II e III.",
+     "Apenas I, III e IV.",
+     "Apenas II e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 89 diz: \"São singulares os bens que, embora reunidos, se consideram de per si, independentemente dos demais.\" O item I reproduz o texto, e o item IV extrai dele o mesmo sentido: a reunião não impede a qualidade de singular, o que importa é a consideração isolada do bem. Os itens II e III são falsos pela expressão \"embora reunidos\": a lei não exige que o bem esteja separado dos outros, nem manda tratá-lo como bem único quando reunido.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 89"
+ },
+ {
+   "id": "civil-m03-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre os bens públicos, conforme o art. 99 do Código Civil.\nI. Os rios, mares, estradas, ruas e praças são exemplos de bens públicos de uso comum do povo.\nII. Os edifícios ou terrenos destinados a serviço ou estabelecimento da administração, inclusive os de suas autarquias, são bens públicos de uso especial.\nIII. São de uso especial apenas os bens da administração direta, excluídos os de suas autarquias.\nIV. Rios e mares são bens de uso especial, e ruas e praças são bens de uso comum do povo.",
+   "options": [
+     "Apenas I e II.",
+     "Apenas I e III.",
+     "Apenas II e IV.",
+     "Apenas I, II e III.",
+     "Apenas III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 99, I, diz que são bens públicos \"os de uso comum do povo, tais como rios, mares, estradas, ruas e praças\", e o inciso II, \"os de uso especial, tais como edifícios ou terrenos destinados a serviço ou estabelecimento da administração federal, estadual, territorial ou municipal, inclusive os de suas autarquias\". Os itens I e II estão certos. O item III erra porque o inciso II inclui expressamente os bens das autarquias. O item IV erra porque rios e mares constam do inciso I (uso comum do povo), e não do inciso II.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 99, I e II"
+ },
+ {
+   "id": "civil-m03-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Uma entidade pública federal recebeu da lei estrutura de direito privado, embora continue sendo pessoa jurídica de direito público. A lei não dispõe de modo diverso sobre seus bens. Segundo o Código Civil, esses bens são considerados:",
+   "options": [
+     "de uso comum do povo, pois são bens públicos que a coletividade pode utilizar",
+     "de uso especial, por pertencerem à administração e servirem ao seu estabelecimento",
+     "particulares, por causa da estrutura de direito privado dada à entidade",
+     "inalienáveis, pois a estrutura de direito privado não altera o regime dos bens públicos",
+     "dominicais, salvo disposição da lei em sentido contrário"
+   ],
+   "answer": 4,
+   "explanation": "O art. 99, parágrafo único, diz: \"Não dispondo a lei em contrário, consideram-se dominicais os bens pertencentes às pessoas jurídicas de direito público a que se tenha dado estrutura de direito privado.\" A regra é supletiva: a lei pode dispor de outra forma, e na falta de regra diversa os bens são dominicais. A C erra porque o art. 98 define como públicos os bens das pessoas jurídicas de direito público interno, e esse critério não se perde só pela estrutura privada. A D contraria o art. 101, que permite alienar os dominicais, observadas as exigências da lei.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 99, parágrafo único"
+ },
+ {
+   "id": "civil-m03-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o conceito de bens públicos e particulares, conforme o art. 98 do Código Civil.\nI. São públicos os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno.\nII. Os bens do domínio nacional que não pertençam a pessoas jurídicas de direito público interno são particulares, seja qual for a pessoa a que pertencerem.\nIII. São particulares os bens pertencentes a um Município, enquanto não destinados a serviço público.\nIV. Só são públicos os bens da União, dos Estados e dos Municípios; os do Distrito Federal, dos Territórios e das autarquias são particulares.",
+   "options": [
+     "Apenas I.",
+     "Apenas I e III.",
+     "Apenas I e II.",
+     "Apenas III e IV.",
+     "Apenas II e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 98 diz: \"São públicos os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno; todos os outros são particulares, seja qual for a pessoa a que pertencerem.\" Os itens I e II reproduzem esse texto. O item III é falso: o Município é pessoa jurídica de direito público interno (art. 41, III), e o art. 98 não condiciona a natureza pública do bem a destinação a serviço. O item IV é falso: o art. 41 inclui entre as pessoas jurídicas de direito público interno também o Distrito Federal, os Territórios e as autarquias, de modo que os bens destes também são públicos.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 98, e art. 41, I a IV"
+ },
+ {
+   "id": "civil-m03-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 99, III, do Código Civil, os bens dominicais constituem o patrimônio das pessoas jurídicas de direito público, como objeto de direito ___, ou ___, de cada uma dessas entidades. Assinale a alternativa que completa corretamente as lacunas.",
+   "options": [
+     "público; privado",
+     "real; obrigacional",
+     "pessoal; público",
+     "pessoal; real",
+     "privado; real"
+   ],
+   "answer": 3,
+   "explanation": "O art. 99, III, diz que os bens dominicais \"constituem o patrimônio das pessoas jurídicas de direito público, como objeto de direito pessoal, ou real, de cada uma dessas entidades\". A ideia é que a entidade pública titulariza esses bens como qualquer proprietário, sem a destinação a uso do povo (inciso I) ou a serviço da administração (inciso II). As demais alternativas trocam os adjetivos por pares que não constam do texto legal.",
+   "lawRef": "Código Civil (Lei 10.406/2002), art. 99, III"
  }
 ];
