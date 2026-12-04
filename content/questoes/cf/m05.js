@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 37, VII, da Constituição Federal diz que o direito de greve será exercido nos termos e nos limites definidos em lei específica. Enquanto a lei específica não veio, o STF aplicou aos servidores, por analogia, a Lei 7.783/1989 (Lei de Greve). No Tema 531, a Corte fixou que a Administração deve descontar os dias de paralisação, em razão da suspensão do vínculo funcional, permitida a compensação mediante acordo, mas o desconto é incabível se ficar demonstrado que a greve foi provocada por conduta ilícita do Poder Público. A alternativa A ignora a suspensão do vínculo; a B ignora a exceção; a D cria exigência de prévia declaração de abusividade que a tese não faz. A E é falsa porque o art. 37, XV, diz que subsídios e vencimentos são irredutíveis, o que veda reduzir o valor devido, e não o desconto por serviço não prestado.",
   "lawRef": "Constituição Federal, art. 37, VII e XV; Lei 7.783/1989 (Lei de Greve); STF, Tema 531"
+ },
+ {
+   "id": "cf-m05-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 41 da Constituição Federal, são estáveis, após ___ de efetivo exercício, os servidores nomeados para cargo de provimento efetivo em virtude de concurso público. Como condição para a aquisição da estabilidade, é obrigatória a ___ por comissão instituída para essa finalidade. Assinale a alternativa que preenche corretamente as lacunas.",
+   "options": [
+     "dois anos; avaliação especial de desempenho.",
+     "três anos; aprovação em curso de formação oficial.",
+     "três anos; avaliação especial de desempenho.",
+     "cinco anos; avaliação periódica de desempenho.",
+     "dois anos; avaliação periódica de desempenho."
+   ],
+   "answer": 2,
+   "explanation": "O art. 41, caput, diz que \"são estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público\", e o § 4º, que \"como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade\". O prazo de dois anos era o da redação original; a \"avaliação periódica de desempenho\" é outra figura, do § 1º, III, que trata da perda do cargo pelo servidor já estável.",
+   "lawRef": "Constituição Federal, art. 41, caput e § 4º"
+ },
+ {
+   "id": "cf-m05-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, a respeito das hipóteses de perda do cargo pelo servidor público estável, nos termos do art. 41, § 1º, da Constituição Federal.\nI. O servidor estável pode perder o cargo mediante processo administrativo em que lhe seja assegurada ampla defesa.\nII. O servidor estável pode perder o cargo em virtude de sentença judicial transitada em julgado.\nIII. O servidor estável pode perder o cargo mediante procedimento de avaliação periódica de desempenho, na forma de lei ordinária, assegurada ampla defesa.\nIV. O servidor estável pode perder o cargo por decisão motivada do chefe do Poder, por conveniência do serviço, assegurado o contraditório.\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e III.",
+     "II e III.",
+     "III e IV.",
+     "I, II e IV.",
+     "I e II."
+   ],
+   "answer": 4,
+   "explanation": "Os itens I e II reproduzem os incisos II e I do § 1º do art. 41 (\"mediante processo administrativo em que lhe seja assegurada ampla defesa\"; \"em virtude de sentença judicial transitada em julgado\"). O item III erra o instrumento: o inciso III exige \"procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa\". O item IV cria uma hipótese inexistente: não há perda do cargo estável por decisão do chefe do Poder.",
+   "lawRef": "Constituição Federal, art. 41, § 1º, I, II e III"
+ },
+ {
+   "id": "cf-m05-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa correta a respeito do servidor público da administração direta, autárquica e fundacional no exercício de mandato eletivo, nos termos do art. 38 da Constituição Federal.",
+   "options": [
+     "Investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração.",
+     "Investido no mandato de Prefeito, permanecerá no cargo se houver compatibilidade de horários, sem prejuízo da remuneração do cargo eletivo.",
+     "Investido no mandato de Vereador, será sempre afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração.",
+     "Investido em mandato eletivo federal, estadual ou distrital, poderá permanecer no cargo se houver compatibilidade de horários.",
+     "Quando exigido o afastamento, seu tempo de serviço será contado para todos os efeitos legais, inclusive para promoção por merecimento."
+   ],
+   "answer": 0,
+   "explanation": "O art. 38, II, prevê que, \"investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração\". As demais estão erradas: no mandato de Vereador, \"havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo\" (inciso III), e só havendo incompatibilidade aplica-se a regra do Prefeito; nos mandatos federal, estadual ou distrital \"ficará afastado de seu cargo\" (inciso I); e o tempo de serviço é contado para todos os efeitos legais, \"exceto para promoção por merecimento\" (inciso IV).",
+   "lawRef": "Constituição Federal, art. 38, I a IV"
+ },
+ {
+   "id": "cf-m05-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, a respeito dos servidores públicos, nos termos do art. 39 da Constituição Federal.\nI. O membro de Poder, o detentor de mandato eletivo, os Ministros de Estado e os Secretários Estaduais e Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória.\nII. Os Poderes Executivo, Legislativo e Judiciário publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos.\nIII. É vedada a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de função de confiança ou de cargo em comissão à remuneração do cargo efetivo.\nIV. A União, os Estados, o Distrito Federal e os Municípios manterão escolas de governo para a formação e o aperfeiçoamento dos servidores públicos.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e III.",
+     "I, II e III.",
+     "I, II e IV.",
+     "II, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "Os itens I, II e III correspondem aos §§ 4º, 6º e 9º do art. 39. O item IV erra quanto aos entes: o § 2º diz que \"a União, os Estados e o Distrito Federal manterão escolas de governo para a formação e o aperfeiçoamento dos servidores públicos\", sem incluir os Municípios, e acrescenta que a participação nos cursos é \"um dos requisitos para a promoção na carreira\".",
+   "lawRef": "Constituição Federal, art. 39, §§ 2º, 4º, 6º e 9º"
+ },
+ {
+   "id": "cf-m05-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Os incisos XIII e XIV do art. 37 da Constituição Federal tratam de vinculação e de acréscimos remuneratórios no serviço público. Assinale a alternativa que os reproduz corretamente.",
+   "options": [
+     "É vedada a vinculação de vencimentos, mas permitida a equiparação entre cargos de atribuições iguais; os acréscimos pecuniários não serão computados nem acumulados para acréscimos ulteriores.",
+     "É vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal; os acréscimos pecuniários serão computados, mas não acumulados, para acréscimos ulteriores.",
+     "É vedada a vinculação ou equiparação de quaisquer espécies remuneratórias, ressalvada a isonomia entre os Poderes; os acréscimos pecuniários não serão computados nem acumulados.",
+     "É vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal; os acréscimos pecuniários não serão computados nem acumulados para fins de concessão de acréscimos ulteriores.",
+     "É permitida a vinculação de espécies remuneratórias desde que por lei específica; os acréscimos pecuniários não serão computados nem acumulados para fins de acréscimos ulteriores."
+   ],
+   "answer": 3,
+   "explanation": "O art. 37, XIII, determina: \"é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público\", e o inciso XIV: \"os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores\". As demais alternativas admitem equiparação, vinculação ou isonomia entre os Poderes, ou dizem que os acréscimos \"serão computados, mas não acumulados\", o que contraria o texto.",
+   "lawRef": "Constituição Federal, art. 37, XIII e XIV"
+ },
+ {
+   "id": "cf-m05-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Quanto à criação de subsidiárias das entidades da administração indireta, assinale a alternativa que reproduz corretamente o art. 37, XX, da Constituição Federal.",
+   "options": [
+     "Depende de lei complementar a criação de subsidiárias das entidades mencionadas no inciso anterior, sendo livre a participação de qualquer delas em empresa privada.",
+     "Depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada.",
+     "Depende de autorização legislativa genérica a criação de subsidiárias, dispensada a autorização para a participação em empresa privada.",
+     "Depende de autorização legislativa, em cada caso, apenas a participação das entidades em empresa privada, sendo livre a criação de subsidiárias.",
+     "Depende de autorização do Chefe do Poder Executivo, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior."
+   ],
+   "answer": 1,
+   "explanation": "O art. 37, XX, estabelece que \"depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada\". As alternativas erradas exigem lei complementar, aceitam autorização genérica ou dispensada, restringem a exigência à participação em empresa privada ou trocam a autorização legislativa pela do Chefe do Poder Executivo.",
+   "lawRef": "Constituição Federal, art. 37, XX"
+ },
+ {
+   "id": "cf-m05-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA a respeito da percepção simultânea de proventos de aposentadoria e remuneração de cargo, emprego ou função pública, nos termos do art. 37, § 10, da Constituição Federal.",
+   "options": [
+     "A vedação alcança proventos de aposentadoria decorrentes do art. 40 e dos arts. 42 e 142 da Constituição.",
+     "A vedação ressalva os cargos acumuláveis na forma da Constituição.",
+     "A vedação ressalva os cargos eletivos.",
+     "A vedação ressalva os cargos em comissão declarados em lei de livre nomeação e exoneração.",
+     "A vedação não alcança a remuneração de cargos temporários contratados por excepcional interesse público."
+   ],
+   "answer": 4,
+   "explanation": "O art. 37, § 10, veda \"a percepção simultânea de proventos de aposentadoria decorrentes do art. 40 ou dos arts. 42 e 142 com a remuneração de cargo, emprego ou função pública, ressalvados os cargos acumuláveis na forma desta Constituição, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração\". Os cargos temporários contratados por excepcional interesse público (art. 37, IX) não estão entre as ressalvas, de modo que a alternativa E é a incorreta.",
+   "lawRef": "Constituição Federal, art. 37, § 10"
+ },
+ {
+   "id": "cf-m05-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O art. 37, § 9º, da Constituição Federal estende o teto remuneratório do inciso XI a determinadas entidades. Assinale a alternativa que o reproduz corretamente.",
+   "options": [
+     "O teto aplica-se a todas as empresas públicas e sociedades de economia mista, independentemente de receberem recursos dos entes federativos.",
+     "O teto aplica-se somente às empresas públicas, e não às sociedades de economia mista, que receberem recursos dos entes federativos.",
+     "O teto aplica-se às empresas públicas e às sociedades de economia mista, e suas subsidiárias, que receberem recursos dos entes federativos para pagamento de despesas de pessoal ou de custeio em geral.",
+     "O teto aplica-se às empresas públicas e às sociedades de economia mista, mas não às suas subsidiárias, que receberem recursos para despesas de pessoal.",
+     "O teto aplica-se às empresas estatais que receberem recursos dos entes federativos exclusivamente para despesas de capital."
+   ],
+   "answer": 2,
+   "explanation": "O art. 37, § 9º, dispõe que \"o disposto no inciso XI aplica-se às empresas públicas e às sociedades de economia mista, e suas subsidiárias, que receberem recursos da União, dos Estados, do Distrito Federal ou dos Municípios para pagamento de despesas de pessoal ou de custeio em geral\". Logo, não basta ser empresa estatal (primeira alternativa), não se exclui a sociedade de economia mista nem as subsidiárias, e o critério não é a despesa de capital.",
+   "lawRef": "Constituição Federal, art. 37, § 9º, e inciso XI"
+ },
+ {
+   "id": "cf-m05-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA a respeito dos §§ 13 a 16 do art. 37 da Constituição Federal.",
+   "options": [
+     "A aposentadoria concedida com utilização de tempo de contribuição decorrente de cargo, emprego ou função pública, inclusive do Regime Geral de Previdência Social, acarretará o rompimento do vínculo que gerou o referido tempo.",
+     "É vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente dos §§ 14 a 16 do art. 40 ou que não seja prevista em lei que extinga regime próprio de previdência social.",
+     "Os órgãos e entidades da administração pública devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei.",
+     "O servidor titular de cargo efetivo poderá ser readaptado para cargo compatível com a limitação que tenha sofrido em sua capacidade física ou mental, passando a receber a remuneração do cargo de destino.",
+     "A readaptação do servidor exige que ele possua a habilitação e o nível de escolaridade exigidos para o cargo de destino."
+   ],
+   "answer": 3,
+   "explanation": "O § 13 do art. 37 permite a readaptação \"enquanto permanecer nesta condição, desde que possua a habilitação e o nível de escolaridade exigidos para o cargo de destino, mantida a remuneração do cargo de origem\", e não passa a valer a remuneração do cargo de destino. Estão corretos o § 14 (\"rompimento do vínculo que gerou o referido tempo de contribuição\"), o § 15 (vedação de complementação fora das hipóteses previstas) e o § 16 (avaliação das políticas públicas, \"na forma da lei\").",
+   "lawRef": "Constituição Federal, art. 37, §§ 13, 14, 15 e 16"
+ },
+ {
+   "id": "cf-m05-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir. Segundo o art. 37, § 3º, da Constituição Federal, a lei disciplinará as formas de participação do usuário na administração pública direta e indireta, regulando especialmente:\nI. as reclamações relativas à prestação dos serviços públicos em geral, asseguradas a manutenção de serviços de atendimento ao usuário e a avaliação periódica, apenas interna, da qualidade dos serviços;\nII. o acesso dos usuários a registros administrativos e a informações sobre atos de governo, observado o disposto no art. 5º, X e XXXIII;\nIII. a disciplina da representação contra o exercício negligente ou abusivo de cargo, emprego ou função na administração pública;\nIV. a remuneração do pessoal dos órgãos e entidades.\nEstão corretos apenas os itens:",
+   "options": [
+     "II e III.",
+     "I e II.",
+     "I, III e IV.",
+     "II, III e IV.",
+     "III e IV."
+   ],
+   "answer": 0,
+   "explanation": "Os itens II e III reproduzem os incisos II e III do § 3º do art. 37. O item I erra no inciso I, que assegura \"a manutenção de serviços de atendimento ao usuário e a avaliação periódica, externa e interna, da qualidade dos serviços\", e não somente a interna. O item IV não consta do § 3º: a \"remuneração do pessoal\" é matéria do § 8º, III, que trata do contrato de gestão para ampliar a autonomia de órgãos e entidades.",
+   "lawRef": "Constituição Federal, art. 37, § 3º, I, II e III; § 8º, III"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 103-A da Constituição Federal diz que o STF poderá, de ofício ou por provocação, mediante decisão de dois terços de seus membros e após reiteradas decisões sobre matéria constitucional, aprovar súmula que terá efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal, bem como proceder à sua revisão ou cancelamento. O § 3º diz que, do ato administrativo ou da decisão judicial que contrariar a súmula ou a aplicar indevidamente, cabe reclamação ao STF, que anulará o ato ou cassará a decisão e determinará que outra seja proferida. A alternativa A erra o quórum e o objeto; a B esquece que a súmula não vincula o Legislativo em sua função típica nem o próprio STF, que pode revisá-la ou cancelá-la; a C ignora o § 2º, que diz que a provocação é feita por quem pode propor ADI, sem prejuízo do que a lei estabelecer (a Lei 11.417/2006, Lei da Súmula Vinculante, amplia o rol); a E restringe a vinculação à esfera federal, quando o art. 103-A alcança também a estadual e a municipal.",
   "lawRef": "Constituição Federal, art. 103-A, caput e §§ 2º e 3º; Lei 11.417/2006 (Lei da Súmula Vinculante)"
+ },
+ {
+   "id": "cf-m09-autoral-11",
+   "origem": "autoral-ia",
+   "q": "O art. 92 da Constituição Federal enumera os órgãos do Poder Judiciário. Assinale a alternativa que apresenta órgão que NÃO integra essa enumeração.",
+   "options": [
+     "O Conselho Nacional de Justiça.",
+     "O Tribunal Superior do Trabalho.",
+     "Os Tribunais e Juízes Militares.",
+     "O Conselho Nacional do Ministério Público.",
+     "Os Tribunais e Juízes dos Estados e do Distrito Federal e Territórios."
+   ],
+   "answer": 3,
+   "explanation": "O art. 92 inclui entre os órgãos do Judiciário o Supremo Tribunal Federal, o Conselho Nacional de Justiça (inciso I-A), o Superior Tribunal de Justiça, o Tribunal Superior do Trabalho (inciso II-A), os Tribunais Regionais Federais e Juízes Federais, os “Tribunais e Juízes do Trabalho”, os Eleitorais, os “Tribunais e Juízes Militares” e os “Tribunais e Juízes dos Estados e do Distrito Federal e Territórios”. O Conselho Nacional do Ministério Público não está na lista: é órgão de controle do Ministério Público, tratado no art. 130-A, fora do rol do art. 92.",
+   "lawRef": "Constituição Federal, art. 92, I a VII (órgãos do Poder Judiciário)"
+ },
+ {
+   "id": "cf-m09-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre o ingresso na carreira da magistratura (art. 93, I, da Constituição Federal), assinale a alternativa correta.",
+   "options": [
+     "O cargo inicial é o de juiz substituto, mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as fases, exigindo-se do bacharel em direito três anos de atividade jurídica.",
+     "O cargo inicial é o de juiz substituto, mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil apenas na fase final, exigindo-se do bacharel três anos de atividade jurídica.",
+     "O cargo inicial é o de juiz substituto, mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as fases, exigindo-se do bacharel cinco anos de atividade jurídica.",
+     "O cargo inicial é o de juiz titular, mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as fases, exigindo-se três anos de atividade jurídica.",
+     "O cargo inicial é o de juiz substituto, mediante concurso público de provas, dispensados os títulos, com participação da Ordem dos Advogados do Brasil em todas as fases e três anos de atividade jurídica."
+   ],
+   "answer": 0,
+   "explanation": "O art. 93, I, prevê “ingresso na carreira, cujo cargo inicial será o de juiz substituto, mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as fases, exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica”. A B limita a participação da OAB à fase final. A C eleva a exigência para cinco anos. A D troca o cargo inicial por juiz titular. A E suprime a prova de títulos, que o texto exige.",
+   "lawRef": "Constituição Federal, art. 93, I (ingresso na carreira da magistratura)"
+ },
+ {
+   "id": "cf-m09-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a promoção na carreira da magistratura (art. 93, II, da Constituição Federal).\n\nI - É obrigatória a promoção do juiz que figure por três vezes consecutivas ou cinco alternadas em lista de merecimento.\nII - A promoção por merecimento pressupõe três anos de exercício na respectiva entrância.\nIII - Não será promovido o juiz que, injustificadamente, retiver autos em seu poder além do prazo legal, não podendo devolvê-los ao cartório sem o devido despacho ou decisão.\nIV - A promoção por merecimento pressupõe que o juiz integre a primeira quinta parte da lista de antiguidade da entrância, salvo se não houver com tais requisitos quem aceite o lugar vago.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "I, III e IV.",
+     "II, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O item II está errado: o art. 93, II, “b”, exige “dois anos de exercício na respectiva entrância”, e não três. O item I reproduz a alínea “a” (“três vezes consecutivas ou cinco alternadas em lista de merecimento”). O item III reproduz a alínea “e” (retenção injustificada de autos além do prazo legal). O item IV reproduz a parte final da alínea “b” (“integrar o juiz a primeira quinta parte da lista de antigüidade desta, salvo se não houver com tais requisitos quem aceite o lugar vago”). Logo, I, III e IV.",
+   "lawRef": "Constituição Federal, art. 93, II, a, b e e (promoção por merecimento)"
+ },
+ {
+   "id": "cf-m09-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 93, XI, da Constituição Federal: nos tribunais com número superior a ______ julgadores, poderá ser constituído órgão especial, com o mínimo de ______ e o máximo de ______ membros, para o exercício das atribuições administrativas e jurisdicionais delegadas da competência do tribunal pleno, provendo-se metade das vagas por antiguidade e a outra metade por ______.",
+   "options": [
+     "vinte; onze; vinte e cinco; eleição pelo tribunal pleno",
+     "vinte e cinco; sete; quinze; eleição pelo tribunal pleno",
+     "vinte e cinco; onze; trinta e um; eleição pelo tribunal pleno",
+     "vinte e cinco; onze; vinte e cinco; nomeação pelo Presidente do tribunal",
+     "vinte e cinco; onze; vinte e cinco; eleição pelo tribunal pleno"
+   ],
+   "answer": 4,
+   "explanation": "O art. 93, XI, diz: “nos tribunais com número superior a vinte e cinco julgadores, poderá ser constituído órgão especial, com o mínimo de onze e o máximo de vinte e cinco membros... provendo-se metade das vagas por antigüidade e a outra metade por eleição pelo tribunal pleno”. A A reduz o patamar para vinte julgadores. A B usa os limites de sete e quinze membros. A C eleva o máximo para trinta e um. A D substitui a eleição pelo pleno por nomeação do Presidente, forma que o texto não prevê.",
+   "lawRef": "Constituição Federal, art. 93, XI (órgão especial nos tribunais)"
+ },
+ {
+   "id": "cf-m09-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre os princípios do Estatuto da Magistratura (art. 93 da Constituição Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "O juiz titular residirá na respectiva comarca, salvo autorização do tribunal.",
+     "As decisões administrativas dos tribunais serão motivadas e em sessão pública, sendo as disciplinares tomadas pelo voto de dois terços de seus membros.",
+     "A atividade jurisdicional será ininterrupta, sendo vedadas férias coletivas nos juízos e tribunais de segundo grau.",
+     "A distribuição de processos será imediata, em todos os graus de jurisdição.",
+     "Os servidores receberão delegação para a prática de atos de administração e atos de mero expediente sem caráter decisório."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a B: o art. 93, X, diz que as decisões administrativas serão “motivadas e em sessão pública, sendo as disciplinares tomadas pelo voto da maioria absoluta de seus membros”, e não por dois terços. As demais reproduzem o texto: o inciso VII (“salvo autorização do tribunal”); o inciso XII (atividade “ininterrupta”, “vedado férias coletivas nos juízos e tribunais de segundo grau”); o inciso XV (“distribuição de processos será imediata, em todos os graus de jurisdição”); e o inciso XIV (delegação de atos de administração e “mero expediente sem caráter decisório”).",
+   "lawRef": "Constituição Federal, art. 93, VII, X, XII, XIV e XV (princípios do Estatuto da Magistratura)"
+ },
+ {
+   "id": "cf-m09-autoral-16",
+   "origem": "autoral-ia",
+   "q": "De acordo com o art. 93, V, da Constituição Federal, o subsídio dos Ministros dos Tribunais Superiores corresponderá a ______ do subsídio mensal dos Ministros do Supremo Tribunal Federal, e a diferença entre uma e outra categoria da magistratura não pode ser superior a ______ nem inferior a ______.",
+   "options": [
+     "noventa e cinco por cento; dez por cento; cinco por cento",
+     "noventa por cento; dez por cento; cinco por cento",
+     "noventa e cinco por cento; quinze por cento; cinco por cento",
+     "noventa e cinco por cento; dez por cento; dois por cento",
+     "cem por cento; dez por cento; cinco por cento"
+   ],
+   "answer": 0,
+   "explanation": "O art. 93, V, na redação da Emenda Constitucional 19/1998, dispõe que o subsídio dos Ministros dos Tribunais Superiores “corresponderá a noventa e cinco por cento do subsídio mensal fixado para os Ministros do Supremo Tribunal Federal” e que a diferença entre as categorias não pode “ser superior a dez por cento ou inferior a cinco por cento”. A B reduz o percentual para noventa. A C eleva o teto da diferença para quinze. A D baixa o piso da diferença para dois por cento. A E equipara os subsídios (cem por cento), o que o texto não prevê.",
+   "lawRef": "Constituição Federal, art. 93, V (subsídio escalonado da magistratura)"
+ },
+ {
+   "id": "cf-m09-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre as vedações aos juízes (art. 95, parágrafo único, da Constituição Federal).\n\nI - Exercer, ainda que em disponibilidade, outro cargo ou função, salvo uma de magistério.\nII - Receber, a qualquer título ou pretexto, custas ou participação em processo.\nIII - Dedicar-se à atividade político-partidária.\nIV - Receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, sem qualquer exceção.\n\nSão vedações expressas aos juízes apenas as dos itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I, III e IV.",
+     "I, II e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O item IV está errado, pois o parágrafo único, IV, veda receber auxílios ou contribuições “ressalvadas as exceções previstas em lei”; a proibição, portanto, não é sem qualquer exceção. Os demais reproduzem o texto: o inciso I (“outro cargo ou função, salvo uma de magistério”, ainda que em disponibilidade), o inciso II (“custas ou participação em processo”) e o inciso III (“atividade político-partidária”). Assim, só I, II e III correspondem ao texto constitucional.",
+   "lawRef": "Constituição Federal, art. 95, parágrafo único, I a IV (vedações aos juízes)"
+ },
+ {
+   "id": "cf-m09-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o parágrafo único do art. 96 da Constituição Federal: nos Tribunais de Justiça compostos de mais de ______ desembargadores em efetivo exercício, a eleição para os cargos diretivos será realizada entre os membros do tribunal pleno, por ______ e por voto direto e secreto, para mandato de ______, vedada mais de ______ recondução sucessiva.",
+   "options": [
+     "cem; maioria absoluta; dois anos; duas",
+     "cento e setenta; maioria simples; dois anos; uma",
+     "cento e setenta; maioria absoluta; dois anos; uma",
+     "cento e setenta; maioria absoluta; quatro anos; uma",
+     "cento e setenta; dois terços; dois anos; uma"
+   ],
+   "answer": 2,
+   "explanation": "O parágrafo único do art. 96, incluído pela Emenda Constitucional 134/2024, trata dos tribunais “compostos de mais de 170 (cento e setenta) desembargadores em efetivo exercício”, com eleição entre os membros do tribunal pleno “por maioria absoluta e por voto direto e secreto, para um mandato de 2 (dois) anos, vedada mais de 1 (uma) recondução sucessiva”. A A usa cem desembargadores e permite duas reconduções. A B fala em maioria simples. A D amplia o mandato para quatro anos. A E exige dois terços, quórum que o texto não prevê.",
+   "lawRef": "Constituição Federal, art. 96, parágrafo único (eleição dos cargos diretivos em Tribunais de Justiça de grande porte)"
+ },
+ {
+   "id": "cf-m09-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens. Compete ao Supremo Tribunal Federal julgar, mediante recurso extraordinário, as causas decididas em única ou última instância, quando a decisão recorrida (art. 102, III, da Constituição Federal):\n\nI - contrariar dispositivo da Constituição.\nII - declarar a inconstitucionalidade de tratado ou lei federal.\nIII - julgar válida lei local contestada em face de lei federal.\nIV - julgar inválida lei ou ato de governo local contestado em face da Constituição.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "I, II e III.",
+     "II e IV.",
+     "I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O item IV está errado: o art. 102, III, “c”, fala em decisão que “julgar válida lei ou ato de governo local contestado em face desta Constituição”, e não inválida. Os demais conferem: a alínea “a” (“contrariar dispositivo desta Constituição”), a alínea “b” (“declarar a inconstitucionalidade de tratado ou lei federal”) e a alínea “d”, incluída pela Emenda Constitucional 45/2004 (“julgar válida lei local contestada em face de lei federal”). Gabarito: I, II e III.",
+   "lawRef": "Constituição Federal, art. 102, III, a a d (hipóteses de recurso extraordinário)"
+ },
+ {
+   "id": "cf-m09-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Quanto à competência originária do Supremo Tribunal Federal (art. 102, I, da Constituição Federal), assinale a alternativa que NÃO corresponde a ela.",
+   "options": [
+     "O habeas corpus, sendo paciente Ministro de Estado.",
+     "O mandado de segurança contra ato da Mesa da Câmara dos Deputados.",
+     "A extradição solicitada por Estado estrangeiro.",
+     "As ações contra o Conselho Nacional de Justiça e contra o Conselho Nacional do Ministério Público.",
+     "O mandado de segurança contra ato de Ministro de Estado."
+   ],
+   "answer": 4,
+   "explanation": "O mandado de segurança contra ato de Ministro de Estado não está na alínea “d” do art. 102, I, que cita atos “do Presidente da República, das Mesas da Câmara dos Deputados e do Senado Federal, do Tribunal de Contas da União, do Procurador-Geral da República e do próprio Supremo Tribunal Federal”; essa hipótese é do Superior Tribunal de Justiça (art. 105, I, “b”). As demais constam do art. 102, I: habeas corpus de paciente referido nas alíneas anteriores (“d”, com a alínea “c” incluindo Ministros de Estado), extradição (“g”) e ações contra o CNJ e o CNMP (“r”).",
+   "lawRef": "Constituição Federal, art. 102, I, c, d, g e r (competência originária do Supremo Tribunal Federal)"
  }
 ];

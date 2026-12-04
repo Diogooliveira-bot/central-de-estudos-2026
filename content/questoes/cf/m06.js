@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 55, § 2º, da Constituição Federal diz que, nos casos dos incisos I (violação das proibições do art. 54), II (procedimento incompatível com o decoro) e VI (condenação criminal transitada em julgado), a perda do mandato será decidida pela Câmara ou pelo Senado, por maioria absoluta, assegurada ampla defesa. O § 3º diz que, nos casos dos incisos III (faltas a mais de um terço das sessões ordinárias, salvo licença ou missão autorizada), IV (perda ou suspensão de direitos políticos) e V (decretação pela Justiça Eleitoral), a perda é apenas declarada pela Mesa. Assim, A e C ignoram essa distinção, e B esquece a ressalva do inciso III. A E contraria o § 4º, que diz que a renúncia de parlamentar submetido a processo que possa levar à perda do mandato tem seus efeitos suspensos até as deliberações finais.",
   "lawRef": "Constituição Federal, art. 55, I a VI e §§ 2º a 4º (perda do mandato: decide a Casa, declara a Mesa)"
+ },
+ {
+   "id": "cf-m06-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna de acordo com o art. 47 da Constituição Federal: \"Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas Comissões serão tomadas por ______.\"",
+   "options": [
+     "maioria absoluta dos votos, presente a maioria absoluta de seus membros",
+     "maioria dos votos, presente a terça parte de seus membros",
+     "maioria dos votos, presente a maioria absoluta de seus membros",
+     "maioria absoluta dos votos, presentes dois terços de seus membros",
+     "maioria dos votos dos presentes, sem exigência de quórum de presença"
+   ],
+   "answer": 2,
+   "explanation": "O art. 47 diz que, salvo disposição constitucional em contrário, as deliberações “serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros”. São dois números distintos: quórum de presença (maioria absoluta dos membros) e quórum de votação (maioria dos votos, isto é, dos presentes). A letra A exige maioria absoluta dos votos, o que só vale quando a Constituição dispuser assim. A letra B reduz a presença à terça parte, e a D a eleva a dois terços; ambas não constam do texto. A E elimina o quórum de presença, que o artigo exige expressamente.",
+   "lawRef": "Constituição Federal, art. 47 (quórum de deliberação das Casas e Comissões)"
+ },
+ {
+   "id": "cf-m06-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a competência exclusiva do Congresso Nacional (art. 49 da Constituição Federal).\n\nI - Autorizar o Presidente e o Vice-Presidente da República a se ausentarem do País, quando a ausência exceder a dez dias.\nII - Aprovar, previamente, a alienação ou concessão de terras públicas com área superior a dois mil e quinhentos hectares.\nIII - Escolher dois terços dos membros do Tribunal de Contas da União.\nIV - Autorizar referendo e convocar plebiscito.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "II, III e IV.",
+     "I, II e IV.",
+     "I, III e IV.",
+     "I e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O item I está errado: o art. 49, III, fala em ausência que “exceder a quinze dias”, e não dez. O item II reproduz o inciso XVII (terras públicas com área superior a “dois mil e quinhentos hectares”). O item III reproduz o inciso XIII (“escolher dois terços dos membros do Tribunal de Contas da União”). O item IV reproduz o inciso XV (“autorizar referendo e convocar plebiscito”). Logo, só II, III e IV estão corretos; as demais combinações incluem o item I ou deixam de fora algum item verdadeiro.",
+   "lawRef": "Constituição Federal, art. 49, III, XIII, XV e XVII (competência exclusiva do Congresso Nacional)"
+ },
+ {
+   "id": "cf-m06-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a convocação de autoridades e os pedidos de informação previstos no art. 50 da Constituição Federal, assinale a alternativa INCORRETA.",
+   "options": [
+     "A Câmara dos Deputados, o Senado Federal ou qualquer de suas Comissões podem convocar Ministro de Estado para prestar pessoalmente informações sobre assunto previamente determinado.",
+     "A ausência sem justificação adequada do Ministro de Estado convocado importa crime de responsabilidade.",
+     "Os Ministros de Estado podem comparecer ao Senado, à Câmara ou a suas Comissões por iniciativa própria, mediante entendimentos com a Mesa respectiva.",
+     "Podem ser convocados os titulares de órgãos diretamente subordinados à Presidência da República e o Presidente do Comitê Gestor do Imposto sobre Bens e Serviços.",
+     "A recusa ou o não atendimento a pedido escrito de informações das Mesas, no prazo de quinze dias, importa crime de responsabilidade."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a E: o art. 50, § 2º, fixa o prazo de “trinta dias” para o atendimento aos pedidos escritos encaminhados pelas Mesas, e não quinze. As demais reproduzem o artigo: a convocação é para “prestar, pessoalmente, informações sobre assunto previamente determinado”, com crime de responsabilidade na “ausência sem justificação adequada” (A e B); o comparecimento espontâneo ocorre “mediante entendimentos com a Mesa respectiva” (art. 50, § 1º, letra C); e o caput, na redação da Emenda Constitucional 132/2023, inclui o Presidente do Comitê Gestor do IBS (D).",
+   "lawRef": "Constituição Federal, art. 50, caput e §§ 1º e 2º (convocação de Ministros e pedidos de informação)"
+ },
+ {
+   "id": "cf-m06-autoral-14",
+   "origem": "autoral-ia",
+   "q": "As contas do Presidente da República não foram apresentadas ao Congresso Nacional no prazo constitucional. Segundo o art. 51 da Constituição Federal, quem deve proceder à tomada dessas contas e em que momento isso ocorre?",
+   "options": [
+     "O Senado Federal, quando não apresentadas em trinta dias após a abertura da sessão legislativa.",
+     "A Câmara dos Deputados, quando não apresentadas em sessenta dias após a abertura da sessão legislativa.",
+     "A Câmara dos Deputados, quando não apresentadas em noventa dias após o encerramento do exercício financeiro.",
+     "O Senado Federal, quando não apresentadas em sessenta dias após a abertura da sessão legislativa.",
+     "O Congresso Nacional em sessão conjunta, quando não apresentadas em sessenta dias após o início do exercício financeiro."
+   ],
+   "answer": 1,
+   "explanation": "O art. 51, II, dá à Câmara dos Deputados a competência privativa de “proceder à tomada de contas do Presidente da República, quando não apresentadas ao Congresso Nacional dentro de sessenta dias após a abertura da sessão legislativa”. A letra A e a D trocam a Casa, pois a tomada de contas não é do Senado (que tem as competências do art. 52). A letra A ainda altera o prazo para trinta dias. A C e a E criam marcos (encerramento ou início do exercício financeiro) que o texto não prevê; o termo inicial é a abertura da sessão legislativa.",
+   "lawRef": "Constituição Federal, art. 51, II (tomada de contas do Presidente da República)"
+ },
+ {
+   "id": "cf-m06-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a competência privativa do Senado Federal (art. 52 da Constituição Federal).\n\nI - Aprovar previamente, por voto secreto, após arguição pública, a escolha do Presidente e dos diretores do banco central.\nII - Aprovar previamente, por voto secreto, após arguição pública, a escolha dos chefes de missão diplomática de caráter permanente.\nIII - Aprovar, por maioria absoluta e por voto secreto, a exoneração, de ofício, do Procurador-Geral da República antes do término de seu mandato.\nIV - Autorizar operações externas de natureza financeira, de interesse da União, dos Estados, do Distrito Federal, dos Territórios e dos Municípios.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "II, III e IV.",
+     "I, III e IV.",
+     "I, II e III."
+   ],
+   "answer": 3,
+   "explanation": "O item II está errado: para chefes de missão diplomática de caráter permanente, o art. 52, IV, exige arguição “em sessão secreta”, e não pública. O item I está certo (inciso III, d: arguição pública para presidente e diretores do banco central). O item III reproduz o inciso XI (“maioria absoluta e por voto secreto”). O item IV reproduz o inciso V. Por isso o gabarito é I, III e IV; as combinações que trazem o item II tomam como verdadeira uma regra que o texto não contém.",
+   "lawRef": "Constituição Federal, art. 52, III, d, IV, V e XI (competência privativa do Senado Federal)"
+ },
+ {
+   "id": "cf-m06-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Deputado Federal é denunciado por crime ocorrido após a diplomação, e a denúncia é recebida. De acordo com os §§ 3º e 4º do art. 53 da Constituição Federal, a sustação do andamento da ação:",
+   "options": [
+     "pode ser decidida pela Casa por iniciativa de partido nela representado e pelo voto da maioria de seus membros, até a decisão final, em pedido apreciado em quarenta e cinco dias improrrogáveis.",
+     "depende de iniciativa da Mesa da Casa e do voto de dois terços de seus membros, e o pedido deve ser apreciado em quarenta e cinco dias improrrogáveis.",
+     "pode ser decidida por iniciativa de partido representado na Casa e pelo voto da maioria de seus membros, em pedido apreciado em trinta dias, prorrogáveis uma vez.",
+     "pode ser decidida por iniciativa de partido nela representado e por maioria simples dos presentes, em pedido apreciado em quarenta e cinco dias.",
+     "pode ser requerida por qualquer parlamentar, por maioria absoluta, apenas antes do recebimento da denúncia, em pedido apreciado em noventa dias."
+   ],
+   "answer": 0,
+   "explanation": "O art. 53, § 3º, prevê que, recebida a denúncia por crime ocorrido após a diplomação, a Casa, “por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, poderá, até a decisão final, sustar o andamento da ação”. O § 4º acrescenta que o pedido será apreciado “no prazo improrrogável de quarenta e cinco dias”. A B troca a iniciativa e o quórum (Mesa, dois terços). A C fala em trinta dias prorrogáveis, contrariando o “improrrogável”. A D usa maioria simples dos presentes, e a E antecipa a sustação para antes do recebimento da denúncia.",
+   "lawRef": "Constituição Federal, art. 53, §§ 3º, 4º e 5º (sustação do andamento da ação contra parlamentar)"
+ },
+ {
+   "id": "cf-m06-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre as hipóteses em que Deputado ou Senador não perde o mandato (art. 56 da Constituição Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "Não perde o mandato o parlamentar investido no cargo de Ministro de Estado, Governador de Território ou Secretário de Estado.",
+     "Não perde o mandato o parlamentar licenciado pela respectiva Casa por motivo de doença.",
+     "O suplente será convocado nos casos de vaga, de investidura nas funções previstas no artigo ou de licença superior a noventa dias.",
+     "Havendo vaga e não havendo suplente, haverá eleição para preenchê-la se faltarem mais de quinze meses para o término do mandato.",
+     "Na hipótese de investidura em cargo de Ministro de Estado, o parlamentar poderá optar pela remuneração do mandato."
+   ],
+   "answer": 2,
+   "explanation": "A errada é a C: o art. 56, § 1º, manda convocar o suplente em caso de “licença superior a cento e vinte dias”, e não noventa. Esse também é o limite do inciso II, que protege o licenciado para tratar de interesse particular sem remuneração “desde que, neste caso, o afastamento não ultrapasse cento e vinte dias por sessão legislativa”. As demais estão fiéis ao texto: a investidura em Ministro, Governador de Território ou Secretário (A); a licença por doença (B); a eleição se faltarem “mais de quinze meses” (§ 2º, D); e a opção pela remuneração do mandato (§ 3º, E).",
+   "lawRef": "Constituição Federal, art. 56, I, II e §§ 1º a 3º (casos em que não se perde o mandato)"
+ },
+ {
+   "id": "cf-m06-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 57 da Constituição Federal: o Congresso Nacional reunir-se-á, anualmente, na Capital Federal, de ______ e de ______; e a sessão legislativa não será interrompida sem a aprovação do ______.",
+   "options": [
+     "15 de fevereiro a 30 de junho; 1º de agosto a 15 de dezembro; projeto de lei orçamentária anual",
+     "2 de fevereiro a 17 de julho; 1º de agosto a 22 de dezembro; projeto de plano plurianual",
+     "2 de fevereiro a 30 de junho; 1º de agosto a 15 de dezembro; projeto de lei de diretrizes orçamentárias",
+     "1º de fevereiro a 17 de julho; 1º de setembro a 22 de dezembro; projeto de lei de diretrizes orçamentárias",
+     "2 de fevereiro a 17 de julho; 1º de agosto a 22 de dezembro; projeto de lei de diretrizes orçamentárias"
+   ],
+   "answer": 4,
+   "explanation": "O art. 57, na redação da Emenda Constitucional 50/2006, fixa as reuniões “de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro”, e o § 2º dispõe que “a sessão legislativa não será interrompida sem a aprovação do projeto de lei de diretrizes orçamentárias”. A letra A traz as datas antigas (15 de fevereiro a 30 de junho e 15 de dezembro) e a lei orçamentária anual. A B acerta as datas, mas troca a lei pelo plano plurianual. A C mistura datas novas e antigas. A D muda o início para 1º de fevereiro e o segundo período para setembro.",
+   "lawRef": "Constituição Federal, art. 57, caput e § 2º (reuniões do Congresso Nacional e aprovação da lei de diretrizes orçamentárias)"
+ },
+ {
+   "id": "cf-m06-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as comissões do Congresso Nacional e de suas Casas (art. 58 da Constituição Federal), assinale a alternativa correta.",
+   "options": [
+     "As comissões podem discutir e votar projeto de lei que dispensar a competência do Plenário, salvo se houver recurso de um terço dos membros da Casa.",
+     "Durante o recesso haverá uma Comissão representativa do Congresso Nacional, eleita por suas Casas na última sessão ordinária do período legislativo.",
+     "Na constituição das Mesas e de cada Comissão, é assegurada a representação proporcional dos partidos, sempre e de forma absoluta.",
+     "Cabe às comissões convocar o Presidente da República para prestar informações sobre assuntos inerentes a suas atribuições.",
+     "Cabe às comissões receber petições, reclamações e queixas contra atos de autoridades públicas apenas de entidades da sociedade civil."
+   ],
+   "answer": 1,
+   "explanation": "O art. 58, § 4º, determina que, durante o recesso, “haverá uma Comissão representativa do Congresso Nacional, eleita por suas Casas na última sessão ordinária do período legislativo”. A A erra o número: o § 2º, I, admite recurso de “um décimo dos membros da Casa”. A C esquece a expressão “tanto quanto possível” do § 1º. A D troca o convocado: o § 2º, III, trata de “Ministros de Estado”. A E restringe o inciso IV, que permite receber petições “de qualquer pessoa”.",
+   "lawRef": "Constituição Federal, art. 58, §§ 1º, 2º, I, III e IV, e 4º (comissões e Comissão representativa)"
+ },
+ {
+   "id": "cf-m06-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre as regras complementares das imunidades parlamentares (art. 53 da Constituição Federal).\n\nI - Deputados e Senadores não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.\nII - A incorporação às Forças Armadas de Deputados e Senadores, embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Casa respectiva.\nIII - As imunidades subsistirão durante o estado de sítio, só podendo ser suspensas pelo voto da maioria absoluta dos membros da Casa respectiva.\nIV - A sustação do processo suspende a prescrição, enquanto durar o mandato.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "I, III e IV.",
+     "I, II e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O item III está errado: o art. 53, § 8º, só admite suspender as imunidades durante o estado de sítio “mediante o voto de dois terços dos membros da Casa respectiva”, nos casos de atos praticados fora do recinto incompatíveis com a execução da medida, e não por maioria absoluta. Os demais conferem com o texto: o § 6º (“não serão obrigados a testemunhar”), o § 7º (“dependerá de prévia licença da Casa respectiva”) e o § 5º (“a sustação do processo suspende a prescrição, enquanto durar o mandato”). Assim, estão corretos I, II e IV.",
+   "lawRef": "Constituição Federal, art. 53, §§ 5º a 8º (suspensão da prescrição, testemunho, incorporação às Forças Armadas e estado de sítio)"
  }
 ];

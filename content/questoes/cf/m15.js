@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 4,
   "explanation": "O art. 1º da Lei 10.741/2003 (Estatuto da Pessoa Idosa) diz que o Estatuto se destina a regular os direitos das pessoas com idade igual ou superior a 60 anos; Dona Helena, com 63, é pessoa idosa. Já o art. 230, § 2º, da Constituição Federal diz que, aos maiores de sessenta e cinco anos, é garantida a gratuidade dos transportes coletivos urbanos; o art. 39 do Estatuto repete a idade de 65 anos. Portanto, há dois marcos: 60 anos (condição de idosa) e mais de 65 (gratuidade no transporte coletivo urbano). A alternativa A e a D antecipam a gratuidade para os 60 anos. A B atribui ao Estatuto o critério de 65 anos. A C amplia a gratuidade constitucional a transportes intermunicipais e interestaduais, que o § 2º não menciona. O caput do art. 230 acrescenta que a família, a sociedade e o Estado têm o dever de amparar as pessoas idosas.",
   "lawRef": "Constituição Federal, art. 230, caput e § 2º; Lei 10.741/2003 (Estatuto da Pessoa Idosa), arts. 1º e 39"
+ },
+ {
+   "id": "cf-m15-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Quanto aos espaços territoriais a serem especialmente protegidos, nos termos do art. 225, § 1º, III, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "Devem ser definidos somente pela União, e sua alteração e supressão são permitidas por ato do Poder Executivo, vedada utilização que comprometa os atributos que justifiquem sua proteção",
+     "Devem ser definidos em todas as unidades da Federação, e sua alteração e supressão só são permitidas por lei complementar, vedada qualquer utilização que comprometa seus atributos",
+     "Devem ser definidos em todas as unidades da Federação, e sua alteração e supressão só são permitidas por lei, admitida utilização que comprometa seus atributos se autorizada pelo órgão ambiental",
+     "Devem ser definidos em todas as unidades da Federação, e sua supressão é permitida mediante estudo prévio de impacto ambiental, dispensada a edição de lei",
+     "Devem ser definidos em todas as unidades da Federação, e sua alteração e supressão só são permitidas por lei, vedada utilização que comprometa seus atributos"
+   ],
+   "answer": 4,
+   "explanation": "O art. 225, § 1º, III, atribui ao Poder Público \"definir, em todas as unidades da Federação, espaços territoriais e seus componentes a serem especialmente protegidos, sendo a alteração e a supressão permitidas somente através de lei, vedada qualquer utilização que comprometa a integridade dos atributos que justifiquem sua proteção\". Erram as que limitam a definição à União ou admitem ato do Poder Executivo, as que exigem lei complementar (o texto fala em \"lei\"), as que admitem utilização lesiva aos atributos e as que dispensam lei, pois o estudo prévio de impacto ambiental é outro instrumento (inciso IV).",
+   "lawRef": "Constituição Federal, art. 225, § 1º, III (espaços territoriais especialmente protegidos)"
+ },
+ {
+   "id": "cf-m15-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o que incumbe ao Poder Público para assegurar a efetividade do direito ao meio ambiente ecologicamente equilibrado, conforme o art. 225, § 1º, da Constituição Federal.",
+   "options": [
+     "Preservar e restaurar os processos ecológicos essenciais e prover o manejo ecológico das espécies e ecossistemas.",
+     "Promover a educação ambiental apenas nos ensinos fundamental e médio e a conscientização pública para a preservação do meio ambiente.",
+     "Preservar a diversidade e a integridade do patrimônio genético do País e fiscalizar as entidades dedicadas à pesquisa e manipulação de material genético.",
+     "Controlar a produção, a comercialização e o emprego de técnicas, métodos e substâncias que comportem risco para a vida, a qualidade de vida e o meio ambiente.",
+     "Proteger a fauna e a flora, vedadas, na forma da lei, as práticas que coloquem em risco sua função ecológica, provoquem a extinção de espécies ou submetam os animais a crueldade."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a que limita a educação ambiental ao ensino fundamental e médio. O art. 225, § 1º, VI, determina \"promover a educação ambiental em todos os níveis de ensino e a conscientização pública para a preservação do meio ambiente\". As demais reproduzem os incisos I (\"preservar e restaurar os processos ecológicos essenciais e prover o manejo ecológico das espécies e ecossistemas\"), II (patrimônio genético), V (\"controlar a produção, a comercialização e o emprego de técnicas, métodos e substâncias que comportem risco\") e VII (proteção da fauna e da flora, vedada a crueldade).",
+   "lawRef": "Constituição Federal, art. 225, § 1º, I, II, V, VI e VII (incumbências do Poder Público para a efetividade do direito ao meio ambiente)"
+ },
+ {
+   "id": "cf-m15-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas sobre o art. 225 da Constituição Federal.\nI. Aquele que explorar recursos minerais fica obrigado a recuperar o meio ambiente degradado, de acordo com solução técnica exigida pelo órgão público competente, na forma da lei.\nII. São indisponíveis as terras devolutas ou arrecadadas pelos Estados, por ações discriminatórias, necessárias à proteção dos ecossistemas naturais.\nIII. As usinas que operem com reator nuclear deverão ter sua localização definida em lei federal, sem o que não poderão ser instaladas.\nIV. As usinas que operem com reator nuclear terão sua localização definida por ato do Poder Executivo federal, ouvido o Congresso Nacional.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "II e IV, apenas.",
+     "III e IV, apenas.",
+     "I, II e III, apenas.",
+     "Todas as afirmativas estão corretas."
+   ],
+   "answer": 3,
+   "explanation": "O item IV está errado: o art. 225, § 6º, exige que as usinas com reator nuclear tenham \"sua localização definida em lei federal, sem o que não poderão ser instaladas\", e não ato do Poder Executivo. Estão corretos o I (§ 2º: obrigação de \"recuperar o meio ambiente degradado, de acordo com solução técnica exigida pelo órgão público competente, na forma da lei\"), o II (§ 5º: \"São indisponíveis as terras devolutas ou arrecadadas pelos Estados, por ações discriminatórias, necessárias à proteção dos ecossistemas naturais\") e o III (§ 6º).",
+   "lawRef": "Constituição Federal, art. 225, §§ 2º, 5º e 6º (recuperação de áreas, terras devolutas e usinas nucleares)"
+ },
+ {
+   "id": "cf-m15-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas sobre a família, previstas no art. 226 da Constituição Federal.\nI. O casamento é civil, sendo gratuita a celebração apenas para quem comprove insuficiência de recursos.\nII. Os direitos e deveres referentes à sociedade conjugal são exercidos igualmente pelo homem e pela mulher.\nIII. O Estado assegurará a assistência à família na pessoa de cada um dos que a integram, criando mecanismos para coibir a violência no âmbito de suas relações.\nIV. A família, base da sociedade, tem especial proteção do Estado.\nEstá correto o que se afirma em:",
+   "options": [
+     "II, III e IV, apenas.",
+     "I e II, apenas.",
+     "I, III e IV, apenas.",
+     "III e IV, apenas.",
+     "Todas as afirmativas estão corretas."
+   ],
+   "answer": 0,
+   "explanation": "O item I está errado: o art. 226, § 1º, diz apenas que \"o casamento é civil e gratuita a celebração\", sem condicionar a gratuidade à comprovação de insuficiência de recursos. Estão corretos o II (§ 5º: os direitos e deveres da sociedade conjugal \"são exercidos igualmente pelo homem e pela mulher\"), o III (§ 8º: \"O Estado assegurará a assistência à família na pessoa de cada um dos que a integram, criando mecanismos para coibir a violência no âmbito de suas relações\") e o IV (caput: \"A família, base da sociedade, tem especial proteção do Estado\").",
+   "lawRef": "Constituição Federal, art. 226, caput e §§ 1º, 5º e 8º (proteção da família)"
+ },
+ {
+   "id": "cf-m15-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre a assistência integral à saúde da criança, do adolescente e do jovem, conforme o art. 227, §§ 1º e 2º, da Constituição Federal.",
+   "options": [
+     "O Estado promoverá programas de assistência integral à saúde, admitida a participação de entidades não governamentais, mediante políticas específicas.",
+     "Um dos preceitos é a criação de programas de prevenção e atendimento especializado para as pessoas portadoras de deficiência física, sensorial ou mental.",
+     "Um dos preceitos é a aplicação de percentual dos recursos públicos destinados à educação na assistência materno-infantil.",
+     "Um dos preceitos é a integração social do adolescente e do jovem portador de deficiência, mediante o treinamento para o trabalho e a convivência.",
+     "A lei disporá sobre normas de construção dos logradouros e dos edifícios de uso público, a fim de garantir acesso adequado às pessoas portadoras de deficiência."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a que fala em recursos destinados à educação. O art. 227, § 1º, I, prevê \"aplicação de percentual dos recursos públicos destinados à saúde na assistência materno-infantil\". As demais reproduzem o texto: o caput do § 1º (\"admitida a participação de entidades não governamentais, mediante políticas específicas\"), o inciso II (programas de prevenção e atendimento especializado e \"integração social do adolescente e do jovem portador de deficiência, mediante o treinamento para o trabalho e a convivência\") e o § 2º (normas de construção dos logradouros e edifícios de uso público para \"garantir acesso adequado às pessoas portadoras de deficiência\").",
+   "lawRef": "Constituição Federal, art. 227, §§ 1º, I e II, e 2º (assistência à saúde da criança, do adolescente e do jovem)"
+ },
+ {
+   "id": "cf-m15-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas sobre o direito a proteção especial da criança, do adolescente e do jovem, previsto no art. 227, § 3º, da Constituição Federal.\nI. Abrange a garantia de direitos previdenciários e trabalhistas.\nII. Abrange a garantia de acesso do trabalhador adolescente e jovem à escola.\nIII. Abrange a obediência aos princípios de brevidade, excepcionalidade e respeito à condição peculiar de pessoa em desenvolvimento na aplicação de medida privativa da liberdade, salvo em caso de ato infracional grave.\nIV. Abrange o estímulo do Poder Público, através de assistência jurídica, incentivos fiscais e subsídios, nos termos da lei, ao acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e III, apenas.",
+     "II e III, apenas.",
+     "I, II e III, apenas.",
+     "Todas as afirmativas estão corretas.",
+     "I, II e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O item III está errado: o art. 227, § 3º, V, exige \"obediência aos princípios de brevidade, excepcionalidade e respeito à condição peculiar de pessoa em desenvolvimento, quando da aplicação de qualquer medida privativa da liberdade\", sem a exceção para ato infracional grave. Estão corretos o I (inciso II: \"garantia de direitos previdenciários e trabalhistas\"), o II (inciso III: \"garantia de acesso do trabalhador adolescente e jovem à escola\") e o IV (inciso VI: estímulo do Poder Público ao acolhimento, \"sob a forma de guarda, de criança ou adolescente órfão ou abandonado\").",
+   "lawRef": "Constituição Federal, art. 227, § 3º, II, III, V e VI (direito a proteção especial)"
+ },
+ {
+   "id": "cf-m15-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a juventude, nos termos do art. 227, § 8º, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "A lei complementar estabelecerá o estatuto da juventude, destinado a regular os direitos dos jovens, e o plano nacional de juventude, de duração decenal, para a articulação das esferas do poder público",
+     "A lei estabelecerá o estatuto da juventude, destinado a regular os direitos dos jovens, e o plano nacional de juventude, de duração decenal, visando à articulação das várias esferas do poder público",
+     "A lei estabelecerá o estatuto da juventude, destinado a regular os direitos dos jovens, e o plano nacional de juventude, de duração quinquenal, visando à articulação das várias esferas do poder público",
+     "A lei estabelecerá apenas o plano nacional de juventude, de duração decenal, cabendo a cada Município editar o estatuto da juventude destinado a regular os direitos dos jovens",
+     "A lei estabelecerá o estatuto da juventude e o plano nacional de juventude, de duração decenal, visando à articulação entre a União e os Estados para a execução de políticas públicas"
+   ],
+   "answer": 1,
+   "explanation": "O art. 227, § 8º, determina que \"a lei estabelecerá: I - o estatuto da juventude, destinado a regular os direitos dos jovens; II - o plano nacional de juventude, de duração decenal, visando à articulação das várias esferas do poder público para a execução de políticas públicas\". As erradas exigem lei complementar, falam em duração quinquenal, transferem o estatuto aos Municípios ou restringem a articulação à União e aos Estados, quando o texto fala em \"várias esferas do poder público\".",
+   "lawRef": "Constituição Federal, art. 227, § 8º, I e II (estatuto e plano nacional de juventude)"
+ },
+ {
+   "id": "cf-m15-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O art. 229 da Constituição Federal dispõe que os pais têm o dever de ___, criar e educar os filhos ___, e os filhos ___ têm o dever de ajudar e amparar os pais na velhice, carência ou enfermidade. Assinale a alternativa que preenche corretamente as lacunas.",
+   "options": [
+     "sustentar; menores; maiores",
+     "assistir; menores; capazes",
+     "assistir; incapazes; maiores",
+     "assistir; menores; maiores",
+     "proteger; maiores; menores"
+   ],
+   "answer": 3,
+   "explanation": "O art. 229 estabelece: \"Os pais têm o dever de assistir, criar e educar os filhos menores, e os filhos maiores têm o dever de ajudar e amparar os pais na velhice, carência ou enfermidade\". As demais trocam \"assistir\" por \"sustentar\" ou \"proteger\", \"maiores\" por \"capazes\" (o critério é a idade, não a capacidade civil) ou invertem o par menores e maiores, o que desfigura a reciprocidade do dever.",
+   "lawRef": "Constituição Federal, art. 229 (deveres recíprocos de pais e filhos)"
+ },
+ {
+   "id": "cf-m15-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o aproveitamento de recursos em terras indígenas, nos termos do art. 231, § 3º, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "O aproveitamento dos recursos hídricos, a pesquisa e a lavra das riquezas minerais só podem ser efetivados com autorização do Congresso Nacional, ouvidas as comunidades afetadas, assegurada a elas participação nos resultados da lavra",
+     "O aproveitamento dos recursos hídricos, a pesquisa e a lavra das riquezas minerais só podem ser efetivados com autorização do Presidente da República, ouvido o órgão indigenista oficial",
+     "O aproveitamento dos recursos hídricos, a pesquisa e a lavra das riquezas minerais só podem ser efetivados com autorização do Congresso Nacional, dispensada a oitiva das comunidades afetadas",
+     "O aproveitamento dos recursos hídricos, a pesquisa e a lavra das riquezas minerais só podem ser efetivados com autorização do Senado Federal, ouvidas as comunidades afetadas",
+     "O aproveitamento dos recursos hídricos e a pesquisa e lavra das riquezas minerais independem de autorização, assegurada às comunidades participação nos resultados da lavra"
+   ],
+   "answer": 0,
+   "explanation": "O art. 231, § 3º, dispõe: \"O aproveitamento dos recursos hídricos, incluídos os potenciais energéticos, a pesquisa e a lavra das riquezas minerais em terras indígenas só podem ser efetivados com autorização do Congresso Nacional, ouvidas as comunidades afetadas, ficando-lhes assegurada participação nos resultados da lavra, na forma da lei\". As erradas trocam o Congresso Nacional pelo Presidente da República ou pelo Senado Federal, dispensam a oitiva das comunidades ou dispensam a autorização.",
+   "lawRef": "Constituição Federal, art. 231, § 3º (recursos hídricos e minerais em terras indígenas)"
+ },
+ {
+   "id": "cf-m15-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 231, § 1º, da Constituição Federal, são terras tradicionalmente ocupadas pelos índios:",
+   "options": [
+     "as por eles habitadas em caráter permanente ou temporário, as utilizadas para suas atividades produtivas, as imprescindíveis à preservação dos recursos ambientais e as necessárias a sua reprodução física e cultural",
+     "as por eles habitadas em caráter permanente, as utilizadas para suas atividades produtivas e as que forem demarcadas por decreto do Presidente da República, segundo seus usos, costumes e tradições",
+     "as por eles habitadas em caráter permanente, as utilizadas para suas atividades produtivas, as imprescindíveis à preservação dos recursos ambientais necessários a seu bem-estar e as necessárias a sua reprodução física e cultural",
+     "as por eles habitadas em caráter permanente, as imprescindíveis à preservação dos recursos ambientais necessários a seu bem-estar e as necessárias a sua reprodução física, econômica e cultural",
+     "as por eles habitadas em caráter permanente e as imprescindíveis à preservação dos recursos ambientais, excluídas as utilizadas para atividades produtivas e as necessárias a sua reprodução cultural"
+   ],
+   "answer": 2,
+   "explanation": "O art. 231, § 1º, define como tradicionalmente ocupadas \"as por eles habitadas em caráter permanente, as utilizadas para suas atividades produtivas, as imprescindíveis à preservação dos recursos ambientais necessários a seu bem-estar e as necessárias a sua reprodução física e cultural, segundo seus usos, costumes e tradições\". Erram as que incluem a habitação temporária, as que substituem requisitos por demarcação por decreto, as que acrescentam a reprodução \"econômica\" ou omitem a reprodução física e as que excluem as utilizadas para atividades produtivas.",
+   "lawRef": "Constituição Federal, art. 231, § 1º (terras tradicionalmente ocupadas pelos índios)"
  }
 ];

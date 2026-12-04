@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 34, VI, da Constituição Federal permite a intervenção da União nos Estados e no Distrito Federal para prover a execução de lei federal, ordem ou decisão judicial. O art. 36, § 1º, diz que o decreto de intervenção, que especificará a amplitude, o prazo e as condições de execução e, se couber, nomeará o interventor, será submetido à apreciação do Congresso Nacional ou da Assembleia Legislativa no prazo de vinte e quatro horas. Mas o § 3º diz que, nos casos do art. 34, VI e VII, ou do art. 35, IV, fica dispensada a apreciação pelo Congresso Nacional ou pela Assembleia Legislativa, e o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade. A alternativa A ignora a dispensa; B restringe a dispensa a hipótese que não é a do § 3º (o art. 34, IV, está sujeito ao controle político); C exige interventor e aprovação sempre; E inventa efeito suspensivo e prazo de dez dias.",
   "lawRef": "Constituição Federal, art. 34, VI; art. 36, §§ 1º e 3º (controle político do decreto interventivo)"
+ },
+ {
+   "id": "cf-m04-autoral-11",
+   "origem": "autoral-ia",
+   "q": "O art. 20, § 2º, da Constituição Federal trata da faixa de fronteira. Assinale a alternativa que preenche corretamente as lacunas: a faixa de até ___ de largura, ao longo das fronteiras terrestres, é considerada fundamental para defesa do território nacional, e sua ocupação e utilização serão reguladas em ___.",
+   "options": [
+     "cem quilômetros; lei.",
+     "cento e cinquenta quilômetros; lei complementar.",
+     "duzentos quilômetros; lei.",
+     "cento e cinquenta quilômetros; decreto do Presidente da República.",
+     "cento e cinquenta quilômetros; lei."
+   ],
+   "answer": 4,
+   "explanation": "O art. 20, § 2º, dispõe: \"A faixa de até cento e cinqüenta quilômetros de largura, ao longo das fronteiras terrestres, designada como faixa de fronteira, é considerada fundamental para defesa do território nacional, e sua ocupação e utilização serão reguladas em lei\". Portanto, a largura não é de cem nem de duzentos quilômetros, e a regulação se faz por lei ordinária, e não por lei complementar ou decreto.",
+   "lawRef": "Constituição Federal, art. 20, § 2º"
+ },
+ {
+   "id": "cf-m04-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, a respeito dos bens da União e dos Estados, nos termos dos arts. 20 e 26 da Constituição Federal.\nI. São bens da União os potenciais de energia hidráulica.\nII. São bens dos Estados as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares.\nIII. Incluem-se entre os bens dos Estados as áreas, nas ilhas oceânicas e costeiras, que estiverem no seu domínio, excluídas aquelas sob domínio da União, Municípios ou terceiros.\nIV. São bens da União as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I e III.",
+     "I, III e IV.",
+     "II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O item I está certo (art. 20, VIII: \"os potenciais de energia hidráulica\"), e o item III reproduz o art. 26, II. O item II inverte a titularidade: o art. 20, II, atribui à União \"as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares\", enquanto o art. 26, IV, deixa aos Estados \"as terras devolutas não compreendidas entre as da União\". O item IV também erra: o art. 26, I, inclui entre os bens dos Estados \"as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito, ressalvadas, neste caso, na forma da lei, as decorrentes de obras da União\".",
+   "lawRef": "Constituição Federal, art. 20, II e VIII; art. 26, I, II e IV"
+ },
+ {
+   "id": "cf-m04-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 27 da Constituição Federal fixa o número de Deputados à Assembleia Legislativa. Assinale a alternativa que preenche corretamente as lacunas: o número de Deputados Estaduais corresponderá ao ___ da representação do Estado na Câmara dos Deputados e, atingido o número de ___, será acrescido de tantos quantos forem os Deputados Federais acima de ___.",
+   "options": [
+     "triplo; trinta e seis; doze.",
+     "dobro; trinta e seis; doze.",
+     "triplo; quarenta e dois; doze.",
+     "triplo; trinta e seis; oito.",
+     "dobro; trinta; dez."
+   ],
+   "answer": 0,
+   "explanation": "O art. 27, caput, estabelece: \"O número de Deputados à Assembléia Legislativa corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze\". As alternativas erradas trocam \"triplo\" por \"dobro\" ou alteram um dos números (quarenta e dois, trinta, oito, dez).",
+   "lawRef": "Constituição Federal, art. 27, caput"
+ },
+ {
+   "id": "cf-m04-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Quanto à eleição e à posse do Governador de Estado, assinale a alternativa que reproduz corretamente o art. 28 da Constituição Federal, na redação vigente: o mandato é de ___, a eleição se realiza no ___ do ano anterior ao do término do mandato dos antecessores, em primeiro turno, e a posse ocorre em ___ do ano subsequente.",
+   "options": [
+     "quatro anos; primeiro domingo de outubro; 1º de janeiro.",
+     "cinco anos; primeiro domingo de outubro; 6 de janeiro.",
+     "quatro anos; primeiro domingo de novembro; 6 de janeiro.",
+     "quatro anos; primeiro domingo de outubro; 6 de janeiro.",
+     "quatro anos; terceiro domingo de outubro; 15 de janeiro."
+   ],
+   "answer": 3,
+   "explanation": "Na redação dada pela Emenda Constitucional 111/2021, o art. 28 prevê a eleição \"para mandato de 4 (quatro) anos\", realizada \"no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a posse ocorrerá em 6 de janeiro do ano subsequente\". A data de 1º de janeiro é a das redações anteriores; as demais alternativas alteram o prazo do mandato ou a data da eleição ou da posse.",
+   "lawRef": "Constituição Federal, art. 28, caput"
+ },
+ {
+   "id": "cf-m04-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 29, caput, da Constituição Federal, o Município reger-se-á por lei orgânica, votada em ___, com interstício mínimo de ___, e aprovada por ___ dos membros da Câmara Municipal, que a promulgará. Assinale a alternativa que preenche corretamente as lacunas.",
+   "options": [
+     "dois turnos; cinco dias; dois terços.",
+     "dois turnos; dez dias; dois terços.",
+     "dois turnos; dez dias; três quintos.",
+     "turno único; dez dias; maioria absoluta.",
+     "dois turnos; trinta dias; maioria absoluta."
+   ],
+   "answer": 1,
+   "explanation": "O art. 29, caput, determina que \"o Município reger-se-á por lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará\". Os outros números ou quóruns (cinco ou trinta dias, três quintos, maioria absoluta) e o turno único não constam do dispositivo.",
+   "lawRef": "Constituição Federal, art. 29, caput"
+ },
+ {
+   "id": "cf-m04-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, a respeito do subsídio máximo dos Vereadores em relação ao subsídio dos Deputados Estaduais, conforme o art. 29, VI, da Constituição Federal.\nI. Em Municípios de até dez mil habitantes, corresponderá a vinte por cento.\nII. Em Municípios de dez mil e um a cinquenta mil habitantes, corresponderá a trinta por cento.\nIII. Em Municípios de cinquenta mil e um a cem mil habitantes, corresponderá a cinquenta por cento.\nIV. Em Municípios de mais de quinhentos mil habitantes, corresponderá a setenta e cinco por cento.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "I, II e III.",
+     "I, II e IV.",
+     "II, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 29, VI, fixa os limites máximos: \"a) em Municípios de até dez mil habitantes, o subsídio máximo dos Vereadores corresponderá a vinte por cento do subsídio dos Deputados Estaduais\"; \"b) em Municípios de dez mil e um a cinqüenta mil habitantes, o subsídio máximo dos Vereadores corresponderá a trinta por cento\"; \"c) em Municípios de cinqüenta mil e um a cem mil habitantes, o subsídio máximo dos Vereadores corresponderá a quarenta por cento\"; \"f) em Municípios de mais de quinhentos mil habitantes, o subsídio máximo dos Vereadores corresponderá a setenta e cinco por cento\". Por isso o item III, que diz cinquenta por cento para a faixa de cinquenta mil e um a cem mil habitantes, está errado: o percentual é de quarenta por cento.",
+   "lawRef": "Constituição Federal, art. 29, VI, a, b, c e f"
+ },
+ {
+   "id": "cf-m04-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA a respeito da competência dos Municípios, nos termos do art. 30 da Constituição Federal.",
+   "options": [
+     "Compete aos Municípios organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluído o transporte coletivo, que tem caráter essencial.",
+     "Compete aos Municípios criar, organizar e suprimir distritos, independentemente da legislação estadual.",
+     "Compete aos Municípios manter, com a cooperação técnica e financeira da União e do Estado, programas de educação infantil e de ensino fundamental.",
+     "Compete aos Municípios prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população.",
+     "Compete aos Municípios promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual."
+   ],
+   "answer": 1,
+   "explanation": "O art. 30, IV, atribui aos Municípios \"criar, organizar e suprimir distritos, observada a legislação estadual\", e não de forma independente dela. As outras alternativas reproduzem os incisos V (transporte coletivo \"que tem caráter essencial\"), VI (\"programas de educação infantil e de ensino fundamental\"), VII (\"serviços de atendimento à saúde da população\", com cooperação técnica e financeira da União e do Estado) e IX (proteção do patrimônio histórico-cultural local).",
+   "lawRef": "Constituição Federal, art. 30, IV, V, VI, VII e IX"
+ },
+ {
+   "id": "cf-m04-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O art. 31, §§ 2º e 3º, da Constituição Federal trata do parecer prévio sobre as contas municipais e da sua publicidade. Assinale a alternativa que preenche corretamente as lacunas: o parecer prévio só deixará de prevalecer por decisão de ___ dos membros da Câmara Municipal; as contas do Município ficarão, durante ___ dias, anualmente, à disposição de qualquer ___.",
+   "options": [
+     "maioria absoluta; sessenta; contribuinte.",
+     "dois terços; trinta; contribuinte.",
+     "dois terços; sessenta; cidadão.",
+     "três quintos; noventa; eleitor.",
+     "dois terços; sessenta; contribuinte."
+   ],
+   "answer": 4,
+   "explanation": "O art. 31, § 2º, diz que o parecer prévio \"só deixará de prevalecer por decisão de dois terços dos membros da Câmara Municipal\"; o § 3º, que \"as contas dos Municípios ficarão, durante sessenta dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei\". As demais alternativas trocam o quórum, o prazo ou quem pode examinar as contas (cidadão, eleitor).",
+   "lawRef": "Constituição Federal, art. 31, §§ 2º e 3º"
+ },
+ {
+   "id": "cf-m04-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA a respeito dos Territórios Federais, nos termos do art. 33 da Constituição Federal.",
+   "options": [
+     "A lei disporá sobre a organização administrativa e judiciária dos Territórios.",
+     "Os Territórios poderão ser divididos em Municípios, aos quais se aplicará, no que couber, o disposto no capítulo constitucional dos Municípios.",
+     "As contas do Governo do Território serão submetidas ao Congresso Nacional, com parecer prévio do Tribunal de Contas da União.",
+     "Nos Territórios Federais com mais de cem mil habitantes, além do Governador eleito pela população, haverá órgãos judiciários de primeira e segunda instância.",
+     "Nos Territórios Federais com mais de cem mil habitantes haverá membros do Ministério Público e defensores públicos federais."
+   ],
+   "answer": 3,
+   "explanation": "O art. 33, § 3º, prevê que nos Territórios com mais de cem mil habitantes, \"além do Governador nomeado na forma desta Constituição, haverá órgãos judiciários de primeira e segunda instância, membros do Ministério Público e defensores públicos federais\". O Governador é nomeado, e não eleito pela população. As demais alternativas reproduzem o caput (organização administrativa e judiciária por lei), o § 1º (divisão em Municípios) e o § 2º (contas submetidas ao Congresso, \"com parecer prévio do Tribunal de Contas da União\").",
+   "lawRef": "Constituição Federal, art. 33, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cf-m04-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, sobre as hipóteses de intervenção da União nos Estados e no Distrito Federal, nos termos do art. 34 da Constituição Federal.\nI. A União pode intervir para reorganizar as finanças da unidade da Federação que suspender o pagamento da dívida fundada por mais de um ano consecutivo, salvo motivo de força maior.\nII. A União pode intervir para reorganizar as finanças da unidade da Federação que deixar de entregar aos Municípios receitas tributárias fixadas na Constituição, dentro dos prazos estabelecidos em lei.\nIII. A União pode intervir para assegurar a observância do princípio constitucional da autonomia municipal.\nIV. A União pode intervir para assegurar a observância da aplicação do mínimo exigido da receita resultante de impostos estaduais na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde.\nEstão corretos apenas os itens:",
+   "options": [
+     "II, III e IV.",
+     "I, II e III.",
+     "I e IV.",
+     "II e III.",
+     "I, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O item I erra o prazo: o art. 34, V, a, trata da unidade que \"suspender o pagamento da dívida fundada por mais de dois anos consecutivos, salvo motivo de força maior\". Os demais estão corretos: o inciso V, b (\"deixar de entregar aos Municípios receitas tributárias fixadas nesta Constituição, dentro dos prazos estabelecidos em lei\"), o inciso VII, c (\"autonomia municipal\") e o inciso VII, e (\"aplicação do mínimo exigido da receita resultante de impostos estaduais, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde\").",
+   "lawRef": "Constituição Federal, art. 34, V, a e b; VII, c e e"
  }
 ];

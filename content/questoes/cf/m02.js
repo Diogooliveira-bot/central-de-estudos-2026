@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 5º, LXXIII, da Constituição Federal diz que qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência. Legitimado é o cidadão (eleitor), e a Súmula 365 do STF diz que pessoa jurídica não tem legitimidade para propor ação popular (B está errada). O habeas data (inciso LXXII) serve para conhecer ou retificar informações relativas à pessoa do impetrante, constantes de registros de entidades governamentais ou de caráter público, e não para obter informação sobre terceiros ou obras (A). O mandado de injunção (inciso LXXI) exige falta de norma regulamentadora que torne inviável o exercício de direitos e liberdades constitucionais (C). A alternativa E descreve o mandado de segurança (inciso LXIX), e não o habeas corpus, que protege a liberdade de locomoção.",
   "lawRef": "Constituição Federal, art. 5º, LXXI a LXXIII; Súmula 365 do STF (pessoa jurídica não propõe ação popular)"
+ },
+ {
+   "id": "cf-m02-autoral-11",
+   "origem": "autoral-ia",
+   "q": "A respeito da pequena propriedade rural, o art. 5º da Constituição Federal estabelece garantia específica. Assinale a alternativa que a reproduz corretamente.",
+   "options": [
+     "Desde que trabalhada pela família, não será objeto de penhora para pagamento de qualquer débito do proprietário.",
+     "Desde que o proprietário não possua outra, não será objeto de desapropriação para fins de reforma agrária.",
+     "Desde que não possua o proprietário outra propriedade, não será objeto de penhora por débitos de sua atividade produtiva.",
+     "Desde que trabalhada pela família, não será objeto de penhora para pagamento de débitos decorrentes de sua atividade produtiva.",
+     "Desde que trabalhada pelo próprio proprietário, não será objeto de penhora por débitos fiscais ou trabalhistas."
+   ],
+   "answer": 3,
+   "explanation": "O art. 5º, XXVI, diz que \"a pequena propriedade rural, assim definida em lei, desde que trabalhada pela família, não será objeto de penhora para pagamento de débitos decorrentes de sua atividade produtiva\". A primeira alternativa errada amplia a proteção a \"qualquer débito\"; a segunda mistura com o art. 185, I (desapropriação para reforma agrária, em que se exige não possuir o proprietário outra propriedade); a terceira troca o requisito (família) por \"não possuir outra\"; a quarta troca \"pela família\" por \"pelo próprio proprietário\" e cria exceções (\"débitos fiscais ou trabalhistas\") que o inciso não prevê.",
+   "lawRef": "Constituição Federal, art. 5º, XXVI"
+ },
+ {
+   "id": "cf-m02-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 5º, XLV, da Constituição Federal, nenhuma pena passará da pessoa do condenado. Assinale a alternativa que traz a ressalva contida no próprio inciso.",
+   "options": [
+     "A obrigação de reparar o dano e a multa podem, nos termos da lei, ser estendidas aos sucessores, sem limite, por ser dívida do espólio.",
+     "A obrigação de reparar o dano e a decretação do perdimento de bens podem, nos termos da lei, ser estendidas aos sucessores, até o limite do valor do patrimônio transferido.",
+     "Apenas a obrigação de reparar o dano pode ser estendida aos sucessores; o perdimento de bens é vedado, por ser pena.",
+     "A obrigação de reparar o dano e o perdimento de bens podem ser estendidos aos sucessores, até o limite da legítima.",
+     "Nenhuma pena passará da pessoa do condenado, sem exceção, nem mesmo quanto à obrigação de reparar o dano."
+   ],
+   "answer": 1,
+   "explanation": "O art. 5º, XLV, estabelece: \"nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido\". Está errado falar em multa, em ausência de limite, em exclusão do perdimento de bens, em \"limite da legítima\" ou em ausência de exceção: o texto expressamente admite a extensão da reparação e do perdimento, limitada ao valor do patrimônio transferido.",
+   "lawRef": "Constituição Federal, art. 5º, XLV"
+ },
+ {
+   "id": "cf-m02-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Quanto à extradição, assinale a alternativa INCORRETA, nos termos do art. 5º da Constituição Federal.",
+   "options": [
+     "Será concedida extradição de estrangeiro por crime político, desde que o crime tenha sido praticado fora do território nacional.",
+     "O brasileiro naturalizado pode ser extraditado em caso de crime comum praticado antes da naturalização.",
+     "O brasileiro naturalizado pode ser extraditado em caso de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei.",
+     "Não será concedida extradição de estrangeiro por crime de opinião.",
+     "O brasileiro nato não pode ser extraditado em nenhuma hipótese."
+   ],
+   "answer": 0,
+   "explanation": "O art. 5º, LII, é claro: \"não será concedida extradição de estrangeiro por crime político ou de opinião\", sem a condição criada na alternativa incorreta. As demais correspondem ao inciso LI: \"nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei\". Daí decorre que o brasileiro nato nunca é extraditado.",
+   "lawRef": "Constituição Federal, art. 5º, LI e LII"
+ },
+ {
+   "id": "cf-m02-autoral-14",
+   "origem": "autoral-ia",
+   "q": "O art. 5º, LXX, da Constituição Federal trata dos legitimados para impetrar o mandado de segurança coletivo. Assinale a alternativa que o reproduz corretamente.",
+   "options": [
+     "Partido político com representação no Congresso Nacional; organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos dois anos.",
+     "Partido político com registro no Tribunal Superior Eleitoral; organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano.",
+     "Partido político com representação no Congresso Nacional; organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos seis meses.",
+     "Partido político com representação na Câmara dos Deputados; organização sindical ou entidade de classe, apenas, em funcionamento há pelo menos um ano.",
+     "Partido político com representação no Congresso Nacional; organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano."
+   ],
+   "answer": 4,
+   "explanation": "O inciso LXX do art. 5º diz que o mandado de segurança coletivo pode ser impetrado por \"a) partido político com representação no Congresso Nacional; b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados\". As demais alternativas erram o prazo (dois anos, seis meses), trocam a exigência do partido (registro no Tribunal Superior Eleitoral; representação só na Câmara) ou excluem as associações do rol.",
+   "lawRef": "Constituição Federal, art. 5º, LXX, a e b"
+ },
+ {
+   "id": "cf-m02-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 5º, XLVIII, da Constituição Federal, a pena será cumprida em estabelecimentos distintos, de acordo com certos critérios. Assinale a alternativa que os indica corretamente.",
+   "options": [
+     "a gravidade da pena, a idade e o sexo do apenado.",
+     "a natureza do delito, a reincidência e o sexo do apenado.",
+     "a natureza do delito, a idade e o sexo do apenado.",
+     "a natureza do delito, a idade e a condição social do apenado.",
+     "a natureza do delito, a periculosidade e a idade do apenado."
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, XLVIII, prevê: \"a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado\". Não há menção à gravidade da pena, à reincidência, à condição social ou à periculosidade. Esses critérios aparecem nas alternativas erradas, que substituem um dos três elementos do texto por outro plausível.",
+   "lawRef": "Constituição Federal, art. 5º, XLVIII"
+ },
+ {
+   "id": "cf-m02-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, a respeito do art. 5º, XXXIII e XXXIV, da Constituição Federal.\nI. Todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade.\nII. É assegurado a todos, independentemente do pagamento de taxas, o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder.\nIII. A obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal, é assegurada mediante pagamento de taxa fixada em lei.\nIV. Estão ressalvadas do direito a informações aquelas cujo sigilo seja imprescindível à segurança nacional e à ordem pública.\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e III.",
+     "II e III.",
+     "I, II e IV.",
+     "III e IV.",
+     "I e II."
+   ],
+   "answer": 4,
+   "explanation": "O item I reproduz o inciso XXXIII, e o item II, a alínea a do inciso XXXIV (\"independentemente do pagamento de taxas\"). O item III erra: a alínea b do mesmo inciso garante certidões também \"independentemente do pagamento de taxas\". O item IV erra na expressão: o inciso XXXIII ressalva as informações \"cujo sigilo seja imprescindível à segurança da sociedade e do Estado\", e não \"segurança nacional e ordem pública\".",
+   "lawRef": "Constituição Federal, art. 5º, XXXIII e XXXIV, a e b"
+ },
+ {
+   "id": "cf-m02-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, a respeito da gratuidade prevista no art. 5º, LXXVI e LXXVII, da Constituição Federal.\nI. São gratuitos para os reconhecidamente pobres, na forma da lei, o registro civil de nascimento e a certidão de óbito.\nII. São gratuitas as ações de habeas corpus e habeas data.\nIII. São gratuitos, na forma da lei, os atos necessários ao exercício da cidadania.\nIV. São gratuitas as ações de mandado de segurança e de mandado de injunção.\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e III.",
+     "I e IV.",
+     "II, III e IV.",
+     "I, II, III e IV.",
+     "II e III."
+   ],
+   "answer": 0,
+   "explanation": "O art. 5º, LXXVI, torna gratuitos \"para os reconhecidamente pobres, na forma da lei: a) o registro civil de nascimento; b) a certidão de óbito\" (item I). O inciso LXXVII dispõe: \"são gratuitas as ações de habeas-corpus e habeas-data, e, na forma da lei, os atos necessários ao exercício da cidadania\" (itens II e III). O item IV é falso: mandado de segurança e mandado de injunção não constam desse inciso.",
+   "lawRef": "Constituição Federal, art. 5º, LXXVI e LXXVII"
+ },
+ {
+   "id": "cf-m02-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA a respeito dos incisos VI a VIII do art. 5º da Constituição Federal.",
+   "options": [
+     "É inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos cultos religiosos.",
+     "É garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias.",
+     "É assegurada, nos termos da lei, a prestação de assistência religiosa apenas nas entidades militares de internação coletiva.",
+     "Ninguém será privado de direitos por motivo de convicção política, salvo se a invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa, fixada em lei.",
+     "Ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica."
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, VII, assegura \"nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva\", e não apenas nas militares. As demais afirmações reproduzem o inciso VI (\"inviolável a liberdade de consciência e de crença\", com proteção \"aos locais de culto e a suas liturgias\") e o VIII (\"ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa, fixada em lei\").",
+   "lawRef": "Constituição Federal, art. 5º, VI, VII e VIII"
+ },
+ {
+   "id": "cf-m02-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, a respeito da prisão, nos termos do art. 5º, LXII a LXV, da Constituição Federal.\nI. A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada.\nII. O preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado.\nIII. O preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial.\nIV. A prisão ilegal será imediatamente comunicada ao Ministério Público, que a relaxará.\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e IV.",
+     "I, II e III.",
+     "I e III.",
+     "II, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "Os itens I, II e III reproduzem os incisos LXII, LXIII e LXIV do art. 5º. O item IV está errado: o inciso LXV prevê que \"a prisão ilegal será imediatamente relaxada pela autoridade judiciária\", e não comunicada ao Ministério Público para que este a relaxe.",
+   "lawRef": "Constituição Federal, art. 5º, LXII, LXIII, LXIV e LXV"
+ },
+ {
+   "id": "cf-m02-autoral-20",
+   "origem": "autoral-ia",
+   "q": "A sucessão de bens de estrangeiros situados no País está disciplinada no art. 5º, XXXI, da Constituição Federal. Assinale a alternativa que a reproduz corretamente.",
+   "options": [
+     "Será regulada pela lei pessoal do \"de cujus\", em benefício do cônjuge ou dos filhos brasileiros, em qualquer caso.",
+     "Será regulada pela lei brasileira em benefício dos filhos brasileiros, excluído o cônjuge, sempre que não lhes seja mais favorável a lei pessoal do \"de cujus\".",
+     "Será regulada pela lei brasileira em benefício do cônjuge ou dos filhos, ainda que estrangeiros, quando a lei do local do bem for mais favorável.",
+     "Será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do \"de cujus\".",
+     "Será regulada pela lei do local da situação do bem, sempre que não lhes seja mais favorável a lei brasileira."
+   ],
+   "answer": 3,
+   "explanation": "O art. 5º, XXXI, dispõe: \"a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do 'de cujus'\". As demais alternativas invertem a regra (lei pessoal em qualquer caso), excluem o cônjuge, alcançam filhos estrangeiros ou trocam a lei pessoal pela \"lei do local da situação do bem\".",
+   "lawRef": "Constituição Federal, art. 5º, XXXI"
  }
 ];

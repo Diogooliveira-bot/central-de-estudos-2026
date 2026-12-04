@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 90, I, da Constituição Federal diz que compete ao Conselho da República pronunciar-se sobre intervenção federal, estado de defesa e estado de sítio, e o inciso II, sobre questões relevantes para a estabilidade das instituições democráticas. O art. 91, § 1º, diz que compete ao Conselho de Defesa Nacional opinar nas hipóteses de declaração de guerra e celebração da paz, e opinar também sobre a decretação do estado de defesa, do estado de sítio e da intervenção federal. Logo, ambos opinam sobre a intervenção, mas só o de Defesa Nacional opina sobre guerra e paz. A A e a E distorcem essas atribuições. A C troca as composições: os Comandantes das Forças Armadas integram o Conselho de Defesa (art. 91), e os líderes da maioria e da minoria integram o Conselho da República (art. 89). A D é falsa: ambos são órgãos de consulta, e seus pareceres não vinculam o Presidente.",
   "lawRef": "Constituição Federal, arts. 89 a 91 (Conselho da República e Conselho de Defesa Nacional)"
+ },
+ {
+   "id": "cf-m08-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 77 da Constituição Federal: a eleição do Presidente e do Vice-Presidente da República realizar-se-á, simultaneamente, no ______ domingo de outubro, em primeiro turno, e no ______ domingo de outubro, em segundo turno, se houver, do ano ______ ao do término do mandato presidencial vigente.",
+   "options": [
+     "último; primeiro; anterior",
+     "primeiro; último; mesmo",
+     "primeiro; último; anterior",
+     "primeiro; segundo; anterior",
+     "segundo; último; seguinte"
+   ],
+   "answer": 2,
+   "explanation": "O art. 77, na redação da Emenda Constitucional 16/1997, determina que a eleição ocorra “no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato presidencial vigente”. A letra A inverte primeiro e último. A B coloca a eleição no mesmo ano do término, quando o texto fala em ano anterior. A D usa o segundo domingo para o turno final. A E troca tanto o domingo do primeiro turno quanto o ano de referência (seguinte).",
+   "lawRef": "Constituição Federal, art. 77, caput (data da eleição presidencial)"
+ },
+ {
+   "id": "cf-m08-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o Vice-Presidente e a sucessão presidencial (arts. 76, 79 e 80 da Constituição Federal).\n\nI - O Vice-Presidente da República substitui o Presidente no caso de impedimento e lhe sucede no de vaga.\nII - O Vice-Presidente, além de outras atribuições conferidas por lei complementar, auxiliará o Presidente sempre que por ele convocado para missões especiais.\nIII - Em caso de impedimento do Presidente e do Vice-Presidente, são sucessivamente chamados ao exercício da Presidência o Presidente do Senado Federal, o da Câmara dos Deputados e o do Supremo Tribunal Federal.\nIV - O Poder Executivo é exercido pelo Presidente da República, auxiliado pelos Ministros de Estado.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e IV.",
+     "I, II e III.",
+     "II, III e IV.",
+     "I e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O item III está errado: o art. 80 fixa a ordem “o Presidente da Câmara dos Deputados, o do Senado Federal e o do Supremo Tribunal Federal”, e não começa pelo Senado. O item I reproduz o art. 79, caput (“substituirá o Presidente, no caso de impedimento, e suceder-lhe-á, no de vaga, o Vice-Presidente”). O item II reproduz o parágrafo único do art. 79 (“lei complementar” e “missões especiais”). O item IV reproduz o art. 76. Por isso, estão corretos I, II e IV.",
+   "lawRef": "Constituição Federal, arts. 76, 79, caput e parágrafo único, e 80 (Vice-Presidente e ordem de substituição)"
+ },
+ {
+   "id": "cf-m08-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre as atribuições privativas do Presidente da República (art. 84 da Constituição Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "Remeter mensagem e plano de governo ao Congresso Nacional por ocasião da abertura da sessão legislativa, expondo a situação do País.",
+     "Declarar guerra, no caso de agressão estrangeira, autorizado pelo Congresso Nacional ou por ele referendado, quando ocorrida no intervalo das sessões legislativas.",
+     "Enviar ao Congresso Nacional o plano plurianual, o projeto de lei de diretrizes orçamentárias e as propostas de orçamento.",
+     "Convocar e presidir o Conselho da República e o Conselho de Defesa Nacional.",
+     "Prestar, anualmente, ao Congresso Nacional, dentro de noventa dias após a abertura da sessão legislativa, as contas referentes ao exercício anterior."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a E: o art. 84, XXIV, fala em prestar as contas “dentro de sessenta dias após a abertura da sessão legislativa”, e não noventa. As demais reproduzem o texto: o inciso XI (mensagem e plano de governo “por ocasião da abertura da sessão legislativa”); o inciso XIX (guerra, “autorizado pelo Congresso Nacional ou referendado por ele, quando ocorrida no intervalo das sessões legislativas”); o inciso XXIII (envio do plano plurianual, da lei de diretrizes e das propostas de orçamento); e o inciso XVIII (“convocar e presidir o Conselho da República e o Conselho de Defesa Nacional”).",
+   "lawRef": "Constituição Federal, art. 84, XI, XVIII, XIX, XXIII e XXIV (atribuições privativas do Presidente da República)"
+ },
+ {
+   "id": "cf-m08-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a nomeação de autoridades pelo Presidente da República (art. 84 da Constituição Federal).\n\nI - Compete ao Presidente nomear, após aprovação pelo Senado Federal, os Ministros do Supremo Tribunal Federal e dos Tribunais Superiores.\nII - Compete ao Presidente nomear o Advogado-Geral da União, após aprovação pelo Senado Federal.\nIII - Compete ao Presidente nomear, após aprovação pelo Senado Federal, o Procurador-Geral da República.\nIV - Compete ao Presidente nomear, após aprovação pelo Senado Federal, os Governadores de Territórios.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "II, III e IV.",
+     "I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O item II está errado: o art. 84, XVI, trata a nomeação do Advogado-Geral da União junto com a dos magistrados nos casos previstos na Constituição, sem mencionar aprovação do Senado (“nomear os magistrados, nos casos previstos nesta Constituição, e o Advogado-Geral da União”). Já o inciso XIV exige aprovação do Senado para “os Ministros do Supremo Tribunal Federal e dos Tribunais Superiores, os Governadores de Territórios, o Procurador-Geral da República, o presidente e os diretores do banco central”. Logo, I, III e IV estão corretos.",
+   "lawRef": "Constituição Federal, art. 84, XIV e XVI (nomeações pelo Presidente da República)"
+ },
+ {
+   "id": "cf-m08-autoral-15",
+   "origem": "autoral-ia",
+   "q": "O art. 85 da Constituição Federal define como crimes de responsabilidade os atos do Presidente da República que atentem contra a Constituição e, especialmente, contra determinados bens. Assinale a alternativa que NÃO consta dessa enumeração.",
+   "options": [
+     "A existência da União.",
+     "A segurança externa do País.",
+     "O livre exercício do Poder Legislativo, do Poder Judiciário, do Ministério Público e dos Poderes constitucionais das unidades da Federação.",
+     "A probidade na administração.",
+     "O cumprimento das leis e das decisões judiciais."
+   ],
+   "answer": 1,
+   "explanation": "O art. 85 lista, em seus sete incisos: “a existência da União”; o livre exercício dos Poderes e do Ministério Público; “o exercício dos direitos políticos, individuais e sociais”; “a segurança interna do País”; “a probidade na administração”; “a lei orçamentária”; e “o cumprimento das leis e das decisões judiciais”. Portanto, a segurança externa não consta: o inciso IV fala apenas em “segurança interna do País”. As demais alternativas (A, C, D e E) reproduzem os incisos I, II, V e VII.",
+   "lawRef": "Constituição Federal, art. 85, I a VII (crimes de responsabilidade do Presidente da República)"
+ },
+ {
+   "id": "cf-m08-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre os Ministros de Estado (arts. 87 e 88 da Constituição Federal), assinale a alternativa correta.",
+   "options": [
+     "Serão escolhidos dentre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos.",
+     "Serão escolhidos dentre brasileiros natos maiores de trinta e cinco anos e no exercício dos direitos políticos.",
+     "Compete ao Ministro de Estado expedir decretos e regulamentos para a fiel execução das leis.",
+     "Compete ao Ministro de Estado apresentar ao Presidente da República relatório semestral de sua gestão no Ministério.",
+     "A criação e a extinção de Ministérios e órgãos da administração pública dependem de lei complementar."
+   ],
+   "answer": 0,
+   "explanation": "O art. 87 dispõe que os Ministros serão escolhidos “dentre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos”. A B confunde com os requisitos de outros cargos, exigindo brasileiro nato e trinta e cinco anos. A C troca a atribuição: o Ministro “expedir instruções para a execução das leis, decretos e regulamentos” (parágrafo único, II), enquanto decretos e regulamentos são do Presidente (art. 84, IV). A D erra o período do relatório, que é “anual” (parágrafo único, III). A E erra a espécie normativa: o art. 88 diz que “a lei disporá”.",
+   "lawRef": "Constituição Federal, arts. 87, caput e parágrafo único, e 88 (Ministros de Estado)"
+ },
+ {
+   "id": "cf-m08-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a composição do Conselho da República (art. 89 da Constituição Federal), assinale a alternativa correta.",
+   "options": [
+     "Dele participam o Vice-Presidente, os Presidentes da Câmara e do Senado, os líderes da maioria e da minoria nas duas Casas e o Ministro de Estado da Defesa.",
+     "Dele participam seis cidadãos brasileiros, natos ou naturalizados, com mais de trinta e cinco anos, com mandato de três anos.",
+     "Dele participam seis cidadãos brasileiros natos, três nomeados pelo Presidente da República e três eleitos pelo Congresso Nacional, com mandato de quatro anos.",
+     "Dele participam seis cidadãos brasileiros natos, com mais de trinta e cinco anos, dois nomeados pelo Presidente, dois eleitos pelo Senado e dois eleitos pela Câmara, com mandato de três anos, vedada a recondução.",
+     "Dele participam seis cidadãos brasileiros natos, com mais de trinta anos, dois nomeados pelo Presidente, dois eleitos pelo Senado e dois pela Câmara, permitida uma recondução."
+   ],
+   "answer": 3,
+   "explanation": "O art. 89, VII, prevê “seis cidadãos brasileiros natos, com mais de trinta e cinco anos de idade, sendo dois nomeados pelo Presidente da República, dois eleitos pelo Senado Federal e dois eleitos pela Câmara dos Deputados, todos com mandato de três anos, vedada a recondução”. A A erra ao incluir o Ministro da Defesa: o inciso VI fala em “Ministro da Justiça”. A B admite naturalizados. A C altera a divisão (três e três) e o mandato (quatro anos). A E fala em trinta anos e permite recondução, contrariando o texto.",
+   "lawRef": "Constituição Federal, art. 89, I a VII (composição do Conselho da República)"
+ },
+ {
+   "id": "cf-m08-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o Conselho de Defesa Nacional (art. 91 da Constituição Federal).\n\nI - É órgão de consulta do Presidente da República nos assuntos relacionados com a soberania nacional e a defesa do Estado democrático.\nII - Dele participam como membros natos o Ministro de Estado da Defesa e os Comandantes da Marinha, do Exército e da Aeronáutica.\nIII - Compete-lhe propor os critérios e condições de utilização de áreas indispensáveis à segurança do território nacional e opinar sobre seu efetivo uso, especialmente na faixa de fronteira.\nIV - Dele participa, como membro nato, o Ministro de Estado da Fazenda.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "I, II e III.",
+     "II, III e IV.",
+     "I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O item IV está errado: o rol de membros natos do art. 91 traz o Vice-Presidente, os Presidentes da Câmara e do Senado, o Ministro da Justiça, o “Ministro de Estado da Defesa”, o Ministro das Relações Exteriores, o Ministro do Planejamento e os Comandantes das três Forças, sem o Ministro da Fazenda. O item I reproduz o caput (“órgão de consulta... soberania nacional e a defesa do Estado democrático”). O item II reproduz os incisos V e VIII. O item III reproduz o § 1º, III. Gabarito: I, II e III.",
+   "lawRef": "Constituição Federal, art. 91, caput, incisos I a VIII e § 1º, III (Conselho de Defesa Nacional)"
+ },
+ {
+   "id": "cf-m08-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 78 da Constituição Federal, o Presidente e o Vice-Presidente da República tomam posse em sessão do Congresso Nacional, prestando o compromisso de:",
+   "options": [
+     "manter, defender e cumprir a Constituição, observar as leis, promover o bem-estar do povo brasileiro, sustentar a união, a integridade e a independência do Brasil.",
+     "manter, defender e cumprir a Constituição, observar as leis, promover o bem geral do povo brasileiro, sustentar a união, a integridade e a soberania do Brasil.",
+     "guardar, defender e cumprir a Constituição, observar as leis, promover o bem geral do povo brasileiro, sustentar a união, a integridade e a independência do Brasil.",
+     "manter, defender e cumprir a Constituição, observar as leis e as decisões judiciais, promover o bem geral do povo brasileiro, sustentar a união e a integridade do Brasil.",
+     "manter, defender e cumprir a Constituição, observar as leis, promover o bem geral do povo brasileiro, sustentar a união, a integridade e a independência do Brasil."
+   ],
+   "answer": 4,
+   "explanation": "O art. 78 manda prestar o compromisso de “manter, defender e cumprir a Constituição, observar as leis, promover o bem geral do povo brasileiro, sustentar a união, a integridade e a independência do Brasil”. A letra A troca “bem geral” por “bem-estar”. A B troca “independência” por “soberania”. A C substitui manter por guardar. A D acrescenta “as decisões judiciais” à observância das leis e suprime a independência do Brasil. Só a E reproduz o compromisso na íntegra.",
+   "lawRef": "Constituição Federal, art. 78, caput (compromisso de posse do Presidente e do Vice-Presidente)"
+ },
+ {
+   "id": "cf-m08-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Na eleição presidencial, se remanescer, em segundo lugar, mais de um candidato com a mesma votação, o art. 77, § 5º, da Constituição Federal estabelece que se qualificará:",
+   "options": [
+     "o candidato cujo partido tiver maior bancada na Câmara dos Deputados.",
+     "o candidato com mais tempo de filiação ao partido político.",
+     "o candidato mais idoso.",
+     "o candidato mais jovem.",
+     "o candidato escolhido por sorteio realizado pela Justiça Eleitoral."
+   ],
+   "answer": 2,
+   "explanation": "O art. 77, § 5º, dispõe que, “remanescer, em segundo lugar, mais de um candidato com a mesma votação, qualificar-se-á o mais idoso”. O critério é a idade, escolhendo-se o mais velho. As alternativas A e B trazem critérios partidários que a Constituição não prevê; a D inverte o critério etário (o mais jovem), e a E cria sorteio pela Justiça Eleitoral, que também não consta do dispositivo.",
+   "lawRef": "Constituição Federal, art. 77, § 5º (empate em segundo lugar na eleição presidencial)"
  }
 ];

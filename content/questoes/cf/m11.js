@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 134 da Constituição Federal diz que a Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos dos necessitados, de forma integral e gratuita. O art. 5º, II, da Lei 7.347/1985 (Lei da Ação Civil Pública) inclui a Defensoria entre os legitimados à ação, e o art. 129, § 1º, da Constituição diz que a legitimação do MP não impede a de terceiros, o que afasta A. A alternativa B reduz a Defensoria à atuação individual; D cria uma condição (inércia do MP) que a lei não prevê; e E erra porque a atuação da Defensoria tem como foco a tutela de necessitados, e não é ilimitada. Essa legitimação foi reconhecida pelo STF ao julgar a ADI 3943.",
   "lawRef": "Constituição Federal, art. 134; Lei 7.347/1985 (Lei da Ação Civil Pública), art. 5º, II"
+ },
+ {
+   "id": "cf-m11-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a proposta orçamentária do Ministério Público, nos termos do art. 127, §§ 3º a 6º, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "Se não a encaminhar no prazo da lei de diretrizes orçamentárias, o Poder Executivo fixa livremente os valores, sem vínculo com a lei orçamentária em vigor",
+     "Elaborada dentro dos limites da lei orçamentária anual do exercício anterior, a proposta é encaminhada diretamente ao Poder Legislativo, sem passar pelo Executivo",
+     "Se encaminhada em desacordo com os limites fixados, o Poder Executivo a devolve ao Ministério Público, que deve refazê-la em trinta dias",
+     "Se não a encaminhar no prazo da lei de diretrizes orçamentárias, o Poder Executivo considera, na proposta anual, os valores da lei orçamentária vigente, ajustados aos limites",
+     "Na execução do orçamento, despesas acima dos limites da lei de diretrizes são admitidas se comunicadas depois ao Poder Legislativo"
+   ],
+   "answer": 3,
+   "explanation": "O art. 127, § 4º, diz que, se o Ministério Público não encaminhar a proposta no prazo da LDO, \"o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 3º\". A primeira errada ignora esse critério. A segunda troca a LDO pela lei anual: o § 3º manda elaborar a proposta \"dentro dos limites estabelecidos na lei de diretrizes orçamentárias\". A terceira erra o § 5º, pelo qual, se vier em desacordo, \"o Poder Executivo procederá aos ajustes necessários\", sem devolução. A quarta contraria o § 6º, que veda despesas além dos limites da LDO \"exceto se previamente autorizadas, mediante a abertura de créditos suplementares ou especiais\".",
+   "lawRef": "Constituição Federal, art. 127, §§ 3º a 6º (proposta orçamentária do Ministério Público)"
+ },
+ {
+   "id": "cf-m11-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas sobre as vedações aos membros do Ministério Público, previstas no art. 128, § 5º, II, da Constituição Federal.\nI. É vedado receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou custas processuais.\nII. É vedado exercer a advocacia.\nIII. É vedado exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério.\nIV. É vedado exercer atividade político-partidária, salvo exceções previstas em lei.\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e III, apenas.",
+     "I, II e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 128, § 5º, II, enumera as vedações. Estão corretos os itens I (\"receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou custas processuais\"), II (\"exercer a advocacia\") e III (\"exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério\"). O item IV está errado: a alínea \"e\" hoje diz apenas \"exercer atividade político-partidária\", sem a ressalva \"salvo exceções previstas em lei\", que constava da redação original e foi suprimida pela Emenda Constitucional 45/2004. Por isso as alternativas que incluem o item IV erram.",
+   "lawRef": "Constituição Federal, art. 128, § 5º, II, \"a\" a \"e\" (vedações aos membros do Ministério Público)"
+ },
+ {
+   "id": "cf-m11-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o ingresso e o exercício das funções do Ministério Público, nos termos do art. 129, §§ 2º a 5º, da Constituição Federal.",
+   "options": [
+     "As funções do Ministério Público só podem ser exercidas por integrantes da carreira, que devem residir na comarca da lotação, salvo autorização do chefe da instituição.",
+     "A distribuição de processos no Ministério Público será imediata.",
+     "Aplica-se ao Ministério Público, no que couber, o disposto no art. 93, que trata do estatuto da magistratura.",
+     "O ingresso na carreira far-se-á por concurso público de provas e títulos, observando-se, nas nomeações, a ordem de classificação.",
+     "O ingresso na carreira exige do bacharel em direito, no mínimo, cinco anos de atividade jurídica, além da participação da OAB no concurso."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a que fala em cinco anos. O art. 129, § 3º, exige do bacharel em direito \"no mínimo, três anos de atividade jurídica\", com concurso de provas e títulos e participação da OAB. As demais reproduzem a lei: o § 2º impõe residência na comarca \"salvo autorização do chefe da instituição\"; o § 5º estabelece que \"a distribuição de processos no Ministério Público será imediata\"; o § 4º manda aplicar, \"no que couber, o disposto no art. 93\"; e o § 3º determina observar, nas nomeações, \"a ordem de classificação\".",
+   "lawRef": "Constituição Federal, art. 129, §§ 2º a 5º (exercício e ingresso na carreira do Ministério Público)"
+ },
+ {
+   "id": "cf-m11-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a Advocacia-Geral da União, nos termos do art. 131, §§ 2º e 3º, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "O ingresso nas classes iniciais das carreiras da instituição se dá por concurso público de provas, dispensados os títulos, com participação da OAB.",
+     "O ingresso nas classes iniciais exige concurso público de provas e títulos, e a dívida ativa tributária é executada pela Procuradoria-Geral da Fazenda Nacional.",
+     "O ingresso nas classes iniciais se dá por concurso público de provas e títulos, e a execução de qualquer dívida ativa da União cabe à Procuradoria-Geral da Fazenda Nacional.",
+     "A execução da dívida ativa tributária cabe diretamente ao Advogado-Geral da União, sendo vedada a atuação de outro órgão na representação da União.",
+     "O ingresso nas classes iniciais se dá por concurso interno entre servidores da União, e a dívida ativa tributária é executada pela Procuradoria-Geral da Fazenda Nacional."
+   ],
+   "answer": 1,
+   "explanation": "O art. 131, § 2º, determina que \"o ingresso nas classes iniciais das carreiras da instituição de que trata este artigo far-se-á mediante concurso público de provas e títulos\", e o § 3º que, \"na execução da dívida ativa de natureza tributária, a representação da União cabe à Procuradoria-Geral da Fazenda Nacional, observado o disposto em lei\". Erra quem dispensa os títulos, quem estende a competência da Procuradoria-Geral da Fazenda Nacional a qualquer dívida (o texto restringe à de \"natureza tributária\"), quem a atribui diretamente ao Advogado-Geral e quem fala em concurso interno, pois o concurso é público.",
+   "lawRef": "Constituição Federal, art. 131, §§ 2º e 3º (Advocacia-Geral da União: ingresso e dívida ativa tributária)"
+ },
+ {
+   "id": "cf-m11-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o Corregedor nacional do Conselho Nacional do Ministério Público, conforme o art. 130-A, § 3º, da Constituição Federal.",
+   "options": [
+     "É escolhido pelo Conselho em votação secreta, dentre os membros do Ministério Público que o integram.",
+     "Cabe-lhe receber reclamações e denúncias, de qualquer interessado, relativas aos membros do Ministério Público e dos seus serviços auxiliares.",
+     "É nomeado pelo Presidente da República, após aprovação do Senado Federal, dentre membros do Conselho, permitida uma recondução.",
+     "Cabe-lhe exercer funções executivas do Conselho, de inspeção e correição geral.",
+     "Cabe-lhe requisitar e designar membros do Ministério Público, delegando-lhes atribuições, e requisitar servidores de órgãos do Ministério Público."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a que fala em nomeação pelo Presidente da República e recondução. O art. 130-A, § 3º, estabelece que \"o Conselho escolherá, em votação secreta, um Corregedor nacional, dentre os membros do Ministério Público que o integram, vedada a recondução\". As demais reproduzem as atribuições dos incisos: \"receber reclamações e denúncias, de qualquer interessado\" (I); \"exercer funções executivas do Conselho, de inspeção e correição geral\" (II); e \"requisitar e designar membros do Ministério Público, delegando-lhes atribuições, e requisitar servidores de órgãos do Ministério Público\" (III).",
+   "lawRef": "Constituição Federal, art. 130-A, § 3º, I a III (Corregedor nacional do Conselho Nacional do Ministério Público)"
+ },
+ {
+   "id": "cf-m11-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas sobre o Conselho Nacional do Ministério Público, previstas no art. 130-A da Constituição Federal.\nI. Compete-lhe rever, de ofício ou mediante provocação, os processos disciplinares de membros do Ministério Público julgados há menos de dois anos.\nII. O Presidente do Conselho Federal da Ordem dos Advogados do Brasil oficiará junto ao Conselho.\nIII. Leis da União e dos Estados criarão ouvidorias do Ministério Público, que representam diretamente ao Conselho.\nIV. O relatório anual do Conselho, que propõe providências sobre a situação do Ministério Público no País, deve integrar a mensagem prevista no art. 84, XI.\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e III, apenas.",
+     "I, III e IV, apenas.",
+     "II e III, apenas.",
+     "Todas as afirmativas estão corretas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O item I está errado: o art. 130-A, § 2º, IV, permite rever os processos disciplinares \"julgados há menos de um ano\", e não dois. Estão corretos o item II (§ 4º: \"O Presidente do Conselho Federal da Ordem dos Advogados do Brasil oficiará junto ao Conselho\"), o III (§ 5º: leis da União e dos Estados \"criarão ouvidorias do Ministério Público\", que representam \"diretamente ao Conselho Nacional do Ministério Público\") e o IV (§ 2º, V: o relatório anual \"deve integrar a mensagem prevista no art. 84, XI\"). Portanto, apenas II, III e IV.",
+   "lawRef": "Constituição Federal, art. 130-A, § 2º, IV e V, e §§ 4º e 5º (Conselho Nacional do Ministério Público)"
+ },
+ {
+   "id": "cf-m11-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas sobre a Defensoria Pública, previstas no art. 134, §§ 1º a 4º, da Constituição Federal.\nI. Às Defensorias Públicas Estaduais são asseguradas autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária, dentro dos limites da lei de diretrizes orçamentárias.\nII. A autonomia assegurada às Defensorias Estaduais aplica-se às Defensorias Públicas da União, mas não à do Distrito Federal.\nIII. São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional.\nIV. Os integrantes da carreira têm garantia de inamovibilidade, sendo-lhes vedado o exercício da advocacia fora das atribuições institucionais.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O item II está errado. O art. 134, § 3º, determina: \"Aplica-se o disposto no § 2º às Defensorias Públicas da União e do Distrito Federal\", e não só à da União. Estão corretos o I (§ 2º: autonomia funcional e administrativa e \"iniciativa de sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias\"), o III (§ 4º: \"a unidade, a indivisibilidade e a independência funcional\") e o IV (§ 1º: \"assegurada a seus integrantes a garantia da inamovibilidade e vedado o exercício da advocacia fora das atribuições institucionais\").",
+   "lawRef": "Constituição Federal, art. 134, §§ 1º a 4º (autonomia, princípios e carreira da Defensoria Pública)"
+ },
+ {
+   "id": "cf-m11-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O art. 134, caput, da Constituição Federal dispõe que a Defensoria Pública é instituição ___, essencial à função jurisdicional do Estado, incumbindo-lhe, como ___ do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma ___ e gratuita, aos necessitados. Assinale a alternativa que preenche corretamente as lacunas.",
+   "options": [
+     "permanente; expressão e instrumento; integral",
+     "autônoma; expressão e instrumento; integral",
+     "permanente; guardiã e garantia; integral",
+     "permanente; expressão e instrumento; plena",
+     "independente; defensora e garantia; irrestrita"
+   ],
+   "answer": 0,
+   "explanation": "O art. 134, caput, na redação da Emenda Constitucional 80/2014, diz que a Defensoria Pública é \"instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados\". As demais trocam \"permanente\" por \"autônoma\" ou \"independente\", \"expressão e instrumento\" por \"guardiã e garantia\" ou \"defensora e garantia\", e \"integral\" por \"plena\" ou \"irrestrita\".",
+   "lawRef": "Constituição Federal, art. 134, caput (Defensoria Pública)"
+ },
+ {
+   "id": "cf-m11-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Aplica-se aos membros do Ministério Público o disposto no art. 95, parágrafo único, V, da Constituição Federal (art. 128, § 6º). Nos termos desse dispositivo, é vedado ao membro exercer a advocacia:",
+   "options": [
+     "em qualquer juízo ou tribunal do país, antes de decorridos dois anos do afastamento do cargo por aposentadoria ou exoneração",
+     "no juízo ou tribunal do qual se afastou, antes de decorrido um ano do afastamento do cargo, somente em caso de exoneração",
+     "no juízo ou tribunal do qual se afastou, antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração",
+     "em qualquer juízo ou tribunal do país, antes de decorridos três anos do afastamento do cargo, mesmo que por remoção",
+     "no juízo ou tribunal do qual se afastou, antes de decorridos cinco anos do afastamento do cargo por aposentadoria ou exoneração"
+   ],
+   "answer": 2,
+   "explanation": "O art. 128, § 6º, manda aplicar aos membros do Ministério Público o art. 95, parágrafo único, V, que veda \"exercer a advocacia no juízo ou tribunal do qual se afastou, antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração\". As erradas alteram um elemento: ampliam a vedação a \"qualquer juízo ou tribunal\", o que o texto não diz, reduzem o prazo para dois ou um ano, aumentam para cinco anos, restringem a exoneração ou incluem a remoção como causa de afastamento.",
+   "lawRef": "Constituição Federal, art. 128, § 6º, e art. 95, parágrafo único, V (quarentena de saída)"
+ },
+ {
+   "id": "cf-m11-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a autonomia do Ministério Público, nos termos do art. 127, § 2º, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "Independentemente do art. 169, pode propor ao Poder Legislativo a criação e extinção de seus cargos e serviços auxiliares, provendo-os por concurso de provas e títulos",
+     "Pode propor ao Poder Executivo a criação e extinção de seus cargos e serviços auxiliares, que os provê por concurso público de provas ou de provas e títulos",
+     "Pode propor ao Poder Legislativo a criação, mas não a extinção, de seus cargos e serviços auxiliares, provendo-os por concurso de provas e títulos",
+     "Observado o art. 169, pode propor ao Poder Legislativo a criação e extinção de seus cargos e serviços auxiliares, provendo-os por concurso público de provas ou de provas e títulos",
+     "Pode criar e extinguir por ato próprio seus cargos e serviços auxiliares, provendo-os por concurso público de provas ou de provas e títulos"
+   ],
+   "answer": 3,
+   "explanation": "O art. 127, § 2º, assegura ao Ministério Público \"autonomia funcional e administrativa, podendo, observado o disposto no art. 169, propor ao Poder Legislativo a criação e extinção de seus cargos e serviços auxiliares, provendo-os por concurso público de provas ou de provas e títulos\". Erra quem afasta o art. 169, quem fala em proposta ao Poder Executivo, quem limita a proposta à criação e quem admite criação e extinção por ato próprio, pois o texto exige proposta ao Poder Legislativo.",
+   "lawRef": "Constituição Federal, art. 127, § 2º (autonomia funcional e administrativa do Ministério Público)"
  }
 ];

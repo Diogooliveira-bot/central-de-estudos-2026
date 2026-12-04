@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 108, I, \"a\", da Constituição Federal diz que compete aos TRFs processar e julgar originariamente os juízes federais da área de sua jurisdição, incluídos os da Justiça Militar e da Justiça do Trabalho, nos crimes comuns e de responsabilidade, e os membros do Ministério Público da União, ressalvada a competência da Justiça Eleitoral. Assim, o juiz do trabalho (de primeiro grau) e o procurador da República (membro do MPF, ramo do MPU) são julgados pelo TRF, e não pelo TRT (D). O art. 96, III, diz que compete aos Tribunais de Justiça julgar os juízes estaduais e do DF e Territórios, bem como os membros do Ministério Público, nos crimes comuns e de responsabilidade: o juiz de direito e o promotor de justiça estadual vão ao TJ (A, B e E erram). Os membros do MPU que oficiem perante tribunais são julgados pelo STJ, conforme o art. 105, I, \"a\".",
   "lawRef": "Constituição Federal, art. 108, I, \"a\", e art. 96, III (foro por prerrogativa nos crimes comuns)"
+ },
+ {
+   "id": "cf-m10-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre as atribuições do Conselho Nacional de Justiça (art. 103-B, § 4º, da Constituição Federal).\n\nI - Zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Poder Judiciário, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência do Tribunal de Contas da União.\nII - Elaborar trimestralmente relatório estatístico sobre processos e sentenças prolatadas, por unidade da Federação, nos diferentes órgãos do Poder Judiciário.\nIII - Representar ao Ministério Público, no caso de crime contra a administração pública ou de abuso de autoridade.\nIV - Elaborar relatório anual, que deve integrar mensagem do Presidente do Supremo Tribunal Federal a ser remetida ao Congresso Nacional por ocasião da abertura da sessão legislativa.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "I, III e IV.",
+     "II, III e IV.",
+     "I e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O item II está errado: o § 4º, VI, fala em relatório estatístico elaborado “semestralmente”, e não trimestralmente. O item I reproduz o inciso II (“zelar pela observância do art. 37”, com poder de “desconstituí-los, revê-los ou fixar prazo”, sem prejuízo da competência do Tribunal de Contas da União). O item III reproduz o inciso IV (“representar ao Ministério Público, no caso de crime contra a administração pública ou de abuso de autoridade”). O item IV reproduz o inciso VII (relatório anual integrando a mensagem do Presidente do Supremo). Portanto, I, III e IV.",
+   "lawRef": "Constituição Federal, art. 103-B, § 4º, II, IV, VI e VII (atribuições do Conselho Nacional de Justiça)"
+ },
+ {
+   "id": "cf-m10-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre disposições complementares do Conselho Nacional de Justiça (art. 103-B da Constituição Federal), assinale a alternativa correta.",
+   "options": [
+     "Não efetuadas, no prazo legal, as indicações previstas no artigo, a escolha caberá ao Presidente da República.",
+     "Junto ao Conselho oficiarão o Procurador-Geral da República e o Advogado-Geral da União.",
+     "Os Estados criarão ouvidorias de justiça, competentes para receber reclamações e denúncias contra membros do Judiciário, que representarão ao Tribunal de Justiça respectivo.",
+     "A União, inclusive no Distrito Federal e nos Territórios, criará ouvidorias de justiça, que podem representar diretamente ao Conselho Nacional de Justiça.",
+     "Não efetuadas, no prazo legal, as indicações previstas no artigo, a escolha caberá ao Superior Tribunal de Justiça."
+   ],
+   "answer": 3,
+   "explanation": "O § 7º do art. 103-B determina que “a União, inclusive no Distrito Federal e nos Territórios, criará ouvidorias de justiça, competentes para receber reclamações e denúncias de qualquer interessado contra membros ou órgãos do Poder Judiciário”, “representando diretamente ao Conselho Nacional de Justiça”. A C atribui a criação aos Estados. As letras A e E erram o responsável pela escolha subsidiária: o § 3º diz que “caberá a escolha ao Supremo Tribunal Federal”. A B erra o § 6º, que manda oficiar junto ao Conselho o Procurador-Geral da República e o Presidente do Conselho Federal da OAB, e não o Advogado-Geral da União.",
+   "lawRef": "Constituição Federal, art. 103-B, §§ 3º, 6º e 7º (escolha subsidiária, oficiantes e ouvidorias de justiça)"
+ },
+ {
+   "id": "cf-m10-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre os órgãos que funcionam junto ao Superior Tribunal de Justiça (art. 105, § 1º, da Constituição Federal), assinale a alternativa correta.",
+   "options": [
+     "Funcionam a Escola Nacional de Formação e Aperfeiçoamento de Magistrados, que regulamenta os cursos oficiais de ingresso e promoção, e o Conselho da Justiça Federal, órgão central do sistema, com poderes correicionais e decisões de caráter vinculante.",
+     "Funciona o Conselho da Justiça Federal, que exerce apenas supervisão administrativa da Justiça Federal, com decisões de caráter meramente opinativo e sem poderes correicionais.",
+     "Funciona a Escola Nacional de Formação e Aperfeiçoamento de Magistrados, que fixa a remuneração dos magistrados federais e supervisiona a execução orçamentária da Justiça Federal.",
+     "Funciona o Conselho da Justiça Federal, que exerce supervisão administrativa, orçamentária, financeira e patrimonial da Justiça Federal e também da Justiça do Trabalho.",
+     "Funciona o Conselho da Justiça Federal, com competência para rever as decisões dos Tribunais Regionais Federais e dos juízes federais de primeiro grau."
+   ],
+   "answer": 0,
+   "explanation": "O art. 105, § 1º, prevê que funcionam junto ao Superior Tribunal de Justiça a Escola Nacional de Formação e Aperfeiçoamento de Magistrados, que regulamenta “os cursos oficiais para o ingresso e promoção na carreira”, e o Conselho da Justiça Federal, que exerce “a supervisão administrativa e orçamentária da Justiça Federal de primeiro e segundo graus, como órgão central do sistema e com poderes correicionais, cujas decisões terão caráter vinculante”. As demais alternativas esvaziam os poderes do Conselho (B), atribuem à Escola funções que ela não tem (C), estendem a supervisão à Justiça do Trabalho (D) ou lhe dão competência revisional jurisdicional (E).",
+   "lawRef": "Constituição Federal, art. 105, § 1º, I e II (Escola Nacional de Formação de Magistrados e Conselho da Justiça Federal)"
+ },
+ {
+   "id": "cf-m10-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Quanto à competência originária do Superior Tribunal de Justiça (art. 105, I, da Constituição Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "Processar e julgar, nos crimes comuns, os Governadores dos Estados e do Distrito Federal.",
+     "Processar e julgar o mandado de injunção quando a elaboração da norma regulamentadora for atribuição de órgão, entidade ou autoridade federal, da administração direta ou indireta, ressalvados os casos de competência do Supremo Tribunal Federal e de órgãos de outras Justiças.",
+     "Processar e julgar a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias.",
+     "Processar e julgar os conflitos entre entes federativos, ou entre estes e o Comitê Gestor do Imposto sobre Bens e Serviços, relacionados aos tributos previstos nos arts. 156-A e 195, V.",
+     "Processar e julgar a extradição solicitada por Estado estrangeiro."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a E: a extradição solicitada por Estado estrangeiro está no art. 102, I, “g”, entre as competências originárias do Supremo Tribunal Federal. As demais constam do art. 105, I: a alínea “a” (“nos crimes comuns, os Governadores dos Estados e do Distrito Federal”); a alínea “h” (mandado de injunção contra norma regulamentadora de atribuição federal, com as exceções do texto); a alínea “i”, incluída pela Emenda Constitucional 45/2004 (homologação de sentenças estrangeiras e “exequatur”); e a alínea “j”, incluída pela Emenda Constitucional 132/2023 (conflitos com o Comitê Gestor do IBS).",
+   "lawRef": "Constituição Federal, art. 105, I, a, h, i e j (competência originária do Superior Tribunal de Justiça)"
+ },
+ {
+   "id": "cf-m10-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 107 da Constituição Federal: os Tribunais Regionais Federais compõem-se de, no mínimo, ______ juízes, nomeados pelo Presidente da República dentre brasileiros com mais de ______ e menos de setenta anos de idade, sendo ______ dentre advogados e membros do Ministério Público Federal com mais de dez anos de atividade ou carreira, e os demais mediante promoção de juízes federais com mais de ______ anos de exercício.",
+   "options": [
+     "cinco; trinta; um terço; três",
+     "sete; trinta e cinco; um quinto; cinco",
+     "sete; trinta; um quinto; cinco",
+     "sete; trinta; um terço; cinco",
+     "sete; trinta; um quinto; três"
+   ],
+   "answer": 2,
+   "explanation": "O art. 107, na redação da Emenda Constitucional 122/2022, prevê TRFs com “no mínimo, sete juízes”, nomeados “dentre brasileiros com mais de trinta e menos de setenta anos de idade”, sendo “um quinto dentre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público Federal com mais de dez anos de carreira” e “os demais, mediante promoção de juízes federais com mais de cinco anos de exercício, por antigüidade e merecimento, alternadamente”. As letras A, B, D e E trocam, cada uma, um desses números: cinco juízes, trinta e cinco anos, um terço ou três anos de exercício.",
+   "lawRef": "Constituição Federal, art. 107, caput, I e II (composição dos Tribunais Regionais Federais)"
+ },
+ {
+   "id": "cf-m10-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre o foro das causas em que a União é parte, segundo o art. 109, §§ 1º e 2º, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "As causas em que a União for autora serão aforadas no Distrito Federal, sede do Poder Executivo federal, ou na seção judiciária de sua escolha.",
+     "As causas intentadas contra a União só poderão ser aforadas na seção judiciária em que for domiciliado o autor, sem outras opções de foro.",
+     "As causas em que a União for autora serão aforadas na seção judiciária onde houver ocorrido o ato ou fato que deu origem à demanda.",
+     "As causas intentadas contra a União poderão ser aforadas no domicílio do autor, no local do ato ou fato, onde esteja a coisa, ou na capital do respectivo Estado.",
+     "As causas intentadas contra a União poderão ser aforadas na seção judiciária do domicílio do autor, naquela do ato ou fato, onde esteja a coisa, ou, ainda, no Distrito Federal."
+   ],
+   "answer": 4,
+   "explanation": "O § 2º do art. 109 permite aforar as causas contra a União “na seção judiciária em que for domiciliado o autor, naquela onde houver ocorrido o ato ou fato que deu origem à demanda ou onde esteja situada a coisa, ou, ainda, no Distrito Federal”. A A e a C erram o § 1º, segundo o qual, quando a União for autora, a causa é aforada “na seção judiciária onde tiver domicílio a outra parte”. A B restringe as opções do § 2º a uma só. A D troca o Distrito Federal pela capital do respectivo Estado, opção que o texto não prevê.",
+   "lawRef": "Constituição Federal, art. 109, §§ 1º e 2º (foro das causas em que a União é autora ou ré)"
+ },
+ {
+   "id": "cf-m10-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a competência dos juízes federais (art. 109 da Constituição Federal).\n\nI - Compete-lhes julgar os crimes previstos em tratado ou convenção internacional, quando, iniciada a execução no País, o resultado tenha ou devesse ter ocorrido no estrangeiro, ou reciprocamente.\nII - Compete-lhes julgar os crimes contra a organização do trabalho e, nos casos determinados por lei, contra o sistema financeiro e a ordem econômico-financeira.\nIII - Compete-lhes julgar os crimes cometidos a bordo de navios ou aeronaves, inclusive os de competência da Justiça Militar.\nIV - Compete-lhes julgar as causas referentes à nacionalidade, inclusive a respectiva opção, e à naturalização.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e IV.",
+     "I e III.",
+     "II, III e IV.",
+     "I, II e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O item III está errado: o art. 109, IX, atribui aos juízes federais os crimes cometidos a bordo de navios ou aeronaves, mas “ressalvada a competência da Justiça Militar”, e não inclusive ela. O item I reproduz o inciso V (execução iniciada no País e resultado no estrangeiro, ou reciprocamente). O item II reproduz o inciso VI (“crimes contra a organização do trabalho” e, nos casos determinados por lei, contra o sistema financeiro e a ordem econômico-financeira). O item IV reproduz o inciso X, parte final (“causas referentes à nacionalidade, inclusive a respectiva opção, e à naturalização”).",
+   "lawRef": "Constituição Federal, art. 109, V, VI, IX e X (competência dos juízes federais)"
+ },
+ {
+   "id": "cf-m10-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o incidente de deslocamento de competência para a Justiça Federal (art. 109, § 5º, da Constituição Federal), assinale a alternativa correta.",
+   "options": [
+     "Nas hipóteses de grave violação de direitos humanos, o Presidente da República poderá suscitá-lo perante o Supremo Tribunal Federal, em qualquer fase do inquérito ou processo penal.",
+     "O Procurador-Geral da República poderá suscitá-lo perante o Superior Tribunal de Justiça, somente após o trânsito em julgado da decisão estadual.",
+     "Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, para cumprir tratados de direitos humanos de que o Brasil seja parte, poderá suscitá-lo perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo.",
+     "O Conselho Federal da Ordem dos Advogados do Brasil, para assegurar o cumprimento de tratados internacionais, poderá suscitá-lo perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo.",
+     "O Procurador-Geral da República poderá suscitá-lo perante o Tribunal Regional Federal da região, apenas durante o inquérito."
+   ],
+   "answer": 2,
+   "explanation": "O § 5º do art. 109, incluído pela Emenda Constitucional 45/2004, dispõe que, “nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, com a finalidade de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal”. A A troca o legitimado e o tribunal. A B cria o limite do trânsito em julgado. A D troca o legitimado. A E troca o tribunal e restringe a fase.",
+   "lawRef": "Constituição Federal, art. 109, § 5º (incidente de deslocamento de competência)"
+ },
+ {
+   "id": "cf-m10-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a Justiça Eleitoral (arts. 119 e 121 da Constituição Federal).\n\nI - O Tribunal Superior Eleitoral compor-se-á, no mínimo, de sete membros.\nII - Dois de seus juízes são nomeados pelo Presidente da República dentre seis advogados de notável saber jurídico e idoneidade moral, indicados pelo Supremo Tribunal Federal.\nIII - O Tribunal elegerá seu Presidente e o Vice-Presidente dentre os Ministros do Supremo Tribunal Federal, e o Corregedor Eleitoral dentre os Ministros do Superior Tribunal de Justiça.\nIV - Os juízes dos tribunais eleitorais, salvo motivo justificado, servirão por dois anos, no mínimo, e nunca por mais de três biênios consecutivos.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I, III e IV.",
+     "I, II e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O item IV está errado: o art. 121, § 2º, diz que os juízes dos tribunais eleitorais servirão por dois anos, no mínimo, “e nunca por mais de dois biênios consecutivos”, e não três. O item I reproduz o art. 119, caput. O item II reproduz o art. 119, II (“dois juízes dentre seis advogados de notável saber jurídico e idoneidade moral, indicados pelo Supremo Tribunal Federal”). O item III reproduz o parágrafo único do art. 119. Por isso, estão corretos I, II e III.",
+   "lawRef": "Constituição Federal, art. 119, caput, II e parágrafo único, e art. 121, § 2º (Tribunal Superior Eleitoral e mandato dos juízes eleitorais)"
+ },
+ {
+   "id": "cf-m10-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a composição do Superior Tribunal Militar (art. 123 da Constituição Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "Compõe-se de quinze Ministros vitalícios, nomeados pelo Presidente da República depois de aprovada a indicação pelo Senado Federal.",
+     "Os Ministros civis são escolhidos pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade.",
+     "Três Ministros são oficiais-generais da Marinha, quatro do Exército e três da Aeronáutica, todos da ativa e do posto mais elevado da carreira.",
+     "Cinco Ministros são civis, sendo três dentre advogados de notório saber jurídico e conduta ilibada, com mais de dez anos de efetiva atividade profissional.",
+     "Dois Ministros civis são escolhidos, por escolha paritária, dentre juízes auditores e membros do Ministério Público da Justiça Militar."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a B: o parágrafo único do art. 123, na redação da Emenda Constitucional 122/2022, exige que os Ministros civis sejam brasileiros “com mais de trinta e cinco e menos de setenta anos de idade”, e não mais de trinta. As demais reproduzem o texto: o caput (“quinze Ministros vitalícios”, três da Marinha, quatro do Exército, três da Aeronáutica, “todos da ativa e do posto mais elevado da carreira”, e “cinco dentre civis”) e os incisos I e II (três advogados com mais de dez anos de atividade e dois por escolha paritária entre juízes auditores e membros do Ministério Público da Justiça Militar).",
+   "lawRef": "Constituição Federal, art. 123, caput e parágrafo único, I e II (composição do Superior Tribunal Militar)"
  }
 ];
