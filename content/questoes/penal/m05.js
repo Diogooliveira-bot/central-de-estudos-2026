@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 74 do Código Penal diz que, \"quando, por acidente ou erro na execução do crime, sobrevém resultado diverso do pretendido, o agente responde por culpa, se o fato é previsto como crime culposo; se ocorre também o resultado pretendido, aplica-se a regra do art. 70\". A regra foi pensada para o caso inverso (quer quebrar a vitrine e fere a pessoa: responde por lesão culposa). Quando o resultado produzido não tem forma culposa, como o dano, a regra do art. 74 não serve para afastar a punição do que o agente quis: Marcos iniciou a execução de lesão corporal, que não se consumou por circunstâncias alheias à sua vontade, e responde por tentativa. Não houve dolo de dano, nem o resultado pretendido ocorreu, por isso não há concurso formal; e não há erro sobre a pessoa, mas erro na execução quanto ao resultado.",
   "lawRef": "Código Penal, art. 74 (aberratio criminis) e art. 14, II (tentativa)"
+ },
+ {
+   "id": "penal-m05-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre emoção, paixão e embriaguez no Código Penal. I. A emoção ou a paixão não excluem a imputabilidade penal. II. A embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos, não exclui a imputabilidade penal. III. A embriaguez preordenada é circunstância que sempre agrava a pena, quando não constitui ou qualifica o crime. IV. A emoção ou a paixão excluem a imputabilidade quando provocadas por ato injusto da vítima. Estão corretas:",
+   "options": [
+     "I e II, apenas",
+     "II e IV, apenas",
+     "I, II e III, apenas",
+     "I, III e IV, apenas",
+     "I, II, III e IV"
+   ],
+   "answer": 2,
+   "explanation": "O art. 28 do Código Penal diz que \"não excluem a imputabilidade penal: I - a emoção ou a paixão; II - a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos\". Logo, os itens I e II estão certos. O item III também: o art. 61, II, \"l\", relaciona entre as circunstâncias que sempre agravam a pena ter o agente cometido o crime \"em estado de embriaguez preordenada\", quando isso não constitui ou qualifica o crime. O item IV erra porque a emoção, mesmo provocada por ato injusto da vítima, não exclui a imputabilidade: no art. 65, III, \"c\", a violenta emoção provocada por ato injusto da vítima apenas atenua a pena.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 28, I e II; art. 61, II, \"l\"; art. 65, III, \"c\""
+ },
+ {
+   "id": "penal-m05-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a redução de pena prevista no parágrafo único do art. 26 do Código Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "A pena deve ser sempre reduzida de um a dois terços quando o agente não era inteiramente capaz ao tempo da ação ou da omissão.",
+     "A perturbação de saúde mental é uma das causas que podem levar à redução, ao lado do desenvolvimento mental incompleto ou retardado.",
+     "A redução pressupõe que o agente não fosse inteiramente capaz de entender o caráter ilícito do fato ou de determinar-se conforme essa compreensão.",
+     "A fração de redução é de um a dois terços, a mesma prevista para a embriaguez acidental incompleta no art. 28, § 2º.",
+     "Quando o agente era inteiramente incapaz, o caput do art. 26 isenta de pena, e não se aplica apenas a redução do parágrafo único."
+   ],
+   "answer": 0,
+   "explanation": "O parágrafo único do art. 26 diz que \"a pena pode ser reduzida de um a dois terços\", ou seja, a redução é uma faculdade do juiz, e não um dever. Por isso a primeira alternativa está errada ao dizer \"sempre\" e \"deve\". As demais reproduzem o texto: a causa pode ser \"perturbação de saúde mental ou desenvolvimento mental incompleto ou retardado\"; o requisito é o agente \"não era inteiramente capaz\" de entender o caráter ilícito ou de se determinar; a fração de um a dois terços é a mesma do art. 28, § 2º; e a incapacidade total leva à isenção de pena, nos termos do caput do art. 26.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 26, parágrafo único, e art. 28, § 2º"
+ },
+ {
+   "id": "penal-m05-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 65, I, do Código Penal, na redação atualmente vigente, trata da idade do agente como circunstância atenuante. Julgue as afirmativas. I. Atenua a pena ser o agente menor de 21 anos na data do fato. II. Atenua a pena ser o agente maior de 70 anos na data da sentença. III. Atenua a pena ser o agente maior de 70 anos na data do fato. IV. A atenuante não se aplica se o crime envolver violência sexual contra a mulher. Estão corretas:",
+   "options": [
+     "I e II, apenas",
+     "II e III, apenas",
+     "I, III e IV, apenas",
+     "I, II e III, apenas",
+     "I, II e IV, apenas"
+   ],
+   "answer": 4,
+   "explanation": "O art. 65, I, diz que atenua a pena \"ser o agente menor de 21 (vinte e um) anos, na data do fato, ou maior de 70 (setenta) anos, na data da sentença, salvo se o crime envolver violência sexual contra a mulher\". Estão certos os itens I, II e IV. O item III troca o momento de aferição: para o maior de 70 anos conta a data da sentença, e não a do fato; a idade menor de 21 anos é que se mede na data do fato. A ressalva final consta do texto compilado do Código Penal (redação da Lei 15.160/2025). As alternativas que incluem o item III ou deixam de fora o IV estão incompletas ou erradas.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 65, I"
+ },
+ {
+   "id": "penal-m05-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Mirando em seu desafeto Ricardo, Paulo, por erro no uso dos meios de execução, atinge Ricardo e também um transeunte que passava ao lado, e ambos ficam feridos. Quanto ao concurso de crimes, o art. 73 do Código Penal, em sua segunda parte, determina que:",
+   "options": [
+     "responde apenas pelo crime contra o transeunte, aplicando-se o § 3º do art. 20 para considerar as qualidades da pessoa visada",
+     "aplica-se a regra do art. 70, porque também foi atingida a pessoa que o agente pretendia ofender",
+     "aplica-se a regra do art. 69, com soma das penas, porque foram atingidas duas pessoas por condutas diferentes",
+     "responde apenas pelo crime contra Ricardo, ficando absorvido o resultado produzido contra o transeunte",
+     "responde por crime doloso contra Ricardo e por crime culposo contra o transeunte, sem concurso de crimes"
+   ],
+   "answer": 1,
+   "explanation": "O art. 73 do Código Penal diz que, quando o agente, por acidente ou erro no uso dos meios de execução, atinge pessoa diversa da pretendida, \"responde como se tivesse praticado o crime contra aquela\", e acrescenta: \"No caso de ser também atingida a pessoa que o agente pretendia ofender, aplica-se a regra do art. 70 deste Código\". Como Ricardo e o transeunte foram atingidos pela mesma ação, vale o regime do concurso formal do art. 70, e não a soma do art. 69 nem a absorção de um resultado pelo outro. A remissão ao \"§ 3º do art. 20\" serve para considerar as qualidades da vítima pretendida quando só a pessoa diversa é atingida, o que não é o caso. A responsabilização culposa pelo resultado diverso é do art. 74, que só se aplica \"fora dos casos do artigo anterior\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 73, segunda parte, e art. 70"
+ },
+ {
+   "id": "penal-m05-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a medida de segurança aplicada ao agente inimputável, nos termos do art. 97, caput e § 4º, do Código Penal, assinale a alternativa correta.",
+   "options": [
+     "Sendo o agente inimputável, o juiz sempre determinará o tratamento ambulatorial, ainda que o fato seja punível com reclusão.",
+     "Se o fato for punível com reclusão, o juiz poderá submeter o inimputável a tratamento ambulatorial, mas nunca à internação.",
+     "Iniciado o tratamento ambulatorial, o juiz já não pode determinar a internação, pois a escolha inicial é definitiva.",
+     "Se o fato for punível com detenção, o juiz poderá aplicar o tratamento ambulatorial, e em qualquer fase deste poderá determinar a internação, se necessária para fins curativos.",
+     "Se o fato for punível com detenção, o juiz deverá aplicar o tratamento ambulatorial, sendo vedada a internação nesse caso."
+   ],
+   "answer": 3,
+   "explanation": "O art. 97, caput, diz: \"Se o agente for inimputável, o juiz determinará sua internação (art. 26). Se, todavia, o fato previsto como crime for punível com detenção, poderá o juiz submetê-lo a tratamento ambulatorial\". A regra é a internação; o tratamento ambulatorial é possibilidade (poderá) restrita aos fatos punidos com detenção, o que desmente as alternativas que o impõem sempre ou o admitem para fatos punidos com reclusão. O § 4º completa: \"Em qualquer fase do tratamento ambulatorial, poderá o juiz determinar a internação do agente, se essa providência for necessária para fins curativos\". Por isso é errado dizer que a escolha inicial é definitiva ou que a internação é vedada na detenção.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 97, caput e § 4º"
+ },
+ {
+   "id": "penal-m05-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Quanto ao prazo e à cessação da medida de segurança, o art. 97, §§ 1º a 3º, do Código Penal dispõe. I. A internação ou o tratamento ambulatorial será por tempo indeterminado, perdurando enquanto não for averiguada, mediante perícia médica, a cessação de periculosidade. II. O prazo mínimo deverá ser de 1 a 3 anos. III. A perícia médica realizar-se-á ao termo do prazo mínimo fixado e deverá ser repetida de ano em ano, ou a qualquer tempo, se o determinar o juiz da execução. IV. A desinternação ou a liberação será sempre condicional, devendo ser restabelecida a situação anterior se o agente, antes do decurso de 2 anos, pratica fato indicativo de persistência de sua periculosidade. Estão corretas:",
+   "options": [
+     "I, II e III, apenas",
+     "I, II e IV, apenas",
+     "II, III e IV, apenas",
+     "I e III, apenas",
+     "I, II, III e IV"
+   ],
+   "answer": 0,
+   "explanation": "O § 1º do art. 97 diz que a internação ou o tratamento será \"por tempo indeterminado, perdurando enquanto não for averiguada, mediante perícia médica, a cessação de periculosidade\", com prazo mínimo \"de 1 (um) a 3 (três) anos\": itens I e II corretos. O § 2º fixa que a perícia \"realizar-se-á ao termo do prazo mínimo fixado e deverá ser repetida de ano em ano, ou a qualquer tempo, se o determinar o juiz da execução\": item III correto. O item IV é falso porque o § 3º fala em \"decurso de 1 (um) ano\", e não de 2 anos, para a situação anterior ser restabelecida em caso de fato indicativo de persistência da periculosidade. Assim, só I, II e III estão certas.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 97, §§ 1º, 2º e 3º"
+ },
+ {
+   "id": "penal-m05-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre as medidas de segurança previstas nos arts. 96 e 99 do Código Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "Uma das medidas de segurança é a internação em hospital de custódia e tratamento psiquiátrico ou, à falta, em outro estabelecimento adequado.",
+     "A sujeição a tratamento ambulatorial é espécie de medida de segurança prevista no art. 96.",
+     "Extinta a punibilidade, a medida de segurança já imposta subsiste até que seja averiguada a cessação da periculosidade.",
+     "O internado será recolhido a estabelecimento dotado de características hospitalares e será submetido a tratamento.",
+     "Ao agente inimputável, a regra do art. 97 é a determinação da internação pelo juiz, salvo a possibilidade de tratamento ambulatorial nos casos de detenção."
+   ],
+   "answer": 2,
+   "explanation": "O parágrafo único do art. 96 diz: \"Extinta a punibilidade, não se impõe medida de segurança nem subsiste a que tenha sido imposta\". A afirmação de que a medida já imposta subsiste até a cessação da periculosidade contraria esse texto, e por isso é a incorreta. As demais seguem a lei: o art. 96 enumera, no inciso I, a \"internação em hospital de custódia e tratamento psiquiátrico ou, à falta, em outro estabelecimento adequado\" e, no inciso II, a \"sujeição a tratamento ambulatorial\"; o art. 99 diz que o internado \"será recolhido a estabelecimento dotado de características hospitalares e será submetido a tratamento\"; e o art. 97 manda internar o inimputável, permitindo o tratamento ambulatorial se o fato for punível com detenção.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 96, I e II e parágrafo único; art. 97, caput; art. 99"
+ },
+ {
+   "id": "penal-m05-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O art. 59, caput, do Código Penal enumera as circunstâncias que o juiz considera ao fixar a pena. Assinale a alternativa que traz circunstância que NÃO consta desse rol.",
+   "options": [
+     "A conduta social do agente.",
+     "O comportamento da vítima.",
+     "Os motivos do crime.",
+     "As consequências do crime.",
+     "A situação econômica do réu."
+   ],
+   "answer": 4,
+   "explanation": "O art. 59, caput, manda o juiz atender \"à culpabilidade, aos antecedentes, à conduta social, à personalidade do agente, aos motivos, às circunstâncias e consequências do crime, bem como ao comportamento da vítima\", para estabelecer a pena \"conforme seja necessário e suficiente para reprovação e prevenção do crime\". Conduta social, comportamento da vítima, motivos e consequências do crime estão todos nesse rol. A situação econômica do réu não é circunstância do art. 59: ela aparece no art. 60, caput, que diz que, na fixação da pena de multa, o juiz deve atender, \"principalmente, à situação econômica do réu\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 59, caput, e art. 60, caput"
+ },
+ {
+   "id": "penal-m05-autoral-19",
+   "origem": "autoral-ia",
+   "q": "De acordo com o art. 65, III, do Código Penal, assinale a alternativa INCORRETA a respeito das circunstâncias que sempre atenuam a pena.",
+   "options": [
+     "Ter o agente cometido o crime por motivo de relevante valor social ou moral.",
+     "Ter o agente cometido o crime sob a influência de multidão em tumulto, mesmo que tenha sido ele quem a provocou.",
+     "Ter o agente confessado espontaneamente, perante a autoridade, a autoria do crime.",
+     "Ter o agente procurado, por vontade própria e com eficiência, logo após o crime, evitar-lhe ou minorar-lhe as consequências, ou reparado o dano antes do julgamento.",
+     "Ter o agente cometido o crime sob a influência de violenta emoção, provocada por ato injusto da vítima."
+   ],
+   "answer": 1,
+   "explanation": "O art. 65, III, \"e\", atenua a pena quando o agente \"cometeu o crime sob a influência de multidão em tumulto, se não o provocou\". A alternativa que admite a atenuante mesmo para quem provocou o tumulto contraria o texto e é a incorreta. As demais reproduzem o inciso III: a) \"por motivo de relevante valor social ou moral\"; b) ter procurado, \"por sua espontânea vontade e com eficiência, logo após o crime, evitar-lhe ou minorar-lhe as consequências, ou ter, antes do julgamento, reparado o dano\"; c) coação resistível, ordem de autoridade superior ou \"violenta emoção, provocada por ato injusto da vítima\"; d) \"confessado espontaneamente, perante a autoridade, a autoria do crime\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 65, III, \"a\" a \"e\""
+ },
+ {
+   "id": "penal-m05-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Complete: no concurso de agravantes e atenuantes, a pena deve aproximar-se do limite indicado pelas circunstâncias preponderantes, entendendo-se como tais as que resultam ______, conforme o art. 67 do Código Penal.",
+   "options": [
+     "das consequências do crime, da personalidade do agente e da reincidência",
+     "dos motivos determinantes do crime, dos antecedentes do agente e da reincidência",
+     "dos motivos determinantes do crime, da conduta social do agente e das circunstâncias do crime",
+     "dos motivos determinantes do crime, da personalidade do agente e da reincidência",
+     "da culpabilidade do agente, dos motivos determinantes do crime e da personalidade"
+   ],
+   "answer": 3,
+   "explanation": "O art. 67 do Código Penal diz: \"No concurso de agravantes e atenuantes, a pena deve aproximar-se do limite indicado pelas circunstâncias preponderantes, entendendo-se como tais as que resultam dos motivos determinantes do crime, da personalidade do agente e da reincidência\". Os três elementos são, portanto, motivos determinantes, personalidade e reincidência. As demais alternativas trocam um deles: consequências do crime, antecedentes, conduta social, circunstâncias do crime e culpabilidade são circunstâncias judiciais do art. 59, mas não figuram no rol de preponderantes do art. 67.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 67"
  }
 ];

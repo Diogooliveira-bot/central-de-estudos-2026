@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 113 do Código Penal diz que, \"no caso de evadir-se o condenado ou de revogar-se o livramento condicional, a prescrição é regulada pelo tempo que resta da pena\". Restam 1 ano e 4 meses (3 anos – 1 ano e 8 meses). O art. 109, V, diz que a prescrição ocorre em quatro anos se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois. O art. 110, caput, diz que a prescrição depois do trânsito em julgado regula-se pela pena aplicada, nos prazos do art. 109, \"os quais se aumentam de um terço, se o condenado é reincidente\": 4 anos + 1/3 = 5 anos e 4 meses. O aumento é de um terço, e não de metade. E é o contrário do que diz uma das erradas: a Súmula 220 do STJ fixa que a reincidência não influi no prazo da prescrição da pretensão punitiva; ela só aumenta o da executória.",
   "lawRef": "Código Penal, arts. 109, V, 110, caput, e 113; Súmula 220 do STJ"
+ },
+ {
+   "id": "penal-m08-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre as causas de extinção da punibilidade do art. 107 do Código Penal. A punibilidade se extingue: I. pela retroatividade de lei que não mais considera o fato como criminoso; II. pela anistia, graça ou indulto; III. pela retratação do agente, em qualquer crime; IV. pelo casamento da vítima com o agente, nos crimes contra a dignidade sexual. Estão corretas:",
+   "options": [
+     "I, II e III, apenas",
+     "II e IV, apenas",
+     "I e II, apenas",
+     "III e IV, apenas",
+     "I, II e IV, apenas"
+   ],
+   "answer": 2,
+   "explanation": "O art. 107 do Código Penal diz que se extingue a punibilidade \"III - pela retroatividade de lei que não mais considera o fato como criminoso\" e \"II - pela anistia, graça ou indulto\": itens I e II corretos. O item III erra ao dizer \"em qualquer crime\": o inciso VI prevê a \"retratação do agente, nos casos em que a lei a admite\", ou seja, só quando há previsão legal. O item IV traz uma causa que já não existe: os incisos VII e VIII, que tratavam do casamento da vítima com o agente ou com terceiro, foram \"revogados pela Lei nº 11.106, de 2005\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 107, II, III, VI, VII e VIII"
+ },
+ {
+   "id": "penal-m08-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a comunicação da extinção da punibilidade entre crimes, assinale a alternativa que reproduz corretamente o art. 108 do Código Penal.",
+   "options": [
+     "A extinção da punibilidade de crime que é pressuposto, elemento constitutivo ou circunstância agravante de outro não se estende a este; nos crimes conexos, a extinção de um deles não impede a agravação da pena quanto aos outros.",
+     "A extinção da punibilidade de crime que é pressuposto, elemento constitutivo ou circunstância agravante de outro estende-se a este; nos crimes conexos, a extinção de um deles não impede a agravação da pena quanto aos outros crimes.",
+     "A extinção da punibilidade de crime que é pressuposto de outro não se estende a este; nos crimes conexos, a extinção de um deles impede, quanto aos outros, a agravação da pena resultante da conexão entre eles.",
+     "A extinção da punibilidade de crime que é elemento constitutivo de outro estende-se a este, mas não se estende quando for apenas circunstância agravante; nos crimes conexos, a conexão é irrelevante para a pena.",
+     "A extinção da punibilidade de crime que é pressuposto, elemento constitutivo ou circunstância agravante de outro só não se estende a este quando decorrer de prescrição, decadência ou perempção."
+   ],
+   "answer": 0,
+   "explanation": "O art. 108 diz: \"A extinção da punibilidade de crime que é pressuposto, elemento constitutivo ou circunstância agravante de outro não se estende a este. Nos crimes conexos, a extinção da punibilidade de um deles não impede, quanto aos outros, a agravação da pena resultante da conexão\". As alternativas erradas invertem a regra, dizendo que a extinção se estende ao outro crime, ou afirmam que a extinção impede a agravação pela conexão, ou criam distinções (elemento constitutivo versus agravante, ou apenas certas causas de extinção) que o artigo não faz.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 108"
+ },
+ {
+   "id": "penal-m08-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Nos crimes contra a dignidade sexual ou que envolvam violência contra a criança e o adolescente, previstos no Código Penal ou em legislação especial, a prescrição antes de transitar em julgado a sentença final começa a correr, conforme o art. 111, V, do Código Penal:",
+   "options": [
+     "do dia em que o crime se consumou, sem exceção",
+     "da data em que o fato se tornou conhecido",
+     "da data em que a vítima completar 14 anos, ainda que a ação penal já tenha sido proposta",
+     "da data em que a vítima completar 18 anos, salvo se a esse tempo já houver sido proposta a ação penal",
+     "da data em que a vítima completar 18 anos, mesmo que a ação penal já tenha sido proposta"
+   ],
+   "answer": 3,
+   "explanation": "O art. 111, V, diz que a prescrição começa a correr \"nos crimes contra a dignidade sexual ou que envolvam violência contra a criança e o adolescente, previstos neste Código ou em legislação especial, da data em que a vítima completar 18 (dezoito) anos, salvo se a esse tempo já houver sido proposta a ação penal\". Por isso estão erradas a regra geral do inciso I (\"do dia em que o crime se consumou\"), a data em que o fato se tornou conhecido (que vale só para bigamia e falsificação de assentamento do registro civil, no inciso IV), os 14 anos e a alternativa que ignora a ressalva final, pois, se a ação já foi proposta antes dos 18 anos, vale a regra geral.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 111, I, IV e V"
+ },
+ {
+   "id": "penal-m08-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 103 do Código Penal, na redação vigente: salvo disposição expressa em contrário, o ofendido decai do direito de queixa ou de representação se não o exerce no prazo de ______ meses, contado do dia em que veio a saber quem é o autor do crime; nos crimes praticados no âmbito de violência doméstica e familiar contra a mulher, a ofendida decai se não o exerce no prazo de ______ meses.",
+   "options": [
+     "6 / 6",
+     "6 / 12",
+     "12 / 12",
+     "3 / 6",
+     "6 / 24"
+   ],
+   "answer": 1,
+   "explanation": "O art. 103, caput, diz que o ofendido decai do direito de queixa ou de representação \"se não o exerce dentro do prazo de 6 (seis) meses, contado do dia em que veio a saber quem é o autor do crime\". O parágrafo único, incluído pela Lei 15.438/2026 (lei que alterou o Código Penal) e constante do texto compilado, diz que, \"nos crimes praticados no âmbito de violência doméstica e familiar contra a mulher, a ofendida decai do direito de queixa ou de representação se não o exerce no prazo de 12 (doze) meses\", com o mesmo termo inicial. As demais alternativas trocam um dos prazos: igualam os dois (6 e 6 ou 12 e 12), reduzem o geral a 3 meses ou elevam o especial a 24.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 103, caput e parágrafo único"
+ },
+ {
+   "id": "penal-m08-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre os prazos do art. 109 do Código Penal (prescrição antes do trânsito em julgado, regulada pelo máximo da pena privativa de liberdade cominada), julgue as afirmativas. I. Prescreve em 20 anos se o máximo da pena é superior a 12 anos. II. Prescreve em 16 anos se o máximo da pena é superior a 8 anos e não excede 12. III. Prescreve em 8 anos se o máximo da pena é superior a 2 anos e não excede 4. IV. Prescreve em 2 anos se o máximo da pena é inferior a 1 ano. Estão corretas:",
+   "options": [
+     "I e II, apenas",
+     "II e III, apenas",
+     "I, II e IV, apenas",
+     "III e IV, apenas",
+     "I, II e III, apenas"
+   ],
+   "answer": 4,
+   "explanation": "O art. 109 diz que a prescrição se verifica \"I - em vinte anos, se o máximo da pena é superior a doze; II - em dezesseis anos, se o máximo da pena é superior a oito anos e não excede a doze; [...] IV - em oito anos, se o máximo da pena é superior a dois anos e não excede a quatro\": itens I, II e III corretos. O item IV está errado porque o inciso VI diz: \"em 3 (três) anos, se o máximo da pena é inferior a 1 (um) ano\". O prazo de 2 anos não aparece no art. 109 (ele é o prazo da prescrição da multa, no art. 114, I).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 109, I, II, IV e VI"
+ },
+ {
+   "id": "penal-m08-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a prescrição da pena de multa, assinale a alternativa que reproduz corretamente o art. 114 do Código Penal.",
+   "options": [
+     "A multa prescreve em 2 anos em qualquer hipótese, seja ela única, alternativa ou cumulativa com a pena privativa de liberdade, como regra geral.",
+     "A multa prescreve no mesmo prazo da pena privativa de liberdade quando for a única cominada ou aplicada, e em 2 anos nos demais casos.",
+     "A multa prescreve em 4 anos quando for a única cominada ou aplicada, e em 8 anos quando for cumulativa com a privativa de liberdade.",
+     "A multa prescreve em 2 anos quando for alternativa ou cumulativamente cominada ou cumulativamente aplicada, e em 4 anos quando única.",
+     "A multa prescreve em 2 anos se for a única cominada ou aplicada, e no prazo da pena privativa de liberdade se alternativa ou cumulativa."
+   ],
+   "answer": 4,
+   "explanation": "O art. 114 diz que a prescrição da pena de multa ocorrerá \"I - em 2 (dois) anos, quando a multa for a única cominada ou aplicada; II - no mesmo prazo estabelecido para prescrição da pena privativa de liberdade, quando a multa for alternativa ou cumulativamente cominada ou cumulativamente aplicada\". Assim, o prazo de 2 anos vale só quando a multa é a única pena; nas demais hipóteses acompanha o da pena privativa de liberdade. As alternativas erradas generalizam os 2 anos, invertem os dois incisos ou inventam prazos de 4 e 8 anos.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 114, I e II"
+ },
+ {
+   "id": "penal-m08-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre as causas que impedem o curso da prescrição (art. 116 do Código Penal), assinale a alternativa INCORRETA.",
+   "options": [
+     "Antes de passar em julgado a sentença final, a prescrição não corre enquanto não resolvida, em outro processo, questão de que dependa o reconhecimento da existência do crime, ou seja, prejudicial.",
+     "Antes de passar em julgado a sentença final, a prescrição não corre enquanto o agente cumpre pena no exterior.",
+     "Antes de passar em julgado a sentença final, a prescrição não corre na pendência de embargos de declaração ou de recursos aos Tribunais Superiores, ainda que sejam admissíveis.",
+     "Depois de passada em julgado a sentença condenatória, a prescrição não corre durante o tempo em que o condenado está preso por outro motivo.",
+     "As causas impeditivas dos incisos do art. 116 aplicam-se à prescrição que corre antes de passar em julgado a sentença final."
+   ],
+   "answer": 2,
+   "explanation": "O art. 116, III, diz que a prescrição não corre \"na pendência de embargos de declaração ou de recursos aos Tribunais Superiores, quando inadmissíveis\". A alternativa que estende o impedimento a recursos \"admissíveis\" contraria o texto. As demais estão certas: o inciso I fala em questão de que dependa o reconhecimento da existência do crime, resolvida em outro processo; o inciso II, em \"enquanto o agente cumpre pena no exterior\"; o parágrafo único diz que, \"depois de passada em julgado a sentença condenatória, a prescrição não corre durante o tempo em que o condenado está preso por outro motivo\"; e o caput limita os incisos ao período \"antes de passar em julgado a sentença final\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 116, caput, I a III e parágrafo único"
+ },
+ {
+   "id": "penal-m08-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre as causas interruptivas da prescrição (art. 117 do Código Penal), julgue as afirmativas. I. O curso da prescrição interrompe-se pela publicação da sentença ou acórdão condenatórios recorríveis. II. Excetuados os casos dos incisos V e VI, a interrupção produz efeitos relativamente a todos os autores do crime. III. Nos crimes conexos, que sejam objeto do mesmo processo, estende-se aos demais a interrupção relativa a qualquer deles. IV. Interrompida a prescrição pelo início ou continuação do cumprimento da pena, todo o prazo começa a correr novamente do dia da interrupção. Estão corretas:",
+   "options": [
+     "I, II e III, apenas",
+     "I e IV, apenas",
+     "II e IV, apenas",
+     "I, III e IV, apenas",
+     "I, II, III e IV"
+   ],
+   "answer": 0,
+   "explanation": "O art. 117, IV, prevê a interrupção \"pela publicação da sentença ou acórdão condenatórios recorríveis\" (item I). O § 1º diz: \"Excetuados os casos dos incisos V e VI deste artigo, a interrupção da prescrição produz efeitos relativamente a todos os autores do crime. Nos crimes conexos, que sejam objeto do mesmo processo, estende-se aos demais a interrupção relativa a qualquer deles\" (itens II e III). O item IV erra porque o § 2º diz que, interrompida a prescrição, \"salvo a hipótese do inciso V deste artigo, todo o prazo começa a correr, novamente, do dia da interrupção\": no início ou continuação do cumprimento da pena (inciso V), isso não ocorre.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 117, IV, V, VI e §§ 1º e 2º"
+ },
+ {
+   "id": "penal-m08-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre os dispositivos finais do Título da extinção da punibilidade (arts. 112, 118 e 119 do Código Penal), assinale a alternativa correta.",
+   "options": [
+     "No caso de concurso de crimes, a extinção da punibilidade incide sobre o conjunto das penas, consideradas somadas.",
+     "No caso de concurso de crimes, a extinção da punibilidade incide sobre a pena de cada um, isoladamente.",
+     "Após a sentença condenatória irrecorrível, a prescrição começa a correr da data da publicação da sentença pelo juiz.",
+     "As penas mais graves prescrevem com as mais leves, de modo que a prescrição da mais leve alcança a mais grave.",
+     "A prescrição começa a correr do dia em que se interrompe a execução, mesmo quando o tempo da interrupção deva computar-se na pena."
+   ],
+   "answer": 1,
+   "explanation": "O art. 119 diz: \"No caso de concurso de crimes, a extinção da punibilidade incidirá sobre a pena de cada um, isoladamente\". Por isso erra a alternativa que fala em pena somada. O art. 112 diz que a prescrição começa a correr \"do dia em que transita em julgado a sentença condenatória, para a acusação\", ou da decisão que revoga o sursis ou o livramento condicional, ou ainda \"do dia em que se interrompe a execução, salvo quando o tempo da interrupção deva computar-se na pena\": não é a data de publicação da sentença, e a ressalva final afasta a última alternativa. O art. 118 diz o inverso da alternativa que o inverte: \"As penas mais leves prescrevem com as mais graves\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 112, I e II; art. 118; art. 119"
+ },
+ {
+   "id": "penal-m08-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a ação penal e a renúncia ao direito de queixa (arts. 100, 102 e 104 do Código Penal), assinale a alternativa INCORRETA.",
+   "options": [
+     "A representação será irretratável depois de oferecida a denúncia.",
+     "Importa renúncia tácita ao direito de queixa a prática de ato incompatível com a vontade de exercê-lo.",
+     "Não implica renúncia ao direito de queixa o fato de receber o ofendido a indenização do dano causado pelo crime.",
+     "No caso de morte do ofendido, o direito de oferecer queixa ou de prosseguir na ação passa apenas ao cônjuge e aos descendentes.",
+     "A ação de iniciativa privada pode intentar-se nos crimes de ação pública, se o Ministério Público não oferece denúncia no prazo legal."
+   ],
+   "answer": 3,
+   "explanation": "O art. 100, § 4º, diz que, \"no caso de morte do ofendido ou de ter sido declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passa ao cônjuge, ascendente, descendente ou irmão\". A alternativa que restringe a legitimação ao cônjuge e aos descendentes omite ascendente e irmão e, por isso, é a incorreta. As demais seguem o texto: art. 102 (\"A representação será irretratável depois de oferecida a denúncia\"); art. 104, parágrafo único (\"Importa renúncia tácita ao direito de queixa a prática de ato incompatível com a vontade de exercê-lo; não a implica, todavia, o fato de receber o ofendido a indenização do dano causado pelo crime\"); e art. 100, § 3º.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 100, §§ 3º e 4º; art. 102; art. 104, parágrafo único"
  }
 ];

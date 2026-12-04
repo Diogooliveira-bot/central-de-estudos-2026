@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "I. Especialidade: o art. 123 do Código Penal diz que é infanticídio \"matar, sob a influência do estado puerperal, o próprio filho, durante o parto ou logo após\"; ele contém todos os elementos do homicídio mais elementos especializantes, e prevalece mesmo tendo pena menor (o critério é estrutural, não a pena maior). II. Consunção: a Súmula 17 do STJ diz que, quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido; o falso foi meio. III. Subsidiariedade: o art. 132 do Código Penal pune expor a vida ou a saúde de outrem a perigo direto e iminente \"se o fato não constitui crime mais grave\"; é tipo de reserva (subsidiariedade expressa) e cede à tentativa de homicídio. IV. Alternatividade: o art. 33 da Lei 11.343/2006 (Lei de Drogas) é tipo misto alternativo, com vários verbos (importar, guardar, vender...); praticados no mesmo contexto sobre o mesmo objeto, formam crime único.",
   "lawRef": "Código Penal, arts. 123 e 132; Súmula 17 do STJ; Lei 11.343/2006 (Lei de Drogas), art. 33"
+ },
+ {
+   "id": "penal-m01-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 5º da Constituição Federal, considere: I. a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão; II. constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático; III. a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins e o terrorismo são crimes imprescritíveis; IV. os crimes definidos como hediondos são inafiançáveis e insuscetíveis de graça ou anistia. Estão corretas apenas:",
+   "options": [
+     "I e II",
+     "I, II e IV",
+     "II, III e IV",
+     "I, III e IV",
+     "III e IV"
+   ],
+   "answer": 1,
+   "explanation": "O art. 5º, XLII, diz que \"a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão\" (item I correto). O inciso XLIV diz que \"constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático\" (item II correto). O item III erra: o inciso XLIII fala em crimes \"inafiançáveis e insuscetíveis de graça ou anistia\", e não em imprescritíveis; a imprescritibilidade constitucional é só a do racismo e a dos grupos armados. O item IV está certo, pois o mesmo inciso XLIII inclui \"os definidos como crimes hediondos\". Logo, I, II e IV.",
+   "lawRef": "Constituição Federal, art. 5º, XLII, XLIII e XLIV"
+ },
+ {
+   "id": "penal-m01-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre as garantias do art. 5º da Constituição Federal ligadas à prisão e ao processo penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+     "O civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.",
+     "Ninguém será privado da liberdade ou de seus bens sem o devido processo legal.",
+     "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, sem exceção de qualquer espécie.",
+     "O preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa incorreta suprime a ressalva do art. 5º, LXI: \"ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei\". Logo, há exceção prevista no próprio texto. As demais reproduzem a Constituição: o inciso LVII diz que \"ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória\"; o LVIII, que \"o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei\"; o LIV, que \"ninguém será privado da liberdade ou de seus bens sem o devido processo legal\"; e o LXIII, que \"o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado\".",
+   "lawRef": "Constituição Federal, art. 5º, LIV, LVII, LVIII, LXI e LXIII"
+ },
+ {
+   "id": "penal-m01-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 5º, XLVI, da Constituição Federal diz que a lei regulará a individualização da pena e adotará, entre outras, determinadas modalidades. Assinale a alternativa que as relaciona exatamente como consta do texto constitucional.",
+   "options": [
+     "privação ou restrição da liberdade; perda de bens; multa; prestação social alternativa; suspensão ou interdição de direitos",
+     "privação ou restrição da liberdade; perda de bens; multa; prestação pecuniária; suspensão ou interdição de direitos",
+     "privação ou restrição da liberdade; confisco geral de bens; multa; prestação social alternativa; interdição de direitos",
+     "privação ou restrição da liberdade; perda de bens; multa; prestação social alternativa; perda de cargo ou função pública",
+     "privação ou restrição da liberdade; perda de bens; multa; prestação social alternativa; advertência"
+   ],
+   "answer": 0,
+   "explanation": "O art. 5º, XLVI, diz que \"a lei regulará a individualização da pena e adotará, entre outras, as seguintes: a) privação ou restrição da liberdade; b) perda de bens; c) multa; d) prestação social alternativa; e) suspensão ou interdição de direitos\". As demais alternativas trocam um item por figura que existe em outros textos mas não consta desse rol: \"prestação pecuniária\" (a constitucional é a prestação social alternativa), \"confisco geral de bens\" (a letra b fala em perda de bens), perda de cargo ou função pública e advertência (a letra e é suspensão ou interdição de direitos).",
+   "lawRef": "Constituição Federal, art. 5º, XLVI"
+ },
+ {
+   "id": "penal-m01-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a instituição do júri no art. 5º, XXXVIII, da Constituição Federal, assinale a alternativa INCORRETA.",
+   "options": [
+     "A plenitude de defesa é assegurada à instituição do júri.",
+     "O sigilo das votações é assegurado à instituição do júri.",
+     "A soberania dos veredictos é assegurada à instituição do júri.",
+     "A competência para julgar os crimes dolosos contra a vida é assegurada ao júri, nos termos da Constituição.",
+     "A defesa é assegurada na forma de ampla defesa, garantia específica da instituição do júri."
+   ],
+   "answer": 4,
+   "explanation": "O art. 5º, XXXVIII, diz que \"é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados: a) a plenitude de defesa; b) o sigilo das votações; c) a soberania dos veredictos; d) a competência para o julgamento dos crimes dolosos contra a vida\". A alternativa incorreta troca a garantia da letra a: o texto fala em \"plenitude de defesa\", e não em ampla defesa; a ampla defesa aparece no art. 5º, LV, e vale para litigantes e acusados em geral. As outras quatro repetem as letras a, b, c e d.",
+   "lawRef": "Constituição Federal, art. 5º, XXXVIII, \"a\" a \"d\""
+ },
+ {
+   "id": "penal-m01-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a extradição no art. 5º, LI e LII, da Constituição Federal, considere: I. nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum praticado antes da naturalização; II. o brasileiro naturalizado também pode ser extraditado em caso de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei; III. não será concedida extradição de estrangeiro por crime político ou de opinião; IV. o naturalizado pode ser extraditado por qualquer crime comum, inclusive o praticado depois da naturalização. Estão corretas apenas:",
+   "options": [
+     "I e III",
+     "II e IV",
+     "I, II e III",
+     "I, II e IV",
+     "I, II, III e IV"
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, LI, diz que \"nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei\" (itens I e II corretos). O inciso LII diz que \"não será concedida extradição de estrangeiro por crime político ou de opinião\" (item III correto). O item IV erra no momento do crime: só o crime comum cometido antes da naturalização autoriza a extradição do naturalizado; o tráfico é hipótese à parte e dispensa essa data.",
+   "lawRef": "Constituição Federal, art. 5º, LI e LII"
+ },
+ {
+   "id": "penal-m01-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a ação penal no art. 5º, LIX, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal.",
+     "Será admitida ação popular nos crimes de ação pública, se esta não for intentada no prazo legal.",
+     "Será admitida ação privada nos crimes de ação pública, se o inquérito for arquivado a pedido do titular da ação.",
+     "Será admitida ação privada nos crimes de ação pública, se a vítima comprovar a inércia por mais de seis meses.",
+     "Será admitida ação privada nos crimes de ação pública, desde que o crime seja de menor potencial ofensivo."
+   ],
+   "answer": 0,
+   "explanation": "O art. 5º, LIX, diz que \"será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal\". A condição é a inércia do titular da ação pública dentro do prazo que a lei fixar. As demais alternativas trocam um elemento: a via é a ação privada, e não a popular; o arquivamento do inquérito não é a condição do texto; e o dispositivo não fixa prazo de seis meses nem limita a hipótese a infrações de menor potencial ofensivo, pois remete ao \"prazo legal\" e vale para os crimes de ação pública em geral.",
+   "lawRef": "Constituição Federal, art. 5º, LIX (ação privada subsidiária)"
+ },
+ {
+   "id": "penal-m01-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas: I. a lei penal não retroagirá, salvo para beneficiar o réu; II. as regras gerais do Código Penal aplicam-se aos fatos incriminados por lei especial, se esta não dispuser de modo diverso; III. a lei penal não retroagirá, salvo para beneficiar o réu ou a vítima; IV. as regras gerais do Código Penal aplicam-se aos fatos incriminados por lei especial somente quando esta as mencionar expressamente. Estão corretas apenas:",
+   "options": [
+     "I, II e III",
+     "II e IV",
+     "I e III",
+     "I e II",
+     "II, III e IV"
+   ],
+   "answer": 3,
+   "explanation": "O art. 5º, XL, da Constituição Federal diz que \"a lei penal não retroagirá, salvo para beneficiar o réu\" (item I correto); o item III acrescenta \"ou a vítima\", exceção que o texto não traz. O art. 12 do Código Penal diz que \"as regras gerais deste Código aplicam-se aos fatos incriminados por lei especial, se esta não dispuser de modo diverso\" (item II correto). O item IV inventa a exigência de menção expressa: a regra do Código se aplica por força do próprio art. 12 e só cede se a lei especial dispuser de modo diverso. Estão corretos I e II.",
+   "lawRef": "Constituição Federal, art. 5º, XL; Código Penal (Decreto-Lei 2.848/1940), art. 12"
+ },
+ {
+   "id": "penal-m01-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 2º, caput e parágrafo único, do Código Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.",
+     "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado.",
+     "A lei posterior que favorece o agente aplica-se aos fatos anteriores, mas não alcança os já decididos por sentença condenatória transitada em julgado.",
+     "Deixando o fato de ser considerado crime por lei posterior, cessam a execução da pena e os efeitos penais da sentença condenatória.",
+     "A lei posterior que, sem excluir o crime, de qualquer modo favorecer o agente também se aplica aos fatos anteriores."
+   ],
+   "answer": 2,
+   "explanation": "O art. 2º, parágrafo único, diz que \"a lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado\". A alternativa incorreta impõe um limite que o texto afasta expressamente: a coisa julgada não impede a aplicação da lei mais favorável. O caput diz que \"ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória\", o que confirma as alternativas sobre a abolição do crime; e a expressão \"de qualquer modo\" do parágrafo único abrange a lei que apenas melhora a situação do agente, sem excluir o crime.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 2º, caput e parágrafo único"
+ },
+ {
+   "id": "penal-m01-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 5º, XLVIII a L, e XLVII, da Constituição Federal, considere: I. a pena será cumprida em estabelecimentos distintos, de acordo com a quantidade da pena, a idade e o sexo do apenado; II. é assegurado aos presos o respeito à integridade física e moral; III. às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação; IV. não haverá penas de banimento nem de caráter perpétuo. Estão corretas apenas:",
+   "options": [
+     "I, II e III",
+     "I e IV",
+     "I, II, III e IV",
+     "II e III",
+     "II, III e IV"
+   ],
+   "answer": 4,
+   "explanation": "O item I erra: o art. 5º, XLVIII, diz que \"a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado\", e não conforme a quantidade da pena. O item II reproduz o inciso XLIX (\"é assegurado aos presos o respeito à integridade física e moral\") e o III reproduz o inciso L (\"às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação\"). O item IV está certo, pois o inciso XLVII veda penas \"de caráter perpétuo\" e \"de banimento\". Estão corretos II, III e IV.",
+   "lawRef": "Constituição Federal, art. 5º, XLVII, XLVIII, XLIX e L"
+ },
+ {
+   "id": "penal-m01-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre as garantias processuais do art. 5º da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "O contraditório e a ampla defesa são assegurados aos litigantes somente em processo judicial, e não em processo administrativo.",
+     "Aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e a ampla defesa, com os meios e recursos a ela inerentes.",
+     "Ninguém será processado nem sentenciado senão pelo juiz do local do fato, sendo vedada qualquer outra regra de competência.",
+     "A prisão ilegal será imediatamente relaxada pelo Ministério Público, que a comunicará ao juiz competente logo em seguida.",
+     "Ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, apenas se prestar fiança."
+   ],
+   "answer": 1,
+   "explanation": "O art. 5º, LV, diz que \"aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes\". As demais trocam um elemento: o art. 5º, LIII, diz que \"ninguém será processado nem sentenciado senão pela autoridade competente\", e não pelo juiz do local do fato; o inciso LXV diz que \"a prisão ilegal será imediatamente relaxada pela autoridade judiciária\", e não pelo Ministério Público; e o inciso LXVI diz que ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, \"com ou sem fiança\". A restrição ao processo judicial também contraria o inciso LV.",
+   "lawRef": "Constituição Federal, art. 5º, LIII, LV, LXV e LXVI"
  }
 ];

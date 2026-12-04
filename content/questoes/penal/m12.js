@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 225 do Código Penal, com a redação da Lei 13.718/2018 (Lei da Importunação Sexual), diz: \"Nos crimes definidos nos Capítulos I e II deste Título, procede-se mediante ação penal pública incondicionada\". O estupro está no Capítulo I (crimes contra a liberdade sexual); assim, a vontade da vítima não impede a ação penal. A regra anterior, da Lei 12.015/2009 (crimes contra a dignidade sexual), previa ação condicionada à representação, com exceção para vítima menor de 18 anos ou vulnerável — é o regime descrito, já superado, nas alternativas A e C. A ação nunca é privada nesses crimes (erro da D). Quanto à publicidade, o art. 234-B diz: \"Os processos em que se apuram crimes definidos neste Título correrão em segredo de justiça\". O sigilo decorre da própria lei, e não de decisão judicial caso a caso (erro da E).",
   "lawRef": "Código Penal, arts. 225 e 234-B (Lei 13.718/2018 — Lei da Importunação Sexual)"
+ },
+ {
+   "id": "penal-m12-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre as penas do estupro (art. 213 do Código Penal), julgue os itens.\n\nI. A pena do caput é de reclusão, de 6 a 12 anos.\nII. Se a vítima é menor de 18 e maior de 14 anos, a pena é de reclusão, de 8 a 12 anos.\nIII. Se da conduta resulta morte, a pena é de reclusão, de 20 a 40 anos.\nIV. Se da conduta resulta lesão corporal de natureza grave, a pena é de reclusão, de 8 a 12 anos.\n\nEstão corretos:",
+   "options": [
+     "I e III, apenas.",
+     "II, apenas.",
+     "II e IV, apenas.",
+     "I, II e IV, apenas.",
+     "III e IV, apenas."
+   ],
+   "answer": 2,
+   "explanation": "O art. 213, § 1º, diz: \"Se da conduta resulta lesão corporal de natureza grave ou se a vítima é menor de 18 (dezoito) ou maior de 14 (catorze) anos: Pena - reclusão, de 8 (oito) a 12 (doze) anos\", o que torna corretos os itens II e IV. O item I erra o máximo: o caput prevê \"reclusão, de 6 (seis) a 10 (dez) anos\". O item III confunde com a pena do estupro de vulnerável com resultado morte (art. 217-A, § 4º: de 20 a 40 anos), pois o art. 213, § 2º, diz: \"Se da conduta resulta morte: Pena - reclusão, de 12 (doze) a 30 (trinta) anos\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 213, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "penal-m12-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa que reproduz corretamente o crime de satisfação de lascívia mediante presença de criança ou adolescente (art. 218-A do Código Penal).",
+   "options": [
+     "Praticar, na presença de alguém menor de 14 anos, ou induzi-lo a presenciar, conjunção carnal ou outro ato libidinoso, a fim de satisfazer lascívia própria ou de outrem: reclusão, de 5 a 12 anos, e multa.",
+     "Praticar, na presença de alguém menor de 18 anos, ou induzi-lo a presenciar, conjunção carnal ou outro ato libidinoso, a fim de satisfazer lascívia própria ou de outrem: reclusão, de 5 a 12 anos, e multa.",
+     "Praticar, na presença de alguém menor de 14 anos, ou induzi-lo a presenciar, conjunção carnal ou outro ato libidinoso, a fim de satisfazer lascívia própria ou de outrem: reclusão, de 6 a 14 anos, e multa.",
+     "Praticar, na presença de alguém menor de 14 anos, conjunção carnal ou outro ato libidinoso, a fim de satisfazer exclusivamente lascívia própria: reclusão, de 5 a 12 anos, e multa.",
+     "Praticar, mediante violência ou grave ameaça, na presença de alguém menor de 14 anos, conjunção carnal ou outro ato libidinoso: reclusão, de 5 a 12 anos, e multa."
+   ],
+   "answer": 0,
+   "explanation": "O art. 218-A diz: \"Praticar, na presença de alguém menor de 14 (catorze) anos, ou induzi-lo a presenciar, conjunção carnal ou outro ato libidinoso, a fim de satisfazer lascívia própria ou de outrem: Pena - reclusão, de 5 (cinco) a 12 (doze) anos, e multa\". A alternativa B troca a idade para 18 anos. A C usa a pena do art. 218 (corrupção de menores: \"reclusão, de 6 (seis) a 14 (quatorze) anos, e multa\"). A D omite o núcleo de induzir a presenciar e restringe a finalidade à lascívia própria, quando o tipo diz \"própria ou de outrem\". A E acrescenta violência ou grave ameaça, elementar que não consta do tipo.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 218-A"
+ },
+ {
+   "id": "penal-m12-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 217-A do Código Penal, a pena do estupro de vulnerável (caput) e as penas das formas qualificadas pelo resultado são, respectivamente:",
+   "options": [
+     "reclusão, de 6 a 10 anos; de 8 a 12 anos, se resulta lesão corporal de natureza grave; e de 12 a 30 anos, se resulta morte.",
+     "reclusão, de 10 a 18 anos, e multa; de 8 a 12 anos, se resulta lesão corporal de natureza grave; e de 20 a 40 anos, se resulta morte.",
+     "reclusão, de 8 a 15 anos, e multa; de 12 a 24 anos, se resulta lesão corporal de natureza grave; e de 20 a 40 anos, se resulta morte.",
+     "reclusão, de 10 a 18 anos, e multa; de 12 a 24 anos, se resulta lesão corporal de natureza grave; e de 24 a 30 anos, se resulta morte.",
+     "reclusão, de 10 a 18 anos, e multa; de 12 a 24 anos, se resulta lesão corporal de natureza grave; e de 20 a 40 anos, se resulta morte."
+   ],
+   "answer": 4,
+   "explanation": "O art. 217-A prevê \"Pena - reclusão, de 10 (dez) a 18 (dezoito) anos, e multa\" no caput; no § 3º, \"se da conduta resulta lesão corporal de natureza grave\", \"reclusão, de 12 (doze) a 24 (vinte e quatro) anos, e multa\"; e no § 4º, \"se da conduta resulta morte\", \"reclusão, de 20 (vinte) a 40 (quarenta) anos, e multa\". A alternativa A reproduz as penas do estupro do art. 213 (caput e §§ 1º e 2º). A B mistura a pena do caput com a do art. 213, § 1º, para a lesão grave. A C erra a pena do caput. A D usa para a morte a pena do latrocínio (art. 157, § 3º, II: de 24 a 30 anos).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 217-A, caput e §§ 3º e 4º"
+ },
+ {
+   "id": "penal-m12-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre as causas de aumento de pena do art. 226 do Código Penal (crimes contra a liberdade sexual e contra vulneráveis), julgue os itens.\n\nI. A pena é aumentada de quarta parte se o crime é cometido com o concurso de 2 ou mais pessoas.\nII. A pena é aumentada de um terço se o agente é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela.\nIII. A pena é aumentada de 1/3 a 2/3 se o crime é praticado mediante concurso de 2 ou mais agentes ou para controlar o comportamento social ou sexual da vítima.\nIV. A pena é aumentada de 1/3 a 2/3 se o agente é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima.\n\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I e III, apenas.",
+     "II e IV, apenas.",
+     "III e IV, apenas.",
+     "I, II e III, apenas."
+   ],
+   "answer": 1,
+   "explanation": "O art. 226, I, diz que a pena é aumentada \"de quarta parte, se o crime é cometido com o concurso de 2 (duas) ou mais pessoas\" (item I correto). O inciso IV diz: \"de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado: a) mediante concurso de 2 (dois) ou mais agentes; b) para controlar o comportamento social ou sexual da vítima\" (item III correto, as figuras do estupro coletivo e do estupro corretivo). Os itens II e IV erram a fração para o agente com relação de parentesco, autoridade ou emprego: o inciso II prevê aumento \"de metade\", e não de um terço nem de 1/3 a 2/3.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 226, I, II e IV, a e b"
+ },
+ {
+   "id": "penal-m12-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o crime de mediação para servir a lascívia de outrem (art. 227 do Código Penal), assinale a alternativa correta.",
+   "options": [
+     "Induzir alguém a satisfazer a lascívia de outrem é punido com detenção, de um a três anos; se a vítima é maior de 14 e menor de 18 anos, com reclusão, de dois a cinco anos.",
+     "Induzir alguém a satisfazer a lascívia de outrem é punido com reclusão, de um a três anos; se a vítima é maior de 14 e menor de 18 anos, com reclusão, de três a oito anos.",
+     "Induzir alguém a satisfazer a lascívia de outrem é punido com reclusão, de dois a cinco anos; se o crime é cometido com emprego de violência, grave ameaça ou fraude, com reclusão, de dois a oito anos.",
+     "Induzir alguém a satisfazer a lascívia de outrem é punido com reclusão, de um a três anos; se a vítima é maior de 14 e menor de 18 anos, ou se o agente é seu ascendente, descendente, cônjuge ou companheiro, irmão, tutor ou curador, com reclusão, de dois a cinco anos.",
+     "Induzir alguém a satisfazer a lascívia de outrem é punido com reclusão, de um a três anos; se o crime é cometido com violência, grave ameaça ou fraude, com reclusão, de dois a cinco anos, além da pena correspondente à violência."
+   ],
+   "answer": 3,
+   "explanation": "O art. 227 diz: \"Induzir alguém a satisfazer a lascívia de outrem: Pena - reclusão, de um a três anos\". O § 1º diz: \"Se a vítima é maior de 14 (catorze) e menor de 18 (dezoito) anos, ou se o agente é seu ascendente, descendente, cônjuge ou companheiro, irmão, tutor ou curador ou pessoa a quem esteja confiada para fins de educação, de tratamento ou de guarda: Pena - reclusão, de dois a cinco anos\". A alternativa A troca reclusão por detenção. A B erra a pena do § 1º (três a oito anos, que é a do art. 228, § 1º). A C erra a pena-base: dois a cinco anos é a do § 1º. A E erra a pena do § 2º, que diz: \"reclusão, de dois a oito anos, além da pena correspondente à violência\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 227, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "penal-m12-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre as causas de aumento de pena do art. 234-A do Código Penal, aplicáveis aos crimes do Título VI (crimes contra a dignidade sexual).",
+   "options": [
+     "A pena é aumentada de um terço a dois terços se do crime resulta gravidez.",
+     "A pena é aumentada de um terço a dois terços se o agente transmite à vítima doença sexualmente transmissível de que sabe ou deveria saber ser portador.",
+     "A pena é aumentada de um terço a dois terços se a vítima é idosa ou pessoa com deficiência.",
+     "A pena é aumentada de metade a dois terços se do crime resulta gravidez.",
+     "As causas de aumento do art. 234-A alcançam os crimes previstos no Título VI, e não somente os do capítulo da liberdade sexual."
+   ],
+   "answer": 0,
+   "explanation": "O art. 234-A, III, diz que a pena é aumentada \"de metade a 2/3 (dois terços), se do crime resulta gravidez\", e não de um terço a dois terços; por isso a alternativa A é a incorreta e a D reproduz o texto. O inciso IV diz: \"de 1/3 (um terço) a 2/3 (dois terços), se o agente transmite à vítima doença sexualmente transmissível de que sabe ou deveria saber ser portador, ou se a vítima é idosa ou pessoa com deficiência\" (B e C). O caput inicia com \"Nos crimes previstos neste Título\", de modo que as causas de aumento alcançam todo o Título VI (E).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 234-A, caput, III e IV"
+ },
+ {
+   "id": "penal-m12-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a promoção de migração ilegal (art. 232-A do Código Penal), assinale a alternativa correta.",
+   "options": [
+     "O crime é punido com reclusão, de 1 a 4 anos, e multa, e a pena é aumentada de metade se há violência.",
+     "O crime é punido com reclusão, de 2 a 5 anos, e multa, e a pena é aumentada de 1/3 até a metade se há violência.",
+     "O crime é punido com reclusão, de 2 a 5 anos, e multa, e a pena é aumentada de 1/6 a 1/3 se é cometido com violência ou se a vítima é submetida a condição desumana ou degradante.",
+     "O crime só se configura quando se promove a entrada ilegal de estrangeiro em território nacional; promover a saída de estrangeiro para ingressar ilegalmente em país estrangeiro é fato atípico.",
+     "O crime é punido com detenção, de 2 a 5 anos, e multa, e a pena é aumentada de 1/6 a 1/3 se é cometido com violência."
+   ],
+   "answer": 2,
+   "explanation": "O art. 232-A diz: \"Promover, por qualquer meio, com o fim de obter vantagem econômica, a entrada ilegal de estrangeiro em território nacional ou de brasileiro em país estrangeiro: Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa\". O § 2º diz: \"A pena é aumentada de 1/6 (um sexto) a 1/3 (um terço) se: I - o crime é cometido com violência; ou II - a vítima é submetida a condição desumana ou degradante\". A alternativa A erra a pena e a fração. A B erra a fração do aumento. A D contraria o § 1º, que diz: \"Na mesma pena incorre quem promover, por qualquer meio, com o fim de obter vantagem econômica, a saída de estrangeiro do território nacional para ingressar ilegalmente em país estrangeiro\". A E troca reclusão por detenção e omite a segunda hipótese de aumento.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 232-A, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "penal-m12-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o crime de escrito ou objeto obsceno (art. 234 do Código Penal).",
+   "options": [
+     "Fazer, importar, exportar, adquirir ou ter sob sua guarda, para fim de comércio, de distribuição ou de exposição pública, escrito, desenho, pintura, estampa ou objeto obsceno é punido com detenção, de seis meses a dois anos, ou multa.",
+     "Incorre na mesma pena quem vende, distribui ou expõe à venda ou ao público qualquer dos objetos referidos no artigo.",
+     "Incorre na mesma pena quem realiza, em lugar público ou acessível ao público, representação teatral ou exibição cinematográfica de caráter obsceno, ou outro espetáculo de mesmo caráter.",
+     "Incorre na mesma pena quem realiza, em lugar público ou acessível ao público, ou pelo rádio, audição ou recitação de caráter obsceno.",
+     "Ter sob sua guarda objeto obsceno configura o crime ainda que sem fim de comércio, de distribuição ou de exposição pública."
+   ],
+   "answer": 4,
+   "explanation": "O art. 234, caput, só pune quem faz, importa, exporta, adquire ou tem sob sua guarda o objeto obsceno \"para fim de comércio, de distribuição ou de exposição pública\"; sem essa finalidade, a conduta não se enquadra, o que torna incorreta a alternativa E. As demais reproduzem o artigo: a pena é de \"detenção, de seis meses a dois anos, ou multa\" (A) e, segundo o parágrafo único, incorre na mesma pena quem \"vende, distribui ou expõe à venda ou ao público qualquer dos objetos referidos neste artigo\" (B), quem realiza, \"em lugar público ou acessível ao público, representação teatral, ou exibição cinematográfica de caráter obsceno, ou qualquer outro espetáculo, que tenha o mesmo caráter\" (C) e quem realiza \"audição ou recitação de caráter obsceno\", inclusive pelo rádio (D).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 234, caput e parágrafo único, I a III"
+ },
+ {
+   "id": "penal-m12-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a exclusão de crime prevista no art. 218-C, § 2º, do Código Penal, julgue os itens.\n\nI. Não há crime quando o agente pratica as condutas do caput em publicação de natureza jornalística, científica, cultural ou acadêmica com a adoção de recurso que impossibilite a identificação da vítima.\nII. A exclusão do crime independe de autorização da vítima, ainda que maior de 18 anos.\nIII. A exclusão alcança as publicações de natureza jornalística, científica, cultural, acadêmica ou comercial.\nIV. A exclusão do crime ressalva a prévia autorização da vítima, caso seja maior de 18 anos.\n\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I e IV, apenas.",
+     "II e III, apenas.",
+     "III e IV, apenas.",
+     "I, II e IV, apenas."
+   ],
+   "answer": 1,
+   "explanation": "O art. 218-C, § 2º, diz: \"Não há crime quando o agente pratica as condutas descritas no caput deste artigo em publicação de natureza jornalística, científica, cultural ou acadêmica com a adoção de recurso que impossibilite a identificação da vítima, ressalvada sua prévia autorização, caso seja maior de 18 (dezoito) anos\" (itens I e IV corretos). O item II ignora a ressalva final, que prevê a autorização prévia da vítima maior de 18 anos. O item III acrescenta a natureza \"comercial\", que não consta do rol legal (jornalística, científica, cultural ou acadêmica).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 218-C, § 2º"
+ },
+ {
+   "id": "penal-m12-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o acesso público a dados e o monitoramento nos processos por crimes contra a dignidade sexual (art. 234-B, §§ 1º a 3º, do Código Penal), assinale a alternativa correta.",
+   "options": [
+     "O sistema de consulta processual tornará de acesso público o nome completo do réu, o número do CPF e a tipificação penal do fato a partir do recebimento da denúncia.",
+     "O acesso público aos dados do réu alcança a condenação em primeira instância por qualquer crime do Título VI do Código Penal.",
+     "Após a condenação em primeira instância, o juiz não pode determinar a manutenção do sigilo das informações do réu.",
+     "Se o réu é absolvido em grau recursal, é restabelecido o sigilo sobre as informações que haviam sido tornadas públicas.",
+     "O réu condenado será monitorado por dispositivo eletrônico somente se o juiz assim determinar na sentença."
+   ],
+   "answer": 3,
+   "explanation": "O art. 234-B, § 2º, diz: \"Caso o réu seja absolvido em grau recursal, será restabelecido o sigilo sobre as informações a que se refere o § 1º deste artigo\". A alternativa A erra o marco temporal: o § 1º fala em acesso público \"a partir da condenação em primeira instância\". A B amplia o rol: o § 1º lista os crimes dos arts. 213, 216-B, 217-A, 218-B, 227, 228, 229 e 230. A C contraria a parte final do § 1º, que ressalva \"a possibilidade de o juiz fundamentadamente determinar a manutenção do sigilo\". A E erra o § 3º, que diz: \"O réu condenado passará a ser monitorado por dispositivo eletrônico\", sem condicionar a determinação do juiz na sentença.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 234-B, §§ 1º, 2º e 3º"
  }
 ];

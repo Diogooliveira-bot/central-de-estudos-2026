@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "No crime culposo, a doutrina predominante admite coautoria: duas pessoas que, em conjunto, violam o dever de cuidado e contribuem para o resultado são coautoras. O que é controvertido, e majoritariamente negado, é a participação em sentido estrito no crime culposo, já que nele não existe a vontade dirigida ao resultado que o partícipe reforçaria. A teoria do domínio do fato trabalha com o controle final da realização do fato e, por isso, é aplicada aos crimes dolosos. Ela não presume autoria pelo cargo ou pela posição de chefia: exige prova de que o agente efetivamente dominava a realização do crime. Pela teoria objetivo-formal, autor é só quem pratica o verbo do tipo; o mandante seria partícipe. O art. 29 do Código Penal diz que quem concorre para o crime incide nas suas penas, na medida de sua culpabilidade.",
   "lawRef": "Código Penal, art. 29, caput; doutrina sobre teorias da autoria e concurso em crime culposo"
+ },
+ {
+   "id": "penal-m06-autoral-11",
+   "origem": "autoral-ia",
+   "q": "O art. 62 do Código Penal trata das agravantes no caso de concurso de pessoas. Julgue as afirmativas. A pena será ainda agravada em relação ao agente que: I. promove ou organiza a cooperação no crime ou dirige a atividade dos demais agentes; II. coage ou induz outrem à execução material do crime; III. executa o crime, ou nele participa, mediante paga ou promessa de recompensa; IV. comete o crime em estado de embriaguez preordenada. Estão corretas:",
+   "options": [
+     "I e II, apenas",
+     "II e IV, apenas",
+     "I e IV, apenas",
+     "II, III e IV, apenas",
+     "I, II e III, apenas"
+   ],
+   "answer": 4,
+   "explanation": "O art. 62 diz que a pena será ainda agravada em relação ao agente que \"promove, ou organiza a cooperação no crime ou dirige a atividade dos demais agentes\" (inciso I), \"coage ou induz outrem à execução material do crime\" (inciso II) e \"executa o crime, ou nele participa, mediante paga ou promessa de recompensa\" (inciso IV). Os itens I, II e III estão, portanto, corretos. O item IV não pertence ao art. 62: a embriaguez preordenada é agravante geral do art. 61, II, \"l\", e não uma agravante própria do concurso de pessoas. Por isso as alternativas que o incluem estão erradas.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 62, I, II e IV; art. 61, II, \"l\""
+ },
+ {
+   "id": "penal-m06-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 62, III, do Código Penal: a pena será ainda agravada em relação ao agente que instiga ou determina a cometer o crime alguém sujeito à sua ______ ou não punível em virtude de condição ou qualidade ______.",
+   "options": [
+     "guarda / familiar",
+     "autoridade / pessoal",
+     "dependência / econômica",
+     "autoridade / funcional",
+     "tutela / pessoal"
+   ],
+   "answer": 1,
+   "explanation": "O art. 62, III, do Código Penal diz que a pena será agravada em relação ao agente que \"instiga ou determina a cometer o crime alguém sujeito à sua autoridade ou não-punível em virtude de condição ou qualidade pessoal\". Assim, o primeiro termo é \"autoridade\" (relação de subordinação, não de guarda, tutela ou dependência) e o segundo é \"pessoal\" (por exemplo, a menoridade ou a inimputabilidade), e não funcional ou econômica. As demais alternativas trocam um ou os dois termos por expressões que a lei não usa neste inciso.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 62, III"
+ },
+ {
+   "id": "penal-m06-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Quanto à associação criminosa, assinale a alternativa que reproduz corretamente o art. 288 do Código Penal, na redação vigente.",
+   "options": [
+     "Associarem-se 3 ou mais pessoas, para o fim específico de cometer crimes: reclusão de 1 a 3 anos, aumentada até a metade se a associação é armada ou houver participação de criança ou adolescente.",
+     "Associarem-se 4 ou mais pessoas, para o fim específico de cometer crimes: reclusão de 1 a 3 anos, aumentada até a metade se a associação é armada ou houver participação de criança ou adolescente.",
+     "Associarem-se 3 ou mais pessoas, para o fim específico de cometer crimes: reclusão de 1 a 3 anos, aumentada de um terço até a metade se a associação é armada.",
+     "Associarem-se 3 ou mais pessoas, para o fim específico de cometer crimes: detenção de 1 a 3 anos, aumentada até a metade se a associação é armada ou houver participação de criança.",
+     "Associarem-se 2 ou mais pessoas, para o fim de cometer crimes: reclusão de 3 a 8 anos, aumentada até o dobro se a associação é armada ou houver participação de criança ou adolescente."
+   ],
+   "answer": 0,
+   "explanation": "O art. 288 do Código Penal diz: \"Associarem-se 3 (três) ou mais pessoas, para o fim específico de cometer crimes: Pena - reclusão, de 1 (um) a 3 (três) anos\". O § 1º acrescenta: \"A pena aumenta-se até a metade se a associação é armada ou se houver a participação de criança ou adolescente\". As alternativas erradas trocam um elemento: o número mínimo de associados (4 ou 2 em vez de 3), a espécie de pena (detenção em vez de reclusão), a fração do aumento (de um terço até a metade, ou até o dobro, em vez de \"até a metade\") ou a causa de aumento, omitindo o adolescente ou trocando a pena por 3 a 8 anos.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 288, caput e § 1º (redação da Lei 15.245/2025)"
+ },
+ {
+   "id": "penal-m06-autoral-14",
+   "origem": "autoral-ia",
+   "q": "O § 2º do art. 288 do Código Penal foi incluído pela Lei 15.245/2025 (lei que alterou o Código Penal). Assinale a alternativa que o descreve corretamente.",
+   "options": [
+     "Quem contrata o cometimento de crime a integrante de associação criminosa incorre na pena do art. 288-A, de reclusão de 4 a 8 anos, somada à do crime que foi contratado pelo agente.",
+     "Só incorre na pena do caput quem, além de contratar o crime, também integre a associação criminosa a que pertence o integrante contratado para o crime.",
+     "A pena do caput é aplicada em lugar da do crime solicitado ou contratado, que fica absorvido pela associação criminosa em todos os casos, sem que ele seja punido.",
+     "Incorre na pena do caput quem, de qualquer modo, solicitar ou contratar o cometimento de crime a integrante de associação criminosa, independentemente da pena do crime solicitado.",
+     "Incorre na pena do caput quem solicita ou contrata o crime a integrante de associação criminosa, desde que o crime solicitado venha a ser consumado depois da contratação."
+   ],
+   "answer": 3,
+   "explanation": "O § 2º do art. 288 diz: \"Incorre na pena prevista no caput deste artigo quem, de qualquer modo, solicitar ou contratar o cometimento de crime a integrante de associação criminosa, independentemente da aplicação da pena correspondente ao crime solicitado ou contratado\". A pena é a do caput (reclusão de 1 a 3 anos), e não a do art. 288-A. O dispositivo não exige que o contratante integre a associação, nem que o crime seja consumado, e não há absorção: a pena do caput é aplicada \"independentemente\" da pena do crime solicitado ou contratado, e por isso as outras alternativas estão erradas.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 288, § 2º (incluído pela Lei 15.245/2025)"
+ },
+ {
+   "id": "penal-m06-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a constituição de milícia privada, tipificada no art. 288-A do Código Penal, assinale a alternativa correta.",
+   "options": [
+     "A pena é de reclusão de 1 a 3 anos, igual à da associação criminosa, aumentada até a metade se o grupo for armado ou tiver menores de idade.",
+     "O crime exige que o grupo tenha a finalidade de praticar qualquer crime previsto em legislação especial, e não apenas crimes previstos no Código Penal.",
+     "Constituir, organizar, integrar, manter ou custear organização paramilitar, milícia particular, grupo ou esquadrão para praticar crimes previstos no Código: reclusão de 4 a 8 anos.",
+     "A pena é de reclusão de 6 a 12 anos para quem constitui ou organiza o grupo, e de 4 a 8 anos para quem apenas o integra, o mantém ou o custeia.",
+     "Só pratica o crime quem constitui ou organiza o grupo, pois integrar, manter ou custear não constam do tipo penal descrito no art. 288-A."
+   ],
+   "answer": 2,
+   "explanation": "O art. 288-A diz: \"Constituir, organizar, integrar, manter ou custear organização paramilitar, milícia particular, grupo ou esquadrão com a finalidade de praticar qualquer dos crimes previstos neste Código: Pena - reclusão, de 4 (quatro) a 8 (oito) anos\". Por isso erram as alternativas que reduzem a pena para a da associação criminosa (1 a 3 anos), que remetem a crimes de legislação especial (o tipo fala em \"crimes previstos neste Código\"), que criam faixas de pena diferentes para quem constitui e para quem integra (a pena é uma só) ou que limitam o tipo a constituir ou organizar, quando o texto inclui também integrar, manter e custear.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 288-A"
+ },
+ {
+   "id": "penal-m06-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre o conceito e o crime de organização criminosa, na Lei 12.850/2013 (Lei das Organizações Criminosas), assinale a alternativa INCORRETA.",
+   "options": [
+     "Considera-se organização criminosa a associação de 4 (quatro) ou mais pessoas, estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente.",
+     "O objetivo da organização é obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais.",
+     "As infrações praticadas devem ter pena máxima superior a 4 (quatro) anos e, cumulativamente, ser de caráter transnacional, não bastando uma só das condições.",
+     "Promover, constituir, financiar ou integrar, pessoalmente ou por interposta pessoa, organização criminosa é punido com reclusão de 3 a 8 anos, e multa.",
+     "A lei se aplica também às infrações previstas em tratado ou convenção internacional quando, iniciada a execução no País, o resultado tenha ou devesse ter ocorrido no estrangeiro."
+   ],
+   "answer": 2,
+   "explanation": "O art. 1º, § 1º, define organização criminosa como a associação de \"4 (quatro) ou mais pessoas estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais cujas penas máximas sejam superiores a 4 (quatro) anos, ou que sejam de caráter transnacional\". A alternativa incorreta troca o \"ou\" por exigência cumulativa: basta uma das duas condições (pena máxima superior a 4 anos OU caráter transnacional). As demais estão certas: o art. 2º pune quem \"promover, constituir, financiar ou integrar, pessoalmente ou por interposta pessoa, organização criminosa\" com \"reclusão, de 3 (três) a 8 (oito) anos, e multa\", e o art. 1º, § 2º, I, estende a lei às infrações previstas em tratado ou convenção internacional.",
+   "lawRef": "Lei 12.850/2013 (Lei de Organização Criminosa), art. 1º, §§ 1º e 2º, I; art. 2º, caput"
+ },
+ {
+   "id": "penal-m06-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 2º, § 4º, III, da Lei 12.850/2013 (Lei das Organizações Criminosas): a pena é aumentada de ______ se o produto ou proveito da infração penal destinar-se, no todo ou em parte, ao exterior.",
+   "options": [
+     "1/6 (um sexto) a 2/3 (dois terços)",
+     "1/3 (um terço) até a metade",
+     "1/3 (um terço) a 2/3 (dois terços)",
+     "1/6 (um sexto) a 1/3 (um terço)",
+     "até a metade"
+   ],
+   "answer": 0,
+   "explanation": "O art. 2º, § 4º, da Lei 12.850/2013 (Lei das Organizações Criminosas) diz: \"A pena é aumentada de 1/6 (um sexto) a 2/3 (dois terços)\", e o inciso III arrola o caso \"se o produto ou proveito da infração penal destinar-se, no todo ou em parte, ao exterior\". A fração \"até a metade\" é a do § 2º, que se refere ao emprego de arma de fogo na atuação da organização (\"As penas aumentam-se até a metade\"), e as demais frações não constam do § 4º.",
+   "lawRef": "Lei 12.850/2013 (Lei de Organização Criminosa), art. 2º, § 4º, III"
+ },
+ {
+   "id": "penal-m06-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre o art. 2º da Lei 12.850/2013 (Lei das Organizações Criminosas). I. As penas aumentam-se até a metade se, na atuação da organização criminosa, houver emprego de arma de fogo. II. As lideranças de organizações criminosas armadas ou que tenham armas à disposição deverão iniciar o cumprimento da pena em estabelecimentos penais de segurança máxima. III. O condenado expressamente em sentença por integrar organização criminosa não poderá progredir de regime nem obter livramento condicional ou outros benefícios prisionais se houver elementos probatórios que indiquem a manutenção do vínculo associativo. IV. A pena é aumentada se há concurso de funcionário público, ainda que a organização criminosa não se valha dessa condição para a prática de infração penal. Estão corretas:",
+   "options": [
+     "I e II, apenas",
+     "I e IV, apenas",
+     "II e IV, apenas",
+     "III e IV, apenas",
+     "I, II e III, apenas"
+   ],
+   "answer": 4,
+   "explanation": "O § 2º do art. 2º diz: \"As penas aumentam-se até a metade se na atuação da organização criminosa houver emprego de arma de fogo\" (item I). O § 8º manda que \"as lideranças de organizações criminosas armadas ou que tenham armas à disposição\" iniciem o cumprimento da pena \"em estabelecimentos penais de segurança máxima\" (item II). O § 9º veda a progressão de regime, o livramento condicional e outros benefícios prisionais ao condenado expressamente em sentença por integrar organização criminosa, \"se houver elementos probatórios que indiquem a manutenção do vínculo associativo\" (item III). O item IV erra: o § 4º, II, só aumenta a pena \"se há concurso de funcionário público, valendo-se a organização criminosa dessa condição para a prática de infração penal\".",
+   "lawRef": "Lei 12.850/2013 (Lei de Organização Criminosa), art. 2º, §§ 2º, 4º, II, 8º e 9º"
+ },
+ {
+   "id": "penal-m06-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre a associação para o tráfico e figuras próximas na Lei 11.343/2006 (Lei de Drogas). I. Associarem-se duas ou mais pessoas para praticar, reiteradamente ou não, os crimes dos arts. 33, caput e § 1º, e 34 é punido com reclusão de 3 a 10 anos e 700 a 1.200 dias-multa. II. Nas mesmas penas incorre quem se associa para a prática reiterada do crime de financiar ou custear o tráfico (art. 36). III. Financiar ou custear a prática desses crimes é punido com reclusão de 5 a 15 anos e 500 a 1.500 dias-multa. IV. Colaborar, como informante, com grupo, organização ou associação destinados a esses crimes é punido com reclusão de 2 a 6 anos e 300 a 700 dias-multa. Estão corretas:",
+   "options": [
+     "I e II, apenas",
+     "I, II e IV, apenas",
+     "II, III e IV, apenas",
+     "I e III, apenas",
+     "III e IV, apenas"
+   ],
+   "answer": 1,
+   "explanation": "O art. 35 da Lei 11.343/2006 (Lei de Drogas) pune quem se associa \"duas ou mais pessoas para o fim de praticar, reiteradamente ou não\" os crimes dos arts. 33, caput e § 1º, e 34, com \"reclusão, de 3 (três) a 10 (dez) anos, e pagamento de 700 (setecentos) a 1.200 (mil e duzentos) dias-multa\" (item I). O parágrafo único aplica as mesmas penas a quem \"se associa para a prática reiterada do crime definido no art. 36\" (item II). O art. 37 pune o informante com \"reclusão, de 2 (dois) a 6 (seis) anos, e pagamento de 300 (trezentos) a 700 (setecentos) dias-multa\" (item IV). O item III erra: o art. 36 comina \"reclusão, de 8 (oito) a 20 (vinte) anos, e pagamento de 1.500 (mil e quinhentos) a 4.000 (quatro mil) dias-multa\".",
+   "lawRef": "Lei 11.343/2006 (Lei de Drogas), art. 35, caput e parágrafo único; arts. 36 e 37"
+ },
+ {
+   "id": "penal-m06-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre as normas de associação criminosa e de organização criminosa, assinale a alternativa INCORRETA.",
+   "options": [
+     "Em crimes hediondos, tortura, tráfico ilícito de entorpecentes e drogas afins ou terrorismo, a pena do art. 288 do Código Penal é de reclusão de três a seis anos.",
+     "O participante e o associado que denunciar à autoridade o bando ou quadrilha, possibilitando seu desmantelamento, tem a pena reduzida de um a dois terços.",
+     "A pena é agravada para quem exerce o comando, individual ou coletivo, da organização criminosa, ainda que não pratique pessoalmente atos de execução.",
+     "Havendo indícios suficientes de que funcionário público integra organização criminosa, o juiz pode afastá-lo cautelarmente do cargo, com suspensão da remuneração.",
+     "A pena da organização criminosa é aumentada de 1/6 a 2/3 se as circunstâncias do fato evidenciarem a transnacionalidade da organização."
+   ],
+   "answer": 3,
+   "explanation": "O art. 2º, § 5º, da Lei 12.850/2013 (Lei das Organizações Criminosas) prevê o afastamento cautelar do funcionário público do cargo, emprego ou função \"sem prejuízo da remuneração\", e não com suspensão dela; por isso a alternativa D é a incorreta. As demais seguem a lei: o art. 8º da Lei 8.072/1990 (Lei dos Crimes Hediondos) fixa \"três a seis anos de reclusão\" para a pena do art. 288 do Código Penal nos crimes que enumera, e seu parágrafo único reduz de \"um a dois terços\" a pena de quem denunciar o bando ou quadrilha, \"possibilitando seu desmantelamento\"; o art. 2º, § 3º, da Lei 12.850 agrava a pena de quem exerce o comando \"ainda que não pratique pessoalmente atos de execução\"; e o § 4º, V, aumenta a pena de 1/6 a 2/3 \"se as circunstâncias do fato evidenciarem a transnacionalidade da organização\".",
+   "lawRef": "Lei 8.072/1990 (Lei dos Crimes Hediondos), art. 8º, caput e parágrafo único; Lei 12.850/2013 (Lei das Organizações Criminosas), art. 2º, §§ 3º, 4º, V, e 5º"
  }
 ];

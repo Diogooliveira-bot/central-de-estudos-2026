@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 103 do Código Penal diz que o ofendido decai do direito de queixa ou de representação se não o exerce dentro de 6 meses, contados do dia em que veio a saber quem é o autor do crime. A decadência extingue a punibilidade, por isso é prazo penal (material), regido pelo art. 10 do Código Penal, que diz: \"O dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum\". Incluído o dia 10 de março e contados seis meses pelo calendário, o último dia é 9 de setembro de 2026 (quarta-feira). Não se convertem meses em 180 dias, nem se contam apenas dias úteis. A regra de excluir o dia do começo e incluir o do vencimento é do prazo processual, prevista no art. 798, § 1º, do Decreto-Lei 3.689/1941 (Código de Processo Penal), que diz que não se computa no prazo o dia do começo, incluindo-se, porém, o do vencimento.",
   "lawRef": "Código Penal, arts. 10 e 103; CPP (Código de Processo Penal), art. 798, § 1º"
+ },
+ {
+   "id": "penal-m02-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna do art. 5º, caput, do Código Penal: \"Aplica-se a lei brasileira, ______, ao crime cometido no território nacional.\"",
+   "options": [
+     "ressalvadas as imunidades previstas na Constituição Federal",
+     "independentemente de convenções, tratados e regras de direito internacional",
+     "sem prejuízo de convenções, tratados e regras de direito internacional",
+     "desde que o agente seja brasileiro ou domiciliado no Brasil",
+     "salvo se o fato for punível no país de origem do agente"
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, caput, diz que \"aplica-se a lei brasileira, sem prejuízo de convenções, tratados e regras de direito internacional, ao crime cometido no território nacional\". A territorialidade é, portanto, temperada: o Brasil aplica sua lei, mas respeita as normas internacionais (por exemplo, as que tratam de imunidades diplomáticas). A alternativa que afasta esses instrumentos (\"independentemente\") contraria o texto; as que exigem nacionalidade do agente ou punibilidade no país de origem confundem a regra com a extraterritorialidade do art. 7º, e a que cita a Constituição não é a ressalva do dispositivo.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 5º, caput (territorialidade)"
+ },
+ {
+   "id": "penal-m02-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 5º, § 2º, do Código Penal, a lei brasileira é aplicável aos crimes praticados a bordo de aeronaves ou embarcações estrangeiras de propriedade privada. Considere os seguintes locais: I. aeronave estrangeira em pouso no território nacional; II. aeronave estrangeira em voo no espaço aéreo correspondente ao território nacional; III. embarcação estrangeira em porto brasileiro; IV. embarcação estrangeira em alto-mar. Nos termos do dispositivo, a lei brasileira é aplicável nos casos:",
+   "options": [
+     "I, II e III, apenas",
+     "I e III, apenas",
+     "II, III e IV, apenas",
+     "I, II e IV, apenas",
+     "I, II, III e IV"
+   ],
+   "answer": 0,
+   "explanation": "O art. 5º, § 2º, diz que \"é também aplicável a lei brasileira aos crimes praticados a bordo de aeronaves ou embarcações estrangeiras de propriedade privada, achando-se aquelas em pouso no território nacional ou em voo no espaço aéreo correspondente, e estas em porto ou mar territorial do Brasil\". Por isso valem os itens I, II e III. O item IV não entra na regra: alto-mar não é território nem mar territorial do Brasil, e o texto só alcança embarcações estrangeiras \"em porto ou mar territorial\". A bordo dessas embarcações em alto-mar, a lei brasileira só se aplica pelos critérios do art. 7º, se for o caso.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 5º, § 2º"
+ },
+ {
+   "id": "penal-m02-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 7º, I, do Código Penal sujeita à lei brasileira, embora cometidos no estrangeiro, certos crimes. Considere: I. os crimes contra a vida ou a liberdade do Presidente da República; II. os crimes contra a honra do Presidente da República; III. o crime de genocídio, quando o agente for brasileiro ou domiciliado no Brasil; IV. os crimes contra o patrimônio ou a fé pública de autarquia ou de fundação instituída pelo Poder Público. Integram o inciso I:",
+   "options": [
+     "I e II, apenas",
+     "II, III e IV, apenas",
+     "I, II e III, apenas",
+     "III e IV, apenas",
+     "I, III e IV, apenas"
+   ],
+   "answer": 4,
+   "explanation": "O art. 7º, I, diz que ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes: \"a) contra a vida ou a liberdade do Presidente da República; b) contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público; c) contra a administração pública, por quem está a seu serviço; d) de genocídio, quando o agente for brasileiro ou domiciliado no Brasil\". Estão certos os itens I, III e IV. O item II troca \"vida ou liberdade\" por honra, que não consta da alínea a.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 7º, I, \"a\", \"b\" e \"d\""
+ },
+ {
+   "id": "penal-m02-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Quanto às condições do art. 7º, § 2º, do Código Penal, exigidas nos casos do inciso II, assinale a alternativa INCORRETA.",
+   "options": [
+     "Exige-se que o agente entre no território nacional.",
+     "Exige-se que o crime esteja incluído entre aqueles pelos quais a lei do país onde foi praticado autoriza a extradição.",
+     "Exige-se que o fato seja punível também no país em que foi praticado.",
+     "Exige-se que o agente não tenha sido absolvido no estrangeiro nem tenha aí cumprido a pena.",
+     "Exige-se o concurso das condições, de modo que não basta a presença de apenas algumas delas."
+   ],
+   "answer": 1,
+   "explanation": "O art. 7º, § 2º, diz que, nos casos do inciso II, \"a aplicação da lei brasileira depende do concurso das seguintes condições: a) entrar o agente no território nacional; b) ser o fato punível também no país em que foi praticado; c) estar o crime incluído entre aqueles pelos quais a lei brasileira autoriza a extradição; d) não ter sido o agente absolvido no estrangeiro ou não ter aí cumprido a pena; e) não ter sido o agente perdoado no estrangeiro ou, por outro motivo, não estar extinta a punibilidade, segundo a lei mais favorável\". A alternativa incorreta troca o parâmetro da alínea c: o crime deve estar entre os que a lei brasileira, e não a do país do fato, autoriza extraditar.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 7º, § 2º, \"a\" a \"d\""
+ },
+ {
+   "id": "penal-m02-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 9º do Código Penal, a sentença estrangeira, quando a aplicação da lei brasileira produz na espécie as mesmas consequências, pode ser homologada no Brasil. Considere: I. para obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis; II. para sujeitá-lo a medida de segurança; III. mesmo que a lei brasileira não produzisse, na espécie, as mesmas consequências; IV. para impor-lhe pena privativa de liberdade. Estão corretos apenas:",
+   "options": [
+     "I, II e III",
+     "II e IV",
+     "I, III e IV",
+     "I e II",
+     "III e IV"
+   ],
+   "answer": 3,
+   "explanation": "O art. 9º diz que \"a sentença estrangeira, quando a aplicação da lei brasileira produz na espécie as mesmas consequências, pode ser homologada no Brasil para: I - obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis; II - sujeitá-lo a medida de segurança\". Logo, os itens I e II estão certos. O item III suprime a condição inicial, que é requisito da homologação. O item IV não está no rol: a homologação serve para efeitos civis e para medida de segurança, e não para impor pena privativa de liberdade.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 9º, caput, I e II (eficácia de sentença estrangeira)"
+ },
+ {
+   "id": "penal-m02-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre contagem de prazo e frações da pena (arts. 10 e 11 do Código Penal), considere: I. o dia do começo exclui-se do cômputo do prazo; II. contam-se os dias, os meses e os anos pelo calendário comum; III. nas penas privativas de liberdade e nas restritivas de direitos, desprezam-se as frações de dia; IV. na pena de multa, desprezam-se as frações de cruzeiro. Estão corretos apenas:",
+   "options": [
+     "I e II",
+     "II, III e IV",
+     "I, II e III",
+     "I, III e IV",
+     "III e IV"
+   ],
+   "answer": 1,
+   "explanation": "O art. 10 diz que \"o dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum\"; o item I erra ao dizer que o dia do começo se exclui, e o item II está certo. O art. 11 diz que \"desprezam-se, nas penas privativas de liberdade e nas restritivas de direitos, as frações de dia, e, na pena de multa, as frações de cruzeiro\". Os itens III e IV repetem essa regra. Estão corretos II, III e IV.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), arts. 10 e 11"
+ },
+ {
+   "id": "penal-m02-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Assinale a hipótese em que a aplicação da lei brasileira a crime cometido no estrangeiro depende do concurso das condições do art. 7º, § 2º, do Código Penal.",
+   "options": [
+     "crimes contra a vida ou a liberdade do Presidente da República",
+     "crimes contra o patrimônio da União, de Estado ou de Município",
+     "crimes contra a administração pública praticados por quem está a seu serviço",
+     "crime de genocídio, quando o agente for brasileiro ou domiciliado no Brasil",
+     "crimes que, por tratado ou convenção, o Brasil se obrigou a reprimir"
+   ],
+   "answer": 4,
+   "explanation": "O art. 7º, § 2º, diz que \"nos casos do inciso II, a aplicação da lei brasileira depende do concurso das seguintes condições\". Entre os crimes do inciso II está a alínea a: \"os que, por tratado ou convenção, o Brasil se obrigou a reprimir\". Já as hipóteses do inciso I, como os crimes contra a vida ou a liberdade do Presidente, contra o patrimônio de entes públicos, contra a administração por quem a ela serve e o genocídio (alínea d), têm outro regime: o § 1º diz que \"nos casos do inciso I, o agente é punido segundo a lei brasileira, ainda que absolvido ou condenado no estrangeiro\", sem exigir as condições do § 2º.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 7º, I e II, e §§ 1º e 2º"
+ },
+ {
+   "id": "penal-m02-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 5º, § 1º, do Código Penal, que trata das extensões do território nacional para efeitos penais, assinale a alternativa INCORRETA.",
+   "options": [
+     "Embarcações brasileiras de natureza pública, onde quer que se encontrem, são consideradas extensão do território nacional.",
+     "Aeronaves brasileiras a serviço do governo brasileiro, onde quer que se encontrem, são consideradas extensão do território nacional.",
+     "Embarcações brasileiras mercantes ou de propriedade privada que estejam em alto-mar são consideradas extensão do território nacional.",
+     "Aeronaves brasileiras mercantes ou de propriedade privada, quando em território estrangeiro, são consideradas extensão do território nacional.",
+     "Aeronaves brasileiras de propriedade privada que estejam no espaço aéreo correspondente ao alto-mar são consideradas extensão do território nacional."
+   ],
+   "answer": 3,
+   "explanation": "O art. 5º, § 1º, diz que, para os efeitos penais, \"consideram-se como extensão do território nacional as embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro onde quer que se encontrem, bem como as aeronaves e as embarcações brasileiras, mercantes ou de propriedade privada, que se achem, respectivamente, no espaço aéreo correspondente ou em alto-mar\". Para as privadas, portanto, só há extensão no espaço aéreo correspondente ao alto-mar ou em alto-mar. Quando estão em território estrangeiro, a lei brasileira só alcança o fato pelo art. 7º, II, \"c\", e desde que aí não sejam julgados.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 5º, § 1º"
+ },
+ {
+   "id": "penal-m02-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna do art. 7º, § 2º, \"e\", do Código Penal: a aplicação da lei brasileira, nos casos do inciso II, depende de não ter sido o agente perdoado no estrangeiro ou, por outro motivo, ______.",
+   "options": [
+     "não estar extinta a punibilidade, segundo a lei brasileira",
+     "não estar prescrita a pretensão, segundo a lei do país onde o fato foi praticado",
+     "não estar extinta a punibilidade, segundo a lei mais favorável",
+     "não ter sido o fato objeto de acordo de cooperação, segundo a lei mais favorável",
+     "não estar extinta a punibilidade, segundo a lei do país onde o fato foi praticado"
+   ],
+   "answer": 2,
+   "explanation": "O art. 7º, § 2º, \"e\", diz que a aplicação da lei brasileira depende de \"não ter sido o agente perdoado no estrangeiro ou, por outro motivo, não estar extinta a punibilidade, segundo a lei mais favorável\". O critério é o da lei mais favorável ao agente, que pode ser a brasileira ou a estrangeira, e a causa de extinção abrange qualquer motivo (prescrição, anistia, morte etc.), não só o perdão. As demais alternativas fixam uma única lei de referência (brasileira ou do local do fato), limitam a causa à prescrição ou inventam requisito (acordo de cooperação) que o texto não contém.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 7º, § 2º, \"e\""
+ },
+ {
+   "id": "penal-m02-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 9º, parágrafo único, do Código Penal, que trata do que a homologação de sentença estrangeira depende, assinale a alternativa correta.",
+   "options": [
+     "Para os efeitos civis, de pedido da parte interessada; para os outros efeitos, de tratado de extradição com o país de origem da sentença ou, na falta, de requisição do Ministro da Justiça.",
+     "Para os efeitos civis, de requisição do Ministro da Justiça; para os outros efeitos, de pedido da parte interessada.",
+     "Para os efeitos civis, de pedido da parte interessada; para os outros efeitos, apenas de tratado de extradição, sem alternativa.",
+     "Para os efeitos civis, de pedido do Ministério Público; para os outros efeitos, de requisição do Ministro da Justiça.",
+     "Tanto para os efeitos civis quanto para os outros efeitos, de pedido da parte interessada e de tratado de extradição."
+   ],
+   "answer": 0,
+   "explanation": "O art. 9º, parágrafo único, diz que a homologação depende: \"a) para os efeitos previstos no inciso I, de pedido da parte interessada; b) para os outros efeitos, da existência de tratado de extradição com o país de cuja autoridade judiciária emanou a sentença, ou, na falta de tratado, de requisição do Ministro da Justiça\". Os efeitos civis dependem, então, só de iniciativa privada; a medida de segurança depende do tratado ou, na falta dele, da requisição. As alternativas erradas trocam os requisitos entre as alíneas, tiram a alternativa da requisição ou atribuem o pedido ao Ministério Público, que o texto não menciona.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 9º, parágrafo único, \"a\" e \"b\""
  }
 ];

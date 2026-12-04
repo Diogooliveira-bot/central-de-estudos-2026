@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 4,
   "explanation": "A Súmula 96 do STJ diz: \"O crime de extorsão consuma-se independentemente da obtenção da vantagem indevida\". O art. 158 do Código Penal diz que é crime constranger alguém, mediante violência ou grave ameaça, e com o intuito de obter para si ou para outrem indevida vantagem econômica, a fazer, tolerar que se faça ou deixar de fazer alguma coisa. O crime é formal: consuma-se com o constrangimento, sendo o recebimento da vantagem mero exaurimento. A vítima não pagar não torna o fato tentado nem mero constrangimento ilegal (art. 146). A concussão (art. 316) exige que a exigência parta de funcionário público, em razão da função, o que não é o caso. A comparação com a concussão, também formal, é útil para a revisão.",
   "lawRef": "Súmula 96 do STJ (extorsão é crime formal); Código Penal, art. 158 (extorsão)"
+ },
+ {
+   "id": "penal-m17-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o princípio da intranscendência da pena no art. 5º, XLV, da Constituição Federal, julgue os itens.\nI. Nenhuma pena passará da pessoa do condenado.\nII. A obrigação de reparar o dano pode, nos termos da lei, ser estendida aos sucessores e contra eles executada, até o limite do valor do patrimônio transferido.\nIII. A decretação do perdimento de bens pode, nos termos da lei, ser estendida aos sucessores e contra eles executada, até o limite do valor do patrimônio transferido.\nIV. A pena de multa, por ser de natureza patrimonial, pode ser executada contra os sucessores sem limite ao valor do patrimônio transferido.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e IV, apenas.",
+     "II e IV, apenas.",
+     "III e IV, apenas.",
+     "I, II e IV, somente.",
+     "I, II e III, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O art. 5º, XLV, diz: \"nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido\". Os itens I, II e III reproduzem esse texto. O item IV está errado por duas razões: a regra geral é que nenhuma pena passa da pessoa do condenado, e o inciso só admite estender aos sucessores a reparação do dano e o perdimento de bens, sempre \"até o limite do valor do patrimônio transferido\", e não sem limite.",
+   "lawRef": "Constituição Federal, art. 5º, XLV"
+ },
+ {
+   "id": "penal-m17-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre as vedações e garantias relativas às penas, no art. 5º da Constituição Federal, julgue os itens.\nI. Não haverá pena de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX.\nII. Não haverá penas de caráter perpétuo, de trabalhos forçados, de banimento nem cruéis.\nIII. A pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o estado civil do apenado.\nIV. Às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação.\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e IV, apenas.",
+     "I e III, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e III, apenas.",
+     "III e IV, apenas."
+   ],
+   "answer": 0,
+   "explanation": "O art. 5º, XLVII, diz que não haverá penas \"a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX; b) de caráter perpétuo; c) de trabalhos forçados; d) de banimento; e) cruéis\" (itens I e II). O inciso L diz que \"às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação\" (item IV). O item III erra o último critério: o inciso XLVIII diz que a pena será cumprida em estabelecimentos distintos \"de acordo com a natureza do delito, a idade e o sexo do apenado\", e não o estado civil.",
+   "lawRef": "Constituição Federal, art. 5º, XLVII, XLVIII e L"
+ },
+ {
+   "id": "penal-m17-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre os incisos penais e processuais penais do art. 5º da Constituição Federal.",
+   "options": [
+     "A lei regulará a individualização da pena e adotará, entre outras, a privação ou restrição da liberdade, a perda de bens, a multa, a prestação social alternativa e a suspensão ou interdição de direitos.",
+     "Não será concedida extradição de estrangeiro por crime político ou de opinião.",
+     "A prisão de qualquer pessoa e o local onde se encontre serão comunicados, em até vinte e quatro horas, ao juiz competente e à família do preso ou à pessoa por ele indicada.",
+     "O preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial.",
+     "O Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a C. O art. 5º, LXII, diz que \"a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada\"; a Constituição fala em comunicação imediata, e não fixa prazo de vinte e quatro horas. As demais reproduzem o texto: o inciso XLVI inclui, entre as penas, \"prestação social alternativa\" e \"suspensão ou interdição de direitos\"; o inciso LII proíbe a extradição \"de estrangeiro por crime político ou de opinião\"; o inciso LXIV garante \"identificação dos responsáveis por sua prisão ou por seu interrogatório policial\"; e o inciso LXXV manda o Estado indenizar \"o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença\".",
+   "lawRef": "Constituição Federal, art. 5º, XLVI, LII, LXII, LXIV e LXXV"
+ },
+ {
+   "id": "penal-m17-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o concurso de pessoas nos crimes ambientais (art. 2º da Lei 9.605/1998), assinale a alternativa correta.",
+   "options": [
+     "Responde pelo crime ambiental o diretor, o administrador ou o gerente de pessoa jurídica que apenas devesse saber da conduta criminosa de outrem e deixasse de impedi-la.",
+     "Quem, de qualquer forma, concorre para a prática dos crimes da lei incide nas penas a eles cominadas, na medida da sua culpabilidade, e também o diretor, o administrador, o gerente ou o preposto que, sabendo da conduta criminosa de outrem, deixar de impedi-la, quando podia agir para evitá-la.",
+     "Quem concorre para a prática dos crimes ambientais incide nas penas cominadas, independentemente de sua culpabilidade, para garantir a proteção integral do meio ambiente.",
+     "Só o diretor da pessoa jurídica pode ser punido por omissão, ficando de fora o administrador, o gerente, o auditor e o preposto.",
+     "O dirigente da pessoa jurídica só responde se tiver participado materialmente da conduta, pois a omissão não é punida na lei."
+   ],
+   "answer": 1,
+   "explanation": "O art. 2º diz: \"Quem, de qualquer forma, concorre para a prática dos crimes previstos nesta Lei, incide nas penas a estes cominadas, na medida da sua culpabilidade, bem como o diretor, o administrador, o membro de conselho e de órgão técnico, o auditor, o gerente, o preposto ou mandatário de pessoa jurídica, que, sabendo da conduta criminosa de outrem, deixar de impedir a sua prática, quando podia agir para evitá-la\". O texto exige que o dirigente saiba da conduta (e não apenas devesse saber), que a pena seja proporcional à culpabilidade, que o rol de pessoas seja amplo e que a omissão, nessas condições, seja punida.",
+   "lawRef": "Lei 9.605/1998 (Lei dos Crimes Ambientais), art. 2º"
+ },
+ {
+   "id": "penal-m17-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre as penas restritivas de direitos na Lei 9.605/1998 (Lei dos Crimes Ambientais), julgue os itens.\nI. Elas são autônomas e substituem as privativas de liberdade quando se tratar de crime culposo ou for aplicada pena privativa de liberdade inferior a quatro anos.\nII. As penas restritivas de direitos substitutivas têm metade da duração da pena privativa de liberdade substituída.\nIII. Entre as penas restritivas de direito estão a interdição temporária de direitos e a prestação pecuniária.\nIV. Entre as penas restritivas de direito estão a suspensão parcial ou total de atividades e o recolhimento domiciliar.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O art. 7º, I, diz que as penas restritivas de direitos \"são autônomas e substituem as privativas de liberdade quando: I - tratar-se de crime culposo ou for aplicada a pena privativa de liberdade inferior a quatro anos\" (item I). O art. 8º lista como penas restritivas de direito a \"interdição temporária de direitos\", \"suspensão parcial ou total de atividades\", \"prestação pecuniária\" e \"recolhimento domiciliar\", além da prestação de serviços à comunidade (itens III e IV). O item II está errado: o parágrafo único do art. 7º diz que as penas restritivas \"terão a mesma duração da pena privativa de liberdade substituída\", e não metade dela.",
+   "lawRef": "Lei 9.605/1998 (Lei dos Crimes Ambientais), art. 7º, I e parágrafo único, e art. 8º"
+ },
+ {
+   "id": "penal-m17-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre as penas restritivas de direito da Lei 9.605/1998 (Lei dos Crimes Ambientais).",
+   "options": [
+     "A interdição temporária de direito, que proíbe de contratar com o Poder Público, de receber incentivos fiscais e de participar de licitações, dura cinco anos nos crimes culposos e três anos nos dolosos.",
+     "A prestação pecuniária consiste no pagamento em dinheiro, fixado pelo juiz, em importância não inferior a um salário mínimo nem superior a trezentos e sessenta salários mínimos.",
+     "A prestação de serviços à comunidade consiste em tarefas gratuitas junto a parques e jardins públicos e unidades de conservação.",
+     "O recolhimento domiciliar baseia-se na autodisciplina e no senso de responsabilidade do condenado, que deverá, sem vigilância, trabalhar, frequentar curso ou exercer atividade autorizada.",
+     "A suspensão de atividades será aplicada quando estas não estiverem obedecendo às prescrições legais."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a A, que inverte os prazos. O art. 10 diz que a interdição temporária de direito dura \"cinco anos, no caso de crimes dolosos, e de três anos, no de crimes culposos\". As demais reproduzem a lei: o art. 12 fixa a prestação pecuniária em importância \"não inferior a um salário mínimo nem superior a trezentos e sessenta salários mínimos\"; o art. 9º descreve tarefas gratuitas \"junto a parques e jardins públicos e unidades de conservação\"; o art. 13 diz que o recolhimento domiciliar \"baseia-se na autodisciplina e senso de responsabilidade do condenado, que deverá, sem vigilância, trabalhar, freqüentar curso ou exercer atividade autorizada\"; e o art. 11 prevê a suspensão quando as atividades \"não estiverem obedecendo às prescrições legais\".",
+   "lawRef": "Lei 9.605/1998 (Lei dos Crimes Ambientais), arts. 9º a 13"
+ },
+ {
+   "id": "penal-m17-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre as circunstâncias que atenuam e agravam a pena nos crimes ambientais (arts. 14 e 15 da Lei 9.605/1998), assinale a alternativa correta.",
+   "options": [
+     "O baixo grau de instrução ou escolaridade do agente é circunstância que agrava a pena.",
+     "A comunicação prévia, pelo agente, do perigo iminente de degradação ambiental não atenua a pena, por ser mero dever legal.",
+     "A prática da infração em domingos ou feriados é circunstância que atenua a pena.",
+     "O arrependimento do infrator, manifestado pela espontânea reparação do dano ou pela limitação significativa da degradação ambiental causada, é circunstância que atenua a pena.",
+     "A reincidência em qualquer espécie de crime, ainda que não ambiental, agrava a pena nos crimes ambientais, quando a reincidência não constitui nem qualifica o crime, conforme o art. 15, I."
+   ],
+   "answer": 3,
+   "explanation": "O art. 14, II, diz que atenua a pena o \"arrependimento do infrator, manifestado pela espontânea reparação do dano, ou limitação significativa da degradação ambiental causada\"; o inciso I atenua pelo \"baixo grau de instrução ou escolaridade do agente\" (A erra) e o inciso III, pela \"comunicação prévia pelo agente do perigo iminente de degradação ambiental\" (B erra). O art. 15 lista como agravantes, quando não constituem ou qualificam o crime, a \"reincidência nos crimes de natureza ambiental\" (E erra ao falar em qualquer crime) e a prática da infração \"em domingos ou feriados\" (C erra, pois é agravante, e não atenuante).",
+   "lawRef": "Lei 9.605/1998 (Lei dos Crimes Ambientais), art. 14, I a III, e art. 15, I e II, h"
+ },
+ {
+   "id": "penal-m17-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a suspensão condicional da pena e a multa nos crimes ambientais, segundo a Lei 9.605/1998 (Lei dos Crimes Ambientais), assinale a alternativa correta.",
+   "options": [
+     "A suspensão condicional da pena pode ser aplicada na condenação a pena privativa de liberdade não superior a dois anos, como no Código Penal.",
+     "A suspensão condicional da pena pode ser aplicada na condenação a pena privativa de liberdade não superior a três anos, e a multa, se ineficaz mesmo no valor máximo, pode ser aumentada até três vezes, tendo em vista o valor da vantagem econômica auferida.",
+     "A multa é calculada por critérios próprios da lei, afastados os do Código Penal, e pode ser aumentada até dez vezes se ineficaz.",
+     "A suspensão condicional da pena é vedada nos crimes ambientais, por expressa disposição legal.",
+     "A multa, se ineficaz no valor máximo, pode ser aumentada até o dobro, tendo em vista a situação econômica do infrator."
+   ],
+   "answer": 1,
+   "explanation": "O art. 16 diz: \"Nos crimes previstos nesta Lei, a suspensão condicional da pena pode ser aplicada nos casos de condenação a pena privativa de liberdade não superior a três anos\", prazo maior do que o geral do Código Penal. O art. 18 diz: \"A multa será calculada segundo os critérios do Código Penal; se revelar-se ineficaz, ainda que aplicada no valor máximo, poderá ser aumentada até três vezes, tendo em vista o valor da vantagem econômica auferida\". Assim, a lei não veda o sursis (D), não afasta os critérios do Código Penal (C) e fixa o aumento em até três vezes, e não o dobro nem dez vezes (C e E), com base na vantagem econômica, e não na situação do infrator (E).",
+   "lawRef": "Lei 9.605/1998 (Lei dos Crimes Ambientais), art. 16 e art. 18"
+ },
+ {
+   "id": "penal-m17-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a ação penal e o processo nos crimes ambientais de menor potencial ofensivo (arts. 26 a 28 da Lei 9.605/1998), assinale a alternativa correta.",
+   "options": [
+     "A ação penal é pública condicionada à representação do órgão ambiental fiscalizador.",
+     "A proposta de aplicação imediata de pena restritiva de direitos ou multa pode ser formulada independentemente de composição do dano ambiental.",
+     "A proposta de aplicação imediata de pena restritiva de direitos ou multa somente pode ser formulada se houve prévia composição do dano ambiental, salvo comprovada impossibilidade.",
+     "A declaração de extinção de punibilidade na suspensão do processo independe de laudo de constatação de reparação do dano ambiental.",
+     "Se o laudo de constatação comprovar que a reparação do dano não foi completa, o prazo da suspensão do processo é prorrogado por até dois anos, sem suspensão do prazo da prescrição."
+   ],
+   "answer": 2,
+   "explanation": "O art. 27 diz que, nos crimes ambientais de menor potencial ofensivo, a proposta de aplicação imediata de pena restritiva de direitos ou multa \"somente poderá ser formulada desde que tenha havido a prévia composição do dano ambiental, [...] salvo em caso de comprovada impossibilidade\". O art. 26 diz que a ação penal é \"pública incondicionada\" (A erra). O art. 28, I, faz a extinção da punibilidade depender \"de laudo de constatação de reparação do dano ambiental\" (D erra), e o inciso II prevê prorrogação até o período máximo do art. 89 da Lei 9.099/1995 (Lei dos Juizados Especiais) \"acrescido de mais um ano, com suspensão do prazo da prescrição\" (E erra).",
+   "lawRef": "Lei 9.605/1998 (Lei dos Crimes Ambientais), arts. 26, 27 e 28, I e II"
+ },
+ {
+   "id": "penal-m17-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a apreensão de produtos e instrumentos da infração (art. 25 da Lei 9.605/1998), assinale a alternativa correta.",
+   "options": [
+     "Os animais apreendidos serão sempre entregues a jardins zoológicos, sendo vedada a sua libertação em seu habitat.",
+     "Os produtos perecíveis e as madeiras serão destruídos, sendo vedada a sua doação a instituições beneficentes.",
+     "Os instrumentos utilizados na prática da infração serão destruídos no local da apreensão, sem avaliação e sem qualquer possibilidade de venda ou de reciclagem.",
+     "Os produtos e subprodutos da fauna não perecíveis serão obrigatoriamente leiloados, revertendo o valor ao órgão autuante.",
+     "Os produtos e subprodutos da fauna não perecíveis serão destruídos ou doados a instituições científicas, culturais ou educacionais."
+   ],
+   "answer": 4,
+   "explanation": "O art. 25, § 4º, diz: \"Os produtos e subprodutos da fauna não perecíveis serão destruídos ou doados a instituições científicas, culturais ou educacionais\". O § 1º diz que os animais serão \"prioritariamente libertados em seu habitat\" e, só se isso for inviável ou não recomendável por questões sanitárias, entregues a jardins zoológicos e entidades assemelhadas (A erra). O § 3º manda avaliar e doar a instituições científicas, hospitalares, penais e outras com fins beneficentes os produtos perecíveis ou madeiras (B erra). O § 5º diz que os instrumentos \"serão vendidos, garantida a sua descaracterização por meio da reciclagem\" (C erra).",
+   "lawRef": "Lei 9.605/1998 (Lei dos Crimes Ambientais), art. 25, §§ 1º, 3º, 4º e 5º"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 32 da Lei 13.869/2019 (Lei de Abuso de Autoridade) diz que é crime negar ao interessado, a seu defensor ou advogado acesso aos autos de investigação preliminar, termo circunstanciado, inquérito ou qualquer outro procedimento investigatório, assim como impedir a obtenção de cópias, \"ainda que em obediência a ordem superior\". A Súmula Vinculante 14 do STF fixa que é direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório de polícia judiciária, digam respeito ao exercício do direito de defesa. A ordem superior não afasta o crime, o sigilo do inquérito não alcança as diligências já documentadas e o tipo vale para procedimentos em curso. O tipo também alcança o inquérito policial, e não só processos judiciais.",
   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), art. 32; Súmula Vinculante 14 do STF (acesso do defensor aos autos)"
+ },
+ {
+   "id": "penal-m14-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre as penas restritivas de direitos substitutivas das privativas de liberdade previstas na Lei 13.869/2019 (Lei de Abuso de Autoridade), julgue os itens.\nI. Uma delas é a prestação de serviços à comunidade ou a entidades públicas.\nII. Outra é a suspensão do exercício do cargo, da função ou do mandato, pelo prazo de 1 a 12 meses, sem perda dos vencimentos e das vantagens.\nIII. Uma delas é a suspensão do exercício do cargo, da função ou do mandato, com perda dos vencimentos e das vantagens.\nIV. Podem ser aplicadas autônoma ou cumulativamente.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "II e IV, apenas.",
+     "I e III, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 3,
+   "explanation": "O art. 5º da Lei 13.869/2019 (Lei de Abuso de Autoridade) diz que as penas restritivas de direitos substitutivas são: \"I - prestação de serviços à comunidade ou a entidades públicas; II - suspensão do exercício do cargo, da função ou do mandato, pelo prazo de 1 (um) a 6 (seis) meses, com a perda dos vencimentos e das vantagens\". O parágrafo único completa: \"As penas restritivas de direitos podem ser aplicadas autônoma ou cumulativamente\". Estão certos, portanto, os itens I, III e IV. O item II erra duas vezes: o prazo é de 1 a 6 meses, e não de 1 a 12, e a suspensão se dá com perda dos vencimentos e das vantagens, e não sem ela.",
+   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), art. 5º, I e II, e parágrafo único"
+ },
+ {
+   "id": "penal-m14-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 9º da Lei 13.869/2019 (Lei de Abuso de Autoridade), que trata da decretação de medida de privação da liberdade em manifesta desconformidade com as hipóteses legais, assinale a alternativa correta.",
+   "options": [
+     "A pena é de reclusão, de um a quatro anos, e multa, para quem decreta a medida de privação da liberdade em manifesta desconformidade com as hipóteses legais.",
+     "Incorre na mesma pena a autoridade judiciária que, dentro de prazo razoável, deixa de substituir a prisão preventiva por medida cautelar diversa ou de conceder liberdade provisória, quando manifestamente cabível.",
+     "Incorre na mesma pena a autoridade judiciária que, dentro de prazo razoável, deixa de relaxar qualquer prisão ilegal, ainda que a ilegalidade não seja manifesta.",
+     "Incorre na mesma pena a autoridade judiciária que, dentro de prazo razoável, deixa de deferir liminar ou ordem de habeas corpus, ainda que o seu cabimento não seja manifesto.",
+     "A pena é de detenção, de seis meses a dois anos, e multa, para a autoridade judiciária que decreta a prisão fora das hipóteses legais."
+   ],
+   "answer": 1,
+   "explanation": "O art. 9º, parágrafo único, diz que incorre na mesma pena \"a autoridade judiciária que, dentro de prazo razoável, deixar de: [...] II - substituir a prisão preventiva por medida cautelar diversa ou de conceder liberdade provisória, quando manifestamente cabível\". A pena do caput é \"detenção, de 1 (um) a 4 (quatro) anos, e multa\", e não reclusão (A) nem detenção de seis meses a dois anos (E). Nos incisos I e III, o texto fala em relaxar a prisão \"manifestamente ilegal\" e em deferir liminar ou ordem de habeas corpus \"quando manifestamente cabível\"; as alternativas C e D suprimem esse requisito.",
+   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), art. 9º, caput e parágrafo único, II"
+ },
+ {
+   "id": "penal-m14-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre as penas previstas na Lei 13.869/2019 (Lei de Abuso de Autoridade).",
+   "options": [
+     "Submeter o preso a interrogatório policial durante o período de repouso noturno, salvo se capturado em flagrante delito ou se ele, devidamente assistido, consentir em prestar declarações, é punido com detenção, de um a quatro anos, e multa.",
+     "Manter presos de ambos os sexos na mesma cela ou espaço de confinamento é punido com detenção, de um a quatro anos, e multa.",
+     "Deixar de identificar-se ou identificar-se falsamente ao preso por ocasião de sua captura é punido com detenção, de seis meses a dois anos, e multa.",
+     "Impedir, sem justa causa, a entrevista pessoal e reservada do preso com seu advogado é punido com detenção, de seis meses a dois anos, e multa.",
+     "Impedir ou retardar, injustificadamente, o envio de pleito de preso à autoridade judiciária competente para a apreciação da legalidade de sua prisão é punido com detenção, de um a quatro anos, e multa."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a A. O art. 18 pune o interrogatório policial do preso em período de repouso noturno com \"detenção, de 6 (seis) meses a 2 (dois) anos, e multa\", e não de um a quatro anos. As demais reproduzem a lei: o art. 21 comina \"detenção, de 1 (um) a 4 (quatro) anos, e multa\" para presos de ambos os sexos na mesma cela; o art. 16, \"detenção, de 6 (seis) meses a 2 (dois) anos, e multa\"; o art. 20, a mesma pena de seis meses a dois anos; e o art. 19, \"detenção, de 1 (um) a 4 (quatro) anos, e multa\".",
+   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), arts. 16, 18, 19, 20 e 21"
+ },
+ {
+   "id": "penal-m14-autoral-14",
+   "origem": "autoral-ia",
+   "q": "O art. 13 da Lei 13.869/2019 (Lei de Abuso de Autoridade) define o crime de constranger o preso ou o detento. Assinale a alternativa correta.",
+   "options": [
+     "O crime só se configura se o constrangimento for feito mediante violência, não alcançando a grave ameaça nem a redução da capacidade de resistência.",
+     "A pena é de reclusão, de um a quatro anos, e multa, e a violência empregada fica absorvida pelo crime de abuso.",
+     "Constranger a pessoa a produzir prova contra si mesma ou contra terceiro é punido apenas se ela estiver custodiada em estabelecimento penal, e não se estiver detida em delegacia.",
+     "A pena é de detenção, de seis meses a dois anos, e multa, sem prejuízo da pena cominada à violência.",
+     "Constranger o preso ou o detento, mediante violência, grave ameaça ou redução de sua capacidade de resistência, a produzir prova contra si mesmo ou contra terceiro é punido com detenção, de um a quatro anos, e multa, sem prejuízo da pena cominada à violência."
+   ],
+   "answer": 4,
+   "explanation": "O art. 13 diz: \"Constranger o preso ou o detento, mediante violência, grave ameaça ou redução de sua capacidade de resistência, a\" (entre outras condutas) \"produzir prova contra si mesmo ou contra terceiro\", com pena de \"detenção, de 1 (um) a 4 (quatro) anos, e multa, sem prejuízo da pena cominada à violência\". A alternativa A reduz os meios de execução; a B troca a espécie de pena e afirma uma absorção que o texto afasta; a C cria distinção entre preso e detento que o tipo não faz; a D erra o patamar da pena.",
+   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), art. 13, caput e inciso III"
+ },
+ {
+   "id": "penal-m14-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o crime de violência institucional do art. 15-A da Lei 13.869/2019 (Lei de Abuso de Autoridade), julgue os itens.\nI. A pena do caput é de detenção, de 3 (três) meses a 1 (um) ano, e multa.\nII. Se o agente público permitir que terceiro intimide a vítima de crimes violentos, gerando indevida revitimização, a pena é aumentada de 2/3 (dois terços).\nIII. Se o agente público intimidar a vítima de crimes violentos, gerando indevida revitimização, aplica-se a pena em dobro.\nIV. O caput alcança a submissão de vítima ou testemunha de qualquer infração penal, violenta ou não, a procedimentos desnecessários, repetitivos ou invasivos.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "II e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 2,
+   "explanation": "O art. 15-A pune quem \"Submeter a vítima de infração penal ou a testemunha de crimes violentos a procedimentos desnecessários, repetitivos ou invasivos, que a leve a reviver, sem estrita necessidade\" situação de violência ou outras situações geradoras de sofrimento ou estigmatização, com \"detenção, de 3 (três) meses a 1 (um) ano, e multa\" (item I). O § 1º prevê \"pena aumentada de 2/3 (dois terços)\" quando o agente público permite que terceiro intimide a vítima (item II), e o § 2º, \"pena em dobro\" quando ele próprio a intimida (item III). O item IV erra porque a vítima pode ser de qualquer infração penal, mas a testemunha é apenas a de crimes violentos.",
+   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), art. 15-A, caput e §§ 1º e 2º (violência institucional)"
+ },
+ {
+   "id": "penal-m14-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre os crimes da Lei 13.869/2019 (Lei de Abuso de Autoridade) que envolvem a divulgação e a condução de investigações.",
+   "options": [
+     "Divulgar gravação ou trecho de gravação sem relação com a prova que se pretenda produzir, expondo a intimidade ou a vida privada ou ferindo a honra ou a imagem do investigado ou acusado, é punido com detenção, de um a quatro anos, e multa.",
+     "Incorre na mesma pena de estender injustificadamente a investigação quem, inexistindo prazo para execução ou conclusão de procedimento, o estende de forma imotivada, procrastinando-o em prejuízo do investigado ou do fiscalizado.",
+     "Incorre na mesma pena de quem exige informação ou cumprimento de obrigação sem expresso amparo legal quem se utiliza de cargo ou função pública para se eximir de obrigação legal ou para obter vantagem ou privilégio indevido.",
+     "Demorar demasiada e injustificadamente no exame de processo de que tenha requerido vista em órgão colegiado, com o intuito de procrastinar seu andamento ou retardar o julgamento, é punido com detenção, de seis meses a dois anos, e multa.",
+     "Antecipar o responsável pelas investigações, por meio de comunicação, inclusive rede social, atribuição de culpa é crime ainda que já concluídas as apurações e formalizada a acusação."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a E. O art. 38 pune o responsável pelas investigações que antecipar, por meio de comunicação, inclusive rede social, atribuição de culpa \"antes de concluídas as apurações e formalizada a acusação\"; depois desse marco, o tipo não se configura. As demais seguem a lei: o art. 28 comina \"detenção, de 1 (um) a 4 (quatro) anos, e multa\"; o art. 31, parágrafo único, trata de quem estende de forma imotivada o procedimento sem prazo; o art. 33, parágrafo único, pune quem \"se utiliza de cargo ou função pública ou invoca a condição de agente público para se eximir de obrigação legal ou para obter vantagem ou privilégio indevido\"; e o art. 37 prevê \"detenção, de 6 (seis) meses a 2 (dois) anos, e multa\".",
+   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), arts. 28, 31, 33, 37 e 38"
+ },
+ {
+   "id": "penal-m14-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre o crime de fraude em diligência, investigação ou processo (art. 23 da Lei 13.869/2019), assinale a alternativa correta.",
+   "options": [
+     "O crime só se configura quando a inovação artificiosa tem o fim de responsabilizar criminalmente alguém ou agravar-lhe a responsabilidade.",
+     "Incorre na mesma pena quem pratica a conduta com o intuito de eximir-se de responsabilidade civil ou administrativa por excesso praticado no curso de diligência.",
+     "A pena é de detenção, de seis meses a dois anos, e multa, para quem inova artificiosamente o estado de lugar, de coisa ou de pessoa.",
+     "A inovação artificiosa é típica apenas quando praticada no curso de processo judicial, e não de diligência ou de investigação.",
+     "Omitir dados ou informações, ou divulgar dados ou informações incompletos, para desviar o curso da investigação, da diligência ou do processo, não é abrangido pelo tipo."
+   ],
+   "answer": 1,
+   "explanation": "O art. 23 diz: \"Inovar artificiosamente, no curso de diligência, de investigação ou de processo, o estado de lugar, de coisa ou de pessoa, com o fim de eximir-se de responsabilidade ou de responsabilizar criminalmente alguém ou agravar-lhe a responsabilidade: Pena - detenção, de 1 (um) a 4 (quatro) anos, e multa\". O parágrafo único diz que incorre na mesma pena quem pratica a conduta com o intuito de \"eximir-se de responsabilidade civil ou administrativa por excesso praticado no curso de diligência\" e de \"omitir dados ou informações ou divulgar dados ou informações incompletos para desviar o curso da investigação, da diligência ou do processo\". Por isso A, C, D e E contrariam o texto.",
+   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), art. 23, caput e parágrafo único, I e II"
+ },
+ {
+   "id": "penal-m14-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna. Segundo o art. 8º da Lei 13.869/2019 (Lei de Abuso de Autoridade), faz coisa julgada em âmbito cível, assim como no administrativo-disciplinar, a sentença penal que reconhecer ter sido o ato praticado em ___.",
+   "options": [
+     "estado de necessidade, legítima defesa, obediência hierárquica a ordem não manifestamente ilegal ou exercício regular de direito.",
+     "estado de necessidade, legítima defesa ou erro de proibição inevitável.",
+     "legítima defesa, estrito cumprimento de dever legal ou coação moral irresistível, apenas.",
+     "estado de necessidade, legítima defesa, estrito cumprimento de dever legal ou exercício regular de direito.",
+     "legítima defesa ou estrito cumprimento de dever legal, apenas, não abrangido o estado de necessidade."
+   ],
+   "answer": 3,
+   "explanation": "O art. 8º diz: \"Faz coisa julgada em âmbito cível, assim como no administrativo-disciplinar, a sentença penal que reconhecer ter sido o ato praticado em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito\". São, portanto, as quatro excludentes de ilicitude. Obediência hierárquica, erro de proibição e coação moral irresistível são hipóteses de exclusão da culpabilidade e não constam da lista do artigo; e as alternativas C e E reduzem o rol, deixando de fora excludentes que o texto prevê expressamente.",
+   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), art. 8º"
+ },
+ {
+   "id": "penal-m14-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as sanções e o procedimento na Lei 13.869/2019 (Lei de Abuso de Autoridade), julgue os itens.\nI. As penas previstas na lei só são aplicadas se afastadas as sanções de natureza civil ou administrativa cabíveis.\nII. As notícias de crimes previstos na lei que descreverem falta funcional serão informadas à autoridade competente com vistas à apuração.\nIII. As responsabilidades civil e administrativa são independentes da criminal, não se podendo mais questionar sobre a existência ou a autoria do fato quando essas questões tenham sido decididas no juízo criminal.\nIV. Aplicam-se ao processo e ao julgamento dos delitos da lei, no que couber, as disposições do Código de Processo Penal e da Lei 9.099/1995 (Lei dos Juizados Especiais).\nEstá correto o que se afirma em:",
+   "options": [
+     "II, III e IV, apenas.",
+     "I e III, apenas.",
+     "I, II e IV, apenas.",
+     "II e III, apenas.",
+     "I, II, III e IV, todos."
+   ],
+   "answer": 0,
+   "explanation": "O item I está errado: o art. 6º diz que as penas da lei \"serão aplicadas independentemente das sanções de natureza civil ou administrativa cabíveis\", e não que dependam do afastamento delas. O parágrafo único do mesmo artigo confirma o item II: as notícias de crimes que descreverem falta funcional \"serão informadas à autoridade competente com vistas à apuração\". O art. 7º confirma o item III: \"As responsabilidades civil e administrativa são independentes da criminal, não se podendo mais questionar sobre a existência ou a autoria do fato quando essas questões tenham sido decididas no juízo criminal\". E o art. 39 confirma o item IV, ao mandar aplicar, no que couber, o Código de Processo Penal e a Lei 9.099/1995 (Lei dos Juizados Especiais).",
+   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), arts. 6º, caput e parágrafo único, 7º e 39"
+ },
+ {
+   "id": "penal-m14-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna. Segundo o art. 20, parágrafo único, da Lei 13.869/2019 (Lei de Abuso de Autoridade), incorre na mesma pena de quem impede, sem justa causa, a entrevista pessoal e reservada do preso com seu advogado quem impede o preso, o réu solto ou o investigado de entrevistar-se pessoal e reservadamente com seu advogado ou defensor, por prazo ___, antes de audiência judicial, e de sentar-se ao seu lado e com ele comunicar-se durante a audiência, salvo ___.",
+   "options": [
+     "de vinte e quatro horas; no curso de interrogatório, mas não nas audiências por videoconferência.",
+     "razoável; no curso de oitiva de testemunhas ou de interrogatório.",
+     "razoável; no curso de interrogatório ou no caso de audiência realizada por videoconferência.",
+     "de até uma hora; no curso de interrogatório ou no caso de audiência realizada por videoconferência.",
+     "razoável; no caso de audiência realizada por videoconferência, mas não no curso de interrogatório."
+   ],
+   "answer": 2,
+   "explanation": "O art. 20, parágrafo único, diz que incorre na mesma pena \"quem impede o preso, o réu solto ou o investigado de entrevistar-se pessoal e reservadamente com seu advogado ou defensor, por prazo razoável, antes de audiência judicial, e de sentar-se ao seu lado e com ele comunicar-se durante a audiência, salvo no curso de interrogatório ou no caso de audiência realizada por videoconferência\". A lei fala em prazo \"razoável\", sem fixá-lo em horas, e ressalva duas situações: o curso de interrogatório e a audiência por videoconferência. As demais alternativas inventam prazo, trocam as exceções ou deixam uma delas de fora.",
+   "lawRef": "Lei 13.869/2019 (Lei de Abuso de Autoridade), art. 20, caput e parágrafo único"
  }
 ];

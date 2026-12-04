@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 18, II, do Código Penal diz que o crime é culposo \"quando o agente deu causa ao resultado por imprudência, negligência ou imperícia\", e o parágrafo único diz: \"Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente\". O crime culposo é excepcional: depende de previsão expressa. O art. 163, que pune quem destrói, inutiliza ou deteriora coisa alheia, só existe na forma dolosa; não há dano culposo no Código Penal. Rita responde apenas na esfera civil. Criar a figura por analogia seria analogia contra o réu, vedada. Desatenção ao volante é culpa, e não dolo eventual. A alternativa E erra o fundamento: a culpa inconsciente, sem previsão concreta do resultado previsível, também é culpa punível quando a lei prevê a forma culposa.",
   "lawRef": "Código Penal, art. 18, II e parágrafo único (excepcionalidade do crime culposo); art. 163"
+ },
+ {
+   "id": "penal-m03-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna do art. 13, caput, do Código Penal: \"Considera-se causa a ação ou omissão ______.\"",
+   "options": [
+     "que, por si só, produziu o resultado",
+     "mais adequada a produzir o resultado",
+     "que tenha criado risco proibido de resultado",
+     "sem a qual o resultado não teria ocorrido",
+     "sem a qual o resultado teria ocorrido de outra forma"
+   ],
+   "answer": 3,
+   "explanation": "O art. 13, caput, diz que \"considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido\". Adota-se, assim, o critério de que a causa é toda condição sem a qual o resultado não teria acontecido, e não só a mais adequada ou a que o produziu sozinha. A expressão \"por si só\" aparece no § 1º, e em outro contexto: a causa superveniente relativamente independente exclui a imputação \"quando, por si só, produziu o resultado\". As demais alternativas trazem critérios que o texto do caput não contém.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 13, caput, segunda parte"
+ },
+ {
+   "id": "penal-m03-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 13, § 2º, do Código Penal, o dever de agir, que torna penalmente relevante a omissão, incumbe a quem: I. tenha por lei obrigação de cuidado, proteção ou vigilância; II. de outra forma, assumiu a responsabilidade de impedir o resultado; III. tenha, por vínculo de amizade ou de parentesco, dever moral de proteção; IV. com seu comportamento anterior, criou o risco da ocorrência do resultado. Estão corretos apenas:",
+   "options": [
+     "I e II",
+     "I, II e IV",
+     "II, III e IV",
+     "I, III e IV",
+     "I, II, III e IV"
+   ],
+   "answer": 1,
+   "explanation": "O art. 13, § 2º, diz que \"o dever de agir incumbe a quem: a) tenha por lei obrigação de cuidado, proteção ou vigilância; b) de outra forma, assumiu a responsabilidade de impedir o resultado; c) com seu comportamento anterior, criou o risco da ocorrência do resultado\". Os itens I, II e IV reproduzem as alíneas a, b e c. O item III não corresponde a nenhuma delas: o vínculo de amizade ou de parentesco, por si, não é fonte do dever de agir; o parentesco só importa se houver obrigação legal de cuidado, proteção ou vigilância (alínea a).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 13, § 2º, \"a\", \"b\" e \"c\""
+ },
+ {
+   "id": "penal-m03-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 14 do Código Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "Diz-se consumado o crime quando nele se reúnem todos os elementos de sua definição legal.",
+     "Diz-se tentado o crime quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente.",
+     "Salvo disposição em contrário, pune-se a tentativa com a pena do crime consumado, diminuída de um a dois terços.",
+     "A lei pode dispor em sentido contrário à regra de que a tentativa tem a pena do consumado reduzida.",
+     "Diz-se tentado o crime quando, iniciada a preparação, não se consuma por circunstâncias alheias à vontade do agente."
+   ],
+   "answer": 4,
+   "explanation": "O art. 14, II, diz que o crime é tentado \"quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente\". A alternativa incorreta troca \"execução\" por \"preparação\", o que anteciparia a punição para atos preparatórios, que a regra não alcança. O inciso I diz que o crime é consumado \"quando nele se reúnem todos os elementos de sua definição legal\". O parágrafo único diz que, \"salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços\", e a ressalva permite que a lei trate de modo diverso certas tentativas.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 14, I, II e parágrafo único"
+ },
+ {
+   "id": "penal-m03-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 15 do Código Penal, considere: I. a desistência de prosseguir na execução deve ser voluntária; II. o agente que, voluntariamente, impede que o resultado se produza recebe o mesmo tratamento do que desiste de prosseguir; III. nesses casos, o agente só responde pelos atos já praticados; IV. nesses casos, o agente responde pela tentativa do crime pretendido, com a pena reduzida. Estão corretos apenas:",
+   "options": [
+     "I, II e III",
+     "I e IV",
+     "II, III e IV",
+     "III e IV",
+     "I, II e IV"
+   ],
+   "answer": 0,
+   "explanation": "O art. 15 diz que \"o agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados\". Os itens I, II e III decorrem do texto: a desistência e o impedimento do resultado devem ser voluntários, e o efeito é a responsabilidade apenas pelos atos já praticados. O item IV está errado: a pena da tentativa, reduzida de um a dois terços, é a do art. 14, parágrafo único, e supõe que a execução não se consuma por circunstâncias alheias à vontade do agente; aqui a não consumação decorre da vontade do agente, e por isso ele não responde pelo crime tentado.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 15 (desistência voluntária e arrependimento eficaz)"
+ },
+ {
+   "id": "penal-m03-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o crime impossível (art. 17 do Código Penal), considere que não se pune a tentativa: I. quando houver ineficácia relativa do meio; II. quando, por ineficácia absoluta do meio, for impossível consumar-se o crime; III. quando, por absoluta impropriedade do objeto, for impossível consumar-se o crime; IV. em qualquer das duas hipóteses legais, é impossível consumar-se o crime. Estão corretos apenas:",
+   "options": [
+     "I e II",
+     "I, II e III",
+     "II, III e IV",
+     "I e III",
+     "I, II, III e IV"
+   ],
+   "answer": 2,
+   "explanation": "O art. 17 diz que \"não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime\". Estão corretos os itens II, III e IV: os dois primeiros reproduzem as duas hipóteses e o terceiro registra o requisito comum. O item I erra ao falar em ineficácia relativa: o texto exige ineficácia absoluta, pois o meio apenas relativamente ineficaz não afasta a punição da tentativa. O item IV também está certo, pois nas duas hipóteses é a impossibilidade de consumar o crime que afasta a punição.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 17 (crime impossível)"
+ },
+ {
+   "id": "penal-m03-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a agravação pelo resultado, nos termos do art. 19 do Código Penal, assinale a alternativa correta.",
+   "options": [
+     "Pelo resultado que agrava especialmente a pena, responde o agente que o houver causado, ainda que sem dolo nem culpa.",
+     "Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente.",
+     "Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado dolosamente.",
+     "Pelo resultado que agrava especialmente a pena, só responde o agente que o houver previsto e aceitado o risco de produzi-lo.",
+     "Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado com dolo direto ou com culpa consciente."
+   ],
+   "answer": 1,
+   "explanation": "O art. 19 diz que \"pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente\". O piso é a culpa: não há responsabilidade sem dolo nem culpa (primeira alternativa), mas o texto também não exige dolo, nem dolo eventual, nem uma modalidade específica de culpa. A expressão \"ao menos\" mostra que a responsabilidade alcança tanto quem causou o resultado agravador com culpa quanto quem o causou com dolo.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 19"
+ },
+ {
+   "id": "penal-m03-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 18 do Código Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "É doloso o crime quando o agente quis o resultado.",
+     "É doloso o crime quando o agente assumiu o risco de produzi-lo.",
+     "É culposo o crime quando o agente deu causa ao resultado por imprudência, negligência ou imperícia.",
+     "Salvo os casos expressos em lei, só se pune o fato previsto como crime quando praticado dolosamente.",
+     "É culposo o crime quando o agente, prevendo o resultado, assume o risco de produzi-lo."
+   ],
+   "answer": 4,
+   "explanation": "O art. 18 diz que o crime é \"doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo\" e \"culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia\". A alternativa incorreta atribui à culpa o que a lei coloca no dolo: assumir o risco de produzir o resultado é hipótese do inciso I. O parágrafo único diz que \"salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente\", o que confirma a excepcionalidade do crime culposo.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 18, I, II e parágrafo único"
+ },
+ {
+   "id": "penal-m03-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna do art. 13, § 2º, do Código Penal: \"A omissão é penalmente relevante quando o omitente ______ para evitar o resultado.\"",
+   "options": [
+     "devia e podia agir",
+     "devia ou podia agir",
+     "podia agir e previa o resultado",
+     "devia agir e queria o resultado",
+     "podia agir sem risco e tinha vínculo contratual"
+   ],
+   "answer": 0,
+   "explanation": "O art. 13, § 2º, diz que \"a omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado\". Os dois requisitos são cumulativos: dever jurídico de agir (as alíneas a, b e c) e possibilidade real de agir. A alternativa com \"ou\" afrouxa a exigência, e as demais acrescentam elementos que o texto não traz (previsão do resultado, vontade de produzi-lo, ausência de risco ou vínculo contratual).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 13, § 2º, caput"
+ },
+ {
+   "id": "penal-m03-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna do art. 16 do Código Penal: \"Nos crimes cometidos sem violência ou grave ameaça ______, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.\"",
+   "options": [
+     "ao patrimônio",
+     "à pessoa ou à coisa",
+     "física ou moral",
+     "à pessoa",
+     "contra vítima determinada"
+   ],
+   "answer": 3,
+   "explanation": "O art. 16 diz que, \"nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços\". O termo \"à pessoa\" delimita a exclusão: a violência contra a coisa não impede o benefício. As alternativas erradas ampliam a vedação (à pessoa ou à coisa), trocam o objeto (patrimônio) ou criam critério que não está no texto (violência física ou moral; vítima determinada).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 16 (arrependimento posterior)"
+ },
+ {
+   "id": "penal-m03-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 13, § 1º, do Código Penal, assinale a alternativa correta.",
+   "options": [
+     "A superveniência de causa relativamente independente sempre exclui a imputação, ainda que não tenha produzido sozinha o resultado.",
+     "A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado, e os fatos anteriores deixam de ser imputados a quem os praticou.",
+     "A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado, mas os fatos anteriores imputam-se a quem os praticou.",
+     "A superveniência de causa relativamente independente exclui a imputação quando contribuiu para o resultado, ainda que não o tenha produzido por si só, e os fatos anteriores imputam-se ao agente.",
+     "A superveniência de causa relativamente independente só exclui a imputação quando era imprevisível para o agente, e os fatos anteriores imputam-se a quem os praticou."
+   ],
+   "answer": 2,
+   "explanation": "O art. 13, § 1º, diz que \"a superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou\". A correta reproduz as duas partes. A primeira alternativa elimina a condição \"por si só\"; a segunda erra ao dizer que os fatos anteriores deixam de ser imputados; a quarta troca a condição por simples contribuição ao resultado; e a quinta cria um requisito (imprevisibilidade) que o texto não contém.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 13, § 1º"
  }
 ];

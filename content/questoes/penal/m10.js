@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 181, II, do Código Penal diz que é isento de pena quem comete crime patrimonial em prejuízo \"de ascendente ou descendente\". Mas o art. 183 diz que essa regra (e a do art. 182) não se aplica: \"I - se o crime é de roubo ou de extorsão, ou, em geral, quando haja emprego de grave ameaça ou violência à pessoa; II - ao estranho que participa do crime; III - se o crime é praticado contra pessoa com idade igual ou superior a 60 (sessenta) anos\". Como o pai tem 64 anos, Caetano não tem a escusa (erros da A e da C), e Hugo, estranho, responde de qualquer modo, pois a escusa é pessoal e não se comunica (erro da B). Quanto a Lívia, o art. 182 diz que \"somente se procede mediante representação\" se o crime é cometido em prejuízo \"II - de irmão, legítimo ou ilegítimo\" — o furto contra irmão não gera isenção (erro da A). A exigência de coabitação está apenas no inciso III, para \"tio ou sobrinho, com quem o agente coabita\" (erro da E).",
   "lawRef": "Código Penal, arts. 181, II, 182, II e III, e 183, II e III"
+ },
+ {
+   "id": "penal-m10-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o furto de coisa comum (art. 156 do Código Penal), assinale a alternativa correta.",
+   "options": [
+     "O crime é de ação penal pública incondicionada, punido com detenção, de seis meses a dois anos, ou multa.",
+     "Não é punível a subtração de coisa comum infungível cujo valor não excede a quota a que tem direito o agente.",
+     "Só pode praticar o crime o condômino; o coerdeiro e o sócio que subtraem coisa comum respondem por furto simples.",
+     "O crime é punido com detenção, de seis meses a dois anos, ou multa, e somente se procede mediante representação.",
+     "O crime é punido com reclusão, de seis meses a dois anos, ou multa, e somente se procede mediante representação."
+   ],
+   "answer": 3,
+   "explanation": "O art. 156 diz: \"Subtrair o condômino, co-herdeiro ou sócio, para si ou para outrem, a quem legitimamente a detém, a coisa comum: Pena - detenção, de seis meses a dois anos, ou multa\", e o § 1º acrescenta: \"Somente se procede mediante representação\". A alternativa A erra a ação penal, pois não é incondicionada. A B inverte a regra do § 2º, que diz: \"Não é punível a subtração de coisa comum fungível, cujo valor não excede a quota a que tem direito o agente\"; a isenção vale para a coisa fungível. A C erra porque o tipo alcança expressamente o condômino, o coerdeiro e o sócio. A E troca detenção por reclusão.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 156, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "penal-m10-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA a respeito dos crimes de usurpação (art. 161 do Código Penal).",
+   "options": [
+     "Incorre na mesma pena quem invade, com violência a pessoa ou grave ameaça, ou mediante concurso de duas ou mais pessoas, terreno alheio para esbulho.",
+     "A alteração de limites, consistente em suprimir ou deslocar tapume, marco ou outro sinal de linha divisória para apropriar-se de imóvel alheio, é punida com detenção, de um a seis meses, e multa.",
+     "Incorre na mesma pena quem desvia ou represa, em proveito próprio ou de outrem, águas alheias.",
+     "Se o agente usa de violência, incorre também na pena a esta cominada, além da pena da usurpação.",
+     "Se a propriedade é particular e não há emprego de violência, somente se procede mediante queixa."
+   ],
+   "answer": 0,
+   "explanation": "O art. 161, § 1º, II, pune quem \"invade, com violência a pessoa ou grave ameaça, ou mediante concurso de mais de duas pessoas, terreno ou edifício alheio, para o fim de esbulho possessório\". A alternativa A está errada ao falar em \"duas ou mais pessoas\": a lei exige mais de duas. As demais estão de acordo com o texto: pena de \"detenção, de um a seis meses, e multa\" no caput (B); o § 1º, I, que equipara quem \"desvia ou represa, em proveito próprio ou de outrem, águas alheias\" (C); o § 2º (\"Se o agente usa de violência, incorre também na pena a esta cominada\") (D); e o § 3º (\"Se a propriedade é particular, e não há emprego de violência, somente se procede mediante queixa\") (E).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 161, caput, §§ 1º, 2º e 3º"
+ },
+ {
+   "id": "penal-m10-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre os crimes de dano (arts. 163 e 167 do Código Penal), julgue os itens.\n\nI. O dano é qualificado, com pena de detenção, de seis meses a três anos, e multa, além da pena correspondente à violência, se cometido por motivo egoístico ou com prejuízo considerável para a vítima.\nII. O dano é qualificado se cometido contra o patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos.\nIII. Somente se procede mediante queixa nos casos do art. 163, de todos os incisos do seu parágrafo único e do art. 164.\nIV. O dano cometido com emprego de substância inflamável ou explosiva é qualificado ainda que o fato constitua crime mais grave.\n\nEstão corretos:",
+   "options": [
+     "I e III, apenas.",
+     "II e IV, apenas.",
+     "III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I e II, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O parágrafo único do art. 163 prevê a pena de \"detenção, de seis meses a três anos, e multa, além da pena correspondente à violência\" se o crime é cometido, entre outras hipóteses, \"IV - por motivo egoístico ou com prejuízo considerável para a vítima\" (item I correto) e \"III - contra o patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos\" (item II correto). O item III erra o alcance da exclusiva ação privada: o art. 167 diz que \"nos casos do art. 163, do inciso IV do seu parágrafo e do art. 164, somente se procede mediante queixa\", ou seja, só o inciso IV. O item IV omite a ressalva do inciso II do parágrafo único: o emprego de substância inflamável ou explosiva qualifica o dano \"se o fato não constitui crime mais grave\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), arts. 163, parágrafo único, I a IV, e 167"
+ },
+ {
+   "id": "penal-m10-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna conforme o art. 169, parágrafo único, II, do Código Penal: quem acha coisa alheia perdida e dela se apropria, total ou parcialmente, deixando de restituí-la ao dono ou legítimo possuidor ou de entregá-la à autoridade competente dentro do prazo de _____, incorre na pena de _____, ou multa.",
+   "options": [
+     "dez dias; detenção, de um mês a um ano",
+     "quinze dias; detenção, de um mês a um ano",
+     "quinze dias; detenção, de seis meses a dois anos",
+     "trinta dias; detenção, de um mês a um ano",
+     "quinze dias; reclusão, de um a quatro anos"
+   ],
+   "answer": 1,
+   "explanation": "O art. 169 pune a apropriação de coisa havida por erro, caso fortuito ou força da natureza com \"detenção, de um mês a um ano, ou multa\", e o parágrafo único diz: \"Na mesma pena incorre: [...] II - quem acha coisa alheia perdida e dela se apropria, total ou parcialmente, deixando de restituí-la ao dono ou legítimo possuidor ou de entregá-la à autoridade competente, dentro no prazo de quinze dias\". Por isso as alternativas A e D erram o prazo. A C usa a pena do crime de fraude à execução (art. 179: \"detenção, de seis meses a dois anos, ou multa\"), e a E aplica a pena de reclusão da apropriação indébita do art. 168, que é outro crime.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 169, caput e parágrafo único, II"
+ },
+ {
+   "id": "penal-m10-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre as causas de aumento do estelionato (art. 171 do Código Penal) e figuras afins, julgue os itens.\n\nI. A pena aumenta-se de metade se o crime é cometido em detrimento de entidade de direito público ou de instituto de economia popular, assistência social ou beneficência.\nII. A pena aumenta-se de 1/3 ao dobro se o crime é cometido contra idoso ou vulnerável, considerada a relevância do resultado gravoso.\nIII. Se o criminoso é primário e é de pequeno valor o prejuízo, o juiz pode aplicar a pena conforme o disposto no art. 155, § 2º.\nIV. Incorre nas mesmas penas do caput quem emite cheque sem suficiente provisão de fundos em poder do sacado, ou lhe frustra o pagamento.\n\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e III, apenas.",
+     "II, III e IV, apenas.",
+     "III e IV, apenas.",
+     "I, III e IV, apenas."
+   ],
+   "answer": 2,
+   "explanation": "O art. 171, § 4º, diz que \"a pena aumenta-se de 1/3 (um terço) ao dobro, se o crime é cometido contra idoso ou vulnerável, considerada a relevância do resultado gravoso\" (item II correto). O § 1º diz que, \"se o criminoso é primário, e é de pequeno valor o prejuízo, o juiz pode aplicar a pena conforme o disposto no art. 155, § 2º\" (item III correto). O § 2º, VI, equipara a quem \"emite cheque, sem suficiente provisão de fundos em poder do sacado, ou lhe frustra o pagamento\" (item IV correto). O item I erra a fração: o § 3º diz que \"a pena aumenta-se de um terço\" se o crime é cometido em detrimento de entidade de direito público ou de instituto de economia popular, assistência social ou beneficência.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 171, §§ 1º, 2º, VI, 3º e 4º"
+ },
+ {
+   "id": "penal-m10-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 168-A, § 3º, do Código Penal (apropriação indébita previdenciária), é facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:",
+   "options": [
+     "tenha promovido, antes do início da ação fiscal, o pagamento da contribuição social previdenciária, inclusive acessórios, e o valor devido seja igual ou inferior ao mínimo fixado administrativamente para o ajuizamento de execuções fiscais.",
+     "tenha promovido, após o início da ação fiscal e antes do trânsito em julgado da sentença, o pagamento da contribuição social previdenciária, inclusive acessórios, ou o valor devido seja igual ou inferior ao mínimo fixado administrativamente.",
+     "tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios, e o valor devido seja igual ou inferior ao mínimo fixado administrativamente.",
+     "tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição, ou o valor devido seja superior ao mínimo fixado administrativamente para as execuções fiscais.",
+     "tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios, ou o valor devido seja igual ou inferior ao mínimo fixado administrativamente."
+   ],
+   "answer": 4,
+   "explanation": "O § 3º do art. 168-A diz: \"É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que: I - tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios; ou II - o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais\". As hipóteses são alternativas (o \"ou\" ao fim do inciso I), e não cumulativas, o que afasta A e C. A A ainda erra o momento do pagamento (antes da ação fiscal, que é o marco da extinção da punibilidade do § 2º). A B troca o limite temporal por \"trânsito em julgado\". A D exige valor superior ao mínimo, o contrário do inciso II.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 168-A, §§ 2º e 3º, I e II"
+ },
+ {
+   "id": "penal-m10-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre o crime do art. 176 do Código Penal (outras fraudes: tomar refeição em restaurante, alojar-se em hotel ou utilizar-se de meio de transporte sem dispor de recursos), julgue os itens.\n\nI. A pena é de detenção, de quinze dias a dois meses, ou multa.\nII. Somente se procede mediante queixa.\nIII. O juiz pode, conforme as circunstâncias, deixar de aplicar a pena.\nIV. A pena é de detenção, de um mês a um ano, ou multa.\n\nEstão corretos:",
+   "options": [
+     "I e III, apenas.",
+     "II e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, III e IV, apenas.",
+     "III e IV, apenas."
+   ],
+   "answer": 0,
+   "explanation": "O art. 176 diz: \"Tomar refeição em restaurante, alojar-se em hotel ou utilizar-se de meio de transporte sem dispor de recursos para efetuar o pagamento: Pena - detenção, de quinze dias a dois meses, ou multa\" (item I correto). O parágrafo único completa: \"Somente se procede mediante representação, e o juiz pode, conforme as circunstâncias, deixar de aplicar a pena\" (item III correto). O item II erra ao falar em queixa, pois a lei exige representação. O item IV troca a pena pela de \"um mês a um ano\", que não é a do art. 176.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 176, caput e parágrafo único"
+ },
+ {
+   "id": "penal-m10-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o crime de fraude no comércio (art. 175 do Código Penal).",
+   "options": [
+     "Enganar o adquirente ou consumidor, no exercício de atividade comercial, vendendo como verdadeira ou perfeita mercadoria falsificada ou deteriorada, é punido com detenção, de seis meses a dois anos, ou multa.",
+     "Enganar o adquirente ou consumidor, no exercício de atividade comercial, entregando uma mercadoria por outra, é punido com a mesma pena do caput.",
+     "Alterar em obra que lhe é encomendada a qualidade ou o peso de metal, ou substituir pedra verdadeira por falsa, é punido com reclusão, de um a cinco anos, e multa.",
+     "Não se aplica à fraude no comércio o disposto no art. 155, § 2º, pois o dispositivo do furto privilegiado se restringe aos crimes contra o patrimônio sem fraude.",
+     "Vender pedra falsa por verdadeira, ou vender como precioso metal de outra qualidade, é punido com reclusão, de um a cinco anos, e multa."
+   ],
+   "answer": 3,
+   "explanation": "O § 2º do art. 175 diz: \"É aplicável o disposto no art. 155, § 2º\". Logo, a alternativa D, que nega essa aplicação, é a incorreta. As demais reproduzem o artigo: o caput pune quem engana, \"no exercício de atividade comercial, o adquirente ou consumidor: I - vendendo, como verdadeira ou perfeita, mercadoria falsificada ou deteriorada; II - entregando uma mercadoria por outra\", com \"detenção, de seis meses a dois anos, ou multa\" (A e B), e o § 1º prevê reclusão, de um a cinco anos, e multa, para quem altera a qualidade ou o peso de metal em obra encomendada, substitui pedra verdadeira por falsa, vende pedra falsa por verdadeira ou vende como precioso metal de outra qualidade (C e E).",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 175, caput, §§ 1º e 2º"
+ },
+ {
+   "id": "penal-m10-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Quanto ao abuso de incapazes (art. 173 do Código Penal), assinale a alternativa que reproduz corretamente o tipo e a pena.",
+   "options": [
+     "Abusar de necessidade, paixão ou inexperiência de menor, induzindo-o à prática de jogo ou aposta, sabendo ou devendo saber que a operação é ruinosa: reclusão, de um a três anos, e multa.",
+     "Abusar, em proveito próprio ou alheio, de necessidade, paixão ou inexperiência de menor, ou da alienação ou debilidade mental de outrem, induzindo-os à prática de ato suscetível de produzir efeito jurídico, em prejuízo próprio ou de terceiro: reclusão, de dois a seis anos, e multa.",
+     "Abusar, em proveito próprio ou alheio, de necessidade, paixão ou inexperiência de menor, ou da alienação ou debilidade mental de outrem, induzindo-os à prática de ato suscetível de produzir efeito jurídico, em prejuízo exclusivo de terceiro: detenção, de dois a seis anos.",
+     "Abusar, em proveito exclusivamente próprio, de necessidade ou inexperiência de qualquer pessoa, induzindo-a à prática de ato com efeito jurídico em prejuízo próprio: reclusão, de dois a seis anos, e multa.",
+     "Abusar, em proveito próprio ou alheio, de necessidade, paixão ou inexperiência de menor, ou da alienação ou debilidade mental de outrem, induzindo-os à prática de ato suscetível de produzir efeito jurídico: reclusão, de um a quatro anos, e multa, além da pena correspondente à violência."
+   ],
+   "answer": 1,
+   "explanation": "O art. 173 diz: \"Abusar, em proveito próprio ou alheio, de necessidade, paixão ou inexperiência de menor, ou da alienação ou debilidade mental de outrem, induzindo qualquer deles à prática de ato suscetível de produzir efeito jurídico, em prejuízo próprio ou de terceiro: Pena - reclusão, de dois a seis anos, e multa\". A alternativa A mistura o tipo com o do art. 174 (induzimento à especulação), cuja pena é \"reclusão, de um a três anos, e multa\". A C restringe o prejuízo a terceiro e troca a pena para detenção. A D amplia a vítima para \"qualquer pessoa\" e fala só em proveito próprio. A E omite o prejuízo, reduz a pena e acrescenta uma pena pela violência que o art. 173 não prevê.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 173 (e art. 174, para contraste)"
+ },
+ {
+   "id": "penal-m10-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 159 do Código Penal (extorsão mediante sequestro), a pena-base é de reclusão, de oito a quinze anos, e o texto prevê penas maiores para as formas qualificadas. Assinale a alternativa correta.",
+   "options": [
+     "Se o sequestro dura mais de 48 horas, a pena é de reclusão, de doze a vinte anos; se do fato resulta lesão corporal grave, de dezesseis a vinte e quatro anos.",
+     "Se o sequestro dura mais de 24 horas, a pena é de reclusão, de dez a vinte anos; se resulta morte, de vinte e quatro a trinta anos.",
+     "Se o sequestro dura mais de 24 horas, a pena é de reclusão, de doze a vinte anos; se do fato resulta lesão corporal grave, de dezesseis a vinte e quatro anos.",
+     "Se o sequestro dura mais de 24 horas, a pena é de reclusão, de doze a vinte anos; se do fato resulta lesão corporal grave, de doze a vinte anos.",
+     "Se o sequestrado é menor de 14 ou maior de 60 anos, a pena é de reclusão, de doze a vinte anos; se resulta morte, de vinte a trinta anos."
+   ],
+   "answer": 2,
+   "explanation": "O art. 159, § 1º, diz: \"Se o sequestro dura mais de 24 (vinte e quatro) horas, se o sequestrado é menor de 18 (dezoito) ou maior de 60 (sessenta) anos, ou se o crime é cometido por bando ou quadrilha: Pena - reclusão, de doze a vinte anos\". O § 2º prevê, \"se do fato resulta lesão corporal de natureza grave\", reclusão \"de dezesseis a vinte e quatro anos\", e o § 3º, \"se resulta a morte\", reclusão \"de vinte e quatro a trinta anos\". A alternativa A erra o tempo do sequestro (48 horas). A B erra a pena do § 1º (dez a vinte). A D repete a pena do § 1º para a lesão grave. A E erra a idade (14) e a pena da morte (vinte a trinta). O § 4º ainda reduz a pena \"de um a dois terços\" do concorrente que denunciar o crime à autoridade, facilitando a libertação do sequestrado.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 159, caput e §§ 1º a 4º"
  }
 ];
