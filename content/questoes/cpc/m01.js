@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 13 do CPC (Código de Processo Civil, Lei 13.105/2015) diz: \"A jurisdição civil será regida pelas normas processuais brasileiras, ressalvadas as disposições específicas previstas em tratados, convenções ou acordos internacionais de que o Brasil seja parte\". O art. 15 diz: \"Na ausência de normas que regulem processos eleitorais, trabalhistas ou administrativos, as disposições deste Código lhes serão aplicadas supletiva e subsidiariamente\". O processo penal não está no art. 15, e a aplicação não depende de a lei específica mandar expressamente.",
   "lawRef": "CPC (Lei 13.105/2015), art. 13 (normas processuais e tratados) e art. 15 (aplicação supletiva e subsidiária)"
+ },
+ {
+   "id": "cpc-m01-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre as normas fundamentais do art. 3º do Código de Processo Civil, julgue os itens.\n\nI. O Estado promoverá, sempre que possível, a solução consensual dos conflitos.\nII. A arbitragem é permitida, mas depende de autorização judicial prévia em cada caso.\nIII. A conciliação, a mediação e outros métodos consensuais devem ser estimulados por juízes, advogados, defensores públicos e membros do Ministério Público, inclusive no curso do processo judicial.\nIV. Os métodos consensuais só podem ser estimulados antes de proposta a ação, não no curso do processo.\n\nEstão corretos apenas:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I e III.",
+     "III e IV.",
+     "I, II e III."
+   ],
+   "answer": 2,
+   "explanation": "Estão certos o item I (art. 3º, § 2º: “O Estado promoverá, sempre que possível, a solução consensual dos conflitos”) e o III (§ 3º, que lista juízes, advogados, defensores públicos e membros do Ministério Público e diz “inclusive no curso do processo judicial”). O item II erra porque o § 1º só diz “É permitida a arbitragem, na forma da lei”, sem exigir autorização do juiz. O item IV contraria a expressão “inclusive no curso do processo judicial”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 3º, §§ 1º a 3º"
+ },
+ {
+   "id": "cpc-m01-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a lista de processos aptos a julgamento e a ordem cronológica de conclusão (art. 12, §§ 3º a 6º, do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "Incluído o processo na lista, qualquer requerimento da parte altera a posição dele na ordem cronológica.",
+     "Elaborada lista própria das preferências legais, respeita-se a ordem cronológica das conclusões entre elas.",
+     "Decidido o requerimento da parte, o processo retorna à mesma posição em que antes se encontrava na lista.",
+     "Ocupa o primeiro lugar da lista o processo cuja sentença ou acórdão foi anulado, salvo necessidade de diligência.",
+     "Também ocupa o primeiro lugar o processo que se enquadre na hipótese do art. 1.040, inciso II, do CPC."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a A. O § 4º dispõe que, após a inclusão na lista, “o requerimento formulado pela parte não altera a ordem cronológica para a decisão, exceto quando implicar a reabertura da instrução ou a conversão do julgamento em diligência”. As demais reproduzem o § 3º (ordem cronológica entre as preferências legais), o § 5º (retorno “à mesma posição”) e o § 6º, incisos I e II (primeiro lugar para o processo com sentença ou acórdão anulado e para o do art. 1.040, II).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 12, §§ 3º a 6º"
+ },
+ {
+   "id": "cpc-m01-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a prioridade de tramitação prevista no art. 1.048 do CPC, assinale a alternativa INCORRETA.",
+   "options": [
+     "Têm prioridade os procedimentos em que figure como parte pessoa com idade igual ou superior a 60 anos.",
+     "Concedida a prioridade, ela se estende, com a morte do beneficiado, ao cônjuge supérstite ou ao companheiro em união estável.",
+     "Deferida a prioridade, os autos receberão identificação própria que evidencie o regime de tramitação prioritária.",
+     "Têm prioridade os procedimentos regulados pelo Estatuto da Criança e do Adolescente (Lei 8.069/1990).",
+     "Concedida a prioridade, ela cessa com a morte do beneficiado e não beneficia o cônjuge ou companheiro sobrevivente."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a E. O art. 1.048, § 3º, diz que, concedida a prioridade, “essa não cessará com a morte do beneficiado, estendendo-se em favor do cônjuge supérstite ou do companheiro em união estável”. As demais estão de acordo com o texto: inciso I (idade igual ou superior a 60 anos ou doença grave), inciso II (procedimentos regulados pelo ECA) e § 2º (identificação própria nos autos).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 1.048, I, II e §§ 2º e 3º"
+ },
+ {
+   "id": "cpc-m01-autoral-14",
+   "origem": "autoral-ia",
+   "q": "O regimento interno de um tribunal prevê que o agravo interno contra decisão do relator deve ser interposto em 5 dias. Segundo o art. 1.070 do CPC, o prazo para a interposição desse agravo é:",
+   "options": [
+     "de 5 dias, pois o regimento interno do tribunal prevalece sobre o CPC quanto ao agravo interno.",
+     "de 15 dias, aplicável a qualquer agravo previsto em lei ou em regimento interno contra decisão unipessoal em tribunal.",
+     "de 10 dias, prazo geral do CPC para os recursos que não tenham previsão específica de prazo.",
+     "de 15 dias úteis apenas para o agravo previsto em lei, mantido o prazo do regimento para o regimental.",
+     "de 30 dias, quando a decisão do relator for proferida em causa de competência originária do tribunal."
+   ],
+   "answer": 1,
+   "explanation": "O art. 1.070 estabelece: “É de 15 (quinze) dias o prazo para a interposição de qualquer agravo, previsto em lei ou em regimento interno de tribunal, contra decisão de relator ou outra decisão unipessoal proferida em tribunal”. Portanto o prazo do regimento (5 dias) fica superado. A alternativa D cria uma distinção entre agravo legal e regimental que o texto não faz, e a E inventa prazo de 30 dias.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 1.070"
+ },
+ {
+   "id": "cpc-m01-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 1.046 do CPC, que trata da entrada em vigor do Código e da revogação do Código de 1973, julgue os itens.\n\nI. Ao entrar em vigor o Código, suas disposições se aplicam desde logo aos processos pendentes.\nII. As disposições do Código revogado sobre procedimento sumário e procedimentos especiais que forem revogadas aplicam-se às ações propostas e não sentenciadas até o início da vigência do novo Código.\nIII. Os processos do art. 1.218 do Código revogado, cujo procedimento ainda não tenha sido incorporado por lei, submetem-se ao procedimento comum.\nIV. As remissões ao Código revogado existentes em outras leis continuam a se referir a ele, até que cada lei seja expressamente alterada.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e III.",
+     "apenas I, III e IV.",
+     "apenas I, II e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Os itens I, II e III reproduzem o art. 1.046: caput (“se aplicarão desde logo aos processos pendentes”), § 1º (procedimento sumário e especiais revogados para ações “propostas e não sentenciadas”) e § 3º (procedimento comum para os processos do art. 1.218 do Código anterior). O item IV é falso: o § 4º determina que as remissões ao Código revogado “passam a referir-se às que lhes são correspondentes neste Código”, sem esperar alteração de cada lei.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 1.046, caput e §§ 1º, 3º e 4º"
+ },
+ {
+   "id": "cpc-m01-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre o início e o desenvolvimento do processo e o direito à solução do mérito (arts. 2º e 4º do Código de Processo Civil), assinale a alternativa correta.",
+   "options": [
+     "O processo começa por iniciativa da parte e se desenvolve por impulso oficial, salvo as exceções previstas em lei.",
+     "O processo começa por iniciativa da parte ou do juiz e se desenvolve por impulso das partes, salvo exceções legais.",
+     "O processo começa por iniciativa da parte e se desenvolve por impulso das partes, sem exceções previstas em lei.",
+     "As partes têm direito à solução integral do mérito em prazo razoável, excluída a atividade satisfativa do direito.",
+     "As partes têm direito de obter, em prazo de um ano, a solução integral do mérito, incluída a atividade satisfativa."
+   ],
+   "answer": 0,
+   "explanation": "A correta é a A: o art. 2º diz que “O processo começa por iniciativa da parte e se desenvolve por impulso oficial, salvo as exceções previstas em lei”. As alternativas B e C erram ao trocar a iniciativa (que é da parte) ou o impulso (que é oficial, com exceções legais). A D contraria o art. 4º, que garante “a solução integral do mérito, incluída a atividade satisfativa”, e a E inventa prazo de um ano, pois o texto fala em “prazo razoável”.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 2º e 4º"
+ },
+ {
+   "id": "cpc-m01-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre disposições finais do CPC.\n\nI. O incidente de desconsideração da personalidade jurídica aplica-se ao processo de competência dos juizados especiais.\nII. As disposições de direito probatório do Código aplicam-se apenas às provas requeridas ou determinadas de ofício a partir da data de início de sua vigência.\nIII. A avaliação da efetividade das normas do Código será feita pelo Ministério da Justiça, mediante pesquisa estatística a cada cinco anos.\n\nEstão corretos:",
+   "options": [
+     "apenas I.",
+     "apenas II.",
+     "apenas I e II.",
+     "apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 2,
+   "explanation": "O item I está certo: art. 1.062 (“O incidente de desconsideração da personalidade jurídica aplica-se ao processo de competência dos juizados especiais”). O II também: art. 1.047 (direito probatório só para provas requeridas ou determinadas de ofício após a vigência). O III é falso: o art. 1.069 diz que “O Conselho Nacional de Justiça promoverá, periodicamente, pesquisas estatísticas para avaliação da efetividade das normas previstas neste Código”, sem fixar prazo de cinco anos nem atribuir a tarefa ao Ministério da Justiça.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 1.047, 1.062 e 1.069"
+ },
+ {
+   "id": "cpc-m01-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 1.056 do CPC, o termo inicial do prazo da prescrição prevista no art. 924, inciso V (prescrição intercorrente), inclusive para as execuções em curso, é:",
+   "options": [
+     "a data da citação do executado em cada execução já em curso.",
+     "a data da publicação oficial do Código de Processo Civil.",
+     "a data do último ato de constrição patrimonial realizado.",
+     "a data da suspensão de cada execução por ausência de bens.",
+     "a data de vigência do Código de Processo Civil."
+   ],
+   "answer": 4,
+   "explanation": "O art. 1.056 manda considerar, como termo inicial do prazo da prescrição do art. 924, inciso V, “inclusive para as execuções em curso, a data de vigência deste Código”. Não é a data de publicação (o art. 1.045 diz que o Código entra em vigor “após decorrido 1 (um) ano da data de sua publicação oficial”), nem a citação, nem a constrição, nem a suspensão da execução em cada processo.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 1.045 e 1.056"
+ },
+ {
+   "id": "cpc-m01-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Conforme o art. 1º do Código de Processo Civil, o processo civil será ordenado, disciplinado e interpretado:",
+   "options": [
+     "conforme as normas deste Código, aplicando-se a Constituição da República apenas nos casos omissos.",
+     "conforme os valores e as normas fundamentais da Constituição da República, observando-se as disposições deste Código.",
+     "conforme os tratados internacionais de direitos humanos, observando-se as disposições deste Código.",
+     "conforme as normas fundamentais deste Código, observando-se os valores da Constituição da República.",
+     "conforme a Constituição da República, afastadas as disposições do Código que com ela não coincidam textualmente."
+   ],
+   "answer": 1,
+   "explanation": "A correta é a B. O art. 1º determina: “O processo civil será ordenado, disciplinado e interpretado conforme os valores e as normas fundamentais estabelecidos na Constituição da República Federativa do Brasil, observando-se as disposições deste Código”. A A e a D invertem a relação entre Constituição e Código; a C troca a fonte (tratados); a E acrescenta afastamento de disposições que o texto não prevê.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 1º"
+ },
+ {
+   "id": "cpc-m01-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre as disposições finais e transitórias do CPC (arts. 1.054, 1.057, 1.058 e 1.059), assinale a alternativa INCORRETA.",
+   "options": [
+     "O disposto no art. 503, § 1º, somente se aplica aos processos iniciados após a vigência do Código.",
+     "O art. 525, §§ 14 e 15, e o art. 535, §§ 7º e 8º, aplicam-se às decisões transitadas em julgado após a entrada em vigor do Código.",
+     "À tutela provisória requerida contra a Fazenda Pública aplicam-se os arts. 1º a 4º da Lei 8.437/1992 e o art. 7º, § 2º, da Lei 12.016/2009.",
+     "O art. 503, § 1º, aplica-se também aos processos iniciados antes da vigência do Código, por ser norma processual de aplicação imediata.",
+     "Havendo recolhimento de importância em dinheiro, ela será depositada em nome da parte ou do interessado, em conta especial movimentada por ordem do juiz."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a D. O art. 1.054 dispõe que o art. 503, § 1º, “somente se aplica aos processos iniciados após a vigência deste Código”. As demais reproduzem o texto: art. 1.057 (aplicação às “decisões transitadas em julgado após a entrada em vigor”), art. 1.059 (tutela provisória contra a Fazenda Pública e as normas citadas) e art. 1.058 (depósito “em nome da parte ou do interessado, em conta especial movimentada por ordem do juiz”).",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 1.054, 1.057, 1.058 e 1.059"
  }
 ];

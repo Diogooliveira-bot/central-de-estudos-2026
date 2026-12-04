@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 138 do CPC diz que o juiz ou o relator, \"considerando a relevância da matéria, a especificidade do tema objeto da demanda ou a repercussão social da controvérsia, poderá, por decisão irrecorrível, de ofício ou a requerimento das partes ou de quem pretenda manifestar-se, solicitar ou admitir a participação\" de pessoa natural ou jurídica, órgão ou entidade especializada, com representatividade adequada. Logo, a admissão pode ser de ofício e é irrecorrível (não cabe o agravo previsto para as demais intervenções de terceiros). O § 1º diz que a intervenção \"não implica alteração de competência nem autoriza a interposição de recursos, ressalvadas a oposição de embargos de declaração e a hipótese do § 3º\" (recurso contra a decisão que julga o incidente de resolução de demandas repetitivas). Por isso, o amicus não pode apelar da sentença. O § 2º diz que cabe ao juiz ou ao relator, na decisão que admitir a intervenção, \"definir os poderes do amicus curiae\".",
   "lawRef": "CPC (Lei 13.105/2015), art. 138, caput e §§ 1º a 3º (amicus curiae)"
+ },
+ {
+   "id": "cpc-m05-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre as hipóteses em que duas ou mais pessoas podem litigar em conjunto, ativa ou passivamente, no mesmo processo (art. 113 do CPC), julgue os itens.\n\nI. Quando entre elas houver comunhão de direitos ou de obrigações relativamente à lide.\nII. Quando entre as causas houver conexão pelo pedido ou pela causa de pedir.\nIII. Quando ocorrer afinidade de questões por ponto comum de fato ou de direito.\nIV. Quando houver identidade de partes, ainda que não exista comunhão de direitos, conexão nem afinidade de questões.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas I, II e III.",
+     "apenas II e IV.",
+     "apenas III e IV.",
+     "I, II, III e IV, simultaneamente."
+   ],
+   "answer": 1,
+   "explanation": "Os itens I, II e III reproduzem os incisos do art. 113: “comunhão de direitos ou de obrigações relativamente à lide”, “conexão pelo pedido ou pela causa de pedir” e “afinidade de questões por ponto comum de fato ou de direito”. O item IV é falso: a mera identidade de partes não consta do artigo, que só autoriza o litisconsórcio nessas três hipóteses.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 113, I, II e III"
+ },
+ {
+   "id": "cpc-m05-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre o litisconsórcio necessário e os direitos dos litisconsortes (arts. 114 e 118 do CPC), assinale a alternativa correta.",
+   "options": [
+     "O litisconsórcio será necessário sempre que houver mais de um autor ou mais de um réu na mesma relação jurídica, ainda que a lei nada disponha a respeito.",
+     "O litisconsórcio será necessário apenas por disposição expressa de lei, não podendo decorrer da natureza da relação jurídica controvertida.",
+     "Cada litisconsorte tem direito de promover o andamento do processo, mas somente o que tiver advogado próprio deve ser intimado dos atos.",
+     "O litisconsórcio será necessário por disposição de lei ou quando, pela natureza da relação jurídica, a eficácia da sentença depender da citação de todos os litisconsortes.",
+     "Para promover o andamento do processo é necessário o consenso de todos os litisconsortes, que serão intimados juntos na pessoa de um deles."
+   ],
+   "answer": 3,
+   "explanation": "O art. 114 dispõe: “O litisconsórcio será necessário por disposição de lei ou quando, pela natureza da relação jurídica controvertida, a eficácia da sentença depender da citação de todos que devam ser litisconsortes”. Duas fontes, portanto: a lei e a natureza da relação. O art. 118 afirma que “Cada litisconsorte tem o direito de promover o andamento do processo, e todos devem ser intimados dos respectivos atos”, sem exigir consenso nem limitar as intimações a quem tenha advogado próprio.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 114 e 118"
+ },
+ {
+   "id": "cpc-m05-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a assistência (arts. 119 a 124 do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "Se qualquer parte alegar que falta ao requerente interesse jurídico para intervir, o processo ficará suspenso até que o juiz decida o incidente.",
+     "A assistência será admitida em qualquer procedimento e em todos os graus de jurisdição, recebendo o assistente o processo no estado em que se encontre.",
+     "O terceiro juridicamente interessado em que a sentença seja favorável a uma das partes poderá intervir no processo para assisti-la.",
+     "O assistente simples atuará como auxiliar da parte principal, exercendo os mesmos poderes e sujeitando-se aos mesmos ônus processuais que o assistido.",
+     "Considera-se litisconsorte da parte principal o assistente, sempre que a sentença influir na relação jurídica entre ele e o adversário do assistido."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a primeira. O art. 120, parágrafo único, dispõe que, se qualquer parte alegar falta de interesse jurídico do requerente, “o juiz decidirá o incidente, sem suspensão do processo”. As demais seguem o texto: art. 119, caput e parágrafo único (“no estado em que se encontre”); art. 121, caput (“os mesmos poderes” e “os mesmos ônus”); art. 124 (assistente litisconsorcial quando a sentença influir na relação entre ele e o adversário do assistido).",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 119, caput e parágrafo único, 120, parágrafo único, 121, caput, e 124"
+ },
+ {
+   "id": "cpc-m05-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sendo revel ou, de qualquer outro modo, omisso o assistido, o art. 121, parágrafo único, do CPC determina que o assistente simples:",
+   "options": [
+     "será considerado seu litisconsorte, com poderes próprios e independentes da vontade do assistido.",
+     "deverá ser citado como réu para apresentar contestação no prazo de 15 dias.",
+     "ficará impedido de praticar atos no processo, que se suspende até a nomeação de curador especial.",
+     "não poderá praticar nenhum ato, pois seus poderes dependem da atuação do assistido.",
+     "será considerado seu substituto processual."
+   ],
+   "answer": 4,
+   "explanation": "A correta é a E. O art. 121, parágrafo único, dispõe: “Sendo revel ou, de qualquer outro modo, omisso o assistido, o assistente será considerado seu substituto processual”. A posição de litisconsorte é a do assistente litisconsorcial (art. 124: “sempre que a sentença influir na relação jurídica entre ele e o adversário do assistido”), e não decorre da revelia. As demais alternativas inventam citação como réu, suspensão com curador especial ou paralisia do assistente, o que o texto não prevê; o caput do art. 121 lhe dá “os mesmos poderes” do assistido.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 121, parágrafo único"
+ },
+ {
+   "id": "cpc-m05-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a denunciação da lide e as denunciações sucessivas (art. 125 do CPC), assinale a alternativa correta.",
+   "options": [
+     "A denunciação ao alienante imediato, para exercer os direitos da evicção, só pode ser promovida pelo réu, nunca pelo autor.",
+     "Admitem-se denunciações sucessivas sem limite, desde que cada denunciado promova a seguinte contra seu antecessor.",
+     "Admite-se uma única denunciação sucessiva, promovida pelo denunciado contra seu antecessor imediato na cadeia dominial ou quem seja responsável por indenizá-lo.",
+     "A denunciação, na evicção, é cabível contra o alienante mediato mais antigo da cadeia dominial, ainda que haja intermediários.",
+     "O denunciado sucessivo pode promover nova denunciação, hipótese em que o direito de regresso será exercido no mesmo processo."
+   ],
+   "answer": 2,
+   "explanation": "O art. 125, § 2º, diz: “Admite-se uma única denunciação sucessiva, promovida pelo denunciado, contra seu antecessor imediato na cadeia dominial ou quem seja responsável por indenizá-lo, não podendo o denunciado sucessivo promover nova denunciação, hipótese em que eventual direito de regresso será exercido por ação autônoma”. O caput admite a denunciação “promovida por qualquer das partes” e, no inciso I, ao “alienante imediato”, e não ao mediato.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 125, caput, I e § 2º"
+ },
+ {
+   "id": "cpc-m05-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre o momento e os efeitos da citação do denunciado na denunciação da lide (arts. 126 e 127 do CPC), é correto afirmar:",
+   "options": [
+     "sendo o denunciante réu, a citação do denunciado é requerida na réplica, podendo ele assumir a posição de litisconsorte do réu.",
+     "sendo o denunciante autor, a citação é requerida na petição inicial, e o denunciado poderá assumir a posição de litisconsorte do denunciante e acrescentar novos argumentos à inicial.",
+     "sendo o denunciante autor, a citação é requerida em 15 dias após a contestação, e o denunciado é tido como litisconsorte necessário do réu.",
+     "feita a denunciação pelo autor, o denunciado não pode acrescentar argumentos à petição inicial, restringindo-se a contestar o pedido regressivo.",
+     "feita a denunciação pelo autor, o réu é citado antes do denunciado, que só ingressa no processo depois de oferecida a contestação."
+   ],
+   "answer": 1,
+   "explanation": "O art. 126 manda requerer a citação do denunciado “na petição inicial, se o denunciante for autor, ou na contestação, se o denunciante for réu”. O art. 127 completa: feita a denunciação pelo autor, “o denunciado poderá assumir a posição de litisconsorte do denunciante e acrescentar novos argumentos à petição inicial, procedendo-se em seguida à citação do réu”. Assim, o denunciado é citado antes do réu, e não existe a figura de litisconsorte necessário do réu nem requerimento na réplica.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 126 e 127"
+ },
+ {
+   "id": "cpc-m05-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Feita a denunciação da lide pelo réu (art. 128 do CPC), julgue os itens.\n\nI. Se o denunciado contestar o pedido do autor, o processo prosseguirá tendo, na ação principal, denunciante e denunciado em litisconsórcio.\nII. Se o denunciado for revel, o denunciante pode deixar de prosseguir com sua defesa e abster-se de recorrer, restringindo sua atuação à ação regressiva.\nIII. Se o denunciado confessar os fatos alegados pelo autor, o denunciante deverá obrigatoriamente prosseguir com sua defesa.\nIV. Procedente o pedido principal, o autor pode requerer o cumprimento da sentença também contra o denunciado, nos limites da condenação deste na ação regressiva.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e III.",
+     "apenas III e IV.",
+     "apenas I, II e IV.",
+     "I, II, III e IV, todos corretos."
+   ],
+   "answer": 3,
+   "explanation": "Estão certos os itens I, II e IV, que reproduzem o art. 128, I, II e parágrafo único. O item III é falso: o inciso III diz que, se o denunciado confessar os fatos, “o denunciante poderá prosseguir com sua defesa ou, aderindo a tal reconhecimento, pedir apenas a procedência da ação de regresso”, ou seja, há duas opções, não uma obrigação.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 128, I, II, III e parágrafo único"
+ },
+ {
+   "id": "cpc-m05-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre as hipóteses de chamamento ao processo, requerido pelo réu (art. 130 do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "Do fiador, na ação em que o afiançado for réu.",
+     "Do afiançado, na ação em que o fiador for réu.",
+     "Dos demais fiadores, na ação proposta contra um ou alguns deles.",
+     "Dos demais devedores solidários, quando o credor exigir de um ou de alguns o pagamento da dívida comum.",
+     "Dos demais devedores solidários, desde que o chamamento seja requerido pelo réu na contestação."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a que inverte a posição de fiador e afiançado. O art. 130, I, admite o chamamento “do afiançado, na ação em que o fiador for réu”, e não o contrário. As demais correspondem ao texto: inciso II (“dos demais fiadores, na ação proposta contra um ou alguns deles”) e inciso III (devedores solidários). A última também está de acordo com o art. 131: o chamamento é requerido pelo réu na contestação.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 130, I, II e III; art. 131, caput"
+ },
+ {
+   "id": "cpc-m05-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o incidente de desconsideração da personalidade jurídica (arts. 133 a 136 do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "O pedido de desconsideração da personalidade jurídica observará os pressupostos previstos em lei.",
+     "O requerimento deve demonstrar o preenchimento dos pressupostos legais específicos para a desconsideração da personalidade jurídica.",
+     "A instauração do incidente será comunicada ao distribuidor somente depois de decidido o pedido, para as anotações devidas.",
+     "O incidente é cabível em todas as fases do processo de conhecimento, no cumprimento de sentença e na execução fundada em título extrajudicial.",
+     "Se a decisão do incidente for proferida pelo relator, cabe agravo interno."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a que adia a comunicação ao distribuidor. O art. 134, § 1º, determina: “A instauração do incidente será imediatamente comunicada ao distribuidor para as anotações devidas”. As demais estão certas: art. 133, § 1º (pressupostos previstos em lei), art. 134, § 4º (demonstração dos pressupostos legais específicos), art. 134, caput (todas as fases do conhecimento, cumprimento de sentença e execução de título extrajudicial) e art. 136, parágrafo único (agravo interno).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 133, § 1º; art. 134, caput, §§ 1º e 4º; art. 136, parágrafo único"
+ },
+ {
+   "id": "cpc-m05-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a assistência simples, após o trânsito em julgado da sentença no processo em que o assistente interveio (art. 123 do CPC), julgue os itens.\n\nI. O assistente pode, em processo posterior, discutir livremente a justiça da decisão.\nII. O assistente pode discutir a justiça da decisão se alegar e provar que, pelo estado em que recebeu o processo ou pelos atos do assistido, foi impedido de produzir provas suscetíveis de influir na sentença.\nIII. O assistente pode discutir a justiça da decisão se alegar e provar que desconhecia alegações ou provas das quais o assistido, por dolo ou culpa, não se valeu.\nIV. Nas hipóteses de II e III, cabe ao assistente alegar e provar o fato que invoca.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas I, III e IV.",
+     "apenas II e III.",
+     "I, II, III e IV, integralmente.",
+     "apenas II, III e IV."
+   ],
+   "answer": 4,
+   "explanation": "Estão certos os itens II, III e IV, que correspondem ao art. 123, incisos I e II, e à expressão “salvo se alegar e provar que”. O item I é falso: o caput veda ao assistente, em processo posterior, “discutir a justiça da decisão”, salvo nas duas exceções legais. A regra é, portanto, a proibição de rediscutir.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 123, caput, I e II"
  }
 ];

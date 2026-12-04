@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 109 do CPC diz: \"A alienação da coisa ou do direito litigioso por ato entre vivos, a título particular, não altera a legitimidade das partes\". O alienante continua no processo, agora defendendo direito que transferiu (legitimidade extraordinária). O § 1º diz que \"o adquirente ou cessionário não poderá ingressar em juízo, sucedendo o alienante ou cedente, sem que o consinta a parte contrária\", e o § 2º diz que ele \"poderá intervir no processo como assistente litisconsorcial do alienante ou cedente\". O § 3º diz que os efeitos da sentença se estendem ao adquirente. Por isso, não há sucessão automática nem por decisão do juiz contra a vontade do autor, não há extinção e a sentença atinge o adquirente.",
   "lawRef": "CPC (Lei 13.105/2015), art. 109, caput e §§ 1º a 3º (alienação da coisa litigiosa)"
+ },
+ {
+   "id": "cpc-m04-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a representação em juízo, ativa e passiva, prevista no art. 75 do CPC, assinale a alternativa INCORRETA.",
+   "options": [
+     "A massa falida é representada em juízo, ativa e passivamente, pelo administrador judicial.",
+     "A herança jacente ou vacante é representada em juízo, ativa e passivamente, por seu curador.",
+     "Os entes sem personalidade jurídica, como a sociedade irregular, são representados pelo sócio de maior participação.",
+     "A pessoa jurídica é representada por quem os atos constitutivos designarem ou, sem designação, por seus diretores.",
+     "O condomínio é representado em juízo, ativa e passivamente, pelo administrador ou síndico."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a que fala em sócio com maior participação. O art. 75, IX, determina que a sociedade e a associação irregulares e outros entes organizados sem personalidade jurídica sejam representados “pela pessoa a quem couber a administração de seus bens”. As demais correspondem ao texto: inciso V (“a massa falida, pelo administrador judicial”), inciso VI (herança jacente ou vacante, “por seu curador”), inciso VIII (atos constitutivos ou, na falta, diretores) e inciso XI (“pelo administrador ou síndico”).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 75, V, VI, VIII, IX e XI"
+ },
+ {
+   "id": "cpc-m04-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre as regras complementares de representação em juízo (art. 75, §§ 1º a 4º, do CPC), julgue os itens.\n\nI. Quando o inventariante for dativo, os sucessores do falecido serão intimados no processo no qual o espólio seja parte.\nII. A sociedade ou associação sem personalidade jurídica não poderá opor a irregularidade de sua constituição quando demandada.\nIII. O gerente de filial ou agência presume-se autorizado pela pessoa jurídica estrangeira a receber citação para qualquer processo.\nIV. Os Estados e o Distrito Federal só poderão ajustar compromisso recíproco para prática de ato processual por seus procuradores em favor de outro ente mediante lei específica de cada ente.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e IV.",
+     "apenas III e IV.",
+     "I, II, III e IV, todos eles.",
+     "apenas I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "Os itens I, II e III reproduzem o art. 75, §§ 1º, 2º e 3º (“O gerente de filial ou agência presume-se autorizado pela pessoa jurídica estrangeira a receber citação para qualquer processo”). O item IV é falso: o § 4º permite o compromisso recíproco “mediante convênio firmado pelas respectivas procuradorias”, e não exige lei específica.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 75, §§ 1º a 4º"
+ },
+ {
+   "id": "cpc-m04-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre os deveres das partes e a multa por ato atentatório à dignidade da justiça (art. 77 do CPC), julgue os itens.\n\nI. Quando o valor da causa for irrisório ou inestimável, a multa do § 2º poderá ser fixada em até 10 vezes o valor do salário-mínimo.\nII. Aos advogados públicos ou privados e aos membros da Defensoria Pública e do Ministério Público não se aplicam os §§ 2º a 5º, devendo a responsabilidade disciplinar ser apurada pelo respectivo órgão de classe ou corregedoria.\nIII. O representante judicial da parte não pode ser compelido a cumprir decisão em seu lugar.\nIV. A multa do § 2º só pode ser fixada quando não incidirem as multas dos arts. 523, § 1º, e 536, § 1º.\n\nEstão corretos:",
+   "options": [
+     "apenas I e IV.",
+     "apenas I, II e III.",
+     "apenas II e IV.",
+     "apenas III e IV.",
+     "I, II, III e IV, sem exceção."
+   ],
+   "answer": 1,
+   "explanation": "Estão certos os itens I (§ 5º), II (§ 6º) e III (§ 8º: “O representante judicial da parte não pode ser compelido a cumprir decisão em seu lugar”). O item IV é falso: o § 4º diz que a multa do § 2º “poderá ser fixada independentemente da incidência das previstas nos arts. 523, § 1º, e 536, § 1º”, ou seja, elas podem coexistir.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 77, §§ 4º, 5º, 6º e 8º"
+ },
+ {
+   "id": "cpc-m04-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre os direitos do advogado quanto aos autos (art. 107 do CPC), é correto afirmar:",
+   "options": [
+     "sendo comum o prazo, o procurador pode retirar os autos para cópias por 2 a 6 horas, sem ajuste e sem prejuízo do prazo.",
+     "sendo comum o prazo, o procurador pode retirar os autos por 24 horas para obter cópias, ficando o prazo comum suspenso nesse período.",
+     "o advogado pode requerer, como procurador, vista dos autos de qualquer processo, pelo prazo de 10 dias, prorrogável.",
+     "o advogado só pode examinar autos em cartório se tiver procuração, mesmo que o processo não esteja em segredo de justiça.",
+     "sendo comum o prazo, os procuradores podem retirar os autos apenas em conjunto, sendo vedada a retirada isolada, ainda que só para cópias."
+   ],
+   "answer": 0,
+   "explanation": "O art. 107, § 3º, prevê: “Na hipótese do § 2º, é lícito ao procurador retirar os autos para obtenção de cópias, pelo prazo de 2 (duas) a 6 (seis) horas, independentemente de ajuste e sem prejuízo da continuidade do prazo”. O inciso II fixa a vista em 5 dias (e não 10). O inciso I permite examinar autos “mesmo sem procuração”, salvo segredo de justiça. E o § 2º exige retirada em conjunto ou por ajuste apenas para a retirada comum, ressalvado o § 3º.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 107, I, II e §§ 2º a 4º"
+ },
+ {
+   "id": "cpc-m04-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a caução do autor que reside fora do Brasil (art. 83 do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "O autor que deixar de residir no país ao longo do processo prestará caução suficiente para custas e honorários da parte contrária, se não tiver imóveis no Brasil.",
+     "Não se exige a caução na reconvenção.",
+     "Não se exige a caução na execução fundada em título extrajudicial e no cumprimento de sentença.",
+     "A caução é dispensada do autor estrangeiro que resida fora do Brasil, mas é exigida do autor brasileiro que resida no exterior, se não tiver imóveis no Brasil.",
+     "Desfalcada a garantia, o interessado pode exigir reforço da caução, indicando a depreciação do bem dado em garantia e o reforço pretendido."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que distingue brasileiro e estrangeiro. O art. 83, caput, abrange “O autor, brasileiro ou estrangeiro, que residir fora do Brasil ou deixar de residir no país ao longo da tramitação de processo”, que prestará caução “se não tiver no Brasil bens imóveis que lhes assegurem o pagamento”. As dispensas do § 1º são o acordo ou tratado internacional, a execução de título extrajudicial, o cumprimento de sentença e a reconvenção. O § 2º trata do reforço da caução.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 83, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpc-m04-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Nas causas em que a Fazenda Pública for parte, a condenação ou o proveito econômico obtido está acima de 200 e até 2.000 salários-mínimos. Segundo o art. 85, § 3º, do CPC, os honorários serão fixados entre:",
+   "options": [
+     "o mínimo de 10 e o máximo de 20 por cento sobre o valor da condenação ou do proveito econômico.",
+     "o mínimo de 5 e o máximo de 8 por cento sobre o valor da condenação ou do proveito econômico.",
+     "o mínimo de 8 e o máximo de 10 por cento sobre o valor da condenação ou do proveito econômico.",
+     "o mínimo de 3 e o máximo de 5 por cento sobre o valor da condenação ou do proveito econômico.",
+     "o mínimo de 1 e o máximo de 3 por cento sobre o valor da condenação ou do proveito econômico."
+   ],
+   "answer": 2,
+   "explanation": "O art. 85, § 3º, II, fixa “mínimo de oito e máximo de dez por cento sobre o valor da condenação ou do proveito econômico obtido acima de 200 (duzentos) salários-mínimos até 2.000 (dois mil) salários-mínimos”. A faixa de 10 a 20% é a do inciso I (até 200); 5 a 8% é a do inciso III (até 20.000); 3 a 5% é a do inciso IV (até 100.000); e 1 a 3% é a do inciso V (acima de 100.000). O § 5º manda aplicar a faixa inicial e, no que a exceder, a subsequente.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 85, § 3º, I a V, e § 5º"
+ },
+ {
+   "id": "cpc-m04-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a distribuição das despesas e dos honorários entre os litigantes (arts. 86 e 87 do CPC), julgue os itens.\n\nI. Se cada litigante for, em parte, vencedor e vencido, as despesas serão suportadas integralmente pelo autor.\nII. Se um litigante sucumbir em parte mínima do pedido, o outro responderá, por inteiro, pelas despesas e pelos honorários.\nIII. Concorrendo diversos autores ou diversos réus, os vencidos respondem proporcionalmente pelas despesas e pelos honorários.\nIV. Se a sentença não distribuir expressamente entre os litisconsortes a responsabilidade proporcional, os vencidos responderão solidariamente pelas despesas e pelos honorários.\n\nEstão corretos:",
+   "options": [
+     "apenas II, III e IV.",
+     "apenas I e II.",
+     "apenas I, III e IV.",
+     "apenas III e IV.",
+     "I, II, III e IV, sem exceção."
+   ],
+   "answer": 0,
+   "explanation": "Estão certos os itens II (art. 86, parágrafo único), III (art. 87, caput) e IV (art. 87, § 2º: “os vencidos responderão solidariamente pelas despesas e pelos honorários”). O item I é falso: o art. 86, caput, determina que, sendo cada litigante em parte vencedor e vencido, as despesas sejam “proporcionalmente distribuídas entre eles”.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 86, caput e parágrafo único, e 87, caput, §§ 1º e 2º"
+ },
+ {
+   "id": "cpc-m04-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o adiantamento da remuneração do perito e do assistente técnico (art. 95 do CPC), é correto afirmar que:",
+   "options": [
+     "a remuneração do perito e a do assistente técnico serão adiantadas pelo autor em qualquer caso, cabendo ao vencido o ressarcimento ao final.",
+     "a remuneração do assistente técnico é paga ao final pelo vencido, e a do perito é adiantada pelo réu, ainda que a perícia tenha sido requerida pelo autor.",
+     "a remuneração do perito é sempre rateada entre as partes, mesmo que a perícia tenha sido requerida por apenas uma delas, e o assistente é pago pelo juízo.",
+     "a perícia determinada de ofício será adiantada integralmente pelo autor, e a requerida por ambas as partes, pelo réu, que depois cobra do autor.",
+     "cada parte adianta o assistente técnico que indicou; o perito é adiantado por quem requereu a perícia, ou rateado se de ofício ou requerida por ambas."
+   ],
+   "answer": 4,
+   "explanation": "O art. 95, caput, dispõe: “Cada parte adiantará a remuneração do assistente técnico que houver indicado, sendo a do perito adiantada pela parte que houver requerido a perícia ou rateada quando a perícia for determinada de ofício ou requerida por ambas as partes”. As demais alternativas alteram quem adianta ou em que hipótese ocorre o rateio. O § 1º permite ao juiz determinar que o responsável deposite em juízo o valor correspondente.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 95, caput e § 1º"
+ },
+ {
+   "id": "cpc-m04-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Deferida a gratuidade da justiça, a parte contrária quer impugnar o benefício. Segundo o art. 100 do CPC:",
+   "options": [
+     "pode impugnar apenas na contestação, e, se não o fizer, preclui o direito de questionar a gratuidade, ainda que o pedido seja superveniente.",
+     "pode impugnar na contestação, na réplica ou nas contrarrazões; se superveniente ou de terceiro, em petição simples em 15 dias.",
+     "pode impugnar em petição simples no prazo de 5 dias, devendo o processo ficar suspenso até a decisão sobre a impugnação.",
+     "deve interpor agravo de instrumento em 15 dias contra a decisão que deferiu o pedido, sob pena de preclusão.",
+     "pode impugnar a qualquer tempo, inclusive após a sentença, e, revogado o benefício por má-fé, a multa pode chegar ao dobro das despesas."
+   ],
+   "answer": 1,
+   "explanation": "O art. 100 prevê que, deferido o pedido, a parte contrária “poderá oferecer impugnação na contestação, na réplica, nas contrarrazões de recurso ou, nos casos de pedido superveniente ou formulado por terceiro, por meio de petição simples, a ser apresentada no prazo de 15 (quinze) dias, nos autos do próprio processo, sem suspensão de seu curso”. O parágrafo único fala em multa de “até o décuplo” do valor das despesas em caso de má-fé, e não o dobro.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 100, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m04-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o recurso e os efeitos da revogação da gratuidade da justiça (arts. 99, § 6º, 101 e 102 do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "O direito à gratuidade é pessoal e não se estende a litisconsorte ou a sucessor do beneficiário, salvo requerimento e deferimento expressos.",
+     "Contra a decisão que indeferir ou revogar a gratuidade cabe agravo de instrumento, exceto se a questão for resolvida na sentença, quando cabe apelação.",
+     "Confirmada a denegação ou revogação em recurso, o recorrente será intimado a recolher as custas em 5 dias, sob pena de não conhecimento do recurso.",
+     "Não efetuado o recolhimento após a revogação, o processo será extinto sem resolução do mérito em qualquer caso, seja o inadimplente o autor ou o réu.",
+     "Com o trânsito em julgado da decisão que revoga a gratuidade, a parte recolhe todas as despesas cujo adiantamento foi dispensado, inclusive as do recurso."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que fala em extinção em qualquer caso. O art. 102, parágrafo único, diz que, não efetuado o recolhimento, “o processo será extinto sem resolução de mérito, tratando-se do autor, e, nos demais casos, não poderá ser deferida a realização de nenhum ato ou diligência requerida pela parte enquanto não efetuado o depósito”. As demais reproduzem o art. 99, § 6º, o art. 101, caput e § 2º, e o art. 102, caput.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 99, § 6º; art. 101, caput e § 2º; art. 102, caput e parágrafo único"
  }
 ];

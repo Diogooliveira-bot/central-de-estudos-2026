@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 515, VII, do CPC diz que a sentença arbitral é título executivo judicial, mas o árbitro não tem poder para atos de coerção ou sub-rogação. O art. 516, III, diz que o cumprimento se efetua perante \"o juízo cível competente, quando se tratar de sentença penal condenatória, de sentença arbitral, de sentença estrangeira ou de acórdão proferido pelo Tribunal Marítimo\", e o parágrafo único permite ao exequente optar pelo juízo do domicílio atual do executado ou do local dos bens; não há foro exclusivo da sede da arbitragem. O art. 515, § 1º, diz que, nos casos dos incisos VI a IX, \"o devedor será citado no juízo cível para o cumprimento da sentença ou para a liquidação no prazo de 15 (quinze) dias\": há citação, e não intimação pelo advogado, porque não houve fase de conhecimento judicial. A homologação pelo STJ só é exigida para a sentença arbitral estrangeira.",
   "lawRef": "CPC (Lei 13.105/2015), arts. 515, VII e § 1º, e 516, III e parágrafo único"
+ },
+ {
+   "id": "cpc-m14-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre os títulos executivos judiciais do art. 515 do CPC, julgue os itens.\n\nI. O formal e a certidão de partilha são títulos executivos judiciais em relação a qualquer pessoa, inclusive a terceiros estranhos ao inventário.\nII. O crédito de auxiliar da justiça é título executivo judicial quando as custas, emolumentos ou honorários tiverem sido aprovados por decisão judicial.\nIII. A decisão homologatória de autocomposição extrajudicial de qualquer natureza é título executivo judicial.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas I e II.",
+     "Apenas II e III.",
+     "Apenas III.",
+     "Todos os itens estão corretos."
+   ],
+   "answer": 2,
+   "explanation": "Gabarito C. O art. 515 inclui entre os títulos executivos judiciais “IV - o formal e a certidão de partilha, exclusivamente em relação ao inventariante, aos herdeiros e aos sucessores a título singular ou universal” (item I errado, pois a eficácia é restrita), “V - o crédito de auxiliar da justiça, quando as custas, emolumentos ou honorários tiverem sido aprovados por decisão judicial” (item II correto) e “III - a decisão homologatória de autocomposição extrajudicial de qualquer natureza” (item III correto).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 515, III, IV e V"
+ },
+ {
+   "id": "cpc-m14-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre o protesto da decisão judicial transitada em julgado, assinale a alternativa correta, nos termos do art. 517 do CPC.",
+   "options": [
+     "Pode ser levada a protesto depois do prazo de pagamento voluntário do art. 523, e a certidão de teor deve ser fornecida em 3 dias.",
+     "Pode ser levada a protesto logo após o trânsito em julgado, sem necessidade de aguardar o prazo de pagamento voluntário do art. 523.",
+     "A certidão de teor da decisão deverá ser fornecida em 15 dias e indicará apenas o nome do exequente e do executado e o número do processo.",
+     "A requerimento do executado, o protesto será cancelado em 15 dias, contados do protocolo, desde que comprovada a satisfação integral da obrigação.",
+     "O executado que propôs ação rescisória contra a decisão exequenda não pode requerer anotação da propositura da ação à margem do título protestado."
+   ],
+   "answer": 0,
+   "explanation": "Gabarito A. O art. 517 permite o protesto da decisão transitada em julgado “depois de transcorrido o prazo para pagamento voluntário previsto no art. 523”, e o § 2º exige que a certidão de teor seja fornecida “no prazo de 3 (três) dias”, com nome e qualificação das partes, número do processo, valor da dívida e data de decurso do prazo. O § 3º autoriza o executado que propôs rescisória a requerer a anotação, a suas expensas, e o § 4º fixa o cancelamento em 3 dias, o que desmente B a E.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 517, caput e §§ 2º a 4º"
+ },
+ {
+   "id": "cpc-m14-autoral-13",
+   "origem": "autoral-ia",
+   "q": "No cumprimento provisório de sentença, a execução é modificada ou anulada apenas em parte por decisão posterior. Conforme o art. 520, II, III e § 4º, do CPC, assinale a alternativa correta.",
+   "options": [
+     "A execução fica sem efeito em sua totalidade, ainda que a modificação tenha atingido apenas parte da sentença.",
+     "A execução fica sem efeito apenas se o executado requerer, e os prejuízos serão apurados em ação própria.",
+     "A restituição ao estado anterior desfaz sempre a transferência de posse ou a alienação de propriedade já realizada.",
+     "Os eventuais prejuízos serão liquidados em ação autônoma, e a execução só perde o efeito após o trânsito em julgado.",
+     "Só na parte modificada ou anulada a execução fica sem efeito, e a restituição ao estado anterior não desfaz a posse ou a alienação já realizada, ressalvada a reparação dos prejuízos."
+   ],
+   "answer": 4,
+   "explanation": "Gabarito E. O art. 520, III, prevê que, se a sentença for “modificada ou anulada apenas em parte, somente nesta ficará sem efeito a execução”. O inciso II manda liquidar os prejuízos “nos mesmos autos” e o § 4º diz que a restituição ao estado anterior “não implica o desfazimento da transferência de posse ou da alienação de propriedade ou de outro direito real eventualmente já realizada, ressalvado, sempre, o direito à reparação dos prejuízos causados ao executado”. As demais alternativas contrariam esses dispositivos.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 520, II, III e § 4º"
+ },
+ {
+   "id": "cpc-m14-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre a dispensa da caução exigida para atos de cumprimento provisório (art. 520, IV), conforme o art. 521 do CPC.",
+   "options": [
+     "A caução poderá ser dispensada quando o crédito for de natureza alimentar, independentemente de sua origem.",
+     "A caução poderá ser dispensada quando o crédito for de natureza alimentar, desde que decorrente de ato ilícito.",
+     "A caução poderá ser dispensada quando o credor demonstrar situação de necessidade.",
+     "A exigência de caução será mantida quando da dispensa possa resultar manifesto risco de grave dano de difícil ou incerta reparação.",
+     "A caução poderá ser dispensada quando a sentença estiver em conformidade com acórdão proferido no julgamento de casos repetitivos."
+   ],
+   "answer": 1,
+   "explanation": "Gabarito B (a incorreta). O art. 521, I, dispensa a caução quando “o crédito for de natureza alimentar, independentemente de sua origem”, sem restringir aos alimentos decorrentes de ato ilícito. As demais alternativas reproduzem o inciso II (“o credor demonstrar situação de necessidade”), o inciso IV (conformidade com acórdão de casos repetitivos) e o parágrafo único (“a exigência de caução será mantida quando da dispensa possa resultar manifesto risco de grave dano de difícil ou incerta reparação”).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 521, I, II, IV e parágrafo único"
+ },
+ {
+   "id": "cpc-m14-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o demonstrativo do crédito no cumprimento definitivo, julgue os itens, conforme o art. 524 do CPC.\n\nI. Quando o valor apontado aparentemente exceder os limites da condenação, a execução será iniciada pelo valor pretendido, mas a penhora terá por base a importância que o juiz entender adequada.\nII. Para a verificação dos cálculos, o juiz poderá valer-se de contabilista do juízo, que terá o prazo máximo de 15 dias para efetuá-la, exceto se outro lhe for determinado.\nIII. Se o executado, sem justificativa, não apresentar no prazo designado os dados adicionais requisitados, reputar-se-ão corretos os cálculos do exequente apenas com base nos dados de que dispõe.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas II.",
+     "Apenas II e III.",
+     "Apenas I e III.",
+     "I, II e III."
+   ],
+   "answer": 3,
+   "explanation": "Gabarito D. O § 1º do art. 524 diz que a execução “será iniciada pelo valor pretendido, mas a penhora terá por base a importância que o juiz entender adequada” (item I correto). O § 5º determina que, não apresentados os dados adicionais pelo executado, sem justificativa, “reputar-se-ão corretos os cálculos apresentados pelo exequente” (item III correto). O item II erra no prazo: o § 2º concede ao contabilista “o prazo máximo de 30 (trinta) dias”, e não de 15.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 524, §§ 1º, 2º e 5º"
+ },
+ {
+   "id": "cpc-m14-autoral-16",
+   "origem": "autoral-ia",
+   "q": "O réu, antes de ser intimado para o cumprimento da sentença, deseja oferecer em pagamento o valor que entende devido. Segundo o art. 526 do CPC, assinale a alternativa correta.",
+   "options": [
+     "O autor será ouvido em 5 dias; sendo insuficiente o depósito, sobre a diferença incidirão multa de dez por cento e honorários também de dez por cento.",
+     "O autor será ouvido em 15 dias, e, concluindo o juiz pela insuficiência do depósito, sobre a diferença incidirá apenas a multa de dez por cento.",
+     "O autor será ouvido em 5 dias, e, havendo insuficiência, a multa será de dez por cento e os honorários de cinco por cento sobre a diferença.",
+     "Se o autor não se opuser, o juiz determinará o prosseguimento da execução pelo valor integral, com penhora e atos de expropriação.",
+     "A faculdade de oferecer o pagamento só existe depois de intimado o réu para cumprir a sentença, nos 15 dias do art. 523."
+   ],
+   "answer": 0,
+   "explanation": "Gabarito A. O art. 526 faculta ao réu, “antes de ser intimado para o cumprimento da sentença”, oferecer o valor que entender devido com memória discriminada do cálculo. O § 1º dá ao autor “o prazo de 5 (cinco) dias” para impugnar o valor, o § 2º impõe, sobre a diferença, “multa de dez por cento e honorários advocatícios, também fixados em dez por cento”, e o § 3º prevê que, não havendo oposição, “o juiz declarará satisfeita a obrigação e extinguirá o processo”. Por isso B, C, D e E estão erradas.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 526, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpc-m14-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o cumprimento de sentença que condene ao pagamento de prestação alimentícia, conforme o art. 528 do CPC.",
+   "options": [
+     "Se o executado não pagar ou a justificativa não for aceita, o juiz, além de mandar protestar o pronunciamento judicial, decretará a prisão pelo prazo de 1 (um) a 3 (três) meses.",
+     "Paga a prestação alimentícia, o juiz suspenderá o cumprimento da ordem de prisão.",
+     "Se o exequente optar por promover o cumprimento pelo rito da quantia certa, ainda assim será admissível a prisão do executado, cumulativamente.",
+     "O exequente pode promover o cumprimento no juízo de seu domicílio, além das opções do art. 516, parágrafo único.",
+     "Se o executado não efetuar o pagamento, não provar que o efetuou ou não justificar a impossibilidade, o juiz mandará protestar o pronunciamento judicial."
+   ],
+   "answer": 2,
+   "explanation": "Gabarito C (a incorreta). O art. 528, § 8º, afirma que, optando o exequente por promover o cumprimento “desde logo, nos termos do disposto neste Livro, Título II, Capítulo III, [...] não será admissível a prisão do executado”. Assim, a escolha pelo rito da quantia certa afasta a prisão. As demais alternativas reproduzem o § 3º (prisão de 1 a 3 meses), o § 6º (suspensão da ordem após o pagamento), o § 9º (juízo do domicílio do exequente) e o § 1º (protesto).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 528, §§ 1º, 3º, 6º, 8º e 9º"
+ },
+ {
+   "id": "cpc-m14-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Quando o executado for funcionário público, militar, diretor ou gerente de empresa ou empregado sujeito à legislação do trabalho, o exequente de alimentos poderá requerer o desconto em folha. Sobre o débito objeto de execução, conforme o art. 529, § 3º, do CPC, assinale a correta.",
+   "options": [
+     "O débito pode ser descontado dos rendimentos do executado, parcelado, desde que, somado à parcela devida, não ultrapasse trinta por cento de seus ganhos líquidos.",
+     "O débito só pode ser descontado dos rendimentos do executado se ele concordar expressamente com o parcelamento.",
+     "O desconto do débito vencido substitui o pagamento dos alimentos vincendos, que ficam suspensos até a quitação integral.",
+     "O desconto só pode ser determinado em relação aos alimentos vincendos, sendo vedado qualquer desconto do débito já vencido.",
+     "O débito pode ser descontado em parcelas, sem prejuízo dos vincendos, desde que, com a parcela devida, não ultrapasse cinquenta por cento dos ganhos líquidos."
+   ],
+   "answer": 4,
+   "explanation": "Gabarito E. O art. 529, § 3º, estabelece: “Sem prejuízo do pagamento dos alimentos vincendos, o débito objeto de execução pode ser descontado dos rendimentos ou rendas do executado, de forma parcelada, nos termos do caput deste artigo, contanto que, somado à parcela devida, não ultrapasse cinquenta por cento de seus ganhos líquidos”. As alternativas A a D alteram o percentual, exigem concordância, suspendem os vincendos ou proíbem o desconto do débito vencido, contrariando o texto.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 529, § 3º"
+ },
+ {
+   "id": "cpc-m14-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Quando a indenização por ato ilícito incluir prestação de alimentos, o art. 533 do CPC trata da constituição de capital. Julgue os itens.\n\nI. O capital, representado por imóveis, direitos reais sobre imóveis alienáveis, títulos da dívida pública ou aplicações em banco oficial, será inalienável e impenhorável enquanto durar a obrigação, constituindo patrimônio de afetação.\nII. O juiz poderá substituir a constituição do capital pela inclusão do exequente em folha de pagamento de pessoa jurídica de notória capacidade econômica ou, a requerimento do executado, por fiança bancária ou garantia real.\nIII. Sobrevindo modificação nas condições econômicas, a prestação é imutável, não podendo a parte requerer sua redução ou aumento.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas I e II.",
+     "Apenas III.",
+     "Apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "Gabarito B. O § 1º do art. 533 diz que o capital será “inalienável e impenhorável enquanto durar a obrigação do executado, além de constituir-se em patrimônio de afetação” (item I correto), e o § 2º admite substituí-lo pela inclusão em folha de pagamento ou, a requerimento do executado, por fiança bancária ou garantia real (item II correto). O item III contraria o § 3º: “Se sobrevier modificação nas condições econômicas, poderá a parte requerer, conforme as circunstâncias, redução ou aumento da prestação”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 533, §§ 1º, 2º e 3º"
+ },
+ {
+   "id": "cpc-m14-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o cumprimento de sentença que reconheça a obrigação de entregar coisa, assinale a alternativa correta, conforme o art. 538 do CPC.",
+   "options": [
+     "Não cumprida a obrigação, será expedido mandado de imissão na posse se a coisa for móvel e de busca e apreensão se for imóvel.",
+     "A existência de benfeitorias pode ser alegada pela primeira vez na impugnação ao cumprimento de sentença, de forma discriminada.",
+     "O direito de retenção por benfeitorias deve ser exercido na impugnação ao cumprimento da sentença, na fase de execução.",
+     "As benfeitorias devem ser alegadas na contestação, na fase de conhecimento, e o direito de retenção também deve ser exercido na contestação.",
+     "Ao procedimento de entrega de coisa não se aplicam, em nenhuma hipótese, as disposições sobre o cumprimento de obrigação de fazer ou de não fazer."
+   ],
+   "answer": 3,
+   "explanation": "Gabarito D. O art. 538, § 1º, exige que a existência de benfeitorias seja “alegada na fase de conhecimento, em contestação, de forma discriminada e com atribuição, sempre que possível e justificadamente, do respectivo valor”, e o § 2º que o direito de retenção “deve ser exercido na contestação, na fase de conhecimento”. O caput prevê mandado de busca e apreensão para coisa móvel e de imissão na posse para imóvel (A está invertida), e o § 3º aplica, no que couber, as regras das obrigações de fazer ou de não fazer (E errada).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 538, caput e §§ 1º a 3º"
  }
 ];

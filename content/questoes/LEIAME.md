@@ -54,3 +54,6 @@ Cada um dos 15 módulos de `civil` tem 20 questões: as 10 autorais originais e 
 
 ## Direito Processual Penal — série de letra da lei (dez/2026)
 Cada um dos 22 módulos de `cpp` tem 20 questões: as 10 autorais originais e 10 de letra da lei (ids `cpp-mNN-autoral-11` a `-20`), nível médio, sem jurisprudência nem doutrina. Ficaram de fora dispositivos suspensos, revogados ou arcaicos (ex.: juiz das garantias, arts. 3º-A a 3º-F).
+
+## Direito Processual Civil — série de letra da lei (dez/2026)
+Cada um dos 20 módulos de `cpc` tem 20 questões: as 10 autorais originais e 10 de letra da lei (ids `cpc-mNN-autoral-11` a `-20`), nível médio, sem jurisprudência nem doutrina. Ficaram de fora os trechos do CPC alterados pela Lei 15.484/2026 e dispositivos com notas de ADI/ADPF.

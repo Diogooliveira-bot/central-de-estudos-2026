@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 296 do CPC diz que \"a tutela provisória conserva sua eficácia na pendência do processo, mas pode, a qualquer tempo, ser revogada ou modificada\", e o parágrafo único diz: \"Salvo decisão judicial em contrário, a tutela provisória conservará a eficácia durante o período de suspensão do processo\". Por isso, o silêncio do juiz mantém a tutela, sem necessidade de renovação. O art. 295 diz que \"a tutela provisória requerida em caráter incidental independe do pagamento de custas\". O art. 297, parágrafo único, diz que a efetivação da tutela provisória observará as normas \"referentes ao cumprimento provisório da sentença, no que couber\", e não as do cumprimento definitivo. A vedação de atos durante a suspensão (art. 314) não retira a eficácia de decisão já proferida.",
   "lawRef": "CPC (Lei 13.105/2015), arts. 295, 296, parágrafo único, e 297, parágrafo único"
+ },
+ {
+   "id": "cpc-m09-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre as espécies e o momento da tutela provisória, segundo o art. 294 do CPC, analise as afirmativas.\n\nI. A tutela provisória pode fundamentar-se em urgência ou evidência.\nII. A tutela provisória de urgência, cautelar ou antecipada, pode ser concedida em caráter antecedente ou incidental.\nIII. A tutela provisória de evidência, cautelar ou antecipada, pode ser concedida em caráter antecedente ou incidental.\nIV. A tutela provisória fundamenta-se exclusivamente na urgência, sendo a evidência apenas hipótese de julgamento antecipado.\n\nEstão corretas:",
+   "options": [
+     "I, apenas.",
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, II e III, apenas.",
+     "III e IV, apenas."
+   ],
+   "answer": 1,
+   "explanation": "Os itens I e II reproduzem o art. 294: “A tutela provisória pode fundamentar-se em urgência ou evidência” (caput) e “A tutela provisória de urgência, cautelar ou antecipada, pode ser concedida em caráter antecedente ou incidental” (parágrafo único). O item III está errado porque as categorias cautelar e antecipada, com as formas antecedente e incidental, são do parágrafo único e se referem à tutela de urgência. O item IV nega a evidência como fundamento, contrariando o caput.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 294, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m09-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre o órgão perante o qual se requer a tutela provisória, de acordo com o art. 299 do CPC:",
+   "options": [
+     "quando antecedente, será requerida ao juízo do domicílio do autor, ainda que outro seja o competente para o pedido principal da causa.",
+     "nos recursos, será sempre requerida ao juízo de primeiro grau que proferiu a decisão recorrida, para posterior remessa ao tribunal.",
+     "nas ações de competência originária de tribunal, será requerida ao presidente do tribunal, salvo disposição especial em contrário.",
+     "quando antecedente, será requerida ao juízo competente para o pedido principal; nos recursos, ao órgão competente para o mérito.",
+     "será sempre requerida ao juízo da causa, não havendo distinção quando o pedido for antecedente ou formulado em tribunal."
+   ],
+   "answer": 3,
+   "explanation": "O art. 299 dispõe: “A tutela provisória será requerida ao juízo da causa e, quando antecedente, ao juízo competente para conhecer do pedido principal”. O parágrafo único completa: “Ressalvada disposição especial, na ação de competência originária de tribunal e nos recursos a tutela provisória será requerida ao órgão jurisdicional competente para apreciar o mérito”. Assim, o foro do domicílio do autor, o presidente do tribunal e o juízo de origem não são os critérios legais, e a regra distingue o pedido antecedente.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 299, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m09-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a responsabilidade pelos prejuízos causados pela efetivação da tutela de urgência, segundo o art. 302 do CPC, analise as afirmativas. A parte responde, independentemente da reparação por dano processual, se:\n\nI. obtida liminarmente a tutela em caráter antecedente, não fornecer os meios necessários para a citação do requerido no prazo de 5 (cinco) dias.\nII. obtida liminarmente a tutela em caráter antecedente, não fornecer os meios necessários para a citação do requerido no prazo de 10 (dez) dias.\nIII. ocorrer a cessação da eficácia da medida em qualquer hipótese legal.\nIV. o juiz acolher a alegação de decadência ou prescrição da pretensão do autor.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e IV, apenas.",
+     "I, III e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O item II está errado porque o prazo é de 5 dias. O art. 302 enumera, entre as hipóteses de responsabilidade: “II - obtida liminarmente a tutela em caráter antecedente, não fornecer os meios necessários para a citação do requerido no prazo de 5 (cinco) dias; III - ocorrer a cessação da eficácia da medida em qualquer hipótese legal; IV - o juiz acolher a alegação de decadência ou prescrição da pretensão do autor”. Corretos, portanto, I, III e IV.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 302, II a IV"
+ },
+ {
+   "id": "cpc-m09-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Na petição inicial limitada ao requerimento da tutela antecipada em caráter antecedente, o art. 303, §§ 4º e 5º, do CPC exige que o autor:",
+   "options": [
+     "indique o valor da causa, considerando o pedido de tutela final, e declare que pretende valer-se do benefício do caput.",
+     "indique o valor da causa apenas no aditamento, considerando somente o valor da tutela antecipada que foi requerida.",
+     "indique o valor da causa correspondente à tutela antecipada e recolha as custas complementares no aditamento da inicial.",
+     "dispense a indicação do valor da causa até o aditamento, bastando a exposição do perigo de dano ou do risco ao resultado útil.",
+     "requeira expressamente a estabilização da tutela, sob pena de indeferimento da petição inicial pelo juiz."
+   ],
+   "answer": 0,
+   "explanation": "O art. 303, § 4º, prevê que “o autor terá de indicar o valor da causa, que deve levar em consideração o pedido de tutela final”, e o § 5º acrescenta que “o autor indicará na petição inicial, ainda, que pretende valer-se do benefício previsto no caput deste artigo”. Já o § 3º torna incorreta a ideia de custas complementares: o aditamento dá-se “nos mesmos autos, sem incidência de novas custas processuais”. O pedido expresso de estabilização não é exigência do artigo.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 303, §§ 3º a 5º"
+ },
+ {
+   "id": "cpc-m09-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Na tutela cautelar requerida em caráter antecedente, o réu é citado e deixa de contestar o pedido. Segundo o art. 307 do CPC:",
+   "options": [
+     "os fatos alegados presumem-se aceitos como ocorridos pelo réu, e o juiz decidirá em 10 (dez) dias.",
+     "o juiz determinará a produção de provas de ofício, sendo vedada a presunção de veracidade dos fatos alegados.",
+     "os fatos alegados pelo autor presumir-se-ão aceitos pelo réu, e o juiz decidirá em 5 (cinco) dias.",
+     "o processo ficará suspenso até que o autor formule o pedido principal, no prazo de 30 (trinta) dias.",
+     "o juiz nomeará curador especial ao réu e abrirá novo prazo de 15 (quinze) dias para a contestação."
+   ],
+   "answer": 2,
+   "explanation": "O art. 307, caput, dispõe: “Não sendo contestado o pedido, os fatos alegados pelo autor presumir-se-ão aceitos pelo réu como ocorridos, caso em que o juiz decidirá dentro de 5 (cinco) dias”. O parágrafo único trata do caso inverso: “Contestado o pedido no prazo legal, observar-se-á o procedimento comum”. O prazo de 30 dias é o do pedido principal (art. 308), contado depois de efetivada a medida, e não gera suspensão nem novo prazo de defesa.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 307, caput e parágrafo único; art. 308"
+ },
+ {
+   "id": "cpc-m09-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a cessação da eficácia da tutela concedida em caráter antecedente, segundo o art. 309 do CPC, analise as afirmativas. Cessa a eficácia dessa tutela se:",
+   "options": [
+     "I, II e III, apenas.",
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 309 prevê: “Cessa a eficácia da tutela concedida em caráter antecedente, se: I - o autor não deduzir o pedido principal no prazo legal; II - não for efetivada dentro de 30 (trinta) dias; III - o juiz julgar improcedente o pedido principal formulado pelo autor ou extinguir o processo sem resolução de mérito”. A contestação sem indicação de provas não está entre as causas de cessação, porque o réu não perde a defesa por isso, de modo que o item IV é falso.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 309, I a III"
+ },
+ {
+   "id": "cpc-m09-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a tutela da evidência, assinale a alternativa INCORRETA, segundo o art. 311 do CPC.",
+   "options": [
+     "Será concedida independentemente da demonstração de perigo de dano ou de risco ao resultado útil do processo, nas hipóteses legais.",
+     "Cabe quando ficar caracterizado o abuso do direito de defesa ou o manifesto propósito protelatório da parte.",
+     "Cabe quando as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese firmada em julgamento de casos repetitivos ou em súmula vinculante.",
+     "Cabe, em pedido reipersecutório fundado em prova documental adequada de contrato de depósito, com ordem de entrega do objeto custodiado sem cominação de multa.",
+     "Cabe quando a petição inicial for instruída com prova documental suficiente dos fatos constitutivos do direito do autor, a que o réu não oponha prova capaz de gerar dúvida razoável."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa incorreta é a que afasta a multa na hipótese do depósito. O art. 311, III, prevê o “pedido reipersecutório fundado em prova documental adequada do contrato de depósito, caso em que será decretada a ordem de entrega do objeto custodiado, sob cominação de multa”. As demais conferem com o caput (“independentemente da demonstração de perigo de dano”) e com os incisos I (abuso do direito de defesa ou propósito protelatório), II (prova documental e tese em casos repetitivos ou súmula vinculante) e IV (prova documental suficiente sem prova do réu que gere dúvida razoável).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 311, caput e I a IV"
+ },
+ {
+   "id": "cpc-m09-autoral-18",
+   "origem": "autoral-ia",
+   "q": "A petição inicial da ação que visa à prestação de tutela cautelar em caráter antecedente indicará, nos termos do art. 305 do CPC:",
+   "options": [
+     "a lide e seu fundamento, o valor da causa, as provas a produzir e a indicação do pedido de tutela final.",
+     "a lide e seu fundamento, a exposição sumária do direito a assegurar e o perigo de dano ou o risco ao resultado útil.",
+     "a exposição da lide, do direito que se busca realizar e do perigo de dano, com a indicação do pedido de tutela final.",
+     "a lide e seu fundamento, o rol de provas a produzir e o pedido principal, sob pena de extinção do processo.",
+     "o direito que se objetiva assegurar e a caução oferecida, além do rol de testemunhas que serão ouvidas na justificação."
+   ],
+   "answer": 1,
+   "explanation": "O art. 305 estabelece que a inicial da cautelar antecedente “indicará a lide e seu fundamento, a exposição sumária do direito que se objetiva assegurar e o perigo de dano ou o risco ao resultado útil do processo”. A alternativa que menciona a indicação do pedido de tutela final descreve a inicial da tutela antecipada antecedente (art. 303, caput), e não a cautelar, cujo pedido principal vem depois, nos termos do art. 308. As demais incluem exigências que o art. 305 não faz.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 305, caput; art. 303, caput; art. 308"
+ },
+ {
+   "id": "cpc-m09-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Nos casos em que a urgência for contemporânea à propositura da ação, o art. 303, caput, do CPC permite que a petição inicial:",
+   "options": [
+     "limite-se ao requerimento da tutela antecipada, dispensada a indicação do pedido de tutela final e do valor da causa.",
+     "limite-se ao requerimento de tutela cautelar, indicando-se o pedido principal no prazo de 30 (trinta) dias.",
+     "limite-se à exposição do perigo de dano, dispensada a exposição da lide e do direito que se busca realizar.",
+     "traga somente o pedido de tutela final, deixando para o aditamento o requerimento da tutela antecipada.",
+     "limite-se ao requerimento da tutela antecipada e à indicação do pedido de tutela final, com exposição da lide e do perigo de dano."
+   ],
+   "answer": 4,
+   "explanation": "O art. 303, caput, prevê: “Nos casos em que a urgência for contemporânea à propositura da ação, a petição inicial pode limitar-se ao requerimento da tutela antecipada e à indicação do pedido de tutela final, com a exposição da lide, do direito que se busca realizar e do perigo de dano ou do risco ao resultado útil do processo”. O pedido de tutela final deve ser indicado, e o aditamento posterior (§ 1º, I) apenas complementa a argumentação e confirma esse pedido; não substitui o requerimento antecipado.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 303, caput e § 1º, I"
+ },
+ {
+   "id": "cpc-m09-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a efetivação e a motivação da tutela provisória, assinale a alternativa INCORRETA, segundo os arts. 297, 298, 302 e 303 do CPC.",
+   "options": [
+     "O juiz poderá determinar as medidas que considerar adequadas para efetivação da tutela provisória.",
+     "Na decisão que conceder, negar, modificar ou revogar a tutela provisória, o juiz motivará seu convencimento de modo claro e preciso.",
+     "O juiz motivará seu convencimento de modo claro e preciso apenas na decisão que conceder a tutela, dispensada a motivação ao negá-la.",
+     "A indenização pelo prejuízo da efetivação da tutela de urgência será liquidada, sempre que possível, nos autos em que a medida tiver sido concedida.",
+     "Concedida a tutela antecipada antecedente, o réu será citado e intimado para a audiência de conciliação ou de mediação na forma do art. 334."
+   ],
+   "answer": 2,
+   "explanation": "A alternativa incorreta restringe a motivação à decisão que concede a tutela. O art. 298 determina: “Na decisão que conceder, negar, modificar ou revogar a tutela provisória, o juiz motivará seu convencimento de modo claro e preciso”. As demais reproduzem a lei: art. 297, caput (“O juiz poderá determinar as medidas que considerar adequadas para efetivação da tutela provisória”); art. 302, parágrafo único (“A indenização será liquidada nos autos em que a medida tiver sido concedida, sempre que possível”); e art. 303, § 1º, II (“o réu será citado e intimado para a audiência de conciliação ou de mediação na forma do art. 334”).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 297, caput; art. 298; art. 302, parágrafo único; art. 303, § 1º, II"
  }
 ];

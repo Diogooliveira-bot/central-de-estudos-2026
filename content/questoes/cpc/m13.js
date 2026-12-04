@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 509 do CPC diz que, quando a sentença condenar ao pagamento de quantia ilíquida, a liquidação será feita, \"a requerimento do credor ou do devedor\": \"I - por arbitramento, quando determinado pela sentença, convencionado pelas partes ou exigido pela natureza do objeto da liquidação; II - pelo procedimento comum, quando houver necessidade de alegar e provar fato novo\". Como é preciso provar quais despesas ocorreram, aplica-se o procedimento comum, e o art. 511 diz que o juiz determinará a intimação do requerido, \"na pessoa de seu advogado ou da sociedade de advogados a que estiver vinculado, para, querendo, apresentar contestação no prazo de 15 (quinze) dias\". O art. 512 diz que a liquidação pode ser realizada \"na pendência de recurso\", em autos apartados. E o § 4º do art. 509 diz que \"na liquidação é vedado discutir de novo a lide ou modificar a sentença que a julgou\".",
   "lawRef": "CPC (Lei 13.105/2015), arts. 509, II e § 4º, 511 e 512"
+ },
+ {
+   "id": "cpc-m13-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o processo que ficou parado por mais de 1 ano por negligência das partes (art. 485, II) e suas consequências quanto às despesas (art. 485, § 2º), assinale a alternativa correta.",
+   "options": [
+     "Na extinção por inércia das partes, o autor será condenado ao pagamento das custas e dos honorários de advogado, integralmente e em qualquer caso.",
+     "No inciso II, as partes pagam proporcionalmente as custas; no inciso III (abandono), o autor responde pelas despesas e pelos honorários.",
+     "Tanto no inciso II quanto no inciso III, as partes pagarão proporcionalmente as custas, não havendo condenação em honorários de advogado.",
+     "Tanto no inciso II quanto no inciso III, o autor será condenado ao pagamento das despesas e dos honorários de advogado da parte contrária.",
+     "A paralisação relevante é de 30 dias, e as custas, nessa hipótese, ficam integralmente a cargo do réu, que deu causa à demora."
+   ],
+   "answer": 1,
+   "explanation": "Gabarito B. O art. 485, II, trata do processo que “ficar parado durante mais de 1 (um) ano por negligência das partes” e o inciso III, do autor que abandona a causa “por mais de 30 (trinta) dias”. O § 2º distingue as consequências: “quanto ao inciso II, as partes pagarão proporcionalmente as custas, e, quanto ao inciso III, o autor será condenado ao pagamento das despesas e dos honorários de advogado”. Por isso A, C e D uniformizam indevidamente o regime e E erra o prazo e o responsável.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 485, II, III e § 2º"
+ },
+ {
+   "id": "cpc-m13-autoral-12",
+   "origem": "autoral-ia",
+   "q": "O juiz conhecerá de ofício de certas matérias, em qualquer tempo e grau de jurisdição, enquanto não ocorrer o trânsito em julgado. Segundo o art. 485, § 3º, do CPC, essas matérias são as dos incisos:",
+   "options": [
+     "I, II, III e IV do art. 485.",
+     "II, III, IV e V do art. 485.",
+     "III, IV, V e VI do art. 485.",
+     "IV, V e VI do art. 485, apenas.",
+     "IV, V, VI e IX do art. 485."
+   ],
+   "answer": 4,
+   "explanation": "Gabarito E. O art. 485, § 3º, determina: “O juiz conhecerá de ofício da matéria constante dos incisos IV, V, VI e IX, em qualquer tempo e grau de jurisdição, enquanto não ocorrer o trânsito em julgado”. Correspondem à ausência de pressupostos processuais (IV), perempção, litispendência ou coisa julgada (V), ilegitimidade ou falta de interesse (VI) e intransmissibilidade da ação em caso de morte da parte (IX). A alternativa D omite o inciso IX e as demais incluem incisos que o parágrafo não menciona.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 485, § 3º"
+ },
+ {
+   "id": "cpc-m13-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Em decorrência do princípio da primazia da resolução do mérito, o art. 488 do CPC dispõe que, desde que possível, o juiz resolverá o mérito sempre que:",
+   "options": [
+     "o réu requerer, após a contestação, a resolução do mérito em lugar da extinção do processo.",
+     "o autor desistir da ação antes do saneamento, mesmo que o réu já tenha contestado.",
+     "a decisão for favorável à parte a quem aproveitaria eventual pronunciamento nos termos do art. 485.",
+     "as partes concordarem com o julgamento do mérito, ainda que a decisão seja desfavorável a quem se beneficiaria da extinção.",
+     "o réu for revel, independentemente do resultado do julgamento e da natureza do direito discutido."
+   ],
+   "answer": 2,
+   "explanation": "Gabarito C. O art. 488 prevê: “Desde que possível, o juiz resolverá o mérito sempre que a decisão for favorável à parte a quem aproveitaria eventual pronunciamento nos termos do art. 485”. Ou seja, se o réu venceria mesmo com a extinção sem mérito (por ilegitimidade, por exemplo), é melhor julgar o mérito a seu favor. Nenhuma das demais hipóteses está no dispositivo, que não depende de requerimento nem de concordância das partes.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 488"
+ },
+ {
+   "id": "cpc-m13-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre os elementos essenciais da sentença, conforme o art. 489, I a III, do CPC, julgue os itens.\n\nI. O relatório conterá os nomes das partes, a identificação do caso, com a suma do pedido e da contestação, e o registro das principais ocorrências havidas no andamento do processo.\nII. Nos fundamentos, o juiz analisará apenas as questões de direito, sendo dispensada a análise das questões de fato.\nIII. No dispositivo, o juiz resolverá as questões acessórias que as partes lhe submeterem.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas I.",
+     "Apenas II.",
+     "Apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 0,
+   "explanation": "Gabarito A. O art. 489 define como elementos essenciais: “I - o relatório, que conterá os nomes das partes, a identificação do caso, com a suma do pedido e da contestação, e o registro das principais ocorrências havidas no andamento do processo; II - os fundamentos, em que o juiz analisará as questões de fato e de direito; III - o dispositivo, em que o juiz resolverá as questões principais que as partes lhe submeterem”. Os itens I e II reproduzem o texto; o item III está errado ao trocar “principais” por “acessórias”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 489, I, II e III"
+ },
+ {
+   "id": "cpc-m13-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Na ação relativa à obrigação de pagar quantia, ainda que formulado pedido genérico, o art. 491 do CPC determina o conteúdo da decisão. Assinale a alternativa correta.",
+   "options": [
+     "A decisão sempre se limitará a reconhecer o dever de pagar, deixando a extensão da obrigação para a fase de liquidação.",
+     "A decisão definirá a extensão da obrigação, o índice de correção, a taxa de juros e o termo inicial de ambos, sem tratar da capitalização dos juros.",
+     "A decisão definirá desde logo a extensão da obrigação, salvo se o réu requerer a liquidação por arbitramento antes da sentença.",
+     "Define desde logo a extensão da obrigação e os consectários, salvo se o montante for indeterminável de modo definitivo ou a apuração exigir prova demorada ou muito dispendiosa.",
+     "O dispositivo se aplica à sentença, mas não quando o acórdão alterar a sentença, caso em que a liquidação será sempre indispensável."
+   ],
+   "answer": 3,
+   "explanation": "Gabarito D. O art. 491 manda que a decisão defina “desde logo a extensão da obrigação, o índice de correção monetária, a taxa de juros, o termo inicial de ambos e a periodicidade da capitalização dos juros, se for o caso”, salvo quando “I - não for possível determinar, de modo definitivo, o montante devido; II - a apuração do valor devido depender da produção de prova de realização demorada ou excessivamente dispendiosa, assim reconhecida na sentença”. O § 2º acrescenta que a regra “também se aplica quando o acórdão alterar a sentença”, o que afasta E.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 491, caput, I, II e §§ 1º e 2º"
+ },
+ {
+   "id": "cpc-m13-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre os limites da decisão e o fato superveniente, julgue os itens, conforme os arts. 492 e 493 do CPC.\n\nI. O fato constitutivo, modificativo ou extintivo do direito surgido depois da propositura da ação só pode ser considerado pelo juiz a requerimento da parte.\nII. Se constatar de ofício o fato novo, o juiz ouvirá as partes sobre ele antes de decidir.\nIII. A decisão deve ser certa, ainda que resolva relação jurídica condicional.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas II.",
+     "Apenas II e III.",
+     "Apenas I e III.",
+     "I, II e III."
+   ],
+   "answer": 2,
+   "explanation": "Gabarito C. O art. 493 diz que o fato superveniente que influir no julgamento do mérito será tomado em consideração pelo juiz “de ofício ou a requerimento da parte”, o que torna o item I errado. O parágrafo único completa: “Se constatar de ofício o fato novo, o juiz ouvirá as partes sobre ele antes de decidir” (item II correto). O art. 492, parágrafo único, estabelece que “a decisão deve ser certa, ainda que resolva relação jurídica condicional” (item III correto).",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 492, parágrafo único, e 493, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m13-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre a alteração da sentença já publicada, conforme o art. 494 do CPC.",
+   "options": [
+     "O juiz pode alterá-la, de ofício, para corrigir inexatidões materiais.",
+     "O juiz pode alterá-la, a requerimento da parte, para corrigir erros de cálculo.",
+     "O juiz pode alterá-la por meio de embargos de declaração.",
+     "Publicada a sentença, o juiz só poderá alterá-la nas hipóteses expressamente previstas no art. 494.",
+     "O juiz pode alterá-la para reapreciar o mérito, a requerimento da parte, enquanto não esgotado o prazo para a apelação."
+   ],
+   "answer": 4,
+   "explanation": "Gabarito E (a incorreta). O art. 494 dispõe que, “publicada a sentença, o juiz só poderá alterá-la: I - para corrigir-lhe, de ofício ou a requerimento da parte, inexatidões materiais ou erros de cálculo; II - por meio de embargos de declaração”. Não há previsão de reexame do mérito pelo próprio juiz em razão do prazo da apelação, de modo que a alternativa E contraria o texto, ao passo que A a D o reproduzem.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 494, I e II"
+ },
+ {
+   "id": "cpc-m13-autoral-18",
+   "origem": "autoral-ia",
+   "q": "A remessa necessária não se aplica quando a sentença estiver fundada em determinadas fontes, segundo o art. 496, § 4º, do CPC. Assinale a alternativa INCORRETA.",
+   "options": [
+     "Súmula de qualquer tribunal, inclusive de tribunal de justiça ou regional federal.",
+     "Acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento de recursos repetitivos.",
+     "Entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência.",
+     "Entendimento coincidente com orientação vinculante firmada no âmbito administrativo do próprio ente público, consolidada em manifestação, parecer ou súmula administrativa.",
+     "Súmula de tribunal superior."
+   ],
+   "answer": 0,
+   "explanation": "Gabarito A (a incorreta). O art. 496, § 4º, afasta a remessa necessária quando a sentença estiver fundada em “I - súmula de tribunal superior; II - acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento de recursos repetitivos; III - entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência; IV - entendimento coincidente com orientação vinculante firmada no âmbito administrativo do próprio ente público”. A alternativa A amplia o inciso I para súmulas de qualquer tribunal.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 496, § 4º, I a IV"
+ },
+ {
+   "id": "cpc-m13-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a coisa julgada e a preclusão, julgue os itens, conforme os arts. 505 a 508 do CPC.\n\nI. Nenhum juiz decidirá novamente as questões já decididas relativas à mesma lide, salvo, na relação de trato continuado, se sobreveio modificação apenas no estado de fato.\nII. A sentença faz coisa julgada às partes entre as quais é dada, podendo prejudicar terceiros.\nIII. Transitada em julgado a decisão de mérito, consideram-se deduzidas e repelidas todas as alegações e defesas que a parte poderia opor tanto ao acolhimento quanto à rejeição do pedido.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas II.",
+     "Apenas I e II.",
+     "Apenas III.",
+     "I, II e III."
+   ],
+   "answer": 3,
+   "explanation": "Gabarito D. O art. 505, I, admite nova decisão se, em relação de trato continuado, “sobreveio modificação no estado de fato ou de direito”, e não apenas de fato (item I errado). O art. 506 diz que a sentença faz coisa julgada às partes, “não prejudicando terceiros” (item II errado). O art. 508 prevê que, transitada em julgado a decisão de mérito, “considerar-se-ão deduzidas e repelidas todas as alegações e as defesas que a parte poderia opor tanto ao acolhimento quanto à rejeição do pedido” (item III correto).",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 505, I, 506 e 508"
+ },
+ {
+   "id": "cpc-m13-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a liquidação de sentença, assinale a alternativa correta, de acordo com o art. 509 do CPC.",
+   "options": [
+     "A liquidação só pode ser iniciada a requerimento do credor, sendo vedado ao devedor requerê-la.",
+     "Havendo parte líquida e outra ilíquida, o credor pode executar a primeira e, em autos apartados, liquidar a segunda.",
+     "Quando a apuração do valor depender apenas de cálculo aritmético, o credor deve primeiro promover a liquidação por arbitramento.",
+     "O programa de atualização financeira será desenvolvido e colocado à disposição dos interessados pelo Superior Tribunal de Justiça.",
+     "A liquidação pelo procedimento comum é cabível sempre que a sentença for genérica, ainda que não haja fato novo a alegar e provar."
+   ],
+   "answer": 1,
+   "explanation": "Gabarito B. O art. 509, § 1º, prevê: “Quando na sentença houver uma parte líquida e outra ilíquida, ao credor é lícito promover simultaneamente a execução daquela e, em autos apartados, a liquidação desta”. O caput admite o requerimento “do credor ou do devedor” (A errada). O § 2º permite ao credor promover desde logo o cumprimento quando bastar “cálculo aritmético” (C errada) e o § 3º atribui ao Conselho Nacional de Justiça o programa de atualização financeira (D errada). O inciso II exige “necessidade de alegar e provar fato novo” (E errada).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 509, caput, II e §§ 1º a 3º"
  }
 ];

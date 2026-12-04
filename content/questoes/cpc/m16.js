@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 910, caput, do CPC diz: \"Na execução fundada em título extrajudicial, a Fazenda Pública será citada para opor embargos em 30 (trinta) dias\". O § 2º diz que, \"nos embargos, a Fazenda Pública poderá alegar qualquer matéria que lhe seria lícito deduzir como defesa no processo de conhecimento\", pois o título não passou por contraditório judicial; a limitação do art. 535 vale para o título judicial. O § 1º diz que, não opostos embargos ou transitada em julgado a decisão que os rejeitar, expede-se precatório ou requisição de pequeno valor, observado o art. 100 da Constituição Federal; bens públicos não são penhorados. O prazo não é dobrado, pois o art. 183, § 2º, diz que o prazo em dobro não se aplica quando a lei estabelecer prazo próprio para o ente público. A Súmula 279 do STJ diz que é cabível execução por título extrajudicial contra a Fazenda Pública.",
   "lawRef": "CPC (Lei 13.105/2015), arts. 183, § 2º, e 910; Constituição Federal, art. 100; Súmula 279 do STJ"
+ },
+ {
+   "id": "cpc-m16-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a desistência da execução pelo exequente, nos termos do art. 775 do CPC, julgue os itens.\n\nI. O exequente pode desistir de toda a execução ou de apenas alguma medida executiva.\nII. Se a desistência for da execução, serão extintos a impugnação e os embargos que versarem apenas sobre questões processuais, pagando o exequente custas e honorários.\nIII. Nos demais casos, a extinção dependerá da concordância do impugnante ou do embargante.\nIV. A desistência depende sempre da concordância do executado, ainda que ele não tenha sido citado.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e III.",
+     "apenas I, II e III.",
+     "apenas I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Os itens I a III reproduzem o art. 775: “O exequente tem o direito de desistir de toda a execução ou de apenas alguma medida executiva”, e, no parágrafo único, I, “serão extintos a impugnação e os embargos que versarem apenas sobre questões processuais, pagando o exequente as custas processuais e os honorários advocatícios”; II, “nos demais casos, a extinção dependerá da concordância do impugnante ou do embargante”. O item IV é falso: a lei condiciona a extinção nos demais casos à concordância do impugnante ou do embargante, e não à anuência do executado em todos os casos, muito menos quando ainda não foi citado.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 775, caput e parágrafo único, I e II"
+ },
+ {
+   "id": "cpc-m16-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Em execução de título extrajudicial que tem por objeto obrigação alternativa, cuja escolha cabe ao devedor, o CPC determina que ele seja citado para exercer a opção e realizar a prestação em certo prazo, se outro não houver sido fixado em lei ou em contrato. Esse prazo e a consequência de o devedor não exercer a opção são:",
+   "options": [
+     "10 dias; devolve-se a opção ao credor.",
+     "15 dias; devolve-se a opção ao credor.",
+     "10 dias; a escolha é feita pelo juiz, por sorteio.",
+     "5 dias; devolve-se a opção ao credor.",
+     "10 dias; a execução é extinta sem resolução do mérito."
+   ],
+   "answer": 0,
+   "explanation": "O art. 800, caput, diz: “Nas obrigações alternativas, quando a escolha couber ao devedor, esse será citado para exercer a opção e realizar a prestação dentro de 10 (dez) dias, se outro prazo não lhe foi determinado em lei ou em contrato”. O § 1º completa: “Devolver-se-á ao credor a opção, se o devedor não a exercer no prazo determinado”. Por isso erram as alternativas de 15 ou 5 dias e as que atribuem a escolha ao juiz ou preveem extinção do processo, soluções que o texto não traz. Quando a escolha cabe ao credor, o § 2º manda indicá-la na petição inicial.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 800, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpc-m16-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Na execução para a entrega de coisa certa fundada em título extrajudicial (arts. 806 a 808 do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "O devedor será citado para, em 15 dias, satisfazer a obrigação de entregar a coisa.",
+     "Ao despachar a inicial, o juiz pode fixar multa por dia de atraso, com valor sujeito a alteração se insuficiente ou excessivo.",
+     "Do mandado de citação constará ordem de imissão na posse ou de busca e apreensão, conforme o bem seja imóvel ou móvel.",
+     "Entregue a coisa, lavra-se o termo e a obrigação é tida por satisfeita, seguindo a execução por frutos ou prejuízos, se houver.",
+     "Alienada a coisa quando já litigiosa, o mandado é expedido contra o terceiro adquirente, que será ouvido antes de depositá-la."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a que diz que o terceiro adquirente é ouvido antes de depositar a coisa. O art. 808 diz: “Alienada a coisa quando já litigiosa, será expedido mandado contra o terceiro adquirente, que somente será ouvido após depositá-la”. As demais repetem o texto: art. 806, caput (“em 15 (quinze) dias, satisfazer a obrigação”), § 1º (multa “sujeito a alteração, caso se revele insuficiente ou excessivo”) e § 2º (ordem para “imissão na posse ou busca e apreensão”); e art. 807 (“será lavrado o termo respectivo e considerada satisfeita a obrigação”).",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 806, caput e §§ 1º e 2º, 807 e 808"
+ },
+ {
+   "id": "cpc-m16-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 779 do CPC, a execução pode ser promovida contra diversos sujeitos. Assinale a alternativa que NÃO corresponde a uma das hipóteses previstas.",
+   "options": [
+     "o espólio, os herdeiros ou os sucessores do devedor.",
+     "o novo devedor que assumiu a obrigação, ainda que sem o consentimento do credor.",
+     "o fiador do débito constante em título extrajudicial.",
+     "o responsável titular do bem vinculado por garantia real ao pagamento do débito.",
+     "o responsável tributário, assim definido em lei."
+   ],
+   "answer": 1,
+   "explanation": "O art. 779, III, admite a execução contra “o novo devedor que assumiu, com o consentimento do credor, a obrigação resultante do título executivo”. Sem esse consentimento, a assunção não alcança o credor e a hipótese legal não se verifica; por isso a alternativa é a que não corresponde ao texto. As demais estão no artigo: II (“o espólio, os herdeiros ou os sucessores do devedor”), IV (“o fiador do débito constante em título extrajudicial”), V (“o responsável titular do bem vinculado por garantia real ao pagamento do débito”) e VI (“o responsável tributário, assim definido em lei”).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 779, II a VI"
+ },
+ {
+   "id": "cpc-m16-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a inclusão do nome do executado em cadastros de inadimplentes durante a execução, nos termos do art. 782, §§ 3º a 5º, do CPC, assinale a alternativa correta.",
+   "options": [
+     "A inclusão é determinada de ofício pelo juiz e só é cancelada após o trânsito em julgado da sentença que extinguir a execução.",
+     "A medida é vedada no cumprimento definitivo de título judicial, sendo restrita à execução de título extrajudicial.",
+     "O cancelamento exige pagamento integral da dívida, não bastando a garantia da execução por penhora ou por caução.",
+     "A inscrição é cancelada de imediato se houver pagamento, se a execução for garantida ou se for extinta por outro motivo.",
+     "A inclusão depende de citação por edital e do decurso de 30 dias sem que o executado pague."
+   ],
+   "answer": 3,
+   "explanation": "O art. 782, § 3º, diz: “A requerimento da parte, o juiz pode determinar a inclusão do nome do executado em cadastros de inadimplentes”. O § 4º diz: “A inscrição será cancelada imediatamente se for efetuado o pagamento, se for garantida a execução ou se a execução for extinta por qualquer outro motivo”. O § 5º estende a regra à “execução definitiva de título judicial”. Logo, erram as alternativas que falam em inclusão de ofício, vedação no cumprimento definitivo, cancelamento só com pagamento integral e exigência de edital ou prazo de 30 dias, nada disso previsto.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 782, §§ 3º a 5º"
+ },
+ {
+   "id": "cpc-m16-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Ao propor a execução por quantia certa, o exequente deve instruir a inicial com demonstrativo do débito atualizado. Segundo o parágrafo único do art. 798 do CPC, julgue os itens quanto ao que o demonstrativo deve conter.\n\nI. O índice de correção monetária adotado.\nII. O nome do perito contábil responsável pelo cálculo.\nIII. Os termos inicial e final de incidência do índice de correção monetária e da taxa de juros utilizados.\nIV. A periodicidade da capitalização dos juros, se for o caso.\n\nEstão corretos:",
+   "options": [
+     "apenas I e III.",
+     "apenas I, III e IV.",
+     "apenas II e IV.",
+     "apenas I, II e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 798, parágrafo único, diz que o demonstrativo do débito deverá conter: “I - o índice de correção monetária adotado; II - a taxa de juros aplicada; III - os termos inicial e final de incidência do índice de correção monetária e da taxa de juros utilizados; IV - a periodicidade da capitalização dos juros, se for o caso; V - a especificação de desconto obrigatório realizado”. Assim, os itens I, III e IV estão corretos. O item II é inventado: a lei não exige identificar nenhum perito contábil, pois o demonstrativo é elaborado pelo próprio exequente.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 798, I, b, e parágrafo único, I a V"
+ },
+ {
+   "id": "cpc-m16-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Imóvel gravado por hipoteca é penhorado, e o exequente não requer a intimação do credor hipotecário. O imóvel vai a leilão e é alienado. Segundo o CPC, a alienação é:",
+   "options": [
+     "nula de pleno direito, devendo ser desconstituída de ofício pelo juiz da execução.",
+     "eficaz perante todos, mas o credor hipotecário perde a preferência sobre o preço.",
+     "anulável, se o credor hipotecário ajuizar ação anulatória no prazo de um ano.",
+     "eficaz, pois a intimação do credor hipotecário só se exige na penhora de bem móvel.",
+     "ineficaz em relação ao credor hipotecário que não foi intimado."
+   ],
+   "answer": 4,
+   "explanation": "O art. 799, I, atribui ao exequente o dever de “requerer a intimação do credor pignoratício, hipotecário, anticrético ou fiduciário, quando a penhora recair sobre bens gravados por penhor, hipoteca, anticrese ou alienação fiduciária”. E o art. 804, caput, diz: “A alienação de bem gravado por penhor, hipoteca ou anticrese será ineficaz em relação ao credor pignoratício, hipotecário ou anticrético não intimado”. A sanção é a ineficácia perante o credor não intimado, e não nulidade, anulabilidade em prazo próprio ou perda de preferência; e a intimação vale para a penhora de bens gravados em geral, não só móveis.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 799, I, e 804, caput"
+ },
+ {
+   "id": "cpc-m16-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Na execução de obrigação de fazer, o terceiro contratado para realizar a prestação à custa do executado não a realiza no prazo. Quanto aos prazos do CPC para essa situação e para o direito de preferência do exequente, assinale a alternativa correta.",
+   "options": [
+     "A preferência do exequente para executar a obra sob sua direção é exercida em 5 dias, após aprovada a proposta do terceiro.",
+     "O exequente tem 5 dias para pedir que o juiz o autorize a concluir a prestação, à custa do contratante inadimplente, após o prazo.",
+     "Ouvido o contratante em 5 dias, o juiz manda avaliar o custo das despesas necessárias e o condena a pagá-lo ao exequente.",
+     "A preferência do exequente só prevalece se ele oferecer proposta de valor inferior à do terceiro contratado, em qualquer caso.",
+     "A preferência deve ser exercida em 10 dias, contados da citação do executado para cumprir a obrigação de fazer."
+   ],
+   "answer": 0,
+   "explanation": "O art. 820, parágrafo único, diz: “O direito de preferência deverá ser exercido no prazo de 5 (cinco) dias, após aprovada a proposta do terceiro”, e o caput dá ao exequente preferência “em igualdade de condições de oferta”. Já o art. 819 diz que, se o terceiro não realizar a prestação no prazo ou o fizer de modo incompleto ou defeituoso, o exequente poderá requerer “no prazo de 15 (quinze) dias” que o juiz o autorize a concluí-la ou repará-la à custa do contratante, e o parágrafo único manda ouvir o contratante “no prazo de 15 (quinze) dias”. As demais alternativas trocam esses prazos ou o requisito da igualdade de condições.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 819, caput e parágrafo único, e 820, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m16-autoral-19",
+   "origem": "autoral-ia",
+   "q": "A respeito da execução de título extrajudicial que contenha obrigação alimentar (arts. 911 e 912 do CPC), assinale a alternativa correta.",
+   "options": [
+     "O executado é citado para, em 5 dias, pagar apenas as parcelas vencidas antes do início da execução, sem incluir as que vencerem depois, e provar o pagamento.",
+     "O desconto em folha de pagamento só pode ser requerido contra o executado que seja servidor público ou militar de carreira.",
+     "O desconto em folha começa a partir da segunda remuneração posterior ao protocolo do ofício ao empregador do executado.",
+     "O executado é citado para, em 3 dias, pagar as parcelas anteriores e as vencidas no curso da execução, provar o pagamento ou justificar a impossibilidade.",
+     "O ofício ao empregador é expedido só depois de o executado ser citado e deixar de pagar no prazo legal da citação."
+   ],
+   "answer": 3,
+   "explanation": "O art. 911, caput, diz que o juiz mandará citar o executado “para, em 3 (três) dias, efetuar o pagamento das parcelas anteriores ao início da execução e das que se vencerem no seu curso, provar que o fez ou justificar a impossibilidade de fazê-lo”. O art. 912 admite o desconto contra “funcionário público, militar, diretor ou gerente de empresa, bem como empregado sujeito à legislação do trabalho”, e o § 1º manda oficiar “ao despachar a inicial”, com desconto “a partir da primeira remuneração posterior do executado, a contar do protocolo do ofício”. Por isso erram as demais, que trocam prazo, abrangência, início do desconto ou momento do ofício.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 911, caput, e 912, caput e § 1º"
+ },
+ {
+   "id": "cpc-m16-autoral-20",
+   "origem": "autoral-ia",
+   "q": "A execução fundada em título extrajudicial será processada perante o juízo competente, observado o art. 781 do CPC. Julgue os itens.\n\nI. Só pode ser proposta no foro de domicílio do executado, mesmo que haja foro de eleição no título.\nII. Tendo o executado mais de um domicílio, pode ser demandado no foro de qualquer deles.\nIII. Sendo incerto ou desconhecido o domicílio do executado, pode ser proposta onde ele for encontrado ou no foro de domicílio do exequente.\nIV. Havendo mais de um devedor com domicílios diferentes, a execução será proposta no foro de qualquer deles, à escolha do exequente.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas I, II e III.",
+     "apenas II, III e IV.",
+     "apenas I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 781, I, diz que a execução “poderá ser proposta no foro de domicílio do executado, de eleição constante do título ou, ainda, de situação dos bens a ela sujeitos”; logo, o item I, que restringe ao domicílio do executado, é falso. Os demais repetem o artigo: II (“tendo mais de um domicílio, o executado poderá ser demandado no foro de qualquer deles”), III (“sendo incerto ou desconhecido o domicílio do executado, a execução poderá ser proposta no lugar onde for encontrado ou no foro de domicílio do exequente”) e IV (“havendo mais de um devedor, com diferentes domicílios, a execução será proposta no foro de qualquer deles, à escolha do exequente”).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 781, I a IV"
  }
 ];

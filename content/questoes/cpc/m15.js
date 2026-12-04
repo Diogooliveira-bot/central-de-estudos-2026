@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 85, § 11, do CPC diz que o tribunal, ao julgar recurso, majorará os honorários fixados anteriormente, levando em conta o trabalho adicional realizado em grau recursal, observados os limites dos §§ 2º e 3º. No Tema 1.059, o STJ fixou que a majoração \"pressupõe que o recurso tenha sido integralmente desprovido ou não conhecido pelo tribunal, monocraticamente ou pelo órgão colegiado competente\" e que não se aplica \"em caso de provimento total ou parcial do recurso, ainda que mínima a alteração do resultado do julgamento e limitada a consectários da condenação\". Alterar só o termo dos juros é provimento parcial, o que afasta a majoração. A decisão monocrática também pode majorar, e não há distinção entre autor e réu recorrente.",
   "lawRef": "CPC (Lei 13.105/2015), art. 85, § 11; Tema 1.059 do STJ (honorários recursais)"
+ },
+ {
+   "id": "cpc-m15-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o que os juízes e os tribunais observarão, segundo o art. 927 do CPC, julgue os itens.\n\nI. Os acórdãos em incidente de assunção de competência ou de resolução de demandas repetitivas e em julgamento de recursos extraordinário e especial repetitivos.\nII. Os enunciados de súmula vinculante.\nIII. As decisões do Supremo Tribunal Federal em controle concentrado ou difuso de constitucionalidade.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas I e II.",
+     "Apenas II.",
+     "Apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "Gabarito B. O art. 927 manda observar “I - as decisões do Supremo Tribunal Federal em controle concentrado de constitucionalidade; II - os enunciados de súmula vinculante; III - os acórdãos em incidente de assunção de competência ou de resolução de demandas repetitivas e em julgamento de recursos extraordinário e especial repetitivos”. Os itens I e II reproduzem os incisos III e II. O item III está errado: o inciso I fala apenas em controle concentrado, e não em controle difuso. (A inclusão do inciso III-A pela Lei 15.484/2026 não altera os incisos I a III.)",
+   "lawRef": "CPC (Lei 13.105/2015), art. 927, I, II e III"
+ },
+ {
+   "id": "cpc-m15-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre as regras do art. 927 do CPC, relativas à observância de decisões vinculantes e à publicidade dos precedentes.",
+   "options": [
+     "Os juízes e os tribunais observarão o disposto no art. 10 e no art. 489, § 1º, quando decidirem com fundamento no art. 927.",
+     "A alteração de tese adotada em enunciado de súmula ou em julgamento de casos repetitivos poderá ser precedida de audiências públicas e da participação de pessoas, órgãos ou entidades que possam contribuir.",
+     "Os juízes e os tribunais observarão a orientação do plenário ou do órgão especial aos quais estiverem vinculados.",
+     "Os tribunais darão publicidade a seus precedentes, organizando-os por data de julgamento e divulgando-os obrigatoriamente em diário oficial impresso.",
+     "Os juízes e os tribunais observarão os enunciados das súmulas do Supremo Tribunal Federal em matéria constitucional e do Superior Tribunal de Justiça em matéria infraconstitucional."
+   ],
+   "answer": 3,
+   "explanation": "Gabarito D (a incorreta). O art. 927, § 5º, determina: “Os tribunais darão publicidade a seus precedentes, organizando-os por questão jurídica decidida e divulgando-os, preferencialmente, na rede mundial de computadores”. Não há exigência de organização por data nem de divulgação obrigatória em diário impresso. As demais alternativas reproduzem o § 1º, o § 2º, o inciso V e o inciso IV do mesmo artigo.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 927, IV, V e §§ 1º, 2º e 5º"
+ },
+ {
+   "id": "cpc-m15-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Para os fins do CPC, o art. 928 define o que se considera julgamento de casos repetitivos. Assinale a alternativa que o descreve corretamente.",
+   "options": [
+     "É a decisão proferida em incidente de resolução de demandas repetitivas e em recursos especial e extraordinário repetitivos, sobre direito material ou processual.",
+     "É a decisão proferida em incidente de resolução de demandas repetitivas, em incidente de assunção de competência e em recursos especial e extraordinário repetitivos.",
+     "É a decisão proferida em incidente de resolução de demandas repetitivas e em recursos repetitivos, com objeto exclusivamente em questão de direito material.",
+     "É a decisão proferida apenas em recursos especial e extraordinário repetitivos, com objeto em questão de direito material ou processual.",
+     "É a decisão proferida em incidente de resolução de demandas repetitivas e em recursos repetitivos, com objeto restrito a questão de direito processual."
+   ],
+   "answer": 0,
+   "explanation": "Gabarito A. O art. 928 considera julgamento de casos repetitivos “a decisão proferida em: I - incidente de resolução de demandas repetitivas; II - recursos especial e extraordinário repetitivos”, e o parágrafo único esclarece que ele “tem por objeto questão de direito material ou processual”. O incidente de assunção de competência não integra esse conceito (B), e o objeto não se limita ao direito material (C) nem ao processual (E); D exclui o incidente de resolução de demandas repetitivas.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 928, I, II e parágrafo único"
+ },
+ {
+   "id": "cpc-m15-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o recurso interposto por terceiro prejudicado, assinale a alternativa correta, conforme o art. 996 do CPC.",
+   "options": [
+     "O terceiro prejudicado só pode recorrer se já tiver ingressado no processo como assistente de uma das partes, em qualquer de suas fases.",
+     "Cumpre ao terceiro demonstrar apenas que sofrerá prejuízo econômico de fato, ainda que a decisão não atinja direito de que seja titular.",
+     "Cumpre ao terceiro demonstrar a possibilidade de a decisão atingir direito de que se afirme titular ou que possa discutir em juízo como substituto processual.",
+     "Cumpre ao terceiro demonstrar que a decisão atingirá direito de que seja titular, sendo-lhe vedado invocar a condição de substituto processual, ainda que seja legitimado.",
+     "O terceiro prejudicado não tem legitimidade para recorrer, cabendo o recurso somente à parte vencida e ao Ministério Público, como parte ou fiscal."
+   ],
+   "answer": 2,
+   "explanation": "Gabarito C. O art. 996 admite o recurso da parte vencida, do terceiro prejudicado e do Ministério Público, e o parágrafo único dispõe: “Cumpre ao terceiro demonstrar a possibilidade de a decisão sobre a relação jurídica submetida à apreciação judicial atingir direito de que se afirme titular ou que possa discutir em juízo como substituto processual”. A exige ingresso prévio como assistente, B se contenta com prejuízo de fato, D proíbe a substituição processual e E nega a legitimidade do terceiro, o que contraria o caput.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 996, parágrafo único"
+ },
+ {
+   "id": "cpc-m15-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o preparo dos recursos, julgue os itens, conforme o art. 1.007 do CPC.\n\nI. São dispensados de preparo, inclusive porte de remessa e de retorno, os recursos interpostos pelo Ministério Público, pela União, pelo Distrito Federal, pelos Estados, pelos Municípios e respectivas autarquias, e pelos que gozam de isenção legal.\nII. A insuficiência no valor do preparo implicará deserção se o recorrente, intimado na pessoa de seu advogado, não vier a supri-lo no prazo de 15 dias.\nIII. O recorrente que não comprovar o preparo no ato de interposição será intimado para recolhê-lo em dobro, sob pena de deserção, sendo vedada a complementação se houver insuficiência parcial no recolhimento em dobro.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas II.",
+     "Apenas III.",
+     "Apenas II e III.",
+     "Apenas I e III."
+   ],
+   "answer": 4,
+   "explanation": "Gabarito E. O art. 1.007, § 1º, dispensa de preparo os recursos do Ministério Público, da União, dos Estados, do Distrito Federal, dos Municípios, de suas autarquias e dos que gozam de isenção legal (item I correto). O § 4º manda intimar o recorrente para o “recolhimento em dobro” e o § 5º veda a “complementação se houver insuficiência parcial do preparo” no recolhimento em dobro (item III correto). O item II erra o prazo: o § 2º fala em suprir “no prazo de 5 (cinco) dias”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 1.007, §§ 1º, 2º, 4º e 5º"
+ },
+ {
+   "id": "cpc-m15-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Recebido o agravo de instrumento no tribunal e distribuído imediatamente, assinale a alternativa correta quanto ao procedimento, conforme os arts. 1.019 e 1.020 do CPC.",
+   "options": [
+     "O relator, em 15 dias, atribuirá efeito suspensivo ao recurso, se for o caso, e ordenará a intimação do agravado para responder em 5 dias.",
+     "O relator, em 5 dias, poderá atribuir efeito suspensivo ou deferir antecipação de tutela recursal e ordenará a intimação do agravado para responder em 15 dias.",
+     "O relator, em 10 dias, decidirá o pedido de efeito suspensivo, e o agravado responderá em 10 dias, sendo o Ministério Público ouvido em 5 dias.",
+     "O relator solicitará dia para julgamento em prazo não superior a 3 meses da intimação do agravado, e o agravado responderá em 15 dias.",
+     "O efeito suspensivo e a antecipação de tutela recursal só podem ser concedidos pelo órgão colegiado, e nunca pelo relator isoladamente."
+   ],
+   "answer": 1,
+   "explanation": "Gabarito B. O art. 1.019 determina que o relator, “no prazo de 5 (cinco) dias”, poderá “atribuir efeito suspensivo ao recurso ou deferir, em antecipação de tutela, total ou parcialmente, a pretensão recursal”, e ordenará a intimação do agravado para que responda “no prazo de 15 (quinze) dias”. O art. 1.020 acrescenta que o relator solicitará dia para julgamento “em prazo não superior a 1 (um) mês da intimação do agravado”. Portanto os prazos de A, C e D, e a restrição ao colegiado de E, estão errados.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 1.019, I e II, e 1.020"
+ },
+ {
+   "id": "cpc-m15-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o agravo interno, conforme o art. 1.021 do CPC.",
+   "options": [
+     "Se declarado manifestamente inadmissível ou improcedente por unanimidade, o agravante será condenado a multa de dois a dez por cento do valor da causa.",
+     "Na petição de agravo interno, o recorrente impugnará especificadamente os fundamentos da decisão agravada.",
+     "O relator intimará o agravado para manifestar-se no prazo de 15 dias, e, não havendo retratação, levará o agravo a julgamento pelo órgão colegiado.",
+     "É vedado ao relator limitar-se à reprodução dos fundamentos da decisão agravada para julgar improcedente o agravo interno.",
+     "A interposição de qualquer outro recurso fica condicionada ao depósito prévio da multa, salvo a Fazenda Pública e o beneficiário de gratuidade, que pagarão ao final."
+   ],
+   "answer": 0,
+   "explanation": "Gabarito A (a incorreta). O art. 1.021, § 4º, prevê que, declarado o agravo interno “manifestamente inadmissível ou improcedente em votação unânime”, o colegiado condenará o agravante a pagar multa “fixada entre um e cinco por cento do valor atualizado da causa”, e não entre dois e dez por cento. As demais alternativas reproduzem o § 1º, o § 2º (15 dias), o § 3º e o § 5º.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 1.021, §§ 1º a 5º"
+ },
+ {
+   "id": "cpc-m15-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre os embargos de declaração, julgue os itens, conforme os arts. 1.023 e 1.024 do CPC.\n\nI. Os embargos serão opostos no prazo de 10 dias, em petição dirigida ao juiz, e se sujeitam a preparo.\nII. O juiz intimará o embargado para, querendo, manifestar-se no prazo de 5 dias, caso o eventual acolhimento dos embargos implique a modificação da decisão embargada.\nIII. Quando opostos contra decisão de relator ou outra decisão unipessoal proferida em tribunal, o órgão prolator da decisão embargada os decidirá monocraticamente.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas I e II.",
+     "Apenas I e III.",
+     "Apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 3,
+   "explanation": "Gabarito D. O art. 1.023 estabelece que os embargos serão opostos “no prazo de 5 (cinco) dias” e “não se sujeitam a preparo”, o que torna o item I errado. O § 2º do mesmo artigo manda intimar o embargado para manifestar-se “no prazo de 5 (cinco) dias” se o acolhimento modificar a decisão (item II correto). O art. 1.024, § 2º, determina que, contra decisão unipessoal em tribunal, “o órgão prolator da decisão embargada decidi-los-á monocraticamente” (item III correto).",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 1.023, caput e § 2º, e 1.024, § 2º"
+ },
+ {
+   "id": "cpc-m15-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Em primeiro grau, o autor deseja desistir da ação por ser idêntica a questão à resolvida em recurso representativo da controvérsia. Segundo o art. 1.040, §§ 1º a 3º, do CPC, assinale a alternativa correta.",
+   "options": [
+     "A desistência é possível antes da sentença, mas exige consentimento do réu se já houver contestação, sob pena de nulidade.",
+     "Se a desistência ocorrer antes de oferecida contestação, a parte pagará as custas, ficando isenta apenas dos honorários de sucumbência.",
+     "A desistência pode ser apresentada até o trânsito em julgado da sentença, independentemente do momento processual em que se encontre a ação.",
+     "A desistência só é permitida depois de oferecida a contestação, quando já se pode aferir a identidade com a questão resolvida no recurso repetitivo.",
+     "Pode desistir antes da sentença; antes da contestação, fica isenta de custas e honorários, e não precisa do consentimento do réu, mesmo contestada a ação."
+   ],
+   "answer": 4,
+   "explanation": "Gabarito E. O art. 1.040, § 1º, permite desistir da ação em primeiro grau “antes de proferida a sentença, se a questão nela discutida for idêntica à resolvida pelo recurso representativo da controvérsia”. O § 2º isenta de custas e de honorários de sucumbência quando a desistência ocorre “antes de oferecida contestação”, e o § 3º afirma que ela “independe de consentimento do réu, ainda que apresentada contestação”. Logo A a D contrariam o texto.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 1.040, §§ 1º a 3º"
+ },
+ {
+   "id": "cpc-m15-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o procedimento e os efeitos dos embargos de divergência, assinale a alternativa correta, conforme o art. 1.044 do CPC.",
+   "options": [
+     "Segue o procedimento do CPC para a apelação, e não o fixado no regimento interno do respectivo tribunal superior.",
+     "A interposição no Superior Tribunal de Justiça não afeta o prazo para o recurso extraordinário, que continua a correr normalmente.",
+     "A interposição no Superior Tribunal de Justiça interrompe o prazo para interposição de recurso extraordinário por qualquer das partes.",
+     "A interposição no Superior Tribunal de Justiça interrompe o prazo para recurso extraordinário apenas da parte que embargou, e não o da parte contrária.",
+     "Desprovidos os embargos, o recurso extraordinário da outra parte, interposto antes, só será julgado se ratificado em 15 dias."
+   ],
+   "answer": 2,
+   "explanation": "Gabarito C. O art. 1.044 manda observar, nos embargos de divergência, “o procedimento estabelecido no regimento interno do respectivo tribunal superior” (A errada). O § 1º dispõe: “A interposição de embargos de divergência no Superior Tribunal de Justiça interrompe o prazo para interposição de recurso extraordinário por qualquer das partes” (B e D erradas). O § 2º diz que, desprovidos os embargos ou não alterada a conclusão, o recurso extraordinário interposto pela outra parte antes da publicação “será processado e julgado independentemente de ratificação” (E errada).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 1.044, caput e §§ 1º e 2º"
  }
 ];

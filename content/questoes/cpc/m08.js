@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 282, § 2º, do CPC diz: \"Quando puder decidir o mérito a favor da parte a quem aproveite a decretação da nulidade, o juiz não a pronunciará nem mandará repetir o ato ou suprir-lhe a falta\". O vício prejudicou o réu, mas a sentença lhe será favorável, de modo que repetir o ato seria inútil. O § 1º do mesmo artigo reforça que \"o ato não será repetido nem sua falta será suprida quando não prejudicar a parte\" (sem prejuízo não há nulidade). O art. 280, que diz que citações e intimações feitas sem observância das prescrições legais são nulas, deve ser lido com os arts. 282 e 283. Além disso, o art. 281 diz que, anulado o ato, ficam sem efeito apenas os subsequentes \"que dele dependam\", e não os independentes. A preclusão do art. 278 (alegação na primeira oportunidade de falar nos autos) não é o fundamento aqui, pois o juiz pode aproveitar o processo de ofício.",
   "lawRef": "CPC (Lei 13.105/2015), art. 282, §§ 1º e 2º; arts. 278, 280 e 281"
+ },
+ {
+   "id": "cpc-m08-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a citação de quem é mentalmente incapaz ou está impossibilitado de recebê-la, segundo o art. 245 do CPC, analise as afirmativas.\n\nI. Não se fará citação quando se verificar que o citando é mentalmente incapaz ou está impossibilitado de recebê-la.\nII. Para examinar o citando, o juiz nomeará médico, que apresentará laudo no prazo de 10 (dez) dias.\nIII. Dispensa-se a nomeação do médico se pessoa da família apresentar declaração do médico do citando que ateste a incapacidade deste.\nIV. Reconhecida a impossibilidade, o juiz nomeará curador ao citando, restringindo a nomeação à causa, e a citação será feita na pessoa do curador.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e III, apenas."
+   ],
+   "answer": 2,
+   "explanation": "O item II está errado: o art. 245, § 2º, dá ao médico nomeado o prazo de 5 (cinco) dias: “Para examinar o citando, o juiz nomeará médico, que apresentará laudo no prazo de 5 (cinco) dias”. Estão corretos o caput (“Não se fará citação quando se verificar que o citando é mentalmente incapaz ou está impossibilitado de recebê-la”), o § 3º (dispensa da nomeação se pessoa da família apresentar declaração médica da incapacidade) e os §§ 4º e 5º (curador restrito à causa, que será citado e defenderá os interesses do citando).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 245, caput e §§ 2º a 5º"
+ },
+ {
+   "id": "cpc-m08-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Em condomínio edilício com controle de acesso, foi deferida a citação do réu pelo correio, e a carta foi entregue ao funcionário da portaria responsável pelo recebimento de correspondência. Segundo o art. 248, § 4º, do CPC:",
+   "options": [
+     "a entrega só é válida se o citando tiver autorizado previamente a portaria por escrito, e o funcionário não pode recusar a carta.",
+     "é inválida a entrega a funcionário da portaria, devendo a carta ser entregue pessoalmente ao citando ou ao síndico do condomínio.",
+     "a entrega é válida, e o funcionário da portaria não pode recusar-se a recebê-la em nenhuma hipótese prevista em regulamento.",
+     "a entrega é válida apenas se feita na presença de duas testemunhas, podendo o funcionário recusá-la sem qualquer declaração.",
+     "é válida a entrega à portaria, que poderá recusá-la se o funcionário declarar, por escrito, que o destinatário está ausente."
+   ],
+   "answer": 4,
+   "explanation": "O art. 248, § 4º, estabelece: “Nos condomínios edilícios ou nos loteamentos com controle de acesso, será válida a entrega do mandado a funcionário da portaria responsável pelo recebimento de correspondência, que, entretanto, poderá recusar o recebimento, se declarar, por escrito, sob as penas da lei, que o destinatário da correspondência está ausente”. A regra, portanto, valida a entrega à portaria, mas admite a recusa condicionada a declaração escrita; não exige testemunhas nem autorização prévia do citando.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 248, § 4º"
+ },
+ {
+   "id": "cpc-m08-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 250 do CPC, o mandado que o oficial de justiça tiver de cumprir conterá determinados elementos. Assinale a alternativa INCORRETA.",
+   "options": [
+     "O mandado conterá a assinatura do juiz da causa, dispensada a do escrivão ou chefe de secretaria.",
+     "O mandado conterá os nomes do autor e do citando e seus respectivos domicílios ou residências.",
+     "O mandado conterá a finalidade da citação, com a menção do prazo para contestar, sob pena de revelia, ou para embargar.",
+     "O mandado conterá, se for o caso, a intimação do citando para comparecer, com advogado ou defensor público, à audiência de conciliação ou de mediação.",
+     "O mandado conterá a cópia da petição inicial, do despacho ou da decisão que deferir tutela provisória."
+   ],
+   "answer": 0,
+   "explanation": "O art. 250, VI, exige “a assinatura do escrivão ou do chefe de secretaria e a declaração de que o subscreve por ordem do juiz”; não se dispensa essa assinatura nem se exige a do juiz, e por isso a primeira alternativa é a incorreta. As demais reproduzem os incisos I (nomes e domicílios), II (finalidade, prazo para contestar sob pena de revelia ou para embargar), IV (intimação para a audiência de conciliação ou mediação, acompanhado de advogado ou defensor público) e V (cópia da inicial e da decisão que deferir tutela provisória).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 250, I a VI"
+ },
+ {
+   "id": "cpc-m08-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Quanto à devolução da carta precatória cumprida, o art. 268 do CPC determina que ela será devolvida ao juízo de origem no prazo de:",
+   "options": [
+     "5 (cinco) dias, mediante traslado das peças principais, pagas as custas pela parte.",
+     "15 (quinze) dias, independentemente de traslado, pagas as custas pela parte interessada.",
+     "10 (dez) dias, mediante traslado das peças, ficando as custas a cargo do juízo deprecante.",
+     "10 (dez) dias, independentemente de traslado, pagas as custas pela parte.",
+     "30 (trinta) dias, independentemente de traslado, ficando as custas a cargo do juízo deprecado."
+   ],
+   "answer": 3,
+   "explanation": "O art. 268 dispõe: “Cumprida a carta, será devolvida ao juízo de origem no prazo de 10 (dez) dias, independentemente de traslado, pagas as custas pela parte”. Estão erradas as alternativas que alteram o prazo (5, 15 ou 30 dias), que exigem traslado ou que transferem as custas aos juízos deprecante ou deprecado. Não se confunda esse prazo de devolução com o prazo para cumprimento, que é fixado pelo juiz em todas as cartas, nos termos do art. 261, “atendendo à facilidade das comunicações e à natureza da diligência”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 268; art. 261, caput"
+ },
+ {
+   "id": "cpc-m08-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a citação por edital, segundo o art. 256 do CPC, analise as afirmativas.\n\nI. Considera-se inacessível, para efeito de citação por edital, o país que recusar o cumprimento de carta rogatória.\nII. No caso de ser inacessível o lugar em que se encontrar o réu, a notícia de sua citação será divulgada também pelo rádio, se na comarca houver emissora de radiodifusão.\nIII. O réu será considerado em local ignorado ou incerto se infrutíferas as tentativas de sua localização, inclusive mediante requisição de informações sobre seu endereço nos cadastros de órgãos públicos ou de concessionárias de serviços públicos.\nIV. A divulgação pelo rádio, no caso de lugar inacessível, é obrigatória ainda que na comarca não haja emissora de radiodifusão.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e III, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 256 traz as regras dos itens I a III: § 1º (“Considera-se inacessível, para efeito de citação por edital, o país que recusar o cumprimento de carta rogatória”), § 2º (divulgação “também pelo rádio, se na comarca houver emissora de radiodifusão”) e § 3º (local ignorado ou incerto se “infrutíferas as tentativas de sua localização”). O item IV erra porque a divulgação pelo rádio só se faz se houver emissora na comarca, ou seja, não é obrigatória quando ela inexiste.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 256, §§ 1º a 3º"
+ },
+ {
+   "id": "cpc-m08-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a citação com hora certa, assinale a alternativa INCORRETA, segundo o art. 253 do CPC.",
+   "options": [
+     "No dia e na hora designados, o oficial de justiça comparecerá ao domicílio ou à residência do citando, independentemente de novo despacho.",
+     "Se o citando não estiver presente, o oficial procurará saber as razões da ausência e dará por feita a citação, ainda que ele se tenha ocultado em outra comarca.",
+     "A citação com hora certa só será efetivada se a pessoa da família ou o vizinho que houver sido intimado estiver presente e aceitar receber o mandado.",
+     "Da certidão da ocorrência, o oficial de justiça deixará contrafé com qualquer pessoa da família ou vizinho, declarando-lhe o nome.",
+     "O oficial de justiça fará constar do mandado a advertência de que será nomeado curador especial se houver revelia."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a que exige a presença e a aceitação do familiar ou vizinho. O art. 253, § 2º, diz o contrário: “A citação com hora certa será efetivada mesmo que a pessoa da família ou o vizinho que houver sido intimado esteja ausente, ou se, embora presente, a pessoa da família ou o vizinho se recusar a receber o mandado”. As demais correspondem ao caput (comparecimento “independentemente de novo despacho”), ao § 1º (citação dada por feita “ainda que o citando se tenha ocultado em outra comarca”), ao § 3º (contrafé) e ao § 4º (advertência de curador especial).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 253, caput e §§ 1º a 4º"
+ },
+ {
+   "id": "cpc-m08-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 290 do CPC, será cancelada a distribuição do feito se a parte não realizar o pagamento das custas e despesas de ingresso no prazo de:",
+   "options": [
+     "5 (cinco) dias, contados do protocolo da petição inicial, independentemente de qualquer intimação.",
+     "10 (dez) dias, contados da intimação pessoal da parte, vedada a intimação do advogado para esse fim.",
+     "30 (trinta) dias, contados da distribuição, extinguindo-se então o processo com resolução de mérito.",
+     "20 (vinte) dias, contados da intimação do advogado, salvo se houver pedido de parcelamento das custas.",
+     "15 (quinze) dias, contados da intimação feita na pessoa de seu advogado."
+   ],
+   "answer": 4,
+   "explanation": "O art. 290 prevê: “Será cancelada a distribuição do feito se a parte, intimada na pessoa de seu advogado, não realizar o pagamento das custas e despesas de ingresso em 15 (quinze) dias”. Há, portanto, três elementos: a intimação (que se faz na pessoa do advogado, não da parte), o prazo de 15 dias e a consequência, que é o cancelamento da distribuição, e não a extinção com resolução de mérito. As demais alternativas trocam algum desses elementos.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 290"
+ },
+ {
+   "id": "cpc-m08-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o valor da causa, segundo o art. 292 do CPC, analise as afirmativas.\n\nI. Na ação de alimentos, o valor da causa é a soma de 12 (doze) prestações mensais pedidas pelo autor.\nII. Na ação em que os pedidos são alternativos, o valor da causa é o do pedido de menor valor.\nIII. Na ação em que houver pedido subsidiário, o valor da causa é o valor do pedido principal.\nIV. Na ação em que há cumulação de pedidos, o valor da causa é a quantia correspondente à soma dos valores de todos eles.\n\nEstão corretas:",
+   "options": [
+     "I e III, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O item II está errado. O art. 292, VII, determina que, “na ação em que os pedidos são alternativos, o de maior valor”, e não o de menor. Os demais estão corretos: o item I corresponde ao inciso III (“na ação de alimentos, a soma de 12 (doze) prestações mensais pedidas pelo autor”), o item III ao inciso VIII (“na ação em que houver pedido subsidiário, o valor do pedido principal”) e o item IV ao inciso VI (“na ação em que há cumulação de pedidos, a quantia correspondente à soma dos valores de todos eles”). A regra do pedido subsidiário é diferente da do alternativo.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 292, III, VI, VII e VIII"
+ },
+ {
+   "id": "cpc-m08-autoral-19",
+   "origem": "autoral-ia",
+   "q": "O art. 238, parágrafo único, do CPC dispõe que a citação será efetivada em até:",
+   "options": [
+     "30 (trinta) dias a partir da distribuição da petição inicial, sob pena de extinção do processo.",
+     "60 (sessenta) dias a partir do despacho que a ordenar, prorrogáveis por igual período.",
+     "45 (quarenta e cinco) dias a partir do despacho que a ordenar, sob pena de cancelamento da distribuição.",
+     "45 (quarenta e cinco) dias a partir da propositura da ação.",
+     "90 (noventa) dias a partir da propositura da ação, salvo se o réu residir em outra comarca."
+   ],
+   "answer": 3,
+   "explanation": "O parágrafo único do art. 238, acrescentado pela Lei nº 14.195/2021, estabelece: “A citação será efetivada em até 45 (quarenta e cinco) dias a partir da propositura da ação”. O termo inicial é a propositura (o art. 312 diz que “Considera-se proposta a ação quando a petição inicial for protocolada”), e não o despacho que ordena a citação; além disso, o dispositivo não prevê extinção do processo, cancelamento da distribuição, prorrogação automática nem ampliação do prazo por residência do réu em outra comarca.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 238, parágrafo único; art. 312"
+ },
+ {
+   "id": "cpc-m08-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre as intimações dirigidas ao endereço constante dos autos, o parágrafo único do art. 274 do CPC estabelece que elas:",
+   "options": [
+     "presumem-se válidas, ainda que não recebidas pessoalmente, se a mudança de endereço não foi comunicada ao juízo, e o prazo corre da juntada do comprovante de entrega.",
+     "são nulas se não recebidas pessoalmente pelo interessado, devendo ser repetidas por oficial de justiça, mesmo que a mudança de endereço não tenha sido comunicada.",
+     "presumem-se válidas apenas se a correspondência for recebida pelo próprio destinatário ou por pessoa da família, mediante assinatura no aviso de recebimento.",
+     "presumem-se válidas, mas os prazos somente fluem da publicação de edital, se o interessado não for encontrado no endereço que consta dos autos.",
+     "são válidas, mas o prazo se inicia na data da postagem da correspondência, independentemente da juntada aos autos de qualquer comprovante de entrega."
+   ],
+   "answer": 0,
+   "explanation": "O parágrafo único do art. 274 dispõe: “Presumem-se válidas as intimações dirigidas ao endereço constante dos autos, ainda que não recebidas pessoalmente pelo interessado, se a modificação temporária ou definitiva não tiver sido devidamente comunicada ao juízo, fluindo os prazos a partir da juntada aos autos do comprovante de entrega da correspondência no primitivo endereço”. O ônus de comunicar a mudança é, assim, da parte; o termo inicial é a juntada do comprovante, e não a postagem ou publicação de edital.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 274, parágrafo único"
  }
 ];
