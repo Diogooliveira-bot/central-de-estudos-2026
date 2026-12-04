@@ -171,3 +171,16 @@ html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeVie
     grid-template-columns:minmax(0,1fr)!important;
   }
 }
+/* Tablet: páginas largas (módulo e Questões) aproveitam a largura da tela em vez de ficarem em uma coluna estreita no meio.
+   O texto de leitura continua com largura confortável (ele tem regra própria em reading-appearance). */
+@media (min-width:900px) {
+  html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView.bc-focus-reading .home-grid { max-width:min(1400px,100%)!important; }
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-overlay .bcqa-dialog { width:min(1360px,100%); }
+  html.bc-tablet-device .bcqa-dialog .bcqa-strip,
+  html.bc-tablet-device .bcqa-dialog .bcqa-q,
+  html.bc-tablet-device .bcqa-dialog .bcqa-result,
+  html.bc-tablet-device .bcqa-dialog .bcqa-nav,
+  html.bc-tablet-device .bcqa-dialog .bcqa-uso,
+  html.bc-tablet-device .bcqa-dialog .bcqa-skel,
+  html.bc-tablet-device .bcqa-dialog .bcqa-keys { max-width:1160px; }
+}

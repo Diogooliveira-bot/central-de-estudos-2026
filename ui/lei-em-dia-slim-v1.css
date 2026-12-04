@@ -105,3 +105,20 @@ html.bc-led-slim{--led-blue:#12365a;--led-blue-soft:#eaf3fa;--led-border:#dce5ed
 [data-theme="dark"].bc-led-slim .bc-led-review-bar p,[data-theme="dark"].bc-led-slim .bc-led-mascot-inline p{color:#eaf1f8}
 [data-theme="dark"].bc-led-slim .bc-led-more-actions summary,[data-theme="dark"].bc-led-slim .bc-led-more-actions[open]>.bc-led-extra-actions{background:#23374c;color:#fff;border-color:#476078}
 [data-theme="dark"].bc-led-slim .bc-slim-subtle{color:#adbac8}
+
+/* Tablet (tela de toque larga): a Lei em Dia usa a largura da tela, sem uma coluna estreita no meio. */
+@media (min-width:900px) and (any-pointer:coarse) {
+  .bc-led-slim .qc-content,
+  .bc-led-slim .compact-filter-content,
+  .bc-led-slim .filter-content,
+  .bc-led-slim .audit-content,
+  .bc-led-slim .scroll-study,
+  .bc-led-slim .status-bar,
+  .bc-led-slim .study-grid,
+  .bc-led-slim .study-grid.question-first { max-width:min(1360px,100%)!important; }
+  .bc-led-slim .study-grid .right-column,
+  .bc-led-slim .main-statement,
+  .bc-led-slim .question-meta { max-width:100%!important; }
+  .bc-led-slim .main-answers { max-width:100%!important; }
+  .bc-led-slim .filter-topbar { padding-left:max(24px,calc((100vw - 1360px)/2))!important; padding-right:max(24px,calc((100vw - 1360px)/2))!important; }
+}
