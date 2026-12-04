@@ -31,7 +31,10 @@ function stableIdentity(o){
  const aliases={'direito constitucional':'constitucional','direito administrativo':'administrativo','direito civil':'civil','direito penal':'penal','direito processual civil':'processo civil','direito processual penal':'processo penal','raciocinio logico matematico':'rlm'};
  const discipline=aliases[titleKey]||titleKey;
  const reader=o.matches('.cf-native-overlay')?'cf':'native';
- return 'base-completa:module:v2|'+discipline+'|'+Number(match[1])+'|'+reader;
+ // Revisão e teoria completa do MESMO módulo são textos diferentes: cada uma tem a sua edição salva.
+ const kindText=(subtitle+' '+(o.getAttribute('aria-label')||'')).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const kind=/revis|resum/.test(kindText)?'review':(/complet|integral|apostila|teoria/.test(kindText)?'full':'');
+ return 'base-completa:module:v2|'+discipline+'|'+Number(match[1])+'|'+reader+(kind?'|'+kind:'');
 }
 function legacyContentId(o){return 'reader:'+hash(identity(o))}
 function contentId(o){return 'reader:'+hash(stableIdentity(o))}
@@ -2065,7 +2068,7 @@ async function publish(state,button){
  state.saving=true;button.disabled=true;button.textContent='Publicando...';
  try{
   const result=await api('/api/content-editor',{method:'POST',headers:{'Content-Type':'application/json'},
-   body:JSON.stringify({id:state.id,label:state.label,html,expectedRevision:state.revision,moduleKey:window.BCModuleReview?.keyOf(state.overlay)||undefined})});
+   body:JSON.stringify({id:state.id,label:state.label,html,expectedRevision:state.revision,baseGen:window.BCContentGeneration?window.BCContentGeneration.current(window.BCContentGeneration.disciplineOf(state.overlay)):0,moduleKey:window.BCModuleReview?.keyOf(state.overlay)||undefined})});
   state.revision=Number(result.revision||0);state.dirty=false;draftClear(state.id);draftClear(legacyContentId(state.overlay));
   applySnapshot(state.article,html);state.status.textContent='Publicado · revisão '+state.revision;
   notify('Capítulo publicado com sucesso.');
@@ -2084,7 +2087,14 @@ async function open(overlay){
  let html=capture(article);
  try{
   const remote=await api('/api/content-editor?id='+encodeURIComponent(state.id)+'&legacyId='+encodeURIComponent(legacyContentId(overlay)));
-  if(remote.exists){html=remote.html;state.revision=Number(remote.revision||0)}
+  if(remote.exists){
+   state.revision=Number(remote.revision||0);
+   const G=window.BCContentGeneration;
+   // Edição salva antes da última correção do conteúdo no código: o editor abre sobre o conteúdo NOVO (o que está na tela),
+   // senão republicaria o texto antigo por cima. A edição antiga continua no histórico.
+   if(G&&!G.isCurrent(G.disciplineOf(overlay),remote.baseGen))notify('Havia uma edição salva antes da atualização deste conteúdo. O editor abriu sobre a versão nova; a edição antiga está no histórico.');
+   else html=remote.html;
+  }
  }catch(err){return notify('Não foi possível carregar a versão atual. Por segurança, a edição foi cancelada.')}
  const draft=draftRead(state.id)||draftRead(legacyContentId(overlay));
  if(draft&&draft.html&&draft.html!==html){

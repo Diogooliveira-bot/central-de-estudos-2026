@@ -21,6 +21,8 @@ async function ensureTable_ddl(sql) {
       updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
     )
   `;
+  // Geração do conteúdo (ui/content-generation-v1.js) em que a edição foi feita: edição de geração menor que a atual é ignorada.
+  await sql`ALTER TABLE central_content_overrides ADD COLUMN IF NOT EXISTS base_gen INTEGER NOT NULL DEFAULT 0`;
   await sql`
     CREATE TABLE IF NOT EXISTS central_content_override_history (
       content_id TEXT NOT NULL,
@@ -100,15 +102,15 @@ export default async function handler(req,res){
       const reader=await requirePlanFeature(req,contentEditorReadFeature(id),['admin','editor','aluno']);
       if(!reader.ok)return send(res,reader.status,{error:reader.error});
       if(!id)return send(res,400,{error:'ID do conteúdo não informado'});
-      let rows=await sql`SELECT content_id,label,html,revision,updated_at FROM central_content_overrides WHERE content_id=${id} LIMIT 1`;
+      let rows=await sql`SELECT content_id,label,html,revision,updated_at,base_gen FROM central_content_overrides WHERE content_id=${id} LIMIT 1`;
       // Importa automaticamente publicações feitas antes da adoção da chave estável.
       // A transação SQL preserva a última versão e seu histórico; a chave antiga permanece como backup.
       const legacyId=String(req.query?.legacyId||'').trim();
       if(!rows.length&&legacyId!==id&&/^reader:[a-z0-9]{1,50}$/.test(id)&&/^reader:[a-z0-9]{1,50}$/.test(legacyId)){
         await sql`
           WITH migrated AS (
-            INSERT INTO central_content_overrides(content_id,label,html,revision,updated_at)
-            SELECT ${id},label,html,revision,updated_at
+            INSERT INTO central_content_overrides(content_id,label,html,revision,updated_at,base_gen)
+            SELECT ${id},label,html,revision,updated_at,base_gen
             FROM central_content_overrides WHERE content_id=${legacyId}
             ON CONFLICT(content_id) DO NOTHING
             RETURNING content_id
@@ -122,11 +124,11 @@ export default async function handler(req,res){
           )
           SELECT content_id FROM migrated
         `;
-        rows=await sql`SELECT content_id,label,html,revision,updated_at FROM central_content_overrides WHERE content_id=${id} LIMIT 1`;
+        rows=await sql`SELECT content_id,label,html,revision,updated_at,base_gen FROM central_content_overrides WHERE content_id=${id} LIMIT 1`;
       }
       if(!rows.length)return send(res,200,{exists:false,id});
       const r=rows[0];
-      return send(res,200,{exists:true,id:r.content_id,label:r.label||'',html:r.html,revision:Number(r.revision||1),updatedAt:r.updated_at});
+      return send(res,200,{exists:true,id:r.content_id,label:r.label||'',html:r.html,revision:Number(r.revision||1),updatedAt:r.updated_at,baseGen:Number(r.base_gen||0)});
     }
     if(!sameOriginRequest(req))return send(res,403,{error:'Origem da requisição não permitida'});
     const auth=await requireSession(req,['admin','editor']);
@@ -145,6 +147,8 @@ export default async function handler(req,res){
         if(!html)return send(res,400,{error:'Orientação inválida: use apenas foco, atenção e dica (até 400 caracteres cada)'});
       }
       if(!contentId||!html)return send(res,400,{error:'Conteúdo definitivo inválido'});
+      const baseGenRaw=Number(body?.baseGen);
+      const baseGen=Number.isSafeInteger(baseGenRaw)&&baseGenRaw>=0&&baseGenRaw<=1000?baseGenRaw:0;
       const bytes=Buffer.byteLength(html,'utf8');
       if(bytes>1_500_000)return send(res,413,{error:'Conteúdo acima de 1,5 MB'});
       if(auth.user.role!=='admin'){
@@ -165,8 +169,8 @@ export default async function handler(req,res){
       // se o backup falhar, a publicação também falha.
       const rows=await sql`
         WITH published AS (
-          INSERT INTO central_content_overrides(content_id,label,html,revision,updated_at)
-          SELECT ${contentId},${label},${html},1,NOW()
+          INSERT INTO central_content_overrides(content_id,label,html,revision,updated_at,base_gen)
+          SELECT ${contentId},${label},${html},1,NOW(),${baseGen}
           WHERE ${!hasExpected||expected===0}
              OR EXISTS(
                SELECT 1 FROM central_content_overrides
@@ -175,6 +179,7 @@ export default async function handler(req,res){
           ON CONFLICT(content_id) DO UPDATE SET
             label=EXCLUDED.label,
             html=EXCLUDED.html,
+            base_gen=EXCLUDED.base_gen,
             revision=central_content_overrides.revision+1,
             updated_at=NOW()
           WHERE ${!hasExpected} OR central_content_overrides.revision=${expected}

@@ -43,6 +43,9 @@ Outros comandos: `npm run nova-disciplina -- listar` (o que está publicado e o 
 - **Não renomear** o código da disciplina nem dos módulos depois de publicados: o progresso do aluno usa esses códigos.
 - Os módulos têm de seguir a ordem `m01`, `m02`, `m03`... sem pular.
 - **Conteúdo jurídico:** o sistema confere o formato e o tamanho, não se a lei está correta. A revisão jurídica é humana.
-- Liberar as **questões** de uma disciplina é uma decisão à parte (`GMF_QUESTIONS_ENABLED` em `lib/questoes-handler.js`).
+- **Questões:** uma disciplina GMF nova nasce com as questões **bloqueadas** ("em preparação"). Para liberar: 1) crie `content/questoes/<código>/mNN.js`
+  (veja `content/questoes/LEIAME.md`) e rode `npm run questoes:index`; 2) rode `npm run questoes:check` e `npm run auditar-questoes-gmf` (precisa dar **0 erros**;
+  os avisos são para olho humano: números, datas e leis citados); 3) confira cada lei/data citada na fonte oficial; 4) inclua o código em
+  `GMF_QUESTIONS_RELEASED` (`lib/questoes-handler.js`). As quatro disciplinas atuais foram liberadas em 03/12/2026.
 - Se criar uma disciplina que **não é do GMF** (outro concurso), peça ao agente: é outro catálogo, o caminho é parecido.
 - A conferência roda em todo PR (`tests/disciplinas-extras-unit.mjs`) e acusa qualquer esquecimento.

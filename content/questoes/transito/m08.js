@@ -8,9 +8,9 @@ window.BC_QUESTOES.transito[8]=[
     "q": "Para exercer fiscalização de trânsito, o órgão municipal deve considerar:",
     "options": [
       "apenas o limite territorial da cidade, que torna municipal toda infração em via urbana.",
-      "A circunscrição municipal basta para autorizar qualquer fiscalização, mesmo quando o CTB atribui aquele enquadramento a outro órgão.",
+      "a circunscrição municipal como suficiente para qualquer fiscalização, ainda que o CTB atribua o caso a outro órgão.",
       "a vontade do agente presente, desde que haja sinalização no local da abordagem.",
-      "se o veículo está registrado no município, independentemente do local da conduta.",
+      "o registro do veículo no município, independentemente do local da conduta.",
       "as competências legais, a circunscrição e a integração ao SNT, além de convênio quando exigido."
     ],
     "answer": 4,
@@ -20,13 +20,13 @@ window.BC_QUESTOES.transito[8]=[
   {
     "id": "amc-ctb-c02",
     "origem": "autoral",
-    "q": "Qual situação descreve melhor o licenciamento anual de um veículo?",
+    "q": "Em relação ao veículo, o licenciamento anual consiste em:",
     "options": [
       "o cadastro inicial que identifica o veículo quando sai da fábrica.",
       "a transferência da propriedade para um novo comprador.",
-      "a autorização periódica de circulação após o cumprimento dos requisitos legais.",
-      "a inspeção criminal que comprova inexistência de adulteração.",
-      "O licenciamento confirma a propriedade em nome do condutor e demonstra que não existe débito de qualquer natureza sobre o veículo."
+      "a autorização periódica de circulação, após o cumprimento dos requisitos legais.",
+      "a inspeção criminal que comprova a inexistência de adulteração.",
+      "a confirmação da propriedade em nome do condutor e da inexistência de débito sobre o veículo."
     ],
     "answer": 2,
     "explanation": "O licenciamento é periódico e autoriza a circulação quando atendidas as exigências legais. Não se confunde com cadastro inicial, transferência de propriedade, perícia criminal ou garantia permanente de inexistência de débitos.",
@@ -38,8 +38,8 @@ window.BC_QUESTOES.transito[8]=[
     "q": "O agente ordena que os veículos parem, embora o semáforo esteja verde. À luz do CTB, o condutor deve:",
     "options": [
       "seguir a ordem do agente, que prevalece sobre a indicação semafórica em conflito.",
-      "prosseguir porque o semáforo prevalece sempre sobre qualquer ordem humana.",
-      "A placa de regulamentação mantém prevalência mesmo quando o agente determina medida operacional para organizar o cruzamento.",
+      "prosseguir, porque o semáforo prevalece sempre sobre qualquer ordem humana.",
+      "exigir que a placa de regulamentação confirme a ordem do agente antes de obedecê-la.",
       "escolher a indicação que reduza o tempo de espera no cruzamento.",
       "ignorar ambos e aplicar a regra geral de preferência entre veículos."
     ],
@@ -52,11 +52,11 @@ window.BC_QUESTOES.transito[8]=[
     "origem": "autoral",
     "q": "Após constatar uma infração, qual sequência descreve de forma geral o processo de trânsito?",
     "options": [
-      "pena criminal, cobrança imediata e possibilidade de defesa somente na JARI.",
-      "A decisão da JARI antecede a notificação e a defesa, pois a autuação só se torna válida depois do julgamento do recurso administrativo.",
-      "remoção obrigatória, advertência e cancelamento automático se houver defesa.",
-      "constatação e auto, notificações e oportunidade de defesa, com decisão conforme o procedimento.",
-      "aplicação imediata da penalidade pelo agente, seguida de revisão facultativa do órgão."
+      "Pena criminal, cobrança imediata e defesa possível somente na JARI.",
+      "Decisão da JARI, notificação e defesa, pois a autuação só vale após o julgamento do recurso.",
+      "Remoção obrigatória, advertência e cancelamento automático se houver defesa.",
+      "Constatação e auto, notificações e oportunidade de defesa, com decisão conforme o procedimento.",
+      "Aplicação imediata da penalidade pelo agente, seguida de revisão facultativa do órgão."
     ],
     "answer": 3,
     "explanation": "Em linhas gerais, a conduta é constatada e registrada; seguem notificações, defesa e decisão da autoridade competente conforme o CTB. A ordem não começa por julgamento da JARI ou pena criminal, e a multa não é decidida definitivamente pelo agente.",
@@ -67,11 +67,11 @@ window.BC_QUESTOES.transito[8]=[
     "origem": "autoral",
     "q": "Como distinguir penalidade de medida administrativa?",
     "options": [
-      "a penalidade é qualquer providência imediata e a medida é sempre uma multa.",
-      "a penalidade é sanção legal; a medida administrativa é providência prevista para fiscalização ou regularização.",
-      "A medida administrativa é providência que o agente pode adotar sem previsão específica, desde que a considere necessária à segurança.",
-      "a medida administrativa substitui a necessidade de processo e de defesa.",
-      "a penalidade só pode ser aplicada por órgão judicial, nunca pela autoridade de trânsito."
+      "A penalidade é qualquer providência imediata, e a medida administrativa é sempre uma multa.",
+      "A penalidade é sanção legal; a medida é providência de fiscalização ou regularização prevista em lei.",
+      "A medida administrativa é providência adotada pelo agente sem previsão específica, se a julgar necessária.",
+      "A medida administrativa substitui a necessidade de processo e de defesa.",
+      "A penalidade só pode ser aplicada por órgão judicial, nunca pela autoridade de trânsito."
     ],
     "answer": 1,
     "explanation": "Penalidade é sanção prevista no CTB; medida administrativa é providência também prevista em lei e ligada à fiscalização ou regularização. Não são sinônimos, nenhuma é livre escolha do agente e penalidade de trânsito não depende necessariamente de órgão judicial.",
@@ -82,11 +82,11 @@ window.BC_QUESTOES.transito[8]=[
     "origem": "autoral",
     "q": "O proprietário discorda da penalidade e pretende recorrer. Qual afirmação corresponde ao procedimento do CTB?",
     "options": [
-      "o agente autuador escolhe o prazo e a instância para cada recurso.",
-      "o recurso só pode ser apresentado quando houve remoção do veículo.",
-      "o interessado pode usar defesa e recursos previstos, observando órgão competente, forma e prazo.",
-      "a solicitação verbal suspende automaticamente a penalidade e substitui o recurso.",
-      "a JARI julga também a responsabilidade criminal decorrente do fato."
+      "O agente autuador escolhe o prazo e a instância para cada recurso.",
+      "O recurso só pode ser apresentado quando houve remoção do veículo.",
+      "A solicitação verbal suspende automaticamente a penalidade e substitui o recurso.",
+      "A JARI julga também a responsabilidade criminal decorrente do fato.",
+      "O interessado pode usar defesa e recursos previstos, observados órgão, forma e prazo."
     ],
     "answer": 4,
     "explanation": "A defesa e os recursos seguem instâncias, formas e prazos legais. O agente não fixa livremente os prazos; a remoção não é requisito geral de recurso; pedido verbal não substitui o procedimento; e a JARI não julga matéria criminal.",
@@ -98,9 +98,9 @@ window.BC_QUESTOES.transito[8]=[
     "q": "A recusa aos procedimentos do art. 277 do CTB:",
     "options": [
       "configura necessariamente o crime do art. 306, sem necessidade de outros elementos.",
-      "impede que o agente adote qualquer medida administrativa ou registre a ocorrência.",
-      "equivale a resultado positivo do etilômetro para todas as finalidades legais.",
+      "impede que o agente adote medida administrativa ou registre a ocorrência.",
       "tem infração administrativa própria e não prova, sozinha, todos os elementos do crime.",
+      "equivale a resultado positivo do etilômetro para todas as finalidades legais.",
       "gera somente advertência quando o condutor não apresenta sinais visíveis."
     ],
     "answer": 2,
@@ -112,8 +112,8 @@ window.BC_QUESTOES.transito[8]=[
     "origem": "autoral",
     "q": "No trânsito, a proteção de usuários vulneráveis significa que:",
     "options": [
-      "condutores devem observar deveres de atenção e cuidado reforçados em relação aos usuários mais vulneráveis.",
-      "O condutor do veículo maior tem preferência nas situações comuns e só deve ceder passagem quando houver sinalização expressa.",
+      "condutores devem observar deveres de atenção e cuidado reforçados em relação aos mais vulneráveis.",
+      "o condutor do veículo maior tem preferência nas situações comuns, cedendo só com sinalização expressa.",
       "pedestres deixam de ter deveres de circulação ao atravessar uma rua.",
       "a preferência é definida apenas pela velocidade de aproximação dos veículos.",
       "costumes locais podem substituir a sinalização e as regras do CTB."
@@ -127,11 +127,11 @@ window.BC_QUESTOES.transito[8]=[
     "origem": "autoral",
     "q": "O edital histórico cita a Resolução 789/2020 sobre formação de condutores. Para estudar a regra vigente, o candidato deve:",
     "options": [
-      "A regra antiga continua aplicável porque foi citada no edital e pode ser usada até que outro concurso indique expressamente a substituição.",
+      "manter a regra antiga, citada no edital, até que outro concurso indique a substituição.",
       "ignorar formação de condutores, já que o tema não aparece no CTB.",
       "substituir a norma nacional por qualquer portaria municipal mais recente.",
-      "consultar a Resolução 1.020/2025, que substituiu a 789/2020, e suas alterações vigentes.",
-      "manter todos os prazos da norma revogada, salvo quando o novo edital disser o contrário."
+      "consultar a Resolução 1.020/2025, que substituiu a 789/2020.",
+      "manter todos os prazos da norma revogada, salvo se o novo edital disser o contrário."
     ],
     "answer": 3,
     "explanation": "A Resolução 1.020/2025 substituiu a 789/2020. O edital permanece como referência temática, mas não preserva a vigência da norma antiga; o CTB trata de habilitação, e portaria local não substitui a regulamentação nacional.",
