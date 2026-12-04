@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Placas verde e amarela",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m08-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Quanto à tração, os veículos classificam-se em automotor, elétrico, de propulsão humana, de tração animal e reboque ou semirreboque.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 96, I, lista: \"a) automotor; b) (revogada); c) de propulsão humana; d) de tração animal; e) reboque ou semi-reboque\". A alínea b, que previa o veículo elétrico, foi revogada, de modo que a classificação vigente não inclui o elétrico como categoria autônoma de tração.",
+      "lawRef": "CTB, art. 96, I.",
+      "moduleId": "ctb-08",
+      "chapterId": "ctb-08-cap-01",
+      "set": "lei",
+      "subject": "Classificação quanto à tração",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m08-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O excesso de peso será aferido por equipamento de pesagem ou pela verificação de documento fiscal, na forma estabelecida pelo CONTRAN.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 99, § 1º, dispõe: \"O excesso de peso será aferido por equipamento de pesagem ou pela verificação de documento fiscal, na forma estabelecida pelo CONTRAN\". Os dois meios de aferição são alternativos, ligados pela conjunção \"ou\".",
+      "lawRef": "CTB, art. 99, § 1º.",
+      "moduleId": "ctb-08",
+      "chapterId": "ctb-08-cap-02",
+      "set": "lei",
+      "subject": "Aferição do excesso de peso",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m08-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O fabricante fará constar em lugar visível da estrutura do veículo e no certificado de registro e licenciamento o limite técnico de peso por eixo, na forma definida pelo Contran.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 99, § 5º, determina que o fabricante fará constar \"em lugar visível da estrutura do veículo e no Renavam o limite técnico de peso por eixo\". O segundo local é o Renavam, e não o documento de licenciamento.",
+      "lawRef": "CTB, art. 99, § 5º.",
+      "moduleId": "ctb-08",
+      "chapterId": "ctb-08-cap-02",
+      "set": "lei",
+      "subject": "Limite técnico de peso por eixo",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m08-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O cinto de segurança é equipamento obrigatório dos veículos, com exceção dos destinados ao transporte de passageiros em percursos em que seja permitido viajar em pé.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 105, I, prevê \"cinto de segurança, conforme regulamentação específica do CONTRAN, com exceção dos veículos destinados ao transporte de passageiros em percursos em que seja permitido viajar em pé\". A exceção é por tipo de percurso, e não por espécie de veículo.",
+      "lawRef": "CTB, art. 105, I.",
+      "moduleId": "ctb-08",
+      "chapterId": "ctb-08-cap-03",
+      "set": "lei",
+      "subject": "Cinto de segurança: exceção",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m08-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A exigência de equipamento suplementar de retenção (air bag frontal para o condutor e o passageiro do banco dianteiro) não se aplica aos veículos destinados à exportação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 105, § 6º, dispõe: \"A exigência estabelecida no inciso VII do caput deste artigo não se aplica aos veículos destinados à exportação\". O inciso VII trata do \"air bag frontal para o condutor e o passageiro do banco dianteiro\".",
+      "lawRef": "CTB, art. 105, VII e § 6º.",
+      "moduleId": "ctb-08",
+      "chapterId": "ctb-08-cap-03",
+      "set": "lei",
+      "subject": "Air bag: exportação",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m08-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O equipamento registrador instantâneo inalterável de velocidade e tempo é obrigatório nos veículos de transporte e de condução escolar e nos de transporte de passageiros com mais de quinze lugares.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 105, II, exige o registrador nos \"de transporte de passageiros com mais de dez lugares\". O número de lugares que pegava o candidato é dez, e não quinze.",
+      "lawRef": "CTB, art. 105, II.",
+      "moduleId": "ctb-08",
+      "chapterId": "ctb-08-cap-03",
+      "set": "lei",
+      "subject": "Registrador de velocidade e tempo",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m08-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O veículo que tiver alterada qualquer de suas características para competição ou finalidade análoga só poderá circular nas vias públicas com licença especial da autoridade de trânsito, em itinerário e horário fixados.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. É o texto do art. 110: o veículo alterado \"só poderá circular nas vias públicas com licença especial da autoridade de trânsito, em itinerário e horário fixados\". Ficam condicionados à licença especial tanto o itinerário quanto o horário.",
+      "lawRef": "CTB, art. 110.",
+      "moduleId": "ctb-08",
+      "chapterId": "ctb-08-cap-04",
+      "set": "lei",
+      "subject": "Veículo alterado para competição",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m08-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "É proibido o uso de inscrição de caráter publicitário ou qualquer outra que possa desviar a atenção dos condutores em toda a extensão do para-brisa e dos vidros laterais dos veículos, salvo se não colocar em risco a segurança do trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O parágrafo único do art. 111 proíbe a inscrição \"em toda a extensão do pára-brisa e da traseira dos veículos, salvo se não colocar em risco a segurança do trânsito\". As áreas citadas pela lei são o para-brisa e a traseira, e não os vidros laterais.",
+      "lawRef": "CTB, art. 111, parágrafo único.",
+      "moduleId": "ctb-08",
+      "chapterId": "ctb-08-cap-04",
+      "set": "lei",
+      "subject": "Inscrição publicitária no vidro",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m08-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os aparelhos automotores destinados a puxar ou arrastar maquinaria de qualquer natureza ou a executar trabalhos de construção ou de pavimentação, se transitarem em via pública, são dispensados do registro, mas sujeitos ao licenciamento e ao emplacamento.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 115, § 4º, diz que esses aparelhos \"são sujeitos ao registro na repartição competente, se transitarem em via pública, dispensados o licenciamento e o emplacamento\". A lei inverte o que o enunciado afirma: o registro é exigido, e dispensados são o licenciamento e o emplacamento.",
+      "lawRef": "CTB, art. 115, § 4º.",
+      "moduleId": "ctb-08",
+      "chapterId": "ctb-08-cap-05",
+      "set": "lei",
+      "subject": "Máquinas: registro, licenciamento e placa",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m08-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As placas particulares que podem ser usadas em veículos sob posse dos órgãos de segurança pública, em serviço reservado de caráter policial, são concedidas mediante solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal e vinculadas ao órgão solicitante.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O parágrafo único do art. 116 prevê que as placas \"serão concedidas mediante solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal e serão vinculadas ao órgão de segurança pública solicitante\". O detalhe é quem concede e a vinculação ao órgão solicitante.",
+      "lawRef": "CTB, art. 116, parágrafo único.",
+      "moduleId": "ctb-08",
+      "chapterId": "ctb-08-cap-05",
+      "set": "lei",
+      "subject": "Placas particulares: concessão",
+      "difficulty": "difícil"
     }
   ];

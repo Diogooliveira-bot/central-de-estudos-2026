@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Publicidade da relação de medidores",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m28-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pela Resolução 1.031/2026, o reteste no etilômetro é necessário sempre que a primeira medição indicar presença de álcool, ainda que o resultado obtido seja válido e não haja problema técnico ou operacional.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 5º, § 2º, dispõe: \"O reteste será necessário somente quando a obtenção de resultado válido restar prejudicada por motivo técnico ou operacional, inclusive para afastar eventual influência de álcool presente no trato respiratório superior\". O reteste é exceção ligada à invalidade do resultado, e não regra para toda medição positiva.",
+      "lawRef": "Resolução CONTRAN nº 1.031/2026, art. 5º, § 2º.",
+      "moduleId": "ctb-28",
+      "chapterId": "ctb-28-cap-01",
+      "set": "lei",
+      "subject": "Reteste no etilômetro",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m28-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo a Resolução 1.031/2026, os exames de sangue, o exame clínico com laudo de médico perito e os exames laboratoriais são suplementares, feitos a critério da autoridade policial, e podem servir como contraprova no inquérito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 9º, § 3º, dispõe: \"Os exames previstos nos incisos IV, V e VI do caput são suplementares, a serem realizados a critério da autoridade policial, podendo servir como contraprova, no âmbito do inquérito\", permanecendo válidos os resultados dos incisos I, II ou III para a infração administrativa.",
+      "lawRef": "Resolução CONTRAN nº 1.031/2026, art. 9º, § 3º.",
+      "moduleId": "ctb-28",
+      "chapterId": "ctb-28-cap-01",
+      "set": "lei",
+      "subject": "Exames suplementares do crime",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m28-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A utilização do etilômetro destina-se exclusivamente à verificação da influência de álcool, não se aplicando à constatação da presença ou da influência de outras substâncias psicoativas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 3º, § 3º, da Resolução 1.031/2026 afirma que o etilômetro \"destina-se exclusivamente à verificação da influência de álcool, não se aplicando à constatação da presença ou da influência de outras substâncias psicoativas\". Para as demais substâncias há o teste específico do art. 3º, § 2º, I.",
+      "lawRef": "Resolução CONTRAN nº 1.031/2026, art. 3º, § 3º.",
+      "moduleId": "ctb-28",
+      "chapterId": "ctb-28-cap-01",
+      "set": "lei",
+      "subject": "Alcance do etilômetro",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m28-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Se o veículo é devolvido a condutor já autuado pelo art. 165 ou 165-A e, em nova abordagem, configura-se de novo uma dessas infrações, o veículo fica retido até a apresentação de outro condutor habilitado, como na primeira autuação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 11, § 4º, prevê que, configurada mais uma vez a infração, \"o veículo deve ser recolhido ao depósito, sem a possibilidade de apresentação de outro condutor habilitado\". A regra geral do caput (retenção até apresentação de condutor habilitado) não se aplica a essa reincidência.",
+      "lawRef": "Resolução CONTRAN nº 1.031/2026, art. 11, § 4º, c/c caput.",
+      "moduleId": "ctb-28",
+      "chapterId": "ctb-28-cap-01",
+      "set": "lei",
+      "subject": "Devolução do veículo a condutor já autuado",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m28-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para os medidores de velocidade do tipo fixo, em vias com duas ou mais faixas de circulação no mesmo sentido, a Resolução 798/2020 exige a instalação de um único display, em um dos lados da via, para atender a todas as faixas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 3º, § 2º, dispõe: \"Em vias com duas ou mais faixas de circulação no mesmo sentido, deve-se instalar um display para cada faixa, em ambos os lados da via ou em pórtico ou semipórtico sobre a via.\" A afirmativa trocou a regra (um display por faixa) por um único display, em um só lado.",
+      "lawRef": "Resolução CONTRAN nº 798/2020, art. 3º, § 2º.",
+      "moduleId": "ctb-28",
+      "chapterId": "ctb-28-cap-02",
+      "set": "lei",
+      "subject": "Periodicidade do Levantamento e do Estudo Técnico",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m28-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Considera-se trecho crítico o segmento de via inscrito em área circular que concentre número significativo de acidentes com mortes e lesões, cujo raio é de 2.500 m nas vias rurais e de 500 m nas vias urbanas ou rurais com características urbanas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 6º, § 2º, define o raio do trecho crítico: \"2.500 m (dois mil e quinhentos metros) nas vias rurais; e 500 m (quinhentos metros) nas vias urbanas ou rurais com características urbanas\". Os valores da afirmativa correspondem ao texto.",
+      "lawRef": "Resolução CONTRAN nº 798/2020, art. 6º, § 2º, I e II.",
+      "moduleId": "ctb-28",
+      "chapterId": "ctb-28-cap-02",
+      "set": "lei",
+      "subject": "Raio do trecho crítico",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m28-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pelo art. 277 do CTB, o condutor envolvido em sinistro de trânsito ou alvo de fiscalização pode ser submetido a teste, exame clínico, perícia ou outro procedimento para certificar influência de álcool, na forma disciplinada pelo órgão máximo executivo de trânsito da União.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 277, caput, prevê o teste, exame clínico, perícia ou outro procedimento \"na forma disciplinada pelo Contran\". O disciplinamento é do Contran, e não do órgão máximo executivo de trânsito da União; o sujeito foi trocado na afirmativa.",
+      "lawRef": "CTB, art. 277, caput.",
+      "moduleId": "ctb-28",
+      "chapterId": "ctb-28-cap-03",
+      "set": "lei",
+      "subject": "Condutor sujeito a procedimentos de fiscalização",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m28-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para fins de fiscalização do excesso de velocidade, é vedada a utilização de placa R-19 que não seja fixa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 11, § 3º, da Resolução 798/2020 estabelece: \"Para fins de fiscalização do excesso de velocidade, é vedada a utilização de placa R-19 que não seja fixa.\" A vedação alcança a placa R-19 de qualquer outro tipo, e a regra vale para fins de fiscalização do excesso de velocidade.",
+      "lawRef": "Resolução CONTRAN nº 798/2020, art. 11, § 3º.",
+      "moduleId": "ctb-28",
+      "chapterId": "ctb-28-cap-02",
+      "set": "lei",
+      "subject": "Placa R-19 móvel",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m28-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo o art. 277, § 2º, do CTB, a infração do art. 165 também pode ser caracterizada mediante imagem, vídeo, constatação de sinais de alteração da capacidade psicomotora ou produção de quaisquer outras provas em direito admitidas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 277, § 2º, prevê que a infração do art. 165 \"também poderá ser caracterizada mediante imagem, vídeo, constatação de sinais que indiquem, na forma disciplinada pelo Contran, alteração da capacidade psicomotora ou produção de quaisquer outras provas em direito admitidas\".",
+      "lawRef": "CTB, art. 277, § 2º.",
+      "moduleId": "ctb-28",
+      "chapterId": "ctb-28-cap-03",
+      "set": "lei",
+      "subject": "Meios de caracterizar a infração do art. 165",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m28-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pelo art. 281 do CTB, o auto de infração é arquivado e seu registro julgado insubsistente se, no prazo máximo de sessenta dias, não for expedida a notificação da autuação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 281, § 1º, II, determina o arquivamento \"se, no prazo máximo de trinta dias, não for expedida a notificação da autuação\". O prazo trocado (60 por 30 dias) era a pegadinha.",
+      "lawRef": "CTB, art. 281, § 1º, II.",
+      "moduleId": "ctb-28",
+      "chapterId": "ctb-28-cap-02",
+      "set": "lei",
+      "subject": "Prazo para expedir a notificação da autuação",
+      "difficulty": "intermediário"
     }
   ];

@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Disposições preliminares e conceitos",
       "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m01-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo o Anexo I do CTB, ciclomotor é o veículo de duas ou três rodas, com motor de combustão de até 50 cm³ ou elétrico de até 4 kW, cuja velocidade máxima de fabricação não exceda 60 km/h.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O Anexo I define ciclomotor como veículo \"cuja velocidade máxima de fabricação não exceda a 50 Km/h\". Os demais elementos (2 ou 3 rodas, 50 cm³ de cilindrada ou motor elétrico de potência máxima de 4 kW) estão corretos; o erro está só no limite de velocidade, que é de 50 km/h e não de 60 km/h.",
+      "lawRef": "CTB, Anexo I (ciclomotor).",
+      "moduleId": "ctb-01",
+      "chapterId": "ctb-01-cap-03",
+      "set": "lei",
+      "subject": "Conceito de ciclomotor",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m01-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para o Anexo I do CTB, caminhão é o veículo automotor destinado ao transporte de carga com peso bruto total igual ou superior a 3.500 kg, podendo tracionar ou arrastar outro veículo, respeitada a capacidade máxima de tração.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O Anexo I define caminhão como veículo automotor destinado ao transporte de carga \"com peso bruto total superior a 3.500 kg\". O texto diz \"superior a\", e não \"igual ou superior a\": um veículo de exatamente 3.500 kg de peso bruto total não se enquadra nessa definição.",
+      "lawRef": "CTB, Anexo I (caminhão).",
+      "moduleId": "ctb-01",
+      "chapterId": "ctb-01-cap-03",
+      "set": "lei",
+      "subject": "Conceito de caminhão",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m01-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pelo Anexo I do CTB, ônibus é o veículo automotor de transporte coletivo com capacidade para mais de vinte passageiros, ainda que, por adaptações para maior comodidade, transporte número menor; microônibus tem capacidade para até vinte.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O Anexo I diz que ônibus tem \"capacidade para mais de vinte passageiros, ainda que, em virtude de adaptações com vista à maior comodidade destes, transporte número menor\", e que microônibus tem \"capacidade para até vinte passageiros\". Vinte passageiros ainda é microônibus.",
+      "lawRef": "CTB, Anexo I (microônibus e ônibus).",
+      "moduleId": "ctb-01",
+      "chapterId": "ctb-01-cap-03",
+      "set": "lei",
+      "subject": "Microônibus e ônibus",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m01-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pelo Anexo I do CTB, automóvel é o veículo automotor destinado ao transporte de passageiros, com capacidade para até oito pessoas, exclusive o condutor.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O Anexo I define automóvel como veículo automotor \"destinado ao transporte de passageiros, com capacidade para até oito pessoas, exclusive o condutor\". O detalhe que pega é a expressão \"exclusive o condutor\": as oito pessoas são os passageiros, sem contar quem dirige.",
+      "lawRef": "CTB, Anexo I (automóvel).",
+      "moduleId": "ctb-01",
+      "chapterId": "ctb-01-cap-03",
+      "set": "lei",
+      "subject": "Conceito de automóvel",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m01-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo o Anexo I do CTB, ciclovia é a parte da pista de rolamento destinada à circulação exclusiva de ciclos, delimitada por sinalização específica, enquanto ciclofaixa é a pista própria separada fisicamente do tráfego comum.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. Os conceitos estão trocados. O Anexo I define ciclofaixa como \"parte da pista de rolamento destinada à circulação exclusiva de ciclos, delimitada por sinalização específica\" e ciclovia como \"pista própria destinada à circulação de ciclos, separada fisicamente do tráfego comum\".",
+      "lawRef": "CTB, Anexo I (ciclofaixa e ciclovia).",
+      "moduleId": "ctb-01",
+      "chapterId": "ctb-01-cap-04",
+      "set": "lei",
+      "subject": "Ciclovia e ciclofaixa",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m01-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O Anexo I do CTB admite que o veículo de carga transporte dois passageiros, exclusive o condutor, sem que isso o descaracterize como veículo destinado ao transporte de carga.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. A definição é: \"veículo destinado ao transporte de carga, podendo transportar dois passageiros, exclusive o condutor\". O detalhe que pega é a expressão \"exclusive o condutor\": o limite de dois refere-se aos passageiros, sem contar quem dirige.",
+      "lawRef": "CTB, Anexo I (veículo de carga).",
+      "moduleId": "ctb-01",
+      "chapterId": "ctb-01-cap-03",
+      "set": "lei",
+      "subject": "Veículo de carga e passageiros",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m01-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Conforme o Anexo I do CTB, operação de carga e descarga é a imobilização do veículo pelo tempo estritamente necessário ao carregamento ou descarregamento, na forma disciplinada pelo CONTRAN.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O Anexo I diz que a imobilização se dá \"na forma disciplinada pelo órgão ou entidade executivo de trânsito competente com circunscrição sobre a via\". Quem disciplina é o órgão executivo com circunscrição sobre a via, e não o CONTRAN.",
+      "lawRef": "CTB, Anexo I (operação de carga e descarga); art. 1º, § 1º.",
+      "moduleId": "ctb-01",
+      "chapterId": "ctb-01-cap-01",
+      "set": "lei",
+      "subject": "Operação de carga e descarga",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m01-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para o Anexo I do CTB, veículo de coleção é o veículo fabricado há mais de 30 anos, original ou modificado, que possui valor histórico próprio.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O Anexo I define veículo de coleção como \"veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio\". Os pontos cobráveis são o prazo (\"mais de 30 anos\") e a expressão \"original ou modificado\", que não exige que o veículo esteja como saiu de fábrica.",
+      "lawRef": "CTB, Anexo I (veículo de coleção).",
+      "moduleId": "ctb-01",
+      "chapterId": "ctb-01-cap-03",
+      "set": "lei",
+      "subject": "Conceito de veículo de coleção",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m01-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Via de trânsito rápido é aquela caracterizada por acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. A definição do Anexo I é: \"aquela caracterizada por acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível\". Os quatro elementos aparecem de forma cumulativa.",
+      "lawRef": "CTB, Anexo I (via de trânsito rápido).",
+      "moduleId": "ctb-01",
+      "chapterId": "ctb-01-cap-04",
+      "set": "lei",
+      "subject": "Via de trânsito rápido",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m01-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Via arterial é aquela caracterizada por interseções em nível, geralmente controlada por semáforo, sem acessibilidade aos lotes lindeiros, possibilitando o trânsito entre as regiões da cidade.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O Anexo I define via arterial como a caracterizada por interseções em nível, geralmente controlada por semáforo, \"com acessibilidade aos lotes lindeiros e às vias secundárias e locais\". A ausência de acessibilidade aos lotes é característica da via de trânsito rápido.",
+      "lawRef": "CTB, Anexo I (via arterial).",
+      "moduleId": "ctb-01",
+      "chapterId": "ctb-01-cap-04",
+      "set": "lei",
+      "subject": "Via arterial",
+      "difficulty": "intermediário"
     }
   ];

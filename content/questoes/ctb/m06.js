@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Prazo de resposta ao solicitante",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m06-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "É assegurada ao pedestre a utilização dos passeios ou passagens apropriadas das vias rurais e dos acostamentos das vias urbanas para circulação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 68, caput, assegura ao pedestre \"a utilização dos passeios ou passagens apropriadas das vias urbanas e dos acostamentos das vias rurais para circulação\". Passeios e passagens são das vias urbanas; acostamentos, das vias rurais. A afirmativa inverteu os dois.",
+      "lawRef": "CTB, art. 68, caput.",
+      "moduleId": "ctb-06",
+      "chapterId": "ctb-06-cap-01",
+      "set": "lei",
+      "subject": "Onde o pedestre circula",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m06-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para atravessar passagem sinalizada para pedestres ou delimitada por marcas na pista, onde não houver foco de pedestres, o pedestre deve aguardar que o semáforo ou o agente de trânsito interrompa o fluxo de veículos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 69, II, \"b\", dispõe que, onde não houver foco de pedestres, o pedestre deve \"aguardar que o semáforo ou o agente de trânsito interrompa o fluxo de veículos\". Com foco de pedestres, a regra é obedecer às luzes (alínea \"a\"); sem foco, aguarda-se a interrupção do fluxo.",
+      "lawRef": "CTB, art. 69, II, \"b\".",
+      "moduleId": "ctb-06",
+      "chapterId": "ctb-06-cap-02",
+      "set": "lei",
+      "subject": "Passagem sem foco de pedestres",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m06-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nas áreas urbanas, sem passeio utilizável, os pedestres circulam na pista com prioridade, pelos bordos e em fila única, exceto em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 68, § 2º, prevê a circulação \"com prioridade sobre os veículos, pelos bordos da pista, em fila única, exceto em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida\". As duas exceções constam do texto.",
+      "lawRef": "CTB, art. 68, § 2º.",
+      "moduleId": "ctb-06",
+      "chapterId": "ctb-06-cap-01",
+      "set": "lei",
+      "subject": "Exceções à circulação pelos bordos da pista",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m06-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nas vias rurais, quando não houver passeio ou não for possível utilizá-lo, os pedestres circulam na pista de rolamento com prioridade sobre os veículos, pelos bordos, em fila única, em sentido contrário ao deslocamento dos veículos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 68, § 3º, condiciona a circulação na pista, nas vias rurais, ao caso em que \"não houver acostamento ou quando não for possível a utilização dele\". A condição nas vias rurais é a falta de acostamento, e não de passeio.",
+      "lawRef": "CTB, art. 68, § 3º.",
+      "moduleId": "ctb-06",
+      "chapterId": "ctb-06-cap-01",
+      "set": "lei",
+      "subject": "Via rural sem acostamento",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m06-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para cruzar a pista, o pedestre tomará precauções de segurança, levando em conta, principalmente, a visibilidade, a distância e o tipo dos veículos que se aproximam.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 69, caput, manda levar em conta, \"principalmente, a visibilidade, a distância e a velocidade dos veículos\". O terceiro fator é a velocidade, e não o tipo do veículo.",
+      "lawRef": "CTB, art. 69, caput.",
+      "moduleId": "ctb-06",
+      "chapterId": "ctb-06-cap-02",
+      "set": "lei",
+      "subject": "Precauções na travessia",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m06-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nas interseções e proximidades sem faixas de travessia, os pedestres não devem adentrar na pista sem antes se certificar de que podem fazê-lo sem obstruir o trânsito de veículos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 69, III, \"a\", determina que os pedestres \"não deverão adentrar na pista sem antes se certificar de que podem fazê-lo sem obstruir o trânsito de veículos\". A regra faz parte das normas para travessia pela continuação da calçada.",
+      "lawRef": "CTB, art. 69, III, \"a\".",
+      "moduleId": "ctb-06",
+      "chapterId": "ctb-06-cap-02",
+      "set": "lei",
+      "subject": "Entrada na pista em interseção sem faixa",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m06-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nas obras de arte a serem construídas, deverá ser previsto passeio destinado à circulação dos pedestres, que não deverão, nessas condições, usar o acostamento.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 68, § 5º, estabelece: \"Nos trechos urbanos de vias rurais e nas obras de arte a serem construídas, deverá ser previsto passeio destinado à circulação dos pedestres, que não deverão, nessas condições, usar o acostamento\". A previsão vale para obras de arte a construir.",
+      "lawRef": "CTB, art. 68, § 5º.",
+      "moduleId": "ctb-06",
+      "chapterId": "ctb-06-cap-01",
+      "set": "lei",
+      "subject": "Passeio em obras de arte",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m06-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O direito de solicitar, por escrito, sinalização, fiscalização e equipamentos de segurança aos órgãos do SNT é do cidadão, não se estendendo às entidades civis.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 72 diz: \"Todo cidadão ou entidade civil tem o direito de solicitar, por escrito, aos órgãos ou entidades do Sistema Nacional de Trânsito, sinalização, fiscalização e implantação de equipamentos de segurança\". As entidades civis também têm esse direito.",
+      "lawRef": "CTB, art. 72.",
+      "moduleId": "ctb-06",
+      "chapterId": "ctb-06-cap-04",
+      "set": "lei",
+      "subject": "Quem pode solicitar",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m06-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O órgão ou entidade com circunscrição sobre a via manterá, obrigatoriamente, as faixas e passagens de pedestres em boas condições de visibilidade, higiene, segurança e iluminação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 71 fala em \"boas condições de visibilidade, higiene, segurança e sinalização\". O quarto requisito é a sinalização, e não a iluminação; a obrigação é do órgão ou entidade com circunscrição sobre a via.",
+      "lawRef": "CTB, art. 71.",
+      "moduleId": "ctb-06",
+      "chapterId": "ctb-06-cap-03",
+      "set": "lei",
+      "subject": "Conservação de faixas e passagens",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m06-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Todo cidadão ou entidade civil pode, além de solicitar providências, sugerir aos órgãos do SNT alterações em normas, legislação e outros assuntos pertinentes ao Código de Trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 72 acrescenta ao direito de solicitar o de \"sugerir alterações em normas, legislação e outros assuntos pertinentes a este Código\". O direito do cidadão não se limita a pedir sinalização, fiscalização e equipamentos.",
+      "lawRef": "CTB, art. 72.",
+      "moduleId": "ctb-06",
+      "chapterId": "ctb-06-cap-04",
+      "set": "lei",
+      "subject": "Sugestões do cidadão",
+      "difficulty": "intermediário"
     }
   ];

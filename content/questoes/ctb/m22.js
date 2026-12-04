@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Dispensa de vistoria no primeiro registro",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m22-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "No caso de transferência de domicílio ou residência no mesmo Município, o proprietário comunicará o novo endereço no prazo de sessenta dias e aguardará o novo licenciamento para alterar o Certificado de Licenciamento Anual.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 123, § 2º, do CTB dispõe: \"No caso de transferência de domicílio ou residência no mesmo Município, o proprietário comunicará o novo endereço num prazo de trinta dias e aguardará o novo licenciamento para alterar o Certificado de Licenciamento Anual.\" O prazo é de trinta dias.",
+      "lawRef": "CTB, art. 123, § 2º.",
+      "moduleId": "ctb-22",
+      "chapterId": "ctb-22-cap-01",
+      "set": "lei",
+      "subject": "Mudança de endereço no mesmo Município",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m22-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Pela Resolução CONTRAN nº 1.027/2026, será obrigatória a expedição de novo Certificado de Registro de Veículo sempre que houver remarcação de chassi ou motor, hipótese que se soma às de transferência de propriedade, mudança de Município, alteração de característica e mudança de categoria.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 6º da Resolução 1.027/2026 prevê novo CRV sempre que: \"I - for transferida a propriedade; II - o proprietário mudar o Município de domicílio ou residência; III - for alterada qualquer característica do veículo; IV - houver remarcação de chassi ou motor; e V - houver mudança de categoria.\" O inciso IV não consta do art. 123 do CTB.",
+      "lawRef": "Resolução CONTRAN nº 1.027/2026, art. 6º, I a V.",
+      "moduleId": "ctb-22",
+      "chapterId": "ctb-22-cap-01",
+      "set": "lei",
+      "subject": "Remarcação de chassi ou motor e novo CRV",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m22-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo o CTB, a existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo não impede a baixa do registro do veículo irrecuperável ou destinado à desmontagem.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 126, § 2º, estabelece: \"A existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo não impede a baixa do registro.\" A pegadinha é confundir com o art. 128, que impede a expedição de novo CRV enquanto houver esses débitos.",
+      "lawRef": "CTB, art. 126, § 2º.",
+      "moduleId": "ctb-22",
+      "chapterId": "ctb-22-cap-01",
+      "set": "lei",
+      "subject": "Baixa do registro e débitos",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m22-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na hipótese de cassação do credenciamento de fabricante ou estampador de PIV, a empresa punida poderá requerer novo credenciamento depois de transcorridos cinco anos da cassação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. A Resolução 969/2022, art. 20, § 5º, prevê que, no caso de cassação, a empresa \"poderá requerer novo credenciamento depois de transcorridos dois anos da cassação, ficando sujeita à análise, pelo órgão competente, das causas da penalidade\". O prazo é de dois anos, e não de cinco (este é o da validade do credenciamento, art. 19).",
+      "lawRef": "Resolução CONTRAN nº 969/2022, art. 20, § 5º.",
+      "moduleId": "ctb-22",
+      "chapterId": "ctb-22-cap-02",
+      "set": "lei",
+      "subject": "Novo credenciamento após cassação",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m22-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "No caso de extravio, furto ou roubo de qualquer das PIV, o proprietário, possuidor ou condutor do veículo poderá requerer a substituição em qualquer Unidade da Federação onde o veículo estiver circulando, independentemente do Município ou da Unidade da Federação de registro.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 25 da Resolução 969/2022 diz que, nesses casos, o interessado \"poderá requerer a substituição em qualquer Unidade da Federação onde o veículo estiver circulando, independentemente do Município ou Unidade da Federação onde o veículo estiver registrado\". O requerente pode ser o proprietário, o possuidor ou o condutor.",
+      "lawRef": "Resolução CONTRAN nº 969/2022, art. 25, caput.",
+      "moduleId": "ctb-22",
+      "chapterId": "ctb-22-cap-02",
+      "set": "lei",
+      "subject": "Substituição de PIV extraviada",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m22-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "É permitido aos fabricantes de PIV firmarem contratos de exclusividade com os estampadores, desde que o órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal autorize o ajuste.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 12 da Resolução 969/2022 estabelece: \"É vedado aos fabricantes firmarem contratos de exclusividade com os estampadores, sob pena de descredenciamento.\" A norma não prevê autorização estadual que afaste a vedação.",
+      "lawRef": "Resolução CONTRAN nº 969/2022, art. 12.",
+      "moduleId": "ctb-22",
+      "chapterId": "ctb-22-cap-02",
+      "set": "lei",
+      "subject": "Exclusividade entre fabricante e estampador",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m22-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo a Resolução CONTRAN nº 1.027/2026, os órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal poderão executar somente as modalidades de transferência convencional e de transferência eletrônica.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 15, § 2º, dispõe que os órgãos estaduais e do Distrito Federal \"poderão executar somente as modalidades de transferência convencional e de transferência eletrônica\". Já o órgão máximo executivo da União, conforme o § 1º, executa somente a eletrônica e a eletrônica custodiada.",
+      "lawRef": "Resolução CONTRAN nº 1.027/2026, art. 15, §§ 1º e 2º.",
+      "moduleId": "ctb-22",
+      "chapterId": "ctb-22-cap-03",
+      "set": "lei",
+      "subject": "Modalidades executadas por Estados e União",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m22-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Somente poderá existir uma Autorização para Transferência de Propriedade do Veículo em meio digital (ATPV-e) ativa por veículo, e os eventos de geração, registro de assinatura, comunicação de venda e cancelamento deverão ser comunicados às partes.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 27, § 5º, da Resolução 1.027/2026 prevê: \"Somente poderá existir uma ATPV-e ativa por veículo, e os eventos de geração, registro de assinatura, comunicação de venda e cancelamento deverão ser comunicados às partes\". A unicidade da ATPV-e ativa é o detalhe cobrado.",
+      "lawRef": "Resolução CONTRAN nº 1.027/2026, art. 27, § 5º.",
+      "moduleId": "ctb-22",
+      "chapterId": "ctb-22-cap-03",
+      "set": "lei",
+      "subject": "ATPV-e ativa por veículo",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m22-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O registro da intenção de venda poderá ser cancelado a qualquer tempo por solicitação do proprietário do veículo, inclusive após a comunicação de venda, desde que a transferência de propriedade ainda não tenha sido concluída.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 22 da Resolução 1.027/2026 admite o cancelamento a qualquer tempo, \"desde que a comunicação de venda ainda não tenha sido realizada\". O limite é a comunicação de venda, e não a conclusão da transferência.",
+      "lawRef": "Resolução CONTRAN nº 1.027/2026, art. 22, caput.",
+      "moduleId": "ctb-22",
+      "chapterId": "ctb-22-cap-03",
+      "set": "lei",
+      "subject": "Cancelamento da intenção de venda",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m22-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nos processos de transferência executados pelos órgãos estaduais e do Distrito Federal, o registro da intenção de venda poderá ser realizado perante o órgão executivo de trânsito de qualquer Unidade da Federação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 18, § 2º, da Resolução 1.027/2026 exige que o registro seja feito \"perante o órgão ou entidade responsável pelo registro do veículo, vedado o processamento em Unidade Federativa diversa\". A liberdade de escolha da UF é o elemento inventado.",
+      "lawRef": "Resolução CONTRAN nº 1.027/2026, art. 18, § 2º.",
+      "moduleId": "ctb-22",
+      "chapterId": "ctb-22-cap-03",
+      "set": "lei",
+      "subject": "Local do registro da intenção de venda",
+      "difficulty": "intermediário"
     }
   ];

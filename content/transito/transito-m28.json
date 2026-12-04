@@ -549,8 +549,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m28-ll-01",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Reteste no etilômetro",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Pela Resolução 1.031/2026, o reteste no etilômetro é necessário sempre que a primeira medição indicar presença de álcool, ainda que o resultado obtido seja válido e não haja problema técnico ou operacional.",
+        "answer": false,
+        "comment": "Errado. O art. 5º, § 2º, dispõe: \"O reteste será necessário somente quando a obtenção de resultado válido restar prejudicada por motivo técnico ou operacional, inclusive para afastar eventual influência de álcool presente no trato respiratório superior\". O reteste é exceção ligada à invalidade do resultado, e não regra para toda medição positiva.",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, art. 5º, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, art. 5º, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-ll-02",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Exames suplementares do crime",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Segundo a Resolução 1.031/2026, os exames de sangue, o exame clínico com laudo de médico perito e os exames laboratoriais são suplementares, feitos a critério da autoridade policial, e podem servir como contraprova no inquérito.",
+        "answer": true,
+        "comment": "Certo. O art. 9º, § 3º, dispõe: \"Os exames previstos nos incisos IV, V e VI do caput são suplementares, a serem realizados a critério da autoridade policial, podendo servir como contraprova, no âmbito do inquérito\", permanecendo válidos os resultados dos incisos I, II ou III para a infração administrativa.",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, art. 9º, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, art. 9º, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-ll-03",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Alcance do etilômetro",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A utilização do etilômetro destina-se exclusivamente à verificação da influência de álcool, não se aplicando à constatação da presença ou da influência de outras substâncias psicoativas.",
+        "answer": true,
+        "comment": "Certo. O art. 3º, § 3º, da Resolução 1.031/2026 afirma que o etilômetro \"destina-se exclusivamente à verificação da influência de álcool, não se aplicando à constatação da presença ou da influência de outras substâncias psicoativas\". Para as demais substâncias há o teste específico do art. 3º, § 2º, I.",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, art. 3º, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, art. 3º, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-ll-04",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-01",
+        "subject": "Devolução do veículo a condutor já autuado",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Se o veículo é devolvido a condutor já autuado pelo art. 165 ou 165-A e, em nova abordagem, configura-se de novo uma dessas infrações, o veículo fica retido até a apresentação de outro condutor habilitado, como na primeira autuação.",
+        "answer": false,
+        "comment": "Errado. O art. 11, § 4º, prevê que, configurada mais uma vez a infração, \"o veículo deve ser recolhido ao depósito, sem a possibilidade de apresentação de outro condutor habilitado\". A regra geral do caput (retenção até apresentação de condutor habilitado) não se aplica a essa reincidência.",
+        "legalBasis": "Resolução CONTRAN nº 1.031/2026, art. 11, § 4º, c/c caput.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.031/2026, art. 11, § 4º, c/c caput.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-ll-05",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Periodicidade do Levantamento e do Estudo Técnico",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Para os medidores de velocidade do tipo fixo, em vias com duas ou mais faixas de circulação no mesmo sentido, a Resolução 798/2020 exige a instalação de um único display, em um dos lados da via, para atender a todas as faixas.",
+        "answer": false,
+        "comment": "Errado. O art. 3º, § 2º, dispõe: \"Em vias com duas ou mais faixas de circulação no mesmo sentido, deve-se instalar um display para cada faixa, em ambos os lados da via ou em pórtico ou semipórtico sobre a via.\" A afirmativa trocou a regra (um display por faixa) por um único display, em um só lado.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 3º, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 3º, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-ll-06",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Raio do trecho crítico",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Considera-se trecho crítico o segmento de via inscrito em área circular que concentre número significativo de acidentes com mortes e lesões, cujo raio é de 2.500 m nas vias rurais e de 500 m nas vias urbanas ou rurais com características urbanas.",
+        "answer": true,
+        "comment": "Certo. O art. 6º, § 2º, define o raio do trecho crítico: \"2.500 m (dois mil e quinhentos metros) nas vias rurais; e 500 m (quinhentos metros) nas vias urbanas ou rurais com características urbanas\". Os valores da afirmativa correspondem ao texto.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 6º, § 2º, I e II.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 6º, § 2º, I e II.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-ll-07",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-03",
+        "subject": "Condutor sujeito a procedimentos de fiscalização",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Pelo art. 277 do CTB, o condutor envolvido em sinistro de trânsito ou alvo de fiscalização pode ser submetido a teste, exame clínico, perícia ou outro procedimento para certificar influência de álcool, na forma disciplinada pelo órgão máximo executivo de trânsito da União.",
+        "answer": false,
+        "comment": "Errado. O art. 277, caput, prevê o teste, exame clínico, perícia ou outro procedimento \"na forma disciplinada pelo Contran\". O disciplinamento é do Contran, e não do órgão máximo executivo de trânsito da União; o sujeito foi trocado na afirmativa.",
+        "legalBasis": "CTB, art. 277, caput.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 277, caput.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-ll-08",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Placa R-19 móvel",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para fins de fiscalização do excesso de velocidade, é vedada a utilização de placa R-19 que não seja fixa.",
+        "answer": true,
+        "comment": "Certo. O art. 11, § 3º, da Resolução 798/2020 estabelece: \"Para fins de fiscalização do excesso de velocidade, é vedada a utilização de placa R-19 que não seja fixa.\" A vedação alcança a placa R-19 de qualquer outro tipo, e a regra vale para fins de fiscalização do excesso de velocidade.",
+        "legalBasis": "Resolução CONTRAN nº 798/2020, art. 11, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 798/2020, art. 11, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-ll-09",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-03",
+        "subject": "Meios de caracterizar a infração do art. 165",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Segundo o art. 277, § 2º, do CTB, a infração do art. 165 também pode ser caracterizada mediante imagem, vídeo, constatação de sinais de alteração da capacidade psicomotora ou produção de quaisquer outras provas em direito admitidas.",
+        "answer": true,
+        "comment": "Certo. O art. 277, § 2º, prevê que a infração do art. 165 \"também poderá ser caracterizada mediante imagem, vídeo, constatação de sinais que indiquem, na forma disciplinada pelo Contran, alteração da capacidade psicomotora ou produção de quaisquer outras provas em direito admitidas\".",
+        "legalBasis": "CTB, art. 277, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 277, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m28-ll-10",
+        "moduleId": "ctb-28",
+        "chapterId": "ctb-28-cap-02",
+        "subject": "Prazo para expedir a notificação da autuação",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Pelo art. 281 do CTB, o auto de infração é arquivado e seu registro julgado insubsistente se, no prazo máximo de sessenta dias, não for expedida a notificação da autuação.",
+        "answer": false,
+        "comment": "Errado. O art. 281, § 1º, II, determina o arquivamento \"se, no prazo máximo de trinta dias, não for expedida a notificação da autuação\". O prazo trocado (60 por 30 dias) era a pegadinha.",
+        "legalBasis": "CTB, art. 281, § 1º, II.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 281, § 1º, II.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

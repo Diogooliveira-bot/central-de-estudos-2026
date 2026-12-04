@@ -529,8 +529,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m30-ll-01",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Escolas Públicas de Trânsito",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os órgãos ou entidades executivos de trânsito deverão promover, dentro de sua estrutura organizacional ou mediante convênio, o funcionamento de Escolas Públicas de Trânsito, nos moldes e padrões estabelecidos pelo órgão máximo executivo de trânsito da União.",
+        "answer": false,
+        "comment": "Errado. O art. 74, § 2º, dispõe que os órgãos ou entidades executivos de trânsito deverão promover \"o funcionamento de Escolas Públicas de Trânsito, nos moldes e padrões estabelecidos pelo CONTRAN\". Quem fixa os moldes e padrões é o CONTRAN, e não o órgão máximo executivo da União.",
+        "legalBasis": "CTB, art. 74, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 74, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-ll-02",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Equiparação ao fabricante na publicidade",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para efeito da regra que alcança a propaganda comercial veiculada por iniciativa do fabricante, equiparam-se ao fabricante o montador, o encarroçador, o importador e o revendedor autorizado dos veículos e demais produtos da indústria automobilística ou afins.",
+        "answer": true,
+        "comment": "Certo. O art. 77-B, § 3º, estabelece: \"Para efeito do disposto no § 2º, equiparam-se ao fabricante o montador, o encarroçador, o importador e o revendedor autorizado dos veículos e demais produtos discriminados no § 1º deste artigo\". A lista é taxativa quanto aos sujeitos equiparados.",
+        "legalBasis": "CTB, art. 77-B, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77-B, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-ll-03",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-03",
+        "subject": "Consulta pública antes das propostas de metas",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Antes de submeterem as propostas de metas ao Contran, os Cetran, o Contrandife e a Polícia Rodoviária Federal realizarão consulta ou audiência pública para manifestação da sociedade sobre as metas a serem propostas.",
+        "answer": true,
+        "comment": "Certo. O art. 326-A, § 5º, prevê: \"Antes de submeterem as propostas ao Contran, os Cetran, o Contrandife e a Polícia Rodoviária Federal realizarão consulta ou audiência pública para manifestação da sociedade sobre as metas a serem propostas\". A participação social precede o envio ao Contran.",
+        "legalBasis": "CTB, art. 326-A, § 5º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-A, § 5º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-ll-04",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-02",
+        "subject": "Períodos de intensificação das campanhas",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O CONTRAN estabelecerá, anualmente, os temas e os cronogramas das campanhas de âmbito nacional promovidas por todos os órgãos e entidades do Sistema Nacional de Trânsito, em especial nos períodos referentes às férias escolares, aos feriados nacionais e à Semana Nacional de Trânsito.",
+        "answer": false,
+        "comment": "Errado. O art. 75, caput, manda promover as campanhas \"em especial nos períodos referentes às férias escolares, feriados prolongados e à Semana Nacional de Trânsito\". O período de destaque é o dos feriados prolongados, e não o dos feriados nacionais.",
+        "legalBasis": "CTB, art. 75, caput.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 75, caput.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-ll-05",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-03",
+        "subject": "Quem calcula o índice de mortes",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O cálculo do índice de mortes por grupo de habitantes, para cada Estado e para o Distrito Federal, será feito pelo Contran, ouvidos os Cetran, o Contrandife, a Polícia Rodoviária Federal e os demais órgãos do Sistema Nacional de Trânsito.",
+        "answer": false,
+        "comment": "Errado. O art. 326-A, § 11, dispõe: \"O cálculo do índice, para cada Estado e para o Distrito Federal, será feito pelo órgão máximo executivo de trânsito da União, ouvidos os Cetran, o Contrandife, a Polícia Rodoviária Federal e os demais órgãos do Sistema Nacional de Trânsito\". O Contran fixa as metas, mas o cálculo é do órgão máximo executivo da União.",
+        "legalBasis": "CTB, art. 326-A, § 11.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-A, § 11.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-ll-06",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Sanções isoladas ou cumulativas",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "As sanções previstas para a veiculação de publicidade em desacordo com as condições dos arts. 77-A a 77-D serão aplicadas isolada ou cumulativamente, conforme dispuser o regulamento.",
+        "answer": true,
+        "comment": "Certo. O art. 77-E, § 1º, prevê: \"As sanções serão aplicadas isolada ou cumulativamente, conforme dispuser o regulamento\". O dispositivo admite tanto a aplicação isolada quanto a cumulação, a depender do regulamento.",
+        "legalBasis": "CTB, art. 77-E, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 77-E, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-ll-07",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Difusão gratuita das campanhas",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "As campanhas de âmbito nacional são de caráter permanente, e os serviços de rádio e difusão sonora de sons e imagens explorados pelo poder público são obrigados a difundi-las gratuitamente, com a frequência fixada pelo Ministério das Comunicações.",
+        "answer": false,
+        "comment": "Errado. O art. 75, § 2º, determina que tais serviços \"são obrigados a difundi-las gratuitamente, com a freqüência recomendada pelos órgãos competentes do Sistema Nacional de Trânsito\". A frequência é recomendada pelos órgãos do SNT, e não fixada pelo Ministério das Comunicações.",
+        "legalBasis": "CTB, art. 75, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 75, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-ll-08",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-01",
+        "subject": "Atribuições do Ministério da Educação",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Para a educação para o trânsito nas escolas, o Ministério da Educação, mediante proposta do Contran e do Conselho de Reitores das Universidades Brasileiras, diretamente ou mediante convênio, promoverá a adoção, em todos os níveis de ensino, de currículo interdisciplinar com conteúdo programático sobre segurança de trânsito.",
+        "answer": true,
+        "comment": "Certo. O parágrafo único do art. 76 dispõe que o Ministério da Educação, \"mediante proposta do Contran e do Conselho de Reitores das Universidades Brasileiras, diretamente ou mediante convênio, promoverá: I - a adoção, em todos os níveis de ensino, de um currículo interdisciplinar com conteúdo programático sobre segurança de trânsito\". A proposta parte de dois órgãos.",
+        "legalBasis": "CTB, art. 76, parágrafo único, I.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 76, parágrafo único, I.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-ll-09",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-03",
+        "subject": "Consolidação dos dados estatísticos",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os dados estatísticos coletados em cada Estado e no Distrito Federal serão tratados e consolidados pelos respectivos órgãos ou entidades executivos de trânsito, que os repassarão ao Contran, conforme regulamentação do Contran.",
+        "answer": false,
+        "comment": "Errado. O art. 326-A, § 9º, dispõe que os dados \"serão tratados e consolidados pelos respectivos órgãos ou entidades executivos de trânsito, que os repassarão ao órgão máximo executivo de trânsito da União, conforme regulamentação do Contran\". O destinatário é o órgão máximo executivo da União, e não o Contran.",
+        "legalBasis": "CTB, art. 326-A, § 9º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-A, § 9º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m30-ll-10",
+        "moduleId": "ctb-30",
+        "chapterId": "ctb-30-cap-03",
+        "subject": "Classificações divulgadas na Semana Nacional de Trânsito",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Com base na análise de desempenho, o Contran elaborará e divulgará, também durante a Semana Nacional de Trânsito, duas classificações ordenadas dos Estados e do Distrito Federal: uma referente ao ano analisado e outra que considere a evolução do desempenho desde o início das análises.",
+        "answer": true,
+        "comment": "Certo. O art. 326-A, § 14, I, prevê \"duas classificações ordenadas dos Estados e do Distrito Federal, uma referente ao ano analisado e outra que considere a evolução do desempenho dos Estados e do Distrito Federal desde o início das análises\". A divulgação ocorre durante a Semana Nacional de Trânsito.",
+        "legalBasis": "CTB, art. 326-A, § 14, I.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 326-A, § 14, I.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

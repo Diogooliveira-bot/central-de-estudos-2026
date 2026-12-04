@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Objetivo geral do Pnatrans",
       "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m30-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os órgãos ou entidades executivos de trânsito deverão promover, dentro de sua estrutura organizacional ou mediante convênio, o funcionamento de Escolas Públicas de Trânsito, nos moldes e padrões estabelecidos pelo órgão máximo executivo de trânsito da União.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 74, § 2º, dispõe que os órgãos ou entidades executivos de trânsito deverão promover \"o funcionamento de Escolas Públicas de Trânsito, nos moldes e padrões estabelecidos pelo CONTRAN\". Quem fixa os moldes e padrões é o CONTRAN, e não o órgão máximo executivo da União.",
+      "lawRef": "CTB, art. 74, § 2º.",
+      "moduleId": "ctb-30",
+      "chapterId": "ctb-30-cap-01",
+      "set": "lei",
+      "subject": "Escolas Públicas de Trânsito",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m30-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para efeito da regra que alcança a propaganda comercial veiculada por iniciativa do fabricante, equiparam-se ao fabricante o montador, o encarroçador, o importador e o revendedor autorizado dos veículos e demais produtos da indústria automobilística ou afins.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 77-B, § 3º, estabelece: \"Para efeito do disposto no § 2º, equiparam-se ao fabricante o montador, o encarroçador, o importador e o revendedor autorizado dos veículos e demais produtos discriminados no § 1º deste artigo\". A lista é taxativa quanto aos sujeitos equiparados.",
+      "lawRef": "CTB, art. 77-B, § 3º.",
+      "moduleId": "ctb-30",
+      "chapterId": "ctb-30-cap-01",
+      "set": "lei",
+      "subject": "Equiparação ao fabricante na publicidade",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m30-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Antes de submeterem as propostas de metas ao Contran, os Cetran, o Contrandife e a Polícia Rodoviária Federal realizarão consulta ou audiência pública para manifestação da sociedade sobre as metas a serem propostas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 326-A, § 5º, prevê: \"Antes de submeterem as propostas ao Contran, os Cetran, o Contrandife e a Polícia Rodoviária Federal realizarão consulta ou audiência pública para manifestação da sociedade sobre as metas a serem propostas\". A participação social precede o envio ao Contran.",
+      "lawRef": "CTB, art. 326-A, § 5º.",
+      "moduleId": "ctb-30",
+      "chapterId": "ctb-30-cap-03",
+      "set": "lei",
+      "subject": "Consulta pública antes das propostas de metas",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m30-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O CONTRAN estabelecerá, anualmente, os temas e os cronogramas das campanhas de âmbito nacional promovidas por todos os órgãos e entidades do Sistema Nacional de Trânsito, em especial nos períodos referentes às férias escolares, aos feriados nacionais e à Semana Nacional de Trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 75, caput, manda promover as campanhas \"em especial nos períodos referentes às férias escolares, feriados prolongados e à Semana Nacional de Trânsito\". O período de destaque é o dos feriados prolongados, e não o dos feriados nacionais.",
+      "lawRef": "CTB, art. 75, caput.",
+      "moduleId": "ctb-30",
+      "chapterId": "ctb-30-cap-02",
+      "set": "lei",
+      "subject": "Períodos de intensificação das campanhas",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m30-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O cálculo do índice de mortes por grupo de habitantes, para cada Estado e para o Distrito Federal, será feito pelo Contran, ouvidos os Cetran, o Contrandife, a Polícia Rodoviária Federal e os demais órgãos do Sistema Nacional de Trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 326-A, § 11, dispõe: \"O cálculo do índice, para cada Estado e para o Distrito Federal, será feito pelo órgão máximo executivo de trânsito da União, ouvidos os Cetran, o Contrandife, a Polícia Rodoviária Federal e os demais órgãos do Sistema Nacional de Trânsito\". O Contran fixa as metas, mas o cálculo é do órgão máximo executivo da União.",
+      "lawRef": "CTB, art. 326-A, § 11.",
+      "moduleId": "ctb-30",
+      "chapterId": "ctb-30-cap-03",
+      "set": "lei",
+      "subject": "Quem calcula o índice de mortes",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m30-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As sanções previstas para a veiculação de publicidade em desacordo com as condições dos arts. 77-A a 77-D serão aplicadas isolada ou cumulativamente, conforme dispuser o regulamento.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 77-E, § 1º, prevê: \"As sanções serão aplicadas isolada ou cumulativamente, conforme dispuser o regulamento\". O dispositivo admite tanto a aplicação isolada quanto a cumulação, a depender do regulamento.",
+      "lawRef": "CTB, art. 77-E, § 1º.",
+      "moduleId": "ctb-30",
+      "chapterId": "ctb-30-cap-01",
+      "set": "lei",
+      "subject": "Sanções isoladas ou cumulativas",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m30-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As campanhas de âmbito nacional são de caráter permanente, e os serviços de rádio e difusão sonora de sons e imagens explorados pelo poder público são obrigados a difundi-las gratuitamente, com a frequência fixada pelo Ministério das Comunicações.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 75, § 2º, determina que tais serviços \"são obrigados a difundi-las gratuitamente, com a freqüência recomendada pelos órgãos competentes do Sistema Nacional de Trânsito\". A frequência é recomendada pelos órgãos do SNT, e não fixada pelo Ministério das Comunicações.",
+      "lawRef": "CTB, art. 75, § 2º.",
+      "moduleId": "ctb-30",
+      "chapterId": "ctb-30-cap-01",
+      "set": "lei",
+      "subject": "Difusão gratuita das campanhas",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m30-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para a educação para o trânsito nas escolas, o Ministério da Educação, mediante proposta do Contran e do Conselho de Reitores das Universidades Brasileiras, diretamente ou mediante convênio, promoverá a adoção, em todos os níveis de ensino, de currículo interdisciplinar com conteúdo programático sobre segurança de trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O parágrafo único do art. 76 dispõe que o Ministério da Educação, \"mediante proposta do Contran e do Conselho de Reitores das Universidades Brasileiras, diretamente ou mediante convênio, promoverá: I - a adoção, em todos os níveis de ensino, de um currículo interdisciplinar com conteúdo programático sobre segurança de trânsito\". A proposta parte de dois órgãos.",
+      "lawRef": "CTB, art. 76, parágrafo único, I.",
+      "moduleId": "ctb-30",
+      "chapterId": "ctb-30-cap-01",
+      "set": "lei",
+      "subject": "Atribuições do Ministério da Educação",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m30-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os dados estatísticos coletados em cada Estado e no Distrito Federal serão tratados e consolidados pelos respectivos órgãos ou entidades executivos de trânsito, que os repassarão ao Contran, conforme regulamentação do Contran.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 326-A, § 9º, dispõe que os dados \"serão tratados e consolidados pelos respectivos órgãos ou entidades executivos de trânsito, que os repassarão ao órgão máximo executivo de trânsito da União, conforme regulamentação do Contran\". O destinatário é o órgão máximo executivo da União, e não o Contran.",
+      "lawRef": "CTB, art. 326-A, § 9º.",
+      "moduleId": "ctb-30",
+      "chapterId": "ctb-30-cap-03",
+      "set": "lei",
+      "subject": "Consolidação dos dados estatísticos",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m30-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Com base na análise de desempenho, o Contran elaborará e divulgará, também durante a Semana Nacional de Trânsito, duas classificações ordenadas dos Estados e do Distrito Federal: uma referente ao ano analisado e outra que considere a evolução do desempenho desde o início das análises.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 326-A, § 14, I, prevê \"duas classificações ordenadas dos Estados e do Distrito Federal, uma referente ao ano analisado e outra que considere a evolução do desempenho dos Estados e do Distrito Federal desde o início das análises\". A divulgação ocorre durante a Semana Nacional de Trânsito.",
+      "lawRef": "CTB, art. 326-A, § 14, I.",
+      "moduleId": "ctb-30",
+      "chapterId": "ctb-30-cap-03",
+      "set": "lei",
+      "subject": "Classificações divulgadas na Semana Nacional de Trânsito",
+      "difficulty": "difícil"
     }
   ];

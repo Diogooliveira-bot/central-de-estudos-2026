@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Estacionar junto ao ponto de transporte coletivo",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m13-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Estacionar nos acostamentos, salvo motivo de força maior, é infração grave, com medida administrativa de remoção do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 181, VII prevê: “nos acostamentos, salvo motivo de força maior: Infração - leve; Penalidade - multa; Medida administrativa - remoção do veículo”. A ressalva e a remoção estão corretas no enunciado; o erro é a gravidade, que é leve (R$ 88,38 e 3 pontos), não grave.",
+      "lawRef": "CTB, art. 181, VII; art. 258, IV; art. 259, IV.",
+      "moduleId": "ctb-13",
+      "chapterId": "ctb-13-cap-01",
+      "set": "lei",
+      "subject": "Acostamento e gravidade",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m13-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Estacionar onde houver guia de calçada (meio-fio) rebaixada destinada à entrada ou saída de veículos é infração média, com medida administrativa de remoção do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 181, IX prevê o estacionamento “onde houver guia de calçada (meio-fio) rebaixada destinada à entrada ou saída de veículos: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo”. O detalhe é a remoção, prevista no inciso (R$ 130,16 e 4 pontos).",
+      "lawRef": "CTB, art. 181, IX; art. 258, III; art. 259, III.",
+      "moduleId": "ctb-13",
+      "chapterId": "ctb-13-cap-01",
+      "set": "lei",
+      "subject": "Guia rebaixada",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m13-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Estacionar junto ou sobre hidrante de incêndio, registro de água ou tampa de poço de visita de galeria subterrânea configura a infração do art. 181, VI, ainda que o equipamento não esteja devidamente identificado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O inciso VI alcança o estacionamento “junto ou sobre hidrantes de incêndio, registro de água ou tampas de poços de visita de galerias subterrâneas, desde que devidamente identificados, conforme especificação do CONTRAN”. A identificação é requisito do tipo. Presente, é infração média (R$ 130,16 e 4 pontos), com remoção.",
+      "lawRef": "CTB, art. 181, VI.",
+      "moduleId": "ctb-13",
+      "chapterId": "ctb-13-cap-01",
+      "set": "lei",
+      "subject": "Hidrante e identificação",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m13-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Estacionar nos viadutos, pontes e túneis é infração grave com remoção do veículo (art. 181, XIV); parar nesses mesmos locais é infração média, sem previsão de remoção (art. 182, VIII).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 181, XIV: “nos viadutos, pontes e túneis: Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo”. Art. 182, VIII: “nos viadutos, pontes e túneis: Infração - média; Penalidade - multa”, sem medida administrativa. Em pontos, 5 (grave) contra 4 (média).",
+      "lawRef": "CTB, art. 181, XIV; art. 182, VIII; art. 259, II e III.",
+      "moduleId": "ctb-13",
+      "chapterId": "ctb-13-cap-02",
+      "set": "lei",
+      "subject": "Viadutos, pontes e túneis",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m13-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Parar o veículo no passeio ou sobre faixa destinada a pedestres é infração leve (art. 182, VI), ao passo que estacionar nesses locais é infração grave (art. 181, VIII), esta com medida administrativa de remoção.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 182, VI traz “no passeio ou sobre faixa destinada a pedestres” como “Infração - leve; Penalidade - multa”. Já o art. 181, VIII, para o estacionamento “no passeio ou sobre faixa destinada a pedestre”, prevê “Infração - grave” e “Medida administrativa - remoção do veículo”. A gravidade muda conforme o verbo.",
+      "lawRef": "CTB, art. 182, VI; art. 181, VIII.",
+      "moduleId": "ctb-13",
+      "chapterId": "ctb-13-cap-02",
+      "set": "lei",
+      "subject": "Parar x estacionar no passeio",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m13-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Estacionar ao lado de outro veículo em fila dupla é infração grave, punida com multa de R$ 130,16 e remoção do veículo, computando-se cinco pontos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 181, XI classifica a conduta como “Infração - grave”, com “Medida administrativa - remoção do veículo”. Pelos arts. 258, II e 259, II, a infração grave tem multa de R$ 195,23 e cinco pontos; R$ 130,16 é o valor da infração média (art. 258, III).",
+      "lawRef": "CTB, art. 181, XI; art. 258, II e III; art. 259, II.",
+      "moduleId": "ctb-13",
+      "chapterId": "ctb-13-cap-01",
+      "set": "lei",
+      "subject": "Fila dupla: valor e pontos",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m13-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Estacionar na pista de rolamento de via dotada de acostamento é infração de natureza grave, a mesma natureza prevista para parar nessa situação (art. 182, V).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 181, V trata o estacionamento “na pista de rolamento das estradas, das rodovias, das vias de trânsito rápido e das vias dotadas de acostamento” como “Infração - gravíssima”, com remoção. Grave é a natureza de parar nesses locais (art. 182, V). Estacionar: R$ 293,47 e 7 pontos.",
+      "lawRef": "CTB, art. 181, V; art. 182, V.",
+      "moduleId": "ctb-13",
+      "chapterId": "ctb-13-cap-01",
+      "set": "lei",
+      "subject": "Pista de rolamento com acostamento",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m13-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Estacionar em desacordo com as posições estabelecidas no CTB é infração média, com remoção do veículo; parar em desacordo com essas posições é infração leve, sem previsão de remoção.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 181, IV: “em desacordo com as posições estabelecidas neste Código: Infração - média; Penalidade - multa; Medida administrativa - remoção do veículo”. Art. 182, IV, com a mesma descrição: “Infração - leve; Penalidade - multa”, sem medida administrativa. A redação é igual; a gravidade depende do verbo.",
+      "lawRef": "CTB, art. 181, IV; art. 182, IV.",
+      "moduleId": "ctb-13",
+      "chapterId": "ctb-13-cap-01",
+      "set": "lei",
+      "subject": "Posições do CTB: estacionar x parar",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m13-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Estacionar em desacordo com as condições regulamentadas especificamente pela sinalização (placa Estacionamento Regulamentado) é infração grave, com medida administrativa de remoção do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 181, XVII pune estacionar “em desacordo com as condições regulamentadas especificamente pela sinalização (placa - Estacionamento Regulamentado): Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo”. Atenção: a natureza é grave (R$ 195,23 e 5 pontos), e não média como no Proibido Estacionar.",
+      "lawRef": "CTB, art. 181, XVII; art. 258, II; art. 259, II.",
+      "moduleId": "ctb-13",
+      "chapterId": "ctb-13-cap-01",
+      "set": "lei",
+      "subject": "Estacionamento regulamentado",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m13-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Estacionar na área de cruzamento de vias configura a infração grave do art. 181, XII, ainda que a circulação de veículos e pedestres não seja prejudicada.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O inciso XII exige o estacionamento “na área de cruzamento de vias, prejudicando a circulação de veículos e pedestres”. O prejuízo à circulação integra o tipo; sem ele, não se configura essa infração. Presente o requisito, é grave, com remoção do veículo.",
+      "lawRef": "CTB, art. 181, XII.",
+      "moduleId": "ctb-13",
+      "chapterId": "ctb-13-cap-01",
+      "set": "lei",
+      "subject": "Área de cruzamento",
+      "difficulty": "difícil"
     }
   ];

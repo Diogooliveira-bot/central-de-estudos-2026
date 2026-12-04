@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Capacidade máxima de tração",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m15-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Deixar de sinalizar a via de forma a prevenir os demais condutores, quando tiver de remover o veículo da pista de rolamento ou permanecer no acostamento, ou quando a carga for derramada e não puder ser retirada imediatamente, é infração grave.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 225 pune deixar de sinalizar a via, e, “à noite, não manter acesas as luzes externas ou omitir-se quanto a providências necessárias para tornar visível o local”, nas hipóteses dos incisos I (remover o veículo da pista ou permanecer no acostamento) e II (carga derramada): “Infração - grave; Penalidade - multa”.",
+      "lawRef": "CTB, art. 225, I e II.",
+      "moduleId": "ctb-15",
+      "chapterId": "ctb-15-cap-01",
+      "set": "lei",
+      "subject": "Sinalização na via: art. 225",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m15-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Deixar de retirar todo e qualquer objeto que tenha sido utilizado para sinalização temporária da via é infração de natureza leve.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 226 dispõe: “Deixar de retirar todo e qualquer objeto que tenha sido utilizado para sinalização temporária da via: Infração - média; Penalidade - multa.” A natureza é média (R$ 130,16 e 4 pontos), não leve.",
+      "lawRef": "CTB, art. 226.",
+      "moduleId": "ctb-15",
+      "chapterId": "ctb-15-cap-01",
+      "set": "lei",
+      "subject": "Sinalização temporária",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m15-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Usar indevidamente no veículo aparelho de alarme ou que produza sons e ruído que perturbem o sossego público, em desacordo com normas do CONTRAN, é infração média, punida com multa e apreensão do veículo, com remoção como medida administrativa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 229: “Infração - média; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo.” Pegadinha: a natureza é média, mas a penalidade traz apreensão além da multa. O art. 228 (som em volume não autorizado) é grave, com retenção.",
+      "lawRef": "CTB, art. 229.",
+      "moduleId": "ctb-15",
+      "chapterId": "ctb-15-cap-01",
+      "set": "lei",
+      "subject": "Alarme e ruído: art. 229",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m15-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Conduzir o veículo sem qualquer uma das placas de identificação é infração gravíssima, punida com multa e apreensão do veículo, com retenção do veículo para regularização como medida administrativa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 230, IV está no grupo cuja consequência é: “Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo”. A natureza e a penalidade estão corretas no enunciado; o erro é a medida, que é remoção, e não retenção para regularização (R$ 293,47 e 7 pontos).",
+      "lawRef": "CTB, art. 230, IV.",
+      "moduleId": "ctb-15",
+      "chapterId": "ctb-15-cap-02",
+      "set": "lei",
+      "subject": "Placas de identificação ausentes",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m15-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Conduzir o veículo com defeito no sistema de iluminação ou de sinalização, ou com lâmpadas queimadas, é infração grave, sem medida administrativa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. Art. 230, XXII: “com defeito no sistema de iluminação, de sinalização ou com lâmpadas queimadas: Infração - média; Penalidade - multa.” A ausência de medida administrativa está correta; o erro é a natureza, que é média (R$ 130,16 e 4 pontos), e não grave. O inciso XIII (sistema de iluminação alterado) é grave, com retenção.",
+      "lawRef": "CTB, art. 230, XXII.",
+      "moduleId": "ctb-15",
+      "chapterId": "ctb-15-cap-02",
+      "set": "lei",
+      "subject": "Lâmpadas queimadas",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m15-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Conduzir o veículo sem acionar o limpador de pára-brisa sob chuva é infração grave, com retenção do veículo para regularização.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 230, XIX integra o grupo dos incisos VII a XIX, para o qual o artigo prevê: “Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização”. Detalhe: a conduta é não acionar o limpador “sob chuva”.",
+      "lawRef": "CTB, art. 230, XIX.",
+      "moduleId": "ctb-15",
+      "chapterId": "ctb-15-cap-02",
+      "set": "lei",
+      "subject": "Limpador de pára-brisa sob chuva",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m15-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Transitar em desacordo com a autorização especial para dimensões excedentes, ou com ela vencida, é infração grave punida apenas com multa, com medida administrativa de remoção do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 231, VI prevê: “Infração - grave; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo.” A natureza e a medida estão corretas no enunciado; o erro é a penalidade, que inclui a apreensão do veículo além da multa. Sem autorização (inciso IV), a medida é retenção.",
+      "lawRef": "CTB, art. 231, VI.",
+      "moduleId": "ctb-15",
+      "chapterId": "ctb-15-cap-03",
+      "set": "lei",
+      "subject": "Autorização especial vencida",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m15-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Transitar produzindo fumaça, gases ou partículas em níveis superiores aos fixados pelo CONTRAN é infração grave, enquanto transitar derramando carga sobre a via é infração gravíssima.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 231, III integra o grupo “Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização”, ao passo que o inciso II (derramando, lançando ou arrastando carga, combustível, lubrificante ou objeto) é “Infração - gravíssima”.",
+      "lawRef": "CTB, art. 231, II e III.",
+      "moduleId": "ctb-15",
+      "chapterId": "ctb-15-cap-03",
+      "set": "lei",
+      "subject": "Fumaça x derramar carga",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m15-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na tabela do art. 231, V, o excesso de peso de 601 a 800 kg acresce à multa o valor de R$ 10,64, a cada duzentos quilogramas ou fração de excesso apurado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 231, V (infração média) prevê multa “acrescida a cada duzentos quilogramas ou fração de excesso de peso apurado”, e a alínea b traz: “de 601 (seiscentos e um) a 800 kg (oitocentos quilogramas) - R$ 10,64”. Até 600 kg, R$ 5,32; de 801 a 1.000 kg, R$ 21,28.",
+      "lawRef": "CTB, art. 231, V, “b”.",
+      "moduleId": "ctb-15",
+      "chapterId": "ctb-15-cap-03",
+      "set": "lei",
+      "subject": "Tabela do excesso de peso",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m15-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo o art. 259, § 4º, II, a pontuação é atribuída ao condutor identificado pelas infrações dos arts. 221 e 232, mas não pela infração do art. 233.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 259, § 4º, II exclui a atribuição de pontos pelas infrações “previstas no art. 221, nos incisos VII e XXI do art. 230 e nos arts. 232, 233, 233-A, 240 e 241”. Os arts. 221, 232 e 233 estão todos excluídos, sem prejuízo das demais penalidades e medidas.",
+      "lawRef": "CTB, art. 259, § 4º, II.",
+      "moduleId": "ctb-15",
+      "chapterId": "ctb-15-cap-03",
+      "set": "lei",
+      "subject": "Pontuação sem atribuição ao condutor",
+      "difficulty": "difícil"
     }
   ];

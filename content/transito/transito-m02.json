@@ -610,8 +610,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m02-ll-01",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-02",
+        "subject": "Contribuições da consulta pública",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "As contribuições recebidas na consulta pública sobre propostas de normas regulamentares do CONTRAN ficam à disposição do público pelo prazo de 5 anos, contado da data de encerramento da consulta.",
+        "answer": false,
+        "comment": "Errado. O art. 12, § 2º, dispõe que as contribuições \"ficarão à disposição do público pelo prazo de 2 (dois) anos, contado da data de encerramento da consulta pública\". O prazo de 30 dias do § 1º é da consulta em si; o de disponibilização das contribuições é de dois anos.",
+        "legalBasis": "CTB, art. 12, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 12, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-ll-02",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-02",
+        "subject": "Deliberação ad referendum do CONTRAN",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A deliberação editada pelo presidente do Contran ad referendum do Plenário, em caso de urgência e relevante interesse público, perde a eficácia se não aprovada em 120 dias, mantidos os efeitos dela decorrentes, sendo vedada sua reedição.",
+        "answer": true,
+        "comment": "Certo. O art. 12, § 4º, prevê que a deliberação \"na hipótese de não ser aprovada pelo Plenário do Contran no prazo de 120 (cento e vinte) dias, perderá sua eficácia, com manutenção dos efeitos dela decorrentes\" e \"vedada sua reedição\". A perda de eficácia não desfaz os efeitos já produzidos.",
+        "legalBasis": "CTB, art. 12, §§ 3º e 4º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 12, §§ 3º e 4º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-ll-03",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-01",
+        "subject": "Objetivos do SNT: diretrizes",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "É objetivo básico do SNT estabelecer as diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento.",
+        "answer": true,
+        "comment": "Certo. O art. 6º, I, fixa como objetivo \"estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento\". Os cinco valores e a fiscalização do cumprimento constam do inciso.",
+        "legalBasis": "CTB, art. 6º, I.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 6º, I.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-ll-04",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-02",
+        "subject": "Mandato dos membros do CETRAN",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O mandato dos membros do CETRAN e do CONTRANDIFE é de quatro anos, admitida a recondução, e eles são nomeados pelos Governadores.",
+        "answer": false,
+        "comment": "Errado. O art. 15, § 3º, estabelece: \"O mandato dos membros do CETRAN e do CONTRANDIFE é de dois anos, admitida a recondução.\" A recondução é admitida, mas o prazo do mandato é de dois anos, e não de quatro.",
+        "legalBasis": "CTB, art. 15, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 15, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-ll-05",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-02",
+        "subject": "Recurso contra decisão do CETRAN",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Dos recursos julgados pelo CETRAN contra decisões das JARI e contra decisões de órgãos executivos estaduais em casos de inaptidão permanente, não cabe recurso na esfera administrativa.",
+        "answer": true,
+        "comment": "Certo. O art. 14, parágrafo único, diz: \"Dos casos previstos no inciso V, julgados pelo órgão, não cabe recurso na esfera administrativa.\" O inciso V abrange os recursos contra decisões das JARI e dos órgãos executivos estaduais nos casos de inaptidão permanente.",
+        "legalBasis": "CTB, art. 14, V e parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 14, V e parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-ll-06",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-03",
+        "subject": "Registros nacionais do órgão máximo executivo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Compete ao órgão máximo executivo de trânsito da União organizar e manter o Renainf e o RNPC; o Registro Nacional de Sinistros e Estatísticas de Trânsito (Renaest) deve ser organizado e mantido pelo CONTRAN.",
+        "answer": false,
+        "comment": "Errado. O art. 19 atribui ao órgão máximo executivo da União, no inciso XXXII, \"organizar e manter o Registro Nacional de Sinistros e Estatísticas de Trânsito (Renaest)\", além do Renainf (XXX) e do RNPC (XXXI). Os três registros estão com o mesmo órgão, e não com o CONTRAN.",
+        "legalBasis": "CTB, art. 19, XXX a XXXII.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 19, XXX a XXXII.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-ll-07",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-02",
+        "subject": "Conflitos de circunscrição e competência",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Compete ao Contran dirimir conflitos sobre circunscrição e competência de trânsito no âmbito da União, dos Estados e do Distrito Federal; no âmbito dos Municípios, essa atribuição é dos CETRAN e do CONTRANDIFE.",
+        "answer": true,
+        "comment": "Certo. O art. 12, XIV, atribui ao Contran \"dirimir conflitos sobre circunscrição e competência de trânsito no âmbito da União, dos Estados e do Distrito Federal\", e o art. 14, IX, atribui aos CETRAN e ao CONTRANDIFE \"dirimir conflitos sobre circunscrição e competência de trânsito no âmbito dos Municípios\". Cada colegiado cuida de um nível.",
+        "legalBasis": "CTB, art. 12, XIV, e art. 14, IX.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 12, XIV, e art. 14, IX.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-ll-08",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-05",
+        "subject": "Delegação de competências privativas",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "As competências privativas previstas no § 2º do art. 22 e no § 4º do art. 24 do CTB não podem ser delegadas por meio do convênio de que trata o art. 25.",
+        "answer": false,
+        "comment": "Errado. O art. 24-A, parágrafo único, dispõe: \"As competências privativas previstas no § 2º do art. 22 e no § 4º do art. 24 podem ser delegadas por meio do convênio de que trata o art. 25 deste Código.\" Privativa não significa indelegável por convênio.",
+        "legalBasis": "CTB, art. 24-A, parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 24-A, parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-ll-09",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-05",
+        "subject": "Veículos de tração humana e animal",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Compete aos órgãos executivos de trânsito dos Municípios registrar e licenciar veículos de tração e propulsão humana e de tração animal, e conceder autorização para conduzir esses veículos.",
+        "answer": true,
+        "comment": "Certo. O art. 24, XVII, atribui ao Município \"registrar e licenciar, na forma da legislação, veículos de tração e propulsão humana e de tração animal\", e o inciso XVIII, \"conceder autorização para conduzir veículos de propulsão humana e de tração animal\".",
+        "legalBasis": "CTB, art. 24, XVII e XVIII.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 24, XVII e XVIII.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m02-ll-10",
+        "moduleId": "ctb-02",
+        "chapterId": "ctb-02-cap-02",
+        "subject": "Presidência do CONTRAN",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O Contran é presidido pelo dirigente do órgão máximo executivo de trânsito da União, que também atua como seu Secretário-Executivo.",
+        "answer": false,
+        "comment": "Errado. O art. 10, § 3º-A, diz que o Contran \"será presidido pelo Ministro de Estado ao qual estiver subordinado o órgão máximo executivo de trânsito da União\". O dirigente desse órgão é apenas o Secretário-Executivo (§ 5º), não o presidente.",
+        "legalBasis": "CTB, art. 10, §§ 3º-A e 5º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 10, §§ 3º-A e 5º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

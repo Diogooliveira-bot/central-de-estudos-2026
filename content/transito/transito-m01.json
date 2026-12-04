@@ -547,8 +547,216 @@
         "approved": 10,
         "reviewedAt": "2026-11-30"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente. Aprovação do módulo também depende do glossário integral e da integração no leitor da Central."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente. Aprovação do módulo também depende do glossário integral e da integração no leitor da Central.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m01-ll-01",
+        "moduleId": "ctb-01",
+        "chapterId": "ctb-01-cap-03",
+        "subject": "Conceito de ciclomotor",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Segundo o Anexo I do CTB, ciclomotor é o veículo de duas ou três rodas, com motor de combustão de até 50 cm³ ou elétrico de até 4 kW, cuja velocidade máxima de fabricação não exceda 60 km/h.",
+        "answer": false,
+        "comment": "Errado. O Anexo I define ciclomotor como veículo \"cuja velocidade máxima de fabricação não exceda a 50 Km/h\". Os demais elementos (2 ou 3 rodas, 50 cm³ de cilindrada ou motor elétrico de potência máxima de 4 kW) estão corretos; o erro está só no limite de velocidade, que é de 50 km/h e não de 60 km/h.",
+        "legalBasis": "CTB, Anexo I (ciclomotor).",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (ciclomotor).",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m01-ll-02",
+        "moduleId": "ctb-01",
+        "chapterId": "ctb-01-cap-03",
+        "subject": "Conceito de caminhão",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para o Anexo I do CTB, caminhão é o veículo automotor destinado ao transporte de carga com peso bruto total igual ou superior a 3.500 kg, podendo tracionar ou arrastar outro veículo, respeitada a capacidade máxima de tração.",
+        "answer": false,
+        "comment": "Errado. O Anexo I define caminhão como veículo automotor destinado ao transporte de carga \"com peso bruto total superior a 3.500 kg\". O texto diz \"superior a\", e não \"igual ou superior a\": um veículo de exatamente 3.500 kg de peso bruto total não se enquadra nessa definição.",
+        "legalBasis": "CTB, Anexo I (caminhão).",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (caminhão).",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m01-ll-03",
+        "moduleId": "ctb-01",
+        "chapterId": "ctb-01-cap-03",
+        "subject": "Microônibus e ônibus",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Pelo Anexo I do CTB, ônibus é o veículo automotor de transporte coletivo com capacidade para mais de vinte passageiros, ainda que, por adaptações para maior comodidade, transporte número menor; microônibus tem capacidade para até vinte.",
+        "answer": true,
+        "comment": "Certo. O Anexo I diz que ônibus tem \"capacidade para mais de vinte passageiros, ainda que, em virtude de adaptações com vista à maior comodidade destes, transporte número menor\", e que microônibus tem \"capacidade para até vinte passageiros\". Vinte passageiros ainda é microônibus.",
+        "legalBasis": "CTB, Anexo I (microônibus e ônibus).",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (microônibus e ônibus).",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m01-ll-04",
+        "moduleId": "ctb-01",
+        "chapterId": "ctb-01-cap-03",
+        "subject": "Conceito de automóvel",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Pelo Anexo I do CTB, automóvel é o veículo automotor destinado ao transporte de passageiros, com capacidade para até oito pessoas, exclusive o condutor.",
+        "answer": true,
+        "comment": "Certo. O Anexo I define automóvel como veículo automotor \"destinado ao transporte de passageiros, com capacidade para até oito pessoas, exclusive o condutor\". O detalhe que pega é a expressão \"exclusive o condutor\": as oito pessoas são os passageiros, sem contar quem dirige.",
+        "legalBasis": "CTB, Anexo I (automóvel).",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (automóvel).",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m01-ll-05",
+        "moduleId": "ctb-01",
+        "chapterId": "ctb-01-cap-04",
+        "subject": "Ciclovia e ciclofaixa",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Segundo o Anexo I do CTB, ciclovia é a parte da pista de rolamento destinada à circulação exclusiva de ciclos, delimitada por sinalização específica, enquanto ciclofaixa é a pista própria separada fisicamente do tráfego comum.",
+        "answer": false,
+        "comment": "Errado. Os conceitos estão trocados. O Anexo I define ciclofaixa como \"parte da pista de rolamento destinada à circulação exclusiva de ciclos, delimitada por sinalização específica\" e ciclovia como \"pista própria destinada à circulação de ciclos, separada fisicamente do tráfego comum\".",
+        "legalBasis": "CTB, Anexo I (ciclofaixa e ciclovia).",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (ciclofaixa e ciclovia).",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m01-ll-06",
+        "moduleId": "ctb-01",
+        "chapterId": "ctb-01-cap-03",
+        "subject": "Veículo de carga e passageiros",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O Anexo I do CTB admite que o veículo de carga transporte dois passageiros, exclusive o condutor, sem que isso o descaracterize como veículo destinado ao transporte de carga.",
+        "answer": true,
+        "comment": "Certo. A definição é: \"veículo destinado ao transporte de carga, podendo transportar dois passageiros, exclusive o condutor\". O detalhe que pega é a expressão \"exclusive o condutor\": o limite de dois refere-se aos passageiros, sem contar quem dirige.",
+        "legalBasis": "CTB, Anexo I (veículo de carga).",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (veículo de carga).",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m01-ll-07",
+        "moduleId": "ctb-01",
+        "chapterId": "ctb-01-cap-01",
+        "subject": "Operação de carga e descarga",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Conforme o Anexo I do CTB, operação de carga e descarga é a imobilização do veículo pelo tempo estritamente necessário ao carregamento ou descarregamento, na forma disciplinada pelo CONTRAN.",
+        "answer": false,
+        "comment": "Errado. O Anexo I diz que a imobilização se dá \"na forma disciplinada pelo órgão ou entidade executivo de trânsito competente com circunscrição sobre a via\". Quem disciplina é o órgão executivo com circunscrição sobre a via, e não o CONTRAN.",
+        "legalBasis": "CTB, Anexo I (operação de carga e descarga); art. 1º, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (operação de carga e descarga); art. 1º, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m01-ll-08",
+        "moduleId": "ctb-01",
+        "chapterId": "ctb-01-cap-03",
+        "subject": "Conceito de veículo de coleção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Para o Anexo I do CTB, veículo de coleção é o veículo fabricado há mais de 30 anos, original ou modificado, que possui valor histórico próprio.",
+        "answer": true,
+        "comment": "Certo. O Anexo I define veículo de coleção como \"veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio\". Os pontos cobráveis são o prazo (\"mais de 30 anos\") e a expressão \"original ou modificado\", que não exige que o veículo esteja como saiu de fábrica.",
+        "legalBasis": "CTB, Anexo I (veículo de coleção).",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (veículo de coleção).",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m01-ll-09",
+        "moduleId": "ctb-01",
+        "chapterId": "ctb-01-cap-04",
+        "subject": "Via de trânsito rápido",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Via de trânsito rápido é aquela caracterizada por acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível.",
+        "answer": true,
+        "comment": "Certo. A definição do Anexo I é: \"aquela caracterizada por acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível\". Os quatro elementos aparecem de forma cumulativa.",
+        "legalBasis": "CTB, Anexo I (via de trânsito rápido).",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (via de trânsito rápido).",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m01-ll-10",
+        "moduleId": "ctb-01",
+        "chapterId": "ctb-01-cap-04",
+        "subject": "Via arterial",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Via arterial é aquela caracterizada por interseções em nível, geralmente controlada por semáforo, sem acessibilidade aos lotes lindeiros, possibilitando o trânsito entre as regiões da cidade.",
+        "answer": false,
+        "comment": "Errado. O Anexo I define via arterial como a caracterizada por interseções em nível, geralmente controlada por semáforo, \"com acessibilidade aos lotes lindeiros e às vias secundárias e locais\". A ausência de acessibilidade aos lotes é característica da via de trânsito rápido.",
+        "legalBasis": "CTB, Anexo I (via arterial).",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, Anexo I (via arterial).",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "filters": [],
   "reviewCheckItems": [

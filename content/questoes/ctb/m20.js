@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Pena do racha",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m20-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nos crimes de trânsito, o juiz fixará a pena-base segundo as diretrizes do art. 59 do Código Penal, dando especial atenção à culpabilidade do agente e às circunstâncias e consequências do crime.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 291, § 4º, determina: \"O juiz fixará a pena-base segundo as diretrizes previstas no art. 59 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), dando especial atenção à culpabilidade do agente e às circunstâncias e consequências do crime.\" Os três elementos destacados são exatamente esses.",
+      "lawRef": "CTB, art. 291, § 4º.",
+      "moduleId": "ctb-20",
+      "chapterId": "ctb-20-cap-01",
+      "set": "lei",
+      "subject": "Fixação da pena-base",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m20-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Da decisão que decretar a suspensão ou a medida cautelar de proibição de obter a habilitação, ou da que indeferir o requerimento do Ministério Público, caberá recurso em sentido estrito, sem efeito suspensivo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O parágrafo único do art. 294 diz: \"Da decisão que decretar a suspensão ou a medida cautelar, ou da que indeferir o requerimento do Ministério Público, caberá recurso em sentido estrito, sem efeito suspensivo.\" O detalhe é que o recurso cabe contra as duas decisões, e sem efeito suspensivo.",
+      "lawRef": "CTB, art. 294, parágrafo único.",
+      "moduleId": "ctb-20",
+      "chapterId": "ctb-20-cap-01",
+      "set": "lei",
+      "subject": "Recurso contra a medida cautelar",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m20-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Comete o crime do art. 309 quem dirige veículo automotor, em via pública, sem a devida Permissão para Dirigir ou Habilitação ou, ainda, se suspenso o direito de dirigir, gerando perigo de dano, com pena de detenção de seis meses a um ano, ou multa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 309 tipifica: \"Dirigir veículo automotor, em via pública, sem a devida Permissão para Dirigir ou Habilitação ou, ainda, se cassado o direito de dirigir, gerando perigo de dano\". O tipo fala em direito \"cassado\"; o condutor com direito \"suspenso\" aparece no art. 310, como destinatário de quem lhe entrega a direção.",
+      "lawRef": "CTB, art. 309.",
+      "moduleId": "ctb-20",
+      "chapterId": "ctb-20-cap-03",
+      "set": "lei",
+      "subject": "Direção sem habilitação e direito cassado",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m20-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Se o réu for reincidente na prática de crime previsto no CTB, o juiz poderá, a seu critério, aplicar a penalidade de suspensão da permissão ou habilitação para dirigir, sem prejuízo das demais sanções penais cabíveis.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 296 estabelece: \"Se o réu for reincidente na prática de crime previsto neste Código, o juiz aplicará a penalidade de suspensão da permissão ou habilitação para dirigir veículo automotor, sem prejuízo das demais sanções penais cabíveis.\" O verbo é imperativo (\"aplicará\"), e não faculdade.",
+      "lawRef": "CTB, art. 296.",
+      "moduleId": "ctb-20",
+      "chapterId": "ctb-20-cap-01",
+      "set": "lei",
+      "subject": "Reincidência e suspensão",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m20-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "São circunstâncias que sempre agravam as penalidades dos crimes de trânsito ter o condutor cometido a infração com dano potencial para três ou mais pessoas ou com grande risco de grave dano patrimonial a terceiros.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 298, I, prevê a agravante quando a infração é cometida \"com dano potencial para duas ou mais pessoas ou com grande risco de grave dano patrimonial a terceiros\". O número trocado de duas para três descaracteriza o texto.",
+      "lawRef": "CTB, art. 298, I.",
+      "moduleId": "ctb-20",
+      "chapterId": "ctb-20-cap-01",
+      "set": "lei",
+      "subject": "Agravante por dano potencial",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m20-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "No homicídio culposo cometido na direção de veículo automotor, a pena é aumentada de 1/3 à metade se o agente, no exercício de sua profissão ou atividade, estiver conduzindo veículo de transporte de passageiros ou de carga.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 302, § 1º, IV, aumenta a pena se o agente, \"no exercício de sua profissão ou atividade, estiver conduzindo veículo de transporte de passageiros\". O texto não menciona o transporte de carga; o acréscimo é indevido.",
+      "lawRef": "CTB, art. 302, § 1º, IV.",
+      "moduleId": "ctb-20",
+      "chapterId": "ctb-20-cap-02",
+      "set": "lei",
+      "subject": "Aumento de pena no homicídio culposo",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m20-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na lesão corporal culposa na direção de veículo automotor, aumenta-se a pena de 1/3 à metade se ocorrer qualquer das hipóteses previstas no § 1º do art. 302 do CTB.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 303, § 1º, dispõe: \"Aumenta-se a pena de 1/3 (um terço) à metade, se ocorrer qualquer das hipóteses do § 1º do art. 302.\" A causa de aumento da lesão corporal remete às mesmas hipóteses do homicídio culposo.",
+      "lawRef": "CTB, art. 303, § 1º.",
+      "moduleId": "ctb-20",
+      "chapterId": "ctb-20-cap-02",
+      "set": "lei",
+      "subject": "Aumento de pena na lesão culposa",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m20-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para se determinar a alteração da capacidade psicomotora prevista no caput do art. 306, poderá ser empregado qualquer aparelho homologado pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 306, § 4º, estabelece: \"Poderá ser empregado qualquer aparelho homologado pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO - para se determinar o previsto no caput.\" O órgão que homologa o aparelho é o INMETRO.",
+      "lawRef": "CTB, art. 306, § 4º.",
+      "moduleId": "ctb-20",
+      "chapterId": "ctb-20-cap-02",
+      "set": "lei",
+      "subject": "Aparelhos para aferição",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m20-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Se da prática do crime de racha resultar morte e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena privativa de liberdade é de reclusão de cinco a dez anos, sem prejuízo das outras penas previstas no artigo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 308, § 2º, prevê, em caso de morte e sem dolo, \"a pena privativa de liberdade é de reclusão de 5 (cinco) a 10 (dez) anos, sem prejuízo das outras penas previstas neste artigo\". Não confundir com o § 1º (lesão grave: reclusão de 3 a 6 anos).",
+      "lawRef": "CTB, art. 308, § 2º.",
+      "moduleId": "ctb-20",
+      "chapterId": "ctb-20-cap-03",
+      "set": "lei",
+      "subject": "Racha com resultado morte",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m20-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para os crimes relacionados nos arts. 302 a 310 do CTB, se o juiz aplicar a substituição da pena privativa de liberdade por restritiva de direitos, esta deverá ser prestação de serviço à comunidade ou a entidades públicas em atividades relacionadas a vítimas de trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 312-A refere-se aos \"crimes relacionados nos arts. 302 a 312 deste Código\", e não apenas até o art. 310. A substituição, nesses casos, deve ser prestação de serviço à comunidade ou a entidades públicas nas atividades listadas nos incisos I a IV.",
+      "lawRef": "CTB, art. 312-A, caput.",
+      "moduleId": "ctb-20",
+      "chapterId": "ctb-20-cap-03",
+      "set": "lei",
+      "subject": "Pena restritiva de direitos",
+      "difficulty": "difícil"
     }
   ];

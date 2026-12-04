@@ -604,8 +604,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m12-ll-01",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-01",
+        "subject": "Faixa ou pista da esquerda exclusiva",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Transitar na faixa ou pista da esquerda, regulamentada como de circulação exclusiva para determinado tipo de veículo, constitui infração de natureza leve, punida com multa.",
+        "answer": false,
+        "comment": "Errado. O art. 184, II, trata de transitar \"na faixa ou pista da esquerda regulamentada como de circulação exclusiva para determinado tipo de veículo\" e a classifica como \"Infração - grave; Penalidade - multa\". A natureza leve é a do inciso I (faixa da direita), que ainda traz exceções.",
+        "legalBasis": "CTB, art. 184, II.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 184, II.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-ll-02",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-01",
+        "subject": "Faixa exclusiva de transporte coletivo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Transitar em faixa ou via de trânsito exclusivo, regulamentada para veículos de transporte público coletivo de passageiros, é infração gravíssima, punida com multa e apreensão do veículo, salvo casos de força maior e com autorização do poder público competente.",
+        "answer": true,
+        "comment": "Certo. O art. 184, III, prevê a infração \"salvo casos de força maior e com autorização do poder público competente\", com \"Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida Administrativa - remoção do veículo\". A ressalva exige força maior e autorização, ligadas por \"e\".",
+        "legalBasis": "CTB, art. 184, III.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 184, III.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-ll-03",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-01",
+        "subject": "Contramão em via de duplo sentido",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Transitar pela contramão de direção em via com duplo sentido de circulação não é infração quando for para ultrapassar outro veículo e apenas pelo tempo necessário, respeitada a preferência do veículo que transitar em sentido contrário.",
+        "answer": true,
+        "comment": "Certo. O art. 186, I, pune a contramão em vias com duplo sentido de circulação, \"exceto para ultrapassar outro veículo e apenas pelo tempo necessário, respeitada a preferência do veículo que transitar em sentido contrário\". A exceção tem três condições cumulativas.",
+        "legalBasis": "CTB, art. 186, I.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 186, I.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-ll-04",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-02",
+        "subject": "Dar passagem pela esquerda",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Deixar de dar passagem pela esquerda, quando solicitado, constitui infração de natureza grave, punida com multa.",
+        "answer": false,
+        "comment": "Errado. O art. 198 dispõe: \"Deixar de dar passagem pela esquerda, quando solicitado: Infração - média; Penalidade - multa\". A natureza é média, e não grave.",
+        "legalBasis": "CTB, art. 198.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 198.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-ll-05",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-02",
+        "subject": "Deslocamento para a faixa antes da manobra",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Deixar de deslocar, com antecedência, o veículo para a faixa mais à esquerda ou mais à direita, dentro da respectiva mão de direção, quando for manobrar para um desses lados, é infração de natureza média.",
+        "answer": true,
+        "comment": "Certo. O art. 197 pune \"deixar de deslocar, com antecedência, o veículo para a faixa mais à esquerda ou mais à direita, dentro da respectiva mão de direção, quando for manobrar para um desses lados\", com \"Infração - média; Penalidade - multa\".",
+        "legalBasis": "CTB, art. 197.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 197.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-ll-06",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-03",
+        "subject": "Ultrapassagem de coletivo ou escolar parado",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Ultrapassar pela direita veículo de transporte coletivo ou de escolares, parado para embarque ou desembarque de passageiros, é infração gravíssima, salvo quando houver refúgio de segurança para o pedestre.",
+        "answer": true,
+        "comment": "Certo. O art. 200 dispõe: \"Ultrapassar pela direita veículo de transporte coletivo ou de escolares, parado para embarque ou desembarque de passageiros, salvo quando houver refúgio de segurança para o pedestre: Infração - gravíssima; Penalidade - multa\".",
+        "legalBasis": "CTB, art. 200.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 200.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-ll-07",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-03",
+        "subject": "Ultrapassagem pela contramão: marcação viária",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Constitui infração ultrapassar pela contramão outro veículo onde houver marcação viária longitudinal de divisão de fluxos opostos do tipo linha dupla contínua ou simples contínua branca.",
+        "answer": false,
+        "comment": "Errado. O art. 203, V, refere-se a \"linha dupla contínua ou simples contínua amarela\". A cor que caracteriza a divisão de fluxos opostos é a amarela, e não a branca.",
+        "legalBasis": "CTB, art. 203, V.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 203, V.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-ll-08",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-04",
+        "subject": "Bloqueio viário e áreas de pesagem",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Transpor, sem autorização, bloqueio viário com ou sem sinalização ou dispositivos auxiliares, ou deixar de adentrar as áreas destinadas à pesagem de veículos, é infração de natureza grave, punida com multa.",
+        "answer": true,
+        "comment": "Certo. O art. 209 pune \"transpor, sem autorização, bloqueio viário com ou sem sinalização ou dispositivos auxiliares, ou deixar de adentrar as áreas destinadas à pesagem de veículos\", com \"Infração - grave; Penalidade - multa\". Não se confunde com o bloqueio viário policial do art. 210.",
+        "legalBasis": "CTB, art. 209.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 209.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-ll-09",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-04",
+        "subject": "Evasão de cobrança de pedágio",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Evadir-se da cobrança pelo uso de rodovias e vias urbanas para não efetuar o seu pagamento, ou deixar de efetuá-lo na forma estabelecida, é infração gravíssima, punida com multa.",
+        "answer": false,
+        "comment": "Errado. O art. 209-A prevê a conduta de evadir-se da cobrança ou deixar de efetuá-la na forma estabelecida, com classificação \"grave\" e penalidade de multa. A natureza é grave, e não gravíssima.",
+        "legalBasis": "CTB, art. 209-A.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 209-A.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m12-ll-10",
+        "moduleId": "ctb-12",
+        "chapterId": "ctb-12-cap-05",
+        "subject": "Redução de velocidade sob chuva ou neblina",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Deixar de reduzir a velocidade do veículo de forma compatível com a segurança do trânsito, sob chuva, neblina, cerração ou ventos fortes, é infração gravíssima, punida com multa.",
+        "answer": false,
+        "comment": "Errado. O art. 220, VIII, relaciona a hipótese \"sob chuva, neblina, cerração ou ventos fortes\" entre as que são \"Infração - grave\". A gravíssima fica para os incisos I, XIII e XIV (aglomerações, ao ultrapassar ciclista e proximidades de escolas e hospitais).",
+        "legalBasis": "CTB, art. 220, VIII.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 220, VIII.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

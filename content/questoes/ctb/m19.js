@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Suspensão dos prazos processuais",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m19-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O agente da autoridade de trânsito competente para lavrar o auto de infração poderá ser servidor civil, estatutário ou celetista, ou ainda policial militar designado pela autoridade de trânsito com jurisdição sobre a via, no âmbito de sua competência.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 280, § 4º, dispõe que o agente \"poderá ser servidor civil, estatutário ou celetista ou, ainda, policial militar designado pela autoridade de trânsito com jurisdição sobre a via no âmbito de sua competência\". O ponto cobrado é a possibilidade do servidor celetista e a necessidade de designação do policial militar.",
+      "lawRef": "CTB, art. 280, § 4º.",
+      "moduleId": "ctb-19",
+      "chapterId": "ctb-19-cap-01",
+      "set": "lei",
+      "subject": "Agente autuador",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m19-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo o CTB, não há infração de circulação, parada ou estacionamento relativa aos veículos de socorro de incêndio e salvamento, de polícia, de fiscalização e operação de trânsito e às ambulâncias, desde que estejam identificados ostensivamente.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 280, § 6º, estabelece que \"não há infração de circulação, parada ou estacionamento relativa aos veículos destinados a socorro de incêndio e salvamento, aos de polícia, aos de fiscalização e operação de trânsito e às ambulâncias, ainda que não identificados ostensivamente\". A condição de identificação ostensiva foi inventada.",
+      "lawRef": "CTB, art. 280, § 6º.",
+      "moduleId": "ctb-19",
+      "chapterId": "ctb-19-cap-01",
+      "set": "lei",
+      "subject": "Veículos de emergência e infração",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m19-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Sempre que a penalidade de multa for imposta a condutor, a notificação será encaminhada ao proprietário do veículo, responsável pelo seu pagamento, à exceção da hipótese de que trata o § 1º do art. 259.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 282, § 3º, prevê: \"Sempre que a penalidade de multa for imposta a condutor, à exceção daquela de que trata o § 1º do art. 259, a notificação será encaminhada ao proprietário do veículo, responsável pelo seu pagamento.\" A pegadinha é a ressalva do art. 259, § 1º.",
+      "lawRef": "CTB, art. 282, § 3º.",
+      "moduleId": "ctb-19",
+      "chapterId": "ctb-19-cap-01",
+      "set": "lei",
+      "subject": "Notificação de multa imposta ao condutor",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m19-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A coordenação do sistema de notificação eletrônica previsto no art. 282-A é de responsabilidade do Conselho Nacional de Trânsito (CONTRAN), que define a forma da opção de notificação por meio eletrônico.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 282-A, § 4º, diz: \"A coordenação do sistema de que trata o caput deste artigo é de responsabilidade do órgão máximo executivo de trânsito da União.\" O CONTRAN apenas define, no caput, a forma da notificação eletrônica; não coordena o sistema.",
+      "lawRef": "CTB, art. 282-A, caput e § 4º.",
+      "moduleId": "ctb-19",
+      "chapterId": "ctb-19-cap-01",
+      "set": "lei",
+      "subject": "Coordenação da notificação eletrônica",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m19-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Encerrada a instância administrativa de julgamento de infrações e penalidades, a multa não paga até o vencimento será acrescida de juros de mora equivalentes à taxa Selic acumulada mensalmente e de 2% relativamente ao mês em que o pagamento estiver sendo efetuado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 284, § 4º, fala em juros \"equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) [...] e de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo efetuado\". O percentual do mês do pagamento é 1%, e não 2%.",
+      "lawRef": "CTB, art. 284, § 4º.",
+      "moduleId": "ctb-19",
+      "chapterId": "ctb-19-cap-02",
+      "set": "lei",
+      "subject": "Juros de mora da multa",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m19-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O desconto de 60% do valor da multa, para o infrator que opta pela notificação eletrônica sem apresentar defesa nem recurso, será concedido ainda que o órgão responsável pela aplicação da multa não tenha aderido ao sistema de notificação eletrônica, desde que cumpridos os requisitos legais.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 284, § 6º, estabelece: \"O desconto previsto no § 1º deste artigo será concedido ainda que o órgão responsável pela aplicação da penalidade de multa não tiver aderido ao sistema de notificação eletrônica [...], desde que o infrator tenha cumprido os requisitos nele descritos.\"",
+      "lawRef": "CTB, art. 284, § 6º.",
+      "moduleId": "ctb-19",
+      "chapterId": "ctb-19-cap-02",
+      "set": "lei",
+      "subject": "Desconto e órgão não aderente",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m19-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na apresentação de defesa ou recurso, em qualquer fase do processo, para efeitos de admissibilidade, não serão exigidos documentos ou cópia de documentos emitidos pelo órgão responsável pela autuação.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 285, § 4º, determina que \"na apresentação de defesa ou recurso, em qualquer fase do processo, para efeitos de admissibilidade, não serão exigidos documentos ou cópia de documentos emitidos pelo órgão responsável pela autuação\". A expressão \"em qualquer fase\" amplia o alcance da regra.",
+      "lawRef": "CTB, art. 285, § 4º.",
+      "moduleId": "ctb-19",
+      "chapterId": "ctb-19-cap-02",
+      "set": "lei",
+      "subject": "Documentos na defesa ou recurso",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m19-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Se a infração for cometida em localidade diversa daquela do licenciamento do veículo, o recurso poderá ser apresentado junto ao órgão ou entidade de trânsito do local onde a infração foi cometida.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 287 dispõe que, nessa hipótese, \"o recurso poderá ser apresentado junto ao órgão ou entidade de trânsito da residência ou domicílio do infrator\". O órgão que recebe é o da residência ou domicílio, e não o do local da infração.",
+      "lawRef": "CTB, art. 287, caput.",
+      "moduleId": "ctb-19",
+      "chapterId": "ctb-19-cap-02",
+      "set": "lei",
+      "subject": "Recurso em localidade diversa",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m19-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Das decisões da Jari, o recurso será interposto, da decisão de não provimento, pelo responsável pela infração e, da decisão de provimento, pela autoridade que impôs a penalidade.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 288, § 1º, prevê: \"O recurso será interposto, da decisão do não provimento, pelo responsável pela infração, e da decisão de provimento, pela autoridade que impôs a penalidade.\" Quem perde na Jari é quem recorre.",
+      "lawRef": "CTB, art. 288, § 1º.",
+      "moduleId": "ctb-19",
+      "chapterId": "ctb-19-cap-03",
+      "set": "lei",
+      "subject": "Quem recorre da decisão da Jari",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m19-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Tratando-se de penalidade imposta por órgão ou entidade da União, o recurso será julgado por colegiado especial integrado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais dois Presidentes de Junta.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 289, I, prevê colegiado \"integrado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta\". A composição com \"mais 2 Presidentes\" é a dos novos colegiados do parágrafo único, II, sem o Coordenador-Geral.",
+      "lawRef": "CTB, art. 289, I e parágrafo único, II.",
+      "moduleId": "ctb-19",
+      "chapterId": "ctb-19-cap-03",
+      "set": "lei",
+      "subject": "Colegiado especial da União",
+      "difficulty": "difícil"
     }
   ];

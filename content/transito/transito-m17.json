@@ -541,8 +541,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m17-ll-01",
+        "moduleId": "ctb-17",
+        "chapterId": "ctb-17-cap-01",
+        "subject": "Embarcador e peso declarado",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O embarcador é responsável pela infração de excesso de peso nos eixos ou no peso bruto total quando, simultaneamente, for o único remetente da carga e o peso declarado na nota fiscal, fatura ou manifesto for superior àquele aferido.",
+        "answer": false,
+        "comment": "Errado. O § 4º do art. 257 diz que o embarcador responde “quando simultaneamente for o único remetente da carga e o peso declarado na nota fiscal, fatura ou manifesto for inferior àquele aferido”. A responsabilidade surge quando o declarado é inferior ao aferido, não superior.",
+        "legalBasis": "CTB, art. 257, § 4º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 257, § 4º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m17-ll-02",
+        "moduleId": "ctb-17",
+        "chapterId": "ctb-17-cap-01",
+        "subject": "Responsabilidade do transportador",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O transportador é o responsável pela infração relativa ao transporte de carga com excesso de peso nos eixos ou quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total.",
+        "answer": true,
+        "comment": "Certo. Art. 257, § 5º: “O transportador é o responsável pela infração relativa ao transporte de carga com excesso de peso nos eixos ou quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total.” O § 6º trata da responsabilidade solidária pelo peso bruto total declarado a maior.",
+        "legalBasis": "CTB, art. 257, § 5º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 257, § 5º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m17-ll-03",
+        "moduleId": "ctb-17",
+        "chapterId": "ctb-17-cap-02",
+        "subject": "Dirigir após notificação da suspensão",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Incorre na infração prevista no inciso II do art. 162 o condutor que, notificado da penalidade de suspensão do direito de dirigir por excesso de pontos ou por infração com essa penalidade específica, dirigir veículo automotor em via pública.",
+        "answer": true,
+        "comment": "Certo. O art. 261, § 9º dispõe: “Incorrerá na infração prevista no inciso II do art. 162 o condutor que, notificado da penalidade de que trata este artigo, dirigir veículo automotor em via pública.” A infração do art. 162, II é gravíssima, com multa (três vezes).",
+        "legalBasis": "CTB, art. 261, § 9º; art. 162, II.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 261, § 9º; art. 162, II.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m17-ll-04",
+        "moduleId": "ctb-17",
+        "chapterId": "ctb-17-cap-01",
+        "subject": "Exclusão do principal condutor",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O principal condutor somente é excluído do Renavam mediante requerimento do proprietário do veículo.",
+        "answer": false,
+        "comment": "Errado. O § 11 do art. 257 lista três hipóteses: “I - quando houver transferência de propriedade do veículo; II - mediante requerimento próprio ou do proprietário do veículo; III - a partir da indicação de outro principal condutor”. O requerimento pode ser do próprio condutor.",
+        "legalBasis": "CTB, art. 257, § 11.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 257, § 11.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m17-ll-05",
+        "moduleId": "ctb-17",
+        "chapterId": "ctb-17-cap-02",
+        "subject": "Suspensão por infração específica: prazo",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Na suspensão do direito de dirigir por infração que preveja de forma específica essa penalidade, o prazo é de 2 a 8 meses, exceto se o dispositivo infracional fixar prazo próprio, e, na reincidência em 12 meses, de 8 a 24 meses.",
+        "answer": false,
+        "comment": "Errado. O art. 261, § 1º, II fixa “de 2 (dois) a 8 (oito) meses, exceto para as infrações com prazo descrito no dispositivo infracional, e, no caso de reincidência no período de 12 (doze) meses, de 8 (oito) a 18 (dezoito) meses”. O teto na reincidência é 18 meses.",
+        "legalBasis": "CTB, art. 261, § 1º, II.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 261, § 1º, II.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m17-ll-06",
+        "moduleId": "ctb-17",
+        "chapterId": "ctb-17-cap-01",
+        "subject": "Multa de veículo licenciado no exterior",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Quando a infração for cometida com veículo licenciado no exterior, em trânsito no território nacional, a multa deverá ser paga antes de sua saída do País, respeitado o princípio de reciprocidade.",
+        "answer": true,
+        "comment": "Certo. Art. 260, § 4º: “Quando a infração for cometida com veículo licenciado no exterior, em trânsito no território nacional, a multa respectiva deverá ser paga antes de sua saída do País, respeitado o princípio de reciprocidade.” O pagamento é condição prévia à saída do País.",
+        "legalBasis": "CTB, art. 260, § 4º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 260, § 4º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m17-ll-07",
+        "moduleId": "ctb-17",
+        "chapterId": "ctb-17-cap-02",
+        "subject": "Reincidência e cassação",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A cassação do documento de habilitação dar-se-á no caso de reincidência, no prazo de doze meses, das infrações previstas no inciso I do art. 162 e nos arts. 163, 164, 165, 173, 174 e 175.",
+        "answer": false,
+        "comment": "Errado. O art. 263, II alcança a reincidência “das infrações previstas no inciso III do art. 162 e nos arts. 163, 164, 165, 173, 174 e 175”. O inciso é o III (categoria diferente), e não o I (sem habilitação).",
+        "legalBasis": "CTB, art. 263, II.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 263, II.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m17-ll-08",
+        "moduleId": "ctb-17",
+        "chapterId": "ctb-17-cap-03",
+        "subject": "Curso de reciclagem por sinistro grave",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O infrator será submetido a curso de reciclagem quando se envolver em sinistro grave para o qual haja contribuído, desde que exista processo judicial a respeito.",
+        "answer": false,
+        "comment": "Errado. O art. 268, III prevê o curso de reciclagem “quando se envolver em sinistro grave para o qual haja contribuído, independentemente de processo judicial”. O erro é exigir processo judicial: a lei dispensa esse requisito.",
+        "legalBasis": "CTB, art. 268, III.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 268, III.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m17-ll-09",
+        "moduleId": "ctb-17",
+        "chapterId": "ctb-17-cap-02",
+        "subject": "Nova opção pelo curso preventivo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O motorista que exerce atividade remunerada ao veículo e opta pelo curso preventivo de reciclagem, ao atingir 30 pontos em 12 meses, não poderá fazer nova opção no período de 12 meses.",
+        "answer": true,
+        "comment": "Certo. Art. 261, § 7º: “O motorista que optar pelo curso previsto no § 5º não poderá fazer nova opção no período de 12 (doze) meses.” O curso é facultado ao atingir 30 pontos e, concluído, elimina os pontos (§ 6º).",
+        "legalBasis": "CTB, art. 261, §§ 5º a 7º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 261, §§ 5º a 7º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m17-ll-10",
+        "moduleId": "ctb-17",
+        "chapterId": "ctb-17-cap-03",
+        "subject": "RNPC: anotação de informações",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Após a abertura do cadastro no RNPC, que depende de autorização prévia e expressa do potencial cadastrado, a anotação de informação independe de autorização e de comunicação ao cadastrado.",
+        "answer": true,
+        "comment": "Certo. Art. 268-A, § 2º: “A abertura de cadastro requer autorização prévia e expressa do potencial cadastrado.” § 3º: “Após a abertura do cadastro, a anotação de informação no RNPC independe de autorização e de comunicação ao cadastrado.”",
+        "legalBasis": "CTB, art. 268-A, §§ 2º e 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 268-A, §§ 2º e 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

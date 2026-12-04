@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Notificação de veículo removido",
       "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m18-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "São documentos de habilitação, para os fins do art. 269, a Carteira Nacional de Habilitação, a Permissão para Dirigir e o Certificado de Registro do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 269, § 3º dispõe: “São documentos de habilitação: I - a Carteira Nacional de Habilitação; II - a Permissão para Dirigir; e III - a Autorização para Conduzir Ciclomotor.” O Certificado de Registro é documento do veículo, não de habilitação.",
+      "lawRef": "CTB, art. 269, § 3º.",
+      "moduleId": "ctb-18",
+      "chapterId": "ctb-18-cap-01",
+      "set": "lei",
+      "subject": "Documentos de habilitação",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m18-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Tratando-se de documentos em meio digital, as medidas de recolhimento da CNH, da Permissão para Dirigir, do Certificado de Registro e do Certificado de Licenciamento Anual são realizadas por registro no Renach ou no Renavam, conforme o caso.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 269, § 5º prevê: “No caso de documentos em meio digital, as medidas administrativas previstas nos incisos III, IV, V e VI do caput deste artigo serão realizadas por meio de registro no Renach ou Renavam, conforme o caso, na forma estabelecida pelo Contran.”",
+      "lawRef": "CTB, art. 269, § 5º.",
+      "moduleId": "ctb-18",
+      "chapterId": "ctb-18-cap-01",
+      "set": "lei",
+      "subject": "Documentos em meio digital",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m18-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Não efetuada a regularização no prazo assinalado na retenção (art. 270, § 2º), será feito registro de restrição administrativa no Renavam por órgão ou entidade executivo de trânsito da União.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 270, § 6º prevê o registro “por órgão ou entidade executivo de trânsito dos Estados e do Distrito Federal, que será retirada após comprovada a regularização”. O registro compete aos órgãos estaduais e distrital, e não à União.",
+      "lawRef": "CTB, art. 270, § 6º.",
+      "moduleId": "ctb-18",
+      "chapterId": "ctb-18-cap-01",
+      "set": "lei",
+      "subject": "Restrição administrativa no Renavam",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m18-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A critério do agente, não se dará a retenção imediata de veículo de transporte coletivo transportando passageiros ou de veículo transportando produto perigoso ou perecível, desde que ofereça condições de segurança para circulação em via pública.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 270, § 5º: “A critério do agente, não se dará a retenção imediata, quando se tratar de veículo de transporte coletivo transportando passageiros ou veículo transportando produto perigoso ou perecível, desde que ofereça condições de segurança para circulação em via pública.”",
+      "lawRef": "CTB, art. 270, § 5º.",
+      "moduleId": "ctb-18",
+      "chapterId": "ctb-18-cap-01",
+      "set": "lei",
+      "subject": "Retenção não imediata",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m18-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A liberação do veículo com prazo para regularização prevista no art. 271, § 9º-A, não se aplica às infrações previstas no inciso V do art. 230 (veículo não registrado e licenciado) e no inciso VIII do art. 231 (transporte remunerado sem licença).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O § 9º-B do art. 271 dispõe: “O disposto no § 9º-A deste artigo não se aplica às infrações previstas no inciso V do caput do art. 230 e no inciso VIII do caput do art. 231 deste Código.” Nesses casos, não há liberação com prazo de 15 dias.",
+      "lawRef": "CTB, art. 271, § 9º-B.",
+      "moduleId": "ctb-18",
+      "chapterId": "ctb-18-cap-01",
+      "set": "lei",
+      "subject": "Exceções ao prazo de 15 dias",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m18-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os serviços de remoção, depósito e guarda de veículo podem ser realizados por órgão público, diretamente, ou por particular contratado por dispensa de licitação, sendo o proprietário o responsável pelo pagamento.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O § 4º do art. 271 admite a realização “por órgão público, diretamente, ou por particular contratado por licitação pública, sendo o proprietário do veículo o responsável pelo pagamento dos custos desses serviços”. A contratação do particular exige licitação pública.",
+      "lawRef": "CTB, art. 271, § 4º.",
+      "moduleId": "ctb-18",
+      "chapterId": "ctb-18-cap-01",
+      "set": "lei",
+      "subject": "Contratação do serviço de remoção",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m18-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Não sendo possível desde logo realizar o transbordo da carga com peso excedente, o veículo será recolhido ao depósito, sendo liberado após sanada a irregularidade e pagas as despesas de remoção e estada.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O parágrafo único do art. 275 dispõe: “Não sendo possível desde logo atender ao disposto neste artigo, o veículo será recolhido ao depósito, sendo liberado após sanada a irregularidade e pagas as despesas de remoção e estada.” O caput trata do transbordo às expensas do proprietário.",
+      "lawRef": "CTB, art. 275, parágrafo único.",
+      "moduleId": "ctb-18",
+      "chapterId": "ctb-18-cap-02",
+      "set": "lei",
+      "subject": "Veículo depositado por excesso de peso",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m18-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O condutor de veículo automotor somente poderá ser submetido a teste, exame clínico ou perícia para certificar influência de álcool ou outra substância psicoativa quando estiver envolvido em sinistro de trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 277 alcança o condutor “envolvido em sinistro de trânsito ou que for alvo de fiscalização de trânsito”. A fiscalização, por si só, autoriza o procedimento; o sinistro não é requisito exclusivo. O texto diz “poderá”, na forma disciplinada pelo Contran.",
+      "lawRef": "CTB, art. 277, caput.",
+      "moduleId": "ctb-18",
+      "chapterId": "ctb-18-cap-02",
+      "set": "lei",
+      "subject": "Quem pode ser submetido a teste",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m18-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "No caso do condutor preso em flagrante por receptação, descaminho ou contrabando praticados com veículo, a suspensão cautelar da habilitação, ou a proibição de obtê-la, pode ser decretada pela autoridade de trânsito, mediante decisão motivada.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 278-A, § 2º diz que “poderá o juiz, em qualquer fase da investigação ou da ação penal, [...] de ofício, ou a requerimento do Ministério Público ou ainda mediante representação da autoridade policial, decretar, em decisão motivada, a suspensão”. A competência é do juiz.",
+      "lawRef": "CTB, art. 278-A, § 2º.",
+      "moduleId": "ctb-18",
+      "chapterId": "ctb-18-cap-03",
+      "set": "lei",
+      "subject": "Suspensão cautelar no art. 278-A",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m18-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A notificação da remoção do veículo devolvida por desatualização do endereço do proprietário ou por recusa deste de recebê-la será considerada recebida para todos os efeitos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 271, § 7º dispõe: “A notificação devolvida por desatualização do endereço do proprietário do veículo ou por recusa desse de recebê-la será considerada recebida para todos os efeitos.” O § 8º manda notificar por edital o veículo licenciado no exterior.",
+      "lawRef": "CTB, art. 271, § 7º.",
+      "moduleId": "ctb-18",
+      "chapterId": "ctb-18-cap-01",
+      "set": "lei",
+      "subject": "Notificação de remoção devolvida",
+      "difficulty": "intermediário"
     }
   ];

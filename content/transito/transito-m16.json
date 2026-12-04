@@ -544,8 +544,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m16-ll-01",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-01",
+        "subject": "Retirada de veículo retido",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Retirar do local, sem permissão da autoridade competente ou de seus agentes, veículo legalmente retido para regularização é infração grave, punida com multa e apreensão do veículo, com remoção como medida administrativa.",
+        "answer": false,
+        "comment": "Errado. Art. 239: “Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo.” A penalidade e a medida estão corretas no enunciado; o erro é a natureza, que é gravíssima (R$ 293,47 e 7 pontos), e não grave.",
+        "legalBasis": "CTB, art. 239.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 239.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-ll-02",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-01",
+        "subject": "Partes externas do veículo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Conduzir pessoas, animais ou carga nas partes externas do veículo, salvo nos casos devidamente autorizados, é infração grave, com medida administrativa de retenção do veículo para transbordo.",
+        "answer": true,
+        "comment": "Certo. Art. 235: “Conduzir pessoas, animais ou carga nas partes externas do veículo, salvo nos casos devidamente autorizados: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para transbordo.” O detalhe é a medida: retenção para transbordo, e não remoção.",
+        "legalBasis": "CTB, art. 235.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 235.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-ll-03",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-02",
+        "subject": "Perda total: seguradora",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Deixar a empresa seguradora de comunicar ao órgão executivo de trânsito a perda total do veículo e de lhe devolver as respectivas placas e documentos é infração grave, com recolhimento das placas e dos documentos como medida administrativa.",
+        "answer": true,
+        "comment": "Certo. Art. 243: “Deixar a empresa seguradora de comunicar ao órgão executivo de trânsito competente a ocorrência de perda total do veículo e de lhe devolver as respectivas placas e documentos: Infração - grave; Penalidade - multa; Medida administrativa - Recolhimento das placas e dos documentos.”",
+        "legalBasis": "CTB, art. 243.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 243.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-ll-04",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-01",
+        "subject": "Inscrição e simbologia de identificação",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Transitar com o veículo em desacordo com as especificações, e com falta de inscrição e simbologia necessárias à sua identificação, quando exigidas pela legislação, é infração média, com retenção do veículo para regularização.",
+        "answer": false,
+        "comment": "Errado. O art. 237 prevê: “Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização.” A medida está correta, mas a natureza é grave (R$ 195,23 e 5 pontos), e não média.",
+        "legalBasis": "CTB, art. 237.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 237.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-ll-05",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-02",
+        "subject": "Criança na motocicleta",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Conduzir motocicleta transportando criança menor de 12 (doze) anos de idade é infração gravíssima, punida com multa e suspensão do direito de dirigir.",
+        "answer": false,
+        "comment": "Errado. O art. 244, V pune conduzir motocicleta “transportando criança menor de 10 (dez) anos de idade ou que não tenha, nas circunstâncias, condições de cuidar da própria segurança”. A idade é 10 anos. Infração gravíssima, multa e suspensão, com retenção e recolhimento da CNH.",
+        "legalBasis": "CTB, art. 244, V.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 244, V.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-ll-06",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-02",
+        "subject": "Luz baixa de dia em rodovia de pista simples",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Com o veículo em movimento, deixar de manter acesa a luz baixa de dia, em rodovias de pista simples situadas fora dos perímetros urbanos, é infração para os veículos desprovidos de luzes de rodagem diurna.",
+        "answer": true,
+        "comment": "Certo. Art. 250, I, “e”: deixar de manter acesa a luz baixa “de dia, em rodovias de pista simples situadas fora dos perímetros urbanos, no caso de veículos desprovidos de luzes de rodagem diurna”. Sem esse requisito (veículo com luz diurna), a alínea não se aplica. Infração média.",
+        "legalBasis": "CTB, art. 250, I, “e”.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 250, I, “e”.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-ll-07",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-02",
+        "subject": "Ciclomotores em rodovias",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Aplica-se aos ciclomotores a vedação de transitar em vias de trânsito rápido ou rodovias, salvo onde houver acostamento ou faixas de rolamento próprias, sendo a infração de natureza grave.",
+        "answer": false,
+        "comment": "Errado. O art. 244, § 2º dispõe: “Aplica-se aos ciclomotores o disposto na alínea b do parágrafo anterior: Infração - média; Penalidade - multa.” A vedação existe, e a ressalva do acostamento também, mas a natureza é média, não grave.",
+        "legalBasis": "CTB, art. 244, § 1º, “b”, e § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 244, § 1º, “b”, e § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-ll-08",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Luzes alta e baixa intermitentes",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Utilizar as luzes baixa e alta de forma intermitente é infração média, inclusive quando isso é feito a curtos intervalos para advertir outro condutor do propósito de ultrapassá-lo.",
+        "answer": false,
+        "comment": "Errado. O art. 251, II pune utilizar as luzes “baixa e alta de forma intermitente, exceto nas seguintes situações: a) a curtos intervalos, quando for conveniente advertir a outro condutor que se tem o propósito de ultrapassá-lo”. A natureza média está correta; o erro é negar a exceção da alínea a.",
+        "legalBasis": "CTB, art. 251, II, “a”.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 251, II, “a”.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-ll-09",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Cobrança de tarifa em movimento",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Dirigir o veículo realizando a cobrança de tarifa com o veículo em movimento é infração de natureza média, punida com multa.",
+        "answer": true,
+        "comment": "Certo. O art. 252, VII, incluído no rol de condutas ao dirigir, estabelece: “realizando a cobrança de tarifa com o veículo em movimento: Infração - média; Penalidade - multa.” Não confundir com o inciso VI (fones ou telefone celular), também média.",
+        "legalBasis": "CTB, art. 252, VII.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 252, VII.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m16-ll-10",
+        "moduleId": "ctb-16",
+        "chapterId": "ctb-16-cap-03",
+        "subject": "Bicicleta no passeio: medida administrativa",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Conduzir bicicleta em passeios onde não seja permitida a circulação desta é infração média, com remoção da bicicleta, mediante recibo, para o pagamento da multa.",
+        "answer": true,
+        "comment": "Certo. Art. 255: “Infração - média; Penalidade - multa; Medida administrativa - remoção da bicicleta, mediante recibo para o pagamento da multa.” O detalhe é que a medida recai sobre a bicicleta, mediante recibo, e não sobre veículo automotor.",
+        "legalBasis": "CTB, art. 255.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 255.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

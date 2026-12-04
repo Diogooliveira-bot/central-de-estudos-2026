@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Alcance espacial do convênio portuário",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m02-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As contribuições recebidas na consulta pública sobre propostas de normas regulamentares do CONTRAN ficam à disposição do público pelo prazo de 5 anos, contado da data de encerramento da consulta.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 12, § 2º, dispõe que as contribuições \"ficarão à disposição do público pelo prazo de 2 (dois) anos, contado da data de encerramento da consulta pública\". O prazo de 30 dias do § 1º é da consulta em si; o de disponibilização das contribuições é de dois anos.",
+      "lawRef": "CTB, art. 12, § 2º.",
+      "moduleId": "ctb-02",
+      "chapterId": "ctb-02-cap-02",
+      "set": "lei",
+      "subject": "Contribuições da consulta pública",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m02-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A deliberação editada pelo presidente do Contran ad referendum do Plenário, em caso de urgência e relevante interesse público, perde a eficácia se não aprovada em 120 dias, mantidos os efeitos dela decorrentes, sendo vedada sua reedição.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 12, § 4º, prevê que a deliberação \"na hipótese de não ser aprovada pelo Plenário do Contran no prazo de 120 (cento e vinte) dias, perderá sua eficácia, com manutenção dos efeitos dela decorrentes\" e \"vedada sua reedição\". A perda de eficácia não desfaz os efeitos já produzidos.",
+      "lawRef": "CTB, art. 12, §§ 3º e 4º.",
+      "moduleId": "ctb-02",
+      "chapterId": "ctb-02-cap-02",
+      "set": "lei",
+      "subject": "Deliberação ad referendum do CONTRAN",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m02-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "É objetivo básico do SNT estabelecer as diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 6º, I, fixa como objetivo \"estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento\". Os cinco valores e a fiscalização do cumprimento constam do inciso.",
+      "lawRef": "CTB, art. 6º, I.",
+      "moduleId": "ctb-02",
+      "chapterId": "ctb-02-cap-01",
+      "set": "lei",
+      "subject": "Objetivos do SNT: diretrizes",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m02-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O mandato dos membros do CETRAN e do CONTRANDIFE é de quatro anos, admitida a recondução, e eles são nomeados pelos Governadores.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 15, § 3º, estabelece: \"O mandato dos membros do CETRAN e do CONTRANDIFE é de dois anos, admitida a recondução.\" A recondução é admitida, mas o prazo do mandato é de dois anos, e não de quatro.",
+      "lawRef": "CTB, art. 15, § 3º.",
+      "moduleId": "ctb-02",
+      "chapterId": "ctb-02-cap-02",
+      "set": "lei",
+      "subject": "Mandato dos membros do CETRAN",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m02-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Dos recursos julgados pelo CETRAN contra decisões das JARI e contra decisões de órgãos executivos estaduais em casos de inaptidão permanente, não cabe recurso na esfera administrativa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 14, parágrafo único, diz: \"Dos casos previstos no inciso V, julgados pelo órgão, não cabe recurso na esfera administrativa.\" O inciso V abrange os recursos contra decisões das JARI e dos órgãos executivos estaduais nos casos de inaptidão permanente.",
+      "lawRef": "CTB, art. 14, V e parágrafo único.",
+      "moduleId": "ctb-02",
+      "chapterId": "ctb-02-cap-02",
+      "set": "lei",
+      "subject": "Recurso contra decisão do CETRAN",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m02-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Compete ao órgão máximo executivo de trânsito da União organizar e manter o Renainf e o RNPC; o Registro Nacional de Sinistros e Estatísticas de Trânsito (Renaest) deve ser organizado e mantido pelo CONTRAN.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 19 atribui ao órgão máximo executivo da União, no inciso XXXII, \"organizar e manter o Registro Nacional de Sinistros e Estatísticas de Trânsito (Renaest)\", além do Renainf (XXX) e do RNPC (XXXI). Os três registros estão com o mesmo órgão, e não com o CONTRAN.",
+      "lawRef": "CTB, art. 19, XXX a XXXII.",
+      "moduleId": "ctb-02",
+      "chapterId": "ctb-02-cap-03",
+      "set": "lei",
+      "subject": "Registros nacionais do órgão máximo executivo",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m02-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Compete ao Contran dirimir conflitos sobre circunscrição e competência de trânsito no âmbito da União, dos Estados e do Distrito Federal; no âmbito dos Municípios, essa atribuição é dos CETRAN e do CONTRANDIFE.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 12, XIV, atribui ao Contran \"dirimir conflitos sobre circunscrição e competência de trânsito no âmbito da União, dos Estados e do Distrito Federal\", e o art. 14, IX, atribui aos CETRAN e ao CONTRANDIFE \"dirimir conflitos sobre circunscrição e competência de trânsito no âmbito dos Municípios\". Cada colegiado cuida de um nível.",
+      "lawRef": "CTB, art. 12, XIV, e art. 14, IX.",
+      "moduleId": "ctb-02",
+      "chapterId": "ctb-02-cap-02",
+      "set": "lei",
+      "subject": "Conflitos de circunscrição e competência",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m02-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As competências privativas previstas no § 2º do art. 22 e no § 4º do art. 24 do CTB não podem ser delegadas por meio do convênio de que trata o art. 25.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 24-A, parágrafo único, dispõe: \"As competências privativas previstas no § 2º do art. 22 e no § 4º do art. 24 podem ser delegadas por meio do convênio de que trata o art. 25 deste Código.\" Privativa não significa indelegável por convênio.",
+      "lawRef": "CTB, art. 24-A, parágrafo único.",
+      "moduleId": "ctb-02",
+      "chapterId": "ctb-02-cap-05",
+      "set": "lei",
+      "subject": "Delegação de competências privativas",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m02-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Compete aos órgãos executivos de trânsito dos Municípios registrar e licenciar veículos de tração e propulsão humana e de tração animal, e conceder autorização para conduzir esses veículos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 24, XVII, atribui ao Município \"registrar e licenciar, na forma da legislação, veículos de tração e propulsão humana e de tração animal\", e o inciso XVIII, \"conceder autorização para conduzir veículos de propulsão humana e de tração animal\".",
+      "lawRef": "CTB, art. 24, XVII e XVIII.",
+      "moduleId": "ctb-02",
+      "chapterId": "ctb-02-cap-05",
+      "set": "lei",
+      "subject": "Veículos de tração humana e animal",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m02-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O Contran é presidido pelo dirigente do órgão máximo executivo de trânsito da União, que também atua como seu Secretário-Executivo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 10, § 3º-A, diz que o Contran \"será presidido pelo Ministro de Estado ao qual estiver subordinado o órgão máximo executivo de trânsito da União\". O dirigente desse órgão é apenas o Secretário-Executivo (§ 5º), não o presidente.",
+      "lawRef": "CTB, art. 10, §§ 3º-A e 5º.",
+      "moduleId": "ctb-02",
+      "chapterId": "ctb-02-cap-02",
+      "set": "lei",
+      "subject": "Presidência do CONTRAN",
+      "difficulty": "intermediário"
     }
   ];

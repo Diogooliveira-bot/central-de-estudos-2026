@@ -536,8 +536,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m27-ll-01",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-01",
+        "subject": "Quem pode conduzir ciclomotor",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Segundo a Resolução CONTRAN nº 1.020/2025, além dos condutores com Autorização para Conduzir Ciclomotor, apenas os habilitados nas categorias A e B estão aptos a conduzir ciclomotores.",
+        "answer": false,
+        "comment": "Errado. O art. 5º, § 1º, dispõe: \"Além dos condutores com Autorização para Conduzir Ciclomotor, apenas os habilitados na categoria A estão aptos a conduzirem ciclomotores.\" A categoria B não foi incluída no dispositivo; o detalhe trocado foi o acréscimo dela.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 5º, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 5º, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-ll-02",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Aulas práticas em A e B concomitantes",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O candidato que optar pela obtenção concomitante da habilitação nas categorias A e B deve cumprir carga horária mínima de duas horas de aulas práticas para cada categoria.",
+        "answer": true,
+        "comment": "Certo. O art. 38, § 3º, prevê: \"Os candidatos que optarem pela obtenção concomitante da habilitação nas categorias A e B, deverão cumprir carga horária mínima de duas horas de aulas práticas para cada categoria.\" A exigência de duas horas é por categoria, e não um total único para as duas.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 38, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 38, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-ll-03",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Licença de Aprendizagem",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A Licença de Aprendizagem é expedida exclusivamente em meio digital e tem validade até o término do processo de formação do candidato, podendo ser cassada nas hipóteses previstas na Resolução 1.020/2025.",
+        "answer": true,
+        "comment": "Certo. O art. 35, § 2º, diz que a licença \"será expedida exclusivamente em meio digital\" e o § 3º que \"terá validade até o término do processo de formação do candidato, podendo, contudo, ser cassada nas hipóteses previstas nesta Resolução\". Não há prazo fixo de validade.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 35, §§ 2º e 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 35, §§ 2º e 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-ll-04",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-01",
+        "subject": "Alteração da categoria pretendida",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Pela Resolução 1.020/2025, a categoria pretendida pode ser alterada pelo candidato até a realização do exame teórico, sendo admitida, depois disso, apenas a desistência de uma das categorias em habilitação conjunta.",
+        "answer": false,
+        "comment": "Errado. O art. 18, § 2º, permite a alteração \"até a realização da avaliação psicológica e dos exames de aptidão física e mental\"; depois desses exames, só se admite \"a desistência de uma das categorias, quando se tratar de habilitação em categorias conjuntas\". O marco trocado foi o exame teórico.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 18, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 18, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-ll-05",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Composição da comissão de exame de direção",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A avaliação do exame de direção veicular cabe à comissão designada pelo órgão de trânsito, composta por três membros, todos com habilitação na categoria igual ou superior à pretendida pelo candidato.",
+        "answer": false,
+        "comment": "Errado. O art. 43, § 1º, fala em comissão \"composta por três membros, sendo que pelo menos um deles deverá possuir habilitação na categoria igual ou superior à pretendida pelo candidato\". A afirmativa trocou \"pelo menos um\" por \"todos\".",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 43, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 43, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-ll-06",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-02",
+        "subject": "Nova tentativa no exame de direção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O candidato reprovado no exame de direção veicular terá direito a nova tentativa no mesmo dia, desde que haja disponibilidade operacional para sua realização.",
+        "answer": true,
+        "comment": "Certo. O art. 47, § 3º, estabelece: \"O candidato terá direito a nova tentativa no mesmo dia, desde que haja disponibilidade operacional para sua realização.\" O direito fica condicionado à disponibilidade operacional.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 47, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 47, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-ll-07",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-03",
+        "subject": "Países amparados por convenção ou reciprocidade",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Cabe ao CONTRAN informar aos demais órgãos e entidades do Sistema Nacional de Trânsito a que países se aplica a condução por estrangeiro amparado por convenção ou reciprocidade, nos termos do art. 102 da Resolução 1.020/2025.",
+        "answer": false,
+        "comment": "Errado. O art. 102, § 2º, dispõe: \"O órgão máximo executivo de trânsito da União informará aos demais órgãos ou entidades do Sistema Nacional de Trânsito a que países se aplica o disposto neste artigo.\" O sujeito é o órgão máximo executivo de trânsito da União, e não o CONTRAN.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 102, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 102, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-ll-08",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-03",
+        "subject": "Dispensa para diplomatas e cônsules",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "As disposições dos §§ 1º a 5º do art. 102 da Resolução 1.020/2025, sobre o condutor estrangeiro amparado por convenção ou reciprocidade, não têm caráter de obrigatoriedade para diplomatas ou cônsules de carreira e equiparados.",
+        "answer": true,
+        "comment": "Certo. O art. 102, § 6º, estabelece: \"O disposto nos §§ 1º ao 5º não terá caráter de obrigatoriedade aos diplomatas ou cônsules de carreira e àqueles a eles equiparados.\" O texto abrange todos os parágrafos anteriores.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 102, § 6º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 102, § 6º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-ll-09",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-03",
+        "subject": "Troca de habilitação não reconhecida",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O condutor estrangeiro em estada regular, com habilitação não reconhecida pelo governo brasileiro, pode dirigir no Brasil mediante a troca de sua habilitação, após aprovação nos exames de aptidão física e mental e de direção veicular.",
+        "answer": false,
+        "comment": "Errado. O art. 103 exige aprovação \"nos exames de aptidão física e mental, avaliação psicológica e de direção veicular, respeitada a sua categoria\". A afirmativa omitiu a avaliação psicológica, etapa prevista no dispositivo.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 103.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 103.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m27-ll-10",
+        "moduleId": "ctb-27",
+        "chapterId": "ctb-27-cap-03",
+        "subject": "Brasileiro habilitado no exterior e penalidade pendente",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Não será reconhecida a habilitação estrangeira do cidadão brasileiro que possuir, pendente de cumprimento no Brasil, penalidade de suspensão do direito de dirigir ou de cassação da CNH.",
+        "answer": true,
+        "comment": "Certo. O art. 104, § 2º, dispõe: \"Não será reconhecida a habilitação estrangeira do cidadão brasileiro que possuir, pendente de cumprimento no Brasil, penalidade de suspensão do direito de dirigir ou cassação da CNH\", e também se estiver proibido por decisão judicial de obter a habilitação.",
+        "legalBasis": "Resolução CONTRAN nº 1.020/2025, art. 104, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "Resolução CONTRAN nº 1.020/2025, art. 104, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

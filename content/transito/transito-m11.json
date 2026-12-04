@@ -591,8 +591,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m11-ll-01",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-01",
+        "subject": "Autorização para veículos de propulsão humana e tração animal",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A autorização para conduzir veículos de propulsão humana e de tração animal ficará a cargo dos Estados.",
+        "answer": false,
+        "comment": "Errado. O art. 141, § 1º, dispõe: \"A autorização para conduzir veículos de propulsão humana e de tração animal ficará a cargo dos Municípios\". O ente competente é o Município, e não o Estado.",
+        "legalBasis": "CTB, art. 141, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 141, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-ll-02",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-01",
+        "subject": "Categoria E: mais de uma unidade tracionada",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Aplica-se a exigência da categoria E ao condutor da combinação de veículos com mais de uma unidade tracionada, independentemente da capacidade de tração ou do peso bruto total.",
+        "answer": true,
+        "comment": "Certo. O art. 143, § 3º, estabelece: \"Aplica-se o disposto no inciso V ao condutor da combinação de veículos com mais de uma unidade tracionada, independentemente da capacidade de tração ou do peso bruto total\". Os limites de 6.000 kg do inciso V não são necessários nesse caso.",
+        "legalBasis": "CTB, art. 143, § 3º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 143, § 3º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-ll-03",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-01",
+        "subject": "Trator esteira: categorias de habilitação",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O trator de esteira e o trator de roda, bem como os equipamentos automotores destinados a executar trabalhos agrícolas, podem ser conduzidos em via pública também por condutor habilitado na categoria B.",
+        "answer": false,
+        "comment": "Errado. O art. 144 exige as categorias C, D ou E, e o parágrafo único abre a exceção só para \"o trator de roda e os equipamentos automotores destinados a executar trabalhos agrícolas\", que também podem ser conduzidos por condutor da categoria B. O trator de esteira não está na exceção.",
+        "legalBasis": "CTB, art. 144, caput e parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 144, caput e parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-ll-04",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-02",
+        "subject": "Exame toxicológico periódico",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os condutores das categorias C, D e E com idade inferior a 70 anos serão submetidos a novo exame toxicológico a cada período de dois anos e seis meses, a partir da obtenção ou renovação da CNH, independentemente da validade dos demais exames do art. 147, I.",
+        "answer": true,
+        "comment": "Certo. O art. 148-A, § 2º, prevê que esses condutores \"com idade inferior a 70 (setenta) anos serão submetidos a novo exame a cada período de 2 (dois) anos e 6 (seis) meses, a partir da obtenção ou renovação da Carteira Nacional de Habilitação, independentemente da validade dos demais exames\".",
+        "legalBasis": "CTB, art. 148-A, § 2º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 148-A, § 2º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-ll-05",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-02",
+        "subject": "Dispensa para tripulantes de aeronaves",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "O CONTRAN poderá dispensar os tripulantes de aeronaves que apresentarem o cartão de saúde expedido pelas Forças Armadas ou pelo Departamento de Aeronáutica Civil, respectivamente, da prestação do exame de aptidão física e mental.",
+        "answer": true,
+        "comment": "Certo. O art. 148, § 5º, dispõe: \"O Conselho Nacional de Trânsito - CONTRAN poderá dispensar os tripulantes de aeronaves que apresentarem o cartão de saúde expedido pelas Forças Armadas ou pelo Departamento de Aeronáutica Civil, respectivamente, da prestação do exame de aptidão física e mental\".",
+        "legalBasis": "CTB, art. 148, § 5º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 148, § 5º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-ll-06",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-02",
+        "subject": "Exames de habilitação: entidades credenciadas",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os exames de habilitação, inclusive os de direção veicular, poderão ser aplicados por entidades públicas ou privadas credenciadas pelo órgão executivo de trânsito dos Estados e do Distrito Federal, de acordo com as normas do CONTRAN.",
+        "answer": false,
+        "comment": "Errado. O art. 148, caput, dispõe: \"Os exames de habilitação, exceto os de direção veicular, poderão ser aplicados por entidades públicas ou privadas credenciadas pelo órgão executivo de trânsito dos Estados e do Distrito Federal\". O exame de direção veicular fica fora da possibilidade de aplicação por entidades credenciadas.",
+        "legalBasis": "CTB, art. 148, caput.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 148, caput.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-ll-07",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-03",
+        "subject": "Autorização para aprendizagem",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Ao aprendiz será expedida autorização para aprendizagem após aprovação nos exames de aptidão física, mental, de primeiros socorros, sobre legislação de trânsito e de direção veicular.",
+        "answer": false,
+        "comment": "Errado. O art. 155, parágrafo único, exige \"aprovação nos exames de aptidão física, mental, de primeiros socorros e sobre legislação de trânsito\". O exame de direção veicular não é pré-requisito, pois é realizado depois, na via pública.",
+        "legalBasis": "CTB, art. 155, parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 155, parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-ll-08",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-03",
+        "subject": "Instrutor: autorização",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A formação de condutor de veículo automotor será realizada por instrutor autorizado pelo órgão executivo de trânsito dos Estados ou do Distrito Federal, pertencente ou não à entidade credenciada.",
+        "answer": true,
+        "comment": "Certo. O art. 155, caput, dispõe: \"será realizada por instrutor autorizado pelo órgão executivo de trânsito dos Estados ou do Distrito Federal, pertencente ou não à entidade credenciada\". O instrutor pode ou não integrar a entidade credenciada.",
+        "legalBasis": "CTB, art. 155, caput.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 155, caput.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-ll-09",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-04",
+        "subject": "Renovação da CNH e débitos do prontuário",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "A renovação da validade da Carteira Nacional de Habilitação ou a emissão de uma nova via somente será realizada após quitação de débitos constantes do prontuário do condutor.",
+        "answer": true,
+        "comment": "Certo. O art. 159, § 8º, diz: \"A renovação da validade da Carteira Nacional de Habilitação ou a emissão de uma nova via somente será realizada após quitação de débitos constantes do prontuário do condutor\". A exigência vale para a renovação e para a nova via.",
+        "legalBasis": "CTB, art. 159, § 8º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 159, § 8º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m11-ll-10",
+        "moduleId": "ctb-11",
+        "chapterId": "ctb-11-cap-04",
+        "subject": "Aviso de vencimento da CNH",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "Os órgãos executivos de trânsito dos Estados e do Distrito Federal enviarão por meio eletrônico, com sessenta dias de antecedência, aviso de vencimento da validade da CNH a todos os condutores cadastrados no Renach com endereço na respectiva unidade da Federação.",
+        "answer": false,
+        "comment": "Errado. O art. 159, § 12, prevê o envio eletrônico \"com 30 (trinta) dias de antecedência\". O prazo legal de antecedência é de trinta dias, e não sessenta; trocar o número era o único elemento errado do enunciado, que repete fielmente o restante do parágrafo.",
+        "legalBasis": "CTB, art. 159, § 12.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 159, § 12.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {

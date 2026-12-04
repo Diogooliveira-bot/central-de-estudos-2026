@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Bloquear a via com veículo",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m16-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Retirar do local, sem permissão da autoridade competente ou de seus agentes, veículo legalmente retido para regularização é infração grave, punida com multa e apreensão do veículo, com remoção como medida administrativa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. Art. 239: “Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo.” A penalidade e a medida estão corretas no enunciado; o erro é a natureza, que é gravíssima (R$ 293,47 e 7 pontos), e não grave.",
+      "lawRef": "CTB, art. 239.",
+      "moduleId": "ctb-16",
+      "chapterId": "ctb-16-cap-01",
+      "set": "lei",
+      "subject": "Retirada de veículo retido",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m16-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Conduzir pessoas, animais ou carga nas partes externas do veículo, salvo nos casos devidamente autorizados, é infração grave, com medida administrativa de retenção do veículo para transbordo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 235: “Conduzir pessoas, animais ou carga nas partes externas do veículo, salvo nos casos devidamente autorizados: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para transbordo.” O detalhe é a medida: retenção para transbordo, e não remoção.",
+      "lawRef": "CTB, art. 235.",
+      "moduleId": "ctb-16",
+      "chapterId": "ctb-16-cap-01",
+      "set": "lei",
+      "subject": "Partes externas do veículo",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m16-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Deixar a empresa seguradora de comunicar ao órgão executivo de trânsito a perda total do veículo e de lhe devolver as respectivas placas e documentos é infração grave, com recolhimento das placas e dos documentos como medida administrativa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 243: “Deixar a empresa seguradora de comunicar ao órgão executivo de trânsito competente a ocorrência de perda total do veículo e de lhe devolver as respectivas placas e documentos: Infração - grave; Penalidade - multa; Medida administrativa - Recolhimento das placas e dos documentos.”",
+      "lawRef": "CTB, art. 243.",
+      "moduleId": "ctb-16",
+      "chapterId": "ctb-16-cap-02",
+      "set": "lei",
+      "subject": "Perda total: seguradora",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m16-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Transitar com o veículo em desacordo com as especificações, e com falta de inscrição e simbologia necessárias à sua identificação, quando exigidas pela legislação, é infração média, com retenção do veículo para regularização.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 237 prevê: “Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização.” A medida está correta, mas a natureza é grave (R$ 195,23 e 5 pontos), e não média.",
+      "lawRef": "CTB, art. 237.",
+      "moduleId": "ctb-16",
+      "chapterId": "ctb-16-cap-01",
+      "set": "lei",
+      "subject": "Inscrição e simbologia de identificação",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m16-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Conduzir motocicleta transportando criança menor de 12 (doze) anos de idade é infração gravíssima, punida com multa e suspensão do direito de dirigir.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 244, V pune conduzir motocicleta “transportando criança menor de 10 (dez) anos de idade ou que não tenha, nas circunstâncias, condições de cuidar da própria segurança”. A idade é 10 anos. Infração gravíssima, multa e suspensão, com retenção e recolhimento da CNH.",
+      "lawRef": "CTB, art. 244, V.",
+      "moduleId": "ctb-16",
+      "chapterId": "ctb-16-cap-02",
+      "set": "lei",
+      "subject": "Criança na motocicleta",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m16-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Com o veículo em movimento, deixar de manter acesa a luz baixa de dia, em rodovias de pista simples situadas fora dos perímetros urbanos, é infração para os veículos desprovidos de luzes de rodagem diurna.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 250, I, “e”: deixar de manter acesa a luz baixa “de dia, em rodovias de pista simples situadas fora dos perímetros urbanos, no caso de veículos desprovidos de luzes de rodagem diurna”. Sem esse requisito (veículo com luz diurna), a alínea não se aplica. Infração média.",
+      "lawRef": "CTB, art. 250, I, “e”.",
+      "moduleId": "ctb-16",
+      "chapterId": "ctb-16-cap-02",
+      "set": "lei",
+      "subject": "Luz baixa de dia em rodovia de pista simples",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m16-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Aplica-se aos ciclomotores a vedação de transitar em vias de trânsito rápido ou rodovias, salvo onde houver acostamento ou faixas de rolamento próprias, sendo a infração de natureza grave.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 244, § 2º dispõe: “Aplica-se aos ciclomotores o disposto na alínea b do parágrafo anterior: Infração - média; Penalidade - multa.” A vedação existe, e a ressalva do acostamento também, mas a natureza é média, não grave.",
+      "lawRef": "CTB, art. 244, § 1º, “b”, e § 2º.",
+      "moduleId": "ctb-16",
+      "chapterId": "ctb-16-cap-02",
+      "set": "lei",
+      "subject": "Ciclomotores em rodovias",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m16-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Utilizar as luzes baixa e alta de forma intermitente é infração média, inclusive quando isso é feito a curtos intervalos para advertir outro condutor do propósito de ultrapassá-lo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 251, II pune utilizar as luzes “baixa e alta de forma intermitente, exceto nas seguintes situações: a) a curtos intervalos, quando for conveniente advertir a outro condutor que se tem o propósito de ultrapassá-lo”. A natureza média está correta; o erro é negar a exceção da alínea a.",
+      "lawRef": "CTB, art. 251, II, “a”.",
+      "moduleId": "ctb-16",
+      "chapterId": "ctb-16-cap-03",
+      "set": "lei",
+      "subject": "Luzes alta e baixa intermitentes",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m16-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Dirigir o veículo realizando a cobrança de tarifa com o veículo em movimento é infração de natureza média, punida com multa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 252, VII, incluído no rol de condutas ao dirigir, estabelece: “realizando a cobrança de tarifa com o veículo em movimento: Infração - média; Penalidade - multa.” Não confundir com o inciso VI (fones ou telefone celular), também média.",
+      "lawRef": "CTB, art. 252, VII.",
+      "moduleId": "ctb-16",
+      "chapterId": "ctb-16-cap-03",
+      "set": "lei",
+      "subject": "Cobrança de tarifa em movimento",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m16-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Conduzir bicicleta em passeios onde não seja permitida a circulação desta é infração média, com remoção da bicicleta, mediante recibo, para o pagamento da multa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. Art. 255: “Infração - média; Penalidade - multa; Medida administrativa - remoção da bicicleta, mediante recibo para o pagamento da multa.” O detalhe é que a medida recai sobre a bicicleta, mediante recibo, e não sobre veículo automotor.",
+      "lawRef": "CTB, art. 255.",
+      "moduleId": "ctb-16",
+      "chapterId": "ctb-16-cap-03",
+      "set": "lei",
+      "subject": "Bicicleta no passeio: medida administrativa",
+      "difficulty": "intermediário"
     }
   ];

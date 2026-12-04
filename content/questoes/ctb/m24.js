@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Levantamento técnico dos controladores",
       "difficulty": "fácil"
+    },
+    {
+      "id": "ctb-m24-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O Conselho Nacional de Trânsito (CONTRAN) poderá autorizar, em caráter experimental e por período prefixado, a utilização de sinalização e equipamentos não previstos no Código de Trânsito Brasileiro.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 80, § 2º, atribui a competência ao órgão: \"O órgão máximo executivo de trânsito da União poderá autorizar, em caráter experimental e por período prefixado, a utilização de sinalização e equipamentos não previstos neste Código.\" Quem autoriza é o órgão máximo executivo da União, e não o CONTRAN.",
+      "lawRef": "CTB, art. 80, § 2º.",
+      "moduleId": "ctb-24",
+      "chapterId": "ctb-24-cap-01",
+      "set": "lei",
+      "subject": "Sinalização experimental",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m24-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nenhuma via pavimentada poderá ser entregue após sua construção, ou reaberta ao trânsito após a realização de obras ou de manutenção, enquanto não estiver devidamente sinalizada, vertical e horizontalmente.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 88 dispõe: \"Nenhuma via pavimentada poderá ser entregue após sua construção, ou reaberta ao trânsito após a realização de obras ou de manutenção, enquanto não estiver devidamente sinalizada, vertical e horizontalmente\". A regra vale tanto para a entrega quanto para a reabertura.",
+      "lawRef": "CTB, art. 88, caput.",
+      "moduleId": "ctb-24",
+      "chapterId": "ctb-24-cap-01",
+      "set": "lei",
+      "subject": "Via entregue ou reaberta ao trânsito",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m24-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "É proibido afixar sobre a sinalização de trânsito e respectivos suportes qualquer tipo de publicidade, inscrições, legendas e símbolos que não se relacionem com a mensagem da sinalização, sendo permitida a afixação junto a eles.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 82 proíbe afixar publicidade \"sobre a sinalização de trânsito e respectivos suportes, ou junto a ambos\". A vedação alcança também a afixação junto à sinalização e aos suportes, e não apenas sobre eles.",
+      "lawRef": "CTB, art. 82.",
+      "moduleId": "ctb-24",
+      "chapterId": "ctb-24-cap-01",
+      "set": "lei",
+      "subject": "Publicidade junto à sinalização",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m24-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Fora das áreas envidraçadas indispensáveis à dirigibilidade, a aplicação de inscrições, pictogramas ou painéis decorativos é permitida, desde que o veículo possua espelhos retrovisores externos de ambos os lados e sejam atendidas as mesmas condições de transmitância do art. 4º.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 9º da Resolução 960/2022 dispõe: \"Fora das áreas envidraçadas indispensáveis à dirigibilidade do veículo, a aplicação de inscrições, pictogramas ou painéis decorativos de qualquer espécie será permitida, desde que o veículo possua espelhos retrovisores externos de ambos os lados e que sejam atendidas as mesmas condições de transmitância\". Duas condições cumulativas.",
+      "lawRef": "Resolução CONTRAN nº 960/2022, art. 9º.",
+      "moduleId": "ctb-24",
+      "chapterId": "ctb-24-cap-02",
+      "set": "lei",
+      "subject": "Inscrições e pictogramas fora das áreas indispensáveis",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m24-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na definição das áreas indispensáveis à dirigibilidade, ficam excluídas a faixa de 20 centímetros na parte inferior do para-brisa dos veículos de carga com PBT superior a 3.500 kg e dos micro-ônibus e ônibus, bem como a faixa periférica de serigrafia e a banda degradê.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 4º, § 1º, I, da Resolução 960/2022 considera área indispensável a do para-brisa, \"excluídas a faixa periférica de serigrafia [...], a área ocupada pela banda degradê [...] e a faixa de 20 centímetros na parte inferior do para-brisa dos veículos de carga com Peso Bruto Total (PBT) superior a 3.500 kg e dos micro-ônibus e ônibus\".",
+      "lawRef": "Resolução CONTRAN nº 960/2022, art. 4º, § 1º, I.",
+      "moduleId": "ctb-24",
+      "chapterId": "ctb-24-cap-02",
+      "set": "lei",
+      "subject": "Para-brisa de veículos pesados",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m24-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As informações inscritas na chancela da película devem ser legíveis pelos lados internos dos vidros, e a marca do instalador e o índice de transmitância serão gravados indelevelmente na película.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 8º, § 2º, da Resolução 960/2022 determina: \"As informações inscritas na chancela devem ser legíveis pelos lados externos dos vidros.\" O lado exigido é o externo, para que a fiscalização leia a chancela sem abrir o veículo.",
+      "lawRef": "Resolução CONTRAN nº 960/2022, art. 8º, § 2º.",
+      "moduleId": "ctb-24",
+      "chapterId": "ctb-24-cap-02",
+      "set": "lei",
+      "subject": "Legibilidade da chancela",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m24-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "É vedado o uso de painéis luminosos que reproduzam mensagens dinâmicas ou estáticas, excetuando-se os utilizados em transporte coletivo de passageiros com finalidade de informar o serviço ao usuário da linha.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 10, V, da Resolução 960/2022 veda \"o uso de painéis luminosos que reproduzam mensagens dinâmicas ou estáticas, excetuando-se as utilizadas em transporte coletivo de passageiro com finalidade de informar o serviço ao usuário da linha\". A exceção tem destinação e finalidade definidas.",
+      "lawRef": "Resolução CONTRAN nº 960/2022, art. 10, V.",
+      "moduleId": "ctb-24",
+      "chapterId": "ctb-24-cap-02",
+      "set": "lei",
+      "subject": "Painéis luminosos nos vidros",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m24-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nos veículos automotores que não sejam ônibus, micro-ônibus e caminhões, a área crítica de visão do condutor é a metade esquerda da região de varredura das palhetas do limpador de para-brisa.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 16 da Resolução 960/2022 prevê: \"Nos demais veículos automotores, a área crítica de visão do condutor é a metade esquerda da região de varredura das palhetas do limpador de para-brisa.\" Para ônibus, micro-ônibus e caminhões vale o retângulo de 50 cm por 40 cm do art. 15.",
+      "lawRef": "Resolução CONTRAN nº 960/2022, art. 16, caput.",
+      "moduleId": "ctb-24",
+      "chapterId": "ctb-24-cap-02",
+      "set": "lei",
+      "subject": "Área crítica de visão",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m24-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O uso de medidores de velocidade do tipo portátil para fiscalizar o excesso de velocidade nas vias rurais é permitido quando a velocidade máxima permitida for igual ou superior a 60 km/h, tanto em rodovia quanto em estrada.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 7º, II, da Resolução 798/2020 restringe o uso nas vias rurais às velocidades \"igual ou superior a: a) 80 km/h (oitenta quilômetros por hora), em rodovia; e b) 60 km/h (sessenta quilômetros por hora), em estrada\". Para rodovia o piso é 80 km/h.",
+      "lawRef": "Resolução CONTRAN nº 798/2020, art. 7º, II, \"a\" e \"b\".",
+      "moduleId": "ctb-24",
+      "chapterId": "ctb-24-cap-03",
+      "set": "lei",
+      "subject": "Medidor portátil em rodovia e estrada",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m24-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Considera-se trecho crítico, para os estudos técnicos dos redutores de velocidade, o segmento de via inscrito em área circular de raio de 500 metros nas vias rurais e de 2.500 metros nas vias urbanas ou rurais com características urbanas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 6º, § 2º, da Resolução 798/2020 fixa o raio em \"I - 2.500 m (dois mil e quinhentos metros) nas vias rurais; e II - 500 m (quinhentos metros) nas vias urbanas ou rurais com características urbanas\". Os valores foram invertidos no enunciado.",
+      "lawRef": "Resolução CONTRAN nº 798/2020, art. 6º, § 2º, I e II.",
+      "moduleId": "ctb-24",
+      "chapterId": "ctb-24-cap-03",
+      "set": "lei",
+      "subject": "Raio do trecho crítico",
+      "difficulty": "difícil"
     }
   ];

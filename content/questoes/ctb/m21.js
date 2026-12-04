@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Manual do veículo (art. 338)",
       "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m21-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O Contran, mediante proposta do Ministério da Educação, deverá estabelecer, no prazo de 240 dias contado da publicação do Código, o currículo com conteúdo programático relativo à segurança e à educação de trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 315 diz que \"o Ministério da Educação, mediante proposta do Contran, deverá, no prazo de 240 (duzentos e quarenta) dias [...], estabelecer o currículo\". Os sujeitos estão invertidos: quem estabelece é o Ministério da Educação, por proposta do Contran.",
+      "lawRef": "CTB, art. 315.",
+      "moduleId": "ctb-21",
+      "chapterId": "ctb-21-cap-01",
+      "set": "lei",
+      "subject": "Currículo de educação de trânsito",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m21-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O valor total destinado à recomposição das perdas de receita das concessionárias de rodovias, em decorrência do não pagamento de pedágio, não poderá ultrapassar o montante arrecadado com as multas do art. 209-A, ressalvado o previsto em resolução do Contran.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 320, § 3º, ressalva \"o previsto em regulamento do Poder Executivo\", e não em resolução do Contran. O limite é o montante total arrecadado com as multas aplicadas com fundamento no art. 209-A, e a exceção vem de regulamento do Poder Executivo.",
+      "lawRef": "CTB, art. 320, § 3º.",
+      "moduleId": "ctb-21",
+      "chapterId": "ctb-21-cap-01",
+      "set": "lei",
+      "subject": "Pedágio e receita de multas",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m21-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os órgãos e as entidades do Sistema Nacional de Trânsito poderão integrar-se para ampliar e aprimorar a fiscalização, inclusive por meio do compartilhamento da receita arrecadada com a cobrança das multas de trânsito.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 320-A prevê que \"os órgãos e as entidades do Sistema Nacional de Trânsito poderão integrar-se para a ampliação e o aprimoramento da fiscalização de trânsito, inclusive por meio do compartilhamento da receita arrecadada com a cobrança das multas de trânsito\". O verbo é \"poderão\", faculdade.",
+      "lawRef": "CTB, art. 320-A.",
+      "moduleId": "ctb-21",
+      "chapterId": "ctb-21-cap-01",
+      "set": "lei",
+      "subject": "Integração para fiscalização",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m21-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As propostas dos Cetran, do Contrandife e da Polícia Rodoviária Federal sobre as metas anuais de redução de mortes serão encaminhadas ao Contran até o dia 1º de agosto de cada ano, conforme regulamentação do Contran.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 326-A, § 6º, dispõe: \"As propostas dos Cetran, do Contrandife e da Polícia Rodoviária Federal serão encaminhadas ao Contran até o dia 1º de agosto de cada ano, conforme regulamentação do Contran.\" A data limite é 1º de agosto.",
+      "lawRef": "CTB, art. 326-A, § 6º.",
+      "moduleId": "ctb-21",
+      "chapterId": "ctb-21-cap-02",
+      "set": "lei",
+      "subject": "Propostas de metas ao Contran",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m21-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Os índices de mortes por grupo de habitantes, de cada Estado e do Distrito Federal, serão divulgados oficialmente até o dia 30 de junho de cada ano.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 326-A, § 12, prevê: \"Os índices serão divulgados oficialmente até o dia 30 de abril de cada ano.\" A data é 30 de abril; já as metas e o desempenho são divulgados em setembro, na Semana Nacional de Trânsito (§ 7º).",
+      "lawRef": "CTB, art. 326-A, § 12.",
+      "moduleId": "ctb-21",
+      "chapterId": "ctb-21-cap-02",
+      "set": "lei",
+      "subject": "Divulgação oficial dos índices",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m21-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A Semana Nacional de Prevenção a Acidentes com Motociclistas será realizada anualmente na semana que compreender o dia 27 de julho, instituído como o Dia Nacional do Motociclista.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 326-B institui a Semana \"a ser realizada, anualmente, na semana que compreender o dia 27 do mês de julho, o qual é instituído como o Dia Nacional do Motociclista\". A data de referência é 27 de julho, e a semana é a que a contiver.",
+      "lawRef": "CTB, art. 326-B.",
+      "moduleId": "ctb-21",
+      "chapterId": "ctb-21-cap-02",
+      "set": "lei",
+      "subject": "Semana do Motociclista",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m21-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "No leilão de veículos apreendidos ou removidos, a cobrança das despesas com estada no depósito será limitada ao prazo de um ano.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 328, § 5º, estabelece: \"A cobrança das despesas com estada no depósito será limitada ao prazo de seis meses.\" O prazo de um ano aparece no § 16, que trata da destinação à reciclagem de veículos e sucatas que estejam nos depósitos há mais de 1 ano.",
+      "lawRef": "CTB, art. 328, § 5º.",
+      "moduleId": "ctb-21",
+      "chapterId": "ctb-21-cap-02",
+      "set": "lei",
+      "subject": "Despesas de estada no depósito",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m21-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Quitados os débitos, o saldo remanescente do leilão ficará à disposição do antigo proprietário, que será notificado no máximo em trinta dias após o leilão, para levantá-lo no prazo de cinco anos, após os quais o valor será transferido definitivamente ao fundo previsto no CTB.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 328, § 12, prevê notificação \"no máximo em trinta dias após a realização do leilão, para o levantamento do valor no prazo de cinco anos, após os quais o valor será transferido, definitivamente, para o fundo a que se refere o parágrafo único do art. 320\". Os dois prazos pegam o candidato.",
+      "lawRef": "CTB, art. 328, § 12.",
+      "moduleId": "ctb-21",
+      "chapterId": "ctb-21-cap-02",
+      "set": "lei",
+      "subject": "Saldo remanescente do leilão",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m21-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As autoridades de trânsito e as autoridades policiais terão acesso aos livros de registro dos estabelecimentos de reforma, compra, venda e desmontagem de veículos sempre que o solicitarem, podendo retirá-los do estabelecimento para exame.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 330, § 4º, assegura o acesso \"sempre que o solicitarem, não podendo, entretanto, retirá-los do estabelecimento\". Acesso e retirada são coisas diferentes: a lei veda expressamente a retirada dos livros.",
+      "lawRef": "CTB, art. 330, § 4º.",
+      "moduleId": "ctb-21",
+      "chapterId": "ctb-21-cap-03",
+      "set": "lei",
+      "subject": "Acesso aos livros de registro",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m21-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Segundo o Anexo I do CTB, caminhão é o veículo automotor destinado ao transporte de carga com peso bruto total superior a 3.500 kg, podendo tracionar ou arrastar outro veículo, respeitada a capacidade máxima de tração.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O Anexo I define CAMINHÃO como \"veículo automotor destinado ao transporte de carga com peso bruto total superior a 3.500 kg (três mil e quinhentos quilogramas), podendo tracionar ou arrastar outro veículo, respeitada a capacidade máxima de tração\". Até 3.500 kg é caminhonete.",
+      "lawRef": "CTB, Anexo I, \"Caminhão\".",
+      "moduleId": "ctb-21",
+      "chapterId": "ctb-21-cap-03",
+      "set": "lei",
+      "subject": "Definição de caminhão",
+      "difficulty": "difícil"
     }
   ];

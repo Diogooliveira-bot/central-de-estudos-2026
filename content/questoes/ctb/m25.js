@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Tolerância de 5% em tanques",
       "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m25-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Se os veículos da combinação da alínea f do inciso I do art. 6º não forem originalmente fabricados para essa configuração, munidos do respectivo CAT, o PBTC fica reduzido para 48,5 t, limite que será de 54,5 t se a CVC for tracionada por veículo com dois eixos direcionais.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 6º, § 1º, I, reduz o limite da alínea f para 48,5 t se os veículos \"não forem originalmente fabricados para essa configuração, munidos do respectivo Certificado de Adequação à Legislação de Trânsito (CAT)\", e o § 2º dispõe: \"O limite de que trata o § 1º será de 54,5 t, se a CVC for tracionada por veículo dotado de dois eixos direcionais.\"",
+      "lawRef": "Resolução CONTRAN nº 882/2021, art. 6º, § 1º, I, e § 2º.",
+      "moduleId": "ctb-25",
+      "chapterId": "ctb-25-cap-01",
+      "set": "lei",
+      "subject": "PBTC reduzido da combinação com eixo distanciado",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m25-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nos veículos não articulados de transporte de carga, o balanço traseiro pode ir até 60% da distância entre os dois eixos, não podendo exceder 4,20 m.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 4º, § 2º, I, da Resolução 882/2021 fixa o balanço \"até 60% da distância entre os 2 eixos, não podendo exceder a 3,50 m\". O limite absoluto trocado (4,20 m) é o que aparece no art. 14 para veículos antigos com AE, não na regra geral.",
+      "lawRef": "Resolução CONTRAN nº 882/2021, art. 4º, § 2º, I.",
+      "moduleId": "ctb-25",
+      "chapterId": "ctb-25-cap-01",
+      "set": "lei",
+      "subject": "Balanço traseiro de veículo de carga não articulado",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m25-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Em qualquer par de eixos ou conjunto de três eixos em tandem com quatro pneumáticos em cada, com limites legais de 17 t e 25,5 t, a diferença de PBT entre os eixos mais próximos não deverá exceder 2,5 t.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 9º, § 2º, dispõe que, nesses conjuntos, \"a diferença de PBT entre os eixos mais próximos não deverá exceder a 1,7 t\". O valor da diferença foi trocado (2,5 t por 1,7 t).",
+      "lawRef": "Resolução CONTRAN nº 882/2021, art. 9º, § 2º.",
+      "moduleId": "ctb-25",
+      "chapterId": "ctb-25-cap-01",
+      "set": "lei",
+      "subject": "Diferença de peso entre eixos em tandem",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m25-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nas CVC que dependem de AET com PBTC até 58,5 t, o caminhão-trator poderá ser de tração simples (4x2 ou 6x2), embora a regra para as demais composições seja a unidade tratora de tração dupla (6x4).",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 19, § 1º, exige unidade tratora \"dotada de tração dupla (6x4)\" e o § 2º abre a exceção: \"Nas CVC com PBTC até 58,5 t, o caminhão-trator poderá ser de tração simples (4x2 ou 6x2).\" O limite do PBTC é o marco da exceção.",
+      "lawRef": "Resolução CONTRAN nº 882/2021, art. 19, §§ 1º e 2º.",
+      "moduleId": "ctb-25",
+      "chapterId": "ctb-25-cap-02",
+      "set": "lei",
+      "subject": "Tração do caminhão-trator em CVC de até 58,5 t",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m25-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Para a concessão de AET à CVC com PBTC superior a 57 t, exige-se comprimento mínimo de 19,80 m e máximo de 30 m.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 19, I, c, exige \"comprimento mínimo de 25 m e máximo de 30 m, quando o PBTC for superior a 57 t\". O valor de 19,80 m aparece na alínea b, que trata do PBTC \"inferior ou igual a 57 t\" e fala em \"comprimento superior a 19,80 m\", e não em mínimo de 19,80 m para a faixa acima de 57 t.",
+      "lawRef": "Resolução CONTRAN nº 882/2021, art. 19, I, b e c.",
+      "moduleId": "ctb-25",
+      "chapterId": "ctb-25-cap-02",
+      "set": "lei",
+      "subject": "Comprimento mínimo da CVC acima de 57 t",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m25-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A fiscalização dos limites de peso por meio do peso declarado na nota fiscal, no conhecimento ou no manifesto de carga pode ser feita em qualquer tempo ou local, não sendo admitida qualquer tolerância sobre o peso declarado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 49, § 3º, estabelece que essa fiscalização \"poderá ser feita em qualquer tempo ou local, não sendo admitida qualquer tolerância sobre o peso declarado\". As tolerâncias de 5% e 12,5% do art. 50 são previstas para a pesagem em equipamento.",
+      "lawRef": "Resolução CONTRAN nº 882/2021, art. 49, § 3º.",
+      "moduleId": "ctb-25",
+      "chapterId": "ctb-25-cap-03",
+      "set": "lei",
+      "subject": "Peso pela nota fiscal e tolerância",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m25-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na CVC de cana-de-açúcar com PBTC superior a 74 t e inferior ou igual a 91 t, o percurso autorizado na AET deve ser limitado a uma distância de 80 km.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. A Resolução 872/2021, art. 5º, IX, impõe, entre as condições operacionais: \"o percurso autorizado na AET deve ser limitado a uma distância de 80 km (oitenta quilômetros)\". O inciso trata da distância do percurso, e não da velocidade ou do comboio.",
+      "lawRef": "Resolução CONTRAN nº 872/2021, art. 5º, IX.",
+      "moduleId": "ctb-25",
+      "chapterId": "ctb-25-cap-02",
+      "set": "lei",
+      "subject": "Distância do percurso da CVC de cana-de-açúcar",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m25-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "A critério do OEER, a AET pode ser dispensada para a CVC com PBTC superior a 57 t e até 74 t e comprimento de 25 m a 30 m, independentemente de restrição física quanto a gabaritos da via ou obras de arte, mediante publicação da relação dos trechos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 19, § 5º, com a redação da Res. 899/2022, só admite a dispensa \"desde que não exista restrição física relacionada a gabaritos da geometria viária ou OAE\", \"mediante publicação da relação dos trechos específicos contemplados\". A afirmativa eliminou essa condição ao dizer \"independentemente de restrição física\".",
+      "lawRef": "Resolução CONTRAN nº 882/2021, art. 19, § 5º, com a redação da Resolução CONTRAN nº 899/2022.",
+      "moduleId": "ctb-25",
+      "chapterId": "ctb-25-cap-02",
+      "set": "lei",
+      "subject": "Dispensa de AET a critério do órgão",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m25-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "No excesso da capacidade máxima de tração superior a 1.000 kg, a infração é gravíssima e o valor previsto no CTB é aplicado a cada 200 kg ou fração de excesso de peso apurado.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 58, III, prevê infração gravíssima \"aplicado a cada 500 kg ou fração de excesso de peso apurado\". As faixas anteriores são: até 600 kg, média, e entre 601 kg e 1.000 kg, grave. O divisor trocado foi 200 kg, que é o do cálculo do art. 57 (excesso de PBT/eixo).",
+      "lawRef": "Resolução CONTRAN nº 882/2021, art. 58, III.",
+      "moduleId": "ctb-25",
+      "chapterId": "ctb-25-cap-03",
+      "set": "lei",
+      "subject": "Infração por excesso da CMT",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m25-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na fiscalização por equipamento de pesagem, o veículo com PBT ou PBTC regulamentar igual ou inferior a 50 t é fiscalizado apenas quanto ao PBT ou PBTC; se ultrapassar a tolerância máxima, também será fiscalizado quanto ao peso por eixo, com penalidades cumulativas.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 50, § 1º, manda fiscalizar tais veículos \"apenas quanto aos limites de PBT ou PBTC\" e o § 2º dispõe que o veículo que \"ultrapassar a tolerância máxima sobre o limite do PBT ou PBTC também será fiscalizado quanto ao excesso de peso por eixo, aplicando-se as penalidades cumulativamente\". A fiscalização por eixo só entra depois de estourada a tolerância sobre o total.",
+      "lawRef": "Resolução CONTRAN nº 882/2021, art. 50, §§ 1º e 2º.",
+      "moduleId": "ctb-25",
+      "chapterId": "ctb-25-cap-03",
+      "set": "lei",
+      "subject": "Fiscalização de peso até 50 t",
+      "difficulty": "intermediário"
     }
   ];

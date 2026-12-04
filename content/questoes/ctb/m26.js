@@ -360,5 +360,185 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
       "set": "complete",
       "subject": "Dimensões do baú de motofrete",
       "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m26-ll-01",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Nos veículos do tipo prancha ou carroceria aberta que transportam carga fracionada, cada unidade de carga deve ser amarrada em pelo menos 2 terminais de amarração, ancorados na estrutura metálica da carroceria e/ou no chassi.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. A Res. 945/2022, art. 5º, exige que cada unidade de carga seja amarrada \"em pelo menos 4 (quatro) terminais de amarração\". A afirmativa trocou o número mínimo (4 por 2), detalhe numérico que a leitura rápida deixa passar.",
+      "lawRef": "Resolução CONTRAN nº 945/2022, art. 5º.",
+      "moduleId": "ctb-26",
+      "chapterId": "ctb-26-cap-01",
+      "set": "lei",
+      "subject": "Terminais de amarração em carroceria aberta",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m26-ll-02",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Em veículo com carroceria inteiramente fechada, como furgão de carga geral, baú isotérmico e baú frigorífico, as paredes podem ser consideradas estrutura de contenção, sendo opcional a existência de pontos de amarração internos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. A Res. 945/2022, art. 10, prevê: \"as paredes podem ser consideradas como estrutura de contenção, sendo opcional a existência de pontos de amarração internos\". Diferente do baú lonado (sider), cujas lonas laterais não valem como contenção (art. 9º).",
+      "lawRef": "Resolução CONTRAN nº 945/2022, art. 10.",
+      "moduleId": "ctb-26",
+      "chapterId": "ctb-26-cap-01",
+      "set": "lei",
+      "subject": "Lona lateral do baú sider e carroceria fechada",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m26-ll-03",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na carga de sólido a granel em carroceria não inteiramente fechada, a lona ou dispositivo similar deve possibilitar acionamento exclusivamente mecânico ou automático, sendo vedado o acionamento manual.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. A Res. 946/2022, art. 2º, § 1º, I, exige \"possibilidade de acionamento manual, mecânico ou automático\". A afirmativa criou uma restrição (exclusivamente mecânico ou automático) e uma vedação ao acionamento manual que o texto não contém.",
+      "lawRef": "Resolução CONTRAN nº 946/2022, art. 2º, § 1º, I.",
+      "moduleId": "ctb-26",
+      "chapterId": "ctb-26-cap-01",
+      "set": "lei",
+      "subject": "Requisitos da lona nos sólidos a granel",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m26-ll-04",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Em caminhonete ou utilitário que transporta carga indivisível além dos limites do compartimento de carga, o balanço traseiro não deve exceder 60% do valor da distância entre os dois eixos do veículo.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. A Res. 955/2022, art. 7º, III, dispõe: \"o balanço traseiro não deve exceder 60% do valor da distância entre os dois eixos do veículo\". A regra vale para caminhonete e utilitário e a afirmativa reproduz o percentual corretamente.",
+      "lawRef": "Resolução CONTRAN nº 955/2022, art. 7º, III.",
+      "moduleId": "ctb-26",
+      "chapterId": "ctb-26-cap-01",
+      "set": "lei",
+      "subject": "Balanço traseiro de carga indivisível",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m26-ll-05",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Entre os requisitos do art. 136 do CTB para o veículo de escolares está a pintura de faixa horizontal amarela, com vinte centímetros de largura, à meia altura, em toda a extensão das partes laterais e traseira da carroçaria.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. O art. 136, III, exige \"faixa horizontal na cor amarela, com quarenta centímetros de largura, à meia altura, em toda a extensão das partes laterais e traseira da carroçaria, com o dístico ESCOLAR, em preto\". A largura foi trocada (20 por 40 cm).",
+      "lawRef": "CTB, art. 136, III.",
+      "moduleId": "ctb-26",
+      "chapterId": "ctb-26-cap-02",
+      "set": "lei",
+      "subject": "Faixa amarela do veículo escolar",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m26-ll-06",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "O veículo de escolares deve ter lanternas de luz branca, fosca ou amarela nas extremidades da parte superior dianteira e lanternas de luz vermelha na extremidade superior da parte traseira.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 136, V, exige \"lanternas de luz branca, fosca ou amarela dispostas nas extremidades da parte superior dianteira e lanternas de luz vermelha dispostas na extremidade superior da parte traseira\". A afirmativa está fiel quanto às cores e às posições.",
+      "lawRef": "CTB, art. 136, V.",
+      "moduleId": "ctb-26",
+      "chapterId": "ctb-26-cap-02",
+      "set": "lei",
+      "subject": "Lanternas do veículo escolar",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m26-ll-07",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na circulação a título precário de veículo de carga ou misto com passageiros no compartimento de cargas, é vedado transportar passageiros com idade inferior a 12 anos.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. A Res. 508/2014, art. 5º, I, veda \"transportar passageiros com idade inferior a 10 anos\". O detalhe trocado foi a idade (12 por 10); o art. 8º, III, remete à infração do art. 168 do CTB para menor de dez anos.",
+      "lawRef": "Resolução CONTRAN nº 508/2014, art. 5º, I.",
+      "moduleId": "ctb-26",
+      "chapterId": "ctb-26-cap-03",
+      "set": "lei",
+      "subject": "Idade mínima de passageiros em compartimento de carga",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m26-ll-08",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Se o trajeto do transporte de passageiros em compartimento de carga utilizar mais de uma via com autoridades de trânsito de circunscrição diversa, a autorização deve ser concedida por cada uma das autoridades para o respectivo trecho.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. A Res. 508/2014, art. 1º, § 2º, dispõe: \"a autorização deve ser concedida por cada uma das autoridades para o respectivo trecho a ser utilizado\". Não há autorização única válida para todo o percurso.",
+      "lawRef": "Resolução CONTRAN nº 508/2014, art. 1º, § 2º.",
+      "moduleId": "ctb-26",
+      "chapterId": "ctb-26-cap-03",
+      "set": "lei",
+      "subject": "Autorização em vias de autoridades diversas",
+      "difficulty": "intermediário"
+    },
+    {
+      "id": "ctb-m26-ll-09",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "As disposições do capítulo da Resolução 943/2022 sobre transporte de cargas (motofrete) aplicam-se também ao transporte de carga não remunerado em motocicleta ou motoneta, com exceção da exigência de autorização do art. 9º.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 0,
+      "explanation": "Certo. O art. 15 dispõe: \"Aplicam-se as disposições deste Capítulo ao transporte de carga não remunerado, com exceção do art. 9º.\" O art. 9º é justamente o que exige que as motocicletas e motonetas do motofrete circulem \"com autorização emitida pelos órgãos executivos de trânsito dos Estados e do Distrito Federal\"; as demais regras do capítulo valem também sem remuneração.",
+      "lawRef": "Resolução CONTRAN nº 943/2022, art. 15, com art. 9º.",
+      "moduleId": "ctb-26",
+      "chapterId": "ctb-26-cap-03",
+      "set": "lei",
+      "subject": "Motofrete: carga não remunerada",
+      "difficulty": "difícil"
+    },
+    {
+      "id": "ctb-m26-ll-10",
+      "origem": "autoral-ia",
+      "type": "certo_errado",
+      "q": "Na carga transportada em sidecar ou semirreboque acoplado à motocicleta, o limite de altura é de 40 cm em relação à superfície superior do assento, sendo admitido o uso simultâneo de sidecar e semirreboque.",
+      "options": [
+        "Certo",
+        "Errado"
+      ],
+      "answer": 1,
+      "explanation": "Errado. A Res. 943/2022, art. 14, fixa o limite de \"40 cm (quarenta centímetros) de altura em relação à superfície superior do assento\", mas o parágrafo único dispõe: \"É vedado o uso simultâneo de sidecar e semirreboque\". A altura estava correta; o erro está em admitir o uso simultâneo.",
+      "lawRef": "Resolução CONTRAN nº 943/2022, art. 14, caput e parágrafo único.",
+      "moduleId": "ctb-26",
+      "chapterId": "ctb-26-cap-03",
+      "set": "lei",
+      "subject": "Altura da carga em sidecar ou semirreboque",
+      "difficulty": "intermediário"
     }
   ];

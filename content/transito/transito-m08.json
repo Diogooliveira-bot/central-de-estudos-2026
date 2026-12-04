@@ -596,8 +596,216 @@
         "falseAnswers": 5,
         "reviewedAt": "2026-12-02"
       },
-      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente."
-    }
+      "note": "Segunda conferência interna registrada individualmente. Auditoria por revisor externo independente ainda pendente.",
+      "lei": {
+        "approved": 10,
+        "trueAnswers": 5,
+        "falseAnswers": 5,
+        "reviewedAt": "2026-12-04"
+      }
+    },
+    "lei": [
+      {
+        "id": "transito-m08-ll-01",
+        "moduleId": "ctb-08",
+        "chapterId": "ctb-08-cap-01",
+        "subject": "Classificação quanto à tração",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Quanto à tração, os veículos classificam-se em automotor, elétrico, de propulsão humana, de tração animal e reboque ou semirreboque.",
+        "answer": false,
+        "comment": "Errado. O art. 96, I, lista: \"a) automotor; b) (revogada); c) de propulsão humana; d) de tração animal; e) reboque ou semi-reboque\". A alínea b, que previa o veículo elétrico, foi revogada, de modo que a classificação vigente não inclui o elétrico como categoria autônoma de tração.",
+        "legalBasis": "CTB, art. 96, I.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 96, I.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m08-ll-02",
+        "moduleId": "ctb-08",
+        "chapterId": "ctb-08-cap-02",
+        "subject": "Aferição do excesso de peso",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O excesso de peso será aferido por equipamento de pesagem ou pela verificação de documento fiscal, na forma estabelecida pelo CONTRAN.",
+        "answer": true,
+        "comment": "Certo. O art. 99, § 1º, dispõe: \"O excesso de peso será aferido por equipamento de pesagem ou pela verificação de documento fiscal, na forma estabelecida pelo CONTRAN\". Os dois meios de aferição são alternativos, ligados pela conjunção \"ou\".",
+        "legalBasis": "CTB, art. 99, § 1º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 99, § 1º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m08-ll-03",
+        "moduleId": "ctb-08",
+        "chapterId": "ctb-08-cap-02",
+        "subject": "Limite técnico de peso por eixo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O fabricante fará constar em lugar visível da estrutura do veículo e no certificado de registro e licenciamento o limite técnico de peso por eixo, na forma definida pelo Contran.",
+        "answer": false,
+        "comment": "Errado. O art. 99, § 5º, determina que o fabricante fará constar \"em lugar visível da estrutura do veículo e no Renavam o limite técnico de peso por eixo\". O segundo local é o Renavam, e não o documento de licenciamento.",
+        "legalBasis": "CTB, art. 99, § 5º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 99, § 5º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m08-ll-04",
+        "moduleId": "ctb-08",
+        "chapterId": "ctb-08-cap-03",
+        "subject": "Cinto de segurança: exceção",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O cinto de segurança é equipamento obrigatório dos veículos, com exceção dos destinados ao transporte de passageiros em percursos em que seja permitido viajar em pé.",
+        "answer": true,
+        "comment": "Certo. O art. 105, I, prevê \"cinto de segurança, conforme regulamentação específica do CONTRAN, com exceção dos veículos destinados ao transporte de passageiros em percursos em que seja permitido viajar em pé\". A exceção é por tipo de percurso, e não por espécie de veículo.",
+        "legalBasis": "CTB, art. 105, I.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 105, I.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m08-ll-05",
+        "moduleId": "ctb-08",
+        "chapterId": "ctb-08-cap-03",
+        "subject": "Air bag: exportação",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "A exigência de equipamento suplementar de retenção (air bag frontal para o condutor e o passageiro do banco dianteiro) não se aplica aos veículos destinados à exportação.",
+        "answer": true,
+        "comment": "Certo. O art. 105, § 6º, dispõe: \"A exigência estabelecida no inciso VII do caput deste artigo não se aplica aos veículos destinados à exportação\". O inciso VII trata do \"air bag frontal para o condutor e o passageiro do banco dianteiro\".",
+        "legalBasis": "CTB, art. 105, VII e § 6º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 105, VII e § 6º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m08-ll-06",
+        "moduleId": "ctb-08",
+        "chapterId": "ctb-08-cap-03",
+        "subject": "Registrador de velocidade e tempo",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O equipamento registrador instantâneo inalterável de velocidade e tempo é obrigatório nos veículos de transporte e de condução escolar e nos de transporte de passageiros com mais de quinze lugares.",
+        "answer": false,
+        "comment": "Errado. O art. 105, II, exige o registrador nos \"de transporte de passageiros com mais de dez lugares\". O número de lugares que pegava o candidato é dez, e não quinze.",
+        "legalBasis": "CTB, art. 105, II.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 105, II.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m08-ll-07",
+        "moduleId": "ctb-08",
+        "chapterId": "ctb-08-cap-04",
+        "subject": "Veículo alterado para competição",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "O veículo que tiver alterada qualquer de suas características para competição ou finalidade análoga só poderá circular nas vias públicas com licença especial da autoridade de trânsito, em itinerário e horário fixados.",
+        "answer": true,
+        "comment": "Certo. É o texto do art. 110: o veículo alterado \"só poderá circular nas vias públicas com licença especial da autoridade de trânsito, em itinerário e horário fixados\". Ficam condicionados à licença especial tanto o itinerário quanto o horário.",
+        "legalBasis": "CTB, art. 110.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 110.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m08-ll-08",
+        "moduleId": "ctb-08",
+        "chapterId": "ctb-08-cap-04",
+        "subject": "Inscrição publicitária no vidro",
+        "difficulty": "intermediário",
+        "type": "certo_errado",
+        "statement": "É proibido o uso de inscrição de caráter publicitário ou qualquer outra que possa desviar a atenção dos condutores em toda a extensão do para-brisa e dos vidros laterais dos veículos, salvo se não colocar em risco a segurança do trânsito.",
+        "answer": false,
+        "comment": "Errado. O parágrafo único do art. 111 proíbe a inscrição \"em toda a extensão do pára-brisa e da traseira dos veículos, salvo se não colocar em risco a segurança do trânsito\". As áreas citadas pela lei são o para-brisa e a traseira, e não os vidros laterais.",
+        "legalBasis": "CTB, art. 111, parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 111, parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m08-ll-09",
+        "moduleId": "ctb-08",
+        "chapterId": "ctb-08-cap-05",
+        "subject": "Máquinas: registro, licenciamento e placa",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "Os aparelhos automotores destinados a puxar ou arrastar maquinaria de qualquer natureza ou a executar trabalhos de construção ou de pavimentação, se transitarem em via pública, são dispensados do registro, mas sujeitos ao licenciamento e ao emplacamento.",
+        "answer": false,
+        "comment": "Errado. O art. 115, § 4º, diz que esses aparelhos \"são sujeitos ao registro na repartição competente, se transitarem em via pública, dispensados o licenciamento e o emplacamento\". A lei inverte o que o enunciado afirma: o registro é exigido, e dispensados são o licenciamento e o emplacamento.",
+        "legalBasis": "CTB, art. 115, § 4º.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 115, § 4º.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      },
+      {
+        "id": "transito-m08-ll-10",
+        "moduleId": "ctb-08",
+        "chapterId": "ctb-08-cap-05",
+        "subject": "Placas particulares: concessão",
+        "difficulty": "difícil",
+        "type": "certo_errado",
+        "statement": "As placas particulares que podem ser usadas em veículos sob posse dos órgãos de segurança pública, em serviço reservado de caráter policial, são concedidas mediante solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal e vinculadas ao órgão solicitante.",
+        "answer": true,
+        "comment": "Certo. O parágrafo único do art. 116 prevê que as placas \"serão concedidas mediante solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal e serão vinculadas ao órgão de segurança pública solicitante\". O detalhe é quem concede e a vinculação ao órgão solicitante.",
+        "legalBasis": "CTB, art. 116, parágrafo único.",
+        "reviewedAt": "2026-12-04",
+        "audit": {
+          "status": "aprovada",
+          "legalCheck": "CTB, art. 116, parágrafo único.",
+          "pedagogicalCheck": "Afirmativa de letra da lei conferida individualmente contra o texto oficial vigente e o conteúdo do capítulo.",
+          "secondPass": "Revisão independente contra o texto oficial (CTB compilado ou resolução do CONTRAN vigente): gabarito, trecho citado, dispositivo e ausência de jurisprudência/doutrina.",
+          "independentAudit": "pendente de revisor externo independente"
+        }
+      }
+    ]
   },
   "leiEmDia": [
     {
