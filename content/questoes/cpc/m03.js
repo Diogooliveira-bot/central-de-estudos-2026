@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 66, II, do CPC diz que há conflito de competência quando \"2 (dois) ou mais juízes se consideram incompetentes, atribuindo um ao outro a competência\" (conflito negativo); o conflito positivo é aquele em que os juízes se declaram competentes (inciso I). O parágrafo único diz que o juiz que não acolher a competência declinada deverá suscitar o conflito, salvo se a atribuir a outro juízo. Quanto ao órgão julgador, o art. 105, I, \"d\", da Constituição Federal dá ao STJ o julgamento dos conflitos \"entre quaisquer tribunais, ressalvado o disposto no art. 102, I, o, bem como entre tribunal e juízes a ele não vinculados e entre juízes vinculados a tribunais diversos\". O juiz estadual se vincula ao TJ-GO e o federal ao TRF da 1ª Região, de modo que nenhum deles julga o conflito. O STF só julga os conflitos do art. 102, I, \"o\".",
   "lawRef": "CPC (Lei 13.105/2015), art. 66, II e parágrafo único; Constituição Federal, art. 105, I, \"d\""
+ },
+ {
+   "id": "cpc-m03-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a remessa dos autos ao juízo federal quando intervier a União, suas empresas públicas, autarquias, fundações ou conselho de fiscalização profissional (art. 45 do CPC), julgue os itens.\n\nI. A regra vale para a intervenção na qualidade de parte ou de terceiro interveniente.\nII. Estão excluídas as ações de recuperação judicial, falência, insolvência civil e acidente de trabalho.\nIII. Os autos não serão remetidos se houver pedido cuja apreciação seja de competência do juízo perante o qual foi proposta a ação.\nIV. Se o ente federal for excluído do processo, o juízo federal suscitará conflito de competência para devolver os autos ao juízo estadual.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e IV.",
+     "apenas III e IV.",
+     "apenas I, II e III.",
+     "I, II, III e IV, todos corretos."
+   ],
+   "answer": 3,
+   "explanation": "Os itens I a III estão de acordo com o art. 45: caput (intervenção “na qualidade de parte ou de terceiro interveniente”, “exceto as ações” de recuperação judicial, falência, insolvência civil e acidente de trabalho, e as sujeitas à justiça eleitoral e do trabalho) e § 1º (“Os autos não serão remetidos se houver pedido cuja apreciação seja de competência do juízo perante o qual foi proposta a ação”). O item IV é falso: pelo § 3º, o juízo federal “restituirá os autos ao juízo estadual sem suscitar conflito”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 45, caput e §§ 1º e 3º"
+ },
+ {
+   "id": "cpc-m03-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a competência territorial prevista nos arts. 46 a 52 do CPC, assinale a alternativa correta.",
+   "options": [
+     "A ação em que o incapaz for réu será proposta no foro de domicílio de seu representante ou assistente.",
+     "A ação em que o ausente for réu será proposta no foro de domicílio do autor, sendo o último domicílio do ausente competente só para o inventário.",
+     "Sendo Estado ou o Distrito Federal o demandado, a ação poderá ser proposta no foro de domicílio do autor, no do ato ou fato, no da situação da coisa ou no Distrito Federal.",
+     "Se o réu não tiver domicílio ou residência no Brasil, a ação será proposta no foro de domicílio do autor e, se este também residir fora, no foro do Distrito Federal.",
+     "Sendo incerto ou desconhecido o domicílio do réu, ele só poderá ser demandado no foro de domicílio do autor."
+   ],
+   "answer": 0,
+   "explanation": "Está correta a A: o art. 50 diz que “A ação em que o incapaz for réu será proposta no foro de domicílio de seu representante ou assistente”. A B erra em relação ao art. 49 (o último domicílio do ausente também é competente para “a arrecadação, o inventário, a partilha e o cumprimento de disposições testamentárias”). A C troca “capital do respectivo ente federado” (art. 52, parágrafo único) por Distrito Federal. A D contraria o art. 46, § 3º (“em qualquer foro”). A E ignora o § 2º do art. 46: o réu pode ser demandado “onde for encontrado ou no foro de domicílio do autor”.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 46, §§ 2º e 3º, 49, 50 e 52, parágrafo único"
+ },
+ {
+   "id": "cpc-m03-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA, de acordo com os arts. 47, 54 e 63 do CPC.",
+   "options": [
+     "Para as ações fundadas em direito real sobre imóveis é competente, em regra, o foro de situação da coisa.",
+     "A competência relativa poderá modificar-se pela conexão ou pela continência, observado o disposto na Seção que trata da modificação da competência.",
+     "Nas ações fundadas em direito real sobre imóveis, o autor pode optar pelo foro de domicílio do réu ou de eleição, mesmo se o litígio recair sobre direito de propriedade.",
+     "O foro contratual obriga os herdeiros e sucessores das partes.",
+     "O autor pode optar pelo foro de domicílio do réu ou de eleição se o litígio não recair sobre propriedade, vizinhança, servidão, divisão e demarcação de terras ou nunciação de obra nova."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a que permite a opção mesmo em litígio sobre propriedade. O art. 47, § 1º, afirma que o autor pode optar pelo foro de domicílio do réu ou de eleição “se o litígio não recair sobre direito de propriedade, vizinhança, servidão, divisão e demarcação de terras e de nunciação de obra nova”. As demais estão certas: art. 47, caput; art. 54 (“A competência relativa poderá modificar-se pela conexão ou pela continência”); art. 63, § 2º (“O foro contratual obriga os herdeiros e sucessores das partes”).",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 47, caput e § 1º, 54 e 63, § 2º"
+ },
+ {
+   "id": "cpc-m03-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o foro competente para o inventário e a partilha (art. 48 do CPC), julgue os itens.\n\nI. O foro de domicílio do autor da herança, no Brasil, é o competente para o inventário e a partilha, ainda que o óbito tenha ocorrido no estrangeiro.\nII. Se o autor da herança não possuía domicílio certo, é competente o foro de situação dos bens imóveis.\nIII. Havendo bens imóveis em foros diferentes, é competente o foro do local do bem de maior valor.\nIV. Não havendo bens imóveis, é competente o foro do local de qualquer dos bens do espólio.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e III.",
+     "apenas III e IV.",
+     "apenas I, III e IV.",
+     "apenas I, II e IV."
+   ],
+   "answer": 4,
+   "explanation": "Estão certos os itens I, II e IV: art. 48, caput (“ainda que o óbito tenha ocorrido no estrangeiro”) e parágrafo único, incisos I e III. O item III é falso: segundo o inciso II do parágrafo único, “havendo bens imóveis em foros diferentes, qualquer destes” é competente, sem critério de maior valor.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 48, caput e parágrafo único, I a III"
+ },
+ {
+   "id": "cpc-m03-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre as regras de competência do art. 53 do CPC, assinale a alternativa INCORRETA.",
+   "options": [
+     "Para a ação de divórcio, havendo filho incapaz, é competente o foro de domicílio do guardião; não havendo, o do último domicílio do casal.",
+     "Para a ação de reparação de dano por ato praticado em razão do ofício notarial ou de registro, é competente o foro do domicílio do titular da serventia.",
+     "Para a ação em que for ré sociedade ou associação sem personalidade jurídica, é competente o foro do lugar onde exerce suas atividades.",
+     "Para a causa que verse sobre direito previsto no estatuto do idoso, é competente o foro do lugar de residência do idoso.",
+     "Para a ação em que se exigir o cumprimento da obrigação, é competente o foro do lugar onde a obrigação deve ser satisfeita."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a que menciona o domicílio do titular da serventia: o art. 53, III, “f”, fixa o foro “da sede da serventia notarial ou de registro, para a ação de reparação de dano por ato praticado em razão do ofício”. As demais seguem o texto: inciso I, “a” e “b”; inciso III, “c” (“onde exerce suas atividades”), “e” (“de residência do idoso”) e “d” (“onde a obrigação deve ser satisfeita”).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 53, I, “a” e “b”, III, “c”, “d”, “e” e “f”"
+ },
+ {
+   "id": "cpc-m03-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a conexão e os processos que devem ser reunidos (art. 55, §§ 2º e 3º, e arts. 60 e 61 do CPC), assinale a alternativa correta.",
+   "options": [
+     "Aplica-se a regra de reunião à execução de título extrajudicial e à ação de conhecimento relativa ao mesmo ato jurídico.",
+     "Serão reunidos, para julgamento conjunto, os processos com risco de decisões conflitantes apenas quando houver conexão entre eles.",
+     "A regra de reunião dos processos não se aplica às execuções fundadas no mesmo título executivo.",
+     "Se o imóvel se achar situado em mais de uma comarca, a competência do juízo prevento limita-se à parte do imóvel situada em sua comarca.",
+     "A ação acessória será proposta no foro de domicílio do réu, independentemente do juízo competente para a ação principal."
+   ],
+   "answer": 0,
+   "explanation": "Está correta a A: o art. 55, § 2º, I, manda aplicar a regra da reunião “à execução de título extrajudicial e à ação de conhecimento relativa ao mesmo ato jurídico”. As erradas contrariam o texto: o § 3º alcança processos “mesmo sem conexão entre eles”; o § 2º, II, aplica a reunião “às execuções fundadas no mesmo título executivo”; o art. 60 diz que a competência do juízo prevento “estender-se-á sobre a totalidade do imóvel”; e o art. 61 manda propor a ação acessória “no juízo competente para a ação principal”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 55, §§ 2º e 3º, arts. 60 e 61"
+ },
+ {
+   "id": "cpc-m03-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a alegação de incompetência (arts. 64 e 65 do CPC), julgue os itens.\n\nI. Prorroga-se a competência relativa se o réu não alegar a incompetência em preliminar de contestação.\nII. A incompetência relativa pode ser alegada pelo Ministério Público nas causas em que atuar.\nIII. Após a manifestação da parte contrária, o juiz decidirá a alegação de incompetência somente na sentença.\nIV. Acolhida a alegação de incompetência, os autos serão remetidos ao juízo competente.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e III.",
+     "apenas I, III e IV.",
+     "apenas I, II e IV.",
+     "I, II, III e IV, sem ressalva."
+   ],
+   "answer": 3,
+   "explanation": "Estão certos os itens I (art. 65, caput: “Prorrogar-se-á a competência relativa se o réu não alegar a incompetência em preliminar de contestação”), II (art. 65, parágrafo único) e IV (art. 64, § 3º: “os autos serão remetidos ao juízo competente”). O item III é falso: o art. 64, § 2º, diz que, “Após manifestação da parte contrária, o juiz decidirá imediatamente a alegação de incompetência”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 64, §§ 2º e 3º; art. 65, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m03-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre os arts. 957, parágrafo único, 958 e 959 do CPC, que tratam do desfecho e de modalidades especiais de conflito, assinale a alternativa correta.",
+   "options": [
+     "Nos conflitos entre órgãos fracionários do tribunal, aplica-se o rito do CPC, sem previsão de regulação pelo regimento interno.",
+     "O conflito de atribuições entre autoridade judiciária e autoridade administrativa é decidido pelo juiz de primeiro grau, na forma do CPC.",
+     "O regimento interno do tribunal regulará o processo e o julgamento do conflito de atribuições entre autoridade judiciária e administrativa.",
+     "Decidido o conflito, os autos permanecem no juízo suscitante, que decidirá se os remete ao juízo declarado competente.",
+     "Os autos do processo em que se manifestou o conflito permanecem no juízo suscitante até o trânsito em julgado da decisão do tribunal."
+   ],
+   "answer": 2,
+   "explanation": "A correta é a C. O art. 959 dispõe: “O regimento interno do tribunal regulará o processo e o julgamento do conflito de atribuições entre autoridade judiciária e autoridade administrativa”. A A contraria o art. 958 (nos conflitos que envolvam órgãos fracionários, “observar-se-á o que dispuser o regimento interno do tribunal”). A B atribui a decisão ao primeiro grau, o que o art. 959 não faz. A D e a E contrariam o art. 957, parágrafo único: “Os autos do processo em que se manifestou o conflito serão remetidos ao juiz declarado competente”.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 957, parágrafo único, 958 e 959"
+ },
+ {
+   "id": "cpc-m03-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre quem pode suscitar o conflito de competência e perante quem (arts. 951 a 953 do CPC), assinale a alternativa correta.",
+   "options": [
+     "O juiz suscita o conflito por petição, e a parte e o Ministério Público o suscitam por ofício, instruídos com os documentos necessários.",
+     "O Ministério Público é ouvido em todos os conflitos de competência, qualquer que seja a matéria discutida nos processos.",
+     "O conflito é suscitado ao juízo de primeiro grau que for competente para a causa, e este o remeterá ao tribunal.",
+     "A parte que arguiu incompetência relativa pode suscitar o conflito, mas não o Ministério Público, que apenas é ouvido.",
+     "A parte que arguiu incompetência relativa não pode suscitar conflito, mas o conflito não impede que a parte que não o arguiu suscite a incompetência."
+   ],
+   "answer": 4,
+   "explanation": "O art. 952 dispõe: “Não pode suscitar conflito a parte que, no processo, arguiu incompetência relativa”, e o parágrafo único ressalva que o conflito “não obsta, porém, a que a parte que não o arguiu suscite a incompetência”. A alternativa que troca ofício e petição inverte o art. 953 (juiz, por ofício; parte e MP, por petição). Outra erra ao dizer que o conflito é suscitado a juízo de primeiro grau: é suscitado “ao tribunal”. As demais contrariam o art. 951, que permite ao Ministério Público suscitar, com qualidade de parte, e limita sua oitiva aos processos do art. 178.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 951, 952, parágrafo único, e 953"
+ },
+ {
+   "id": "cpc-m03-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o processamento do conflito de competência no tribunal (arts. 954 a 957 do CPC), julgue os itens.\n\nI. Após a distribuição, o relator determinará a oitiva dos juízes em conflito ou, se um deles for suscitante, apenas do suscitado.\nII. O relator pode, de ofício ou a requerimento de qualquer das partes, determinar o sobrestamento do processo, quando o conflito for positivo.\nIII. Decorrido o prazo designado pelo relator, o Ministério Público será ouvido em 10 dias, apenas se as informações tiverem sido prestadas.\nIV. Ao decidir o conflito, o tribunal declarará o juízo competente e se pronunciará também sobre a validade dos atos do juízo incompetente.\n\nEstão corretos:",
+   "options": [
+     "apenas I e III.",
+     "apenas I, II e IV.",
+     "apenas II, III e IV.",
+     "apenas I e II.",
+     "I, II, III e IV, integralmente."
+   ],
+   "answer": 1,
+   "explanation": "Estão certos os itens I (art. 954, caput), II (art. 955, caput) e IV (art. 957, caput). O item III é falso: o art. 956 manda ouvir o Ministério Público “no prazo de 5 (cinco) dias, ainda que as informações não tenham sido prestadas”, e não em 10 dias nem só quando houver informações.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 954, caput, 955, caput, 956 e 957, caput"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 367, § 6º, do CPC diz que a gravação da audiência em imagem e áudio \"também pode ser realizada diretamente por qualquer das partes, independentemente de autorização judicial\"; a oposição do réu não tem amparo legal. Quanto às erradas: o art. 364 diz que os debates são de \"20 (vinte) minutos para cada um, prorrogável por 10 (dez) minutos, a critério do juiz\", e seu § 2º diz que as razões finais escritas são apresentadas \"em prazos sucessivos de 15 (quinze) dias\", e não em prazo comum. O art. 362, III, diz que a audiência pode ser adiada por atraso injustificado \"em tempo superior a 30 (trinta) minutos\". E o art. 361 diz que a ordem preferencial é: perito e assistentes técnicos, depois autor e réu em depoimento pessoal e, por fim, as testemunhas.",
   "lawRef": "CPC (Lei 13.105/2015), arts. 361, 362, III, 364 e 367, § 6º"
+ },
+ {
+   "id": "cpc-m11-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Em ação de cobrança, o réu alega, na contestação, ser parte ilegítima. Quanto à substituição do réu, assinale a alternativa correta, nos termos do art. 338 do CPC.",
+   "options": [
+     "O autor terá 5 dias para alterar a petição inicial, e os honorários ao procurador do réu excluído serão fixados entre dez e vinte por cento do valor da causa.",
+     "O juiz extinguirá o processo sem resolução do mérito, não sendo permitido ao autor alterar a petição inicial para substituir o réu que alegou ilegitimidade.",
+     "O juiz facultará ao autor 15 dias para alterar a inicial; feita a troca, ele reembolsa as despesas e paga honorários entre três e cinco por cento do valor da causa.",
+     "O autor terá 15 dias para a alteração, e os honorários ao procurador do réu excluído serão fixados entre cinco e dez por cento do valor da causa em qualquer hipótese.",
+     "A substituição do réu depende da aceitação do réu excluído, e o autor ficará dispensado de reembolsar despesas e de pagar honorários ao procurador dele."
+   ],
+   "answer": 2,
+   "explanation": "Gabarito C. O art. 338 diz que, alegando o réu ser parte ilegítima, “o juiz facultará ao autor, em 15 (quinze) dias, a alteração da petição inicial para substituição do réu”. Realizada a substituição, “o autor reembolsará as despesas e pagará os honorários ao procurador do réu excluído, que serão fixados entre três e cinco por cento do valor da causa” (ou, sendo irrisório, pelo art. 85, § 8º). Erram A e D ao mudar prazo e percentuais, B ao negar a alteração e E ao exigir aceitação e isentar o autor.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 338, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m11-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Alegando ilegitimidade, o réu tem um dever previsto no art. 339 do CPC. Assinale a alternativa que o descreve corretamente, com as consequências previstas no dispositivo.",
+   "options": [
+     "Deve indicar o sujeito passivo sempre que tiver conhecimento, sob pena de arcar com as despesas processuais e de indenizar o autor pelos prejuízos.",
+     "A indicação do sujeito passivo é mera faculdade do réu, que não sofre consequência alguma se deixar de indicá-lo, ainda que o conheça perfeitamente.",
+     "Aceita a indicação, o autor deverá alterar a petição inicial em 5 dias para substituir o réu, sob pena de extinção do processo sem resolução do mérito.",
+     "Feita a indicação, o autor não pode incluir o indicado como litisconsorte passivo, restando-lhe apenas substituir o réu que alegou a ilegitimidade.",
+     "Aceita a indicação, o autor alterará a inicial em 30 dias e ficará dispensado de pagar honorários ao procurador do réu que foi excluído do processo."
+   ],
+   "answer": 0,
+   "explanation": "Gabarito A. Segundo o art. 339, “quando alegar sua ilegitimidade, incumbe ao réu indicar o sujeito passivo da relação jurídica discutida sempre que tiver conhecimento, sob pena de arcar com as despesas processuais e de indenizar o autor pelos prejuízos decorrentes da falta de indicação”. O § 1º dá ao autor 15 dias para substituir o réu (com os honorários do art. 338, parágrafo único) e o § 2º permite que, “no prazo de 15 (quinze) dias”, opte por incluir o indicado como litisconsorte passivo. Por isso B, C, D e E estão erradas.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 339, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpc-m11-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O réu alegou incompetência, relativa ou absoluta, e quer aproveitar a regra do art. 340 do CPC sobre o local de protocolo da contestação. Assinale a alternativa correta.",
+   "options": [
+     "A contestação só pode ser protocolada no foro em que tramita a causa, sendo vedado o protocolo no foro de domicílio do réu, ainda que ele alegue incompetência.",
+     "Reconhecida a competência do foro indicado pelo réu, o juízo da causa original continua sendo o prevento, e o juízo do domicílio do réu apenas devolve os autos.",
+     "Alegada a incompetência na forma do caput, a audiência de conciliação ou de mediação não é suspensa e será realizada na data previamente designada.",
+     "Definida a competência, a audiência de conciliação ou de mediação fica dispensada, passando o juiz competente a conduzir diretamente o saneamento do processo.",
+     "Reconhecida a competência do foro indicado pelo réu, o juízo para o qual for distribuída a contestação ou a carta precatória será considerado prevento para a causa."
+   ],
+   "answer": 4,
+   "explanation": "Gabarito E. O art. 340 permite que, havendo alegação de incompetência, “a contestação poderá ser protocolada no foro de domicílio do réu”, com comunicação imediata ao juiz da causa. Pelo § 2º, “reconhecida a competência do foro indicado pelo réu, o juízo para o qual for distribuída a contestação ou a carta precatória será considerado prevento”. O § 3º manda suspender a audiência de conciliação ou mediação e o § 4º diz que, definida a competência, o juízo “designará nova data” para ela. Assim, A, B, C e D contrariam o texto.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 340, caput e §§ 2º a 4º"
+ },
+ {
+   "id": "cpc-m11-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o ônus da impugnação especificada dos fatos, conforme o art. 341 do CPC, julgue os itens.\n\nI. Presumem-se verdadeiras as alegações de fato não impugnadas, salvo se não for admissível, a seu respeito, a confissão.\nII. Não se presumem verdadeiras as alegações não impugnadas se a petição inicial não estiver acompanhada de instrumento que a lei considere indispensável à prova do ato.\nIII. Não se presumem verdadeiras as alegações de fato não impugnadas que estiverem em contradição com a defesa, considerada em seu conjunto.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas I e III.",
+     "Apenas II e III.",
+     "Apenas I e II.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "Gabarito B. O art. 341 presume verdadeiras as alegações não impugnadas, “salvo se: I - não for admissível, a seu respeito, a confissão; II - a petição inicial não estiver acompanhada de instrumento que a lei considerar da substância do ato; III - estiverem em contradição com a defesa, considerada em seu conjunto”. Os itens I e III reproduzem o texto. O item II está errado porque troca a expressão: o art. 341, II fala em instrumento “da substância do ato”; a fórmula “indispensável à prova do ato” é a do art. 345, III, relativa à revelia.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 341, I a III"
+ },
+ {
+   "id": "cpc-m11-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre as hipóteses em que a revelia não produz o efeito de presumirem-se verdadeiras as alegações de fato do autor, previstas no art. 345 do CPC.",
+   "options": [
+     "O litígio versar sobre direitos indisponíveis.",
+     "A petição inicial não estar acompanhada de instrumento que a lei considere indispensável à prova do ato.",
+     "As alegações de fato do autor serem inverossímeis ou estarem em contradição com prova constante dos autos.",
+     "O autor não ter requerido, na petição inicial, a produção de provas para demonstrar os fatos que alega.",
+     "Havendo pluralidade de réus, algum deles contestar a ação."
+   ],
+   "answer": 3,
+   "explanation": "Gabarito D (a incorreta). O art. 345 afasta o efeito do art. 344 se: “I - havendo pluralidade de réus, algum deles contestar a ação; II - o litígio versar sobre direitos indisponíveis; III - a petição inicial não estiver acompanhada de instrumento que a lei considere indispensável à prova do ato; IV - as alegações de fato formuladas pelo autor forem inverossímeis ou estiverem em contradição com prova constante dos autos”. A ausência de requerimento de provas pelo autor na inicial não consta do rol, de modo que não impede a presunção de veracidade.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 345, I a IV"
+ },
+ {
+   "id": "cpc-m11-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Segundo os arts. 350 a 352 do CPC, nas providências preliminares, julgue os itens.\n\nI. Alegado pelo réu fato impeditivo, modificativo ou extintivo do direito do autor, este será ouvido no prazo de 10 dias.\nII. Alegando o réu qualquer das matérias do art. 337, o juiz determinará a oitiva do autor no prazo de 15 dias, permitindo-lhe a produção de prova.\nIII. Verificando irregularidades ou vícios sanáveis, o juiz determinará sua correção em prazo nunca superior a 30 dias.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I e III.",
+     "Apenas II e III.",
+     "Apenas I e II.",
+     "Apenas III.",
+     "Todos os itens estão corretos."
+   ],
+   "answer": 1,
+   "explanation": "Gabarito B. O art. 350 diz que, alegado fato impeditivo, modificativo ou extintivo, “este será ouvido no prazo de 15 (quinze) dias, permitindo-lhe o juiz a produção de prova”, e não de 10, o que torna o item I errado. O art. 351 repete os “15 (quinze) dias” para a alegação de matérias do art. 337 (item II correto). O art. 352 determina a correção de vícios sanáveis “em prazo nunca superior a 30 (trinta) dias” (item III correto).",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 350, 351 e 352"
+ },
+ {
+   "id": "cpc-m11-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre o julgamento conforme o estado do processo, assinale a alternativa que reproduz corretamente o art. 354 do CPC.",
+   "options": [
+     "Ocorrendo as hipóteses dos arts. 485 e 487, incisos I a III, o juiz proferirá sentença, que nunca pode dizer respeito a apenas parcela do processo.",
+     "A decisão que extingue o processo em relação a apenas parcela dele é impugnável por apelação, interposta apenas ao final, juntamente com a sentença.",
+     "A decisão relativa a parcela do processo é irrecorrível de imediato, podendo ser impugnada em preliminar de apelação ou nas contrarrazões.",
+     "A decisão parcial é admitida apenas no art. 485; nos casos do art. 487, incisos II e III, o juiz só pode extinguir o processo por inteiro.",
+     "Nas hipóteses dos arts. 485 e 487, II e III, o juiz profere sentença, e a decisão sobre parcela do processo é impugnável por agravo de instrumento."
+   ],
+   "answer": 4,
+   "explanation": "Gabarito E. O art. 354 determina que, “ocorrendo qualquer das hipóteses previstas nos arts. 485 e 487, incisos II e III, o juiz proferirá sentença”. O parágrafo único completa: “a decisão a que se refere o caput pode dizer respeito a apenas parcela do processo, caso em que será impugnável por agravo de instrumento”. As demais alternativas alteram o rol de incisos, negam a decisão parcial ou trocam o recurso cabível.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 354, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m11-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Em relação à decisão de saneamento e de organização do processo, assinale a alternativa INCORRETA, de acordo com o art. 357 do CPC.",
+   "options": [
+     "As pautas deverão ser preparadas com intervalo mínimo de 30 (trinta) minutos entre as audiências.",
+     "Havendo audiência de saneamento em cooperação, as partes devem levar para ela o respectivo rol de testemunhas.",
+     "O juiz poderá limitar o número de testemunhas, levando em conta a complexidade da causa e dos fatos individualmente considerados.",
+     "Determinada prova pericial, o juiz deve observar o art. 465 e, se possível, estabelecer desde logo calendário para sua realização.",
+     "Se a causa apresentar complexidade em matéria de fato ou de direito, o juiz deverá designar audiência para que o saneamento seja feito em cooperação com as partes."
+   ],
+   "answer": 0,
+   "explanation": "Gabarito A (a incorreta). O art. 357, § 9º, estabelece: “as pautas deverão ser preparadas com intervalo mínimo de 1 (uma) hora entre as audiências”, e não de 30 minutos (os 30 minutos do art. 362, III, tratam do atraso que justifica o adiamento). As demais afirmações reproduzem o § 5º (rol de testemunhas levado à audiência), o § 7º (limitação pelo juiz), o § 8º (calendário da perícia) e o § 3º (saneamento cooperativo).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 357, §§ 3º, 5º, 7º, 8º e 9º"
+ },
+ {
+   "id": "cpc-m11-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a audiência e a sentença após a instrução, julgue os itens, conforme os arts. 364 a 366 do CPC.\n\nI. A audiência é una e contínua, podendo ser excepcional e justificadamente cindida na ausência de perito ou de testemunha, desde que haja concordância das partes.\nII. Encerrado o debate ou oferecidas as razões finais, o juiz proferirá sentença em audiência ou no prazo de 30 dias.\nIII. Havendo litisconsorte ou terceiro interveniente no debate oral, cada um deles terá o prazo integral concedido ao autor e ao réu, sem divisão entre os do mesmo grupo.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas II.",
+     "Apenas III.",
+     "Apenas I e III.",
+     "Apenas I e II.",
+     "I, II e III."
+   ],
+   "answer": 3,
+   "explanation": "Gabarito D. O art. 365 diz que a audiência é “una e contínua, podendo ser excepcional e justificadamente cindida na ausência de perito ou de testemunha, desde que haja concordância das partes” (item I correto). O art. 366 manda proferir sentença “em audiência ou no prazo de 30 (trinta) dias” (item II correto). O item III erra: o art. 364, § 1º, diz que, havendo litisconsorte ou terceiro interveniente, o prazo “dividir-se-á entre os do mesmo grupo, se não convencionarem de modo diverso”.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 364, § 1º, 365 e 366"
+ },
+ {
+   "id": "cpc-m11-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Em ação com litisconsórcio passivo, discute-se o termo inicial do prazo de contestação. Segundo o art. 335, §§ 1º e 2º, do CPC, assinale a alternativa correta.",
+   "options": [
+     "Havendo pedidos de cancelamento da audiência apresentados por mais de um réu, o prazo de todos corre da data do último pedido protocolado.",
+     "Se o autor desistir da ação em relação a réu ainda não citado, o prazo para esse réu correrá da data em que for efetivada a sua citação.",
+     "Desistindo o autor quanto a réu ainda não citado (art. 334, § 4º, II), o prazo correrá da intimação da decisão que homologar a desistência.",
+     "Realizada a audiência de conciliação sem autocomposição, o prazo de 15 dias para a contestação conta-se da data da citação de cada réu.",
+     "No litisconsórcio passivo, o prazo para contestar é de 10 dias, contado da data do protocolo do pedido de cancelamento da audiência."
+   ],
+   "answer": 2,
+   "explanation": "Gabarito C. O art. 335, § 2º, prevê que, ocorrendo a hipótese do art. 334, § 4º, II, “havendo litisconsórcio passivo e o autor desistir da ação em relação a réu ainda não citado, o prazo para resposta correrá da data de intimação da decisão que homologar a desistência”. Pelo § 1º, no caso de pedidos de cancelamento, o termo inicial é, “para cada um dos réus, a data de apresentação de seu respectivo pedido”, e não a do último (A). O inciso I fixa a audiência como termo inicial (D) e o prazo é de 15 dias, não 10 (E).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 335, §§ 1º e 2º"
  }
 ];

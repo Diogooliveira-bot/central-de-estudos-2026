@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 183 do CPC diz que \"a União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá início a partir da intimação pessoal\"; o § 1º diz que a intimação pessoal \"far-se-á por carga, remessa ou meio eletrônico\". A autarquia, portanto, tem a prerrogativa. Mas o § 2º diz: \"Não se aplica o benefício da contagem em dobro quando a lei estabelecer, de forma expressa, prazo próprio para o ente público\". É o caso do art. 535, que diz que a Fazenda Pública será intimada \"para, querendo, no prazo de 30 (trinta) dias e nos próprios autos, impugnar a execução\". Assim, são 30 dias simples, e não 60, nem os 15 dias do executado comum. Lembre que empresas públicas e sociedades de economia mista, que são pessoas de direito privado, não estão no rol do art. 183.",
   "lawRef": "CPC (Lei 13.105/2015), art. 183, caput e §§ 1º e 2º, e art. 535 (prazo da Fazenda Pública para impugnar)"
+ },
+ {
+   "id": "cpc-m06-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Ao cumprir mandado de citação, o oficial de justiça certifica proposta de autocomposição apresentada pelo réu. Segundo o art. 154, parágrafo único, do CPC, o juiz ordenará a intimação da parte contrária para se manifestar no prazo de:",
+   "options": [
+     "3 (três) dias, entendendo-se o silêncio como aceitação da proposta certificada pelo oficial de justiça.",
+     "5 (cinco) dias, ficando suspenso o andamento do processo até a manifestação da parte contrária.",
+     "5 (cinco) dias, sem prejuízo do andamento regular do processo, entendendo-se o silêncio como recusa.",
+     "10 (dez) dias, sem prejuízo do andamento regular do processo, entendendo-se o silêncio como recusa.",
+     "15 (quinze) dias, devendo o juiz designar audiência de conciliação logo após a manifestação da parte."
+   ],
+   "answer": 2,
+   "explanation": "O art. 154, VI, manda o oficial de justiça “certificar, em mandado, proposta de autocomposição apresentada por qualquer das partes”, e o parágrafo único fixa o procedimento: o juiz ordena a intimação da parte contrária “para manifestar-se, no prazo de 5 (cinco) dias, sem prejuízo do andamento regular do processo, entendendo-se o silêncio como recusa”. A alternativa que fala em 10 dias erra o prazo; as que falam em suspensão do processo ou em silêncio como aceitação invertem o regime legal.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 154, VI e parágrafo único"
+ },
+ {
+   "id": "cpc-m06-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Nomeado para atuar em perícia, o profissional pretende escusar-se do encargo por motivo legítimo. Quanto ao prazo, o art. 157, § 1º, do CPC estabelece que a escusa será apresentada:",
+   "options": [
+     "em 15 (quinze) dias, contados da intimação, da suspeição ou do impedimento supervenientes, sob pena de renúncia ao direito de alegá-la.",
+     "em 5 (cinco) dias, contados da intimação, sob pena de multa fixada pelo juiz e de inabilitação por 2 (dois) anos para novas perícias.",
+     "a qualquer tempo, enquanto o laudo não for apresentado, sem consequência para sua permanência no cadastro mantido pelo tribunal.",
+     "em 10 (dez) dias, contados da nomeação, sob pena de ficar impedido de receber novas nomeações naquela comarca ou seção.",
+     "em 15 (quinze) dias, contados da apresentação do laudo, sob pena de perder a remuneração que lhe foi arbitrada."
+   ],
+   "answer": 0,
+   "explanation": "Segundo o art. 157, caput, o perito tem o dever de cumprir o ofício no prazo que lhe designar o juiz, “podendo escusar-se do encargo alegando motivo legítimo”, e o § 1º diz que “a escusa será apresentada no prazo de 15 (quinze) dias, contado da intimação, da suspeição ou do impedimento supervenientes, sob pena de renúncia ao direito a alegá-la”. Quem apresenta a escusa depois disso perde a faculdade. As demais alternativas trocam o prazo, o termo inicial ou a consequência, nenhum deles previsto no dispositivo.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 157, caput e § 1º"
+ },
+ {
+   "id": "cpc-m06-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre quem não pode ser intérprete ou tradutor, segundo o art. 163 do CPC, analise as afirmativas.\n\nI. Quem não tiver a livre administração de seus bens.\nII. Quem for arrolado como testemunha ou atuar como perito no processo.\nIII. Quem estiver inabilitado para o exercício da profissão por sentença penal condenatória, enquanto durarem seus efeitos.\nIV. Quem não estiver inscrito no cadastro mantido pelo tribunal.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e III, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O art. 163 enumera três impedimentos: “I - não tiver a livre administração de seus bens; II - for arrolado como testemunha ou atuar como perito no processo; III - estiver inabilitado para o exercício da profissão por sentença penal condenatória, enquanto durarem seus efeitos”. O item IV não consta do artigo: a exigência de inscrição em cadastro do tribunal é prevista para peritos (art. 156, § 1º), e não para intérpretes e tradutores. Por isso estão corretos I, II e III.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 163, I a III; art. 156, § 1º"
+ },
+ {
+   "id": "cpc-m06-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Dois juízes de uma mesma comarca, parentes afins em linha colateral até o terceiro grau, estão em condições de atuar no mesmo processo. De acordo com o art. 147 do CPC:",
+   "options": [
+     "o juiz mais antigo continua no processo, e o outro fica suspeito, devendo declarar-se por motivo de foro íntimo.",
+     "o primeiro que conhecer do processo impede o outro de atuar; o segundo se escusa e remete os autos ao substituto legal.",
+     "o segundo que conhecer do processo impede o primeiro de atuar, devendo este remeter os autos ao tribunal para designação.",
+     "ambos permanecem no processo, cabendo às partes arguir a suspeição no prazo de 15 (quinze) dias do conhecimento do fato.",
+     "o parentesco só impede a atuação conjunta quando for em linha reta, e não quando for na linha colateral de terceiro grau."
+   ],
+   "answer": 1,
+   "explanation": "O art. 147 dispõe: “Quando 2 (dois) ou mais juízes forem parentes, consanguíneos ou afins, em linha reta ou colateral, até o terceiro grau, inclusive, o primeiro que conhecer do processo impede que o outro nele atue, caso em que o segundo se escusará, remetendo os autos ao seu substituto legal”. O critério é cronológico (quem conheceu primeiro), não de antiguidade, e vale também para a linha colateral, o que afasta as alternativas que tratam de foro íntimo, de remessa ao tribunal ou de limitação à linha reta.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 147"
+ },
+ {
+   "id": "cpc-m06-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a escolha e a distribuição de conciliadores e mediadores, assinale a alternativa INCORRETA, segundo o art. 168 do CPC.",
+   "options": [
+     "As partes podem escolher, de comum acordo, o conciliador, o mediador ou a câmara privada de conciliação e de mediação.",
+     "Inexistindo acordo quanto à escolha, haverá distribuição entre os cadastrados no registro do tribunal, observada a respectiva formação.",
+     "Sempre que recomendável, haverá a designação de mais de um mediador ou conciliador para o mesmo caso.",
+     "O conciliador ou mediador escolhido pelas partes deve estar necessariamente cadastrado no tribunal, sob pena de nulidade da sessão.",
+     "O conciliador ou mediador escolhido pelas partes poderá ou não estar cadastrado no tribunal."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa incorreta é a que exige cadastro. O art. 168, § 1º, diz o contrário: “O conciliador ou mediador escolhido pelas partes poderá ou não estar cadastrado no tribunal”. As demais reproduzem o artigo: “As partes podem escolher, de comum acordo, o conciliador, o mediador ou a câmara privada” (caput); “Inexistindo acordo quanto à escolha do mediador ou conciliador, haverá distribuição entre aqueles cadastrados no registro do tribunal, observada a respectiva formação” (§ 2º); e “Sempre que recomendável, haverá a designação de mais de um mediador ou conciliador” (§ 3º).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 168, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpc-m06-autoral-16",
+   "origem": "autoral-ia",
+   "q": "O art. 152, IV, do CPC determina que o escrivão ou chefe de secretaria mantenha os autos sob sua guarda e responsabilidade, não permitindo que saiam do cartório, exceto em hipóteses enumeradas. Assinale a alternativa INCORRETA.",
+   "options": [
+     "Os autos podem sair do cartório quando devam ser remetidos ao perito, para que elabore o laudo.",
+     "Os autos podem sair do cartório quando tenham de seguir à conclusão do juiz, para decisão ou despacho.",
+     "Os autos podem sair do cartório com vista a procurador, à Defensoria Pública, ao Ministério Público ou à Fazenda Pública.",
+     "Os autos podem sair do cartório quando devam ser remetidos ao contabilista ou ao partidor, nos casos legais previstos.",
+     "Os autos podem sair do cartório quando forem remetidos a outro juízo em razão da modificação da competência."
+   ],
+   "answer": 0,
+   "explanation": "O art. 152, IV, veda a saída dos autos do cartório “exceto: a) quando tenham de seguir à conclusão do juiz; b) com vista a procurador, à Defensoria Pública, ao Ministério Público ou à Fazenda Pública; c) quando devam ser remetidos ao contabilista ou ao partidor; d) quando forem remetidos a outro juízo em razão da modificação da competência”. A remessa ao perito para elaborar o laudo fora do cartório não está na lista, de modo que a primeira alternativa é a incorreta: não há exceção legal para a saída dos autos com o perito.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 152, IV, “a” a “d”"
+ },
+ {
+   "id": "cpc-m06-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre os poderes e deveres do juiz, analise as afirmativas.\n\nI. O juiz pode determinar, a qualquer tempo, o comparecimento pessoal das partes para inquiri-las sobre os fatos da causa, hipótese em que incidirá a pena de confesso.\nII. O juiz só decidirá por equidade nos casos previstos em lei.\nIII. O juiz decidirá o mérito nos limites propostos pelas partes, sendo-lhe vedado conhecer de questões não suscitadas a cujo respeito a lei exige iniciativa da parte.\nIV. Convencendo-se de que autor e réu se serviram do processo para praticar ato simulado ou conseguir fim vedado por lei, o juiz proferirá decisão que impeça os objetivos das partes, aplicando, de ofício, as penalidades da litigância de má-fé.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e III, somente.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O item I está errado: o art. 139, VIII, permite determinar “o comparecimento pessoal das partes, para inquiri-las sobre os fatos da causa, hipótese em que não incidirá a pena de confesso”. Os demais estão certos: art. 140, parágrafo único: “O juiz só decidirá por equidade nos casos previstos em lei”; art. 141: o juiz decide “nos limites propostos pelas partes”; e art. 142, que manda aplicar “de ofício, as penalidades da litigância de má-fé” no caso de ato simulado ou fim vedado por lei. Logo, II, III e IV.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 139, VIII; art. 140, parágrafo único; art. 141; art. 142"
+ },
+ {
+   "id": "cpc-m06-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Acolhida pelo tribunal a arguição de impedimento do juiz, o art. 146, § 5º, do CPC prevê que, tratando-se de impedimento ou de manifesta suspeição, o tribunal:",
+   "options": [
+     "apenas remeterá os autos ao substituto legal, sendo vedada qualquer condenação pessoal do magistrado.",
+     "condenará o juiz nas custas e remeterá os autos ao seu substituto legal, podendo o juiz recorrer da decisão.",
+     "condenará o juiz a multa de até 10% do valor da causa e determinará a repetição de todos os atos praticados.",
+     "condenará a parte contrária nas custas e manterá o juiz no processo até o trânsito em julgado da sentença final.",
+     "condenará o juiz nas custas, sem possibilidade de recurso, e devolverá os autos ao juízo de origem para prosseguimento."
+   ],
+   "answer": 1,
+   "explanation": "O art. 146, § 5º, é literal: “Acolhida a alegação, tratando-se de impedimento ou de manifesta suspeição, o tribunal condenará o juiz nas custas e remeterá os autos ao seu substituto legal, podendo o juiz recorrer da decisão”. Não há multa percentual nem condenação da parte contrária, e a decisão é recorrível pelo juiz. Quanto aos efeitos, o § 7º acrescenta que o tribunal “decretará a nulidade dos atos do juiz, se praticados quando já presente o motivo de impedimento ou de suspeição”, e não de todos os atos.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 146, §§ 5º a 7º"
+ },
+ {
+   "id": "cpc-m06-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a responsabilidade civil e regressiva de agentes que atuam no processo, analise as afirmativas.\n\nI. O membro do Ministério Público será civil e regressivamente responsável quando agir com dolo ou fraude no exercício de suas funções.\nII. O membro da Advocacia Pública será civil e regressivamente responsável quando agir com dolo ou culpa grave no exercício de suas funções.\nIII. O escrivão, o chefe de secretaria e o oficial de justiça são responsáveis, civil e regressivamente, quando praticarem ato nulo com dolo ou culpa.\nIV. O membro da Defensoria Pública será civil e regressivamente responsável quando agir com dolo ou fraude no exercício de suas funções.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "II e IV, apenas.",
+     "I, II e IV, somente.",
+     "I, III e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O item II é o único errado. O art. 184 dispõe que “o membro da Advocacia Pública será civil e regressivamente responsável quando agir com dolo ou fraude no exercício de suas funções”, sem a expressão culpa grave. Estão corretos o art. 181 (Ministério Público: “dolo ou fraude”), o art. 187 (Defensoria Pública: “dolo ou fraude”) e o art. 155, II (escrivão, chefe de secretaria e oficial de justiça respondem quando “praticarem ato nulo com dolo ou culpa”). Para esses auxiliares, portanto, a culpa basta; para os agentes dos três órgãos, exige-se dolo ou fraude.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 155, II, 181, 184 e 187"
+ },
+ {
+   "id": "cpc-m06-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Em comarca na qual não há profissional inscrito no cadastro de peritos mantido pelo tribunal, a nomeação do perito, conforme o art. 156, § 5º, do CPC:",
+   "options": [
+     "dependerá de prévia consulta pública, por prazo mínimo de 30 (trinta) dias, a ser realizada pelo tribunal antes de qualquer nomeação.",
+     "deverá recair obrigatoriamente em profissional inscrito no cadastro de outro tribunal da mesma região judiciária.",
+     "é de livre escolha pelo juiz, devendo recair em profissional ou órgão técnico ou científico comprovadamente conhecedor da matéria.",
+     "será feita por indicação das partes em comum acordo, vedada a escolha direta pelo juiz da causa.",
+     "ficará suspensa até que o tribunal conclua nova avaliação periódica do cadastro de peritos da região."
+   ],
+   "answer": 2,
+   "explanation": "O art. 156, § 5º, prevê: “Na localidade onde não houver inscrito no cadastro disponibilizado pelo tribunal, a nomeação do perito é de livre escolha pelo juiz e deverá recair sobre profissional ou órgão técnico ou científico comprovadamente detentor do conhecimento necessário à realização da perícia”. A regra geral, do § 1º, é nomear entre os inscritos no cadastro; a exceção do § 5º evita o impasse da falta de inscritos, sem consulta pública, sem indicação das partes e sem suspensão do processo.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 156, §§ 1º e 5º"
  }
 ];

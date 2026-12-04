@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 622 do CPP diz que a revisão poderá ser requerida em qualquer tempo, antes da extinção da pena ou após, e o parágrafo único diz que não será admissível a reiteração do pedido, salvo se fundado em novas provas. A revisão é ação autônoma de impugnação da coisa julgada, sem prazo decadencial. O art. 621 enumera as hipóteses (sentença contrária ao texto expresso da lei penal ou à evidência dos autos, fundada em provas falsas, ou nova prova de inocência ou de circunstância que autorize diminuição especial da pena), e o art. 623 confere legitimidade ao próprio réu, a procurador habilitado ou, morto o réu, a cônjuge, ascendente, descendente ou irmão. A alternativa A inventa prazo; a B admite revisão pro societate, que não existe, pois só alcança sentença condenatória; a C contraria o art. 626, parágrafo único, que diz que a pena nunca poderá ser agravada; a E contradiz o art. 622.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), arts. 621 a 623 e 626 (revisão criminal)"
+ },
+ {
+   "id": "cpp-m20-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 581 do Código de Processo Penal, caberá recurso, no sentido estrito, da decisão, despacho ou sentença:\nI. que não receber a denúncia ou a queixa;\nII. que julgar procedente a exceção de suspeição;\nIII. que julgar quebrada a fiança ou perdido o seu valor;\nIV. que decidir o incidente de falsidade.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas I, III e IV.",
+     "Apenas II e III.",
+     "I, II, III e IV.",
+     "Apenas I e III."
+   ],
+   "answer": 1,
+   "explanation": "O art. 581 prevê o recurso em sentido estrito, entre outras hipóteses, da decisão “que não receber a denúncia ou a queixa” (I), “que julgar quebrada a fiança ou perdido o seu valor” (VII) e “que decidir o incidente de falsidade” (XVIII). O item II erra porque o inciso III só abrange as decisões “que julgar procedentes as exceções, salvo a de suspeição”; logo, a exceção de suspeição fica fora da regra. Estão certos I, III e IV.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 581, I, III, VII e XVIII"
+ },
+ {
+   "id": "cpp-m20-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Quanto ao órgão para o qual são dirigidos os recursos em sentido estrito, o Código de Processo Penal dispõe que:",
+   "options": [
+     "todos os recursos serão sempre dirigidos ao Tribunal de Apelação, sem qualquer exceção.",
+     "os recursos serão sempre para o Tribunal de Apelação, salvo nos casos dos incisos II, V e X do art. 581, e o do inciso XIV será para o juiz corregedor.",
+     "os recursos serão sempre para o Tribunal de Apelação, salvo nos casos dos incisos V, X e XIV do art. 581, e o do inciso XIV será julgado pelo tribunal pleno.",
+     "os recursos serão sempre para o Tribunal de Apelação, salvo nos casos dos incisos V, X e XIV do art. 581, sendo o do inciso XIV dirigido ao presidente do Tribunal de Apelação.",
+     "os recursos serão sempre para o Tribunal de Apelação, salvo nos casos dos incisos V, X e XIV do art. 581, e o do inciso XIV será dirigido ao juiz da comarca."
+   ],
+   "answer": 3,
+   "explanation": "Segundo o art. 582, “Os recursos serão sempre para o Tribunal de Apelação, salvo nos casos dos ns. V, X e XIV”, e o parágrafo único acrescenta: “O recurso, no caso do no XIV, será para o presidente do Tribunal de Apelação”. As alternativas B, C e E acertam parte das exceções ou erram o destinatário do recurso do inciso XIV (inclusão ou exclusão de jurado na lista), e A ignora as exceções.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 582, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m20-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a forma de subida dos recursos em sentido estrito, previstos no art. 583 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "Subirão em traslado, e não nos próprios autos, os recursos interpostos de ofício.",
+     "Subirão nos próprios autos os recursos que, quando interpostos, não prejudicarem o andamento do processo.",
+     "O recurso da pronúncia subirá em traslado quando, havendo dois ou mais réus, qualquer deles se conformar com a decisão.",
+     "O recurso da pronúncia subirá em traslado quando, havendo dois ou mais réus, todos não tiverem sido ainda intimados da pronúncia.",
+     "Subirá nos próprios autos o recurso interposto contra a decisão que não receber a denúncia ou a queixa."
+   ],
+   "answer": 0,
+   "explanation": "A alternativa A é a incorreta. O art. 583 diz que “Subirão nos próprios autos os recursos: I - quando interpostos de oficio; II - nos casos do art. 581, I, III, IV, VI, VIII e X; III - quando o recurso não prejudicar o andamento do processo”. Os recursos de ofício, portanto, sobem nos próprios autos. O parágrafo único confirma C e D: o recurso da pronúncia subirá em traslado quando “qualquer deles se conformar com a decisão ou todos não tiverem sido ainda intimados”. E decorre do inciso II (art. 581, I).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 583, I a III e parágrafo único"
+ },
+ {
+   "id": "cpp-m20-autoral-14",
+   "origem": "autoral-ia",
+   "q": "A respeito do efeito suspensivo dos recursos em sentido estrito, previsto no art. 584 do Código de Processo Penal, julgue os itens.\nI. O recurso da pronúncia suspenderá tão-somente o julgamento.\nII. O recurso do despacho que julgar quebrada a fiança suspenderá unicamente o efeito de perda da metade do seu valor.\nIII. Os recursos terão efeito suspensivo nos casos de perda da fiança, de concessão de livramento condicional e dos incisos XV, XVII e XXIV do art. 581.\nIV. O recurso da pronúncia suspenderá o andamento de todo o processo, inclusive em relação aos demais réus.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas II e IV.",
+     "Apenas I, III e IV.",
+     "Apenas III e IV.",
+     "Apenas I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "O art. 584 prevê, no caput, efeito suspensivo “nos casos de perda da fiança, de concessão de livramento condicional e dos ns. XV, XVII e XXIV do art. 581” (item III). O § 2º diz que “O recurso da pronúncia suspenderá tão-somente o julgamento” (item I certo, IV errado) e o § 3º que o recurso do despacho que julgar quebrada a fiança “suspenderá unicamente o efeito de perda da metade do seu valor” (item II). Estão certos I, II e III.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 584, caput e §§ 2º e 3º"
+ },
+ {
+   "id": "cpp-m20-autoral-15",
+   "origem": "autoral-ia",
+   "q": "No caso do art. 581, XIV, do Código de Processo Penal (decisão que incluir jurado na lista geral ou desta o excluir), o prazo do recurso em sentido estrito é de:",
+   "options": [
+     "dois dias, contados da intimação da decisão.",
+     "cinco dias, contados da data da decisão.",
+     "vinte dias, contados da data da publicação definitiva da lista de jurados.",
+     "quinze dias, contados da publicação da lista de jurados no órgão oficial da comarca respectiva.",
+     "dez dias, contados da publicação provisória da lista de jurados."
+   ],
+   "answer": 2,
+   "explanation": "O art. 586 fixa a regra geral: “O recurso voluntário poderá ser interposto no prazo de cinco dias”. Mas o parágrafo único abre exceção: “No caso do art. 581, XIV, o prazo será de vinte dias, contado da data da publicação definitiva da lista de jurados”. As demais alternativas erram a duração, o termo inicial ou ambos, inclusive ao falar em publicação provisória.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 586, parágrafo único; art. 581, XIV"
+ },
+ {
+   "id": "cpp-m20-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Quando o recurso em sentido estrito houver de subir por instrumento, o traslado será extraído, conferido e concertado no prazo de ____ dias. Sendo impossível ao escrivão extrair o traslado no prazo da lei, o juiz poderá prorrogá-lo ____. Assinale a alternativa que preenche correta e respectivamente as lacunas.",
+   "options": [
+     "dois; por mais dois dias.",
+     "cinco; até o dobro.",
+     "cinco; por mais cinco dias, uma única vez.",
+     "oito; até o dobro.",
+     "dez; até o triplo."
+   ],
+   "answer": 1,
+   "explanation": "O art. 587, parágrafo único, dispõe: “O traslado será extraído, conferido e concertado no prazo de cinco dias”, e o art. 590 completa: “Quando for impossível ao escrivão extrair o traslado no prazo da lei, poderá o juiz prorrogá-lo até o dobro”. As demais alternativas trocam o prazo-base ou o limite da prorrogação, que não é de dias fixos nem do triplo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 587, parágrafo único; art. 590"
+ },
+ {
+   "id": "cpp-m20-autoral-17",
+   "origem": "autoral-ia",
+   "q": "As apelações interpostas das sentenças proferidas em processos por crime a que a lei comine pena de reclusão serão processadas e julgadas pela forma do art. 610, com modificações. Segundo o art. 613 do Código de Processo Penal, julgue os itens.\nI. Exarado o relatório nos autos, passarão estes ao revisor, que terá igual prazo para o exame do processo e pedirá designação de dia para o julgamento.\nII. Os prazos serão ampliados ao dobro.\nIII. O tempo para os debates será de dez minutos.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas II e III.",
+     "Apenas I e III.",
+     "Apenas III.",
+     "I, II e III."
+   ],
+   "answer": 0,
+   "explanation": "O art. 613 diz que, na apelação de crime apenado com reclusão: “I - exarado o relatório nos autos, passarão estes ao revisor, que terá igual prazo...”; “II - os prazos serão ampliados ao dobro”; “III - o tempo para os debates será de um quarto de hora”. O item III erra: dez minutos é o tempo do art. 610, parágrafo único, para o rito de detenção e contravenção. Corretos apenas I e II.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 613, I a III; art. 610, parágrafo único"
+ },
+ {
+   "id": "cpp-m20-autoral-18",
+   "origem": "autoral-ia",
+   "q": "No julgamento das apelações, segundo o art. 616 do Código de Processo Penal, o tribunal, câmara ou turma poderá:",
+   "options": [
+     "proceder a novo interrogatório do acusado, mas não reinquirir testemunhas, ficando vedadas outras diligências instrutórias, ainda que necessárias.",
+     "determinar diligências somente a requerimento do Ministério Público ou do querelante.",
+     "proceder a novo interrogatório do acusado, reinquirir testemunhas ou determinar outras diligências.",
+     "converter o julgamento em diligência apenas para renovar o interrogatório do acusado.",
+     "reinquirir testemunhas apenas quando a apelação tiver sido interposta pelo réu preso."
+   ],
+   "answer": 2,
+   "explanation": "O art. 616 é expresso: “No julgamento das apelações poderá o tribunal, câmara ou turma proceder a novo interrogatório do acusado, reinquirir testemunhas ou determinar outras diligências”. A alternativa A restringe a atividade instrutória, B condiciona-a a requerimento das partes, D limita ao interrogatório e E cria um requisito (réu preso) inexistente no texto legal.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 616"
+ },
+ {
+   "id": "cpp-m20-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Quanto ao procedimento dos embargos de declaração nos tribunais, de acordo com o art. 620 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "O requerimento é apresentado pelo embargante em mesa, na sessão de julgamento, e decidido com revisão.",
+     "O relator apresentará o requerimento, mas só poderá indeferi-lo desde logo após ouvir o procurador-geral.",
+     "O requerimento será julgado na segunda sessão seguinte, com a devida revisão.",
+     "Se não preenchidas as condições legais, o relator submeterá o requerimento ao colegiado, vedado o indeferimento monocrático.",
+     "O requerimento será apresentado pelo relator e julgado, independentemente de revisão, na primeira sessão; se não preenchidas as condições, o relator o indeferirá desde logo."
+   ],
+   "answer": 4,
+   "explanation": "Segundo o art. 620, § 1º, “O requerimento será apresentado pelo relator e julgado, independentemente de revisão, na primeira sessão”, e o § 2º diz: “Se não preenchidas as condições enumeradas neste artigo, o relator indeferirá desde logo o requerimento”. Por isso A e C erram (revisão e outra sessão), B cria oitiva prévia do procurador-geral e D proíbe o indeferimento monocrático, que a lei autoriza.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 620, §§ 1º e 2º"
+ },
+ {
+   "id": "cpp-m20-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre o processamento da carta testemunhável, assinale a alternativa INCORRETA, conforme o Código de Processo Penal.",
+   "options": [
+     "O escrivão ou o secretário do tribunal dará recibo da petição à parte e, em cinco dias, no caso de recurso em sentido estrito, ou sessenta dias, no caso de recurso extraordinário, fará entrega da carta.",
+     "Extraído e autuado o instrumento, observar-se-ão os arts. 588 a 592, no caso de recurso em sentido estrito.",
+     "O tribunal, câmara ou turma, se tomar conhecimento da carta, mandará processar o recurso ou, se estiver suficientemente instruída, decidirá logo, de meritis.",
+     "O escrivão que se negar a dar o recibo ou deixar de entregar o instrumento será suspenso por quinze dias.",
+     "O processo da carta testemunhável na instância superior seguirá o processo do recurso denegado."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa D é a incorreta. O art. 642 diz que o escrivão ou secretário “que se negar a dar o recibo, ou deixar de entregar, sob qualquer pretexto, o instrumento, será suspenso por trinta dias”, e não por quinze. As demais estão de acordo com o texto: art. 641 (“cinco dias” ou “sessenta dias”), art. 643 (“arts. 588 a 592”), art. 644 (“decidirá logo, de meritis”) e art. 645 (“seguirá o processo do recurso denegado”).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 641 a 645"
  }
 ];

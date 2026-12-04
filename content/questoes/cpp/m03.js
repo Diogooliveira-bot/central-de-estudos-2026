@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 18 do CPP (Código de Processo Penal) diz que, depois de ordenado o arquivamento do inquérito por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia. A Súmula 524 do STF diz que, arquivado o inquérito policial a requerimento do promotor, não pode a ação penal ser iniciada sem novas provas. Portanto, o arquivamento fundado em insuficiência de elementos não impede a retomada: a polícia pode investigar de novo, e o Ministério Público pode denunciar se houver prova nova (aqui, uma testemunha presencial). A alternativa A trata o arquivamento por falta de provas como coisa julgada material; a C ignora a exigência de novas provas; a D e a E acrescentam requisitos (autorização judicial ou natureza pericial da prova) que a lei e a súmula não fazem.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), art. 18; Súmula 524 do STF"
+ },
+ {
+   "id": "cpp-m03-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o início do inquérito policial, assinale a alternativa INCORRETA, de acordo com o art. 5º do Código de Processo Penal.",
+   "options": [
+     "O inquérito, nos crimes em que a ação pública depender de representação, não poderá sem ela ser iniciado.",
+     "A comunicação de infração penal feita por qualquer pessoa do povo deve ser sempre escrita e assinada, sob pena de não ser recebida pela autoridade policial.",
+     "Nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la.",
+     "O requerimento de abertura conterá sempre que possível a narração do fato, com todas as circunstâncias, e a individualização do indiciado ou seus sinais característicos.",
+     "O requerimento de abertura conterá sempre que possível a nomeação das testemunhas, com indicação de sua profissão e residência."
+   ],
+   "answer": 1,
+   "explanation": "O art. 5º, § 3º, do CPP diz que qualquer pessoa do povo que souber de infração penal de ação pública “poderá, verbalmente ou por escrito, comunicá-la à autoridade policial, e esta, verificada a procedência das informações, mandará instaurar inquérito”; a exigência de forma escrita e assinada é inventada. As demais repetem o texto: o § 4º (sem representação o inquérito “não poderá sem ela ser iniciado”), o § 5º (nos crimes de ação privada, só a requerimento de quem tenha qualidade para intentá-la) e o § 1º (narração, individualização do indiciado e nomeação das testemunhas “sempre que possível”).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 5º, §§ 1º, 3º, 4º e 5º"
+ },
+ {
+   "id": "cpp-m03-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre as providências da autoridade policial ao tomar conhecimento da infração penal, conforme o art. 6º do Código de Processo Penal.\nI. Deve dirigir-se ao local, providenciando para que não se alterem o estado e a conservação das coisas até a chegada dos peritos criminais.\nII. Deve apreender os objetos que tiverem relação com o fato, ainda que antes de liberados pelos peritos criminais.\nIII. O termo de oitiva do indiciado deve ser assinado por duas testemunhas que lhe tenham ouvido a leitura.\nIV. Deve colher informações sobre a existência de filhos, suas idades e se possuem deficiência, bem como o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos I, III e IV: o art. 6º do CPP manda a autoridade “dirigir-se ao local, providenciando para que não se alterem o estado e conservação das coisas, até a chegada dos peritos criminais” (inciso I), ouvir o indiciado com “o respectivo termo ... assinado por duas testemunhas que lhe tenham ouvido a leitura” (V) e “colher informações sobre a existência de filhos” e de eventual responsável pelos cuidados deles (X). O item II erra: a apreensão dos objetos ocorre “após liberados pelos peritos criminais” (inciso II), e não antes.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 6º, I, II, V e X"
+ },
+ {
+   "id": "cpp-m03-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 7º do Código de Processo Penal permite à autoridade policial, para verificar a possibilidade de haver a infração sido praticada de determinado modo, proceder à reprodução simulada dos fatos. Segundo o texto legal, isso é permitido:",
+   "options": [
+     "desde que a reprodução não contrarie a moralidade ou a ordem pública",
+     "desde que haja autorização judicial prévia, requerida pelo delegado de polícia",
+     "somente se for requisitada pelo Ministério Público, que a acompanhará",
+     "apenas nos crimes dolosos contra a vida, para esclarecer a dinâmica do fato",
+     "desde que as peças da reprodução sejam depois rubricadas pelo juiz competente"
+   ],
+   "answer": 0,
+   "explanation": "O art. 7º do CPP diz que, “para verificar a possibilidade de haver a infração sido praticada de determinado modo, a autoridade policial poderá proceder à reprodução simulada dos fatos, desde que esta não contrarie a moralidade ou a ordem pública”. A lei não exige autorização do juiz, requisição do Ministério Público, limitação a crimes dolosos contra a vida nem rubrica judicial das peças; o único limite é a moralidade e a ordem pública.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 7º"
+ },
+ {
+   "id": "cpp-m03-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre o encerramento do inquérito, conforme o art. 10 do Código de Processo Penal.\nI. No relatório, a autoridade poderá indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas.\nII. Quando o fato for de difícil elucidação e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz.\nIII. Estando o indiciado preso, a autoridade poderá requerer a devolução dos autos para ulteriores diligências, pelo prazo que ela própria fixar.\nIV. Estando o indiciado solto, mediante fiança ou sem ela, o inquérito deverá terminar no prazo de 15 dias.\nEstão corretas:",
+   "options": [
+     "I, II e III, apenas.",
+     "II e IV, apenas.",
+     "I e II, apenas.",
+     "III e IV, apenas.",
+     "I, II e IV, apenas."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos I e II: o art. 10, § 2º, do CPP diz que “no relatório poderá a autoridade indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas”, e o § 3º diz que, “quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz”. O item III erra, pois a devolução só é prevista com indiciado solto e o prazo é marcado pelo juiz; o IV erra, pois o caput fixa “30 dias, quando estiver solto, mediante fiança ou sem ela”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 10, caput e §§ 2º e 3º"
+ },
+ {
+   "id": "cpp-m03-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Quanto às atribuições da autoridade policial, o art. 13 do Código de Processo Penal diz que lhe incumbirá ainda certas providências. Assinale a alternativa INCORRETA.",
+   "options": [
+     "Fornecer às autoridades judiciárias as informações necessárias à instrução e julgamento dos processos.",
+     "Realizar as diligências requisitadas pelo juiz ou pelo Ministério Público.",
+     "Cumprir os mandados de prisão expedidos pelas autoridades judiciárias.",
+     "Representar acerca da prisão preventiva.",
+     "Realizar as diligências requisitadas pelo ofendido ou pelo indiciado."
+   ],
+   "answer": 4,
+   "explanation": "O art. 13 do CPP diz que incumbirá ainda à autoridade policial: “I - fornecer às autoridades judiciárias as informações necessárias à instrução e julgamento dos processos; II - realizar as diligências requisitadas pelo juiz ou pelo Ministério Público; III - cumprir os mandados de prisão expedidos pelas autoridades judiciárias; IV - representar acerca da prisão preventiva”. As diligências requisitadas pelo ofendido ou pelo indiciado não estão no rol: o art. 14 apenas lhes permite “requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 13, I a IV"
+ },
+ {
+   "id": "cpp-m03-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a requisição de dados e informações cadastrais prevista no art. 13-A do Código de Processo Penal, nos crimes de sequestro, cárcere privado, redução a condição análoga à de escravo, tráfico de pessoas, extorsão com restrição da liberdade e extorsão mediante sequestro, é correto afirmar que a requisição:",
+   "options": [
+     "será atendida no prazo de 48 horas e conterá o nome da autoridade requisitante, o número do inquérito policial e a identificação da unidade de polícia judiciária responsável",
+     "poderá ser feita somente pelo delegado de polícia, e não pelo membro do Ministério Público, e será atendida em 24 horas",
+     "será atendida no prazo de 24 horas e conterá o nome da autoridade requisitante, o número do inquérito policial e a identificação da unidade de polícia judiciária responsável",
+     "será atendida no prazo de 24 horas e conterá o nome do investigado, o número do inquérito e a decisão judicial que a autorizou",
+     "poderá ser feita em qualquer crime previsto no Código Penal, desde que já instaurado o inquérito policial"
+   ],
+   "answer": 2,
+   "explanation": "O art. 13-A do CPP diz que, nesses crimes, “o membro do Ministério Público ou o delegado de polícia poderá requisitar, de quaisquer órgãos do poder público ou de empresas da iniciativa privada, dados e informações cadastrais da vítima ou de suspeitos”; o parágrafo único acrescenta que a requisição “será atendida no prazo de 24 (vinte e quatro) horas” e conterá “o nome da autoridade requisitante”, “o número do inquérito policial” e “a identificação da unidade de polícia judiciária responsável pela investigação”. Prazo de 48 horas, exclusividade do delegado, exigência de decisão judicial e extensão a qualquer crime são acréscimos que o texto não traz.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 13-A, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m03-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Nos crimes relacionados ao tráfico de pessoas, o art. 13-B do Código de Processo Penal permite requisitar, mediante autorização judicial, às empresas de telecomunicações e telemática meios técnicos que permitam a localização da vítima ou dos suspeitos. Sobre o dispositivo, é correto afirmar que:",
+   "options": [
+     "não havendo manifestação judicial no prazo de 12 horas, a autoridade competente requisitará os meios técnicos, com imediata comunicação ao juiz",
+     "o sinal será fornecido por período não superior a 30 dias, renovável quantas vezes forem necessárias, por igual período",
+     "o inquérito deverá ser instaurado no prazo máximo de 24 horas, contado do registro da respectiva ocorrência policial",
+     "o sinal compreende o conteúdo da comunicação, que poderá ser acessado mediante requisição do delegado de polícia",
+     "para períodos superiores ao previsto, basta nova requisição do Ministério Público, sem necessidade de ordem judicial"
+   ],
+   "answer": 0,
+   "explanation": "O art. 13-B, § 4º, do CPP diz que, “não havendo manifestação judicial no prazo de 12 (doze) horas, a autoridade competente requisitará” os meios técnicos, “com imediata comunicação ao juiz”. As demais erram: o § 2º, II, limita o fornecimento a “período não superior a 30 (trinta) dias, renovável por uma única vez, por igual período”; o § 3º fixa o prazo de “72 (setenta e duas) horas” para instaurar o inquérito; o § 2º, I, diz que o sinal “não permitirá acesso ao conteúdo da comunicação”; e o inciso III exige “ordem judicial” para períodos superiores.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 13-B, §§ 2º a 4º"
+ },
+ {
+   "id": "cpp-m03-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre a investigação de servidores que usam força letal no exercício profissional, conforme o art. 14-A do Código de Processo Penal.\nI. O investigado deverá ser citado da instauração do procedimento investigatório, podendo constituir defensor no prazo de até 48 horas a contar do recebimento da citação.\nII. Esgotado o prazo sem nomeação de defensor, a autoridade deverá intimar a instituição a que o investigado estava vinculado à época dos fatos, para que, em 48 horas, indique defensor.\nIII. Havendo necessidade de indicação de defensor, a defesa caberá preferencialmente à Defensoria Pública.\nIV. Na hipótese de não atuação da Defensoria Pública, os custos com o patrocínio correrão por conta do orçamento do Poder Judiciário local.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV.",
+     "I, II e III, apenas."
+   ],
+   "answer": 4,
+   "explanation": "Estão corretos I (art. 14-A, § 1º: o investigado “deverá ser citado da instauração do procedimento investigatório, podendo constituir defensor no prazo de até 48 (quarenta e oito) horas”), II (§ 2º: a autoridade “deverá intimar a instituição a que estava vinculado o investigado ... para que essa, no prazo de 48 (quarenta e oito) horas, indique defensor”) e III (§ 3º: “a defesa caberá preferencialmente à Defensoria Pública”). O item IV erra: pelo § 5º, os custos “correrão por conta do orçamento próprio da instituição a que este esteja vinculado à época da ocorrência dos fatos investigados”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 14-A, §§ 1º, 2º, 3º e 5º"
+ },
+ {
+   "id": "cpp-m03-autoral-19",
+   "origem": "autoral-ia",
+   "q": "O art. 2º, § 4º, da Lei 12.830/2013 (Lei da Investigação Criminal pelo Delegado de Polícia) trata da avocação e da redistribuição de inquérito policial em curso. Segundo o dispositivo, o inquérito policial somente poderá ser avocado ou redistribuído por superior hierárquico:",
+   "options": [
+     "mediante despacho fundamentado, a critério do superior hierárquico, sempre que entender conveniente para a investigação",
+     "mediante despacho fundamentado, por motivo de interesse público ou nas hipóteses de inobservância de procedimentos previstos em regulamento da corporação que prejudique a eficácia da investigação",
+     "mediante autorização do juiz competente, ouvido o Ministério Público, por motivo de interesse público",
+     "mediante despacho fundamentado, apenas por motivo de interesse público, vedada qualquer outra hipótese",
+     "por simples ato administrativo, desde que comunicado ao Ministério Público no prazo de 24 horas"
+   ],
+   "answer": 1,
+   "explanation": "O art. 2º, § 4º, da Lei 12.830/2013 (Lei da Investigação Criminal pelo Delegado de Polícia) diz que o inquérito policial “somente poderá ser avocado ou redistribuído por superior hierárquico, mediante despacho fundamentado, por motivo de interesse público ou nas hipóteses de inobservância dos procedimentos previstos em regulamento da corporação que prejudique a eficácia da investigação”. Há duas hipóteses (interesse público ou inobservância do regulamento), exige-se despacho fundamentado e não se exige autorização judicial nem mera comunicação ao Ministério Público.",
+   "lawRef": "Lei 12.830/2013 (Lei da Investigação Criminal conduzida pelo delegado de polícia), art. 2º, § 4º"
+ },
+ {
+   "id": "cpp-m03-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas conforme a Lei 12.830/2013 (Lei da Investigação Criminal pelo Delegado de Polícia).\nI. As funções de polícia judiciária e a apuração de infrações penais exercidas pelo delegado de polícia são de natureza jurídica, essenciais e exclusivas de Estado.\nII. Durante a investigação criminal, cabe ao delegado de polícia a requisição de perícia, informações, documentos e dados que interessem à apuração dos fatos.\nIII. A remoção do delegado de polícia dar-se-á somente por ato fundamentado.\nIV. O cargo de delegado de polícia é privativo de bacharel em Direito, não lhe sendo devido o tratamento protocolar dispensado aos magistrados e aos membros do Ministério Público.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos I (art. 2º, caput: as funções “são de natureza jurídica, essenciais e exclusivas de Estado”), II (§ 2º: “cabe ao delegado de polícia a requisição de perícia, informações, documentos e dados que interessem à apuração dos fatos”) e III (§ 5º: “a remoção do delegado de polícia dar-se-á somente por ato fundamentado”). O item IV erra porque o art. 3º diz que o cargo é privativo de bacharel em Direito, “devendo-lhe ser dispensado o mesmo tratamento protocolar que recebem os magistrados, os membros da Defensoria Pública e do Ministério Público e os advogados”.",
+   "lawRef": "Lei 12.830/2013 (Lei da Investigação Criminal conduzida pelo delegado de polícia), art. 2º, caput, §§ 2º e 5º, e art. 3º"
  }
 ];

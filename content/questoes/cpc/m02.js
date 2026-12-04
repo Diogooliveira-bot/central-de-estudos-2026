@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 28 do CPC diz: \"Cabe auxílio direto quando a medida não decorrer diretamente de decisão de autoridade jurisdicional estrangeira a ser submetida a juízo de delibação no Brasil\". O art. 30 diz que o auxílio direto pode ter por objeto a obtenção e prestação de informações sobre o ordenamento jurídico, a colheita de provas (salvo em processo de competência exclusiva brasileira) e outras medidas não proibidas. A carta rogatória, com exequatur do STJ, serve para cumprir decisão jurisdicional estrangeira, e a homologação se exige para dar eficácia a decisão estrangeira, não para qualquer medida. A reciprocidade do art. 26, § 1º, só é exigida \"na ausência de tratado\". Carta precatória é comunicação entre juízos brasileiros.",
   "lawRef": "CPC (Lei 13.105/2015), arts. 26, § 1º, 28 e 30 (cooperação jurídica internacional; auxílio direto)"
+ },
+ {
+   "id": "cpc-m02-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre os limites da jurisdição nacional (art. 21 do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "Compete à autoridade brasileira julgar as ações em que, no Brasil, tiver de ser cumprida a obrigação.",
+     "Compete à autoridade brasileira, com exclusão de qualquer outra, julgar as ações em que o réu estiver domiciliado no Brasil.",
+     "Compete à autoridade brasileira julgar as ações cujo fundamento seja fato ocorrido ou ato praticado no Brasil.",
+     "Considera-se domiciliada no Brasil a pessoa jurídica estrangeira que nele tiver agência, filial ou sucursal.",
+     "Compete à autoridade brasileira julgar as ações em que o réu estiver domiciliado no Brasil, qualquer que seja sua nacionalidade."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a B. O art. 21 prevê competência que não é exclusiva: “Compete à autoridade judiciária brasileira processar e julgar as ações em que: I - o réu, qualquer que seja a sua nacionalidade, estiver domiciliado no Brasil”. A expressão “com exclusão de qualquer outra” pertence ao art. 23, que trata da competência exclusiva. As demais repetem o inciso II, o inciso III e o parágrafo único do art. 21.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 21, I a III e parágrafo único; art. 23, caput"
+ },
+ {
+   "id": "cpc-m02-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre as hipóteses em que compete, ainda, à autoridade judiciária brasileira processar e julgar as ações (art. 22 do CPC), julgue os itens.\n\nI. Ações de alimentos, quando o credor tiver domicílio ou residência no Brasil.\nII. Ações de alimentos, quando o réu mantiver vínculos no Brasil, tais como posse ou propriedade de bens, recebimento de renda ou obtenção de benefícios econômicos.\nIII. Ações decorrentes de relações de consumo, quando o fornecedor tiver domicílio ou residência no Brasil.\nIV. Ações em que as partes, expressa ou tacitamente, se submeterem à jurisdição nacional.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e III.",
+     "apenas I, III e IV.",
+     "apenas I, II e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Os itens I, II e IV reproduzem o art. 22, incisos I, “a” e “b”, e III (submissão “expressa ou tacitamente” à jurisdição nacional). O item III está errado: o inciso II fala em ações “decorrentes de relações de consumo, quando o consumidor tiver domicílio ou residência no Brasil”, e não o fornecedor.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 22, I, II e III"
+ },
+ {
+   "id": "cpc-m02-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Quanto à competência internacional exclusiva da autoridade judiciária brasileira, prevista no art. 23 do CPC, compete a ela, com exclusão de qualquer outra:",
+   "options": [
+     "em divórcio, separação judicial ou dissolução de união estável, partilhar bens situados no Brasil, ainda que o titular seja estrangeiro ou domiciliado no exterior.",
+     "em sucessão hereditária, proceder ao inventário e à partilha de bens situados no Brasil, somente se o autor da herança aqui tiver domicílio.",
+     "julgar as ações de alimentos em que o credor tiver domicílio ou residência no Brasil, qualquer que seja o domicílio ou os bens do réu.",
+     "confirmar testamento público e proceder ao inventário de todos os bens do autor da herança, estejam situados no Brasil ou no exterior.",
+     "julgar as ações decorrentes de relações de consumo em que o consumidor tiver domicílio ou residência no Brasil, qualquer que seja o foro do fornecedor."
+   ],
+   "answer": 0,
+   "explanation": "O art. 23, III, atribui exclusivamente à autoridade brasileira, “em divórcio, separação judicial ou dissolução de união estável, proceder à partilha de bens situados no Brasil, ainda que o titular seja de nacionalidade estrangeira ou tenha domicílio fora do território nacional”. A alternativa B erra ao exigir domicílio no Brasil (o inciso II vale “ainda que” o autor da herança tenha domicílio fora). A D troca testamento particular por público e amplia para bens no exterior. C e E descrevem hipóteses do art. 22, que não são exclusivas.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 23, II e III; art. 22, I e II"
+ },
+ {
+   "id": "cpc-m02-autoral-14",
+   "origem": "autoral-ia",
+   "q": "O processo ficou parado por mais de 1 ano por negligência das partes (art. 485, II, do CPC). Antes de extinguir o processo sem resolução do mérito, nos termos dos §§ 1º e 2º do mesmo artigo:",
+   "options": [
+     "os advogados das partes serão intimados pela imprensa oficial para suprir a falta em 10 dias, e o autor pagará todas as custas.",
+     "a parte será intimada pessoalmente, no prazo de 48 horas, e o autor será condenado ao pagamento das custas e dos honorários.",
+     "a parte será intimada pessoalmente para suprir a falta em 5 dias, e o autor será condenado às despesas e aos honorários de advogado.",
+     "a parte será intimada pessoalmente para suprir a falta em 30 dias, e as partes pagarão as custas em partes iguais.",
+     "as partes serão intimadas pessoalmente para suprir a falta em 5 dias, e, extinto o processo, pagarão proporcionalmente as custas."
+   ],
+   "answer": 4,
+   "explanation": "O art. 485, § 1º, determina que, nos incisos II e III, “a parte será intimada pessoalmente para suprir a falta no prazo de 5 (cinco) dias”. O § 2º diz que, quanto ao inciso II, “as partes pagarão proporcionalmente as custas”. A condenação do autor em despesas e honorários é a consequência do inciso III (abandono por mais de 30 dias), e não do inciso II, como sugerem as alternativas B e C.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 485, II, III, §§ 1º e 2º"
+ },
+ {
+   "id": "cpc-m02-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre as hipóteses de extinção sem resolução do mérito e o seu regime (art. 485 do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "O juiz não resolve o mérito quando o processo ficar parado por mais de 1 ano por negligência das partes.",
+     "O juiz não resolve o mérito quando o autor, por não promover atos e diligências que lhe incumbir, abandonar a causa por mais de 30 dias.",
+     "Oferecida a contestação, a extinção por abandono da causa pelo autor pode ser decretada de ofício, sem requerimento do réu.",
+     "O juiz conhece de ofício das matérias dos incisos IV, V, VI e IX, em qualquer tempo e grau, enquanto não houver trânsito em julgado.",
+     "Interposta apelação em qualquer dos casos do art. 485, o juiz terá 5 dias para retratar-se."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a C. O art. 485, § 6º, estabelece: “Oferecida a contestação, a extinção do processo por abandono da causa pelo autor depende de requerimento do réu”. As demais estão certas: incisos II e III (1 ano e 30 dias), § 3º (conhecimento de ofício dos incisos IV, V, VI e IX “enquanto não ocorrer o trânsito em julgado”) e § 7º (“o juiz terá 5 (cinco) dias para retratar-se”).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 485, II, III, §§ 3º, 6º e 7º"
+ },
+ {
+   "id": "cpc-m02-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 486 do CPC, que trata dos efeitos da sentença sem resolução do mérito, julgue os itens.\n\nI. O pronunciamento judicial que não resolve o mérito não obsta que a parte proponha de novo a ação.\nII. Na extinção por litispendência e nos casos dos incisos I, IV, VI e VII do art. 485, a nova ação depende da correção do vício que levou à sentença.\nIII. A petição inicial da nova ação não será despachada sem a prova do pagamento ou do depósito das custas e dos honorários de advogado.\nIV. Se o autor der causa, por 2 (duas) vezes, a sentença fundada em abandono da causa, não poderá propor nova ação contra o réu com o mesmo objeto.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e IV.",
+     "apenas I e IV.",
+     "apenas III e IV.",
+     "apenas I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "Os itens I, II e III correspondem ao art. 486, caput, § 1º e § 2º (a inicial “não será despachada sem a prova do pagamento ou do depósito das custas e dos honorários de advogado”). O item IV é falso: o § 3º exige que o autor dê causa, “por 3 (três) vezes”, a sentença fundada em abandono da causa, ficando-lhe ressalvada a possibilidade de alegar em defesa o seu direito.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 486, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpc-m02-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre o procedimento da carta rogatória perante o Superior Tribunal de Justiça (art. 36 do CPC), é correto afirmar que:",
+   "options": [
+     "a defesa pode discutir o mérito do pronunciamento estrangeiro, desde que o faça de forma fundamentada e antes da decisão.",
+     "a defesa se restringe aos requisitos para o pronunciamento produzir efeitos no Brasil, vedada a revisão do mérito.",
+     "o procedimento é de jurisdição voluntária e dispensa as garantias do devido processo legal para as partes interessadas.",
+     "a revisão do mérito do pronunciamento estrangeiro é admitida quando houver ofensa à ordem pública brasileira, mediante decisão motivada.",
+     "não se admite defesa, e a parte interessada é apenas intimada para ciência do pronunciamento estrangeiro."
+   ],
+   "answer": 1,
+   "explanation": "O art. 36 dispõe que o procedimento da carta rogatória “é de jurisdição contenciosa e deve assegurar às partes as garantias do devido processo legal”. Segundo o § 1º, “a defesa restringir-se-á à discussão quanto ao atendimento dos requisitos para que o pronunciamento judicial estrangeiro produza efeitos no Brasil”, e o § 2º veda, “em qualquer hipótese”, a revisão do mérito. As demais alternativas contrariam esses trechos.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 36, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpc-m02-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre as regras gerais da cooperação jurídica internacional (art. 26, §§ 3º e 4º, do CPC), assinale a alternativa correta.",
+   "options": [
+     "Não se admite ato que contrarie ou produza resultado incompatível com as normas fundamentais do Estado brasileiro, e o Ministério da Justiça é autoridade central se não houver designação específica.",
+     "Se não houver designação específica, a Advocacia-Geral da União exerce as funções de autoridade central, e não se admite ato que contrarie as normas fundamentais do Estado brasileiro.",
+     "Admite-se ato que produza resultado incompatível com as normas fundamentais do Estado brasileiro quando previsto em tratado, e o Ministério da Justiça é autoridade central sem designação específica.",
+     "O Ministério da Justiça exerce as funções de autoridade central em qualquer caso, ainda que haja designação específica, e não se admite ato que contrarie as normas fundamentais do Estado brasileiro.",
+     "Admite-se ato que contrarie as normas fundamentais do Estado brasileiro desde que o Estado requerente o solicite, e a autoridade central é sempre designada pelo Superior Tribunal de Justiça."
+   ],
+   "answer": 0,
+   "explanation": "A correta é a A. O art. 26, § 3º, dispõe: “Na cooperação jurídica internacional não será admitida a prática de atos que contrariem ou que produzam resultados incompatíveis com as normas fundamentais que regem o Estado brasileiro”, e o § 4º: “O Ministério da Justiça exercerá as funções de autoridade central na ausência de designação específica”. A B troca o órgão (Advocacia-Geral da União); a C admite o ato incompatível se houver tratado, o que o § 3º não prevê; a D ignora a ressalva “na ausência de designação específica”; a E inventa designação por tribunal e exceção a pedido do Estado requerente.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 26, §§ 3º e 4º"
+ },
+ {
+   "id": "cpc-m02-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o auxílio direto passivo (arts. 29, 33 e 34 do CPC), julgue os itens.\n\nI. Recebido o pedido, a autoridade central o encaminhará à Advocacia-Geral da União, que requererá em juízo a medida solicitada.\nII. O Ministério Público requererá em juízo a medida solicitada quando for a autoridade central.\nIII. Compete ao juízo estadual do lugar em que deva ser executada a medida apreciar o pedido que demande prestação de atividade jurisdicional.\nIV. A solicitação é encaminhada pelo órgão estrangeiro interessado à autoridade central, cabendo ao Estado requerente assegurar a autenticidade e a clareza do pedido.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e III.",
+     "apenas III e IV.",
+     "apenas I, II e IV.",
+     "I, II, III e IV, todos corretos."
+   ],
+   "answer": 3,
+   "explanation": "Os itens I, II e IV estão de acordo com os arts. 33, caput e parágrafo único, e 29 (“cabendo ao Estado requerente assegurar a autenticidade e a clareza do pedido”). O item III é falso: o art. 34 atribui a competência ao “juízo federal do lugar em que deva ser executada a medida”, e não ao juízo estadual.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 29, 33 e 34"
+ },
+ {
+   "id": "cpc-m02-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre os arts. 39 e 41 do CPC, referentes à cooperação jurídica internacional, é correto afirmar:",
+   "options": [
+     "O pedido passivo de cooperação será recusado sempre que não houver tratado entre o Brasil e o Estado requerente, mesmo que haja reciprocidade.",
+     "O documento só é considerado autêntico se tiver passado por ajuramentação e legalização consular antes do envio ao Estado brasileiro.",
+     "O documento enviado por autoridade central ou via diplomática, inclusive a tradução, é autêntico, dispensada a legalização, ressalvada a reciprocidade.",
+     "O pedido passivo de cooperação será recusado se configurar qualquer ofensa à ordem pública, ainda que não seja manifesta, a critério do juiz.",
+     "A dispensa de legalização vale só para o documento em português, e a tradução exige ajuramentação por tradutor público, sempre."
+   ],
+   "answer": 2,
+   "explanation": "O art. 41 considera autêntico o documento que instruir o pedido, “inclusive tradução para a língua portuguesa, quando encaminhado ao Estado brasileiro por meio de autoridade central ou por via diplomática, dispensando-se ajuramentação, autenticação ou qualquer procedimento de legalização”, e seu parágrafo único preserva a aplicação do princípio da reciprocidade de tratamento. A alternativa D erra: o art. 39 só manda recusar o pedido que configurar “manifesta ofensa à ordem pública”.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 39 e 41, caput e parágrafo único"
  }
 ];

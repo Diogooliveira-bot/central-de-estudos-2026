@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 921, III, do CPC diz que a execução se suspende quando não forem localizados o executado ou bens penhoráveis; o § 1º diz que a suspensão é de 1 ano, durante o qual se suspende a prescrição; e o § 2º diz que, decorrido esse prazo, os autos serão arquivados. O § 4º diz que \"o termo inicial da prescrição no curso do processo será a ciência da primeira tentativa infrutífera de localização do devedor ou de bens penhoráveis, e será suspensa, por uma única vez, pelo prazo máximo previsto no § 1º\" — não é o arquivamento, e a suspensão não se renova. O § 4º-A diz que interrompem o prazo a efetiva citação, intimação do devedor ou constrição de bens penhoráveis, de modo que o mero pedido de diligência sem resultado não interrompe. O § 5º diz que o juiz, \"depois de ouvidas as partes, no prazo de 15 (quinze) dias, poderá, de ofício, reconhecer a prescrição no curso do processo e extingui-lo, sem ônus para as partes\".",
   "lawRef": "CPC (Lei 13.105/2015), art. 921, III, §§ 1º, 2º, 4º, 4º-A e 5º, com redação da Lei 14.195/2021 (Lei do Ambiente de Negócios)"
+ },
+ {
+   "id": "cpc-m17-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Em regra, não se procede à segunda penhora no curso da execução. Segundo o art. 851 do CPC, julgue os itens quanto às hipóteses em que ela é admitida.\n\nI. A primeira penhora for anulada.\nII. Executados os bens, o produto da alienação não bastar para o pagamento do exequente.\nIII. O exequente desistir da primeira penhora, por serem litigiosos os bens ou por estarem submetidos a constrição judicial.\nIV. O executado oferecer outros bens à penhora depois de opostos os embargos à execução.\n\nEstão corretos:",
+   "options": [
+     "apenas I, II e IV.",
+     "apenas I, II e III.",
+     "apenas II, III e IV.",
+     "apenas I e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 851 diz: “Não se procede à segunda penhora, salvo se: I - a primeira for anulada; II - executados os bens, o produto da alienação não bastar para o pagamento do exequente; III - o exequente desistir da primeira penhora, por serem litigiosos os bens ou por estarem submetidos a constrição judicial”. Os itens I, II e III reproduzem o texto. O item IV não consta do rol: o oferecimento de outros bens pelo executado se resolve, quando cabível, pela substituição do bem penhorado (arts. 847 e 848), e não por uma segunda penhora.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 851, I a III"
+ },
+ {
+   "id": "cpc-m17-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Quanto ao pedido do executado para substituir o bem penhorado, previsto no art. 847 do CPC, assinale a alternativa correta.",
+   "options": [
+     "O pedido deve ser feito em 5 dias contados da citação, bastando alegar que a substituição será menos onerosa ao executado.",
+     "Para oferecer imóvel em substituição, exige-se a anuência do exequente, qualquer que seja o regime de bens do casamento.",
+     "O juiz decide o pedido de plano, sem ouvir o exequente, que só poderá recorrer da decisão que autorizar a troca.",
+     "O pedido cabe em 10 dias contados da intimação da penhora, com prova de que a troca será menos onerosa e não prejudicará o exequente.",
+     "Na substituição por bens móveis, o executado fica dispensado de descrever suas propriedades, seu estado e o lugar onde se encontram."
+   ],
+   "answer": 3,
+   "explanation": "O art. 847, caput, diz: “O executado pode, no prazo de 10 (dez) dias contado da intimação da penhora, requerer a substituição do bem penhorado, desde que comprove que lhe será menos onerosa e não trará prejuízo ao exequente”. Não se trata de 5 dias da citação. O § 3º diz que o executado “somente poderá oferecer bem imóvel em substituição caso o requeira com a expressa anuência do cônjuge, salvo se o regime for o de separação absoluta de bens”, o que afasta a exigência de anuência do exequente. O § 4º diz que “o juiz intimará o exequente para manifestar-se”, e o § 1º, II, exige que se descrevam os móveis “com todas as suas propriedades e características, bem como o estado deles e o lugar onde se encontram”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 847, caput e §§ 1º, 3º e 4º"
+ },
+ {
+   "id": "cpc-m17-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a penhora das quotas ou das ações de sociedades personificadas (art. 861 do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "O procedimento aplica-se igualmente à sociedade anônima de capital aberto, cujas ações são liquidadas com depósito judicial do valor apurado.",
+     "Penhoradas as quotas de sócio, o juiz assina prazo razoável, não superior a 3 meses, para que a sociedade adote as providências legais.",
+     "A sociedade deve apresentar balanço especial e oferecer as quotas aos demais sócios, observado o direito de preferência legal ou contratual.",
+     "Para evitar a liquidação, a sociedade pode adquirir as quotas sem redução do capital social, com utilização de reservas, mantendo-as em tesouraria.",
+     "O juiz pode ampliar o prazo se o pagamento das quotas liquidadas colocar em risco a estabilidade financeira da sociedade."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a que estende o procedimento à sociedade anônima de capital aberto. O art. 861, § 2º, diz que o disposto no caput e no § 1º “não se aplica à sociedade anônima de capital aberto, cujas ações serão adjudicadas ao exequente ou alienadas em bolsa de valores, conforme o caso”. As demais repetem o artigo: o caput (“prazo razoável, não superior a 3 (três) meses”, com balanço especial e oferta aos demais sócios), o § 1º (aquisição “sem redução do capital social e com utilização de reservas, para manutenção em tesouraria”) e o § 4º, II (ampliação do prazo se o pagamento “colocar em risco a estabilidade financeira da sociedade”).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 861, caput e §§ 1º, 2º e 4º"
+ },
+ {
+   "id": "cpc-m17-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Completa corretamente as lacunas: segundo o CPC, o avaliador nomeado pelo juiz, por serem necessários conhecimentos especializados, tem prazo não superior a ____ para entregar o laudo; e, apresentada a avaliação com proposta de desmembramento de imóvel suscetível de cômoda divisão, as partes serão ouvidas em ____.",
+   "options": [
+     "15 dias; 5 dias.",
+     "10 dias; 10 dias.",
+     "30 dias; 5 dias.",
+     "5 dias; 15 dias.",
+     "10 dias; 5 dias."
+   ],
+   "answer": 4,
+   "explanation": "O art. 870, parágrafo único, diz: “Se forem necessários conhecimentos especializados e o valor da execução o comportar, o juiz nomeará avaliador, fixando-lhe prazo não superior a 10 (dez) dias para entrega do laudo”. O art. 872, § 2º, diz: “Realizada a avaliação e, sendo o caso, apresentada a proposta de desmembramento, as partes serão ouvidas no prazo de 5 (cinco) dias”. A regra geral continua sendo que “a avaliação será feita pelo oficial de justiça” (art. 870, caput). Os demais pares trocam um ou os dois números previstos.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 870, caput e parágrafo único, e 872, § 2º"
+ },
+ {
+   "id": "cpc-m17-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Quanto ao leilão judicial, assinale a alternativa que indica corretamente, nos termos dos arts. 884 e 887 do CPC, o prazo em que o leiloeiro deve depositar o produto da alienação, o prazo para prestar contas após o depósito e a antecedência mínima da publicação do edital.",
+   "options": [
+     "depósito em 1 dia; prestação de contas em 5 dias; edital publicado pelo menos 3 dias antes do leilão.",
+     "depósito em 3 dias; prestação de contas em 2 dias; edital publicado pelo menos 5 dias antes do leilão.",
+     "depósito em 1 dia; prestação de contas em 2 dias; edital publicado pelo menos 5 dias antes do leilão.",
+     "depósito em 1 dia; prestação de contas em 2 dias; edital publicado pelo menos 10 dias antes do leilão.",
+     "depósito em 2 dias; prestação de contas em 1 dia; edital publicado pelo menos 5 dias antes do leilão."
+   ],
+   "answer": 2,
+   "explanation": "O art. 884 diz que incumbe ao leiloeiro “receber e depositar, dentro de 1 (um) dia, à ordem do juiz, o produto da alienação” (IV) e “prestar contas nos 2 (dois) dias subsequentes ao depósito” (V). O art. 887, § 1º, diz: “A publicação do edital deverá ocorrer pelo menos 5 (cinco) dias antes da data marcada para o leilão”. As demais alternativas trocam um desses números: 3 dias para o depósito, 5 dias para as contas, 3 ou 10 dias de antecedência do edital, ou a inversão entre depósito e contas.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 884, IV e V, e art. 887, § 1º"
+ },
+ {
+   "id": "cpc-m17-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Serão cientificados da alienação judicial, com pelo menos 5 dias de antecedência, as pessoas indicadas no art. 889 do CPC. Julgue os itens.\n\nI. O coproprietário de bem indivisível do qual tenha sido penhorada fração ideal.\nII. O promitente comprador, quando a penhora recair sobre bem com promessa de compra e venda registrada.\nIII. A União, o Estado e o Município, no caso de alienação de bem tombado.\nIV. O credor quirografário do executado, ainda que não tenha penhora averbada nem seja parte na execução.\n\nEstão corretos:",
+   "options": [
+     "apenas I, II e IV.",
+     "apenas II, III e IV.",
+     "apenas I e IV.",
+     "I, II, III e IV.",
+     "apenas I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "O art. 889 manda cientificar, com pelo menos 5 dias de antecedência, entre outros, “o coproprietário de bem indivisível do qual tenha sido penhorada fração ideal” (II), “o promitente comprador, quando a penhora recair sobre bem em relação ao qual haja promessa de compra e venda registrada” (VI) e “a União, o Estado e o Município, no caso de alienação de bem tombado” (VIII). O item IV não consta: o inciso V alcança o credor pignoratício, hipotecário, anticrético, fiduciário “ou com penhora anteriormente averbada”, e apenas se não for parte na execução, e não qualquer credor quirografário.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 889, II, VI, VIII e V"
+ },
+ {
+   "id": "cpc-m17-autoral-17",
+   "origem": "autoral-ia",
+   "q": "O art. 890 do CPC diz que pode oferecer lance quem estiver na livre administração de seus bens, com exceções. Assinale a alternativa INCORRETA sobre as pessoas impedidas de lançar.",
+   "options": [
+     "O mandatário não pode lançar quanto aos bens de cuja administração ou alienação esteja encarregado.",
+     "O credor quirografário do executado não pode lançar nos bens penhorados em execução movida por outro credor.",
+     "O tutor não pode lançar quanto aos bens confiados à sua guarda e à sua responsabilidade.",
+     "O leiloeiro e seus prepostos não podem lançar quanto aos bens de cuja venda estejam encarregados.",
+     "O servidor público não pode lançar quanto aos bens da pessoa jurídica a que servir ou sob sua administração."
+   ],
+   "answer": 1,
+   "explanation": "O art. 890 lista os impedidos: tutores, curadores, testamenteiros, administradores ou liquidantes, “quanto aos bens confiados à sua guarda e à sua responsabilidade” (I); “dos mandatários, quanto aos bens de cuja administração ou alienação estejam encarregados” (II); juiz, membro do Ministério Público e da Defensoria, escrivão e demais servidores e auxiliares da justiça (III); servidores públicos em geral, quanto aos bens da pessoa jurídica a que servirem (IV); “dos leiloeiros e seus prepostos” (V); e “dos advogados de qualquer das partes” (VI). A condição de credor quirografário do executado não está no rol, por isso é a alternativa incorreta.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 890, I a VI"
+ },
+ {
+   "id": "cpc-m17-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a arrematação com pagamento parcelado, prevista no art. 895 do CPC, assinale a alternativa correta.",
+   "options": [
+     "A proposta deve oferecer pelo menos 25% do lance à vista e o restante em até 12 meses, com garantia por caução idônea ou hipoteca do bem.",
+     "No atraso de qualquer prestação, incide multa de 20% sobre a soma da parcela inadimplida com as parcelas vincendas, sem prejuízo de outras sanções.",
+     "A proposta de lance à vista sempre prevalece sobre as de pagamento parcelado, e a apresentação de proposta parcelada não suspende o leilão.",
+     "Havendo propostas parceladas em condições diferentes, o juiz decide pela formulada em primeiro lugar, sem considerar o valor ofertado.",
+     "A proposta apresentada até o início do primeiro leilão pode ser por valor inferior ao da avaliação, desde que não seja considerado vil."
+   ],
+   "answer": 2,
+   "explanation": "O art. 895, § 7º, diz: “A proposta de pagamento do lance à vista sempre prevalecerá sobre as propostas de pagamento parcelado”, e o § 6º diz: “A apresentação da proposta prevista neste artigo não suspende o leilão”. Os demais pontos estão errados: o § 1º exige “pelo menos vinte e cinco por cento do valor do lance à vista e o restante parcelado em até 30 (trinta) meses”; o § 4º fixa multa de “dez por cento”; o § 8º, I, manda decidir, em condições diferentes, pela mais vantajosa, “assim compreendida, sempre, a de maior valor”, e só em iguais condições pela primeira formulada; e o inciso I do caput exige, até o início do primeiro leilão, valor “não inferior ao da avaliação”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 895, caput, §§ 1º, 4º, 6º, 7º e 8º"
+ },
+ {
+   "id": "cpc-m17-autoral-19",
+   "origem": "autoral-ia",
+   "q": "O embargante alega excesso de execução porque o exequente pleiteia quantia superior à do título, mas não aponta o valor que entende correto nem apresenta o demonstrativo discriminado e atualizado de seu cálculo. Segundo o art. 917, § 4º, do CPC, os embargos:",
+   "options": [
+     "serão rejeitados liminarmente, sem exame do mérito, se o excesso for o único fundamento; havendo outro, são processados sem exame do excesso.",
+     "serão sempre processados, e o juiz intimará o embargante para emendar a inicial no prazo de 15 dias, sob pena de indeferimento da petição.",
+     "serão liminarmente rejeitados em qualquer caso, mesmo que haja outros fundamentos, os quais não serão examinados.",
+     "serão processados, presumindo-se correto o valor do excesso apontado de modo genérico pelo embargante na inicial.",
+     "serão julgados improcedentes, com resolução do mérito, se o excesso de execução for o seu único fundamento, sem outro exame."
+   ],
+   "answer": 0,
+   "explanation": "O art. 917, § 3º, exige que o embargante que alega excesso declare “na petição inicial o valor que entende correto, apresentando demonstrativo discriminado e atualizado de seu cálculo”. O § 4º diz que, não apontado o valor correto ou não apresentado o demonstrativo, os embargos “I - serão liminarmente rejeitados, sem resolução de mérito, se o excesso de execução for o seu único fundamento; II - serão processados, se houver outro fundamento, mas o juiz não examinará a alegação de excesso de execução”. Não há emenda prevista, nem rejeição total em qualquer caso, nem presunção de veracidade do valor, nem julgamento de mérito.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 917, § 2º, I, §§ 3º e 4º"
+ },
+ {
+   "id": "cpc-m17-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 924 do CPC, extingue-se a execução em certas hipóteses. Assinale a alternativa que NÃO corresponde a uma delas.",
+   "options": [
+     "A petição inicial da execução for indeferida.",
+     "A obrigação exequenda for satisfeita pelo devedor.",
+     "O exequente renunciar ao crédito exequendo.",
+     "O juiz conceder efeito suspensivo aos embargos à execução.",
+     "Ocorrer a prescrição intercorrente na execução."
+   ],
+   "answer": 3,
+   "explanation": "O art. 924 diz: “Extingue-se a execução quando: I - a petição inicial for indeferida; II - a obrigação for satisfeita; III - o executado obtiver, por qualquer outro meio, a extinção total da dívida; IV - o exequente renunciar ao crédito; V - ocorrer a prescrição intercorrente”. A oposição de embargos, mesmo com efeito suspensivo (art. 919, § 1º), apenas suspende a execução e não é hipótese de extinção. O art. 925 completa: “A extinção só produz efeito quando declarada por sentença”.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 924, I a V, e 925; art. 919, § 1º"
  }
 ];

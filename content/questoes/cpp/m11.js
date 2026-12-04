@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 392 do Código de Processo Penal (Decreto-Lei 3.689/1941) lista as formas de intimação da sentença; o inciso VI diz que ela será feita mediante edital se o réu, não tendo constituído defensor, não for encontrado, e assim o certificar o oficial de justiça. O § 1º diz que o prazo do edital será de 90 dias, se tiver sido imposta pena privativa de liberdade por tempo igual ou superior a um ano, e de 60 dias nos outros casos. Como a pena é de 1 ano e 6 meses, o prazo é de 90 dias. O § 2º diz que o prazo para apelação correrá após o término do prazo fixado no edital, salvo se, no curso dele, for feita a intimação por qualquer das outras formas do artigo. A alternativa A trata como se o limite fosse de dois anos (o corte é de um ano). A B mistura com o edital de citação (art. 361, 15 dias). A C mistura com o edital do art. 391, de 10 dias, aplicável ao querelante ou assistente. A E acerta o prazo do edital, mas erra no termo inicial da apelação.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), art. 392, VI e §§ 1º e 2º (intimação da sentença por edital)"
+ },
+ {
+   "id": "cpp-m11-autoral-11",
+   "origem": "autoral-ia",
+   "q": "O art. 381 do Código de Processo Penal enumera o que a sentença conterá. Assinale a alternativa que apresenta elemento que NÃO consta dessa enumeração legal.",
+   "options": [
+     "A transcrição integral dos depoimentos prestados pelas testemunhas ouvidas na instrução.",
+     "Os nomes das partes ou, quando não possível, as indicações necessárias para identificá-las.",
+     "A exposição sucinta da acusação e da defesa, no relatório da decisão.",
+     "A indicação dos artigos de lei aplicados pelo juiz ao caso julgado.",
+     "A data e a assinatura do juiz que proferiu a sentença."
+   ],
+   "answer": 0,
+   "explanation": "O art. 381 diz que a sentença conterá: “I - os nomes das partes ou, quando não possível, as indicações necessárias para identificá-las; II - a exposição sucinta da acusação e da defesa; III - a indicação dos motivos de fato e de direito em que se fundar a decisão; IV - a indicação dos artigos de lei aplicados; V - o dispositivo; VI - a data e a assinatura do juiz”. A lei exige exposição “sucinta” da acusação e da defesa, e não a transcrição integral dos depoimentos, razão pela qual a alternativa A é a que não consta do rol. As demais correspondem aos incisos I, II, IV e VI.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 381, I a VI"
+ },
+ {
+   "id": "cpp-m11-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a atribuição de definição jurídica diversa ao fato e o aditamento da denúncia ou queixa, nos arts. 383 e 384 do Código de Processo Penal, julgue os itens:\n\nI. Se, em consequência de definição jurídica diversa, houver possibilidade de proposta de suspensão condicional do processo, o juiz procederá de acordo com o disposto na lei.\nII. Tratando-se de infração da competência de outro juízo, a este serão encaminhados os autos.\nIII. Aplicam-se ao caput do art. 384 as disposições dos §§ 1º e 2º do art. 383.\nIV. Não recebido o aditamento, o juiz deve arquivar o processo e remeter os autos ao Ministério Público.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I, III e IV.",
+     "I, II e III.",
+     "II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Os itens I, II e III reproduzem a lei. O § 1º do art. 383 diz que, havendo possibilidade de proposta de suspensão condicional do processo em consequência da nova definição jurídica, “o juiz procederá de acordo com o disposto na lei”; o § 2º diz que, “tratando-se de infração da competência de outro juízo, a este serão encaminhados os autos”; e o § 3º do art. 384 diz que “aplicam-se as disposições dos §§ 1º e 2º do art. 383 ao caput deste artigo”. O item IV está errado: o § 5º do art. 384 diz que, “não recebido o aditamento, o processo prosseguirá”, sem arquivamento.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 383, §§ 1º e 2º, e art. 384, §§ 3º e 5º"
+ },
+ {
+   "id": "cpp-m11-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Quanto à relação entre o pedido do Ministério Público e a sentença, nos termos do art. 385 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Nos crimes de ação pública, o juiz só poderá proferir sentença condenatória se o Ministério Público não tiver opinado pela absolvição do acusado em suas alegações finais.",
+     "Nos crimes de ação pública, o juiz poderá condenar ainda que o Ministério Público tenha opinado pela absolvição, e reconhecer agravantes não alegadas.",
+     "Nos crimes de ação pública, o juiz poderá condenar mesmo diante de parecer pela absolvição, mas só poderá reconhecer agravantes se alegadas pela acusação na denúncia.",
+     "Nos crimes de ação pública condicionada, o juiz poderá condenar ainda que o Ministério Público opine pela absolvição, o que não vale para a incondicionada.",
+     "Nos crimes de ação privada, o juiz poderá condenar o réu ainda que o querelante tenha pedido a absolvição, reconhecendo agravantes não alegadas."
+   ],
+   "answer": 1,
+   "explanation": "O art. 385 diz que, “nos crimes de ação pública, o juiz poderá proferir sentença condenatória, ainda que o Ministério Público tenha opinado pela absolvição, bem como reconhecer agravantes, embora nenhuma tenha sido alegada”. A alternativa A impõe uma condição inexistente. A C está errada na segunda parte, pois a lei permite reconhecer agravantes mesmo sem alegação. A D cria uma distinção entre ação pública condicionada e incondicionada que o texto não faz. A E estende a regra à ação privada, mas o artigo se refere apenas aos “crimes de ação pública”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 385"
+ },
+ {
+   "id": "cpp-m11-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o conteúdo da sentença absolutória, previsto no art. 386 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "O juiz absolverá o réu mencionando a causa apenas na fundamentação, dispensada a sua menção na parte dispositiva da sentença absolutória proferida.",
+     "O juiz mandará pôr o réu em liberdade em qualquer caso, ainda que ele se encontre preso por outro motivo.",
+     "O juiz ordenará a manutenção das medidas cautelares e provisoriamente aplicadas até o trânsito em julgado da sentença absolutória, quando houver recurso do Ministério Público.",
+     "O juiz não pode aplicar medida de segurança na sentença absolutória, pois ela só cabe na sentença condenatória, após o trânsito em julgado respectivo.",
+     "O juiz absolverá, mencionando a causa na parte dispositiva, mandará pôr o réu em liberdade, se for o caso, e ordenará a cessação das medidas cautelares."
+   ],
+   "answer": 4,
+   "explanation": "O art. 386 diz que o juiz absolverá o réu, “mencionando a causa na parte dispositiva”, e o parágrafo único diz que, na sentença absolutória, o juiz “mandará, se for o caso, pôr o réu em liberdade”, “ordenará a cessação das medidas cautelares e provisoriamente aplicadas” e “aplicará medida de segurança, se cabível”. A alternativa A erra ao dispensar a menção na parte dispositiva. A B ignora a expressão “se for o caso”, pois o réu preso por outro motivo não é solto. A C contraria o inciso II, que manda cessar as medidas cautelares. A D contraria o inciso III, que prevê a medida de segurança na sentença absolutória, quando cabível.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 386, caput e parágrafo único, I, II e III"
+ },
+ {
+   "id": "cpp-m11-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o conteúdo da sentença condenatória, previsto nos incisos do art. 387 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "O juiz dispensará a menção às circunstâncias agravantes ou atenuantes, que serão examinadas apenas na fase de execução da pena, pelo juízo da execução.",
+     "O juiz aplicará as penas independentemente das conclusões extraídas das circunstâncias apuradas, que servem apenas de referência para o regime inicial de cumprimento.",
+     "O juiz mencionará as circunstâncias agravantes ou atenuantes definidas no Código Penal, e cuja existência reconhecer, e as demais apuradas, conforme os arts. 59 e 60 do mesmo Código.",
+     "O juiz atenderá, quanto à aplicação provisória de interdições de direitos e medidas de segurança, ao disposto no Título IX do Livro I deste Código de Processo Penal.",
+     "O juiz mencionará as circunstâncias agravantes e atenuantes definidas na legislação penal especial, e não as previstas no Código Penal, que ficam afastadas por completo."
+   ],
+   "answer": 2,
+   "explanation": "O art. 387 diz que o juiz, ao proferir sentença condenatória, “mencionará as circunstâncias agravantes ou atenuantes definidas no Código Penal, e cuja existência reconhecer” (I), “mencionará as outras circunstâncias apuradas e tudo o mais que deva ser levado em conta na aplicação da pena, de acordo com o disposto nos arts. 59 e 60” do Código Penal (II) e “aplicará as penas de acordo com essas conclusões” (III). A alternativa A afasta a menção às circunstâncias, que a lei exige; a B desliga a pena das conclusões, contra o inciso III; a D erra o Título, pois o inciso V manda atender ao disposto no Título XI deste Livro; e a E troca a referência ao Código Penal.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 387, I, II, III e V"
+ },
+ {
+   "id": "cpp-m11-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a prisão preventiva na sentença condenatória e o cômputo da prisão provisória, previstos no art. 387, §§ 1º e 2º, do Código de Processo Penal, julgue os itens:\n\nI. O juiz decidirá, fundamentadamente, sobre a manutenção ou, se for o caso, a imposição de prisão preventiva ou de outra medida cautelar, sem prejuízo do conhecimento de apelação que vier a ser interposta.\nII. O tempo de prisão provisória, de prisão administrativa ou de internação, no Brasil ou no estrangeiro, será computado para fins de determinação do regime inicial de pena privativa de liberdade.\nIII. O tempo de prisão provisória cumprida no estrangeiro não é computado para determinação do regime inicial de pena privativa de liberdade.\nIV. A decisão sobre prisão preventiva na sentença depende de pedido expresso do Ministério Público, não podendo o juiz decidir de ofício.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e III.",
+     "II e III.",
+     "III e IV.",
+     "I e II.",
+     "I, II e IV."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos os itens I e II. O § 1º do art. 387 diz que “o juiz decidirá, fundamentadamente, sobre a manutenção ou, se for o caso, a imposição de prisão preventiva ou de outra medida cautelar, sem prejuízo do conhecimento de apelação que vier a ser interposta”, e o § 2º diz que “o tempo de prisão provisória, de prisão administrativa ou de internação, no Brasil ou no estrangeiro, será computado para fins de determinação do regime inicial de pena privativa de liberdade”. O item III contradiz o § 2º, que inclui expressamente a prisão cumprida “no estrangeiro”. O item IV inventa um requisito de pedido do Ministério Público que o § 1º não menciona.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 387, §§ 1º e 2º"
+ },
+ {
+   "id": "cpp-m11-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre as hipóteses de absolvição previstas no art. 386 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "O reconhecimento de circunstância que exclua o crime ou isente o réu de pena só autoriza a absolvição se houver prova plena dela, sendo incabível diante de fundada dúvida.",
+     "O juiz absolverá o réu, mencionando a causa na parte dispositiva, se reconhecer estar provado que o réu não concorreu para a infração penal.",
+     "O juiz absolverá o réu, mencionando a causa na parte dispositiva, se reconhecer não existir prova de ter o réu concorrido para a infração penal.",
+     "O juiz absolverá o réu, mencionando a causa na parte dispositiva, se reconhecer não existir prova suficiente para a condenação.",
+     "O juiz absolverá o réu, mencionando a causa na parte dispositiva, se reconhecer estar provada a inexistência do fato."
+   ],
+   "answer": 0,
+   "explanation": "A alternativa A é a incorreta. O inciso VI do art. 386 manda absolver se existirem “circunstâncias que excluam o crime ou isentem o réu de pena (arts. 20, 21, 22, 23, 26 e § 1º do art. 28, todos do Código Penal), ou mesmo se houver fundada dúvida sobre sua existência”; logo, a dúvida fundada não impede a absolvição. As demais reproduzem a lei: o caput diz que o juiz absolverá o réu “mencionando a causa na parte dispositiva”, desde que reconheça “estar provada a inexistência do fato” (I), “estar provado que o réu não concorreu para a infração penal” (IV), “não existir prova de ter o réu concorrido para a infração penal” (V) ou “não existir prova suficiente para a condenação” (VII).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 386, caput, I, IV, V, VI e VII"
+ },
+ {
+   "id": "cpp-m11-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 390 do Código de Processo Penal, o escrivão, dentro de ______ dias após a publicação da sentença, e sob pena de suspensão de ______ dias, dará conhecimento da sentença ao órgão do Ministério Público. Assinale a alternativa que completa corretamente as lacunas.",
+   "options": [
+     "dois; dez",
+     "três; dez",
+     "cinco; quinze",
+     "dois; cinco",
+     "três; cinco"
+   ],
+   "answer": 4,
+   "explanation": "O art. 390 diz que “o escrivão, dentro de três dias após a publicação, e sob pena de suspensão de cinco dias, dará conhecimento da sentença ao órgão do Ministério Público”. Os números são, portanto, três e cinco. As demais alternativas trocam um ou ambos os prazos (dois e dez, três e dez, cinco e quinze, dois e cinco) e não correspondem ao texto legal, embora o prazo de dois dias lembre o dos embargos de declaração do art. 382 e o de cinco dias lembre o da apelação.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 390"
+ },
+ {
+   "id": "cpp-m11-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a intimação da sentença ao querelante ou ao assistente, nos termos do art. 391 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "O querelante ou o assistente será intimado da sentença apenas na pessoa de seu advogado, sendo vedada a intimação pessoal.",
+     "Se nenhum deles for encontrado no lugar da sede do juízo, a intimação será feita por edital com o prazo de quinze dias, afixado no lugar de costume pelo escrivão.",
+     "O querelante ou o assistente será intimado pessoalmente ou na pessoa de seu advogado; se nenhum for encontrado na sede, será intimado por edital de dez dias.",
+     "Se nenhum deles for encontrado no lugar da sede do juízo, a intimação será feita por edital com prazo de dez dias, publicado no órgão oficial, dispensada a afixação.",
+     "O querelante ou o assistente será intimado da sentença por publicação no órgão oficial, não se admitindo a intimação pessoal nem a por edital."
+   ],
+   "answer": 2,
+   "explanation": "O art. 391 diz que “o querelante ou o assistente será intimado da sentença, pessoalmente ou na pessoa de seu advogado. Se nenhum deles for encontrado no lugar da sede do juízo, a intimação será feita mediante edital com o prazo de 10 dias, afixado no lugar de costume”. A alternativa A exclui a intimação pessoal, que a lei admite. A B erra no prazo, que é de dez dias, e não de quinze. A D troca a afixação no lugar de costume pela publicação em órgão oficial. A E limita a intimação à publicação e afasta o edital, que o artigo prevê como forma subsidiária.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 391"
+ },
+ {
+   "id": "cpp-m11-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a intimação da sentença, regulada pelo art. 392 do Código de Processo Penal, julgue os itens:\n\nI. Será feita ao réu, por intermédio do defensor, se estiver preso.\nII. Será feita ao réu, pessoalmente, ou ao defensor por ele constituído, quando se livrar solto, ou, sendo afiançável a infração, tiver prestado fiança.\nIII. Será feita ao defensor constituído pelo réu, se este, afiançável ou não a infração, expedido o mandado de prisão, não tiver sido encontrado, e assim o certificar o oficial de justiça.\nIV. Será feita mediante edital, nos casos do inciso II, se o réu e o defensor que houver constituído não forem encontrados, e assim o certificar o oficial de justiça.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II, III e IV.",
+     "I, III e IV.",
+     "I e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "Estão corretos os itens II, III e IV, que reproduzem os incisos II, III e IV do art. 392: a intimação da sentença será feita “ao réu, pessoalmente, ou ao defensor por ele constituído, quando se livrar solto, ou, sendo afiançável a infração, tiver prestado fiança”; “ao defensor constituído pelo réu, se este, afiançável, ou não, a infração, expedido o mandado de prisão, não tiver sido encontrado, e assim o certificar o oficial de justiça”; e “mediante edital, nos casos do nº II, se o réu e o defensor que houver constituído não forem encontrados”. O item I está errado: o inciso I diz que a intimação será feita “ao réu, pessoalmente, se estiver preso”, e não por intermédio do defensor.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 392, I a IV"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 568 do CPP (Decreto-Lei 3.689/1941, Código de Processo Penal) diz que a nulidade por ilegitimidade do representante da parte poderá ser a todo tempo sanada, mediante ratificação dos atos processuais. Distinguem-se, portanto, a ilegitimidade do representante (defeito na representação, sanável) e a ilegitimidade da própria parte, que o art. 564, II, arrola como causa de nulidade e que diz respeito à titularidade da ação, não se suprindo por simples ratificação. A alternativa A estende a regra além do texto. A B inverte as hipóteses. A C é radical e contraria o art. 568. A E cria um limite temporal que o dispositivo não traz, pois diz que a sanação pode ocorrer a todo tempo.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), art. 568 e art. 564, II"
+ },
+ {
+   "id": "cpp-m08-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Quanto aos efeitos da incompetência do juízo sobre os atos já praticados, assinale a alternativa correta, nos termos do art. 567 do Código de Processo Penal.",
+   "options": [
+     "A incompetência do juízo anula todos os atos do processo, inclusive a denúncia ou a queixa, que deverão ser renovadas perante o juiz competente.",
+     "A incompetência do juízo anula somente os atos decisórios, devendo o processo, quando declarada a nulidade, ser arquivado e reiniciado pelo órgão de acusação.",
+     "A incompetência do juízo anula apenas os atos instrutórios, preservando-se os atos decisórios já proferidos pelo juiz incompetente.",
+     "A incompetência do juízo anula somente os atos decisórios, devendo o processo, quando declarada a nulidade, ser remetido ao juiz competente.",
+     "A incompetência do juízo não anula nenhum ato, pois o juiz competente é obrigado a ratificar tudo o que foi praticado no juízo anterior."
+   ],
+   "answer": 3,
+   "explanation": "O art. 567 do CPP diz que “a incompetência do juízo anula somente os atos decisórios, devendo o processo, quando for declarada a nulidade, ser remetido ao juiz competente”. A alternativa A erra ao estender a nulidade a todos os atos, inclusive a denúncia. A B acerta na primeira parte, mas erra na consequência: o processo não é arquivado, e sim “remetido ao juiz competente”. A C inverte a lógica da regra, pois são os atos decisórios (e não os instrutórios) que o artigo manda anular. A E nega a nulidade dos atos decisórios, que é justamente o que o dispositivo prevê, e cria um dever de ratificação que o texto legal não contém.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 567"
+ },
+ {
+   "id": "cpp-m08-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 569 do Código de Processo Penal, as omissões da denúncia ou da queixa, da representação ou, nos processos das contravenções penais, da portaria ou do auto de prisão em flagrante poderão ser supridas a todo o tempo, ______________. Assinale a alternativa que completa corretamente a lacuna.",
+   "options": [
+     "antes da sentença final",
+     "até o recebimento da denúncia ou da queixa",
+     "até o encerramento da instrução criminal",
+     "até o fim do prazo para a resposta à acusação",
+     "até o trânsito em julgado da sentença"
+   ],
+   "answer": 0,
+   "explanation": "O art. 569 do CPP diz que as omissões da denúncia ou da queixa, da representação, ou, nos processos das contravenções penais, da portaria ou do auto de prisão em flagrante, “poderão ser supridas a todo o tempo, antes da sentença final”. O limite é, portanto, a sentença: depois dela, a omissão não pode mais ser corrigida por esse caminho. As alternativas B, C e D fixam marcos anteriores (recebimento da peça, fim da instrução e fim da resposta) que a lei não prevê, restringindo a regra. A E vai além do texto legal, pois a lei não permite suprir a omissão até o trânsito em julgado, e sim apenas “antes da sentença final”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 569"
+ },
+ {
+   "id": "cpp-m08-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 571 do Código de Processo Penal estabelece o momento em que as nulidades devem ser arguidas. Assinale a alternativa INCORRETA.",
+   "options": [
+     "As nulidades da instrução criminal dos processos da competência do júri devem ser arguidas nos prazos a que se refere o art. 406.",
+     "As ocorridas posteriormente à pronúncia devem ser arguidas logo depois de anunciado o julgamento e apregoadas as partes.",
+     "As verificadas após a decisão da primeira instância devem ser arguidas nas razões de recurso ou logo depois de anunciado o julgamento do recurso e apregoadas as partes.",
+     "As nulidades do julgamento em plenário, em audiência ou em sessão do tribunal devem ser arguidas logo depois de ocorrerem.",
+     "As nulidades do julgamento em plenário, em audiência ou em sessão do tribunal devem ser arguidas no prazo de cinco dias contados da data da sessão."
+   ],
+   "answer": 4,
+   "explanation": "A alternativa E é a incorreta. O art. 571, VIII, diz que as nulidades “do julgamento em plenário, em audiência ou em sessão do tribunal” serão arguidas “logo depois de ocorrerem”, e não em prazo de cinco dias. As demais reproduzem o artigo: o inciso I manda arguir as nulidades da instrução dos processos do júri “nos prazos a que se refere o art. 406”; o inciso V trata das “ocorridas posteriormente à pronúncia”, que devem ser arguidas “logo depois de anunciado o julgamento e apregoadas as partes”; e o inciso VII diz que, “se verificadas após a decisão da primeira instância”, a arguição se faz “nas razões de recurso ou logo depois de anunciado o julgamento do recurso e apregoadas as partes”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 571, I, V, VII e VIII"
+ },
+ {
+   "id": "cpp-m08-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre as causas de nulidade enumeradas no art. 564 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Nos crimes que deixam vestígios, a falta do exame de corpo de delito gera nulidade em qualquer hipótese, inclusive quando os vestígios tiverem desaparecido.",
+     "Nos crimes que deixam vestígios, a falta do exame de corpo de delito gera nulidade, ressalvado o disposto no art. 167.",
+     "A nulidade ocorre por incompetência ou suspeição do juiz, mas não por suborno, que é matéria exclusiva de responsabilidade penal.",
+     "Ocorre nulidade pela falta de citação do réu para ver-se processar, mas não pela falta de seu interrogatório, ainda que ele esteja presente.",
+     "A ilegitimidade de parte só constitui causa de nulidade quando se tratar de ação penal de iniciativa privada."
+   ],
+   "answer": 1,
+   "explanation": "O art. 564, III, “b”, prevê a nulidade por falta do “exame do corpo de delito nos crimes que deixam vestígios, ressalvado o disposto no Art. 167”, que permite à prova testemunhal suprir a falta quando os vestígios tiverem desaparecido. A alternativa A ignora essa ressalva. A C erra porque o inciso I fala em nulidade “por incompetência, suspeição ou suborno do juiz”, incluindo o suborno. A D erra porque a alínea “e” arrola, entre as fórmulas cuja falta gera nulidade, tanto “a citação do réu para ver-se processar” quanto “o seu interrogatório, quando presente”. A E restringe indevidamente o inciso II, que fala em nulidade “por ilegitimidade de parte”, sem limitá-la à ação privada.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 564, I, II e III, “b” e “e”, e art. 167"
+ },
+ {
+   "id": "cpp-m08-autoral-15",
+   "origem": "autoral-ia",
+   "q": "De acordo com o art. 564, III, do Código de Processo Penal, ocorre nulidade por falta das fórmulas ou dos termos indicados. Julgue os itens:\n\nI. A citação do réu para ver-se processar, o seu interrogatório, quando presente, e os prazos concedidos à acusação e à defesa.\nII. A acusação e a defesa, na sessão de julgamento.\nIII. O interrogatório do réu, ainda que ausente.\nIV. No Supremo Tribunal Federal e nos Tribunais de Apelação, o quorum legal para o julgamento.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "I, II e IV.",
+     "I, III e IV.",
+     "II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos os itens I, II e IV, que correspondem às alíneas “e”, “l” e “p” do inciso III do art. 564: a nulidade ocorre por falta de “a citação do réu para ver-se processar, o seu interrogatório, quando presente, e os prazos concedidos à acusação e à defesa”, de “a acusação e a defesa, na sessão de julgamento” e de “no Supremo Tribunal Federal e nos Tribunais de Apelação, o quorum legal para o julgamento”. O item III está errado porque o texto da alínea “e” exige o interrogatório “quando presente” o réu; a lei não o exige do réu ausente, então a sua falta nessa situação não é causa de nulidade por esse dispositivo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 564, III, “e”, “l” e “p”"
+ },
+ {
+   "id": "cpp-m08-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Com relação às nulidades previstas no art. 564 do Código de Processo Penal, em especial as ligadas ao Tribunal do Júri, assinale a alternativa correta.",
+   "options": [
+     "Ocorre nulidade pela falta da presença de pelo menos 21 jurados para a constituição do júri.",
+     "Ocorre nulidade pela falta de quesitos, mas não pela deficiência dos quesitos ou pela contradição entre as respostas, que são meras irregularidades.",
+     "Ocorre nulidade pela falta de sorteio dos jurados do conselho de sentença em número legal, mas não pela falta de sua incomunicabilidade.",
+     "Ocorre nulidade pela falta de recurso de ofício, mesmo nos casos em que a lei não o tenha estabelecido.",
+     "Ocorre nulidade por deficiência dos quesitos ou das suas respostas, e por contradição entre estas."
+   ],
+   "answer": 4,
+   "explanation": "O parágrafo único do art. 564 diz que “ocorrerá ainda a nulidade, por deficiência dos quesitos ou das suas respostas, e contradição entre estas”. A alternativa A erra no número: a alínea “i” do inciso III exige “a presença pelo menos de 15 jurados para a constituição do júri”. A B contraria o parágrafo único, que prevê nulidade também por deficiência e contradição. A C erra porque a alínea “j” liga as duas exigências: “o sorteio dos jurados do conselho de sentença em número legal e sua incomunicabilidade”. A D contraria a alínea “n”, que só trata do recurso de ofício “nos casos em que a lei o tenha estabelecido”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 564, III, “i”, “j” e “n”, e parágrafo único"
+ },
+ {
+   "id": "cpp-m08-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa que contém hipótese expressamente prevista no art. 564 do Código de Processo Penal como causa de nulidade.",
+   "options": [
+     "Decisão carente de fundamentação.",
+     "Denúncia que não contenha pedido expresso de condenação do acusado.",
+     "Ausência de interrogatório do investigado na fase policial.",
+     "Falta de defensor constituído, ainda que lhe tenha sido nomeado defensor dativo.",
+     "Falta de intimação do ofendido para a data da audiência de instrução."
+   ],
+   "answer": 0,
+   "explanation": "O inciso V do art. 564, incluído em 2019, diz que a nulidade ocorrerá “em decorrência de decisão carente de fundamentação”. As demais alternativas descrevem situações que não constam do rol do artigo: o inciso III, “a”, exige a denúncia ou queixa, mas não um pedido expresso de condenação; o interrogatório de que trata a alínea “e” é o do processo, “quando presente”, e não o da fase policial; o inciso III, “c”, trata da “nomeação de defensor ao réu presente, que o não tiver”, de modo que a nomeação de dativo supre a falta de constituído; e nenhum inciso prevê nulidade pela falta de intimação do ofendido para a audiência.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 564, V, e art. 564, III, “a”, “c” e “e”"
+ },
+ {
+   "id": "cpp-m08-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a nulidade por falta de intervenção do Ministério Público, prevista no art. 564, III, “d”, do Código de Processo Penal, julgue os itens:\n\nI. Há nulidade pela falta de intervenção do Ministério Público em todos os termos da ação por ele intentada.\nII. Há nulidade pela falta de intervenção do Ministério Público nos termos da ação intentada pela parte ofendida, quando se tratar de crime de ação pública.\nIII. Há nulidade pela falta de intervenção do Ministério Público em todos os termos de qualquer ação penal, inclusive nos crimes de ação exclusivamente privada.\nIV. Essa nulidade se considera sanada se não for arguida em tempo oportuno, de acordo com o art. 571.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "I, III e IV.",
+     "I, II e IV.",
+     "II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos os itens I, II e IV. A alínea “d” do inciso III do art. 564 prevê a nulidade por falta de “a intervenção do Ministério Público em todos os termos da ação por ele intentada e nos da intentada pela parte ofendida, quando se tratar de crime de ação pública”; e o art. 572, I, diz que as nulidades do art. 564, III, “d”, “considerar-se-ão sanadas” se “não forem argüidas, em tempo oportuno, de acordo com o disposto no artigo anterior”. O item III está errado, pois a lei restringe a regra ao “crime de ação pública”, não alcançando a ação exclusivamente privada.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 564, III, “d”, e art. 572, I"
+ },
+ {
+   "id": "cpp-m08-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Ainda sobre o art. 564, III, do Código de Processo Penal, julgue os itens quanto às hipóteses de nulidade por falta de fórmula ou termo:\n\nI. A denúncia ou a queixa e a representação.\nII. Nos processos de contravenções penais, a portaria ou o auto de prisão em flagrante.\nIII. A nomeação de defensor ao réu presente, que o não tiver, ou ao ausente.\nIV. A intimação das partes para ciência de qualquer despacho, inclusive os de mero expediente.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I, II e III.",
+     "I, III e IV.",
+     "II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Os itens I, II e III correspondem às alíneas “a” e “c” do inciso III do art. 564: há nulidade por falta de “a denúncia ou a queixa e a representação e, nos processos de contravenções penais, a portaria ou o auto de prisão em flagrante” e de “a nomeação de defensor ao réu presente, que o não tiver, ou ao ausente”. O item IV está errado, pois a alínea “o” trata da “intimação, nas condições estabelecidas pela lei, para ciência de sentenças e despachos de que caiba recurso”, e não da intimação de qualquer despacho, como os de mero expediente, dos quais não cabe recurso.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 564, III, “a”, “c” e “o”"
+ },
+ {
+   "id": "cpp-m08-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Quanto às alíneas “m”, “n”, “o” e “p” do inciso III do art. 564 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "A falta da sentença é causa de nulidade.",
+     "A falta do recurso de ofício gera nulidade mesmo nos casos em que a lei não o tenha estabelecido.",
+     "A falta da intimação, nas condições estabelecidas pela lei, para ciência de sentenças e despachos de que caiba recurso, é causa de nulidade.",
+     "A falta do recurso de ofício, nos casos em que a lei o tenha estabelecido, é causa de nulidade.",
+     "No Supremo Tribunal Federal e nos Tribunais de Apelação, a falta do quorum legal para o julgamento é causa de nulidade."
+   ],
+   "answer": 1,
+   "explanation": "A alternativa B é a incorreta. A alínea “n” do inciso III do art. 564 só prevê a nulidade por falta do recurso de ofício “nos casos em que a lei o tenha estabelecido”; não há nulidade onde a lei não impõe o recurso. As demais reproduzem o texto: a alínea “m” arrola “a sentença”; a alínea “o” trata de “a intimação, nas condições estabelecidas pela lei, para ciência de sentenças e despachos de que caiba recurso”; e a alínea “p” exige, “no Supremo Tribunal Federal e nos Tribunais de Apelação, o quorum legal para o julgamento”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 564, III, “m”, “n”, “o” e “p”"
  }
 ];

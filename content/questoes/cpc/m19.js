@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 22 da Lei 9.868/1999 (Lei da ADI e da ADC) diz que a decisão sobre a constitucionalidade \"somente será tomada se presentes na sessão pelo menos oito Ministros\", e o art. 23 diz que se proclama a constitucionalidade ou a inconstitucionalidade se num ou noutro sentido \"se tiver manifestado pelo menos seis Ministros\". O art. 27 diz que a modulação dos efeitos depende da \"maioria de dois terços de seus membros\". O art. 102, I, \"a\", da Constituição Federal diz que cabe ao STF julgar a ADI de lei ou ato normativo federal ou estadual e a ADC de lei ou ato normativo federal; lei municipal não é objeto de ADI no STF, e a ADC não alcança lei estadual. O art. 14, III, da mesma lei diz que a inicial da ADC deve indicar a existência de controvérsia judicial relevante. Por fim, o art. 4º, § 1º, da Lei 9.882/1999 (Lei da ADPF) diz que não se admite ADPF quando houver outro meio eficaz de sanar a lesividade (subsidiariedade).",
   "lawRef": "Lei 9.868/1999 (Lei da ADI e da ADC), arts. 14, III, 22, 23 e 27; Lei 9.882/1999 (Lei da ADPF), art. 4º, § 1º; Constituição Federal, art. 102, I, \"a\""
+ },
+ {
+   "id": "cpc-m19-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Na Lei da Ação Civil Pública (Lei 7.347/1985), o art. 9º trata do arquivamento do inquérito civil. Julgue os itens.\n\nI. Esgotadas as diligências, convencido o órgão do Ministério Público da inexistência de fundamento para a ação, promoverá o arquivamento fundamentadamente.\nII. Os autos arquivados serão remetidos ao Conselho Superior do Ministério Público no prazo de 3 dias, sob pena de falta grave.\nIII. Até a sessão em que o Conselho Superior homologue ou rejeite o arquivamento, as associações legitimadas podem apresentar razões escritas ou documentos.\nIV. Deixando o Conselho Superior de homologar o arquivamento, devolverá os autos ao mesmo órgão para que ajuíze a ação.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e IV.",
+     "apenas I, II e III.",
+     "apenas I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 9º diz que, convencido da “inexistência de fundamento para a propositura da ação civil”, o órgão do Ministério Público “promoverá o arquivamento dos autos do inquérito civil ou das peças informativas, fazendo-o fundamentadamente” (caput); que os autos serão remetidos “sob pena de se incorrer em falta grave, no prazo de 3 (três) dias, ao Conselho Superior do Ministério Público” (§ 1º); e que, até a homologação ou rejeição, “poderão as associações legitimadas apresentar razões escritas ou documentos” (§ 2º). O item IV é falso: pelo § 4º, deixando o Conselho de homologar, “designará, desde logo, outro órgão do Ministério Público para o ajuizamento da ação”.",
+   "lawRef": "Lei 7.347/1985 (Lei da Ação Civil Pública), art. 9º, caput e §§ 1º, 2º e 4º"
+ },
+ {
+   "id": "cpc-m19-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo a Lei da Ação Civil Pública (Lei 7.347/1985), a respeito da liminar e da multa cominada na ação, assinale a alternativa correta.",
+   "options": [
+     "A liminar só pode ser concedida após justificação prévia, sendo vedada a concessão sem a oitiva do réu.",
+     "O agravo contra a decisão do presidente do tribunal que suspende a liminar deve ser interposto no prazo de 15 dias.",
+     "A multa cominada liminarmente só passa a ser devida a partir do trânsito em julgado da decisão favorável ao autor.",
+     "Havendo condenação em dinheiro, a indenização reverterá ao autor da ação, salvo se este for o Ministério Público.",
+     "A multa cominada liminarmente só é exigível após o trânsito em julgado favorável ao autor, mas é devida desde o descumprimento."
+   ],
+   "answer": 4,
+   "explanation": "O art. 12, § 2º, diz: “A multa cominada liminarmente só será exigível do réu após o trânsito em julgado da decisão favorável ao autor, mas será devida desde o dia em que se houver configurado o descumprimento”. Por isso erra a alternativa que só a considera devida após o trânsito. O caput do art. 12 diz que o juiz poderá conceder mandado liminar “com ou sem justificação prévia”. O § 1º diz que, da decisão do presidente do tribunal que suspender a liminar, “caberá agravo para uma das turmas julgadoras, no prazo de 5 (cinco) dias”. E o art. 13 diz que a indenização “reverterá a um fundo”, e não ao autor.",
+   "lawRef": "Lei 7.347/1985 (Lei da Ação Civil Pública), arts. 12, caput e §§ 1º e 2º, e 13"
+ },
+ {
+   "id": "cpc-m19-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 82 do Código de Defesa do Consumidor (Lei 8.078/1990), são legitimados concorrentemente para a defesa coletiva dos interesses e direitos protegidos pelo código, entre outros, os indicados nos itens abaixo. Julgue-os.\n\nI. O Ministério Público.\nII. Qualquer cidadão, individualmente, na qualidade de substituto processual dos consumidores.\nIII. As entidades e órgãos da Administração Pública, direta ou indireta, ainda que sem personalidade jurídica, especificamente destinados à defesa dos interesses e direitos protegidos pelo código.\nIV. As associações constituídas há pelo menos um ano, desde que haja autorização assemblear específica.\n\nEstão corretos:",
+   "options": [
+     "apenas I e II.",
+     "apenas I e III.",
+     "apenas II e IV.",
+     "apenas I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 82 diz que são legitimados concorrentemente “o Ministério Público” (I) e “as entidades e órgãos da Administração Pública, direta ou indireta, ainda que sem personalidade jurídica, especificamente destinados à defesa dos interesses e direitos protegidos por este código” (III). O cidadão individual não consta do rol (item II falso). E, quanto às associações (inciso IV), o texto exige constituição legal “há pelo menos um ano” e, no fim, diz “dispensada a autorização assemblear”; logo, o item IV, que exige autorização assemblear específica, está errado. O § 1º ainda permite ao juiz dispensar o requisito da pré-constituição quando haja manifesto interesse social.",
+   "lawRef": "Lei 8.078/1990 (Código de Defesa do Consumidor), art. 82, I, III e IV, e § 1º"
+ },
+ {
+   "id": "cpc-m19-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a liquidação e a execução na ação coletiva para a defesa de interesses individuais homogêneos, nos termos dos arts. 95 a 100 do Código de Defesa do Consumidor, assinale a alternativa INCORRETA.",
+   "options": [
+     "Passados dois anos sem habilitação de interessados suficientes, os legitimados podem promover a liquidação e a execução.",
+     "Em caso de procedência do pedido, a condenação será genérica, fixando a responsabilidade do réu pelos danos causados.",
+     "A liquidação e a execução podem ser promovidas pela vítima e seus sucessores, assim como pelos legitimados do art. 82.",
+     "A execução coletiva far-se-á com base em certidão das sentenças de liquidação, da qual constará se houve ou não trânsito em julgado.",
+     "No concurso entre a condenação da Lei 7.347/1985 e as indenizações por prejuízos individuais do mesmo evento, estas terão preferência."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta troca o prazo. O art. 100 diz: “Decorrido o prazo de um ano sem habilitação de interessados em número compatível com a gravidade do dano, poderão os legitimados do art. 82 promover a liquidação e execução da indenização devida”, e o parágrafo único diz que o produto “reverterá para o fundo criado pela Lei n.º 7.347”. As demais repetem o código: art. 95 (“a condenação será genérica, fixando a responsabilidade do réu pelos danos causados”), art. 97, art. 98, § 1º (“certidão das sentenças de liquidação, da qual deverá constar a ocorrência ou não do trânsito em julgado”) e art. 99 (as indenizações individuais “terão preferência no pagamento”).",
+   "lawRef": "Lei 8.078/1990 (Código de Defesa do Consumidor), arts. 95, 97, 98, § 1º, 99 e 100"
+ },
+ {
+   "id": "cpc-m19-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a medida cautelar na ação direta de inconstitucionalidade (arts. 10 e 11 da Lei 9.868/1999 (Lei da ADI e da ADC)), assinale a alternativa correta.",
+   "options": [
+     "É concedida por maioria de dois terços dos membros do Tribunal, após audiência, em 5 dias, dos órgãos ou autoridades de que emanou a norma.",
+     "Dotada de eficácia contra todos, é concedida, como regra, com efeito ex tunc, salvo se o Tribunal entender que deva ser ex nunc.",
+     "Concedida a cautelar, não se torna aplicável a legislação anterior acaso existente, vedada manifestação do Tribunal em sentido diverso.",
+     "Salvo no recesso, é concedida por maioria absoluta dos membros do Tribunal, após audiência, em 5 dias, dos órgãos de que emanou a norma.",
+     "Em caso de excepcional urgência, o Tribunal só pode deferir a medida depois da audiência das autoridades, no prazo de 10 dias."
+   ],
+   "answer": 3,
+   "explanation": "O art. 10, caput, diz: “Salvo no período de recesso, a medida cautelar na ação direta será concedida por decisão da maioria absoluta dos membros do Tribunal […] após a audiência dos órgãos ou autoridades dos quais emanou a lei ou ato normativo impugnado, que deverão pronunciar-se no prazo de cinco dias”. O § 3º diz que, “em caso de excepcional urgência”, a medida pode ser deferida “sem a audiência” desses órgãos. O art. 11, § 1º, diz que a cautelar “será concedida com efeito ex nunc, salvo se o Tribunal entender que deva conceder-lhe eficácia retroativa”, e o § 2º diz que ela “torna aplicável a legislação anterior acaso existente, salvo expressa manifestação em sentido contrário”.",
+   "lawRef": "Lei 9.868/1999 (Lei da ADI e da ADC), art. 10, caput e § 3º, e art. 11, §§ 1º e 2º"
+ },
+ {
+   "id": "cpc-m19-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a sentença e os recursos no mandado de segurança, nos termos do art. 14 da Lei 12.016/2009 (Lei do Mandado de Segurança), assinale a alternativa INCORRETA.",
+   "options": [
+     "Da sentença, denegando ou concedendo o mandado, cabe apelação.",
+     "O pagamento ao servidor, em sentença concessiva, abrange também as prestações vencidas antes do ajuizamento da inicial.",
+     "Concedida a segurança, a sentença estará sujeita obrigatoriamente ao duplo grau de jurisdição.",
+     "Estende-se à autoridade coatora o direito de recorrer da sentença.",
+     "O pagamento a servidor público de prestações pecuniárias assegurado na sentença alcança as que se vencerem a contar do ajuizamento."
+   ],
+   "answer": 1,
+   "explanation": "O art. 14, § 4º, diz: “O pagamento de vencimentos e vantagens pecuniárias assegurados em sentença concessiva de mandado de segurança a servidor público da administração direta ou autárquica federal, estadual e municipal somente será efetuado relativamente às prestações que se vencerem a contar da data do ajuizamento da inicial”. Assim, a que inclui prestações anteriores está incorreta. As demais repetem o artigo: caput (“cabe apelação”), § 1º (“obrigatoriamente ao duplo grau de jurisdição”) e § 2º (“Estende-se à autoridade coatora o direito de recorrer”).",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 14, caput e §§ 1º, 2º e 4º"
+ },
+ {
+   "id": "cpc-m19-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Completa corretamente as lacunas: segundo a Lei do Habeas Data (Lei 9.507/1997), o requerimento apresentado ao órgão depositário do registro será deferido ou indeferido em ____; a decisão será comunicada ao requerente em ____; e, constatada a inexatidão do dado, a retificação será feita em, no máximo, ____ após a entrada do requerimento.",
+   "options": [
+     "24 horas; 48 horas; 10 dias.",
+     "48 horas; 24 horas; 15 dias.",
+     "5 dias; 24 horas; 10 dias.",
+     "72 horas; 24 horas; 5 dias.",
+     "48 horas; 24 horas; 10 dias."
+   ],
+   "answer": 4,
+   "explanation": "O art. 2º diz: “O requerimento será apresentado ao órgão ou entidade depositária do registro ou banco de dados e será deferido ou indeferido no prazo de quarenta e oito horas”, e o parágrafo único diz: “A decisão será comunicada ao requerente em vinte e quatro horas”. O art. 4º, § 1º, diz: “Feita a retificação em, no máximo, dez dias após a entrada do requerimento, a entidade ou órgão depositário do registro ou da informação dará ciência ao interessado”. As demais alternativas invertem ou trocam algum desses prazos. O prazo de 15 dias aparece no art. 8º, parágrafo único, II, que trata da prova de decurso sem decisão para a petição inicial.",
+   "lawRef": "Lei 9.507/1997 (Lei do Habeas Data), art. 2º, caput e parágrafo único, e art. 4º, § 1º"
+ },
+ {
+   "id": "cpc-m19-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o processamento da petição inicial no mandado de injunção, segundo a Lei 13.300/2016 (Lei do Mandado de Injunção), assinale a alternativa correta.",
+   "options": [
+     "A inicial é indeferida se a impetração for manifestamente incabível ou improcedente, e da decisão do relator cabe agravo em 5 dias.",
+     "Recebida a inicial, o impetrado é notificado para prestar informações no prazo de 15 dias, sob pena de revelia.",
+     "Findo o prazo das informações, o Ministério Público será ouvido e opinará em 5 dias, após o que os autos irão conclusos.",
+     "O relator não pode indeferir a inicial, que só pode ser rejeitada por decisão do órgão colegiado competente.",
+     "Da decisão do relator que indeferir a inicial cabe agravo, no prazo de 15 dias, ao órgão colegiado competente."
+   ],
+   "answer": 0,
+   "explanation": "O art. 6º diz: “A petição inicial será desde logo indeferida quando a impetração for manifestamente incabível ou manifestamente improcedente”, e o parágrafo único diz: “Da decisão de relator que indeferir a petição inicial, caberá agravo, em 5 (cinco) dias, para o órgão colegiado competente”. O art. 5º, I, fixa para as informações o prazo de “10 (dez) dias”, sem falar em revelia, e o art. 7º diz que o Ministério Público “opinará em 10 (dez) dias”. Portanto, as alternativas com 15 dias, 5 dias para o parecer ou vedação ao indeferimento pelo relator trocam o texto da lei.",
+   "lawRef": "Lei 13.300/2016 (Lei do Mandado de Injunção), arts. 5º, I, 6º, caput e parágrafo único, e 7º"
+ },
+ {
+   "id": "cpc-m19-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Na Lei da Ação Popular (Lei 4.717/1965), o art. 6º trata dos sujeitos passivos. Assinale a alternativa INCORRETA.",
+   "options": [
+     "A ação será proposta contra as entidades do art. 1º, contra quem tiver autorizado, aprovado, ratificado ou praticado o ato, e contra os beneficiários diretos.",
+     "Se não houver benefício direto do ato lesivo, ou se for ele indeterminado ou desconhecido, a ação será proposta somente contra as outras pessoas indicadas.",
+     "A pessoa jurídica cujo ato seja impugnado pode abster-se de contestar ou atuar ao lado do autor, se isso for útil ao interesse público.",
+     "O Ministério Público acompanhará a ação e, se a pessoa jurídica se abstiver de contestar, poderá assumir a defesa do ato impugnado.",
+     "É facultado a qualquer cidadão habilitar-se como litisconsorte ou assistente do autor da ação popular."
+   ],
+   "answer": 3,
+   "explanation": "O art. 6º, § 4º, diz que o Ministério Público acompanhará a ação, cabendo-lhe “apressar a produção da prova e promover a responsabilidade, civil ou criminal, dos que nela incidirem, sendo-lhe vedado, em qualquer hipótese, assumir a defesa do ato impugnado ou dos seus autores”. Por isso a alternativa incorreta é a que permite essa assunção. As demais seguem o texto: caput, § 1º, § 3º (a pessoa jurídica “poderá abster-se de contestar o pedido, ou poderá atuar ao lado do autor, desde que isso se afigure útil ao interesse público”) e § 5º (“É facultado a qualquer cidadão habilitar-se como litisconsorte ou assistente do autor da ação popular”).",
+   "lawRef": "Lei 4.717/1965 (Lei da Ação Popular), art. 6º, caput e §§ 1º, 3º, 4º e 5º"
+ },
+ {
+   "id": "cpc-m19-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Completa corretamente as lacunas: na arguição de descumprimento de preceito fundamental (Lei 9.882/1999), o relator pode ouvir os órgãos responsáveis pelo ato, o Advogado-Geral da União ou o Procurador-Geral da República no prazo comum de ____; apreciado o pedido de liminar, solicita informações às autoridades responsáveis no prazo de ____; e o Ministério Público, nas arguições que não houver formulado, tem vista do processo por ____ após o prazo das informações.",
+   "options": [
+     "10 dias; 5 dias; 5 dias.",
+     "5 dias; 10 dias; 15 dias.",
+     "5 dias; 10 dias; 5 dias.",
+     "3 dias; 10 dias; 5 dias.",
+     "5 dias; 30 dias; 10 dias."
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, § 2º, diz que o relator poderá ouvir os órgãos ou autoridades responsáveis, “bem como o Advogado-Geral da União ou o Procurador-Geral da República, no prazo comum de cinco dias”. O art. 6º diz: “Apreciado o pedido de liminar, o relator solicitará as informações às autoridades responsáveis pela prática do ato questionado, no prazo de dez dias”. E o art. 7º, parágrafo único, diz que o Ministério Público, “nas argüições que não houver formulado, terá vista do processo, por cinco dias, após o decurso do prazo para informações”. As outras combinações trocam um ou mais desses prazos.",
+   "lawRef": "Lei 9.882/1999 (Lei da ADPF), art. 5º, § 2º, art. 6º, caput, e art. 7º, parágrafo único"
  }
 ];

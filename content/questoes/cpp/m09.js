@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 798 do Código de Processo Penal (Decreto-Lei 3.689/1941) diz que todos os prazos são contínuos e peremptórios, não se interrompendo por férias, domingo ou feriado. O art. 219 do CPC diz que, na contagem de prazo em dias, estabelecido por lei ou pelo juiz, computam-se somente os dias úteis, mas essa regra pertence ao regime do processo civil. O processo penal tem disciplina própria: o CPC só pode ser usado como integração se houver lacuna real e a norma for compatível com o sistema, nos termos do art. 3º do CPP, que diz que a lei processual penal admitirá interpretação extensiva e aplicação analógica, bem como o suplemento dos princípios gerais de direito. Não há lacuna quanto ao modo de contar prazos penais. A alternativa A erra ao atribuir ao art. 15 do CPC uma aplicação ao processo penal: esse artigo diz que o CPC se aplica supletiva e subsidiariamente na ausência de normas que regulem processos eleitorais, trabalhistas ou administrativos. A B pressupõe uma revogação tácita que não existe. A C erra ao negar toda integração. A E estende para os outros prazos o que já é incabível para a apelação.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), arts. 3º e 798; CPC (Código de Processo Civil, Lei 13.105/2015), arts. 15 e 219"
+ },
+ {
+   "id": "cpp-m09-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a publicidade e o local de realização das audiências, sessões e atos processuais, previstos no art. 792 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Os atos processuais são sempre públicos, não podendo o juiz limitar o acesso do público nem mesmo diante de risco de escândalo ou perturbação da ordem.",
+     "Havendo risco de escândalo, inconveniente grave ou perturbação da ordem, somente o tribunal, câmara ou turma pode determinar o ato a portas fechadas, e nunca o juiz singular.",
+     "O ato só pode ser realizado a portas fechadas a requerimento da parte ou do Ministério Público, não podendo o juiz determiná-lo de ofício.",
+     "Realizado o ato a portas fechadas, fica vedada a presença de qualquer pessoa, inclusive as partes, seus defensores e os serventuários da justiça.",
+     "Em regra públicos e realizados nas sedes dos juízos e tribunais, os atos podem, em caso de necessidade, realizar-se na residência do juiz ou em outra casa por ele designada."
+   ],
+   "answer": 4,
+   "explanation": "O art. 792 diz que as audiências, sessões e atos processuais serão, em regra, públicos e se realizarão nas sedes dos juízos e tribunais, e o § 2º acrescenta que, “em caso de necessidade, poderão realizar-se na residência do juiz, ou em outra casa por ele especialmente designada”. A alternativa A ignora o § 1º, que autoriza a restrição quando puder resultar “escândalo, inconveniente grave ou perigo de perturbação da ordem”. A B erra ao limitar a medida ao tribunal: o § 1º fala em “o juiz, ou o tribunal, câmara, ou turma”. A C erra ao excluir a atuação de ofício, pois o texto diz “de ofício ou a requerimento da parte ou do Ministério Público”. A D erra porque o § 1º fala em “limitando o número de pessoas que possam estar presentes”, e não em proibir toda e qualquer presença.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 792, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpp-m09-autoral-12",
+   "origem": "autoral-ia",
+   "q": "A respeito do comportamento nas audiências e sessões, disciplinado nos arts. 793 a 796 do Código de Processo Penal, julgue os itens:\n\nI. Nas audiências e sessões, advogados, partes, escrivães e espectadores poderão estar sentados, mas todos se levantarão quando se dirigirem aos juízes ou quando estes se levantarem para qualquer ato do processo.\nII. Nos atos da instrução criminal, perante os juízes singulares, os advogados poderão requerer sentados.\nIII. Os espectadores não poderão manifestar-se, e o juiz ou presidente fará retirar da sala os desobedientes, que, em caso de resistência, serão presos e autuados.\nIV. Se o réu se portar inconvenientemente, os atos de instrução ou julgamento ficam suspensos até que ele se retrate perante o juiz.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I, II e III.",
+     "I, III e IV.",
+     "II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Os itens I, II e III reproduzem a lei. O art. 793 diz que “os advogados, as partes, os escrivães e os espectadores poderão estar sentados”, mas “todos, porém, se levantarão quando se dirigirem aos juízes ou quando estes se levantarem para qualquer ato do processo”, e o parágrafo único permite que, nos atos da instrução perante juízes singulares, “os advogados poderão requerer sentados”. O art. 795 diz que os espectadores “não poderão manifestar-se” e que, em caso de resistência, os desobedientes “serão presos e autuados”. O item IV está errado: o art. 796 diz que, se o réu se portar inconvenientemente, “os atos de instrução ou julgamento prosseguirão com a assistência do defensor”, sem suspensão.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 793, caput e parágrafo único, 795 e 796"
+ },
+ {
+   "id": "cpp-m09-autoral-13",
+   "origem": "autoral-ia",
+   "q": "No que se refere à polícia das audiências e das sessões, nos termos do art. 794 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Compete aos respectivos juízes ou ao presidente do tribunal, câmara ou turma, que podem requisitar força pública, a qual ficará à sua disposição.",
+     "Compete à autoridade policial do local, que atuará mediante requisição do juiz sempre que for necessário manter a ordem durante o ato processual.",
+     "Compete ao juiz nas audiências de instrução e ao Ministério Público nas sessões de julgamento colegiado, cada qual no âmbito de sua atuação.",
+     "Compete aos juízes, que poderão requisitar força pública, a qual permanecerá sob comando da autoridade policial responsável pela segurança do fórum.",
+     "Compete somente ao presidente do tribunal, câmara ou turma, não se estendendo ao juiz singular, que depende de autorização da corregedoria."
+   ],
+   "answer": 0,
+   "explanation": "O art. 794 diz que “a polícia das audiências e das sessões compete aos respectivos juízes ou ao presidente do tribunal, câmara, ou turma, que poderão determinar o que for conveniente à manutenção da ordem. Para tal fim, requisitarão força pública, que ficará exclusivamente à sua disposição”. As alternativas B e C atribuem a competência a quem a lei não a confere (a autoridade policial e o Ministério Público). A D erra ao dizer que a força pública fica sob comando da autoridade policial, quando a lei a coloca “exclusivamente à sua disposição”. A E exclui o juiz singular e cria uma exigência de autorização inexistente no texto.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 794"
+ },
+ {
+   "id": "cpp-m09-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre os dias e a forma de realização dos atos processuais penais, nos termos dos arts. 792 e 797 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "As sessões de julgamento não serão marcadas para domingo ou dia feriado.",
+     "Excetuadas as sessões de julgamento, os demais atos do processo poderão ser praticados em período de férias, em domingos e dias feriados.",
+     "Os julgamentos iniciados em dia útil não se interromperão pela superveniência de feriado ou domingo.",
+     "Os atos do processo, exceto as sessões de julgamento, não podem ser praticados em período de férias, mas podem sê-lo em domingos e feriados.",
+     "Se da publicidade do ato puder resultar escândalo, inconveniente grave ou perigo de perturbação da ordem, o juiz poderá determinar que ele se realize a portas fechadas."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa D é a incorreta. O art. 797 diz que, “excetuadas as sessões de julgamento, que não serão marcadas para domingo ou dia feriado, os demais atos do processo poderão ser praticados em período de férias, em domingos e dias feriados”; portanto, as férias não impedem a prática dos atos. As demais reproduzem a lei: a A e a B repetem o início do art. 797, a C reproduz a sua parte final (“os julgamentos iniciados em dia útil não se interromperão pela superveniência de feriado ou domingo”) e a E corresponde ao § 1º do art. 792, que permite ao juiz determinar o ato “a portas fechadas” se da publicidade puder resultar “escândalo, inconveniente grave ou perigo de perturbação da ordem”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 792, § 1º, e art. 797"
+ },
+ {
+   "id": "cpp-m09-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Quanto às regras gerais sobre prazos no Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Os prazos correm em cartório, são contínuos e peremptórios e se interrompem por férias, domingo ou dia feriado, voltando a correr por inteiro após o término do impedimento.",
+     "Os prazos correm em cartório e são contínuos e peremptórios; não correm se houver impedimento do juiz, força maior ou obstáculo judicial oposto pela parte contrária.",
+     "Os prazos correm em cartório, são sucessivos e dilatórios, podendo as partes prorrogá-los livremente por petição conjunta, desde que o juiz não se oponha.",
+     "Os prazos deixam de correr se houver impedimento do juiz ou força maior, mas não se houver obstáculo judicial oposto pela parte contrária.",
+     "Os prazos correm em cartório e são contínuos e peremptórios, não se interrompendo por férias, mas se interrompendo aos domingos e feriados."
+   ],
+   "answer": 1,
+   "explanation": "O art. 798 diz que “todos os prazos correrão em cartório e serão contínuos e peremptórios, não se interrompendo por férias, domingo ou dia feriado”, e o § 4º diz que “não correrão os prazos, se houver impedimento do juiz, força maior, ou obstáculo judicial oposto pela parte contrária”. A alternativa A erra ao afirmar que os prazos se interrompem por férias, domingo ou feriado. A C troca a natureza dos prazos (sucessivos e dilatórios) e cria uma prorrogação por acordo que a lei não prevê. A D exclui o obstáculo judicial oposto pela parte contrária, que o § 4º inclui. A E erra ao dizer que os prazos se interrompem aos domingos e feriados, quando o caput afirma o contrário.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 798, caput e § 4º"
+ },
+ {
+   "id": "cpp-m09-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a certificação do fim dos prazos e o início de sua contagem, previstos nos §§ 2º e 5º do art. 798 do Código de Processo Penal, julgue os itens:\n\nI. A terminação dos prazos será certificada nos autos pelo escrivão, mas o prazo será considerado findo, ainda que omitida a certidão, se feita a prova do dia em que começou a correr.\nII. Salvo os casos expressos, os prazos correrão da audiência ou sessão em que for proferida a decisão, se a ela estiver presente a parte.\nIII. Salvo os casos expressos, os prazos correrão do dia em que a parte tiver ciência informal da sentença ou despacho, ainda que sem manifestação nos autos.\nIV. Salvo os casos expressos, os prazos correrão da intimação.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "I, II e IV.",
+     "I, III e IV.",
+     "II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos os itens I, II e IV. O § 2º do art. 798 diz que a terminação dos prazos será certificada pelo escrivão, mas “será, porém, considerado findo o prazo, ainda que omitida aquela formalidade, se feita a prova do dia em que começou a correr”. O § 5º diz que, salvo os casos expressos, os prazos correrão “da intimação” (alínea “a”) e “da audiência ou sessão em que for proferida a decisão, se a ela estiver presente a parte” (alínea “b”). O item III está errado porque a alínea “c” exige que a parte “manifestar nos autos ciência inequívoca da sentença ou despacho”; a ciência informal, sem manifestação nos autos, não faz o prazo correr.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 798, §§ 2º e 5º, “a”, “b” e “c”"
+ },
+ {
+   "id": "cpp-m09-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre as consequências do retardamento dos prazos por juízes e membros do Ministério Público, dispostas nos arts. 801 e 802 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Perdem metade dos vencimentos correspondentes a cada dia excedido, e a contagem do tempo de serviço para promoção e aposentadoria não sofre qualquer redução em razão do atraso.",
+     "Perdem tantos dias de vencimentos quantos forem os excedidos, e na contagem do tempo de serviço para promoção e aposentadoria a perda será do triplo.",
+     "Perdem tantos dias de vencimentos quantos forem os excedidos, aplicando-se a sanção apenas aos juízes, e não aos órgãos do Ministério Público.",
+     "Perdem tantos dias de vencimentos quantos forem os excedidos, e o desconto só é feito se houver requerimento de qualquer interessado dirigido ao escrivão do processo ou ao secretário do tribunal.",
+     "Perdem tantos dias de vencimentos quantos forem os excedidos, e na contagem do tempo de serviço para promoção e aposentadoria a perda será do dobro dos dias excedidos."
+   ],
+   "answer": 4,
+   "explanation": "O art. 801 diz que, findos os prazos, “os juízes e os órgãos do Ministério Público, responsáveis pelo retardamento, perderão tantos dias de vencimentos quantos forem os excedidos. Na contagem do tempo de serviço, para o efeito de promoção e aposentadoria, a perda será do dobro dos dias excedidos”. A alternativa A inventa a perda de metade dos vencimentos e afasta a perda de tempo de serviço. A B troca “dobro” por “triplo”. A C exclui o Ministério Público, que o artigo inclui expressamente. A D contraria o art. 802, pelo qual o escrivão ou o secretário do tribunal remetem a certidão às repartições “de ofício, ou a requerimento de qualquer interessado”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 801 e 802"
+ },
+ {
+   "id": "cpp-m09-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a guarda dos autos, as custas e os serventuários, nos termos dos arts. 800, § 4º, e 803 a 808 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "Salvo nos casos expressos em lei, a retirada de autos do cartório, em confiança, é permitida ao advogado mediante recibo.",
+     "As custas serão contadas e cobradas de acordo com os regulamentos expedidos pela União e pelos Estados.",
+     "A sentença ou o acórdão que julgar a ação, qualquer incidente ou recurso condenará nas custas o vencido.",
+     "Na falta ou impedimento do escrivão e seu substituto, servirá pessoa idônea, nomeada pela autoridade, perante quem prestará compromisso.",
+     "O escrivão que não enviar os autos ao juiz ou ao Ministério Público no dia em que assinar o termo de conclusão ou de vista sofre a sanção do art. 799."
+   ],
+   "answer": 0,
+   "explanation": "A alternativa A é a incorreta. O art. 803 diz que, “salvo nos casos expressos em lei, é proibida a retirada de autos do cartório, ainda que em confiança, sob pena de responsabilidade do escrivão”; não há autorização geral para o advogado. As demais reproduzem a lei: o art. 805 manda cobrar as custas “de acordo com os regulamentos expedidos pela União e pelos Estados”; o art. 804 diz que a sentença ou o acórdão “condenará nas custas o vencido”; o art. 808 prevê que, na falta do escrivão e seu substituto, “servirá pessoa idônea, nomeada pela autoridade, perante quem prestará compromisso”; e o art. 800, § 4º, sujeita o escrivão que não enviar os autos no dia do termo de conclusão ou de vista “à sanção estabelecida no art. 799”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 800, § 4º, e arts. 803, 804, 805 e 808"
+ },
+ {
+   "id": "cpp-m09-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o pagamento das custas e seus efeitos, previstos nos arts. 806 e 807 do Código de Processo Penal, julgue os itens:\n\nI. Salvo o caso do art. 32, nas ações intentadas mediante queixa, nenhum ato ou diligência se realiza sem que seja depositada em cartório a importância das custas.\nII. Nenhum ato requerido no interesse da defesa será realizado sem o prévio pagamento das custas, ainda que o acusado seja pobre.\nIII. A falta do pagamento das custas, nos prazos fixados em lei ou marcados pelo juiz, importa renúncia à diligência requerida ou deserção do recurso interposto.\nIV. A exigência de custas não obsta a faculdade do juiz de determinar de ofício a inquirição de testemunhas ou outras diligências.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "I, III e IV.",
+     "II e III.",
+     "II, III e IV.",
+     "I, II e IV."
+   ],
+   "answer": 1,
+   "explanation": "Estão corretos os itens I, III e IV. O art. 806, caput, diz que, “salvo o caso do art. 32, nas ações intentadas mediante queixa, nenhum ato ou diligência se realizará, sem que seja depositada em cartório a importância das custas”; o § 2º diz que a falta do pagamento “importará renúncia à diligência requerida ou deserção do recurso interposto”; e o art. 807 preserva “faculdade atribuída ao juiz de determinar de ofício inquirição de testemunhas ou outras diligências”. O item II está errado: o § 1º exige o prévio pagamento para atos requeridos no interesse da defesa, mas “salvo se o acusado for pobre”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 806, caput e §§ 1º e 2º, e 807"
+ },
+ {
+   "id": "cpp-m09-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a suspensão do curso do prazo processual entre 20 de dezembro e 20 de janeiro, prevista no art. 798-A do Código de Processo Penal, julgue os itens:\n\nI. Durante esse período, fica vedada a realização de audiências e de sessões de julgamento, salvo nas hipóteses dos incisos I, II e III do caput.\nII. A suspensão não alcança os processos que envolvam réus presos, nos processos vinculados a essas prisões.\nIII. A exceção para as medidas consideradas urgentes depende de requerimento do Ministério Público.\nIV. A suspensão não se aplica aos procedimentos regidos pela Lei 11.340/2006 (Lei Maria da Penha).\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "I, III e IV.",
+     "I, II e IV.",
+     "II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos os itens I, II e IV. O parágrafo único do art. 798-A diz que, nesse período, “fica vedada a realização de audiências e de sessões de julgamento, salvo nas hipóteses dos incisos I, II e III do caput”; o inciso I exclui da suspensão os casos “que envolvam réus presos, nos processos vinculados a essas prisões”; e o inciso II exclui os “procedimentos regidos pela Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha)”. O item III está errado: o inciso III fala em “medidas consideradas urgentes, mediante despacho fundamentado do juízo competente”, e não em requerimento do Ministério Público.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 798-A, caput, I, II, III e parágrafo único"
  }
 ];

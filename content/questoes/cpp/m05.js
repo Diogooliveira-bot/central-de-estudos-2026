@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 275 do CPP (Código de Processo Penal) diz que o perito, ainda quando não oficial, estará sujeito à disciplina judiciária, e o art. 280 diz que é extensivo aos peritos, no que lhes for aplicável, o disposto sobre suspeição dos juízes. A alternativa A contraria o art. 276, que diz que as partes não intervirão na nomeação do perito. A B ignora o art. 281, que equipara os intérpretes aos peritos para todos os efeitos. A D esbarra no art. 278, que diz que, no não comparecimento do perito sem justa causa, a autoridade poderá determinar sua condução. A E erra porque o art. 279, II, proíbe de ser perito quem tiver prestado depoimento no processo ou opinado anteriormente sobre o objeto da perícia. Lembre que perito, auxiliar do juízo, não se confunde com o assistente técnico, indicado pela parte.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), arts. 275, 276, 278, 279, II, 280 e 281"
+ },
+ {
+   "id": "cpp-m05-autoral-11",
+   "origem": "autoral-ia",
+   "q": "O art. 255 do Código de Processo Penal trata do impedimento ou da suspeição decorrente de parentesco por afinidade. Quanto aos efeitos da dissolução do casamento que lhe deu causa, o dispositivo estabelece que:",
+   "options": [
+     "o impedimento ou a suspeição cessa em qualquer caso, inclusive havendo descendentes do casamento dissolvido, sem nenhuma exceção prevista em lei, e em relação a todos os parentes",
+     "o impedimento ou a suspeição subsiste sempre, pois o vínculo de afinidade em linha reta é perpétuo e não se extingue com a dissolução do casamento, em hipótese alguma",
+     "o impedimento ou a suspeição cessa, salvo sobrevindo descendentes, e não subsiste nenhuma restrição ao exercício da jurisdição se o casamento for dissolvido sem descendentes",
+     "o impedimento ou a suspeição cessa apenas se o casamento for dissolvido por divórcio, e não pela morte do cônjuge que lhe deu causa, caso em que o vínculo permanece para todos os efeitos",
+     "o impedimento ou a suspeição cessa, salvo sobrevindo descendentes, mas não funcionará como juiz o sogro, o padrasto, o cunhado, o genro ou enteado de quem for parte"
+   ],
+   "answer": 4,
+   "explanation": "O art. 255 do CPP diz que o impedimento ou a suspeição por afinidade “cessará pela dissolução do casamento que lhe tiver dado causa, salvo sobrevindo descendentes; mas, ainda que dissolvido o casamento sem descendentes, não funcionará como juiz o sogro, o padrasto, o cunhado, o genro ou enteado de quem for parte no processo”. Assim, a regra geral é a cessação, com a ressalva dos descendentes, e há uma lista de parentes por afinidade que continuam impedidos de julgar mesmo sem descendentes; as demais alternativas ignoram essa lista ou criam distinção entre divórcio e morte que o texto não faz.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 255"
+ },
+ {
+   "id": "cpp-m05-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre as hipóteses de suspeição do juiz, previstas no art. 254 do Código de Processo Penal.\nI. É suspeito o juiz que, ele próprio, seu cônjuge, ascendente ou descendente estiver respondendo a processo por fato análogo, sobre cujo caráter criminoso haja controvérsia.\nII. É suspeito o juiz que tiver funcionado como juiz de outra instância, pronunciando-se, de fato ou de direito, sobre a questão.\nIII. É suspeito o juiz que tiver aconselhado qualquer das partes.\nIV. É suspeito o juiz que for sócio, acionista ou administrador de sociedade interessada no processo.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos I, III e IV, que reproduzem os incisos II, IV e VI do art. 254 do CPP: o juiz se dará por suspeito “se ele, seu cônjuge, ascendente ou descendente, estiver respondendo a processo por fato análogo, sobre cujo caráter criminoso haja controvérsia”, “se tiver aconselhado qualquer das partes” e “se for sócio, acionista ou administrador de sociedade interessada no processo”. O item II erra: ter funcionado “como juiz de outra instância, pronunciando-se, de fato ou de direito, sobre a questão” é hipótese de impedimento (art. 252, III), e não de suspeição.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 254, II, IV e VI"
+ },
+ {
+   "id": "cpp-m05-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre o acusado e seu defensor, nos arts. 261 a 264 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "O acusado que não for pobre terá os honorários do defensor dativo pagos pelo Estado, que os cobrará depois do vencido.",
+     "Nenhum acusado, ainda que ausente ou foragido, será processado ou julgado sem defensor.",
+     "Ao acusado menor dar-se-á curador.",
+     "Se o acusado não tiver defensor, ser-lhe-á nomeado um pelo juiz, ressalvado o seu direito de, a todo tempo, nomear outro de sua confiança.",
+     "Salvo motivo relevante, os advogados e solicitadores serão obrigados, sob pena de multa, a prestar seu patrocínio aos acusados, quando nomeados pelo juiz."
+   ],
+   "answer": 0,
+   "explanation": "O art. 263, parágrafo único, do CPP diz que “o acusado, que não for pobre, será obrigado a pagar os honorários do defensor dativo, arbitrados pelo juiz”; o pagamento pelo Estado, com cobrança posterior, não consta do texto, e por isso a primeira alternativa é a incorreta. As demais reproduzem o art. 261 (“nenhum acusado, ainda que ausente ou foragido, será processado ou julgado sem defensor”), o art. 262 (“ao acusado menor dar-se-á curador”), o art. 263, caput (nomeação pelo juiz, “ressalvado o seu direito de, a todo tempo, nomear outro de sua confiança”) e o art. 264 (obrigação de patrocínio dos advogados nomeados pelo juiz, “salvo motivo relevante”).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 261 a 264"
+ },
+ {
+   "id": "cpp-m05-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Em ação penal, o acusado é preso sem documentos e se recusa a declarar seu nome, mas há certeza de que se trata da pessoa que praticou o fato. Segundo o art. 259 do Código de Processo Penal:",
+   "options": [
+     "a ação penal ficará suspensa até que o acusado seja identificado com o verdadeiro nome, retomando-se então o curso do processo, com nova citação e nova audiência",
+     "a ação penal terá curso normal, mas a retificação da qualificação só será possível até o recebimento da denúncia pelo juiz, ficando precluso o direito de retificá-la depois disso",
+     "a ação penal terá curso normal, mas a descoberta da qualificação verdadeira invalida os atos anteriores praticados com o nome incorreto, que deverão ser repetidos pelo juiz",
+     "a falta de identificação não retardará a ação penal, se certa a identidade física, e a qualificação será retificada por termo nos autos, sem prejuízo dos atos precedentes",
+     "a ação penal terá curso normal, e a retificação da qualificação dependerá de nova citação do acusado e de nova audiência de instrução, sob pena de nulidade"
+   ],
+   "answer": 3,
+   "explanation": "O art. 259 do CPP diz que “a impossibilidade de identificação do acusado com o seu verdadeiro nome ou outros qualificativos não retardará a ação penal, quando certa a identidade física”, e que, “a qualquer tempo, no curso do processo, do julgamento ou da execução da sentença, se for descoberta a sua qualificação, far-se-á a retificação, por termo, nos autos, sem prejuízo da validade dos atos precedentes”. O que importa é a identidade física; a retificação pode ocorrer a qualquer tempo, inclusive na execução, e não invalida os atos anteriores.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 259"
+ },
+ {
+   "id": "cpp-m05-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre o defensor no processo penal, conforme o art. 265 do Código de Processo Penal.\nI. O defensor não poderá abandonar o processo sem justo motivo, previamente comunicado ao juiz, sob pena de responder por infração disciplinar perante o órgão correicional competente.\nII. O defensor poderá abandonar o processo sem comunicar o juiz, desde que haja justo motivo, bastando comunicá-lo ao acusado.\nIII. Em caso de abandono, o acusado será intimado para constituir novo defensor, se assim o quiser, e, na hipótese de não ser localizado, deverá ser nomeado defensor público ou advogado dativo.\nIV. Em caso de abandono, o juiz nomeará desde logo defensor dativo, sem necessidade de intimar o acusado para constituir novo defensor.\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "I e III, apenas.",
+     "II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 1,
+   "explanation": "Estão corretos I e III. O art. 265, caput, do CPP diz que “o defensor não poderá abandonar o processo sem justo motivo, previamente comunicado ao juiz, sob pena de responder por infração disciplinar perante o órgão correicional competente”, e o § 3º diz que, no abandono, “o acusado será intimado para constituir novo defensor, se assim o quiser, e, na hipótese de não ser localizado, deverá ser nomeado defensor público ou advogado dativo”. O item II erra porque a comunicação prévia é ao juiz; o IV erra porque a nomeação é subsidiária, depois da intimação do acusado.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 265, caput e § 3º"
+ },
+ {
+   "id": "cpp-m05-autoral-16",
+   "origem": "autoral-ia",
+   "q": "O art. 271 do Código de Processo Penal permite ao assistente do Ministério Público propor meios de prova. Quanto às provas propostas pelo assistente, o § 1º do mesmo artigo estabelece que:",
+   "options": [
+     "o juiz, ouvido o Ministério Público, decidirá acerca da realização das provas propostas",
+     "o juiz as realizará obrigatoriamente, por se tratar de direito do assistente",
+     "o Ministério Público decidirá sobre a realização, ficando o juiz vinculado à sua decisão",
+     "o juiz decidirá acerca da realização, ouvido o acusado, sem manifestação do Ministério Público",
+     "o juiz as indeferirá sempre que o Ministério Público delas discordar, sem fundamentação"
+   ],
+   "answer": 0,
+   "explanation": "O art. 271 do CPP diz que ao assistente será permitido “propor meios de prova, requerer perguntas às testemunhas, aditar o libelo e os articulados, participar do debate oral e arrazoar os recursos”, e o § 1º diz: “O juiz, ouvido o Ministério Público, decidirá acerca da realização das provas propostas pelo assistente”. A decisão é do juiz, após ouvir o Ministério Público; a lei não obriga a realização das provas, não transfere a decisão ao Ministério Público nem a condiciona à oitiva do acusado.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 271, caput e § 1º"
+ },
+ {
+   "id": "cpp-m05-autoral-17",
+   "origem": "autoral-ia",
+   "q": "O art. 277 do Código de Processo Penal prevê multa ao perito nomeado pela autoridade que não aceitar o encargo sem escusa atendível. Segundo o parágrafo único, incorrerá na mesma multa o perito que, sem justa causa, provada imediatamente, praticar uma série de condutas. Assinale a alternativa INCORRETA, que NÃO traz uma dessas condutas.",
+   "options": [
+     "Deixar de acudir à intimação ou ao chamado da autoridade.",
+     "Não comparecer no dia e local designados para o exame.",
+     "Não dar o laudo nos prazos estabelecidos.",
+     "Emitir laudo divergente da conclusão do assistente técnico da parte.",
+     "Concorrer para que a perícia não seja feita nos prazos estabelecidos."
+   ],
+   "answer": 3,
+   "explanation": "O art. 277, parágrafo único, do CPP diz que incorrerá na mesma multa o perito que, sem justa causa, provada imediatamente: “a) deixar de acudir à intimação ou ao chamado da autoridade; b) não comparecer no dia e local designados para o exame; c) não der o laudo, ou concorrer para que a perícia não seja feita, nos prazos estabelecidos”. Emitir laudo com conclusão divergente da de assistente técnico não é conduta prevista: a lei pune a omissão e o atraso, e não o conteúdo da conclusão.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 277, parágrafo único, a a c"
+ },
+ {
+   "id": "cpp-m05-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Julgue as afirmativas sobre o juiz, a defesa e os auxiliares da justiça, conforme o Código de Processo Penal.\nI. Ao juiz incumbirá prover à regularidade do processo e manter a ordem no curso dos respectivos atos, podendo, para tal fim, requisitar a força pública (art. 251).\nII. Nos juízos coletivos, não poderão servir no mesmo processo os juízes que forem entre si parentes, consanguíneos ou afins, em linha reta ou colateral até o quarto grau, inclusive (art. 253).\nIII. Os parentes do juiz poderão funcionar como defensores, desde que não sejam seus ascendentes ou descendentes (art. 267).\nIV. As prescrições sobre suspeição dos juízes estendem-se aos serventuários e funcionários da justiça, no que lhes for aplicável (art. 274).\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II, III e IV, apenas.",
+     "I e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II e III, apenas."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos I (art. 251: o juiz pode “requisitar a força pública”) e IV (art. 274: as prescrições sobre suspeição “estendem-se aos serventuários e funcionários da justiça, no que lhes for aplicável”). O item II erra no grau: o art. 253 fala em parentesco “até o terceiro grau, inclusive”, e não quarto. O item III erra: o art. 267 diz que, “nos termos do art. 252, não funcionarão como defensores os parentes do juiz”, sem a ressalva de ascendentes e descendentes.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 251, 253, 267 e 274"
+ },
+ {
+   "id": "cpp-m05-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Quanto aos honorários do advogado indicado para patrocinar causa de juridicamente necessitado, no caso de impossibilidade da Defensoria Pública no local da prestação do serviço, o art. 22, § 1º, do Estatuto da Advocacia e da OAB (Lei 8.906/1994) assegura-lhe direito a honorários:",
+   "options": [
+     "fixados pelo Conselho Federal da OAB, segundo tabela nacional, e pagos pela parte contrária",
+     "fixados pelo juiz, segundo tabela organizada pelo Conselho Seccional da OAB, e pagos pelo próprio assistido, ainda que pobre",
+     "fixados pela Defensoria Pública do Estado mais próximo e pagos pelo Estado",
+     "fixados em valor único previsto em lei federal e pagos pela Ordem dos Advogados do Brasil",
+     "fixados pelo juiz, segundo tabela organizada pelo Conselho Seccional da OAB, e pagos pelo Estado"
+   ],
+   "answer": 4,
+   "explanation": "O art. 22, § 1º, da Lei 8.906/1994 (Estatuto da Advocacia) diz que “o advogado, quando indicado para patrocinar causa de juridicamente necessitado, no caso de impossibilidade da Defensoria Pública no local da prestação de serviço, tem direito aos honorários fixados pelo juiz, segundo tabela organizada pelo Conselho Seccional da OAB, e pagos pelo Estado”. Quem fixa é o juiz, a tabela é do Conselho Seccional (e não do Conselho Federal), quem paga é o Estado (e não a parte contrária, o assistido pobre ou a OAB).",
+   "lawRef": "Lei 8.906/1994 (Estatuto da Advocacia e da OAB), art. 22, § 1º"
+ },
+ {
+   "id": "cpp-m05-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Quanto ao adiamento de audiência por impedimento do defensor, previsto no art. 265, §§ 1º e 2º, do Código de Processo Penal, é correto afirmar que:",
+   "options": [
+     "incumbe ao defensor provar o impedimento até 24 horas antes da audiência; não o fazendo, o juiz nomeará defensor substituto apenas para o efeito do ato, sem adiar a audiência",
+     "incumbe ao defensor provar o impedimento até a abertura da audiência; não o fazendo, o juiz não determinará o adiamento de ato algum, nomeando defensor substituto, ainda que só para o ato",
+     "a audiência será sempre adiada quando o defensor comunicar o impedimento, independentemente de prova do motivo apresentada ao juiz",
+     "incumbe ao defensor provar o impedimento até o encerramento da audiência, que será adiada e o defensor, substituído em definitivo por defensor dativo",
+     "o adiamento depende de concordância do Ministério Público, ainda que o defensor prove o motivo justificado, por se tratar de ato de iniciativa da acusação"
+   ],
+   "answer": 1,
+   "explanation": "O art. 265, § 1º, do CPP diz que “a audiência poderá ser adiada se, por motivo justificado, o defensor não puder comparecer”, e o § 2º diz que “incumbe ao defensor provar o impedimento até a abertura da audiência. Não o fazendo, o juiz não determinará o adiamento de ato algum do processo, devendo nomear defensor substituto, ainda que provisoriamente ou só para o efeito do ato”. O marco é a abertura da audiência (não 24 horas antes nem o encerramento), a prova é exigida, e a lei não condiciona o adiamento à concordância do Ministério Público.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 265, §§ 1º e 2º"
  }
 ];

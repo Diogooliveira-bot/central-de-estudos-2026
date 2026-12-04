@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 0,
   "explanation": "O art. 570 do Código de Processo Penal (Decreto-Lei 3.689/1941) diz que a falta ou a nulidade da citação, da intimação ou da notificação estará sanada desde que o interessado compareça antes de o ato consumar-se, embora declare que o faz para o único fim de arguí-la. O mesmo artigo diz que o juiz ordenará, todavia, a suspensão ou o adiamento do ato quando reconhecer que a irregularidade poderia prejudicar direito da parte. O que sana o vício é o comparecimento, ainda que só para alegar a nulidade; a proteção contra o prejuízo está na suspensão ou adiamento do ato. A alternativa B ignora a parte final do artigo, que prevê o saneamento mesmo com a declaração de que se comparece só para arguir o vício. A C erra ao afirmar que o réu perde o direito de se defender, pois o juiz deve adiar o ato se houver prejuízo. A D exige comparecimento posterior ao ato, quando a lei exige antes de consumado. A E exige o que a lei não exige (constituição de advogado) e impõe o adiamento sempre.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), art. 570 (sanação de vício de citação ou intimação)"
+ },
+ {
+   "id": "cpp-m10-autoral-11",
+   "origem": "autoral-ia",
+   "q": "O art. 352 do Código de Processo Penal enumera o que o mandado de citação deve indicar. Assinale a alternativa que apresenta elemento que NÃO consta dessa enumeração legal.",
+   "options": [
+     "O nome do juiz que ordenou a citação, com a indicação da vara.",
+     "O nome do querelante, nas ações iniciadas por queixa.",
+     "A qualificação da vítima.",
+     "A residência do réu, se for conhecida pelo juízo.",
+     "A subscrição do escrivão e a rubrica do juiz."
+   ],
+   "answer": 2,
+   "explanation": "O art. 352 diz que o mandado de citação indicará: o nome do juiz; “o nome do querelante nas ações iniciadas por queixa”; o nome do réu ou, se desconhecido, seus sinais característicos; “a residência do réu, se for conhecida”; o fim para que é feita a citação; o juízo, o lugar, o dia e a hora em que o réu deverá comparecer; e “a subscrição do escrivão e a rubrica do juiz”. Não há, entre os requisitos, a qualificação da vítima nem o seu endereço. Por isso a alternativa C é a que não integra o rol legal, e todas as demais correspondem a incisos do artigo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 352, I a VII"
+ },
+ {
+   "id": "cpp-m10-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Quanto à devolução da carta precatória de citação e à diligência do juízo deprecado, assinale a alternativa correta, nos termos do art. 355 do Código de Processo Penal.",
+   "options": [
+     "A precatória será devolvida ao juiz deprecante mediante traslado, depois de lançado o “cumpra-se” e de feita a citação pelo juiz deprecado, por edital.",
+     "Verificado que o réu está em território de outro juiz, o juiz deprecado devolve a precatória ao deprecante para que expeça nova carta ao juízo correto, mesmo havendo tempo.",
+     "Certificado pelo oficial de justiça que o réu se oculta para não ser citado, a precatória fica em cartório até o fim do prazo para nova tentativa de citação.",
+     "A precatória indicará apenas o juiz deprecado e a sede de sua jurisdição, sendo dispensada a menção ao juiz deprecante, que é o juiz da causa e já consta dos autos.",
+     "A precatória será devolvida ao juiz deprecante independentemente de traslado, depois de lançado o “cumpra-se” e de feita a citação por mandado do juiz deprecado."
+   ],
+   "answer": 4,
+   "explanation": "O caput do art. 355 diz que “a precatória será devolvida ao juiz deprecante, independentemente de traslado, depois de lançado o ‘cumpra-se’ e de feita a citação por mandado do juiz deprecado”. A alternativa A inclui o traslado, que a lei dispensa. A B contraria o § 1º, pelo qual, verificado que o réu se encontra em território de outro juiz, “a este remeterá o juiz deprecado os autos para efetivação da diligência, desde que haja tempo”. A C contraria o § 2º: se o oficial certificar que o réu se oculta, “a precatória será imediatamente devolvida, para o fim previsto no art. 362”. A D contraria o art. 354, I e II, que exige a indicação do juiz deprecado e do deprecante e da sede da jurisdição de um e de outro.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 354, I e II, e 355, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpp-m10-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a citação por mandado, regulada nos arts. 351 e 357 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "A citação inicial far-se-á por mandado quando o réu estiver no território sujeito à jurisdição do juiz que a houver ordenado.",
+     "O oficial fica dispensado de ler o mandado ao citando quando este receber a contrafé e declarar conhecer a acusação.",
+     "O oficial declara, na certidão, a entrega da contrafé e a sua aceitação ou recusa.",
+     "Na contrafé entregue ao citando se mencionarão o dia e a hora da citação.",
+     "A leitura do mandado ao citando pelo oficial é um dos requisitos da citação por mandado."
+   ],
+   "answer": 1,
+   "explanation": "A alternativa B é a incorreta. O art. 357, I, exige “leitura do mandado ao citando pelo oficial e entrega da contrafé”, sem criar dispensa de leitura. As demais reproduzem a lei: o art. 351 diz que a citação inicial far-se-á por mandado “quando o réu estiver no território sujeito à jurisdição do juiz que a houver ordenado”; o art. 357, II, exige a “declaração do oficial, na certidão, da entrega da contrafé, e sua aceitação ou recusa”; e o inciso I manda mencionar na contrafé “dia e hora da citação”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 351 e art. 357, I e II"
+ },
+ {
+   "id": "cpp-m10-autoral-14",
+   "origem": "autoral-ia",
+   "q": "A respeito da citação de militares e de funcionários públicos, previstas nos arts. 358 e 359 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "O militar é citado por intermédio do chefe do respectivo serviço; o dia designado para o funcionário público comparecer como acusado é notificado a ele e ao chefe de sua repartição.",
+     "O militar é citado por mandado, comunicando-se depois o ato ao comandante da corporação, enquanto o funcionário público é citado apenas por intermédio do chefe da repartição.",
+     "O militar é citado por intermédio do comandante-geral da corporação, sem necessidade de comunicação ao funcionário público, que é citado por mandado comum.",
+     "O militar é citado por intermédio do chefe do respectivo serviço, e o dia designado para o funcionário público comparecer é notificado somente ao chefe de sua repartição.",
+     "O militar e o funcionário público são citados por mandado, sendo facultativa a comunicação do ato ao chefe do serviço ou da repartição a que pertençam."
+   ],
+   "answer": 0,
+   "explanation": "O art. 358 diz que “a citação do militar far-se-á por intermédio do chefe do respectivo serviço”, e o art. 359 diz que “o dia designado para funcionário público comparecer em juízo, como acusado, será notificado assim a ele como ao chefe de sua repartição”. A alternativa B e a E retiram a intermediação do chefe do serviço na citação do militar. A C erra ao falar em comandante-geral da corporação, e não em chefe do respectivo serviço. A D erra ao limitar a notificação do funcionário ao chefe da repartição, quando o art. 359 manda notificar “assim a ele como ao chefe de sua repartição”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 358 e 359"
+ },
+ {
+   "id": "cpp-m10-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o edital de citação, previsto no art. 365 do Código de Processo Penal, julgue os itens:\n\nI. O edital indicará o nome do juiz que a determinar.\nII. O edital indicará o nome do réu ou, se não for conhecido, os seus sinais característicos, bem como sua residência e profissão, se constarem do processo.\nIII. O prazo do edital será contado do dia da publicação na imprensa, se houver, ou da sua afixação.\nIV. O edital será afixado à porta do edifício do juízo e publicado pela imprensa, onde houver, dispensada a certificação da afixação pelo oficial.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I, III e IV.",
+     "I, II e III.",
+     "II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Os itens I, II e III reproduzem o art. 365: o edital indicará “o nome do juiz que a determinar” (I), “o nome do réu, ou, se não for conhecido, os seus sinais característicos, bem como sua residência e profissão, se constarem do processo” (II) e “o prazo, que será contado do dia da publicação do edital na imprensa, se houver, ou da sua afixação” (V). O item IV está errado porque o parágrafo único manda afixar o edital à porta do edifício do juízo e publicá-lo pela imprensa, onde houver, “devendo a afixação ser certificada pelo oficial que a tiver feito e a publicação provada por exemplar do jornal ou certidão do escrivão”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 365, I, II, V e parágrafo único"
+ },
+ {
+   "id": "cpp-m10-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa correta quanto à forma de citação do réu que se encontra fora do território da jurisdição do juiz processante ou em legação estrangeira, conforme os arts. 353 e 369 do Código de Processo Penal.",
+   "options": [
+     "O réu que estiver em legação estrangeira será citado por precatória expedida ao juiz da capital do Estado em que a legação estiver sediada, por intermédio do cônsul.",
+     "Estando o réu fora do território da jurisdição do juiz, será citado mediante precatória; nas legações estrangeiras, mediante carta rogatória.",
+     "Estando o réu fora do território da jurisdição do juiz processante, será citado por edital desde logo, dispensada a expedição de precatória ao juízo local.",
+     "As citações em legações estrangeiras serão feitas por mandado do juiz da causa, por intermédio do chefe da respectiva missão diplomática no país.",
+     "Estando o réu fora do território da jurisdição do juiz, será citado por carta rogatória, e as citações em legações estrangeiras, mediante precatória."
+   ],
+   "answer": 1,
+   "explanation": "O art. 353 diz que, “quando o réu estiver fora do território da jurisdição do juiz processante, será citado mediante precatória”, e o art. 369 diz que “as citações que houverem de ser feitas em legações estrangeiras serão efetuadas mediante carta rogatória”. A alternativa A troca a rogatória por precatória. A C antecipa o edital, que só cabe se o réu não for encontrado (art. 361). A D inventa a citação por mandado por intermédio do chefe da missão diplomática. A E inverte os instrumentos: a precatória serve para o réu fora da jurisdição do juiz, e a rogatória, para as legações estrangeiras.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 353 e 369"
+ },
+ {
+   "id": "cpp-m10-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Quanto às intimações no processo penal, assinale a alternativa correta, nos termos do art. 370 do Código de Processo Penal.",
+   "options": [
+     "A intimação do defensor constituído, do advogado do querelante e do assistente far-se-á sempre pessoalmente, vedada a publicação em órgão oficial da comarca.",
+     "Não havendo órgão de publicação dos atos judiciais na comarca, a intimação far-se-á exclusivamente por edital afixado na sede do juízo, com prazo de dez dias.",
+     "A intimação pessoal feita pelo escrivão não dispensa a publicação no órgão oficial, que deve incluir o nome do acusado, sob pena de nulidade do ato.",
+     "Nas intimações das testemunhas e demais pessoas que devam tomar conhecimento de qualquer ato, não se aplica o que o Código dispõe sobre as citações, por serem institutos diversos.",
+     "Não havendo órgão de publicação na comarca, a intimação far-se-á pelo escrivão, por mandado, ou via postal com comprovante de recebimento, ou por outro meio idôneo."
+   ],
+   "answer": 4,
+   "explanation": "O § 2º do art. 370 diz que, “caso não haja órgão de publicação dos atos judiciais na comarca, a intimação far-se-á diretamente pelo escrivão, por mandado, ou via postal com comprovante de recebimento, ou por qualquer outro meio idôneo”. A alternativa A contraria o § 1º, que prevê a intimação do defensor constituído, do advogado do querelante e do assistente “por publicação no órgão incumbido da publicidade dos atos judiciais da comarca”. A B exclui os meios do § 2º e cria um edital que a lei não prevê para esse caso. A C contraria o § 3º: “a intimação pessoal, feita pelo escrivão, dispensará a aplicação a que alude o § 1º”. A D contraria o caput, que manda observar, “no que for aplicável”, o disposto sobre a citação.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 370, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpp-m10-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a formação do processo e o comparecimento do acusado citado por edital, assinale a alternativa correta, nos termos do art. 363 do Código de Processo Penal.",
+   "options": [
+     "O processo terá completada a sua formação quando recebida a denúncia ou a queixa, independentemente da citação do acusado, que poderá ocorrer depois.",
+     "Não sendo encontrado o acusado, será procedida a citação com hora certa, sem possibilidade de citação por edital, ainda que ele esteja em local incerto.",
+     "O processo terá completada a sua formação quando realizada a citação; comparecendo o citado por edital, em qualquer tempo, observar-se-ão os arts. 394 e seguintes.",
+     "O acusado citado por edital que comparecer após o prazo do edital será considerado revel, sendo vedado o retorno às fases anteriores do procedimento.",
+     "Não sendo encontrado o acusado, será citado por edital, que terá o prazo de trinta dias, contado da data da expedição do edital pelo escrivão."
+   ],
+   "answer": 2,
+   "explanation": "O art. 363 diz que “o processo terá completada a sua formação quando realizada a citação do acusado”, e o § 4º acrescenta que, “comparecendo o acusado citado por edital, em qualquer tempo, o processo observará o disposto nos arts. 394 e seguintes deste Código”. A alternativa A ignora a citação como momento de formação do processo. A B contraria o § 1º: “não sendo encontrado o acusado, será procedida a citação por edital”, e não com hora certa, que é para quem se oculta (art. 362). A D contraria a expressão “em qualquer tempo” do § 4º. A E erra no prazo: o art. 361 fixa o edital em quinze dias, contado, nos termos do art. 365, V, da publicação na imprensa ou da afixação.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 363, caput e §§ 1º e 4º; art. 361"
+ },
+ {
+   "id": "cpp-m10-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a intimação por despacho, o adiamento da instrução e a intimação pessoal, previstos nos arts. 370, § 4º, 371 e 372 do Código de Processo Penal, julgue os itens:\n\nI. É admissível a intimação por despacho na petição em que for requerida, observado o disposto no art. 357.\nII. Adiada, por qualquer motivo, a instrução criminal, o juiz marcará desde logo, na presença das partes e testemunhas, dia e hora para seu prosseguimento, lavrando-se termo nos autos.\nIII. A intimação do Ministério Público e do defensor nomeado será pessoal.\nIV. Adiada a instrução criminal, as partes e as testemunhas serão intimadas por edital da nova data designada.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e III.",
+     "I e IV.",
+     "II e IV.",
+     "III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "Estão corretos os itens I, II e III. O art. 371 diz que “será admissível a intimação por despacho na petição em que for requerida, observado o disposto no art. 357”; o art. 372 diz que, adiada a instrução, “o juiz marcará desde logo, na presença das partes e testemunhas, dia e hora para seu prosseguimento, do que se lavrará termo nos autos”; e o § 4º do art. 370 diz que “a intimação do Ministério Público e do defensor nomeado será pessoal”. O item IV está errado: o art. 372 manda marcar a nova data desde logo, na presença das partes e testemunhas, e não prevê intimação por edital.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 370, § 4º, art. 371 e art. 372"
+ },
+ {
+   "id": "cpp-m10-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre as formas de citação do réu no Código de Processo Penal, julgue os itens:\n\nI. Se o réu não for encontrado, será citado por edital, com o prazo de 15 dias.\nII. Se o réu estiver preso, será pessoalmente citado.\nIII. Verificando que o réu se oculta para não ser citado, o oficial de justiça certificará a ocorrência e procederá à citação com hora certa.\nIV. Completada a citação com hora certa, se o acusado não comparecer, o processo ficará suspenso até que ele seja encontrado.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "III e IV.",
+     "I, II e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos os itens I, II e III. O art. 361 diz que, “se o réu não for encontrado, será citado por edital, com o prazo de 15 (quinze) dias”; o art. 360 diz que, “se o réu estiver preso, será pessoalmente citado”; e o art. 362 diz que, verificando que o réu se oculta, “o oficial de justiça certificará a ocorrência e procederá à citação com hora certa”. O item IV está errado: o parágrafo único do art. 362 diz que, completada a citação com hora certa, se o acusado não comparecer, “ser-lhe-á nomeado defensor dativo”, e não suspende o processo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 360, 361 e 362, caput e parágrafo único"
  }
 ];

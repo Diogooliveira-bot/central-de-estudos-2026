@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 334, § 4º, I, do CPC diz que a audiência não será realizada \"se ambas as partes manifestarem, expressamente, desinteresse na composição consensual\"; o § 5º diz que o autor deve indicar o desinteresse na petição inicial e o réu, \"por petição, apresentada com 10 (dez) dias de antecedência, contados da data da audiência\". Como o réu se calou, a audiência era obrigatória. O § 8º diz que \"o não comparecimento injustificado do autor ou do réu à audiência de conciliação é considerado ato atentatório à dignidade da justiça e será sancionado com multa de até dois por cento da vantagem econômica pretendida ou do valor da causa, revertida em favor da União ou do Estado\". Não há extinção por abandono, a multa não é de 10% nem revertida ao réu, e o desinteresse unilateral não isenta o faltoso. O caput diz que a audiência é marcada com antecedência mínima de 30 dias, com citação do réu pelo menos 20 dias antes.",
   "lawRef": "CPC (Lei 13.105/2015), art. 334, caput e §§ 4º, 5º e 8º"
+ },
+ {
+   "id": "cpc-m10-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a morte da parte, segundo o art. 313, § 2º, do CPC, quando não ajuizada ação de habilitação, analise as afirmativas.\n\nI. Ao tomar conhecimento da morte, o juiz determinará a suspensão do processo.\nII. Falecido o réu, o autor será intimado para promover a citação do espólio, do sucessor ou dos herdeiros, no prazo que o juiz designar, de no mínimo 2 (dois) e no máximo 6 (seis) meses.\nIII. Falecido o autor e sendo transmissível o direito em litígio, a intimação do espólio, do sucessor ou dos herdeiros se fará pelos meios de divulgação que o juiz reputar mais adequados, sob pena de extinção do processo sem resolução do mérito.\nIV. Falecido o réu, o prazo para a citação do espólio será de 15 (quinze) dias, improrrogáveis.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e III, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O art. 313, § 2º, diz que o juiz “determinará a suspensão do processo” e que, “falecido o réu, ordenará a intimação do autor para que promova a citação do respectivo espólio, de quem for o sucessor ou, se for o caso, dos herdeiros, no prazo que designar, de no mínimo 2 (dois) e no máximo 6 (seis) meses” (inciso I). No caso de morte do autor (inciso II), a intimação se faz “pelos meios de divulgação que reputar mais adequados”, sob pena de extinção sem resolução de mérito. O item IV é falso, pois o prazo de 15 dias é o do § 3º, para constituir novo mandatário.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 313, § 2º, I e II; § 3º"
+ },
+ {
+   "id": "cpc-m10-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Falece o procurador do réu, ainda que já iniciada a audiência de instrução e julgamento. Segundo o art. 313, § 3º, do CPC, o juiz:",
+   "options": [
+     "extinguirá de imediato o processo sem resolução de mérito, vedada a constituição de novo advogado.",
+     "suspenderá o processo por 1 (um) ano, aguardando a habilitação dos sucessores do advogado falecido, sem outras providências.",
+     "determinará que a parte constitua novo mandatário em 15 (quinze) dias e, findo o prazo, prosseguirá à revelia do réu.",
+     "determinará que a parte constitua novo mandatário em 30 (trinta) dias e, findo o prazo, nomeará defensor público para o ato.",
+     "anulará a audiência já iniciada e a repetirá após a constituição de novo mandatário, sem extinção nem revelia."
+   ],
+   "answer": 2,
+   "explanation": "O art. 313, § 3º, prevê: “No caso de morte do procurador de qualquer das partes, ainda que iniciada a audiência de instrução e julgamento, o juiz determinará que a parte constitua novo mandatário, no prazo de 15 (quinze) dias, ao final do qual extinguirá o processo sem resolução de mérito, se o autor não nomear novo mandatário, ou ordenará o prosseguimento do processo à revelia do réu, se falecido o procurador deste”. A consequência depende de quem perdeu o advogado: autor leva à extinção; réu, à revelia.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 313, I e § 3º"
+ },
+ {
+   "id": "cpc-m10-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 313 do CPC, suspende-se o processo em diversas hipóteses. Assinale a alternativa INCORRETA.",
+   "options": [
+     "Suspende-se o processo pela admissão de incidente de resolução de demandas repetitivas.",
+     "Suspende-se o processo pela decretação da revelia do réu, enquanto não for nomeado curador especial.",
+     "Suspende-se o processo por motivo de força maior.",
+     "Suspende-se o processo quando se discutir em juízo questão decorrente de acidentes e fatos da navegação de competência do Tribunal Marítimo.",
+     "Suspende-se o processo pela arguição de impedimento ou de suspeição."
+   ],
+   "answer": 1,
+   "explanation": "O art. 313 enumera, entre outras hipóteses: “III - pela arguição de impedimento ou de suspeição”; “IV- pela admissão de incidente de resolução de demandas repetitivas”; “VI - por motivo de força maior”; e “VII - quando se discutir em juízo questão decorrente de acidentes e fatos da navegação de competência do Tribunal Marítimo”. A decretação da revelia não consta do rol do art. 313 (que fecha com “VIII - nos demais casos que este Código regula”), e a revelia, por si só, não suspende o processo; por isso a alternativa B é a incorreta.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 313, III, IV, VI e VII"
+ },
+ {
+   "id": "cpc-m10-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o pedido, segundo o art. 322 do CPC, analise as afirmativas.\n\nI. O pedido deve ser certo.\nII. Compreendem-se no principal os juros legais, a correção monetária e as verbas de sucumbência, inclusive os honorários advocatícios.\nIII. A interpretação do pedido considerará apenas o teor literal da postulação, sendo vedado considerar o conjunto da petição.\nIV. A interpretação do pedido observará o princípio da boa-fé.\n\nEstão corretas:",
+   "options": [
+     "I e III, apenas.",
+     "II e III, apenas.",
+     "I, II e III, apenas.",
+     "I, II e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 3,
+   "explanation": "O art. 322 dispõe: “O pedido deve ser certo” (caput); “Compreendem-se no principal os juros legais, a correção monetária e as verbas de sucumbência, inclusive os honorários advocatícios” (§ 1º); e “A interpretação do pedido considerará o conjunto da postulação e observará o princípio da boa-fé” (§ 2º). O item III contraria o § 2º, pois a interpretação considera o conjunto da postulação, e não apenas o texto literal do pedido.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 322, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpc-m10-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Em ação que tem por objeto o cumprimento de obrigação em prestações sucessivas, o art. 323 do CPC dispõe que as prestações:",
+   "options": [
+     "serão consideradas incluídas no pedido e na condenação, enquanto durar a obrigação, se o devedor deixar de pagá-las ou consigná-las.",
+     "vencidas depois da propositura só integram a condenação se o autor ajuizar nova ação, sendo vedada sua inclusão no mesmo processo.",
+     "somente serão incluídas se o autor formular pedido expresso, sob pena de preclusão da pretensão às prestações vincendas.",
+     "serão incluídas na condenação até o trânsito em julgado, mesmo que o devedor as pague ou as consigne no curso do processo.",
+     "poderão ser incluídas de ofício pelo juiz, desde que haja pedido de tutela provisória formulado pelo autor na inicial."
+   ],
+   "answer": 0,
+   "explanation": "O art. 323 afirma que, nessas ações, as prestações sucessivas “serão consideradas incluídas no pedido, independentemente de declaração expressa do autor, e serão incluídas na condenação, enquanto durar a obrigação, se o devedor, no curso do processo, deixar de pagá-las ou de consigná-las”. Logo, não é preciso pedido expresso nem nova ação; e a inclusão na condenação depende do inadimplemento ou da falta de consignação no curso do processo, não ocorrendo se o devedor paga ou consigna.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 323"
+ },
+ {
+   "id": "cpc-m10-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Quando, pela lei ou pelo contrato, a escolha da prestação couber ao devedor, o art. 325, parágrafo único, do CPC dispõe que o juiz:",
+   "options": [
+     "extinguirá o processo sem resolução do mérito se o autor não tiver formulado pedido alternativo.",
+     "determinará que o autor emende a inicial em 15 (quinze) dias, para incluir o pedido alternativo.",
+     "assegurará ao devedor o direito de cumprir a prestação de um ou de outro modo, ainda que não haja pedido alternativo.",
+     "acolherá a escolha feita pelo autor, que prevalece sobre a do devedor em razão do princípio do pedido certo e determinado.",
+     "fixará a prestação de menor valor, ainda que o autor não tenha formulado pedido alternativo."
+   ],
+   "answer": 2,
+   "explanation": "O art. 325, caput, diz que o pedido será alternativo “quando, pela natureza da obrigação, o devedor puder cumprir a prestação de mais de um modo”. O parágrafo único completa: “Quando, pela lei ou pelo contrato, a escolha couber ao devedor, o juiz lhe assegurará o direito de cumprir a prestação de um ou de outro modo, ainda que o autor não tenha formulado pedido alternativo”. A lei não manda extinguir o processo, emendar a inicial ou escolher a prestação de menor valor.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 325, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m10-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 330 do CPC, a petição inicial será indeferida em determinadas hipóteses. Assinale a alternativa INCORRETA.",
+   "options": [
+     "A petição inicial será indeferida quando for inepta.",
+     "A petição inicial será indeferida quando a parte for manifestamente ilegítima.",
+     "A petição inicial será indeferida quando o autor carecer de interesse processual.",
+     "A petição inicial será indeferida quando não atendidas as prescrições dos arts. 106 e 321.",
+     "A petição inicial será indeferida quando o juízo for relativamente incompetente."
+   ],
+   "answer": 4,
+   "explanation": "O art. 330 lista: “I - for inepta; II - a parte for manifestamente ilegítima; III - o autor carecer de interesse processual; IV - não atendidas as prescrições dos arts. 106 e 321”. A incompetência relativa não está no rol e não leva ao indeferimento da inicial: o art. 64 diz que “A incompetência, absoluta ou relativa, será alegada como questão preliminar de contestação” e, no § 3º, que, acolhida a alegação, “os autos serão remetidos ao juízo competente”. O art. 65 acrescenta que a competência relativa se prorroga se o réu não a alegar.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 330, I a IV; arts. 64 e 65"
+ },
+ {
+   "id": "cpc-m10-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Indeferida a petição inicial, o autor apela. Nos termos do art. 331 do CPC:",
+   "options": [
+     "o juiz pode retratar-se em 5 (cinco) dias; se não houver retratação, mandará citar o réu para responder ao recurso.",
+     "o juiz deve retratar-se em 15 (quinze) dias; se não o fizer, remeterá os autos ao tribunal sem citar o réu.",
+     "o juiz pode retratar-se em 5 (cinco) dias; não havendo retratação, o réu será apenas intimado para contrarrazões em 15 dias.",
+     "é vedada a retratação; o réu será citado para responder ao recurso e, provido este, terá novo prazo de 15 dias.",
+     "o juiz pode retratar-se em 15 (quinze) dias; se reformada a sentença, o réu será citado para contestar de imediato."
+   ],
+   "answer": 0,
+   "explanation": "O art. 331 estabelece: “Indeferida a petição inicial, o autor poderá apelar, facultado ao juiz, no prazo de 5 (cinco) dias, retratar-se”. Pelo § 1º, “Se não houver retratação, o juiz mandará citar o réu para responder ao recurso”, e, pelo § 2º, sendo a sentença reformada, “o prazo para a contestação começará a correr da intimação do retorno dos autos, observado o disposto no art. 334”. A retratação é faculdade do juiz, e o réu é citado, não apenas intimado.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 331, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpc-m10-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a petição inicial, segundo o art. 319 do CPC, analise as afirmativas.\n\nI. Caso não disponha das informações previstas no inciso II, o autor poderá, na petição inicial, requerer ao juiz diligências necessárias a sua obtenção.\nII. A petição inicial não será indeferida pelo não atendimento ao inciso II se a obtenção das informações tornar impossível ou excessivamente oneroso o acesso à justiça.\nIII. A petição inicial indicará a opção do autor pela realização ou não de audiência de conciliação ou de mediação.\nIV. A petição inicial indicará o rol de testemunhas, com nome e qualificação, sob pena de preclusão da prova testemunhal.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e III, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "III e IV, apenas."
+   ],
+   "answer": 1,
+   "explanation": "Os itens I a III reproduzem o art. 319: § 1º (“Caso não disponha das informações previstas no inciso II, poderá o autor, na petição inicial, requerer ao juiz diligências necessárias a sua obtenção”), § 3º (não indeferimento se a obtenção das informações “tornar impossível ou excessivamente oneroso o acesso à justiça”) e inciso VII (“a opção do autor pela realização ou não de audiência de conciliação ou de mediação”). O inciso VI exige apenas a indicação das “provas com que o autor pretende demonstrar a verdade dos fatos alegados”, sem rol de testemunhas nem preclusão.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 319, VI, VII e §§ 1º e 3º"
+ },
+ {
+   "id": "cpc-m10-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Na obrigação indivisível com pluralidade de credores, aquele que não participou do processo, segundo o art. 328 do CPC:",
+   "options": [
+     "ficará impedido de receber sua parte, que será revertida aos credores que participaram do processo.",
+     "receberá sua parte integral, e as despesas do processo serão suportadas apenas pelos credores que dele participaram.",
+     "receberá sua parte somente se ajuizar ação autônoma de cobrança no prazo de 30 (trinta) dias.",
+     "receberá sua parte, deduzidas as despesas na proporção de seu crédito.",
+     "poderá ingressar no processo apenas até o saneamento, para então receber sua parte com juros."
+   ],
+   "answer": 3,
+   "explanation": "O art. 328 dispõe: “Na obrigação indivisível com pluralidade de credores, aquele que não participou do processo receberá sua parte, deduzidas as despesas na proporção de seu crédito”. O credor ausente, portanto, não perde o direito nem precisa propor nova ação, mas também não se beneficia sem custo: arca, proporcionalmente ao seu crédito, com as despesas feitas por quem conduziu o processo.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 328"
  }
 ];

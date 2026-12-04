@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 480 do CPC diz que \"o juiz determinará, de ofício ou a requerimento da parte, a realização de nova perícia quando a matéria não estiver suficientemente esclarecida\". O § 1º diz que a segunda perícia \"tem por objeto os mesmos fatos sobre os quais recaiu a primeira\", e o § 3º diz que \"a segunda perícia não substitui a primeira, cabendo ao juiz apreciar o valor de uma e de outra\". O art. 479 diz que o juiz apreciará a prova pericial conforme o art. 371, \"indicando na sentença os motivos que o levaram a considerar ou a deixar de considerar as conclusões do laudo\": não há vinculação ao laudo. Por fim, o art. 465, § 1º, diz que as partes têm 15 dias, contados da intimação do despacho de nomeação, para arguir impedimento ou suspeição do perito, indicar assistente técnico e apresentar quesitos; 5 dias é o prazo do perito para apresentar proposta de honorários e currículo (§ 2º).",
   "lawRef": "CPC (Lei 13.105/2015), arts. 465, §§ 1º e 2º, 479 e 480"
+ },
+ {
+   "id": "cpc-m12-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a distribuição do ônus da prova por convenção das partes, nos termos do art. 373, §§ 3º e 4º, do CPC, assinale a alternativa correta.",
+   "options": [
+     "A convenção só pode ser celebrada no curso do processo, sendo nula a que for firmada antes do ajuizamento da ação.",
+     "A convenção é permitida ainda que recaia sobre direito indisponível da parte, desde que seja homologada pelo juiz.",
+     "A convenção só é vedada quando recair sobre direito indisponível, não sendo limite a excessiva dificuldade para uma das partes.",
+     "A convenção pode ser celebrada antes ou durante o processo, salvo se recair sobre direito indisponível ou tornar excessivamente difícil a uma parte o exercício do direito.",
+     "A convenção depende sempre de decisão fundamentada do juiz, que deve dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído."
+   ],
+   "answer": 3,
+   "explanation": "Gabarito D. O art. 373, § 3º, admite a distribuição diversa do ônus da prova por convenção, “salvo quando: I - recair sobre direito indisponível da parte; II - tornar excessivamente difícil a uma parte o exercício do direito”, e o § 4º esclarece que ela “pode ser celebrada antes ou durante o processo”. A, B e C alteram esses limites ou o momento; E mistura a convenção com a inversão judicial do § 1º, que é a que exige decisão fundamentada.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 373, §§ 3º e 4º"
+ },
+ {
+   "id": "cpc-m12-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Com base no art. 374 do CPC, julgue os itens sobre os fatos que não dependem de prova.\n\nI. Os fatos notórios.\nII. Os fatos de que o juiz tenha conhecimento pessoal.\nIII. Os fatos em cujo favor milita presunção legal de existência ou de veracidade.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas II.",
+     "Apenas I e III.",
+     "Apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 2,
+   "explanation": "Gabarito C. O art. 374 dispensa de prova os fatos “I - notórios; II - afirmados por uma parte e confessados pela parte contrária; III - admitidos no processo como incontroversos; IV - em cujo favor milita presunção legal de existência ou de veracidade”. Os itens I e III correspondem aos incisos I e IV. O item II está errado: o conhecimento pessoal do juiz sobre o fato não consta do rol do art. 374, de modo que o fato continua dependendo de prova.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 374, I a IV"
+ },
+ {
+   "id": "cpc-m12-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Quanto à competência para a produção antecipada da prova, assinale a alternativa correta, conforme o art. 381, §§ 2º e 4º, do CPC.",
+   "options": [
+     "É do juízo do foro onde a prova deva ser produzida ou do foro de domicílio do réu; contra a União, só há competência estadual se não houver vara federal na localidade.",
+     "É exclusivamente do juízo do foro de domicílio do réu; contra a União, só há competência estadual se não houver vara federal na localidade.",
+     "É do juízo do foro onde a prova deva ser produzida ou do foro de domicílio do autor; contra a União, só há competência estadual se não houver vara federal na localidade.",
+     "É do juízo do foro onde a prova deva ser produzida ou do foro de domicílio do réu; contra a União, o juízo estadual nunca tem competência para a medida.",
+     "É do juízo do foro onde a prova deva ser produzida ou do foro de domicílio do réu; contra a União, o juízo estadual é sempre competente, havendo ou não vara federal."
+   ],
+   "answer": 0,
+   "explanation": "Gabarito A. O art. 381, § 2º, dispõe que a produção antecipada da prova “é da competência do juízo do foro onde esta deva ser produzida ou do foro de domicílio do réu”. Pelo § 4º, o juízo estadual tem competência para a medida requerida em face da União, de entidade autárquica ou de empresa pública federal “se, na localidade, não houver vara federal”. B e C trocam o foro (exclusivo do réu; domicílio do autor), D nega a competência estadual e E a admite mesmo havendo vara federal.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 381, §§ 2º e 4º"
+ },
+ {
+   "id": "cpc-m12-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre os fatos a respeito dos quais a parte não é obrigada a depor, segundo o art. 388 do CPC.",
+   "options": [
+     "Fatos criminosos ou torpes que lhe forem imputados.",
+     "Fatos a cujo respeito, por estado ou profissão, deva guardar sigilo.",
+     "Fatos acerca dos quais não possa responder sem desonra própria, de seu cônjuge, de seu companheiro ou de parente em grau sucessível.",
+     "Fatos que coloquem em perigo a vida do depoente ou das pessoas referidas no inciso III.",
+     "A disposição do art. 388 também se aplica às ações de estado e de família, nas quais a parte pode recusar-se a depor."
+   ],
+   "answer": 4,
+   "explanation": "Gabarito E (a incorreta). O art. 388 lista nos incisos I a IV os fatos criminosos ou torpes, os sujeitos a sigilo, os que causem desonra e os que ponham a vida em perigo. Mas o parágrafo único diz: “Esta disposição não se aplica às ações de estado e de família”. Logo, nessas ações a parte não pode invocar o artigo para deixar de depor, e A a D reproduzem corretamente os incisos.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 388, I a IV e parágrafo único"
+ },
+ {
+   "id": "cpc-m12-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Em relação à capacidade, ao impedimento e à suspeição das testemunhas, assinale a alternativa INCORRETA, de acordo com o art. 447 do CPC.",
+   "options": [
+     "É incapaz para depor como testemunha quem tiver menos de 16 (dezesseis) anos.",
+     "São impedidos o inimigo da parte e o seu amigo íntimo.",
+     "É impedido o cônjuge, o companheiro, o ascendente e o descendente em qualquer grau de alguma das partes, salvo se o exigir o interesse público.",
+     "É suspeito quem tiver interesse no litígio.",
+     "Sendo necessário, o juiz pode admitir o depoimento de menores, impedidos ou suspeitos, que será prestado independentemente de compromisso."
+   ],
+   "answer": 1,
+   "explanation": "Gabarito B (a incorreta). O art. 447, § 3º, define como suspeitos “o inimigo da parte ou o seu amigo íntimo” e “o que tiver interesse no litígio”; já os impedidos, no § 2º, são o cônjuge, o companheiro e parentes, “o que é parte na causa” e quem intervém em nome de uma parte. A alternativa B confunde suspeição com impedimento. As demais reproduzem o § 1º, III, o § 2º, I, o § 3º, II e os §§ 4º e 5º.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 447, §§ 1º a 5º"
+ },
+ {
+   "id": "cpc-m12-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a arguição de falsidade de documento (arts. 430 a 433 do CPC), assinale a alternativa correta.",
+   "options": [
+     "A falsidade só pode ser suscitada na contestação, ocorrendo preclusão se a parte deixar para fazê-lo em momento posterior.",
+     "A falsidade pode ser suscitada no prazo de 5 dias, contado da intimação da juntada do documento aos autos.",
+     "Uma vez arguida, a falsidade será sempre resolvida como questão principal e constará da parte dispositiva da sentença.",
+     "A falsidade deve ser suscitada na contestação, na réplica ou em 15 dias contados da intimação da juntada do documento, sendo resolvida como questão incidental, salvo requerimento de decisão como questão principal.",
+     "Ouvida a outra parte em 15 dias, o exame pericial será realizado de qualquer modo, ainda que a parte que produziu o documento concorde em retirá-lo."
+   ],
+   "answer": 3,
+   "explanation": "Gabarito D. O art. 430 manda suscitar a falsidade “na contestação, na réplica ou no prazo de 15 (quinze) dias, contado a partir da intimação da juntada do documento aos autos”, e seu parágrafo único prevê que será resolvida “como questão incidental, salvo se a parte requerer que o juiz a decida como questão principal”. O art. 432, parágrafo único, afirma que “não se procederá ao exame pericial se a parte que produziu o documento concordar em retirá-lo”, o que desmente E.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 430, caput e parágrafo único; art. 432"
+ },
+ {
+   "id": "cpc-m12-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a contradita da testemunha, assinale a alternativa correta, conforme o art. 457, §§ 1º a 3º, do CPC.",
+   "options": [
+     "A parte pode contraditar a testemunha arguindo incapacidade, impedimento ou suspeição e, se ela negar os fatos, provar a contradita com documentos ou com até 3 testemunhas, apresentadas no ato e inquiridas em separado.",
+     "A contradita deve ser apresentada por escrito no prazo de 5 dias, contado da apresentação do rol de testemunhas pela parte contrária.",
+     "Se a parte negar os fatos, poderá provar a contradita com até 5 testemunhas, que serão inquiridas em conjunto com a testemunha contraditada.",
+     "Provados ou confessados os fatos da contradita, o juiz sempre dispensará a testemunha, sendo vedado tomar-lhe o depoimento como informante.",
+     "A escusa de depor só pode ser alegada pela parte que arrolou a testemunha, não podendo a própria testemunha requerê-la ao juiz."
+   ],
+   "answer": 0,
+   "explanation": "Gabarito A. O art. 457, § 1º, permite à parte contraditar a testemunha, “arguindo-lhe a incapacidade, o impedimento ou a suspeição”, e, se ela negar os fatos, “provar a contradita com documentos ou com testemunhas, até 3 (três), apresentadas no ato e inquiridas em separado”. Pelo § 2º, provados os fatos, o juiz “dispensará a testemunha ou lhe tomará o depoimento como informante”, e, pelo § 3º, “a testemunha pode requerer ao juiz que a escuse de depor”. Assim B, C, D e E contrariam o texto.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 457, §§ 1º, 2º e 3º"
+ },
+ {
+   "id": "cpc-m12-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a substituição do perito, julgue os itens, conforme o art. 468 do CPC.\n\nI. O perito pode ser substituído quando lhe faltar conhecimento técnico ou científico.\nII. O perito substituído restituirá, no prazo de 30 dias, os valores recebidos pelo trabalho não realizado, sob pena de ficar impedido de atuar como perito judicial por 5 anos.\nIII. Não ocorrendo a restituição voluntária, a parte que adiantou os honorários poderá promover execução contra o perito, na forma dos arts. 513 e seguintes do CPC.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas II.",
+     "Apenas II e III.",
+     "Apenas III.",
+     "Apenas I e III."
+   ],
+   "answer": 4,
+   "explanation": "Gabarito E. O art. 468 admite a substituição quando “I - faltar-lhe conhecimento técnico ou científico; II - sem motivo legítimo, deixar de cumprir o encargo no prazo que lhe foi assinado” (item I correto). O § 3º autoriza a execução contra o perito conforme os arts. 513 e seguintes (item III correto). O item II erra o prazo: o § 2º diz que o perito substituído restituirá os valores “no prazo de 15 (quinze) dias”, “sob pena de ficar impedido de atuar como perito judicial pelo prazo de 5 (cinco) anos”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 468, I, II, §§ 2º e 3º"
+ },
+ {
+   "id": "cpc-m12-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o laudo e os esclarecimentos periciais, julgue os itens, conforme o art. 477 do CPC.\n\nI. O perito protocolará o laudo em juízo, no prazo fixado pelo juiz, pelo menos 20 dias antes da audiência de instrução e julgamento.\nII. As partes serão intimadas para se manifestar sobre o laudo no prazo comum de 10 dias.\nIII. O perito ou o assistente técnico será intimado por meio eletrônico, com pelo menos 10 dias de antecedência da audiência, para comparecer a ela.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas I e III.",
+     "Apenas II.",
+     "Apenas II e III.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "Gabarito B. O caput do art. 477 exige que o perito protocole o laudo “pelo menos 20 (vinte) dias antes da audiência de instrução e julgamento” (item I correto) e o § 4º determina a intimação eletrônica “com pelo menos 10 (dez) dias de antecedência da audiência” (item III correto). O item II está errado: o § 1º fixa que as partes se manifestem “no prazo comum de 15 (quinze) dias”, igual prazo para o parecer do assistente técnico.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 477, caput, §§ 1º e 4º"
+ },
+ {
+   "id": "cpc-m12-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Em relação a terceiros, considera-se datado o documento particular em hipóteses previstas no parágrafo único do art. 409 do CPC. Assinale a alternativa que traz uma dessas hipóteses.",
+   "options": [
+     "A partir do reconhecimento da firma de qualquer dos signatários por tabelião.",
+     "A partir da incapacidade civil que sobrevier a qualquer dos signatários.",
+     "A partir da impossibilidade física que sobreveio a qualquer dos signatários.",
+     "A partir da data de sua expedição por via postal ao destinatário.",
+     "A partir da autenticação da cópia do documento pelo escrivão ou chefe de secretaria."
+   ],
+   "answer": 2,
+   "explanation": "Gabarito C. O art. 409, parágrafo único, diz que, em relação a terceiros, considerar-se-á datado o documento particular “I - no dia em que foi registrado; II - desde a morte de algum dos signatários; III - a partir da impossibilidade física que sobreveio a qualquer dos signatários; IV - da sua apresentação em repartição pública ou em juízo; V - do ato ou do fato que estabeleça, de modo certo, a anterioridade da formação do documento”. A incapacidade civil, o reconhecimento de firma, a postagem e a autenticação da cópia não constam do rol.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 409, parágrafo único, I a V"
  }
 ];

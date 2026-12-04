@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 229 do CPC diz: \"Os litisconsortes que tiverem diferentes procuradores, de escritórios de advocacia distintos, terão prazos contados em dobro para todas as suas manifestações, em qualquer juízo ou tribunal, independentemente de requerimento\". O § 1º diz: \"Cessa a contagem do prazo em dobro se, havendo apenas 2 (dois) réus, é oferecida defesa por apenas um deles\", que é o caso. O § 2º diz que a regra não se aplica \"aos processos em autos eletrônicos\", o que torna errada a alternativa que nega a distinção. O benefício não depende de requerimento nem se restringe a litisconsortes assistidos pela Defensoria (que tem prazo em dobro por regra própria, o art. 186). Na mesma lógica, a Súmula 641 do STF diz que não se conta em dobro o prazo para recorrer quando só um dos litisconsortes haja sucumbido.",
   "lawRef": "CPC (Lei 13.105/2015), art. 229, caput e §§ 1º e 2º (prazo em dobro dos litisconsortes); Súmula 641 do STF"
+ },
+ {
+   "id": "cpc-m07-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre prazos e comparecimentos quando a lei ou o juiz nada dispõem, segundo o art. 218 do CPC, analise as afirmativas.\n\nI. Quando a lei for omissa, o juiz determinará os prazos em consideração à complexidade do ato.\nII. Quando a lei ou o juiz não determinar prazo, as intimações somente obrigarão a comparecimento após decorridas 48 (quarenta e oito) horas.\nIII. Inexistindo preceito legal ou prazo determinado pelo juiz, será de 10 (dez) dias o prazo para a prática de ato processual a cargo da parte.\nIV. Será considerado tempestivo o ato praticado antes do termo inicial do prazo.\n\nEstão corretas:",
+   "options": [
+     "I e III, apenas.",
+     "II e III, apenas.",
+     "I, II e III, apenas.",
+     "I, II e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 3,
+   "explanation": "O item III está errado, porque o art. 218, § 3º, fixa o prazo supletivo em 5 (cinco) dias: “Inexistindo preceito legal ou prazo determinado pelo juiz, será de 5 (cinco) dias o prazo para a prática de ato processual a cargo da parte”. Os demais conferem com o texto: § 1º (“o juiz determinará os prazos em consideração à complexidade do ato”), § 2º (“somente obrigarão a comparecimento após decorridas 48 (quarenta e oito) horas”) e § 4º (“Será considerado tempestivo o ato praticado antes do termo inicial do prazo”).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 218, §§ 1º a 4º"
+ },
+ {
+   "id": "cpc-m07-autoral-12",
+   "origem": "autoral-ia",
+   "q": "O art. 226 do CPC fixa os prazos dentro dos quais o juiz proferirá seus pronunciamentos. Assinale a alternativa que os indica corretamente.",
+   "options": [
+     "Despachos em 2 dias; decisões interlocutórias em 5 dias; sentenças em 20 dias.",
+     "Despachos em 5 dias; decisões interlocutórias em 10 dias; sentenças em 30 dias.",
+     "Despachos em 5 dias; decisões interlocutórias em 15 dias; sentenças em 30 dias.",
+     "Despachos em 10 dias; decisões interlocutórias em 20 dias; sentenças em 60 dias.",
+     "Despachos em 5 dias; decisões interlocutórias em 10 dias; sentenças em 45 dias."
+   ],
+   "answer": 1,
+   "explanation": "Segundo o art. 226, “O juiz proferirá: I - os despachos no prazo de 5 (cinco) dias; II - as decisões interlocutórias no prazo de 10 (dez) dias; III - as sentenças no prazo de 30 (trinta) dias”. As outras alternativas misturam os números: uma muda o prazo das interlocutórias para 15 dias, outra eleva o da sentença para 45 e as demais reduzem ou ampliam todos os prazos. Vale lembrar que o art. 227 permite exceder, “por igual tempo”, esses prazos quando houver motivo justificado.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 226, I a III; art. 227"
+ },
+ {
+   "id": "cpc-m07-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Em comarca de difícil transporte, o juiz pretende prorrogar os prazos processuais. Nos termos do art. 222 do CPC, é correto afirmar:",
+   "options": [
+     "A prorrogação pode chegar a até 2 (dois) meses, sendo vedado ao juiz reduzir prazos peremptórios sem anuência das partes.",
+     "A prorrogação pode chegar a até 3 (três) meses, e o juiz pode reduzir prazos peremptórios de ofício, em decisão fundamentada.",
+     "A prorrogação pode chegar a até 2 (dois) meses, limite que não pode ser excedido nem mesmo em caso de calamidade pública.",
+     "A prorrogação depende de requerimento conjunto das partes e não pode ultrapassar 30 (trinta) dias, em nenhuma hipótese.",
+     "A prorrogação pode chegar a até 6 (seis) meses, desde que haja anuência das partes e do Ministério Público."
+   ],
+   "answer": 0,
+   "explanation": "O art. 222 prevê que, onde “for difícil o transporte, o juiz poderá prorrogar os prazos por até 2 (dois) meses”. O § 1º acrescenta: “Ao juiz é vedado reduzir prazos peremptórios sem anuência das partes”. Já o § 2º permite exceder o limite de dois meses em caso de calamidade pública: “Havendo calamidade pública, o limite previsto no caput para prorrogação de prazos poderá ser excedido”. Por isso erra a alternativa que o declara intransponível, assim como as que alteram o limite ou exigem requerimento das partes.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 222, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "cpc-m07-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Intimado a devolver os autos, o advogado não os restitui. Segundo o art. 234, § 2º, do CPC, se, intimado, não devolver os autos no prazo de 3 (três) dias, ele:",
+   "options": [
+     "perderá o direito à vista fora de cartório e incorrerá em multa correspondente a um salário-mínimo.",
+     "será destituído do mandato e sofrerá multa correspondente à metade do salário-mínimo, aplicada pela OAB.",
+     "incorrerá em multa de 10% do valor da causa, sem prejuízo de manter o direito à vista fora de cartório.",
+     "perderá o direito de recorrer na causa e responderá por multa correspondente à metade do salário-mínimo.",
+     "perderá o direito à vista fora de cartório e incorrerá em multa correspondente à metade do salário-mínimo."
+   ],
+   "answer": 4,
+   "explanation": "O art. 234, § 2º, prevê: “Se, intimado, o advogado não devolver os autos no prazo de 3 (três) dias, perderá o direito à vista fora de cartório e incorrerá em multa correspondente à metade do salário-mínimo”. O § 3º completa: “Verificada a falta, o juiz comunicará o fato à seção local da Ordem dos Advogados do Brasil para procedimento disciplinar e imposição de multa”. A lei não prevê destituição do mandato nem perda do direito de recorrer, e o valor é a metade do salário-mínimo, não um salário inteiro.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 234, §§ 2º e 3º"
+ },
+ {
+   "id": "cpc-m07-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o uso da língua portuguesa nos atos e termos do processo, o art. 192, parágrafo único, do CPC dispõe que o documento redigido em língua estrangeira somente poderá ser juntado aos autos quando:",
+   "options": [
+     "acompanhado de versão para o português feita por pessoa fluente no idioma, com firma reconhecida em cartório de notas.",
+     "apresentado em original, dispensada a tradução se a parte contrária concordar expressamente com a juntada do documento.",
+     "acompanhado de versão para o português tramitada por via diplomática ou pela autoridade central, ou firmada por tradutor juramentado.",
+     "apresentado até a contestação, ficando a tradução, se necessária, a critério do juiz, que a determinará de ofício, a qualquer tempo.",
+     "acompanhado de parecer de perito nomeado pelo juiz, que atestará a fidelidade do conteúdo ao original, no prazo de 15 dias."
+   ],
+   "answer": 2,
+   "explanation": "O art. 192, caput, torna “obrigatório o uso da língua portuguesa” em todos os atos e termos do processo, e o parágrafo único condiciona a juntada de documento estrangeiro à presença de “versão para a língua portuguesa tramitada por via diplomática ou pela autoridade central, ou firmada por tradutor juramentado”. Não bastam traduções informais, anuência da parte contrária ou perícia sobre o conteúdo, e a regra não se limita a um momento processual específico.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 192, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m07-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Quanto aos pronunciamentos do juiz e dos tribunais, assinale a alternativa INCORRETA, segundo o art. 205 do CPC.",
+   "options": [
+     "Os despachos, as decisões, as sentenças e os acórdãos serão redigidos, datados e assinados pelos juízes.",
+     "Os despachos, as decisões interlocutórias, as sentenças e os acórdãos serão publicados na íntegra no Diário de Justiça Eletrônico.",
+     "Quando proferidos oralmente, o servidor os documentará, submetendo-os aos juízes para revisão e assinatura.",
+     "A assinatura dos juízes, em todos os graus de jurisdição, pode ser feita eletronicamente, na forma da lei.",
+     "São publicados no Diário de Justiça Eletrônico o dispositivo das sentenças e a ementa dos acórdãos, além dos despachos e das decisões interlocutórias."
+   ],
+   "answer": 1,
+   "explanation": "A alternativa incorreta é a que exige publicação na íntegra, o que o artigo não prevê. O art. 205, § 3º, determina que “Os despachos, as decisões interlocutórias, o dispositivo das sentenças e a ementa dos acórdãos serão publicados no Diário de Justiça Eletrônico”. As demais são corretas: caput (“redigidos, datados e assinados pelos juízes”), § 1º (pronunciamento oral documentado pelo servidor e submetido “aos juízes para revisão e assinatura”) e § 2º (assinatura eletrônica “em todos os graus de jurisdição”).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 205, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpc-m07-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 215 do CPC, processam-se durante as férias forenses, onde as houver, e não se suspendem pela superveniência delas determinados procedimentos. Assinale a alternativa INCORRETA.",
+   "options": [
+     "Processam-se nas férias forenses os procedimentos de jurisdição voluntária e os necessários à conservação de direitos, quando puderem ser prejudicados pelo adiamento.",
+     "Processa-se nas férias forenses a ação de alimentos, que não se suspende pela superveniência delas.",
+     "Processam-se nas férias forenses os processos de nomeação ou remoção de tutor e curador, sem suspensão.",
+     "Processam-se nas férias forenses, por regra geral, os processos de inventário e partilha, por envolverem a transmissão imediata da herança.",
+     "Processam-se nas férias forenses os processos que a lei determinar, ainda que fora do rol do próprio artigo."
+   ],
+   "answer": 3,
+   "explanation": "O art. 215 elenca: “I - os procedimentos de jurisdição voluntária e os necessários à conservação de direitos, quando puderem ser prejudicados pelo adiamento; II - a ação de alimentos e os processos de nomeação ou remoção de tutor e curador; III - os processos que a lei determinar”. Inventário e partilha não constam do rol, de modo que a alternativa D, que os inclui, é a incorreta. Não se deve confundir esse artigo com o art. 214, que veda atos processuais nas férias e feriados, ressalvados os do art. 212, § 2º, e a tutela de urgência.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 215, I a III; art. 214"
+ },
+ {
+   "id": "cpc-m07-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre o lugar dos atos processuais, segundo o art. 217 do CPC, analise as afirmativas.\n\nI. Os atos processuais realizar-se-ão ordinariamente na sede do juízo.\nII. Excepcionalmente, poderão realizar-se em outro lugar em razão da natureza do ato.\nIII. Excepcionalmente, poderão realizar-se em outro lugar por conveniência das partes, bastando o acordo entre elas, sem decisão do juiz.\nIV. Excepcionalmente, poderão realizar-se em outro lugar em razão de obstáculo arguido pelo interessado e acolhido pelo juiz.\n\nEstão corretas:",
+   "options": [
+     "I, II e IV, apenas.",
+     "I e III, apenas.",
+     "II e III, apenas.",
+     "I, II e III, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 0,
+   "explanation": "O art. 217 dispõe: “Os atos processuais realizar-se-ão ordinariamente na sede do juízo, ou, excepcionalmente, em outro lugar em razão de deferência, de interesse da justiça, da natureza do ato ou de obstáculo arguido pelo interessado e acolhido pelo juiz”. Estão certos os itens I, II e IV. O item III está errado, pois a conveniência das partes, por si só e sem decisão judicial, não consta entre as causas que justificam realizar o ato fora da sede.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 217"
+ },
+ {
+   "id": "cpc-m07-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a suspensão do curso do prazo, segundo o art. 221 do CPC, analise as afirmativas.\n\nI. Suspende-se o curso do prazo por obstáculo criado em detrimento da parte.\nII. Suspende-se o curso do prazo quando ocorrer qualquer das hipóteses do art. 313, devendo o prazo ser restituído por tempo igual ao que faltava para sua complementação.\nIII. Suspendem-se os prazos durante a execução de programa instituído pelo Poder Judiciário para promover a autocomposição, incumbindo aos tribunais especificar, com antecedência, a duração dos trabalhos.\nIV. Cessada a causa da suspensão, o prazo é devolvido à parte por inteiro, desprezando-se o tempo já decorrido.\n\nEstão corretas:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, II e III, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 2,
+   "explanation": "O art. 221 diz que “Suspende-se o curso do prazo por obstáculo criado em detrimento da parte ou ocorrendo qualquer das hipóteses do art. 313, devendo o prazo ser restituído por tempo igual ao que faltava para sua complementação”, e o parágrafo único acrescenta que “Suspendem-se os prazos durante a execução de programa instituído pelo Poder Judiciário para promover a autocomposição, incumbindo aos tribunais especificar, com antecedência, a duração dos trabalhos”. O item IV é falso: restitui-se só o tempo que faltava, não o prazo inteiro.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 221, caput e parágrafo único"
+ },
+ {
+   "id": "cpc-m07-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Contra juiz que injustificadamente exceda prazos previstos em lei, a parte apresenta representação ao corregedor do tribunal. Segundo o art. 235, § 3º, do CPC, mantida a inércia do representado após a intimação para praticar o ato, os autos:",
+   "options": [
+     "serão remetidos ao órgão especial do tribunal, que decidirá em 30 (trinta) dias, sem nova intimação do juiz.",
+     "serão arquivados, aplicando-se ao juiz multa correspondente à metade do salário-mínimo.",
+     "serão remetidos ao substituto legal, para decisão em 5 (cinco) dias, após nova justificativa do juiz.",
+     "serão remetidos ao Conselho Nacional de Justiça, que decidirá no prazo de 15 (quinze) dias.",
+     "serão remetidos ao substituto legal do juiz ou do relator representado, para decisão em 10 (dez) dias."
+   ],
+   "answer": 4,
+   "explanation": "O procedimento do art. 235 é escalonado: o representado é intimado para justificar-se “no prazo de 15 (quinze) dias” (§ 1º); em até 48 horas após a justificativa, o corregedor determina nova intimação “para que, em 10 (dez) dias, pratique o ato” (§ 2º); e, “Mantida a inércia, os autos serão remetidos ao substituto legal do juiz ou do relator contra o qual se representou para decisão em 10 (dez) dias” (§ 3º). Não há arquivamento com multa, nem remessa ao órgão especial ou ao CNJ nessa fase.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 235, §§ 1º a 3º"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 82 da Lei 9.099/1995 (Lei dos Juizados Especiais) diz que, da decisão de rejeição da denúncia ou queixa e da sentença, caberá apelação, que poderá ser julgada por turma composta de três juízes em exercício no primeiro grau, reunidos na sede do Juizado. O § 1º diz que a apelação é interposta em dez dias, por petição escrita que traga as razões e o pedido do recorrente. Assim, no Juizado não se usa o recurso em sentido estrito do art. 581, I, do CPP (Código de Processo Penal) contra a rejeição da denúncia: a lei especial traz via própria. A alternativa A aplica o CPP; a B e a E aplicam o prazo do CPP ou o destino ao tribunal de justiça, quando a competência é da turma recursal; a D usa o RESE, inexistente no microssistema. Os embargos de declaração, nos termos do art. 83, têm prazo de cinco dias.",
   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais), arts. 82 e 83 (apelação no Juizado Especial Criminal)"
+ },
+ {
+   "id": "cpp-m21-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Nos termos da Lei 9.099/1995 (Lei dos Juizados Especiais), o processo perante o Juizado Especial orientar-se-á pelos critérios da oralidade, ____, informalidade, economia processual e celeridade, objetivando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de ____. Assinale a alternativa que preenche correta e respectivamente as lacunas.",
+   "options": [
+     "publicidade; pena restritiva de direitos exclusivamente.",
+     "simplicidade; pena privativa de liberdade de curta duração.",
+     "simplicidade; pena não privativa de liberdade.",
+     "gratuidade; pena não privativa de liberdade.",
+     "concentração; pena de multa, preferencialmente."
+   ],
+   "answer": 2,
+   "explanation": "O art. 62 dispõe que o processo perante o Juizado Especial “orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, objetivando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de pena não privativa de liberdade”. A “simplicidade” foi acrescentada à redação original. As demais alternativas trocam o critério (publicidade, gratuidade, concentração) e/ou restringem a espécie de pena de forma que a lei não prevê.",
+   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais Cíveis e Criminais), art. 62"
+ },
+ {
+   "id": "cpp-m21-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a competência e a realização dos atos processuais no Juizado Especial Criminal, de acordo com a Lei 9.099/1995 (Lei dos Juizados Especiais), assinale a alternativa correta.",
+   "options": [
+     "A competência do Juizado será determinada pelo lugar em que for domiciliado o autor do fato, e os atos serão públicos.",
+     "A competência será determinada pelo lugar do resultado, ainda que a conduta tenha ocorrido em outra comarca, e os atos serão públicos.",
+     "Os atos processuais serão públicos e vedada sua realização em horário noturno, por falta de previsão na organização judiciária.",
+     "Os atos processuais serão públicos e poderão realizar-se em horário noturno, mas apenas de segunda a sexta-feira.",
+     "A competência será determinada pelo lugar em que foi praticada a infração penal, e os atos, públicos, poderão ocorrer em horário noturno e em qualquer dia da semana, conforme a organização judiciária."
+   ],
+   "answer": 4,
+   "explanation": "O art. 63 diz: “A competência do Juizado será determinada pelo lugar em que foi praticada a infração penal”. O art. 64 completa: “Os atos processuais serão públicos e poderão realizar-se em horário noturno e em qualquer dia da semana, conforme dispuserem as normas de organização judiciária”. A e B trocam o critério de competência (domicílio ou resultado), C proíbe o horário noturno e D restringe os dias da semana, o que o texto não faz.",
+   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais Cíveis e Criminais), arts. 63 e 64"
+ },
+ {
+   "id": "cpp-m21-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Acerca da validade e do registro dos atos processuais perante o Juizado Especial Criminal, julgue os itens.\nI. Os atos processuais serão válidos sempre que preencherem as finalidades para as quais foram realizados, atendidos os critérios do art. 62 da Lei 9.099/1995 (Lei dos Juizados Especiais).\nII. Não se pronunciará qualquer nulidade sem que tenha havido prejuízo.\nIII. Serão objeto de registro escrito todos os atos praticados, sendo vedada a gravação dos atos realizados em audiência.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas II e III.",
+     "Apenas I e III.",
+     "Apenas III.",
+     "I, II e III."
+   ],
+   "answer": 0,
+   "explanation": "O art. 65 estabelece que “Os atos processuais serão válidos sempre que preencherem as finalidades para as quais foram realizados” (item I) e, no § 1º, que “Não se pronunciará qualquer nulidade sem que tenha havido prejuízo” (item II). O item III contraria o § 3º: “Serão objeto de registro escrito exclusivamente os atos havidos por essenciais. Os atos realizados em audiência de instrução e julgamento poderão ser gravados em fita magnética ou equivalente”. Corretos apenas I e II.",
+   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais Cíveis e Criminais), art. 65, caput e §§ 1º e 3º"
+ },
+ {
+   "id": "cpp-m21-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a intimação no Juizado Especial Criminal, nos termos do art. 67 da Lei 9.099/1995 (Lei dos Juizados Especiais), assinale a alternativa INCORRETA.",
+   "options": [
+     "A intimação far-se-á por correspondência, com aviso de recebimento pessoal.",
+     "Tratando-se de pessoa jurídica ou firma individual, a intimação far-se-á mediante entrega ao encarregado da recepção, que será obrigatoriamente identificado.",
+     "A intimação poderá ser feita, sendo necessário, por oficial de justiça, independentemente de mandado ou carta precatória.",
+     "Dos atos praticados em audiência, as partes, os interessados e os defensores serão intimados por correspondência no prazo de cinco dias.",
+     "A intimação poderá ser feita por qualquer meio idôneo de comunicação."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa D é a incorreta. O parágrafo único do art. 67 diz que “Dos atos praticados em audiência considerar-se-ão desde logo cientes as partes, os interessados e defensores”, sem necessidade de nova intimação. As demais reproduzem o caput: correspondência “com aviso de recebimento pessoal”, entrega ao “encarregado da recepção, que será obrigatoriamente identificado”, oficial de justiça “independentemente de mandado ou carta precatória” e “qualquer meio idôneo de comunicação”.",
+   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais Cíveis e Criminais), art. 67, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m21-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Quanto à fase preliminar do Juizado Especial Criminal, julgue os itens, de acordo com o art. 69 da Lei 9.099/1995 (Lei dos Juizados Especiais).\nI. A autoridade policial que tomar conhecimento da ocorrência lavrará inquérito policial e o encaminhará ao Juizado no prazo de dez dias.\nII. Ao autor do fato que, após a lavratura do termo, for imediatamente encaminhado ao juizado ou assumir o compromisso de a ele comparecer, não se imporá prisão em flagrante, nem se exigirá fiança.\nIII. Em caso de violência doméstica, o juiz poderá determinar, como medida de cautela, o afastamento do lar, domicílio ou local de convivência com a vítima.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I e II.",
+     "Apenas II e III.",
+     "Apenas I e III.",
+     "Apenas III.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "O art. 69, caput, determina que a autoridade policial “lavrará termo circunstanciado e o encaminhará imediatamente ao Juizado”, e não inquérito em dez dias (item I errado). O parágrafo único prevê que, encaminhado imediatamente ou comprometido a comparecer, o autor do fato não sofrerá “prisão em flagrante, nem se exigirá fiança” (item II) e que, “Em caso de violência doméstica, o juiz poderá determinar, como medida de cautela, seu afastamento do lar, domicílio ou local de convivência com a vítima” (item III).",
+   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais Cíveis e Criminais), art. 69, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m21-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre os conciliadores que atuam no Juizado Especial Criminal, segundo o parágrafo único do art. 73 da Lei 9.099/1995 (Lei dos Juizados Especiais), assinale a alternativa correta.",
+   "options": [
+     "São auxiliares da Justiça, recrutados na forma da lei local, preferentemente entre bacharéis em Direito, excluídos os que exerçam funções na administração da Justiça Criminal.",
+     "São auxiliares da Justiça, recrutados exclusivamente entre bacharéis em Direito, inclusive os que exerçam funções na administração da Justiça Criminal.",
+     "São servidores do Ministério Público, escolhidos na forma da lei federal, preferentemente entre advogados regularmente inscritos.",
+     "São juízes leigos nomeados pelo tribunal, recrutados preferentemente entre bacharéis em Direito que não exerçam a advocacia.",
+     "São auxiliares da Justiça, recrutados na forma da lei federal, preferentemente entre bacharéis em Direito, incluídos os que atuem na administração da Justiça Criminal."
+   ],
+   "answer": 0,
+   "explanation": "O art. 73, caput, diz que a conciliação “será conduzida pelo Juiz ou por conciliador sob sua orientação”, e o parágrafo único que “Os conciliadores são auxiliares da Justiça, recrutados, na forma da lei local, preferentemente entre bacharéis em Direito, excluídos os que exerçam funções na administração da Justiça Criminal”. B e E incluem quem a lei exclui; B ainda diz “exclusivamente”; C e D trocam a natureza do cargo (servidor do Ministério Público, juiz leigo).",
+   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais Cíveis e Criminais), art. 73, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m21-autoral-17",
+   "origem": "autoral-ia",
+   "q": "No tocante à transação penal prevista no art. 76 da Lei 9.099/1995 (Lei dos Juizados Especiais), julgue os itens.\nI. Aceita a proposta pelo autor da infração e seu defensor, será submetida à apreciação do Juiz.\nII. Da sentença que acolhe a proposta e aplica a pena restritiva de direitos ou multa caberá a apelação referida no art. 82 da Lei.\nIII. Nas hipóteses de ser a pena de multa a única aplicável, o Juiz poderá reduzi-la até um terço.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "Apenas II e III.",
+     "Apenas I e II.",
+     "Apenas III.",
+     "I, II e III."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos os itens I e II: o § 3º do art. 76 diz que, “Aceita a proposta pelo autor da infração e seu defensor, será submetida à apreciação do Juiz”, e o § 5º que “Da sentença prevista no parágrafo anterior caberá a apelação referida no art. 82 desta Lei”. O item III erra a fração: o § 1º diz que, sendo a multa a única pena aplicável, “o Juiz poderá reduzi-la até a metade”, e não até um terço.",
+   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais Cíveis e Criminais), art. 76, §§ 1º, 3º e 5º"
+ },
+ {
+   "id": "cpp-m21-autoral-18",
+   "origem": "autoral-ia",
+   "q": "No procedimento sumaríssimo, não estando presente o acusado quando oferecida a denúncia, ele será citado e cientificado da data da audiência de instrução e julgamento, devendo trazer suas testemunhas ou apresentar requerimento para intimação, no mínimo ____ antes de sua realização. Se ausentes o ofendido e o responsável civil, serão intimados nos termos do art. ____ da Lei 9.099/1995 (Lei dos Juizados Especiais). Assinale a alternativa que preenche correta e respectivamente as lacunas.",
+   "options": [
+     "dez dias; 66.",
+     "três dias; 67.",
+     "cinco dias; 66.",
+     "dois dias; 68.",
+     "cinco dias; 67."
+   ],
+   "answer": 4,
+   "explanation": "O art. 78, § 1º, prevê que o acusado ausente será citado e cientificado, “devendo a ela trazer suas testemunhas ou apresentar requerimento para intimação, no mínimo cinco dias antes de sua realização”. O § 2º diz que, “Não estando presentes o ofendido e o responsável civil, serão intimados nos termos do art. 67 desta Lei”, que trata da intimação, e não da citação (art. 66). As demais alternativas erram o prazo, o artigo remetido ou ambos.",
+   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais Cíveis e Criminais), art. 78, §§ 1º e 2º"
+ },
+ {
+   "id": "cpp-m21-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a audiência de instrução e julgamento no Juizado Especial Criminal, conforme o art. 81, §§ 1º a 3º, da Lei 9.099/1995 (Lei dos Juizados Especiais), assinale a alternativa correta.",
+   "options": [
+     "A sentença mencionará o relatório sucinto do caso e os elementos de convicção do Juiz.",
+     "A sentença, dispensado o relatório, mencionará os elementos de convicção do Juiz.",
+     "Todas as provas serão produzidas na audiência, ficando vedado ao Juiz limitar ou excluir qualquer delas.",
+     "Será lavrado termo assinado apenas pelo Juiz, contendo a transcrição integral dos depoimentos colhidos.",
+     "As provas poderão ser produzidas em audiência posterior, designada de ofício a critério do Juiz."
+   ],
+   "answer": 1,
+   "explanation": "O art. 81, § 3º, estabelece: “A sentença, dispensado o relatório, mencionará os elementos de convicção do Juiz”. A alternativa A exige relatório; C erra porque o § 1º permite ao Juiz “limitar ou excluir as que considerar excessivas, impertinentes ou protelatórias”; D contraria o § 2º, que manda lavrar termo “assinado pelo Juiz e pelas partes, contendo breve resumo dos fatos relevantes”; E contraria o § 1º, segundo o qual “Todas as provas serão produzidas na audiência de instrução e julgamento”.",
+   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais Cíveis e Criminais), art. 81, §§ 1º a 3º"
+ },
+ {
+   "id": "cpp-m21-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Aceita a proposta de suspensão do processo pelo acusado e seu defensor, na presença do Juiz, este, recebendo a denúncia, poderá suspender o processo, submetendo o acusado a período de prova, sob certas condições. A respeito dessas condições, previstas no art. 89 da Lei 9.099/1995 (Lei dos Juizados Especiais), assinale a alternativa INCORRETA.",
+   "options": [
+     "Reparação do dano, salvo impossibilidade de fazê-lo.",
+     "Comparecimento pessoal e obrigatório a juízo, mensalmente, para informar e justificar suas atividades.",
+     "Proibição de ausentar-se da comarca onde reside, sem autorização do Juiz.",
+     "Prestação de serviços à comunidade por período mínimo de seis meses.",
+     "Outras condições especificadas pelo Juiz, desde que adequadas ao fato e à situação pessoal do acusado."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa D é a incorreta, pois o § 1º do art. 89 não prevê prestação de serviços à comunidade entre as condições legais. Elas são: “I - reparação do dano, salvo impossibilidade de fazê-lo; II - proibição de freqüentar determinados lugares; III - proibição de ausentar-se da comarca onde reside, sem autorização do Juiz; IV - comparecimento pessoal e obrigatório a juízo, mensalmente”. O § 2º ainda permite ao Juiz “especificar outras condições”, desde que “adequadas ao fato e à situação pessoal do acusado”.",
+   "lawRef": "Lei 9.099/1995 (Lei dos Juizados Especiais Cíveis e Criminais), art. 89, §§ 1º e 2º"
  }
 ];

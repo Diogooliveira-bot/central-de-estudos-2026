@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 547 do CPP diz que, se no curso da restauração aparecerem os autos originais, neles continuará o processo, apensos a eles os da restauração. A pegadinha da alternativa A é o art. 546, que diz que os autos restaurados valem pelos originais: essa equivalência vale enquanto os originais não aparecem. As alternativas B, C e E criam consequências que não existem (dependência de concordância das partes, anulação de diligências com nova citação, anulação do processo). O edital de dez dias, mencionado na C, pertence a outro momento: o art. 541, § 2º, c, diz que, na falta de cópia autêntica ou certidão (que, se existir e for exibida, vale como original, conforme o § 1º), as partes são citadas pessoalmente ou, se não encontradas, por edital de dez dias, para o processo de restauração. As diligências devem se concluir em vinte dias, salvo força maior (art. 544).",
   "lawRef": "CPP (Código de Processo Penal), arts. 541, 544, 546 e 547 (restauração de autos extraviados)"
+ },
+ {
+   "id": "cpp-m17-autoral-11",
+   "origem": "autoral-ia",
+   "q": "No processo de aplicação de medida de segurança por fato não criminoso, assinale a alternativa correta quanto à audiência prevista no art. 554 do CPP.",
+   "options": [
+     "Inquiridas as testemunhas, o MP e o defensor têm quinze minutos cada para alegações orais, e o juiz publica a sentença em até dez dias da audiência.",
+     "Inquiridas as testemunhas, o MP e o defensor têm dez minutos cada para alegações orais, e o juiz profere sentença; se não se julgar habilitado, designa outra audiência em cinco dias.",
+     "As partes apresentam alegações escritas em cinco dias, dispensada a audiência, e o juiz profere a sentença em dez dias contados da última peça.",
+     "Inquiridas as testemunhas, o MP e o defensor têm dez minutos cada para alegações orais; se o juiz não se julgar habilitado, publicará a sentença em até trinta dias contados da audiência de instrução.",
+     "Inquiridas as testemunhas, só o MP faz alegações orais, em dez minutos, e a defesa se manifesta por escrito em dois dias, antes da sentença."
+   ],
+   "answer": 1,
+   "explanation": "Art. 554: será marcada audiência, “em que, inquiridas as testemunhas e produzidas alegações orais pelo órgão do Ministério Público e pelo defensor, dentro de dez minutos para cada um, o juiz proferirá sentença”. O parágrafo único completa: se o juiz não se julgar habilitado, “designará, desde logo, outra audiência, que se realizará dentro de cinco dias, para publicar a sentença”. A A erra o tempo (quinze minutos) e o prazo; a C inventa memoriais e dispensa a audiência; a D troca cinco dias por trinta; a E tira a oralidade da defesa (o prazo de dois dias do art. 552 é anterior e para alegações da defesa, não substitui a audiência).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 554, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m17-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre os procedimentos dos arts. 519, 524 e 550 do CPP.\nI. No processo por crime de calúnia ou injúria, para o qual não haja outra forma estabelecida em lei especial, observar-se-á o disposto nos Capítulos I e III do Título I do Livro II, com as modificações dos artigos seguintes.\nII. No processo e julgamento dos crimes contra a propriedade imaterial, observar-se-á o disposto nos Capítulos I e III do Título I do Livro II, com as modificações dos artigos seguintes.\nIII. Nos crimes de calúnia e injúria, aplica-se o rito do Capítulo II do Título I do Livro II, com as modificações dos artigos seguintes.\nIV. O processo de aplicação de medida de segurança por fato não criminoso será promovido pelo Ministério Público, mediante requerimento com a exposição sucinta do fato, as suas circunstâncias e todos os elementos em que se fundar o pedido.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I e III, apenas.",
+     "II e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O item III é falso: o art. 519 remete aos “Capítulos I e III, Titulo I, deste Livro”, e não ao Capítulo II, que trata do procedimento do Tribunal do Júri. O item I reproduz o art. 519; o item II, o art. 524 (“observar-se-á o disposto nos Capítulos I e III do Título I deste Livro, com as modificações constantes dos artigos seguintes”); o item IV, o art. 550 (“o processo será promovido pelo Ministério Público, mediante requerimento que conterá a exposição sucinta do fato, as suas circunstâncias e todos os elementos em que se fundar o pedido”). Corretos: I, II e IV.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 519, 524 e 550"
+ },
+ {
+   "id": "cpp-m17-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre os atos posteriores à busca e apreensão nos crimes contra a propriedade imaterial (arts. 528 e 529, parágrafo único, do CPP), assinale a alternativa correta.",
+   "options": [
+     "Encerradas as diligências, os autos vão conclusos ao juiz para homologar o laudo; haverá vista ao Ministério Público se o crime for de ação pública e não houver queixa no prazo do art. 529.",
+     "Encerradas as diligências, os autos serão conclusos ao Ministério Público para homologação do laudo, e ao juiz caberá apenas receber a queixa ou a denúncia depois.",
+     "Encerradas as diligências, os autos serão arquivados, dispensada a homologação do laudo pelo juiz, salvo se houver impugnação do requerente da diligência.",
+     "Será dada vista ao Ministério Público dos autos de busca e apreensão requeridas pelo ofendido somente se o crime for de ação privativa do ofendido e já houver queixa.",
+     "Será dada vista ao Ministério Público dos autos de busca e apreensão requeridas pelo ofendido se o crime for de ação pública e houver queixa oferecida no prazo."
+   ],
+   "answer": 0,
+   "explanation": "O art. 528 diz: “Encerradas as diligências, os autos serão conclusos ao juiz para homologação do laudo.” O parágrafo único do art. 529 acrescenta: “Será dada vista ao Ministério Público dos autos de busca e apreensão requeridas pelo ofendido, se o crime for de ação pública e não tiver sido oferecida queixa no prazo fixado neste artigo.” A B troca o responsável pela homologação; a C inventa arquivamento; D e E invertem as condições (ação privativa ou queixa já oferecida), quando a vista ao Ministério Público pressupõe ação pública e queixa não oferecida no prazo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 528 e 529, parágrafo único"
+ },
+ {
+   "id": "cpp-m17-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a apreensão nos casos das infrações previstas nos §§ 1º, 2º e 3º do art. 184 do Código Penal (art. 530-B do CPP), assinale a alternativa INCORRETA.",
+   "options": [
+     "A autoridade policial procederá à apreensão dos bens ilicitamente produzidos ou reproduzidos, em sua totalidade.",
+     "A apreensão alcança, juntamente com os bens, os equipamentos, suportes e materiais que possibilitaram a sua existência.",
+     "A apreensão de equipamentos, suportes e materiais alcança quaisquer bens do infrator, mesmo sem destinação precípua ao ilícito.",
+     "A regra se aplica aos casos das infrações previstas nos §§ 1º, 2º e 3º do art. 184 do Código Penal.",
+     "Para que sejam apreendidos os equipamentos, suportes e materiais, exige-se que eles se destinem precipuamente à prática do ilícito."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a C. O art. 530-B determina que a autoridade policial apreenda os bens ilicitamente produzidos ou reproduzidos, “em sua totalidade, juntamente com os equipamentos, suportes e materiais que possibilitaram a sua existência, desde que estes se destinem precipuamente à prática do ilícito”. Portanto, não são apreendidos quaisquer bens do infrator. As alternativas A, B, D e E reproduzem partes do artigo (totalidade dos bens, equipamentos e suportes, referência aos §§ 1º, 2º e 3º do art. 184 do Código Penal, e a condição da destinação precípua).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 530-B"
+ },
+ {
+   "id": "cpp-m17-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a apreensão e a perícia nos crimes contra a propriedade imaterial (arts. 530-C e 530-D do CPP).\nI. Na ocasião da apreensão será lavrado termo, assinado por 2 (duas) ou mais testemunhas, com a descrição de todos os bens apreendidos e informações sobre suas origens.\nII. O termo de apreensão deverá integrar o inquérito policial ou o processo.\nIII. Subsequente à apreensão, será realizada, por perito oficial ou, na falta deste, por pessoa tecnicamente habilitada, perícia sobre todos os bens apreendidos.\nIV. Elaborado o laudo, este ficará em poder do perito, sendo juntado ao inquérito policial ou ao processo apenas se requerido pelas partes.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O item IV é falso: o art. 530-D manda elaborar o laudo, “que deverá integrar o inquérito policial ou o processo”, sem depender de requerimento. Os demais reproduzem os textos: art. 530-C (“será lavrado termo, assinado por 2 (duas) ou mais testemunhas, com a descrição de todos os bens apreendidos e informações sobre suas origens, o qual deverá integrar o inquérito policial ou o processo”) e art. 530-D (“por perito oficial, ou, na falta deste, por pessoa tecnicamente habilitada”). Corretos: I, II e III.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 530-C e 530-D"
+ },
+ {
+   "id": "cpp-m17-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre as diligências determinadas pelo juiz no processo de restauração de autos extraviados ou destruídos (art. 543 do CPP), assinale a alternativa INCORRETA.",
+   "options": [
+     "Caso ainda não tenha sido proferida a sentença, reinquirir-se-ão as testemunhas, podendo ser substituídas as que tiverem falecido ou se encontrarem em lugar não sabido.",
+     "Os exames periciais, quando possível, serão repetidos, de preferência por peritos diversos dos que atuaram no processo original.",
+     "A prova documental será reproduzida por meio de cópia autêntica ou, quando impossível, por meio de testemunhas.",
+     "Poderão ser inquiridas sobre os atos do processo as autoridades, os serventuários, os peritos e mais pessoas que nele tenham funcionado.",
+     "O Ministério Público e as partes poderão oferecer testemunhas e produzir documentos para provar o teor do processo extraviado ou destruído."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a B. O art. 543, II, diz que “os exames periciais, quando possível, serão repetidos, e de preferência pelos mesmos peritos”. As demais seguem o artigo: A (inciso I: reinquirição de testemunhas, com substituição das falecidas ou em lugar não sabido), C (inciso III: “cópia autêntica ou, quando impossível, por meio de testemunhas”), D (inciso IV) e E (inciso V).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 543, I a V"
+ },
+ {
+   "id": "cpp-m17-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a audiência e os custos no processo de restauração de autos (arts. 542 e 545 do CPP), assinale a alternativa correta.",
+   "options": [
+     "No dia designado, as partes são ouvidas separadamente e sem termo, cabendo ao juiz decidir sobre as divergências entre elas quanto ao processo extraviado.",
+     "Os selos e as taxas judiciárias já pagos nos autos originais serão novamente cobrados, com restituição ao final em favor de quem os tenha pago.",
+     "No dia designado, as partes são ouvidas e lavra-se termo circunstanciado apenas dos pontos em que divergirem quanto ao teor do processo extraviado.",
+     "Os selos e as taxas judiciárias já pagos nos autos originais serão cobrados pela metade, em razão do extravio ou da destruição dos autos.",
+     "No dia designado, as partes são ouvidas, com termo circunstanciado dos pontos acordes e da conferência das certidões; selos e taxas já pagos não são cobrados de novo."
+   ],
+   "answer": 4,
+   "explanation": "Pelo art. 542, no dia designado “as partes serão ouvidas, mencionando-se em termo circunstanciado os pontos em que estiverem acordes e a exibição e a conferência das certidões e mais reproduções do processo apresentadas e conferidas”. O art. 545 completa: “Os selos e as taxas judiciárias, já pagos nos autos originais, não serão novamente cobrados.” As alternativas A e C erram ao tratar da oitiva e do termo (partes ouvidas sem termo; termo só das divergências), e B e D contrariam o art. 545.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 542 e 545"
+ },
+ {
+   "id": "cpp-m17-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Na falta de cópia autêntica ou certidão de processo penal extraviado ou destruído, o art. 541, § 2º, do CPP determina que o juiz mande, de ofício ou a requerimento de qualquer das partes:",
+   "options": [
+     "que o escrivão certifique o estado do processo, segundo a sua lembrança, e que as partes sejam citadas pessoalmente ou, se não encontradas, por edital de quinze dias.",
+     "que o juiz certifique o estado do processo, segundo a sua lembrança, e que as partes sejam intimadas pela imprensa oficial para participar da restauração.",
+     "que o escrivão certifique o estado do processo e que as partes sejam notificadas por carta registrada, dispensado o edital quando não encontradas as partes.",
+     "que o escrivão certifique o estado do processo e reproduza seus registros; que se requisitem cópias a repartições congêneres; e que as partes sejam citadas, por edital de dez dias se não encontradas.",
+     "que o Ministério Público certifique o estado do processo, segundo a sua lembrança, e que as partes sejam citadas somente por edital, com o prazo de dez dias."
+   ],
+   "answer": 3,
+   "explanation": "O art. 541, § 2º, manda: a) que “o escrivão certifique o estado do processo, segundo a sua lembrança, e reproduza o que houver a respeito em seus protocolos e registros”; b) que sejam requisitadas cópias do que constar a respeito no Instituto Médico-Legal, no Instituto de Identificação e Estatística ou em estabelecimentos congêneres, repartições públicas, penitenciárias ou cadeias; c) que as partes sejam citadas “pessoalmente, ou, se não forem encontradas, por edital, com o prazo de dez dias”. As demais trocam o prazo (quinze dias), o responsável pela certidão (juiz ou Ministério Público) ou a forma de comunicação.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 541, § 2º, a a c"
+ },
+ {
+   "id": "cpp-m17-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 548 do CPP, até a decisão que julgue restaurados os autos, a sentença condenatória em execução:",
+   "options": [
+     "continuará a produzir efeito, desde que conste da guia arquivada na cadeia ou penitenciária, ou de registro que torne sua existência inequívoca.",
+     "ficará com a execução suspensa, devendo o réu aguardar em liberdade a decisão que julgue restaurados os autos pelo juízo de primeira instância.",
+     "somente produzirá efeito se houver cópia autêntica da sentença juntada aos autos de restauração, dispensada a guia arquivada no estabelecimento.",
+     "continuará a produzir efeito pelo prazo máximo de trinta dias, findo o qual o réu será posto em liberdade se a restauração não estiver concluída.",
+     "perderá os efeitos, sendo necessária nova sentença condenatória proferida nos autos restaurados para prosseguir a execução da pena."
+   ],
+   "answer": 0,
+   "explanation": "Art. 548: “Até à decisão que julgue restaurados os autos, a sentença condenatória em execução continuará a produzir efeito, desde que conste da respectiva guia arquivada na cadeia ou na penitenciária, onde o réu estiver cumprindo a pena, ou de registro que torne a sua existência inequívoca.” As demais alternativas criam suspensão, exigência de cópia nos autos, prazo de trinta dias ou necessidade de nova sentença, nada disso previsto no dispositivo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 548"
+ },
+ {
+   "id": "cpp-m17-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre o processo de aplicação de medida de segurança por fato não criminoso (arts. 549 a 553 do CPP).\nI. Se a autoridade policial tiver conhecimento de fato que, embora não constituindo infração penal, possa determinar a aplicação de medida de segurança, deverá proceder a inquérito.\nII. O juiz, ao deferir o requerimento, ordenará a intimação do interessado para comparecer em juízo, a fim de ser interrogado.\nIII. Após o interrogatório ou dentro do prazo de dois dias, o interessado ou seu defensor poderá oferecer alegações.\nIV. O Ministério Público, no requerimento inicial, e a defesa poderão requerer exames e diligências e arrolar até cinco testemunhas.\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "II e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O item IV é falso: o art. 553 permite requerer exames, diligências e “arrolar até três testemunhas”, e não cinco. O item I reproduz o art. 549 (a autoridade policial “deverá proceder a inquérito”); o item II, o art. 551 (“ordenará a intimação do interessado para comparecer em juízo, a fim de ser interrogado”); o item III, o art. 552 (“Após o interrogatório ou dentro do prazo de dois dias, o interessado ou seu defensor poderá oferecer alegações”). Corretos: I, II e III.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 549, 551, 552 e 553"
  }
 ];

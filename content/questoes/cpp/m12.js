@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 233 do Código de Processo Penal diz, no caput, que as cartas particulares interceptadas ou obtidas por meios criminosos não serão admitidas em juízo; o parágrafo único diz que as cartas poderão ser exibidas em juízo pelo respectivo destinatário, para a defesa de seu direito, ainda que não haja consentimento do signatário. O art. 5º, XII, da Constituição Federal protege o sigilo da correspondência contra a intromissão de terceiros, mas quem a recebeu é o destinatário legítimo, e não a obteve por meio criminoso. Por isso a carta de Tiago é admissível (alternativa A errada). A B exige autorização judicial que a lei não prevê para o destinatário. A D estende a regra à carta obtida por meio criminoso, vedada pelo caput. A E trata como obrigatória a perícia, que o art. 235 diz ser exigida apenas quando contestada a autenticidade do documento particular.",
   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), art. 233, caput e parágrafo único; Constituição Federal, art. 5º, XII"
+ },
+ {
+   "id": "cpp-m12-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a iniciativa probatória do juiz, prevista no art. 156 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "A prova da alegação incumbe a quem a fizer, sendo vedado ao juiz determinar a produção de qualquer prova de ofício, em respeito à imparcialidade e ao sistema acusatório vigente.",
+     "É facultado ao juiz, de ofício, ordenar mesmo antes da ação penal a produção antecipada de provas urgentes e relevantes, com proporcionalidade, e determinar diligências para dirimir dúvida relevante.",
+     "O juiz pode ordenar, de ofício, antes de iniciada a ação penal, a produção antecipada de qualquer prova, independentemente de sua urgência ou relevância para o caso concreto sob investigação.",
+     "O juiz pode determinar de ofício diligências para dirimir dúvida sobre ponto relevante, mas somente depois de proferida a sentença, quando houver recurso interposto pelas partes ao tribunal.",
+     "A produção antecipada de provas de ofício só pode ser ordenada depois de iniciada a ação penal, não sendo possível na fase de investigação, ainda que a prova seja urgente."
+   ],
+   "answer": 1,
+   "explanation": "O art. 156 diz que a prova da alegação incumbirá a quem a fizer, “sendo, porém, facultado ao juiz de ofício”: I – “ordenar, mesmo antes de iniciada a ação penal, a produção antecipada de provas consideradas urgentes e relevantes, observando a necessidade, adequação e proporcionalidade da medida”; II – “determinar, no curso da instrução, ou antes de proferir sentença, a realização de diligências para dirimir dúvida sobre ponto relevante”. A alternativa A nega a faculdade que o artigo concede. A C ignora os requisitos de urgência, relevância e proporcionalidade. A D situa a diligência depois da sentença, quando o inciso II fala em “antes de proferir sentença”. A E contraria a expressão “mesmo antes de iniciada a ação penal”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 156, caput, I e II"
+ },
+ {
+   "id": "cpp-m12-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre as perícias em geral e o exame cadavérico, nos termos dos arts. 160 a 162 do Código de Processo Penal, julgue os itens:\n\nI. O laudo pericial será elaborado no prazo máximo de 10 dias, podendo este prazo ser prorrogado, em casos excepcionais, a requerimento dos peritos.\nII. O exame de corpo de delito só poderá ser feito durante o dia, em dias úteis.\nIII. A autópsia será feita pelo menos seis horas depois do óbito, salvo se os peritos, pela evidência dos sinais de morte, julgarem que possa ser feita antes daquele prazo, o que declararão no auto.\nIV. Nos casos de morte violenta, bastará o simples exame externo do cadáver quando não houver infração penal que apurar, ou quando as lesões externas permitirem precisar a causa da morte e não houver necessidade de exame interno.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "II, III e IV.",
+     "III e IV.",
+     "I, III e IV."
+   ],
+   "answer": 4,
+   "explanation": "Estão corretos os itens I, III e IV. O parágrafo único do art. 160 diz que “o laudo pericial será elaborado no prazo máximo de 10 dias, podendo este prazo ser prorrogado, em casos excepcionais, a requerimento dos peritos”. O art. 162 diz que “a autópsia será feita pelo menos seis horas depois do óbito”, salvo declaração dos peritos no auto, e seu parágrafo único limita ao exame externo os casos de morte violenta em que não haja infração penal a apurar ou em que as lesões externas permitam precisar a causa da morte. O item II está errado: o art. 161 diz que “o exame de corpo de delito poderá ser feito em qualquer dia e a qualquer hora”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 160, parágrafo único, 161 e 162, caput e parágrafo único"
+ },
+ {
+   "id": "cpp-m12-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre o exame complementar em caso de lesões corporais, previsto no art. 168 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Sendo incompleto o primeiro exame pericial, o exame complementar só pode ser determinado pela autoridade judiciária, a requerimento do Ministério Público.",
+     "Se o exame tiver por fim precisar a classificação do delito no art. 129, § 1º, I, do Código Penal, deverá ser feito logo que decorra o prazo de 15 dias, contado da data do crime.",
+     "Se o exame tiver por fim precisar a classificação do delito no art. 129, § 1º, I, do Código Penal, deverá ser feito logo que decorra o prazo de 30 dias, contado da data do crime.",
+     "A falta de exame complementar não poderá ser suprida pela prova testemunhal, devendo o processo ser anulado a partir do laudo incompleto.",
+     "No exame complementar, os peritos não terão acesso ao auto de corpo de delito já realizado, para que formem sua convicção de modo independente."
+   ],
+   "answer": 2,
+   "explanation": "O § 2º do art. 168 diz que, se o exame complementar tiver por fim precisar a classificação do delito no art. 129, § 1º, I, do Código Penal, “deverá ser feito logo que decorra o prazo de 30 dias, contado da data do crime”. A alternativa A restringe os legitimados: o caput prevê a realização do exame “por determinação da autoridade policial ou judiciária, de ofício, ou a requerimento do Ministério Público, do ofendido ou do acusado, ou de seu defensor”. A B troca o prazo de 30 por 15 dias. A D contraria o § 3º: “a falta de exame complementar poderá ser suprida pela prova testemunhal”. A E contraria o § 1º, pelo qual, no exame complementar, “os peritos terão presente o auto de corpo de delito, a fim de suprir-lhe a deficiência ou retificá-lo”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 168, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "cpp-m12-autoral-14",
+   "origem": "autoral-ia",
+   "q": "No que se refere à divergência entre peritos e ao valor do laudo, nos termos dos arts. 180 a 182 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Havendo divergência entre os peritos, as declarações de um e de outro serão consignadas no auto, ou cada um redigirá seu laudo, e a autoridade nomeará um terceiro; se este divergir de ambos, poderá mandar proceder a novo exame.",
+     "Havendo divergência entre os peritos, prevalece o laudo do perito oficial sobre o do perito não oficial, sendo dispensada a nomeação de um terceiro perito para desempatar a divergência.",
+     "Se o terceiro perito divergir de ambos os peritos anteriores, a autoridade deverá adotar o laudo do terceiro, sendo vedado determinar novo exame por outros peritos.",
+     "O juiz fica adstrito ao laudo pericial, que só pode ser rejeitado em parte, nunca no todo, quando houver outros elementos de prova nos autos, que o contrariem.",
+     "No caso de omissões, obscuridades ou contradições no laudo, a autoridade rejeitará o laudo e determinará novo exame, sendo vedado completá-lo ou esclarecê-lo."
+   ],
+   "answer": 0,
+   "explanation": "O art. 180 diz que, “se houver divergência entre os peritos, serão consignadas no auto do exame as declarações e respostas de um e de outro, ou cada um redigirá separadamente o seu laudo, e a autoridade nomeará um terceiro; se este divergir de ambos, a autoridade poderá mandar proceder a novo exame por outros peritos”. A alternativa B cria uma prevalência do perito oficial que a lei não prevê. A C erra ao proibir o novo exame, que o art. 180 permite. A D contraria o art. 182: “o juiz não ficará adstrito ao laudo, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte”. A E contraria o art. 181, que manda a autoridade judiciária “suprir a formalidade, complementar ou esclarecer o laudo”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 180, 181 e 182"
+ },
+ {
+   "id": "cpp-m12-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o interrogatório do réu preso, previsto no art. 185 do Código de Processo Penal, julgue os itens:\n\nI. O interrogatório do réu preso será realizado, em sala própria, no estabelecimento em que estiver recolhido, desde que estejam garantidas a segurança do juiz, do Ministério Público e dos auxiliares, bem como a presença do defensor e a publicidade do ato.\nII. Da decisão que determinar a realização de interrogatório por videoconferência, as partes serão intimadas com 10 dias de antecedência.\nIII. O direito de entrevista prévia e reservada com o defensor só é garantido ao réu quando o interrogatório for realizado por videoconferência.\nIV. Será requisitada a apresentação do réu preso em juízo nas hipóteses em que o interrogatório não se realizar na forma prevista nos §§ 1º e 2º do artigo.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "III e IV.",
+     "I, II e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos os itens I, II e IV. O § 1º do art. 185 prevê o interrogatório do réu preso “em sala própria, no estabelecimento em que estiver recolhido, desde que estejam garantidas a segurança do juiz, do membro do Ministério Público e dos auxiliares bem como a presença do defensor e a publicidade do ato”; o § 3º diz que, da decisão que determinar a videoconferência, “as partes serão intimadas com 10 (dez) dias de antecedência”; e o § 7º diz que “será requisitada a apresentação do réu preso em juízo nas hipóteses em que o interrogatório não se realizar na forma prevista nos §§ 1º e 2º”. O item III está errado: o § 5º garante o direito de entrevista prévia e reservada com o defensor “em qualquer modalidade de interrogatório”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 185, §§ 1º, 3º, 5º e 7º"
+ },
+ {
+   "id": "cpp-m12-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Quanto ao interrogatório do mudo, do surdo e do surdo-mudo, previsto no art. 192 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Ao surdo as perguntas serão feitas oralmente, e ele as responderá por escrito, enquanto ao mudo as perguntas serão apresentadas por escrito.",
+     "Ao mudo as perguntas serão apresentadas por escrito, respondendo ele oralmente, e ao surdo as perguntas serão formuladas oralmente, com resposta escrita, sem necessidade de intérprete.",
+     "Ao surdo as perguntas serão apresentadas por escrito, e ele responderá oralmente; ao mudo as perguntas serão orais, e ele responderá por escrito; ao surdo-mudo, tudo por escrito.",
+     "Ao surdo-mudo as perguntas serão sempre feitas por intérprete oral, ainda que ele saiba ler e escrever, dispensada a forma escrita para as respostas e para as perguntas.",
+     "Se o interrogando não souber ler ou escrever, o interrogatório será adiado até a nomeação de curador, que o acompanhará em todos os atos seguintes."
+   ],
+   "answer": 2,
+   "explanation": "O art. 192 diz que “ao surdo serão apresentadas por escrito as perguntas, que ele responderá oralmente”, “ao mudo as perguntas serão feitas oralmente, respondendo-as por escrito” e “ao surdo-mudo as perguntas serão formuladas por escrito e do mesmo modo dará as respostas”. As alternativas A e B invertem as formas de pergunta e resposta do surdo e do mudo. A D contraria o inciso III, que manda formular por escrito as perguntas ao surdo-mudo. A E contraria o parágrafo único: se o interrogando “não saiba ler ou escrever, intervirá no ato, como intérprete e sob compromisso, pessoa habilitada a entendê-lo”, sem adiamento nem curador.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 192, I, II, III e parágrafo único"
+ },
+ {
+   "id": "cpp-m12-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a obrigação de depor e o compromisso das testemunhas, previstos nos arts. 206 a 208 do Código de Processo Penal, julgue os itens:\n\nI. Podem recusar-se a depor o ascendente ou descendente, o afim em linha reta, o cônjuge, o irmão e o pai, a mãe ou o filho adotivo do acusado, salvo quando não for possível, por outro modo, obter-se ou integrar-se a prova do fato e de suas circunstâncias.\nII. São proibidas de depor as pessoas que, em razão de função, ministério, ofício ou profissão, devam guardar segredo, salvo se, desobrigadas pela parte interessada, quiserem dar o seu testemunho.\nIII. Não se defere o compromisso de dizer a verdade aos doentes e deficientes mentais, aos menores de 14 anos, nem às pessoas que podem recusar-se a depor.\nIV. Não se defere o compromisso de dizer a verdade aos menores de 18 anos, mas ele é exigido dos doentes e deficientes mentais.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "III e IV.",
+     "I, II e IV.",
+     "I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "Estão corretos os itens I, II e III. O art. 206 diz que a testemunha não poderá eximir-se de depor, mas poderão recusar-se o ascendente ou descendente, o afim em linha reta, o cônjuge, o irmão e o pai, a mãe ou o filho adotivo do acusado, “salvo quando não for possível, por outro modo, obter-se ou integrar-se a prova do fato e de suas circunstâncias”; o art. 207 proíbe de depor quem deva guardar segredo, “salvo se, desobrigadas pela parte interessada, quiserem dar o seu testemunho”; e o art. 208 diz que “não se deferirá o compromisso” aos doentes e deficientes mentais, aos menores de 14 anos e às pessoas a que se refere o art. 206. O item IV está errado: o limite de idade é de 14 anos, e os doentes e deficientes mentais também não prestam o compromisso.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 206, 207 e 208"
+ },
+ {
+   "id": "cpp-m12-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a inquirição de testemunhas que exercem determinadas funções e a comunicação de mudança de residência, previstas nos arts. 221 e 224 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "Os militares deverão ser requisitados à autoridade superior.",
+     "Somente o Presidente da República pode optar pela prestação de depoimento por escrito; o Vice-Presidente da República e os presidentes das Casas legislativas são inquiridos em juízo.",
+     "Aos funcionários públicos aplica-se o art. 218, devendo a expedição do mandado ser imediatamente comunicada ao chefe da repartição em que servirem, com indicação do dia e da hora marcados.",
+     "As testemunhas comunicarão ao juiz, dentro de um ano, qualquer mudança de residência, sujeitando-se, pela simples omissão, às penas do não comparecimento.",
+     "Os senadores e deputados federais serão inquiridos em local, dia e hora previamente ajustados entre eles e o juiz."
+   ],
+   "answer": 1,
+   "explanation": "A alternativa B é a incorreta. O § 1º do art. 221 diz que “o Presidente e o Vice-Presidente da República, os presidentes do Senado Federal, da Câmara dos Deputados e do Supremo Tribunal Federal poderão optar pela prestação de depoimento por escrito”; a faculdade não se limita ao Presidente da República. As demais reproduzem a lei: o § 2º diz que “os militares deverão ser requisitados à autoridade superior”; o § 3º manda comunicar imediatamente ao “chefe da repartição em que servirem” a expedição do mandado para funcionário público; o art. 224 fixa o prazo de “um ano” para a comunicação de mudança de residência; e o caput do art. 221 prevê a inquirição dos senadores e deputados federais “em local, dia e hora previamente ajustados entre eles e o juiz”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 221, caput e §§ 1º a 3º, e art. 224"
+ },
+ {
+   "id": "cpp-m12-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a acareação, regulada nos arts. 229 e 230 do Código de Processo Penal, assinale a alternativa correta.",
+   "options": [
+     "Será admitida entre acusados, entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e o ofendido, e entre ofendidos, se divergirem sobre fatos relevantes.",
+     "Será admitida somente entre testemunhas que divergirem sobre fatos relevantes, não se aplicando ao acusado nem ao ofendido, que têm regime próprio de oitiva, previsto em capítulos específicos.",
+     "Será admitida entre acusados, entre acusado e testemunha e entre testemunhas, mas não entre acusado ou testemunha e a pessoa ofendida, pela condição de vítima desta.",
+     "Os acareados serão reperguntados para que expliquem os pontos de divergência, sendo dispensada a redução a termo do ato, por constar da gravação da audiência e do sistema.",
+     "Ausente alguma testemunha cujas declarações divirjam das de outra presente, a precatória para ouvi-la será expedida sempre, ainda que importe demora prejudicial ao processo."
+   ],
+   "answer": 0,
+   "explanation": "O art. 229 diz que “a acareação será admitida entre acusados, entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e a pessoa ofendida, e entre as pessoas ofendidas, sempre que divergirem, em suas declarações, sobre fatos ou circunstâncias relevantes”. As alternativas B e C restringem o rol legal. A D contraria o parágrafo único do mesmo artigo, que manda reduzir a termo o ato de acareação: “os acareados serão reperguntados, para que expliquem os pontos de divergências, reduzindo-se a termo o ato”. A E contraria o art. 230, pelo qual a diligência por precatória “só se realizará quando não importe demora prejudicial ao processo e o juiz a entenda conveniente”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 229, caput e parágrafo único, e 230"
+ },
+ {
+   "id": "cpp-m12-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a busca domiciliar e a busca pessoal, previstas nos arts. 240 a 249 do Código de Processo Penal, assinale a alternativa INCORRETA.",
+   "options": [
+     "A busca em mulher será feita por outra mulher, se não importar retardamento ou prejuízo da diligência.",
+     "O mandado de busca deverá indicar, o mais precisamente possível, a casa em que será realizada a diligência e o nome do respectivo proprietário ou morador.",
+     "Se houver ordem de prisão, constará do próprio texto do mandado de busca.",
+     "Será permitida a apreensão de documento em poder do defensor do acusado, ainda que ele não constitua elemento do corpo de delito.",
+     "A busca pessoal independerá de mandado no caso de prisão, de fundada suspeita de posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando determinada no curso de busca domiciliar."
+   ],
+   "answer": 3,
+   "explanation": "A alternativa D é a incorreta. O § 2º do art. 243 diz que “não será permitida a apreensão de documento em poder do defensor do acusado, salvo quando constituir elemento do corpo de delito”. As demais reproduzem a lei: o art. 249 diz que “a busca em mulher será feita por outra mulher, se não importar retardamento ou prejuízo da diligência”; o art. 243, I, exige a indicação da casa e do nome do “respectivo proprietário ou morador”; o § 1º do mesmo artigo diz que, “se houver ordem de prisão, constará do próprio texto do mandado de busca”; e o art. 244 dispensa mandado para a busca pessoal “no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida”, ou “quando a medida for determinada no curso de busca domiciliar”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 243, I e § 1º e § 2º, 244 e 249"
  }
 ];

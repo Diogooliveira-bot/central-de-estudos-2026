@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 712 do CPC diz que, verificado o desaparecimento dos autos, eletrônicos ou não, \"pode o juiz, de ofício, qualquer das partes ou o Ministério Público, se for o caso, promover-lhes a restauração\". O art. 714 diz que a parte contrária será citada para contestar \"no prazo de 5 (cinco) dias\", e o § 1º diz que, se ela concordar, lavra-se auto que, assinado pelas partes e homologado pelo juiz, suprirá o processo desaparecido, sem instrução pelo procedimento comum (reservado à falta de contestação ou à concordância parcial, conforme o § 2º). A restauração reconstrói o processo; não reabre o mérito. O art. 716, parágrafo único, diz: \"Aparecendo os autos originais, neles se prosseguirá, sendo-lhes apensados os autos da restauração\". E o art. 718 diz que quem houver dado causa ao desaparecimento responderá pelas custas da restauração e pelos honorários, sem prejuízo da responsabilidade civil ou penal.",
   "lawRef": "CPC (Lei 13.105/2015), arts. 712, 714, 716 e 718 (restauração de autos)"
+ },
+ {
+   "id": "cpc-m18-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Nas ações de manutenção e de reintegração de posse, o art. 561 do CPC indica o que incumbe ao autor provar. Julgue os itens.\n\nI. A sua posse.\nII. A boa-fé e o justo título que amparam a sua posse.\nIII. A data da turbação ou do esbulho.\nIV. A continuação da posse, embora turbada, na ação de manutenção, ou a perda da posse, na ação de reintegração.\n\nEstão corretos:",
+   "options": [
+     "apenas I e III.",
+     "apenas II e IV.",
+     "apenas I, II e III.",
+     "apenas I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O art. 561 diz: “Incumbe ao autor provar: I - a sua posse; II - a turbação ou o esbulho praticado pelo réu; III - a data da turbação ou do esbulho; IV - a continuação da posse, embora turbada, na ação de manutenção, ou a perda da posse, na ação de reintegração”. Os itens I, III e IV estão no artigo. O item II troca o texto: o autor prova a turbação ou o esbulho praticado pelo réu, e não a boa-fé e o justo título, que não são exigidos como prova nesse dispositivo. A data importa porque o art. 558 diz que o rito especial vale quando a ação é proposta “dentro de ano e dia da turbação ou do esbulho”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 561, I a IV; art. 558, caput"
+ },
+ {
+   "id": "cpc-m18-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre as multas previstas para a ação monitória no art. 702 do CPC, assinale a alternativa correta.",
+   "options": [
+     "O autor que propõe a monitória indevidamente e de má-fé é condenado a multa de até 10% do valor da causa, em favor do réu.",
+     "O réu que de má-fé opõe embargos é condenado a multa de até 20% do valor atribuído à causa, em favor do autor.",
+     "Rejeitados os embargos, o título executivo judicial só se constitui após o trânsito em julgado da sentença.",
+     "Se os embargos forem parciais, serão obrigatoriamente autuados em apartado, por determinação da lei, e não por critério do juiz.",
+     "O autor é intimado para responder aos embargos no prazo de 5 dias, e da sentença que os decide cabe agravo de instrumento."
+   ],
+   "answer": 0,
+   "explanation": "O art. 702, § 10, diz: “O juiz condenará o autor de ação monitória proposta indevidamente e de má-fé ao pagamento, em favor do réu, de multa de até dez por cento sobre o valor da causa”. O § 11 aplica o mesmo limite ao réu que de má-fé opuser embargos: “multa de até dez por cento sobre o valor atribuído à causa, em favor do autor”, e não 20%. O § 8º diz que, “rejeitados os embargos, constituir-se-á de pleno direito o título executivo judicial”, sem exigir trânsito em julgado. O § 7º diz que os embargos parciais serão autuados em apartado “a critério do juiz”. O § 5º dá ao autor “15 (quinze) dias” para responder, e o § 9º diz que cabe apelação contra a sentença.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 702, §§ 5º, 7º, 8º, 9º, 10 e 11"
+ },
+ {
+   "id": "cpc-m18-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Completa corretamente as lacunas: no inventário, o inventariante, intimado da nomeação, prestará o compromisso de bem e fielmente desempenhar a função dentro de ____; e, dentro de ____ contados da data em que prestou o compromisso, fará as primeiras declarações.",
+   "options": [
+     "10 dias; 20 dias.",
+     "5 dias; 30 dias.",
+     "15 dias; 10 dias.",
+     "20 dias; 5 dias.",
+     "5 dias; 20 dias."
+   ],
+   "answer": 4,
+   "explanation": "O art. 617, parágrafo único, diz: “O inventariante, intimado da nomeação, prestará, dentro de 5 (cinco) dias, o compromisso de bem e fielmente desempenhar a função”. O art. 620, caput, diz: “Dentro de 20 (vinte) dias contados da data em que prestou o compromisso, o inventariante fará as primeiras declarações, das quais se lavrará termo circunstanciado”. As demais combinações trocam um ou ambos os prazos. Para outro prazo próximo, o art. 611 diz que o inventário deve ser instaurado em 2 meses da abertura da sucessão e concluído nos 12 meses subsequentes.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 617, parágrafo único, e art. 620, caput"
+ },
+ {
+   "id": "cpc-m18-autoral-14",
+   "origem": "autoral-ia",
+   "q": "O juiz nomeará inventariante observando a ordem do art. 617 do CPC. Assinale a alternativa INCORRETA.",
+   "options": [
+     "O cônjuge ou companheiro sobrevivente é o primeiro, desde que estivesse convivendo com o outro ao tempo da morte.",
+     "O herdeiro que se achar na posse e na administração do espólio vem em seguida, se não houver cônjuge ou companheiro que possa ser nomeado.",
+     "O cessionário do herdeiro ou do legatário tem preferência sobre o herdeiro menor, representado por seu representante legal.",
+     "O testamenteiro pode ser nomeado se lhe tiver sido confiada a administração do espólio ou se toda a herança estiver distribuída em legados.",
+     "A pessoa estranha idônea só é nomeada quando não houver inventariante judicial."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta inverte a ordem legal. O art. 617 relaciona: “I - o cônjuge ou companheiro sobrevivente, desde que estivesse convivendo com o outro ao tempo da morte deste; II - o herdeiro que se achar na posse e na administração do espólio […]; III - qualquer herdeiro […]; IV - o herdeiro menor, por seu representante legal; V - o testamenteiro, se lhe tiver sido confiada a administração do espólio ou se toda a herança estiver distribuída em legados; VI - o cessionário do herdeiro ou do legatário; VII - o inventariante judicial, se houver; VIII - pessoa estranha idônea, quando não houver inventariante judicial”. O herdeiro menor (IV) precede o cessionário (VI).",
+   "lawRef": "CPC (Lei 13.105/2015), art. 617, I a VIII"
+ },
+ {
+   "id": "cpc-m18-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o inventário na forma de arrolamento (arts. 659 a 667 do CPC), assinale a alternativa INCORRETA.",
+   "options": [
+     "Quando o valor dos bens do espólio for igual ou inferior a 1.000 salários-mínimos, o inventário processa-se na forma de arrolamento.",
+     "O inventário não pode seguir a forma de arrolamento se houver interessado incapaz, ainda que todas as partes e o Ministério Público concordem.",
+     "No arrolamento não serão conhecidas questões relativas ao lançamento, pagamento ou quitação de taxas judiciárias e de tributos sobre a transmissão dos bens.",
+     "A existência de credores do espólio não impede a homologação da partilha, se forem reservados bens suficientes para o pagamento da dívida.",
+     "No arrolamento sumário, ressalvada a hipótese de reserva de bens para credor que impugne a estimativa, não se procede à avaliação dos bens."
+   ],
+   "answer": 1,
+   "explanation": "O art. 665 diz: “O inventário processar-se-á também na forma do art. 664, ainda que haja interessado incapaz, desde que concordem todas as partes e o Ministério Público”; logo, a afirmação de que o incapaz impede o arrolamento está incorreta. As demais são fiéis ao texto: art. 664 (“igual ou inferior a 1.000 (mil) salários-mínimos”), art. 662 (“não serão conhecidas ou apreciadas questões relativas ao lançamento, ao pagamento ou à quitação de taxas judiciárias e de tributos”), art. 663 (credores não impedem a homologação “se forem reservados bens suficientes”) e art. 661, que veda a avaliação ressalvada a hipótese do parágrafo único do art. 663.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 661, 662, 663, 664 e 665"
+ },
+ {
+   "id": "cpc-m18-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 669 do CPC, ficam sujeitos à sobrepartilha determinados bens. Julgue os itens.\n\nI. Os bens doados em vida pelo autor da herança a qualquer herdeiro.\nII. Os bens sonegados.\nIII. Os bens da herança descobertos após a partilha.\nIV. Os bens situados em lugar remoto da sede do juízo onde se processa o inventário.\n\nEstão corretos:",
+   "options": [
+     "apenas II, III e IV.",
+     "apenas I, II e III.",
+     "apenas I e IV.",
+     "apenas I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 669 diz: “São sujeitos à sobrepartilha os bens: I - sonegados; II - da herança descobertos após a partilha; III - litigiosos, assim como os de liquidação difícil ou morosa; IV - situados em lugar remoto da sede do juízo onde se processa o inventário”. Os itens II, III e IV do enunciado correspondem a hipóteses do artigo. O item I não: os bens doados em vida relacionam-se à colação (arts. 639 a 641), e não à sobrepartilha. O art. 670, parágrafo único, completa que “a sobrepartilha correrá nos autos do inventário do autor da herança”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 669, I a IV; art. 670, parágrafo único"
+ },
+ {
+   "id": "cpc-m18-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Nos embargos de terceiro opostos por credor com garantia real, o art. 680 do CPC restringe a defesa do embargado. Julgue as alegações.\n\nI. O devedor comum é insolvente.\nII. O título é nulo ou não obriga a terceiro.\nIII. Outra é a coisa dada em garantia.\nIV. O embargante agiu de má-fé ao constituir a garantia.\n\nO embargado somente poderá alegar:",
+   "options": [
+     "apenas I e II.",
+     "apenas II e IV.",
+     "apenas I, II e III.",
+     "apenas I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 680 diz: “Contra os embargos do credor com garantia real, o embargado somente poderá alegar que: I - o devedor comum é insolvente; II - o título é nulo ou não obriga a terceiro; III - outra é a coisa dada em garantia”. A alegação de má-fé do embargante na constituição da garantia não consta do rol, que é taxativo, como mostra o advérbio “somente”. Vale lembrar que o art. 674, § 2º, IV, trata como terceiro “o credor com garantia real para obstar expropriação judicial do objeto de direito real de garantia, caso não tenha sido intimado”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 680, I a III; art. 674, § 2º, IV"
+ },
+ {
+   "id": "cpc-m18-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a oposição (arts. 682 a 686 do CPC), assinale a alternativa correta.",
+   "options": [
+     "O opoente pode oferecer oposição até o trânsito em julgado da sentença proferida na ação originária.",
+     "Os opostos são citados, na pessoa de seus advogados, para contestar em prazos sucessivos de 10 dias.",
+     "Cabendo ao juiz decidir simultaneamente a ação originária e a oposição, conhecerá em primeiro lugar da ação originária.",
+     "Se a oposição for proposta após o início da audiência de instrução, o processo originário nunca será suspenso.",
+     "Se um dos opostos reconhecer a procedência do pedido, contra o outro prosseguirá o opoente."
+   ],
+   "answer": 4,
+   "explanation": "O art. 684 diz: “Se um dos opostos reconhecer a procedência do pedido, contra o outro prosseguirá o opoente”. Os demais itens erram: o art. 682 permite oferecer oposição “até ser proferida a sentença”, e não até o trânsito em julgado; o art. 683, parágrafo único, fala em citação na pessoa dos advogados “para contestar o pedido no prazo comum de 15 (quinze) dias”; o art. 686 diz que, decidindo simultaneamente, o juiz “desta conhecerá em primeiro lugar”, isto é, da oposição; e o art. 685, parágrafo único, diz que, proposta a oposição após o início da audiência de instrução, o juiz suspenderá o curso do processo ao fim da produção das provas, “salvo se concluir que a unidade da instrução atende melhor ao princípio da duração razoável do processo”.",
+   "lawRef": "CPC (Lei 13.105/2015), arts. 682, 683, parágrafo único, 684, 685, parágrafo único, e 686"
+ },
+ {
+   "id": "cpc-m18-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Na homologação do penhor legal, o art. 704 do CPC diz que a defesa só pode consistir em certas hipóteses. Assinale a alternativa que NÃO corresponde a uma delas.",
+   "options": [
+     "Nulidade do processo.",
+     "Incompetência relativa do juízo para processar a homologação.",
+     "Extinção da obrigação.",
+     "Não estar a dívida compreendida entre as previstas em lei, ou não estarem os bens sujeitos a penhor legal.",
+     "Alegação de haver sido ofertada caução idônea, rejeitada pelo credor."
+   ],
+   "answer": 1,
+   "explanation": "O art. 704 diz: “A defesa só pode consistir em: I - nulidade do processo; II - extinção da obrigação; III - não estar a dívida compreendida entre as previstas em lei ou não estarem os bens sujeitos a penhor legal; IV - alegação de haver sido ofertada caução idônea, rejeitada pelo credor”. A incompetência relativa não consta do rol, que é restrito pela expressão “só pode consistir”. O art. 703, § 3º, mostra que, na via extrajudicial, o notário notifica o devedor “para, no prazo de 5 (cinco) dias, pagar o débito ou impugnar sua cobrança, alegando por escrito uma das causas previstas no art. 704”.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 704, I a IV; art. 703, §§ 2º a 4º"
+ },
+ {
+   "id": "cpc-m18-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Na regulação de avaria grossa, o regulador apresentará o regulamento no prazo de até ____, contado da data da entrega dos documentos pelas partes; oferecido o regulamento, as partes terão vista pelo prazo comum de ____; e, havendo impugnação, o juiz decidirá no prazo de ____, após a oitiva do regulador.",
+   "options": [
+     "6 meses; 15 dias; 10 dias.",
+     "12 meses; 10 dias; 15 dias.",
+     "12 meses; 5 dias; 10 dias.",
+     "12 meses; 15 dias; 10 dias.",
+     "24 meses; 15 dias; 5 dias."
+   ],
+   "answer": 3,
+   "explanation": "O art. 710, caput, diz: “O regulador apresentará o regulamento da avaria grossa no prazo de até 12 (doze) meses, contado da data da entrega dos documentos nos autos pelas partes, podendo o prazo ser estendido a critério do juiz”. O § 1º diz que dele terão vista as partes “pelo prazo comum de 15 (quinze) dias” e, sem impugnação, será homologado por sentença; o § 2º diz que, havendo impugnação, “o juiz decidirá no prazo de 10 (dez) dias, após a oitiva do regulador”. As outras combinações trocam um desses números. Já o art. 708, § 1º, também usa 10 dias para o juiz decidir sobre a discordância quanto à abertura da avaria grossa.",
+   "lawRef": "CPC (Lei 13.105/2015), art. 710, caput e §§ 1º e 2º"
  }
 ];
