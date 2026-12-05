@@ -289,9 +289,11 @@ html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeVie
 @media (min-width:700px) and (any-pointer:coarse) {
   /* Leitor de apostilas e teoria */
   html.bc-tablet-device.bc-ui-v1 .bc-reading-appearance .bc-native-article {
-    font-size:1.25rem!important;
+    font-size:1.4rem!important;
     line-height:1.8!important;
-    max-width:74ch!important;
+    max-width:100%!important;
+    width:100%!important;
+    padding-inline:clamp(24px,3.5vw,56px)!important;
   }
   html.bc-tablet-device.bc-ui-v1 .bc-reading-appearance .bc-native-article :is(p,li,blockquote,td,th) {
     font-size:1em!important;
