@@ -146,9 +146,9 @@ test('tablet: Questões, módulo e Lei em Dia usam a largura da tela (sem coluna
 });
 
 test('tablet: painéis e filtros administrativos da Lei em Dia usam largura útil',()=>{
- const slim=readFileSync('ui/lei-em-dia-slim-v1.css','utf8');
- assert.match(slim,/\.compact-filter-content,[\s\S]*max-width:1360px!important/);
- assert.match(slim,/\.lei-admin-editor \{[\s\S]*width:100%!important/);
- assert.match(slim,/@media \(min-width:700px\)/);
- assert.match(slim,/\.filter-grid \{[\s\S]*repeat\(2,minmax\(0,1fr\)\)/);
+ const legibility=readFileSync('ui/tablet-legibility-v1.css','utf8');
+ assert.match(legibility,/\.compact-filter-content,[\s\S]*max-width:1360px!important/);
+ assert.match(legibility,/\.lei-admin-editor \{[\s\S]*width:100%!important/);
+ assert.match(legibility,/@media \(min-width:700px\)/);
+ assert.match(legibility,/\.filter-grid \{[\s\S]*repeat\(2,minmax\(0,1fr\)\)/);
 });
