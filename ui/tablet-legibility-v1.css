@@ -257,3 +257,29 @@ html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeVie
     grid-column:auto;
   }
 }
+
+/* Ajuste pontual de espaçamento: aproveitar melhor a área útil do tablet,
+   sem alterar estrutura, componentes ou comportamento da interface. */
+@media (min-width:700px) {
+  html.bc-tablet-device #appRoot {
+    padding-inline:clamp(12px,2vw,24px)!important;
+  }
+  html.bc-tablet-device #appRoot .workspace > .view.module-view,
+  html.bc-tablet-device.student-experience-v3 #appRoot #homeView.bc-focus-reading .home-grid {
+    width:100%!important;
+    max-width:none!important;
+    margin-inline:auto!important;
+    box-sizing:border-box!important;
+  }
+  html.bc-tablet-device .bcqa-overlay .bcqa-dialog {
+    width:100%!important;
+    max-width:none!important;
+    margin-inline:auto!important;
+    box-sizing:border-box!important;
+  }
+  html.bc-tablet-device .bcqa-dialog :is(.bcqa-strip,.bcqa-q,.bcqa-result,.bcqa-nav,.bcqa-uso,.bcqa-skel,.bcqa-keys) {
+    width:100%!important;
+    max-width:none!important;
+    box-sizing:border-box!important;
+  }
+}
