@@ -171,3 +171,115 @@ html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeVie
     grid-template-columns:minmax(0,1fr)!important;
   }
 }
+/* Tablet: páginas largas (módulo e Questões) aproveitam a largura da tela em vez de ficarem em uma coluna estreita no meio.
+   O texto de leitura continua com largura confortável (ele tem regra própria em reading-appearance). */
+@media (min-width:900px) {
+  html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView.bc-focus-reading .home-grid { max-width:min(1400px,100%)!important; }
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-overlay .bcqa-dialog { width:min(1360px,100%); }
+  html.bc-tablet-device .bcqa-dialog .bcqa-strip,
+  html.bc-tablet-device .bcqa-dialog .bcqa-q,
+  html.bc-tablet-device .bcqa-dialog .bcqa-result,
+  html.bc-tablet-device .bcqa-dialog .bcqa-nav,
+  html.bc-tablet-device .bcqa-dialog .bcqa-uso,
+  html.bc-tablet-device .bcqa-dialog .bcqa-skel,
+  html.bc-tablet-device .bcqa-dialog .bcqa-keys { max-width:1160px; }
+}
+
+/* Correção real de largura no tablet: remove os limites herdados dos layouts
+   internos. Aumentar somente o diálogo externo não basta se o conteúdo segue
+   preso a 780/1160 px ou se a página do módulo fica fora do seletor .view. */
+@media (min-width:900px) and (any-pointer:coarse) {
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-overlay {
+    padding:0!important;
+  }
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-overlay .bcqa-dialog {
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+  }
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-dialog .bcqa-strip,
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-dialog .bcqa-q,
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-dialog .bcqa-result,
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-dialog .bcqa-nav,
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-dialog .bcqa-uso,
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-dialog .bcqa-skel,
+  html.bc-tablet-device.bc-ui-v1.bc-topnav .bcqa-dialog .bcqa-keys {
+    width:100%!important;
+    max-width:none!important;
+    box-sizing:border-box!important;
+  }
+  html.bc-tablet-device.bc-ui-v1.bc-topnav #appRoot .workspace > .view.module-view {
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+    margin-inline:0!important;
+    box-sizing:border-box!important;
+  }
+  html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView.bc-focus-reading .home-grid {
+    width:100%!important;
+    max-width:none!important;
+    margin-inline:0!important;
+    box-sizing:border-box!important;
+  }
+}
+
+/* Telas administrativas da Lei em Dia: os limites de 830/960 px eram
+   apropriados para desktop compacto, mas desperdiçavam espaço em tablets. */
+@media (min-width:700px) and (any-pointer:coarse) {
+  .filter-content,
+  .compact-filter-content,
+  .audit-content {
+    width:100%!important;
+    max-width:1360px!important;
+    margin-inline:auto!important;
+    box-sizing:border-box!important;
+  }
+  .lei-admin-editor {
+    width:100%!important;
+    max-width:none!important;
+    box-sizing:border-box!important;
+  }
+  .lei-admin-editor .editor-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+  .filter-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+  .filter-grid>.filter-panel:last-child {
+    grid-column:1/-1;
+  }
+}
+@media (min-width:1100px) and (any-pointer:coarse) {
+  .filter-grid {
+    grid-template-columns:minmax(0,.82fr) minmax(0,1fr) minmax(0,1.25fr)!important;
+  }
+  .filter-grid>.filter-panel:last-child {
+    grid-column:auto;
+  }
+}
+
+/* Ajuste pontual de espaçamento: aproveitar melhor a área útil do tablet,
+   sem alterar estrutura, componentes ou comportamento da interface. */
+@media (min-width:700px) {
+  html.bc-tablet-device #appRoot {
+    padding-inline:clamp(12px,2vw,24px)!important;
+  }
+  html.bc-tablet-device #appRoot .workspace > .view.module-view,
+  html.bc-tablet-device.student-experience-v3 #appRoot #homeView.bc-focus-reading .home-grid {
+    width:100%!important;
+    max-width:none!important;
+    margin-inline:auto!important;
+    box-sizing:border-box!important;
+  }
+  html.bc-tablet-device .bcqa-overlay .bcqa-dialog {
+    width:100%!important;
+    max-width:none!important;
+    margin-inline:auto!important;
+    box-sizing:border-box!important;
+  }
+  html.bc-tablet-device .bcqa-dialog :is(.bcqa-strip,.bcqa-q,.bcqa-result,.bcqa-nav,.bcqa-uso,.bcqa-skel,.bcqa-keys) {
+    width:100%!important;
+    max-width:none!important;
+    box-sizing:border-box!important;
+  }
+}
