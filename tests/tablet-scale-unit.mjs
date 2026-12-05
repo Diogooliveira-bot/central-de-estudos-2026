@@ -94,8 +94,8 @@ test('CSS responsivo de tablet é isolado e chega depois do estilo geral',()=>{
  assert.match(css,/font-size:1rem!important/);
  assert.match(css,/any-pointer:coarse/);
  assert.ok(boot.indexOf('ui/tablet-scale-v1.js?v=20261117tablet1')>0);
- assert.ok(boot.indexOf('ui/tablet-legibility-v1.css?v=20261205r2')>boot.indexOf('ui/auto-scale-v1.css?v=20261115responsive1'));
- for(const p of ['/ui/tablet-scale-v1.js?v=20261117tablet1','/ui/tablet-legibility-v1.css?v=20261205r2']){
+ assert.ok(boot.indexOf('ui/tablet-legibility-v1.css?v=20261205r4')>boot.indexOf('ui/auto-scale-v1.css?v=20261115responsive1'));
+ for(const p of ['/ui/tablet-scale-v1.js?v=20261117tablet1','/ui/tablet-legibility-v1.css?v=20261205r4']){
   assert.ok(manifest.files.includes(p),p+' não incluído no pacote offline');
  }
 });
