@@ -83,7 +83,8 @@ test('interface preserva filtro acessível e inclui novos recursos no pacote off
  const html=read('tools/decorando.html');
  const css=read('ui/lei-em-dia-v1.css');
  const manifest=JSON.parse(read('central-offline-files-v66172.json'));
- assert.ok(html.includes('Filtrar questões'));
+ assert.ok(html.includes('← Questões'));
+ assert.ok(html.includes('aria-label="Voltar aos filtros"'));
  assert.ok(html.includes('typeof loadAdminEdits'));
  assert.match(css,/\.app-shell \.topbar>\.menu-button\{display:inline-flex!important/);
  assert.ok(manifest.files.includes('/tools/lei-em-dia-admin-editor.js?v=20261014edit3'));
