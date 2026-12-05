@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "A Lei 14.230/2021 (reforma da Lei de Improbidade Administrativa) atribuiu ao Ministério Público a legitimidade exclusiva para a ação e para o acordo, mas, nas ADIs 7.042 e 7.043, o STF restabeleceu a legitimidade ativa concorrente e disjuntiva entre o Ministério Público e a pessoa jurídica interessada, tanto para a ação quanto para o ANPC (erram A e B). O art. 17-B da Lei 8.429/1992 (Lei de Improbidade Administrativa) diz que o acordo deve produzir, \"ao menos\", \"o integral ressarcimento do dano\" e \"a reversão à pessoa jurídica lesada da vantagem indevida obtida, ainda que oriunda de agentes privados\". O § 1º, III, diz que o acordo depende de homologação judicial, \"independentemente de o acordo ocorrer antes ou depois do ajuizamento da ação de improbidade\" (erra a D). O § 4º diz que o acordo pode ser celebrado no curso da investigação, no curso da ação ou no momento da execução da sentença (erra a E).",
   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), art. 17-B, caput e §§ 1º, III, e 4º; STF, ADIs 7.042 e 7.043 (legitimidade concorrente)"
+ },
+ {
+   "id": "adm-m13-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o conceito de agente público e a sujeição de particulares às sanções da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), assinale a alternativa correta.",
+   "options": [
+     "É agente público somente quem exerce cargo, emprego ou função mediante remuneração e por investidura definitiva, ficando excluídos os que atuam de forma transitória ou sem remuneração.",
+     "Os agentes políticos não se incluem no conceito legal de agente público e respondem apenas pelo regime próprio de responsabilidade previsto na legislação que os rege, e não pela Lei.",
+     "O particular que celebra termo de parceria com a administração pública responde pela Lei apenas se for pessoa física, excluídas as pessoas jurídicas, ainda que recebam recursos públicos.",
+     "Sujeita-se às sanções da Lei, quanto a recursos de origem pública, o particular, pessoa física ou jurídica, que celebre convênio, contrato de gestão, termo de parceria, termo de cooperação ou ajuste equivalente.",
+     "É agente público somente quem exerce mandato, cargo, emprego ou função na administração direta, excluídas as entidades da administração indireta e as demais entidades do art. 1º."
+   ],
+   "answer": 3,
+   "explanation": "O art. 2º dispõe que \"consideram-se agente público o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades referidas no art. 1º\". Seu parágrafo único acrescenta que, \"No que se refere a recursos de origem pública, sujeita-se às sanções previstas nesta Lei o particular, pessoa física ou jurídica, que celebra com a administração pública convênio, contrato de repasse, contrato de gestão, termo de parceria, termo de cooperação ou ajuste administrativo equivalente\". Por isso erram as opções que exigem remuneração, excluem agentes políticos ou pessoas jurídicas, ou limitam o conceito à administração direta.",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), art. 2º, caput e parágrafo único"
+ },
+ {
+   "id": "adm-m13-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a responsabilidade sucessória prevista no art. 8º-A da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), assinale a alternativa correta.",
+   "options": [
+     "Nas hipóteses de fusão e de incorporação, a sucessora responde por todas as sanções da Lei decorrentes de atos anteriores à operação, ainda que não haja simulação ou fraude.",
+     "Nas hipóteses de fusão e de incorporação, a responsabilidade da sucessora restringe-se à reparação integral do dano, até o limite do patrimônio transferido, salvo simulação ou evidente intuito de fraude comprovados.",
+     "A responsabilidade sucessória do art. 8º não se aplica às hipóteses de alteração contratual, de transformação, de incorporação, de fusão ou de cisão societária, mas apenas à sucessão hereditária.",
+     "Na fusão e na incorporação, a responsabilidade da sucessora pela reparação do dano é ilimitada, não se restringindo ao patrimônio transferido, e alcança também as demais sanções da Lei.",
+     "A exceção à restrição de responsabilidade da sucessora depende de condenação definitiva da sociedade antecessora, não bastando comprovar simulação ou evidente intuito de fraude."
+   ],
+   "answer": 1,
+   "explanation": "O art. 8º-A, parágrafo único, dispõe que, \"Nas hipóteses de fusão e de incorporação, a responsabilidade da sucessora será restrita à obrigação de reparação integral do dano causado, até o limite do patrimônio transferido, não lhe sendo aplicáveis as demais sanções previstas nesta Lei decorrentes de atos e de fatos ocorridos antes da data da fusão ou da incorporação, exceto no caso de simulação ou de evidente intuito de fraude, devidamente comprovados\". O caput estende a responsabilidade sucessória do art. 8º \"também na hipótese de alteração contratual, de transformação, de incorporação, de fusão ou de cisão societária\". Erram as demais ao ampliar a responsabilidade, excluir as operações societárias ou criar exigência de condenação da antecessora.",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), art. 8º-A, caput e parágrafo único"
+ },
+ {
+   "id": "adm-m13-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre os atos de improbidade que importam enriquecimento ilícito, previstos no art. 9º da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), assinale a alternativa INCORRETA.",
+   "options": [
+     "Constitui ato de improbidade auferir, mediante a prática de ato doloso, qualquer tipo de vantagem patrimonial indevida em razão do exercício de cargo, mandato, função, emprego ou atividade nas entidades do art. 1º.",
+     "Constitui ato de improbidade receber vantagem econômica de qualquer natureza, direta ou indireta, para tolerar a exploração de jogos de azar, lenocínio, narcotráfico, contrabando, usura ou outra atividade ilícita.",
+     "Constitui ato de improbidade adquirir bens decorrentes dos atos do caput com valor desproporcional à evolução do patrimônio ou à renda do agente, assegurada a demonstração pelo agente da licitude da origem dessa evolução.",
+     "Constitui ato de improbidade utilizar, em obra ou serviço particular, qualquer bem móvel de propriedade ou à disposição das entidades do art. 1º, bem como o trabalho de servidores, empregados ou terceiros contratados por elas.",
+     "O enriquecimento ilícito pode configurar-se também por conduta culposa, quando o agente aufere vantagem indevida por negligência no exercício do cargo."
+   ],
+   "answer": 4,
+   "explanation": "A errada é a que admite enriquecimento ilícito culposo. O art. 9º, caput, exige que a vantagem seja auferida \"mediante a prática de ato doloso\". As demais estão corretas: inciso V (\"receber vantagem econômica de qualquer natureza, direta ou indireta, para tolerar a exploração ou a prática de jogos de azar, de lenocínio, de narcotráfico, de contrabando, de usura ou de qualquer outra atividade ilícita\"); inciso VII (aquisição de bens \"decorrentes dos atos descritos no caput\", \"assegurada a demonstração pelo agente da licitude da origem dessa evolução\") e inciso IV (utilizar \"qualquer bem móvel\" em obra ou serviço particular).",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), art. 9º, caput e incisos IV, V e VII"
+ },
+ {
+   "id": "adm-m13-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 10 da Lei 8.429/1992 (Lei de Improbidade Administrativa), que trata dos atos que causam lesão ao erário, na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), assinale a alternativa correta.",
+   "options": [
+     "A mera perda patrimonial decorrente da atividade econômica não acarretará improbidade administrativa, salvo se comprovado ato doloso praticado com essa finalidade.",
+     "Constitui ato de improbidade que causa lesão ao erário a ação ou omissão dolosa ou culposa que enseje perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação de bens.",
+     "Constitui ato de improbidade agir negligentemente na arrecadação de tributo ou de renda, bem como na conservação do patrimônio público.",
+     "Não constitui ato de improbidade conceder, aplicar ou manter benefício financeiro ou tributário contrário ao art. 8º-A da Lei Complementar 116/2003, por não haver previsão no art. 10.",
+     "A perda patrimonial decorrente da atividade econômica configura improbidade sempre que o agente tenha atuado com culpa grave."
+   ],
+   "answer": 0,
+   "explanation": "O art. 10, § 2º, estabelece: \"A mera perda patrimonial decorrente da atividade econômica não acarretará improbidade administrativa, salvo se comprovado ato doloso praticado com essa finalidade\". As outras alternativas contrariam o texto: o caput exige \"ação ou omissão dolosa\" que enseje, \"efetiva e comprovadamente, perda patrimonial\", sem a modalidade culposa; o inciso X fala em \"agir ilicitamente na arrecadação de tributo ou de renda\", e não em agir negligentemente; e o inciso XXII prevê expressamente como ato de improbidade \"conceder, aplicar ou manter benefício financeiro ou tributário contrário ao que dispõem o caput e o § 1º do art. 8º-A da Lei Complementar nº 116\".",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), art. 10, caput, X, XXII e § 2º"
+ },
+ {
+   "id": "adm-m13-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre os atos de improbidade que atentam contra os princípios da administração pública, previstos no art. 11 da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), julgue os itens.\nI. Constitui ato de improbidade negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei.\nII. Constitui ato de improbidade deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades.\nIII. Constitui ato de improbidade nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para cargo em comissão ou de confiança, compreendido o ajuste mediante designações recíprocas.\nIV. Constitui ato de improbidade frustrar a licitude de concurso público, ainda que sem ofensa à imparcialidade e sem a finalidade de obter benefício próprio ou de terceiros.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I, II e III.",
+     "I, III e IV.",
+     "II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Estão certos os itens I, II e III, que reproduzem o art. 11, IV (\"negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei\"), VI (\"deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades\") e XI (nomeação de parentes \"até o terceiro grau, inclusive\", \"compreendido o ajuste mediante designações recíprocas\"). O item IV está errado: o inciso V só tipifica \"frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de procedimento licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de terceiros\".",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), art. 11, IV, V, VI e XI"
+ },
+ {
+   "id": "adm-m13-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre as cominações do art. 12 da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), julgue os itens.\nI. A multa civil pode ser aumentada até o dobro, se o juiz considerar que, em virtude da situação econômica do réu, o valor calculado na forma dos incisos I, II e III do caput é ineficaz para reprovação e prevenção do ato.\nII. Em atos de menor ofensa aos bens jurídicos tutelados pela Lei, a sanção limitar-se-á à multa, sem prejuízo do ressarcimento do dano e da perda dos valores obtidos, quando for o caso.\nIII. Se ocorrer lesão ao patrimônio público, a reparação do dano deverá deduzir o ressarcimento ocorrido nas instâncias criminal, civil e administrativa que tiver por objeto os mesmos fatos.\nIV. As sanções aplicadas a pessoas jurídicas com base nesta Lei e na Lei Anticorrupção podem ser cumuladas integralmente, sem observância do non bis in idem.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I e IV.",
+     "II, III e IV.",
+     "I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "O art. 12, § 2º, permite aumentar a multa \"até o dobro\" quando, pela situação econômica do réu, o valor calculado \"é ineficaz para reprovação e prevenção do ato de improbidade\" (item I). O § 5º dispõe que, \"No caso de atos de menor ofensa aos bens jurídicos tutelados por esta Lei, a sanção limitar-se-á à aplicação de multa, sem prejuízo do ressarcimento do dano e da perda dos valores obtidos\" (item II). O § 6º manda deduzir o ressarcimento obtido nas instâncias criminal, civil e administrativa (item III). O item IV é falso: o § 7º determina que as sanções aplicadas a pessoas jurídicas com base nesta Lei e na Lei 12.846/2013 (Lei Anticorrupção) \"deverão observar o princípio constitucional do non bis in idem\".",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), art. 12, §§ 2º, 5º, 6º e 7º"
+ },
+ {
+   "id": "adm-m13-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a relação entre as sanções da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), e as demais esferas, em seu art. 21, julgue os itens.\nI. A aplicação das sanções independe da efetiva ocorrência de dano ao patrimônio público, salvo quanto à pena de ressarcimento e às condutas previstas no art. 10.\nII. A aplicação das sanções independe da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal ou Conselho de Contas.\nIII. As sentenças civis e penais produzirão efeitos em relação à ação de improbidade quando concluírem pela inexistência da conduta ou pela negativa da autoria.\nIV. As sanções eventualmente aplicadas em outras esferas não se compensam com as aplicadas nos termos da Lei, em razão da independência das instâncias.\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e III.",
+     "I e IV.",
+     "II e IV.",
+     "III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 21, I, dispõe que a aplicação das sanções independe \"da efetiva ocorrência de dano ao patrimônio público, salvo quanto à pena de ressarcimento e às condutas previstas no art. 10 desta Lei\"; o inciso II, que independe \"da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal ou Conselho de Contas\"; e o § 3º, que \"As sentenças civis e penais produzirão efeitos em relação à ação de improbidade quando concluírem pela inexistência da conduta ou pela negativa da autoria\". O item IV é falso: o § 5º diz que \"Sanções eventualmente aplicadas em outras esferas deverão ser compensadas com as sanções aplicadas nos termos desta Lei\".",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), art. 21, I, II, § 3º e § 5º"
+ },
+ {
+   "id": "adm-m13-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a indisponibilidade de bens, regulada no art. 16 da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), assinale a alternativa INCORRETA.",
+   "options": [
+     "Na ação de improbidade poderá ser formulado, em caráter antecedente ou incidente, pedido de indisponibilidade de bens dos réus, para garantir a integral recomposição do erário ou do acréscimo patrimonial resultante de enriquecimento ilícito.",
+     "Havendo mais de um réu, a somatória dos valores declarados indisponíveis não poderá superar o montante indicado na petição inicial como dano ao erário ou como enriquecimento ilícito.",
+     "É vedada a decretação de indisponibilidade do bem de família do réu em qualquer hipótese, ainda que comprovado que o imóvel seja fruto de vantagem patrimonial indevida.",
+     "É vedada a decretação de indisponibilidade da quantia de até 40 salários mínimos depositados em caderneta de poupança, em outras aplicações financeiras ou em conta-corrente.",
+     "O valor da indisponibilidade considerará a estimativa de dano indicada na petição inicial, permitida a substituição por caução idônea, fiança bancária ou seguro-garantia judicial, a requerimento do réu."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a alternativa C. O art. 16, § 14, veda a indisponibilidade do bem de família do réu, \"salvo se comprovado que o imóvel seja fruto de vantagem patrimonial indevida, conforme descrito no art. 9º desta Lei\". As demais reproduzem a lei: caput (\"em caráter antecedente ou incidente\"); § 5º (a somatória \"não poderá superar o montante indicado na petição inicial\"); § 6º (substituição \"por caução idônea, por fiança bancária ou por seguro-garantia judicial, a requerimento do réu\"); e § 13 (\"É vedada a decretação de indisponibilidade da quantia de até 40 (quarenta) salários mínimos\").",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), art. 16, caput, §§ 5º, 6º, 13 e 14"
+ },
+ {
+   "id": "adm-m13-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 17 da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa): estando a petição inicial em devida forma, o juiz ordenará a citação dos requeridos para que a contestem no prazo comum de ___ dias; havendo possibilidade de solução consensual, as partes poderão requerer a interrupção do prazo para a contestação por prazo não superior a ___ dias; e, das decisões interlocutórias, caberá ___.",
+   "options": [
+     "15; 90; agravo de instrumento.",
+     "30; 90; agravo de instrumento.",
+     "30; 60; agravo de instrumento.",
+     "30; 90; apelação.",
+     "45; 120; agravo de instrumento."
+   ],
+   "answer": 1,
+   "explanation": "O art. 17, § 7º, determina a citação dos requeridos \"para que a contestem no prazo comum de 30 (trinta) dias, iniciado o prazo na forma do art. 231 da Lei nº 13.105\" (Código de Processo Civil). O § 10-A prevê que, \"Havendo a possibilidade de solução consensual, poderão as partes requerer ao juiz a interrupção do prazo para a contestação, por prazo não superior a 90 (noventa) dias\". E o § 21 dispõe: \"Das decisões interlocutórias caberá agravo de instrumento, inclusive da decisão que rejeitar questões preliminares suscitadas pelo réu em sua contestação\". Os demais números ou o recurso de apelação não correspondem ao texto.",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), art. 17, §§ 7º, 10-A e 21"
+ },
+ {
+   "id": "adm-m13-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 18-A da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa): a requerimento do réu, na fase de cumprimento da sentença, o juiz unificará as sanções aplicadas com outras já impostas em outros processos; no caso de continuidade de ilícito, promoverá a maior sanção aplicada, aumentada de ___, ou a soma das penas, o que for mais benéfico ao réu; no caso de prática de novos atos ilícitos pelo mesmo sujeito, ___ as sanções; e as sanções de suspensão de direitos políticos e de proibição de contratar ou de receber incentivos fiscais ou creditícios observarão o limite máximo de ___ anos.",
+   "options": [
+     "1/2; somará; 20.",
+     "1/3; somará; 14.",
+     "1/3; unificará em uma única; 20.",
+     "1/3; somará; 20.",
+     "1/6; somará; 12."
+   ],
+   "answer": 3,
+   "explanation": "O art. 18-A estabelece, no inciso I, que, \"no caso de continuidade de ilícito, o juiz promoverá a maior sanção aplicada, aumentada de 1/3 (um terço), ou a soma das penas, o que for mais benéfico ao réu\"; no inciso II, que, \"no caso de prática de novos atos ilícitos pelo mesmo sujeito, o juiz somará as sanções\"; e, no parágrafo único, que as sanções de suspensão de direitos políticos e de proibição de contratar ou de receber incentivos \"observarão o limite máximo de 20 (vinte) anos\". As demais alternativas trocam a fração, a regra para novos ilícitos (somar, e não unificar) ou o teto de 20 anos (14 e 12 anos são limites do art. 12, não do art. 18-A).",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), art. 18-A, I, II e parágrafo único"
  }
 ];

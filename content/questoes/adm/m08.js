@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "Entre a Administração direta e as entidades da indireta não há hierarquia, mas vinculação. O controle que o ministério exerce é a supervisão ministerial, chamada de tutela ou controle finalístico, que só existe nos limites da lei. O art. 26 do Decreto-Lei 200/1967 (lei que organiza a Administração Pública Federal) diz que, no tocante à Administração Indireta, a supervisão ministerial visará a assegurar, essencialmente, a realização dos objetivos fixados nos atos de constituição da entidade, a harmonia com a política e a programação do Governo, a eficiência administrativa e a autonomia administrativa, operacional e financeira da entidade. Por isso o ministro não pode, por conta própria, reformar ou avocar decisões da autarquia como se fosse seu superior. Esse controle é interno ao Poder Executivo, e não externo como o do TCU.",
   "lawRef": "Decreto-Lei 200/1967 (lei que organiza a Administração Pública Federal), arts. 19 e 26 (supervisão ministerial); doutrina sobre controle finalístico"
+ },
+ {
+   "id": "adm-m08-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 5º, LXX, da Constituição Federal, o mandado de segurança coletivo pode ser impetrado por:",
+   "options": [
+     "partido político com representação no Congresso Nacional ou em Assembleia Legislativa, e por associação com mais de dois anos de funcionamento",
+     "qualquer cidadão, na defesa de direitos difusos, e por partido político, ainda que sem representação no Congresso Nacional",
+     "organização sindical, entidade de classe ou associação, independentemente do tempo de constituição, em defesa de seus membros ou associados",
+     "partido político com representação no Congresso Nacional; e organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano",
+     "partido político com representação no Congresso Nacional e associação legalmente constituída há pelo menos um ano, sendo vedada a legitimidade de organização sindical e de entidade de classe, em qualquer hipótese"
+   ],
+   "answer": 3,
+   "explanation": "O art. 5º, LXX, da Constituição prevê dois grupos de legitimados: \"a) partido político com representação no Congresso Nacional; b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados\". A D reproduz a regra. A A acrescenta representação em Assembleia e muda o prazo para dois anos, a B dá legitimidade a qualquer cidadão (que é do art. 5º, LXXIII, a ação popular) e dispensa a representação do partido, a C elimina o tempo mínimo de um ano para a associação, e a E exclui a organização sindical, que o texto inclui expressamente.",
+   "lawRef": "Constituição Federal, art. 5º, inciso LXX, alíneas a e b"
+ },
+ {
+   "id": "adm-m08-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre as ações constitucionais do art. 5º da Constituição Federal, julgue os itens.\nI. Conceder-se-á habeas corpus sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder.\nII. Conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público.\nIII. Conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania.\nIV. Conceder-se-á habeas data para assegurar o conhecimento de informações relativas à pessoa do impetrante ou de terceiros, constantes de registros ou bancos de dados de entidades governamentais.",
+   "options": [
+     "Estão corretos apenas os itens I, II e III.",
+     "Estão corretos apenas os itens I e IV.",
+     "Estão corretos apenas os itens II e IV.",
+     "Estão corretos apenas os itens III e IV.",
+     "Estão corretos apenas os itens I, II e IV."
+   ],
+   "answer": 0,
+   "explanation": "O item IV é o único errado. O art. 5º, LXXII, a, concede o habeas data \"para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público\"; não alcança informações de terceiros. Os itens I, II e III reproduzem, respectivamente, os incisos LXVIII (\"liberdade de locomoção, por ilegalidade ou abuso de poder\"), LXIX (\"direito líquido e certo, não amparado por habeas-corpus ou habeas-data\") e LXXI (\"a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais\"). Resposta: A.",
+   "lawRef": "Constituição Federal, art. 5º, incisos LXVIII, LXIX, LXXI e LXXII, alínea a"
+ },
+ {
+   "id": "adm-m08-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Conforme o art. 5º, LXXIII, da Constituição Federal, a ação popular:",
+   "options": [
+     "pode ser proposta por qualquer pessoa física ou jurídica, para anular ato lesivo ao patrimônio público, à moralidade administrativa ou à ordem econômica, com isenção de custas",
+     "pode ser proposta por qualquer cidadão contra ato lesivo ao patrimônio público ou à moralidade, e o autor fica isento de custas e de sucumbência mesmo se houver má-fé",
+     "pode ser proposta por qualquer cidadão contra ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade, ao meio ambiente e ao patrimônio histórico e cultural, sendo o autor, salvo comprovada má-fé, isento de custas e de sucumbência",
+     "pode ser proposta por qualquer cidadão contra ato lesivo ao patrimônio público ou de entidade de que o Estado participe e à moralidade administrativa, ficando o autor isento de custas judiciais, mas sujeito ao ônus da sucumbência, em qualquer hipótese, mesmo sem má-fé",
+     "pode ser proposta por qualquer cidadão contra ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e à ordem econômica, ficando o autor isento de custas e do ônus da sucumbência, salvo culpa grave"
+   ],
+   "answer": 2,
+   "explanation": "O art. 5º, LXXIII, diz: \"qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência\". A C reproduz esse texto. A A troca o legitimado (cidadão) por pessoa física ou jurídica, a B afasta a ressalva da má-fé, a D mantém o ônus da sucumbência, que a Constituição também afasta, e a E coloca \"ordem econômica\" no lugar do patrimônio histórico e cultural e substitui \"má-fé\" por \"culpa grave\".",
+   "lawRef": "Constituição Federal, art. 5º, inciso LXXIII"
+ },
+ {
+   "id": "adm-m08-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Nos termos da Lei 12.016/2009 (Lei do Mandado de Segurança), não se concederá mandado de segurança quando se tratar:\nI. de ato do qual caiba recurso administrativo, ainda que sem efeito suspensivo;\nII. de decisão judicial da qual caiba recurso com efeito suspensivo;\nIII. de decisão judicial transitada em julgado.\nEstá(ão) correto(s):",
+   "options": [
+     "apenas o item I.",
+     "apenas os itens I e II.",
+     "apenas os itens I e III.",
+     "os itens I, II e III.",
+     "apenas os itens II e III."
+   ],
+   "answer": 4,
+   "explanation": "O art. 5º veda o mandado de segurança: \"I - de ato do qual caiba recurso administrativo com efeito suspensivo, independentemente de caução; II - de decisão judicial da qual caiba recurso com efeito suspensivo; III - de decisão judicial transitada em julgado\". O item I está errado porque omite a exigência de efeito suspensivo: a mera existência de recurso administrativo sem efeito suspensivo não impede o mandado. Os itens II e III reproduzem a lei. A alternativa correta é a E.",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 5º, incisos I, II e III"
+ },
+ {
+   "id": "adm-m08-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Complete conforme a Lei 12.016/2009 (Lei do Mandado de Segurança): ao despachar a inicial, o juiz ordenará a notificação do coator para prestar informações no prazo de ____ dias; findo esse prazo, o Ministério Público opinará no prazo improrrogável de ____ dias; e, com ou sem parecer, a decisão deverá ser proferida em ____ dias.",
+   "options": [
+     "10; 5; 60",
+     "10; 10; 30",
+     "10; 15; 30",
+     "15; 10; 60",
+     "5; 15; 30"
+   ],
+   "answer": 1,
+   "explanation": "O art. 7º, I, manda notificar o coator \"a fim de que, no prazo de 10 (dez) dias, preste as informações\". O art. 12 completa: o Ministério Público \"opinará, dentro do prazo improrrogável de 10 (dez) dias\", e, no parágrafo único, \"com ou sem o parecer do Ministério Público, os autos serão conclusos ao juiz, para a decisão, a qual deverá ser necessariamente proferida em 30 (trinta) dias\". Daí a sequência 10, 10 e 30 (alternativa B). As demais alteram um ou mais prazos, como 5 ou 15 dias para o parecer e 60 dias para a decisão.",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 7º, inciso I, e art. 12, caput e parágrafo único"
+ },
+ {
+   "id": "adm-m08-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a relação entre o mandado de segurança coletivo e as ações individuais, dispõe a Lei 12.016/2009 (Lei do Mandado de Segurança) que o mandado de segurança coletivo:",
+   "options": [
+     "induz litispendência para as ações individuais, que devem ser extintas sem resolução do mérito quando propostas pelos membros do grupo ou categoria",
+     "beneficia o impetrante a título individual em qualquer caso, ainda que ele não desista do seu mandado de segurança no prazo legal",
+     "exige que o impetrante individual desista de seu mandado no prazo de 15 dias para ser beneficiado pela coisa julgada coletiva",
+     "não induz litispendência, mas a coisa julgada não beneficia o impetrante individual que não pedir desistência em 30 dias da ciência comprovada da impetração coletiva",
+     "não induz litispendência, mas a coisa julgada não beneficia o impetrante individual que não pedir desistência em 120 dias da impetração coletiva"
+   ],
+   "answer": 3,
+   "explanation": "O art. 22, § 1º, estabelece que \"o mandado de segurança coletivo não induz litispendência para as ações individuais, mas os efeitos da coisa julgada não beneficiarão o impetrante a título individual se não requerer a desistência de seu mandado de segurança no prazo de 30 (trinta) dias a contar da ciência comprovada da impetração da segurança coletiva\". A D reproduz o texto. A A afirma litispendência, que a lei nega. A B ignora a exigência de desistência. A C usa prazo de 15 dias, e a E usa 120 dias (que é o prazo do art. 23 para impetrar) sem a ciência comprovada.",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 22, § 1º"
+ },
+ {
+   "id": "adm-m08-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a sentença e o recurso no mandado de segurança, assinale a alternativa INCORRETA, conforme a Lei 12.016/2009 (Lei do Mandado de Segurança).",
+   "options": [
+     "A sentença que conceder o mandado de segurança só pode ser executada após o trânsito em julgado, vedada a execução provisória.",
+     "Da sentença, denegando ou concedendo o mandado, cabe apelação.",
+     "Concedida a segurança, a sentença estará sujeita obrigatoriamente ao duplo grau de jurisdição.",
+     "Estende-se à autoridade coatora o direito de recorrer.",
+     "O pagamento de vencimentos e vantagens a servidor, assegurados em sentença concessiva, só alcança as prestações vencidas a contar do ajuizamento da inicial."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a A. O art. 14, § 3º, diz que \"a sentença que conceder o mandado de segurança pode ser executada provisoriamente\", salvo nos casos em que for vedada a concessão da liminar; a lei, portanto, admite a execução provisória. As demais reproduzem o art. 14: o caput (\"cabe apelação\"), o § 1º (\"estará sujeita obrigatoriamente ao duplo grau de jurisdição\"), o § 2º (\"Estende-se à autoridade coatora o direito de recorrer\") e o § 4º (pagamento \"somente será efetuado relativamente às prestações que se vencerem a contar da data do ajuizamento da inicial\").",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 14, caput e §§ 1º a 4º"
+ },
+ {
+   "id": "adm-m08-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a escolha dos Ministros do Tribunal de Contas da União, o art. 73, § 2º, da Constituição Federal dispõe que serão escolhidos:",
+   "options": [
+     "metade pelo Presidente da República, com aprovação do Senado Federal, e metade pelo Congresso Nacional, sem lista prévia",
+     "um terço pelo Congresso Nacional e dois terços pelo Presidente da República, com aprovação do Senado Federal, entre membros do Ministério Público",
+     "um terço pelo Presidente da República, todos dentre auditores e membros do Ministério Público junto ao Tribunal, em lista tríplice, e dois terços pelo Congresso Nacional",
+     "um terço pelo Presidente da República, sem aprovação do Senado Federal, sendo os demais escolhidos pelo Congresso Nacional entre auditores, procuradores e membros do Ministério Público de Contas",
+     "um terço pelo Presidente da República, com aprovação do Senado, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, e dois terços pelo Congresso"
+   ],
+   "answer": 4,
+   "explanation": "O art. 73, § 2º, dispõe: \"I - um terço pelo Presidente da República, com aprovação do Senado Federal, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento; II - dois terços pelo Congresso Nacional\". A E reproduz esse arranjo. A A usa metade e metade, a B inverte as proporções, a C diz que \"todos\" os indicados pelo Presidente vêm de auditores e membros do Ministério Público (a lei fala em dois, alternadamente), e a D dispensa a aprovação do Senado.",
+   "lawRef": "Constituição Federal, art. 73, § 2º, incisos I e II"
+ },
+ {
+   "id": "adm-m08-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as competências do Tribunal de Contas da União, julgue os itens, conforme o art. 71 da Constituição Federal.\nI. Compete-lhe fiscalizar a aplicação de quaisquer recursos repassados pela União, mediante convênio, acordo, ajuste ou outros instrumentos congêneres, a Estado, ao Distrito Federal ou a Município.\nII. Compete-lhe prestar as informações solicitadas pelo Congresso Nacional, por qualquer de suas Casas ou por qualquer das respectivas Comissões, sobre a fiscalização e os resultados de auditorias e inspeções.\nIII. As decisões do Tribunal de que resulte imputação de débito ou multa têm eficácia de título executivo.\nIV. O Tribunal encaminha ao Congresso Nacional, semestral e bienalmente, relatório de suas atividades.",
+   "options": [
+     "Estão corretos apenas os itens I e II.",
+     "Estão corretos apenas os itens I e IV.",
+     "Estão corretos apenas os itens I, II e III.",
+     "Estão corretos apenas os itens II, III e IV.",
+     "Todos os itens estão corretos."
+   ],
+   "answer": 2,
+   "explanation": "O item IV está errado. O art. 71, § 4º, diz que \"o Tribunal encaminhará ao Congresso Nacional, trimestral e anualmente, relatório de suas atividades\". Os demais reproduzem a Constituição: o inciso VI (\"fiscalizar a aplicação de quaisquer recursos repassados pela União mediante convênio, acordo, ajuste ou outros instrumentos congêneres, a Estado, ao Distrito Federal ou a Município\"), o inciso VII (prestar informações solicitadas pelo Congresso, por qualquer de suas Casas ou Comissões) e o § 3º (\"terão eficácia de título executivo\"). A alternativa C está correta.",
+   "lawRef": "Constituição Federal, art. 71, incisos VI e VII, e §§ 3º e 4º"
+ },
+ {
+   "id": "adm-m08-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a ação popular, assinale a alternativa INCORRETA, conforme a Lei 4.717/1965 (Lei da Ação Popular).",
+   "options": [
+     "A ação prescreve em 5 (cinco) anos.",
+     "A sentença que julgar a lide manifestamente temerária condenará o autor ao pagamento do dobro das custas.",
+     "A sentença tem eficácia de coisa julgada oponível erga omnes, exceto se improcedente por deficiência de prova, caso em que qualquer cidadão poderá propor outra ação com nova prova.",
+     "O Ministério Público acompanhará a ação, sendo-lhe vedado, em qualquer hipótese, assumir a defesa do ato impugnado ou dos seus autores.",
+     "As certidões e informações requeridas pelo cidadão devem ser fornecidas dentro de 15 dias da entrega, sob recibo, do requerimento."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a B. O art. 13 prevê que a sentença que julgar a lide \"manifestamente temerária, condenará o autor ao pagamento do décuplo das custas\", e não do dobro. As demais estão corretas: o art. 21 (\"prescreve em 5 (cinco) anos\"); o art. 18 (\"eficácia de coisa julgada oponível erga omnes, exceto no caso de haver sido a ação julgada improcedente por deficiência de prova\"); o art. 6º, § 4º (\"vedado, em qualquer hipótese, assumir a defesa do ato impugnado\"); e o art. 1º, § 5º (\"dentro de 15 (quinze) dias da entrega, sob recibo\").",
+   "lawRef": "Lei 4.717/1965 (Lei da Ação Popular), arts. 1º, § 5º, 6º, § 4º, 13, 18 e 21"
  }
 ];

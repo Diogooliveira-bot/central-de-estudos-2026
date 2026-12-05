@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 165, I, \"c\", da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) diz que cabe recurso, no prazo de 3 dias úteis, contra ato de habilitação ou inabilitação. O § 1º, I, diz que a intenção de recorrer \"deverá ser manifestada imediatamente, sob pena de preclusão\" (erro da D), e o prazo das razões começa na data de intimação ou de lavratura da ata de habilitação ou inabilitação; o inciso II diz que a apreciação se dá em fase única. O § 2º diz que o recurso é dirigido à autoridade que praticou o ato, que, se não reconsiderar em 3 dias úteis, o encaminha à autoridade superior, que decide \"no prazo máximo de 10 (dez) dias úteis\" (erro da A e da E). O art. 168 diz que o recurso e o pedido de reconsideração \"terão efeito suspensivo do ato ou da decisão recorrida até que sobrevenha decisão final da autoridade competente\" (erro da C).",
   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 165, I, \"c\", e §§ 1º e 2º; art. 168"
+ },
+ {
+   "id": "adm-m16-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a garantia de proposta na Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), analise as afirmativas.\nI. Pode ser exigida, no momento da apresentação da proposta, como requisito de pré-habilitação.\nII. Não pode ser superior a 5% do valor estimado para a contratação.\nIII. Será devolvida aos licitantes no prazo de 10 dias úteis, contado da assinatura do contrato ou da data em que for declarada fracassada a licitação.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "II e III, apenas.",
+     "I e III, apenas.",
+     "I, II e III.",
+     "Apenas II."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos os itens I e III. O art. 58, caput, diz que \"poderá ser exigida, no momento da apresentação da proposta, a comprovação do recolhimento de quantia a título de garantia de proposta, como requisito de pré-habilitação\" (item I). O § 2º dispõe que ela \"será devolvida aos licitantes no prazo de 10 (dez) dias úteis, contado da assinatura do contrato ou da data em que for declarada fracassada a licitação\" (item III). O item II erra no percentual: o § 1º determina que \"a garantia de proposta não poderá ser superior a 1% (um por cento) do valor estimado para a contratação\", e não 5%.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 58, caput e §§ 1º e 2º (garantia de proposta)"
+ },
+ {
+   "id": "adm-m16-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o leilão na Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos).",
+   "options": [
+     "O leilão deve ser homologado logo após a fase de lances, antes de eventual recurso e do pagamento pelo vencedor, que será exigido apenas na assinatura do contrato.",
+     "Pode ser cometido a leiloeiro oficial ou a servidor designado pela autoridade competente da Administração, e regulamento disporá sobre seus procedimentos operacionais.",
+     "Se a Administração optar por leiloeiro oficial, deverá selecioná-lo mediante credenciamento ou pregão, com critério de maior desconto para as comissões cobradas.",
+     "O leilão não exige registro cadastral prévio e não tem fase de habilitação, e o edital será também afixado em local de ampla circulação de pessoas na sede da Administração.",
+     "O edital deve conter a descrição do bem, o valor da avaliação, o preço mínimo de alienação, as condições de pagamento e a especificação de eventuais ônus ou gravames existentes."
+   ],
+   "answer": 0,
+   "explanation": "A alternativa incorreta é a que dispensa recurso e pagamento antes da homologação. O art. 31, § 4º, determina que o leilão \"deverá ser homologado assim que concluída a fase de lances, superada a fase recursal e efetivado o pagamento pelo licitante vencedor, na forma definida no edital\". As demais reproduzem a lei: o caput admite leiloeiro oficial ou servidor designado; o § 1º manda selecionar o leiloeiro por \"credenciamento ou licitação na modalidade pregão\" e adotar \"maior desconto\" para as comissões; o § 3º prevê a afixação do edital em local de ampla circulação; o § 4º afirma que o leilão \"não exigirá registro cadastral prévio, não terá fase de habilitação\"; e o § 2º lista o conteúdo do edital.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 31, caput e §§ 1º a 4º (leilão)"
+ },
+ {
+   "id": "adm-m16-autoral-13",
+   "origem": "autoral-ia",
+   "q": "No julgamento por melhor técnica ou por técnica e preço, a atribuição de notas a quesitos de natureza qualitativa é feita por banca designada para esse fim. Segundo a Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), a banca:",
+   "options": [
+     "terá no mínimo 5 membros, todos servidores efetivos ou empregados públicos pertencentes aos quadros permanentes da Administração Pública, sendo vedada a participação de terceiros.",
+     "terá no mínimo 3 membros, todos servidores efetivos ou empregados públicos, sendo vedada a contratação de profissionais externos para avaliar os quesitos qualitativos do edital.",
+     "terá número ímpar de membros e deverá contar com um representante do órgão de controle interno, que presidirá a avaliação dos quesitos de natureza técnica.",
+     "será composta exclusivamente pelos agentes da comissão de contratação, que atuarão também como avaliadores das propostas de preço apresentadas pelos licitantes.",
+     "terá no mínimo 3 membros e poderá incluir profissionais contratados por conhecimento técnico, experiência ou renome, desde que supervisionados por profissionais designados conforme o art. 7º."
+   ],
+   "answer": 4,
+   "explanation": "O art. 37, § 1º, estabelece que \"a banca referida no inciso II do caput deste artigo terá no mínimo 3 (três) membros e poderá ser composta de: I - servidores efetivos ou empregados públicos pertencentes aos quadros permanentes da Administração Pública; II - profissionais contratados por conhecimento técnico, experiência ou renome na avaliação dos quesitos especificados em edital, desde que seus trabalhos sejam supervisionados por profissionais designados conforme o disposto no art. 7º desta Lei\". Assim, erram as opções que fixam 5 membros, que vedam profissionais contratados, que exigem representante do controle interno ou que limitam a banca aos agentes da comissão de contratação.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 37, II e § 1º (banca no julgamento por técnica)"
+ },
+ {
+   "id": "adm-m16-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o modo de disputa na Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), analise as afirmativas.\nI. Após a definição da melhor proposta, se a diferença para a classificada em segundo lugar for de pelo menos 10%, a Administração poderá admitir o reinício da disputa aberta, nos termos do instrumento convocatório.\nII. Quando adotado o critério de maior lance, são intermediários os lances iguais ou inferiores ao maior já ofertado.\nIII. O edital poderá estabelecer intervalo mínimo de diferença de valores entre os lances, que incidirá tanto sobre os lances intermediários quanto sobre a proposta que cobrir a melhor oferta.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "Todos os itens estão corretos.",
+     "Apenas I.",
+     "Apenas III."
+   ],
+   "answer": 1,
+   "explanation": "Estão corretos os itens II e III. O art. 56, § 3º, I, considera intermediários, no critério de maior lance, \"iguais ou inferiores ao maior já ofertado\"; e o art. 57 permite que o edital estabeleça \"intervalo mínimo de diferença de valores entre os lances, que incidirá tanto em relação aos lances intermediários quanto em relação à proposta que cobrir a melhor oferta\". O item I troca o percentual: o § 4º do art. 56 exige diferença \"de pelo menos 5% (cinco por cento)\" para que a Administração possa admitir o reinício da disputa aberta, e não 10%.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 56, §§ 3º e 4º, e art. 57 (lances intermediários, reinício da disputa e intervalo mínimo)"
+ },
+ {
+   "id": "adm-m16-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o encerramento da licitação, segundo o art. 71 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos).",
+   "options": [
+     "Encerradas as fases de julgamento e habilitação e exauridos os recursos, a autoridade superior pode determinar o retorno dos autos para saneamento de irregularidades.",
+     "A anulação pode ocorrer de ofício ou mediante provocação de terceiros, sempre que presente ilegalidade insanável.",
+     "O motivo determinante para a revogação do processo deve ser resultante de fato superveniente devidamente comprovado.",
+     "Nos casos de anulação e de revogação, será facultada aos interessados manifestação posterior à decisão da autoridade superior.",
+     "Ao pronunciar a nulidade, a autoridade indica expressamente os atos com vícios insanáveis, tornando sem efeito os subsequentes que deles dependam."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que fala em manifestação posterior. O art. 71, § 3º, determina: \"Nos casos de anulação e revogação, deverá ser assegurada a prévia manifestação dos interessados\". As demais seguem o texto: o inciso I prevê o \"retorno dos autos para saneamento de irregularidades\"; o inciso III permite anular \"de ofício ou mediante provocação de terceiros, sempre que presente ilegalidade insanável\"; o § 2º exige que o motivo da revogação seja \"fato superveniente devidamente comprovado\"; e o § 1º manda indicar os atos viciados e tornar \"sem efeito todos os subsequentes que deles dependam\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 71, I, III e §§ 1º a 3º (encerramento da licitação)"
+ },
+ {
+   "id": "adm-m16-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Após a entrega dos documentos de habilitação, a Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) veda a substituição ou a apresentação de novos documentos, salvo em diligência. Nesse contexto, é permitido:",
+   "options": [
+     "atualizar documentos cuja validade tenha expirado antes da data de recebimento das propostas, desde que o licitante justifique o atraso.",
+     "atualizar documentos cuja validade tenha expirado após a data de recebimento das propostas.",
+     "complementar informações dos documentos já apresentados, ainda que para apurar fatos surgidos após a abertura do certame.",
+     "substituir documento exigido no edital e não apresentado, desde que o licitante seja o único interessado na licitação.",
+     "sanar qualquer omissão de documento essencial, mediante despacho fundamentado registrado e acessível a todos."
+   ],
+   "answer": 1,
+   "explanation": "O art. 64 admite diligência para \"I - complementação de informações acerca dos documentos já apresentados pelos licitantes e desde que necessária para apurar fatos existentes à época da abertura do certame; II - atualização de documentos cuja validade tenha expirado após a data de recebimento das propostas\". Por isso, erram as opções que falam em validade expirada antes do recebimento ou em fatos posteriores à abertura. O § 1º permite à comissão sanar \"erros ou falhas que não alterem a substância dos documentos e sua validade jurídica\", e não suprir omissão de documento essencial.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 64, I e II, e § 1º (diligência na habilitação)"
+ },
+ {
+   "id": "adm-m16-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre critérios de julgamento na Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), analise as afirmativas.\nI. O julgamento por maior desconto terá como referência o preço global fixado no edital, e o desconto será estendido aos eventuais termos aditivos.\nII. O critério de maior retorno econômico é utilizado exclusivamente para a celebração de contrato de eficiência.\nIII. No julgamento por técnica e preço, as propostas são ponderadas na proporção máxima de 70% de valoração para a proposta de preço.\nEstá correto o que se afirma em:",
+   "options": [
+     "II e III, apenas.",
+     "Apenas III.",
+     "I e III, apenas.",
+     "Apenas II.",
+     "I e II, apenas."
+   ],
+   "answer": 4,
+   "explanation": "Estão corretos os itens I e II. O art. 34, § 2º, dispõe que \"o julgamento por maior desconto terá como referência o preço global fixado no edital de licitação, e o desconto será estendido aos eventuais termos aditivos\"; e o art. 39 afirma que o julgamento por maior retorno econômico é \"utilizado exclusivamente para a celebração de contrato de eficiência\". O item III inverte a regra: o art. 36, § 2º, fixa \"a proporção máxima de 70% (setenta por cento) de valoração para a proposta técnica\", e não para a de preço.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 34, § 2º, art. 36, § 2º, e art. 39 (critérios de julgamento)"
+ },
+ {
+   "id": "adm-m16-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Segundo a Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), ao final da fase preparatória o processo licitatório segue para o órgão de assessoramento jurídico. Sobre esse controle prévio, assinale a correta.",
+   "options": [
+     "É dispensável a análise jurídica nas hipóteses definidas previamente em ato da autoridade jurídica máxima competente, que considerará o baixo valor e a baixa complexidade.",
+     "O controle prévio de legalidade alcança apenas as licitações, sendo vedado ao órgão de assessoramento jurídico analisar contratações diretas, convênios e termos aditivos.",
+     "A dispensa da análise jurídica é definida em ato do ordenador de despesa, que considerará o baixo valor, a complexidade e a urgência da contratação, vedada qualquer padronização de minutas.",
+     "Na elaboração do parecer, o órgão jurídico deve apreciar os processos por ordem cronológica de chegada, sendo vedado adotar critérios de prioridade.",
+     "Concluída a instrução técnica e jurídica, o edital só será divulgado após autorização do órgão de controle interno, e o parecer será redigido em linguagem técnica e reservada."
+   ],
+   "answer": 0,
+   "explanation": "Está correta a que reproduz o art. 53, § 5º: \"É dispensável a análise jurídica nas hipóteses previamente definidas em ato da autoridade jurídica máxima competente, que deverá considerar o baixo valor, a baixa complexidade da contratação, a entrega imediata do bem ou a utilização de minutas de editais e instrumentos de contrato, convênio ou outros ajustes previamente padronizados\". As demais erram: o § 4º estende o controle prévio às \"contratações diretas, acordos, termos de cooperação, convênios, ajustes, adesões a atas de registro de preços\" e aditivos; o § 1º, I, manda apreciar o processo \"conforme critérios objetivos prévios de atribuição de prioridade\"; e, pelo § 3º, encerrada a instrução \"a autoridade determinará a divulgação do edital\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 53, §§ 1º, 3º, 4º e 5º (controle prévio de legalidade)"
+ },
+ {
+   "id": "adm-m16-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre licitação para fornecimento de bens, segundo o art. 41 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos).",
+   "options": [
+     "A Administração pode exigir amostra ou prova de conceito do bem, desde que previsto no edital e justificada a necessidade de sua apresentação.",
+     "Quando exigida na fase de julgamento das propostas ou de lances, a amostra ou prova de conceito restringe-se ao licitante provisoriamente vencedor.",
+     "A Administração pode vedar a contratação de marca ou produto quando, em processo administrativo, ficar comprovado que produtos anteriormente adquiridos não atendem a requisitos indispensáveis.",
+     "A Administração pode indicar marcas ou modelos independentemente de justificativa formal, bastando que o objeto seja bem definido pela referência a marca conhecida no mercado.",
+     "No caso de licitante revendedor ou distribuidor, a Administração pode solicitar, motivadamente, carta de solidariedade emitida pelo fabricante."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que dispensa justificativa. O art. 41, I, permite \"indicar uma ou mais marcas ou modelos, desde que formalmente justificado\", nas hipóteses de padronização, compatibilidade com plataformas já adotadas, marca comercializada por mais de um fornecedor que seja a única capaz de atender, ou marca indicada apenas como referência. As demais estão no texto: o inciso II autoriza exigir \"amostra ou prova de conceito\" se \"previsto no edital\" e justificada, e o parágrafo único restringe a exigência ao \"licitante provisoriamente vencedor\" na fase de julgamento; o inciso III permite vedar marca ou produto comprovadamente inadequado; e o inciso IV prevê a \"carta de solidariedade\" do fabricante.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 41, I a IV e parágrafo único (marcas, amostras e carta de solidariedade)"
+ },
+ {
+   "id": "adm-m16-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a documentação de habilitação, assinale a correta segundo o art. 70 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos).",
+   "options": [
+     "Deve ser apresentada obrigatoriamente em original ou em cópia autenticada em cartório, sendo vedada a adoção de outros meios de apresentação pela Administração.",
+     "Pode ser substituída por registro cadastral emitido por órgão ou entidade pública, ainda que não haja previsão no edital, se o registro for recente.",
+     "Pode ser substituída por registro cadastral emitido por órgão ou entidade pública, desde que previsto no edital e feito conforme a Lei.",
+     "Pode ser dispensada, total ou parcialmente, nas contratações em valores inferiores à metade do limite para dispensa de licitação para compras em geral.",
+     "As empresas estrangeiras que não funcionem no País ficam dispensadas de apresentar documentos de habilitação equivalentes aos exigidos dos licitantes nacionais."
+   ],
+   "answer": 2,
+   "explanation": "O art. 70, II, admite que a documentação seja \"substituída por registro cadastral emitido por órgão ou entidade pública, desde que previsto no edital e que o registro tenha sido feito em obediência ao disposto nesta Lei\". Erram as demais: o inciso I admite apresentação \"em original, por cópia ou por qualquer outro meio expressamente admitido pela Administração\"; o inciso III permite dispensa nas contratações em valores \"inferiores a 1/4 (um quarto) do limite para dispensa de licitação para compras em geral\", e não à metade; e o parágrafo único manda as empresas estrangeiras que não funcionem no País apresentar \"documentos equivalentes\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 70, I a III e parágrafo único (documentação de habilitação)"
  }
 ];

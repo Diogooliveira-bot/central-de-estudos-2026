@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "A publicidade é a regra, mas não é absoluta. O art. 5º, XXXIII, da Constituição Federal garante o direito de receber dos órgãos públicos informações de interesse particular ou coletivo, \"ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado\"; o art. 5º, X, protege a intimidade e a vida privada. A Lei 12.527/2011 (Lei de Acesso à Informação) regulamenta esse direito para toda a Administração, direta e indireta. A doutrina trata a publicação como requisito de eficácia, e não de validade. E o STF (Tema 483) considera legítima a divulgação, inclusive na internet, do nome dos servidores e do valor de seus vencimentos.",
   "lawRef": "Constituição Federal, art. 37, caput, e art. 5º, X e XXXIII; Lei 12.527/2011 (Lei de Acesso à Informação); STF, Tema 483 da repercussão geral"
+ },
+ {
+   "id": "adm-m01-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Segundo a Lei 9.784/1999 (Lei do Processo Administrativo Federal), nos processos administrativos serão observados, entre outros, os critérios de atendimento a fins de interesse geral, vedada a renúncia total ou parcial de poderes ou competências, salvo:",
+   "options": [
+     "ato motivado do superior hierárquico",
+     "parecer favorável do órgão de consultoria jurídica",
+     "autorização em lei",
+     "previsão em regimento interno do órgão",
+     "concordância expressa dos interessados"
+   ],
+   "answer": 2,
+   "explanation": "O art. 2º, parágrafo único, II, da Lei 9.784/1999 (Lei do Processo Administrativo Federal) manda observar, nos processos administrativos, o \"atendimento a fins de interesse geral, vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei\". Só a lei pode autorizar a renúncia, porque as competências são conferidas pelo ordenamento e não pertencem ao agente. Ato do superior, parecer jurídico, regimento interno ou concordância dos interessados não substituem a lei, e por isso as demais alternativas, que trazem outras formas de autorização, estão erradas.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 2º, parágrafo único, II"
+ },
+ {
+   "id": "adm-m01-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre o art. 37, § 3º, da Constituição Federal, que trata da participação do usuário na administração pública, considere as afirmativas:\n\nI. A lei disciplinará as formas de participação do usuário na administração pública direta e indireta, regulando especialmente as reclamações relativas à prestação dos serviços públicos em geral.\nII. A lei assegurará a avaliação periódica da qualidade dos serviços, que será feita exclusivamente de forma externa.\nIII. A lei regulará o acesso dos usuários a registros administrativos e a informações sobre atos de governo, observado o disposto no art. 5º, X e XXXIII.\nIV. A lei disciplinará a representação contra o exercício negligente ou abusivo de cargo, emprego ou função na administração pública.\n\nEstão corretas:",
+   "options": [
+     "I, III e IV, apenas.",
+     "I e II, apenas.",
+     "I, II e III, apenas.",
+     "II, III e IV, apenas.",
+     "III e IV, apenas."
+   ],
+   "answer": 0,
+   "explanation": "O art. 37, § 3º, da Constituição Federal diz que \"a lei disciplinará as formas de participação do usuário na administração pública direta e indireta, regulando especialmente\": I) \"as reclamações relativas à prestação dos serviços públicos em geral, asseguradas a manutenção de serviços de atendimento ao usuário e a avaliação periódica, externa e interna, da qualidade dos serviços\"; II) \"o acesso dos usuários a registros administrativos e a informações sobre atos de governo, observado o disposto no art. 5º, X e XXXIII\"; III) \"a disciplina da representação contra o exercício negligente ou abusivo de cargo, emprego ou função na administração pública\". O item II da questão erra ao dizer que a avaliação é exclusivamente externa: o texto fala em avaliação \"externa e interna\". Os itens I, III e IV reproduzem o dispositivo.",
+   "lawRef": "Constituição Federal, art. 37, § 3º, I a III"
+ },
+ {
+   "id": "adm-m01-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Quanto às consequências dos atos de improbidade administrativa previstas no art. 37, § 4º, da Constituição Federal, assinale a alternativa INCORRETA.",
+   "options": [
+     "Importam a suspensão dos direitos políticos, na forma e gradação previstas em lei.",
+     "Importam a perda da função pública, na forma e gradação previstas em lei.",
+     "Importam a indisponibilidade dos bens, na forma e gradação previstas em lei.",
+     "Importam o ressarcimento ao erário, sem prejuízo da ação penal cabível.",
+     "Importam a perda da função pública, na forma e gradação previstas em lei complementar, sem prejuízo da ação penal."
+   ],
+   "answer": 4,
+   "explanation": "O art. 37, § 4º, da Constituição Federal dispõe que \"os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível\". As quatro primeiras alternativas reproduzem o texto. A última é a incorreta: o dispositivo remete a \"forma e gradação\" à lei, e não à lei complementar, e a lei é que define o conjunto das consequências, não se limitando à perda da função pública. As demais alternativas reproduzem o texto, inclusive a ressalva final da \"ação penal cabível\".",
+   "lawRef": "Constituição Federal, art. 37, § 4º"
+ },
+ {
+   "id": "adm-m01-autoral-14",
+   "origem": "autoral-ia",
+   "q": "De acordo com o art. 37, § 5º, da Constituição Federal, é correto afirmar:",
+   "options": [
+     "O prazo de prescrição dos ilícitos que causem prejuízo ao erário é fixado pela própria Constituição, em cinco anos, para qualquer agente.",
+     "A lei estabelecerá os prazos de prescrição para ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento.",
+     "A lei estabelecerá prazos de prescrição apenas para ilícitos praticados por servidores públicos, sem alcançar particulares que causem prejuízo ao erário.",
+     "A lei estabelecerá os prazos de prescrição desses ilícitos, inclusive os das respectivas ações de ressarcimento, que seguem o mesmo regime.",
+     "Cabe a lei complementar de cada ente fixar os prazos de prescrição desses ilícitos, vedada qualquer ressalva quanto às ações de ressarcimento."
+   ],
+   "answer": 1,
+   "explanation": "O art. 37, § 5º, da Constituição Federal diz: \"A lei estabelecerá os prazos de prescrição para ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento\". Assim, a Constituição remete os prazos à lei (não os fixa) e alcança o agente \"servidor ou não\". As alternativas erram ao atribuir o prazo à própria Constituição, ao limitá-lo a servidores, ao incluir as ações de ressarcimento no regime de prazos (o texto as \"ressalva\") e ao exigir lei complementar, expressão que o dispositivo não usa.",
+   "lawRef": "Constituição Federal, art. 37, § 5º"
+ },
+ {
+   "id": "adm-m01-autoral-15",
+   "origem": "autoral-ia",
+   "q": "O art. 37, § 8º, da Constituição Federal trata da ampliação da autonomia gerencial, orçamentária e financeira por meio de contrato de desempenho. Considere:\n\nI. O contrato é firmado entre os administradores do órgão ou entidade e o poder público e tem por objeto a fixação de metas de desempenho.\nII. A ampliação da autonomia alcança somente entidades da administração indireta, ficando excluídos os órgãos da administração direta.\nIII. Cabe à lei dispor sobre o prazo de duração do contrato, os controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes e a remuneração do pessoal.\n\nEstá(ão) correta(s):",
+   "options": [
+     "I, apenas.",
+     "II, apenas.",
+     "I e II, apenas.",
+     "I e III, apenas.",
+     "II e III, apenas."
+   ],
+   "answer": 3,
+   "explanation": "O art. 37, § 8º, da Constituição Federal estabelece que \"a autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração direta e indireta poderá ser ampliada mediante contrato, a ser firmado entre seus administradores e o poder público, que tenha por objeto a fixação de metas de desempenho para o órgão ou entidade, cabendo à lei dispor sobre\" o prazo de duração do contrato, os controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes, e a remuneração do pessoal. Estão certos os itens I e III. O item II erra porque o texto alcança \"órgãos e entidades da administração direta e indireta\", sem excluir a direta.",
+   "lawRef": "Constituição Federal, art. 37, § 8º, I a III"
+ },
+ {
+   "id": "adm-m01-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre os critérios a serem observados nos processos administrativos, segundo o art. 2º, parágrafo único, da Lei 9.784/1999 (Lei do Processo Administrativo Federal), considere:\n\nI. Proibição de cobrança de despesas processuais, ressalvadas as previstas em lei.\nII. Impulsão do processo administrativo apenas a requerimento do interessado, vedada a atuação de ofício.\nIII. Adoção de formas simples, suficientes para propiciar adequado grau de certeza, segurança e respeito aos direitos dos administrados.\nIV. Garantia dos direitos à comunicação, à apresentação de alegações finais, à produção de provas e à interposição de recursos em todo processo, ainda que dele não possam resultar sanções nem haja litígio.\n\nEstão corretos:",
+   "options": [
+     "I, apenas.",
+     "I e III, apenas.",
+     "II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 1,
+   "explanation": "O art. 2º, parágrafo único, da Lei 9.784/1999 (Lei do Processo Administrativo Federal) prevê: XI, \"proibição de cobrança de despesas processuais, ressalvadas as previstas em lei\" (item I correto); IX, \"adoção de formas simples, suficientes para propiciar adequado grau de certeza, segurança e respeito aos direitos dos administrados\" (item III correto). O item II erra: o inciso XII prevê \"impulsão, de ofício, do processo administrativo, sem prejuízo da atuação dos interessados\". O item IV erra: o inciso X garante esses direitos \"nos processos de que possam resultar sanções e nas situações de litígio\", e não em todo processo.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 2º, parágrafo único, IX, X, XI e XII"
+ },
+ {
+   "id": "adm-m01-autoral-17",
+   "origem": "autoral-ia",
+   "q": "O art. 6º do Decreto-Lei 200/1967 (Organização da Administração Federal) enumera os princípios fundamentais a que obedecerão as atividades da Administração Federal. Assinale a alternativa que NÃO corresponde a um desses princípios.",
+   "options": [
+     "Supervisão ministerial",
+     "Delegação de competência",
+     "Coordenação",
+     "Descentralização",
+     "Planejamento"
+   ],
+   "answer": 0,
+   "explanation": "O art. 6º do Decreto-Lei 200/1967 (Organização da Administração Federal) diz que \"as atividades da Administração Federal obedecerão aos seguintes princípios fundamentais\": I, planejamento; II, coordenação; III, descentralização; IV, delegação de competência; V, controle. A supervisão ministerial é tratada em outro ponto do decreto (Título IV, art. 19 e seguintes) e não consta do rol do art. 6º; por isso é a alternativa que não corresponde a um princípio fundamental. As demais constam literalmente do artigo.",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), art. 6º, I a V"
+ },
+ {
+   "id": "adm-m01-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O art. 37, § 2º, da Constituição Federal prevê a consequência da inobservância do disposto nos incisos II e III do mesmo artigo, que tratam da exigência de concurso público e do prazo de validade do concurso. Essa consequência é:",
+   "options": [
+     "a anulabilidade do ato, que pode ser convalidado, e a punição da autoridade responsável",
+     "a nulidade do ato, afastada a punição da autoridade quando houver boa-fé",
+     "a nulidade do ato e a responsabilização do agente beneficiado, na forma da lei",
+     "a nulidade do ato e a punição da autoridade responsável, nos termos da lei",
+     "a suspensão do ato até ratificação legislativa, sem prejuízo da punição da autoridade"
+   ],
+   "answer": 3,
+   "explanation": "O art. 37, § 2º, da Constituição Federal estabelece: \"A não observância do disposto nos incisos II e III implicará a nulidade do ato e a punição da autoridade responsável, nos termos da lei\". A consequência é a nulidade (não mera anulabilidade, nem suspensão) e a punição recai sobre a \"autoridade responsável\", e não sobre o beneficiado. O dispositivo também não prevê afastamento da punição por boa-fé nem ratificação pelo Legislativo; as demais alternativas acrescentam condições que o texto não contém.",
+   "lawRef": "Constituição Federal, art. 37, § 2º, c/c incisos II e III"
+ },
+ {
+   "id": "adm-m01-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa em que TODOS os princípios indicados constam expressamente do caput do art. 2º da Lei 9.784/1999 (Lei do Processo Administrativo Federal).",
+   "options": [
+     "legalidade, publicidade, motivação, razoabilidade e eficiência",
+     "finalidade, impessoalidade, proporcionalidade, contraditório e interesse público",
+     "moralidade, ampla defesa, segurança jurídica, economicidade e eficiência",
+     "legalidade, finalidade, oficialidade, razoabilidade e moralidade",
+     "finalidade, motivação, proporcionalidade, contraditório e segurança jurídica"
+   ],
+   "answer": 4,
+   "explanation": "O caput do art. 2º da Lei 9.784/1999 (Lei do Processo Administrativo Federal) diz que a Administração Pública obedecerá, \"dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência\". A publicidade e a impessoalidade, embora estejam no art. 37 da Constituição, não aparecem nesse rol (a lei fala em \"divulgação oficial\" e em \"objetividade\" no parágrafo único). Também não constam \"economicidade\" nem \"oficialidade\". Só a última alternativa reúne exclusivamente princípios do rol.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 2º, caput"
+ },
+ {
+   "id": "adm-m01-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 37, § 7º, da Constituição Federal, quanto ao ocupante de cargo ou emprego cuja função possibilite o acesso a informações privilegiadas, é correto afirmar:",
+   "options": [
+     "Lei complementar disporá sobre os requisitos e as restrições aplicáveis ao ocupante de cargo efetivo da administração direta que tenha acesso a informações sigilosas.",
+     "Cada órgão disporá em regulamento próprio sobre os requisitos e as restrições aplicáveis aos seus agentes, dispensada a edição de lei.",
+     "A lei disporá sobre os requisitos e as restrições ao ocupante de cargo ou emprego da administração direta e indireta que possibilite o acesso a informações privilegiadas.",
+     "A lei disporá sobre as restrições aplicáveis apenas ao ocupante de cargo em comissão da administração direta, excluídos os empregados públicos.",
+     "A Constituição veda, por si só, que o agente exerça atividade privada nos dois anos seguintes ao desligamento do cargo ou emprego."
+   ],
+   "answer": 2,
+   "explanation": "O art. 37, § 7º, da Constituição Federal dispõe: \"A lei disporá sobre os requisitos e as restrições ao ocupante de cargo ou emprego da administração direta e indireta que possibilite o acesso a informações privilegiadas\". O dispositivo exige lei (não regulamento de cada órgão nem, necessariamente, lei complementar), alcança \"cargo ou emprego\" da administração \"direta e indireta\" (e não só cargos efetivos ou em comissão da direta) e não fixa por si mesmo nenhum prazo de afastamento: apenas remete à lei os requisitos e as restrições.",
+   "lawRef": "Constituição Federal, art. 37, § 7º"
  }
 ];

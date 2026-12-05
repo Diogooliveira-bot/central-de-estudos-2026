@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 75, III, da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) diz que é dispensável a licitação \"para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano\", quando naquela licitação \"não surgiram licitantes interessados ou não foram apresentadas propostas válidas\" (alínea a) ou as propostas \"consignaram preços manifestamente superiores aos praticados no mercado ou incompatíveis com os fixados pelos órgãos oficiais competentes\" (alínea b). A hipótese alcança tanto a licitação deserta quanto a fracassada (E está errada), mas exige que a licitação tenha ocorrido há menos de 1 ano (A está errada) e que as condições do edital sejam mantidas (B está errada). Como a competição era possível, o caso é de dispensa, e não de inexigibilidade (D).",
   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 75, III (licitação deserta ou fracassada há menos de 1 ano)"
+ },
+ {
+   "id": "adm-m17-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a instrução do processo de contratação direta na Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), analise as afirmativas.\nI. Deve conter a demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido.\nII. Deve conter o documento de formalização de demanda e, se for o caso, estudo técnico preliminar, análise de riscos, termo de referência, projeto básico ou projeto executivo.\nIII. O ato que autoriza a contratação direta ou o extrato decorrente do contrato será divulgado exclusivamente no Diário Oficial do ente contratante.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "I, II e III.",
+     "II e III, apenas.",
+     "I e II, apenas.",
+     "Apenas III."
+   ],
+   "answer": 3,
+   "explanation": "Estão corretos os itens I e II. O art. 72 exige, entre os documentos do processo, \"I - documento de formalização de demanda e, se for o caso, estudo técnico preliminar, análise de riscos, termo de referência, projeto básico ou projeto executivo\" e \"IV - demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido\". O item III erra no meio de divulgação: o parágrafo único dispõe que o ato que autoriza a contratação direta ou o extrato do contrato \"deverá ser divulgado e mantido à disposição do público em sítio eletrônico oficial\", e não exclusivamente em Diário Oficial.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 72, I, IV e parágrafo único (instrução do processo de contratação direta)"
+ },
+ {
+   "id": "adm-m17-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre as hipóteses de dispensa de licitação previstas no art. 75, IV, da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos).",
+   "options": [
+     "Bens, componentes ou peças necessários à manutenção de equipamentos, adquiridos do fornecedor original durante a garantia técnica, quando a exclusividade for indispensável para a vigência da garantia.",
+     "Coleta, processamento e comercialização de resíduos sólidos urbanos recicláveis por associações ou cooperativas formadas por pessoas físicas ou jurídicas, independentemente da renda dos associados.",
+     "Hortifrutigranjeiros, pães e outros gêneros perecíveis, no período necessário para a realização dos processos licitatórios correspondentes, com base no preço do dia.",
+     "Aquisição ou restauração de obras de arte e objetos históricos, de autenticidade certificada, desde que inerente às finalidades do órgão ou com elas compatível.",
+     "Aquisição de medicamentos destinados exclusivamente ao tratamento de doenças raras definidas pelo Ministério da Saúde."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a que amplia o beneficiário da dispensa para os resíduos recicláveis. O art. 75, IV, \"j\", exige que os serviços sejam realizados \"por associações ou cooperativas formadas exclusivamente de pessoas físicas de baixa renda reconhecidas pelo poder público como catadores de materiais recicláveis\", em áreas com coleta seletiva e com equipamentos compatíveis com as normas técnicas, ambientais e de saúde pública. As demais reproduzem as alíneas \"a\" (peças do fornecedor original na garantia técnica), \"e\" (perecíveis \"com base no preço do dia\"), \"k\" (obras de arte e objetos históricos de autenticidade certificada) e \"m\" (medicamentos para doenças raras).",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 75, IV, \"a\", \"e\", \"j\", \"k\" e \"m\" (dispensa de licitação por objeto)"
+ },
+ {
+   "id": "adm-m17-autoral-13",
+   "origem": "autoral-ia",
+   "q": "É dispensável a licitação para contratação que possa acarretar comprometimento da segurança nacional, nos casos estabelecidos pelo(a):",
+   "options": [
+     "Ministro de Estado da Defesa, mediante demanda dos comandos das Forças Armadas ou dos demais ministérios.",
+     "Presidente da República, mediante demanda do Gabinete de Segurança Institucional ou do Conselho de Defesa Nacional.",
+     "Comandante da respectiva Força Armada, mediante demanda do órgão ou da entidade contratante.",
+     "Ministro de Estado da Justiça e Segurança Pública, mediante demanda dos órgãos de inteligência.",
+     "Conselho de Defesa Nacional, mediante demanda dos Ministros de Estado e dos comandos das Forças Armadas."
+   ],
+   "answer": 0,
+   "explanation": "O art. 75, VI, dispensa a licitação \"para contratação que possa acarretar comprometimento da segurança nacional, nos casos estabelecidos pelo Ministro de Estado da Defesa, mediante demanda dos comandos das Forças Armadas ou dos demais ministérios\". As demais opções trocam a autoridade que estabelece os casos (Presidente da República, comandante de Força, Ministro da Justiça ou Conselho de Defesa Nacional) ou o legitimado a provocar a definição.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 75, VI (dispensa por comprometimento da segurança nacional)"
+ },
+ {
+   "id": "adm-m17-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 75, XIV, da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), é dispensável a licitação para contratação de associação de pessoas com deficiência, sem fins lucrativos e de comprovada idoneidade, por órgão ou entidade da Administração Pública, para a prestação de serviços, desde que:",
+   "options": [
+     "o preço contratado seja inferior ao praticado no mercado e os serviços sejam prestados majoritariamente por pessoas com deficiência.",
+     "o preço contratado seja compatível com o praticado no mercado, e a associação tenha sido criada para esse fim específico antes da vigência da Lei.",
+     "os serviços contratados se restrinjam a limpeza, conservação e vigilância, prestados por pessoas com deficiência e por reabilitados da Previdência Social.",
+     "o preço contratado seja previamente aprovado pelo órgão de controle interno e os serviços sejam prestados por, no mínimo, metade de pessoas com deficiência.",
+     "o preço contratado seja compatível com o praticado no mercado e os serviços contratados sejam prestados exclusivamente por pessoas com deficiência."
+   ],
+   "answer": 4,
+   "explanation": "O art. 75, XIV, autoriza a dispensa \"para contratação de associação de pessoas com deficiência, sem fins lucrativos e de comprovada idoneidade, por órgão ou entidade da Administração Pública, para a prestação de serviços, desde que o preço contratado seja compatível com o praticado no mercado e os serviços contratados sejam prestados exclusivamente por pessoas com deficiência\". Por isso erram as opções que falam em preço inferior ao de mercado, em prestação apenas majoritária ou parcial por pessoas com deficiência, em criação da associação para fim específico (requisito de outras hipóteses, como a do inciso IX, que trata de órgão ou entidade da Administração) ou em rol restrito de serviços.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 75, XIV (contratação de associação de pessoas com deficiência)"
+ },
+ {
+   "id": "adm-m17-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 75 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), é dispensável a licitação:\nI. para contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização.\nII. quando a União tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento.\nIII. para contratação de instituição brasileira que tenha por finalidade estatutária apoiar atividades de ensino, pesquisa e extensão, ainda que tenha fins lucrativos, desde que tenha inquestionável reputação ética e profissional.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "II e III, apenas.",
+     "I e II, apenas.",
+     "I, II e III.",
+     "Apenas III."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos os itens I e II. O art. 75, XIII, dispensa licitação \"para contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização\", e o inciso X, \"quando a União tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento\". O item III erra ao admitir fins lucrativos: o inciso XV exige que a instituição brasileira, com inquestionável reputação ética e profissional, \"não tenha fins lucrativos\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 75, X, XIII e XV (outras hipóteses de dispensa)"
+ },
+ {
+   "id": "adm-m17-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Na dispensa de licitação para permuta de bens imóveis por outros imóveis que atendam às finalidades precípuas da Administração (art. 76, I, \"c\", da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos)), exige-se que a diferença apurada:",
+   "options": [
+     "não ultrapasse a metade do valor do imóvel que será ofertado pela União, segundo avaliação prévia, e ocorra a torna de valores, sempre que for o caso.",
+     "não ultrapasse um quarto do valor do imóvel que será ofertado pela União, segundo avaliação prévia, e ocorra a torna de valores, sempre que for o caso.",
+     "não ultrapasse 10% do valor do imóvel adquirido pela União, segundo avaliação prévia, vedada a torna de valores em favor da Administração.",
+     "seja integralmente compensada com a entrega de bens móveis ao particular, dispensada a avaliação prévia dos imóveis permutados.",
+     "não ultrapasse o valor máximo permitido para a dispensa de licitação de bens e serviços, sem necessidade de torna de valores."
+   ],
+   "answer": 0,
+   "explanation": "O art. 76, I, \"c\", dispensa a licitação na \"permuta por outros imóveis que atendam aos requisitos relacionados às finalidades precípuas da Administração, desde que a diferença apurada não ultrapasse a metade do valor do imóvel que será ofertado pela União, segundo avaliação prévia, e ocorra a torna de valores, sempre que for o caso\". Assim, erram as opções que reduzem o limite para um quarto ou 10%, que dispensam a avaliação prévia ou a torna de valores ou que adotam como teto o valor máximo da dispensa de bens e serviços.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 76, I, \"c\" (permuta de imóveis)"
+ },
+ {
+   "id": "adm-m17-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre a alienação de bens móveis da Administração, segundo o art. 76, II, da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos).",
+   "options": [
+     "A alienação depende de licitação na modalidade leilão, dispensada nos casos previstos no inciso, sempre precedida de avaliação e subordinada a interesse público devidamente justificado.",
+     "A doação é dispensada de licitação quando permitida exclusivamente para fins e uso de interesse social, após avaliação de oportunidade e conveniência socioeconômica.",
+     "A venda de ações é dispensada de licitação e as ações poderão ser negociadas em bolsa, observada a legislação específica.",
+     "A permuta de bens móveis é dispensada de licitação quando feita com particulares, desde que haja equivalência de valores segundo avaliação prévia.",
+     "A venda de materiais e equipamentos sem utilização previsível por quem deles dispõe é dispensada de licitação quando feita para outros órgãos ou entidades da Administração Pública."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que admite permuta com particulares. O art. 76, II, \"b\", dispensa licitação na \"permuta, permitida exclusivamente entre órgãos ou entidades da Administração Pública\". As demais seguem o texto: o caput exige avaliação, interesse público justificado e leilão; a alínea \"a\" permite a doação \"exclusivamente para fins e uso de interesse social, após avaliação de oportunidade e conveniência socioeconômica\"; a alínea \"c\" trata da \"venda de ações, que poderão ser negociadas em bolsa\"; e a alínea \"f\" da venda de materiais \"sem utilização previsível\" a outros órgãos ou entidades.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 76, caput e II, \"a\", \"b\", \"c\" e \"f\" (alienação de bens móveis)"
+ },
+ {
+   "id": "adm-m17-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a investidura, tal como definida no art. 76, § 5º, da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), analise as afirmativas.\nI. É a alienação, ao proprietário de imóvel lindeiro, de área remanescente ou resultante de obra pública que se tornar inaproveitável isoladamente, por preço que não seja inferior ao da avaliação nem superior a 50% do valor máximo permitido para dispensa de licitação de bens e serviços.\nII. Também é a alienação, ao legítimo possuidor direto ou, na falta dele, ao poder público, de imóvel para fins residenciais construído em núcleo urbano anexo a usina hidrelétrica, desde que considerado dispensável na fase de operação da usina e que não integre a categoria de bens reversíveis ao final da concessão.\nIII. Exige licitação na modalidade leilão, por se tratar de alienação de imóvel lindeiro.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, II e III.",
+     "Apenas III."
+   ],
+   "answer": 1,
+   "explanation": "Estão corretos os itens I e II, que reproduzem os incisos I e II do art. 76, § 5º: alienação ao proprietário de imóvel lindeiro \"por preço que não seja inferior ao da avaliação nem superior a 50% (cinquenta por cento) do valor máximo permitido para dispensa de licitação de bens e serviços\", e alienação do imóvel residencial em núcleo urbano anexo a usina hidrelétrica, se \"considerado dispensável na fase de operação da usina e que não integre a categoria de bens reversíveis\". O item III está errado porque a investidura é caso de dispensa: o art. 76, I, \"d\", dispensa a licitação para \"investidura\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 76, I, \"d\", e § 5º (investidura)"
+ },
+ {
+   "id": "adm-m17-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre a doação com encargo de bens imóveis, prevista no art. 76, §§ 6º e 7º, da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a correta.",
+   "options": [
+     "Se o donatário precisar oferecer o imóvel em garantia de financiamento, a cláusula de reversão e as demais obrigações serão garantidas por hipoteca em primeiro grau em favor do doador.",
+     "A doação com encargo será sempre dispensada de licitação, e o instrumento poderá fixar o prazo de cumprimento dos encargos em momento posterior.",
+     "No instrumento da doação com encargo, a cláusula de reversão é facultativa, devendo constar obrigatoriamente apenas os encargos e o prazo de cumprimento.",
+     "A doação com encargo será licitada, e a omissão do prazo de cumprimento dos encargos no instrumento acarreta apenas a anulabilidade do ato, convalidável pela Administração.",
+     "Se o donatário precisar oferecer o imóvel em garantia de financiamento, a cláusula de reversão e as demais obrigações serão garantidas por hipoteca em segundo grau em favor do doador."
+   ],
+   "answer": 4,
+   "explanation": "O art. 76, § 7º, dispõe que, se o donatário necessitar oferecer o imóvel em garantia de financiamento, \"a cláusula de reversão e as demais obrigações serão garantidas por hipoteca em segundo grau em favor do doador\". O § 6º afirma que \"a doação com encargo será licitada e de seu instrumento constarão, obrigatoriamente, os encargos, o prazo de seu cumprimento e a cláusula de reversão, sob pena de nulidade do ato, dispensada a licitação em caso de interesse público devidamente justificado\". Logo, erram as opções que falam em hipoteca de primeiro grau, em dispensa sempre, em reversão facultativa ou em mera anulabilidade.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 76, §§ 6º e 7º (doação com encargo)"
+ },
+ {
+   "id": "adm-m17-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre os procedimentos auxiliares das licitações e das contratações, segundo o art. 78 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a correta.",
+   "options": [
+     "O diálogo competitivo e o leilão são procedimentos auxiliares, e deles decorre o registro cadastral dos interessados.",
+     "Os procedimentos auxiliares obedecem a critérios definidos livremente pelo edital de cada órgão, sendo vedada sua regulamentação.",
+     "O julgamento que decorrer da pré-qualificação e do procedimento de manifestação de interesse seguirá o mesmo procedimento das licitações.",
+     "O julgamento que decorrer do credenciamento e do sistema de registro de preços seguirá o mesmo procedimento das licitações.",
+     "Os procedimentos auxiliares compreendem apenas o credenciamento, a pré-qualificação e o registro cadastral, não incluindo o sistema de registro de preços."
+   ],
+   "answer": 2,
+   "explanation": "O art. 78, § 2º, dispõe: \"O julgamento que decorrer dos procedimentos auxiliares das licitações previstos nos incisos II e III do caput deste artigo seguirá o mesmo procedimento das licitações\", isto é, pré-qualificação e procedimento de manifestação de interesse. Erram as demais: o caput lista como auxiliares \"credenciamento; pré-qualificação; procedimento de manifestação de interesse; sistema de registro de preços; registro cadastral\", sem incluir leilão ou diálogo competitivo (que são modalidades, art. 28); o § 1º diz que obedecerão a \"critérios claros e objetivos definidos em regulamento\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 78, caput e §§ 1º e 2º (procedimentos auxiliares)"
  }
 ];

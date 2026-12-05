@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "No recurso, o art. 64 da Lei 9.784/1999 (Lei do Processo Administrativo Federal) diz que o órgão competente \"poderá confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão recorrida\", e o parágrafo único diz: \"Se da aplicação do disposto neste artigo puder decorrer gravame à situação do recorrente, este deverá ser cientificado para que formule suas alegações antes da decisão\". A reformatio in pejus é, portanto, admitida no recurso, com contraditório prévio. Já a revisão do art. 65 permite rever processos sancionadores \"a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias relevantes suscetíveis de justificar a inadequação da sanção aplicada\", mas o parágrafo único diz: \"Da revisão do processo não poderá resultar agravamento da sanção\".",
   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 64, parágrafo único (gravame no recurso), e art. 65, parágrafo único (revisão sem agravamento)"
+ },
+ {
+   "id": "adm-m06-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o recurso administrativo na Lei 9.784/1999 (Lei do Processo Administrativo Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "Salvo disposição legal específica, o prazo para interpor o recurso é de dez dias, contado da ciência ou divulgação oficial da decisão recorrida.",
+     "O recurso é dirigido à autoridade que proferiu a decisão, que o encaminha à autoridade superior se não o reconsiderar em cinco dias.",
+     "Quando a lei não fixar prazo diferente, o recurso deve ser decidido no prazo máximo de sessenta dias, contado da sua interposição.",
+     "O prazo para decidir o recurso pode ser prorrogado por igual período, desde que haja justificativa explícita.",
+     "Quando a lei não fixar prazo diferente, o recurso deve ser decidido em até trinta dias, a partir do recebimento dos autos pelo órgão competente."
+   ],
+   "answer": 2,
+   "explanation": "A errada é a C. O art. 59, § 1º, diz que, quando a lei não fixar prazo diferente, \"o recurso administrativo deverá ser decidido no prazo máximo de trinta dias, a partir do recebimento dos autos pelo órgão competente\", e não sessenta dias contados da interposição. A alternativa E repete corretamente essa regra. A A reproduz o caput do art. 59: \"é de dez dias o prazo para interposição de recurso administrativo, contado a partir da ciência ou divulgação oficial da decisão recorrida\". A D está no § 2º: o prazo \"poderá ser prorrogado por igual período, ante justificativa explícita\". A B está no art. 56, § 1º: a autoridade, \"se não a reconsiderar no prazo de cinco dias, o encaminhará à autoridade superior\".",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 59, caput e §§ 1º e 2º, e art. 56, § 1º"
+ },
+ {
+   "id": "adm-m06-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a instrução do processo administrativo federal, julgue os itens à luz da Lei 9.784/1999 (Lei do Processo Administrativo Federal).\nI. O interessado pode, na fase instrutória e antes da decisão, juntar documentos e pareceres, requerer diligências e perícias.\nII. Podem ser recusadas, por decisão fundamentada, as provas propostas pelo interessado que sejam ilícitas, impertinentes, desnecessárias, protelatórias ou onerosas.\nIII. Se o interessado declarar que fatos e dados estão registrados em documentos da própria Administração, o órgão de instrução providenciará, de ofício, a obtenção dos documentos ou cópias.\nIV. Cabe ao interessado a prova dos fatos que tenha alegado, sem prejuízo do dever do órgão competente para a instrução.",
+   "options": [
+     "Estão corretos apenas os itens I, III e IV.",
+     "Estão corretos apenas os itens I, II e III.",
+     "Estão corretos apenas os itens II e IV.",
+     "Estão corretos apenas os itens I e III.",
+     "Todos os itens estão corretos."
+   ],
+   "answer": 0,
+   "explanation": "O item II está errado e os demais estão certos. O art. 38, § 2º, só admite recusar as provas \"quando sejam ilícitas, impertinentes, desnecessárias ou protelatórias\"; o rol não inclui provas \"onerosas\". O item I reproduz o art. 38, caput (\"juntar documentos e pareceres, requerer diligências e perícias\"). O item III é o art. 37: o órgão \"proverá, de ofício, à obtenção dos documentos ou das respectivas cópias\". O item IV é o art. 36: \"Cabe ao interessado a prova dos fatos que tenha alegado, sem prejuízo do dever atribuído ao órgão competente para a instrução\". Por isso a alternativa certa é a A.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), arts. 36, 37 e 38, caput e § 2º"
+ },
+ {
+   "id": "adm-m06-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a contagem dos prazos no processo administrativo federal, é correto afirmar, nos termos da Lei 9.784/1999 (Lei do Processo Administrativo Federal):",
+   "options": [
+     "os prazos começam a correr da cientificação oficial, incluindo-se na contagem o dia do começo e excluindo-se o do vencimento do prazo.",
+     "os prazos expressos em dias contam-se apenas em dias úteis, salvo disposição em contrário no ato que os fixou.",
+     "os prazos processuais ficam suspensos sempre que o interessado apresentar pedido de reconsideração da decisão.",
+     "nos prazos em meses ou anos, se o mês do vencimento não tiver o dia equivalente, o termo é o primeiro dia do mês seguinte.",
+     "os prazos em dias contam-se de modo contínuo, e vencimento em dia sem expediente prorroga o prazo ao primeiro dia útil seguinte."
+   ],
+   "answer": 4,
+   "explanation": "O art. 66 dispõe que os prazos começam a correr \"a partir da data da cientificação oficial, excluindo-se da contagem o dia do começo e incluindo-se o do vencimento\" (o inverso do que diz a A). O § 1º considera prorrogado o prazo \"até o primeiro dia útil seguinte se o vencimento cair em dia em que não houver expediente\", e o § 2º diz que \"os prazos expressos em dias contam-se de modo contínuo\" (a B inventa contagem em dias úteis). Quanto à D, o § 3º manda tomar \"como termo o último dia do mês\", e não o primeiro do seguinte. A C contraria o art. 67: \"Salvo motivo de força maior devidamente comprovado, os prazos processuais não se suspendem\". A correta é a E.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 66, §§ 1º a 3º, e art. 67"
+ },
+ {
+   "id": "adm-m06-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a desistência e a renúncia no processo administrativo federal, assinale a alternativa correta, conforme a Lei 9.784/1999 (Lei do Processo Administrativo Federal).",
+   "options": [
+     "A desistência ou renúncia formulada por um dos interessados atinge todos os demais, havendo pluralidade de interessados.",
+     "O interessado pode desistir do pedido ou renunciar a direitos disponíveis, e o processo pode prosseguir se o interesse público exigir.",
+     "A desistência pode ser feita oralmente na audiência, mas a renúncia a direitos exige manifestação escrita do interessado.",
+     "A renúncia a direitos, ainda que indisponíveis, é admitida mediante manifestação escrita do interessado no processo.",
+     "A desistência extingue obrigatoriamente o processo, ainda que a Administração entenda que o interesse público exige o prosseguimento."
+   ],
+   "answer": 1,
+   "explanation": "O art. 51, caput, permite ao interessado, \"mediante manifestação escrita, desistir total ou parcialmente do pedido formulado ou, ainda, renunciar a direitos disponíveis\". O § 2º completa: a desistência ou renúncia \"não prejudica o prosseguimento do processo, se a Administração considerar que o interesse público assim o exige\". A A erra porque o § 1º limita o efeito: \"atinge somente quem a tenha formulado\". A C troca a forma, pois a manifestação é escrita para ambas. A D erra ao admitir renúncia a direitos indisponíveis, e a E contraria o § 2º. Gabarito: B.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 51, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "adm-m06-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a consulta pública prevista no art. 31 da Lei 9.784/1999 (Lei do Processo Administrativo Federal), julgue os itens.\nI. Pode ser aberta pelo órgão competente, por despacho motivado, quando a matéria envolver assunto de interesse geral e não houver prejuízo para a parte interessada.\nII. A abertura é divulgada pelos meios oficiais, fixando-se prazo para oferecimento de alegações escritas.\nIII. O comparecimento à consulta pública confere, por si, a condição de interessado no processo.\nIV. Quem comparece tem direito a resposta fundamentada da Administração, que pode ser comum a todas as alegações substancialmente iguais.",
+   "options": [
+     "Estão corretos apenas os itens I e II.",
+     "Estão corretos apenas os itens II e III.",
+     "Estão corretos apenas os itens I, III e IV.",
+     "Estão corretos apenas os itens I, II e IV.",
+     "Todos os itens estão corretos."
+   ],
+   "answer": 3,
+   "explanation": "O item III é o único errado. O art. 31, § 2º, diz que \"o comparecimento à consulta pública não confere, por si, a condição de interessado do processo, mas confere o direito de obter da Administração resposta fundamentada, que poderá ser comum a todas as alegações substancialmente iguais\" (o que torna o item IV correto). O item I é o caput do art. 31: despacho motivado, assunto de interesse geral, \"se não houver prejuízo para a parte interessada\". O item II é o § 1º: divulgação \"pelos meios oficiais\" e prazo \"para oferecimento de alegações escritas\". Correta, portanto, a D.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 31, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "adm-m06-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a prioridade na tramitação dos procedimentos administrativos prevista na Lei 9.784/1999 (Lei do Processo Administrativo Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "Têm prioridade os procedimentos em que figure como parte ou interessado pessoa com idade igual ou superior a 65 anos.",
+     "Também têm prioridade os procedimentos em que figure como interessada pessoa portadora de deficiência, física ou mental.",
+     "A prioridade por doença grave exige conclusão da medicina especializada, mesmo que a doença tenha sido contraída após o início do processo.",
+     "Deferida a prioridade, os autos recebem identificação própria que evidencie o regime de tramitação prioritária.",
+     "O interessado deve requerer o benefício à autoridade competente, juntando prova de sua condição."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a A. O art. 69-A, I, concede prioridade à \"pessoa com idade igual ou superior a 60 (sessenta) anos\", e não 65. As demais reproduzem o texto: o inciso II fala em \"pessoa portadora de deficiência, física ou mental\"; o inciso IV exige \"conclusão da medicina especializada, mesmo que a doença tenha sido contraída após o início do processo\"; o § 2º diz que, deferida a prioridade, \"os autos receberão identificação própria que evidencie o regime de tramitação prioritária\"; e o § 1º manda juntar \"prova de sua condição\" e requerer o benefício à \"autoridade administrativa competente\".",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 69-A, incisos I, II e IV, e §§ 1º e 2º"
+ },
+ {
+   "id": "adm-m06-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a decisão coordenada, introduzida na Lei 9.784/1999 (Lei do Processo Administrativo Federal) pela Lei 14.210/2021 (lei que incluiu a decisão coordenada na Lei do Processo Administrativo Federal), assinale a alternativa correta.",
+   "options": [
+     "Os interessados do art. 9º podem participar como ouvintes, e a participação com voz é deferida por decisão passível de recurso hierárquico.",
+     "A ata da decisão coordenada é publicada no Diário Oficial da União em seu inteiro teor, para conhecimento dos interessados.",
+     "O dissenso é manifestado nas reuniões, de forma fundamentada e com propostas de solução, sem matéria estranha ao objeto da convocação.",
+     "A decisão coordenada exclui a responsabilidade originária de cada órgão ou autoridade, que passa a ser compartilhada entre os participantes.",
+     "Até a assinatura da ata, não se admite complementar a fundamentação da decisão da autoridade sobre matéria de sua competência."
+   ],
+   "answer": 2,
+   "explanation": "O art. 49-F manda que o eventual dissenso seja \"manifestado durante as reuniões, de forma fundamentada, acompanhado das propostas de solução e de alteração necessárias\", e o parágrafo único proíbe arguir \"matéria estranha ao objeto da convocação\". A A erra: pelo art. 49-B, parágrafo único, a participação é deferida por \"decisão irrecorrível\". A B erra: o art. 49-G, § 3º, manda publicar a ata \"por extrato\". A D contraria o art. 49-A, § 4º: a decisão coordenada \"não exclui a responsabilidade originária de cada órgão ou autoridade envolvida\". A E contraria o art. 49-G, § 1º: \"Até a assinatura da ata, poderá ser complementada a fundamentação\". Gabarito: C.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), arts. 49-B, parágrafo único, 49-F e 49-G, §§ 1º e 3º; Lei 14.210/2021 (lei que incluiu a decisão coordenada na Lei do Processo Administrativo Federal)"
+ },
+ {
+   "id": "adm-m06-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a forma, o tempo e o lugar dos atos do processo administrativo federal, julgue os itens, conforme a Lei 9.784/1999 (Lei do Processo Administrativo Federal).\nI. Os atos do processo não dependem de forma determinada, senão quando a lei expressamente a exigir.\nII. Salvo imposição legal, o reconhecimento de firma só é exigido quando houver dúvida de autenticidade.\nIII. Os atos devem realizar-se em dias úteis, no horário normal da repartição, concluindo-se depois dele os já iniciados cujo adiamento cause dano ao interessado ou à Administração.\nIV. A autenticação de documentos exigidos em cópia só pode ser feita por cartório.",
+   "options": [
+     "Estão corretos apenas os itens I e II.",
+     "Estão corretos apenas os itens II e IV.",
+     "Estão corretos apenas os itens I, III e IV.",
+     "Estão corretos apenas os itens II, III e IV.",
+     "Estão corretos apenas os itens I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "O item IV é o único errado: o art. 22, § 3º, diz que \"a autenticação de documentos exigidos em cópia poderá ser feita pelo órgão administrativo\", sem exigir cartório. Os demais reproduzem a lei: o item I é o art. 22, caput (\"não dependem de forma determinada senão quando a lei expressamente a exigir\"); o item II é o § 2º (\"o reconhecimento de firma somente será exigido quando houver dúvida de autenticidade\"); o item III é o art. 23 e seu parágrafo único, que mandam concluir depois do horário \"os atos já iniciados, cujo adiamento prejudique o curso regular do procedimento ou cause dano ao interessado ou à Administração\". Resposta: E.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 22, caput e §§ 2º e 3º, e art. 23, caput e parágrafo único"
+ },
+ {
+   "id": "adm-m06-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Complete as lacunas conforme a Lei 9.784/1999 (Lei do Processo Administrativo Federal): a avocação temporária de competência atribuída a órgão hierarquicamente inferior é permitida em caráter ____ e por motivos relevantes ____; inexistindo competência legal específica, o processo deve ser iniciado perante a autoridade de ____ grau hierárquico para decidir.",
+   "options": [
+     "regular; urgentes; maior",
+     "excepcional; devidamente justificados; menor",
+     "regular; devidamente justificados; menor",
+     "excepcional; urgentes; maior",
+     "excepcional; devidamente justificados; maior"
+   ],
+   "answer": 1,
+   "explanation": "Segundo o art. 15, \"será permitida, em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior\". E o art. 17 estabelece que, \"inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante a autoridade de menor grau hierárquico para decidir\". Por isso a combinação correta é \"excepcional; devidamente justificados; menor\" (alternativa B). Trocar \"excepcional\" por \"regular\" desfigura a avocação, e trocar \"menor\" por \"maior\" inverte a regra do art. 17.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 15 e art. 17"
+ },
+ {
+   "id": "adm-m06-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre prazos e providências ao longo do processo administrativo federal, assinale a alternativa INCORRETA, conforme a Lei 9.784/1999 (Lei do Processo Administrativo Federal).",
+   "options": [
+     "Os interessados serão intimados de prova ou diligência ordenada com antecedência mínima de três dias úteis, mencionando-se data, hora e local.",
+     "Encerrada a instrução, o interessado tem direito de manifestar-se no prazo máximo de dez dias, salvo se outro prazo for legalmente fixado.",
+     "Interposto o recurso, os demais interessados são intimados para apresentar alegações no prazo de cinco dias úteis.",
+     "Se dados necessários à apreciação do pedido não forem apresentados pelo interessado no prazo fixado, o processo fica suspenso até o atendimento.",
+     "Em caso de risco iminente, a Administração pode, motivadamente, adotar providências acauteladoras sem a prévia manifestação do interessado."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a D. O art. 40 prevê que, não atendido no prazo fixado o pedido de dados ou documentos necessários à apreciação, \"implicará arquivamento do processo\", e não suspensão. As demais seguem o texto: art. 41 (\"antecedência mínima de três dias úteis, mencionando-se data, hora e local de realização\"); art. 44 (\"prazo máximo de dez dias, salvo se outro prazo for legalmente fixado\"); art. 62 (\"no prazo de cinco dias úteis, apresentem alegações\"); e art. 45 (\"poderá motivadamente adotar providências acauteladoras sem a prévia manifestação do interessado\").",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), arts. 40, 41, 44, 45 e 62"
  }
 ];

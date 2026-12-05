@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "No Tema 1.022, o STF fixou que as empresas públicas e as sociedades de economia mista, \"sejam elas prestadoras de serviço público ou exploradoras de atividade econômica, ainda que em regime concorrencial, têm o dever jurídico de motivar, em ato formal, a demissão de seus empregados concursados, não se exigindo processo administrativo\", e que os motivos \"não precisam se enquadrar nas categorias de justa causa previstas na legislação trabalhista\". O empregado público não tem a estabilidade do art. 41 da Constituição Federal, que diz respeito a \"servidores nomeados para cargo de provimento efetivo\"; a Súmula 390, II, do TST diz que essa estabilidade não é garantida ao empregado de empresa pública ou de sociedade de economia mista, ainda que admitido por concurso.",
   "lawRef": "STF, Tema 1.022 da repercussão geral (motivação da dispensa em estatais); Constituição Federal, art. 41; Súmula 390, II, do TST"
+ },
+ {
+   "id": "adm-m05-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 5º da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), são requisitos básicos para investidura em cargo público. Considere:\n\nI. A nacionalidade brasileira.\nII. A quitação com as obrigações militares e eleitorais.\nIII. A idade mínima de vinte e um anos.\nIV. A aptidão física e mental.\n\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II e IV, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O art. 5º da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) enumera como requisitos básicos para investidura em cargo público: \"a nacionalidade brasileira\", \"o gozo dos direitos políticos\", \"a quitação com as obrigações militares e eleitorais\", \"o nível de escolaridade exigido para o exercício do cargo\", \"a idade mínima de dezoito anos\" e \"aptidão física e mental\". Os itens I, II e IV estão no texto. O item III erra no número: a idade mínima é de dezoito anos, e não de vinte e um.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 5º, I a VI"
+ },
+ {
+   "id": "adm-m05-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a posse, nos termos do art. 13 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), considere:\n\nI. A posse poderá dar-se mediante procuração específica.\nII. Só haverá posse nos casos de provimento de cargo por nomeação.\nIII. No ato da posse, o servidor apresentará apenas declaração de bens e valores que constituem seu patrimônio, dispensada a declaração quanto ao exercício ou não de outro cargo, emprego ou função pública.\n\nEstá(ão) correta(s):",
+   "options": [
+     "I, apenas.",
+     "II e III, apenas.",
+     "I e II, apenas.",
+     "I e III, apenas.",
+     "I, II e III."
+   ],
+   "answer": 2,
+   "explanation": "O art. 13 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) diz, no § 3º, que \"a posse poderá dar-se mediante procuração específica\" (item I correto) e, no § 4º, que \"só haverá posse nos casos de provimento de cargo por nomeação\" (item II correto). O item III erra: o § 5º determina que, no ato da posse, o servidor apresentará \"declaração de bens e valores que constituem seu patrimônio e declaração quanto ao exercício ou não de outro cargo, emprego ou função pública\", ou seja, as duas declarações.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 13, §§ 3º, 4º e 5º"
+ },
+ {
+   "id": "adm-m05-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 18 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), o servidor que deva ter exercício em outro município em razão de ter sido removido, redistribuído, requisitado, cedido ou posto em exercício provisório terá, para retomar o efetivo desempenho das atribuições do cargo, prazo:",
+   "options": [
+     "de, no mínimo, dez e, no máximo, trinta dias, contados da publicação do ato, incluído o tempo necessário para o deslocamento",
+     "de, no mínimo, quinze e, no máximo, trinta dias, contados da posse, excluído o tempo necessário para o deslocamento até a nova sede",
+     "de trinta dias improrrogáveis, contados da publicação do ato, sem possibilidade de o servidor declinar do prazo ou de compensar o deslocamento",
+     "de, no mínimo, cinco e, no máximo, dez dias, contados da publicação do ato, incluído o tempo necessário para o deslocamento",
+     "de até sessenta dias, contados da publicação do ato, excluído o tempo necessário para o deslocamento do servidor"
+   ],
+   "answer": 0,
+   "explanation": "O art. 18 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) dispõe que o servidor que deva ter exercício em outro município nessas hipóteses \"terá, no mínimo, dez e, no máximo, trinta dias de prazo, contados da publicação do ato, para a retomada do efetivo desempenho das atribuições do cargo, incluído nesse prazo o tempo necessário para o deslocamento para a nova sede\". O § 2º ainda diz que \"é facultado ao servidor declinar dos prazos estabelecidos no caput\". As demais alternativas alteram o piso, o teto, o termo inicial (posse) ou a contagem do deslocamento, ou negam a faculdade de declinar.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 18, caput e § 2º"
+ },
+ {
+   "id": "adm-m05-autoral-14",
+   "origem": "autoral-ia",
+   "q": "O art. 20 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) enumera os fatores observados na avaliação da aptidão e da capacidade do servidor durante o estágio probatório. Assinale a alternativa que NÃO corresponde a um desses fatores.",
+   "options": [
+     "Assiduidade.",
+     "Capacidade de iniciativa.",
+     "Responsabilidade.",
+     "Capacidade de liderança.",
+     "Produtividade."
+   ],
+   "answer": 3,
+   "explanation": "O art. 20 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) determina que, durante o estágio probatório, a aptidão e a capacidade do servidor \"serão objeto de avaliação para o desempenho do cargo\": \"I - assiduidade; II - disciplina; III - capacidade de iniciativa; IV - produtividade; V - responsabilidade\". A capacidade de liderança não consta do rol legal, e por isso é a alternativa que não corresponde a um dos fatores. As demais constam literalmente dos incisos do artigo.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 20, I a V"
+ },
+ {
+   "id": "adm-m05-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 36, parágrafo único, III, da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), é modalidade de remoção a pedido, para outra localidade, independentemente do interesse da Administração:",
+   "options": [
+     "para acompanhar cônjuge ou companheiro, também servidor público civil ou militar, de qualquer dos Poderes, que se deslocou por iniciativa própria para outra localidade, independentemente de vaga",
+     "por motivo de saúde do servidor, cônjuge, companheiro ou dependente que viva às suas expensas e conste do seu assentamento funcional, condicionada à comprovação por junta médica oficial",
+     "para ocupar cargo em comissão de direção em outro órgão da Administração, a critério exclusivo da autoridade competente do órgão de destino",
+     "por motivo de saúde de qualquer parente do servidor, ainda que não dependente, mediante laudo de médico particular de sua confiança",
+     "em virtude de processo seletivo promovido pelo órgão, ainda que o número de interessados seja inferior ao número de vagas oferecidas"
+   ],
+   "answer": 1,
+   "explanation": "O art. 36, parágrafo único, III, da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) trata da remoção \"a pedido, para outra localidade, independentemente do interesse da Administração\" e inclui a hipótese \"por motivo de saúde do servidor, cônjuge, companheiro ou dependente que viva às suas expensas e conste do seu assentamento funcional, condicionada à comprovação por junta médica oficial\". Erram as demais: o cônjuge deve ter sido \"deslocado no interesse da Administração\" (alínea a); o processo seletivo vale \"na hipótese em que o número de interessados for superior ao número de vagas\" (alínea c); e não há previsão de remoção por laudo particular nem para cargo em comissão.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 36, parágrafo único, III, a, b e c"
+ },
+ {
+   "id": "adm-m05-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 37 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), a redistribuição observará os seguintes preceitos:\n\nI. Interesse da administração.\nII. Equivalência de vencimentos.\nIII. Mesmo nível de escolaridade, especialidade ou habilitação profissional.\nIV. Alteração da essência das atribuições do cargo, para adequação ao órgão de destino.\n\nEstão corretos:",
+   "options": [
+     "I, II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I e III, apenas.",
+     "I, II e III, apenas."
+   ],
+   "answer": 4,
+   "explanation": "O art. 37 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) define a redistribuição como o deslocamento de cargo de provimento efetivo, \"ocupado ou vago no âmbito do quadro geral de pessoal, para outro órgão ou entidade do mesmo Poder, com prévia apreciação do órgão central do SIPEC\", observados, entre outros: \"interesse da administração\", \"equivalência de vencimentos\", \"manutenção da essência das atribuições do cargo\", \"vinculação entre os graus de responsabilidade e complexidade das atividades\" e \"mesmo nível de escolaridade, especialidade ou habilitação profissional\". O item IV da questão erra: a lei exige a manutenção da essência das atribuições, e não a sua alteração. Os itens I, II e III estão corretos.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 37, caput e I a V"
+ },
+ {
+   "id": "adm-m05-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a substituição, o art. 38, § 2º, da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) estabelece que o substituto fará jus à retribuição pelo exercício do cargo ou função de direção ou chefia ou de cargo de Natureza Especial:",
+   "options": [
+     "desde o primeiro dia de substituição, em valor integral, sempre que houver afastamento ou impedimento legal ou regulamentar do titular do cargo",
+     "somente nas hipóteses de vacância do cargo, e não nos casos de afastamentos ou impedimentos legais do titular, ainda que prolongados",
+     "nos casos de afastamentos ou impedimentos legais do titular superiores a trinta dias consecutivos, paga na proporção dos dias de efetiva substituição que excederem esse período",
+     "nos casos de afastamentos ou impedimentos legais do titular superiores a quinze dias consecutivos, paga integralmente desde o primeiro dia de efetiva substituição, sem proporcionalidade",
+     "nos casos de afastamentos legais do titular superiores a sessenta dias consecutivos, paga na proporção dos dias que excederem os primeiros trinta"
+   ],
+   "answer": 2,
+   "explanation": "O art. 38, § 2º, da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) diz: \"O substituto fará jus à retribuição pelo exercício do cargo ou função de direção ou chefia ou de cargo de Natureza Especial, nos casos dos afastamentos ou impedimentos legais do titular, superiores a trinta dias consecutivos, paga na proporção dos dias de efetiva substituição, que excederem o referido período\". Portanto só há retribuição a partir do 31º dia, e proporcional aos dias excedentes. O § 1º, por sua vez, trata da assunção automática e cumulativa do cargo, com opção pela remuneração de um deles. As demais alternativas alteram o prazo, o pagamento integral ou a hipótese.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 38, §§ 1º e 2º"
+ },
+ {
+   "id": "adm-m05-autoral-18",
+   "origem": "autoral-ia",
+   "q": "De acordo com o art. 41, § 1º, da Constituição Federal, o servidor público estável só perderá o cargo:",
+   "options": [
+     "em virtude de sentença judicial transitada em julgado, mediante processo administrativo em que lhe seja assegurada ampla defesa ou mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa",
+     "em virtude de decisão judicial, ainda que sujeita a recurso, mediante processo administrativo em que lhe seja assegurada ampla defesa ou mediante avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa",
+     "em virtude de sentença judicial transitada em julgado, mediante processo administrativo ou mediante avaliação periódica de desempenho, na forma de lei ordinária de cada ente, assegurada ampla defesa",
+     "em virtude de sentença judicial transitada em julgado ou mediante processo administrativo em que lhe seja assegurada ampla defesa, sem outra hipótese prevista na Constituição Federal para a perda do cargo",
+     "em virtude de sentença judicial transitada em julgado, mediante processo administrativo com ampla defesa ou mediante avaliação periódica de desempenho, na forma de decreto regulamentar do chefe do respectivo Poder Executivo, assegurada ampla defesa, sem necessidade de lei"
+   ],
+   "answer": 0,
+   "explanation": "O art. 41, § 1º, da Constituição Federal diz que o servidor público estável só perderá o cargo: \"I - em virtude de sentença judicial transitada em julgado; II - mediante processo administrativo em que lhe seja assegurada ampla defesa; III - mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa\". As alternativas erradas trocam o trânsito em julgado por decisão ainda recorrível, trocam a lei complementar por lei ordinária ou decreto, ou omitem a terceira hipótese, a avaliação periódica de desempenho.",
+   "lawRef": "Constituição Federal, art. 41, § 1º, I a III"
+ },
+ {
+   "id": "adm-m05-autoral-19",
+   "origem": "autoral-ia",
+   "q": "O servidor público da administração direta, autárquica e fundacional investido no mandato de Vereador, nos termos do art. 38, III, da Constituição Federal:",
+   "options": [
+     "ficará sempre afastado do cargo, emprego ou função, havendo ou não compatibilidade de horários, sendo-lhe facultado optar pela sua remuneração, como ocorre com o Prefeito, sem perceber as vantagens do cargo de origem",
+     "havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo, será afastado, facultada a opção pela remuneração",
+     "perceberá cumulativamente as duas remunerações, independentemente de haver compatibilidade de horários, desde que respeitado o teto constitucional, sem que se aplique a norma do inciso que trata do Prefeito",
+     "ficará afastado do cargo, emprego ou função, sem direito de optar pela remuneração, ainda que não haja compatibilidade de horários, e terá o tempo de serviço contado apenas para fins previdenciários",
+     "ficará afastado de seu cargo, emprego ou função, como nos mandatos federal, estadual ou distrital, sem exceção, mesmo que haja compatibilidade de horários entre o cargo de origem e o mandato de Vereador"
+   ],
+   "answer": 1,
+   "explanation": "O art. 38, III, da Constituição Federal estabelece que, investido no mandato de Vereador, o servidor, \"havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do inciso anterior\", isto é, afastamento do cargo com a faculdade de optar pela remuneração (inciso II, aplicável ao Prefeito). O afastamento obrigatório, sem exceção, é o do inciso I, para mandato federal, estadual ou distrital. Nenhum dispositivo permite acumular as duas remunerações sem compatibilidade de horários.",
+   "lawRef": "Constituição Federal, art. 38, II e III"
+ },
+ {
+   "id": "adm-m05-autoral-20",
+   "origem": "autoral-ia",
+   "q": "O art. 37, § 10, da Constituição Federal veda a percepção simultânea de proventos de aposentadoria com a remuneração de cargo, emprego ou função pública. Assinale a alternativa INCORRETA.",
+   "options": [
+     "A vedação alcança proventos de aposentadoria decorrentes do art. 40 da Constituição.",
+     "A vedação alcança proventos de aposentadoria decorrentes dos arts. 42 e 142 da Constituição.",
+     "Ressalvam-se os cargos acumuláveis na forma da Constituição.",
+     "Ressalvam-se os cargos efetivos obtidos em novo concurso público realizado após a aposentadoria.",
+     "Ressalvam-se os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração."
+   ],
+   "answer": 3,
+   "explanation": "O art. 37, § 10, da Constituição Federal diz: \"É vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 40 ou dos arts. 42 e 142 com a remuneração de cargo, emprego ou função pública, ressalvados os cargos acumuláveis na forma desta Constituição, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração\". Assim, a ressalva alcança os cargos acumuláveis, os eletivos e os comissionados de livre nomeação. Não há ressalva genérica para cargo efetivo obtido em novo concurso: ele só escapa da vedação se for acumulável na forma da Constituição.",
+   "lawRef": "Constituição Federal, art. 37, § 10"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 53 da Lei 9.784/1999 (Lei do Processo Administrativo Federal) diz que a Administração \"deve anular seus próprios atos, quando eivados de vício de legalidade\". A Súmula 473 do STF (\"A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial\") confirma. A anulação pode ser feita de ofício ou a pedido, sem prejuízo do controle judicial, e em regra produz efeitos retroativos (ex tunc), ressalvados os terceiros de boa-fé e o prazo de cinco anos do art. 54 da mesma lei, que limita o tempo para anular atos favoráveis ao destinatário de boa-fé. O juízo de conveniência e oportunidade é próprio da revogação, não da anulação.",
   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 53 (dever de anular) e art. 54 (prazo de 5 anos); Súmula 473 do STF"
+ },
+ {
+   "id": "adm-m03-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a conceituação dos casos de nulidade previstos no art. 2º, parágrafo único, da Lei 4.717/1965 (Lei da Ação Popular), considere:\n\nI. A incompetência fica caracterizada quando o ato não se incluir nas atribuições legais do agente que o praticou.\nII. O vício de forma consiste na omissão ou na observância incompleta ou irregular de formalidades indispensáveis à existência ou seriedade do ato.\nIII. A ilegalidade do objeto ocorre quando o resultado do ato importa em violação de lei, não se configurando quando o ato viola regulamento ou outro ato normativo.\nIV. A inexistência dos motivos se verifica quando a matéria de fato ou de direito, em que se fundamenta o ato, é materialmente inexistente ou juridicamente inadequada ao resultado obtido.\n\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 2º, parágrafo único, da Lei 4.717/1965 (Lei da Ação Popular) diz: a) \"a incompetência fica caracterizada quando o ato não se incluir nas atribuições legais do agente que o praticou\"; b) \"o vício de forma consiste na omissão ou na observância incompleta ou irregular de formalidades indispensáveis à existência ou seriedade do ato\"; d) \"a inexistência dos motivos se verifica quando a matéria de fato ou de direito, em que se fundamenta o ato, é materialmente inexistente ou juridicamente inadequada ao resultado obtido\". O item III erra: pela alínea c, \"a ilegalidade do objeto ocorre quando o resultado do ato importa em violação de lei, regulamento ou outro ato normativo\", e não só de lei.",
+   "lawRef": "Lei 4.717/1965 (Lei da Ação Popular), art. 2º, parágrafo único, a, b, c e d"
+ },
+ {
+   "id": "adm-m03-autoral-12",
+   "origem": "autoral-ia",
+   "q": "O art. 12 da Lei 9.784/1999 (Lei do Processo Administrativo Federal) permite que um órgão administrativo e seu titular deleguem parte de sua competência. Segundo o parágrafo único desse artigo, essa regra aplica-se também:",
+   "options": [
+     "à delegação de competência dos órgãos colegiados aos respectivos presidentes",
+     "à delegação de competência dos presidentes aos órgãos colegiados que presidem",
+     "à delegação de competência dos órgãos colegiados a qualquer de seus membros, desde que registrada em ata",
+     "à delegação das matérias de competência exclusiva do órgão colegiado, mediante deliberação unânime",
+     "à delegação de competência dos órgãos colegiados a órgãos hierarquicamente superiores, com autorização legal"
+   ],
+   "answer": 0,
+   "explanation": "O art. 12 da Lei 9.784/1999 (Lei do Processo Administrativo Federal) permite que um órgão e seu titular, \"se não houver impedimento legal\", deleguem \"parte da sua competência a outros órgãos ou titulares\". Seu parágrafo único acrescenta: \"O disposto no caput deste artigo aplica-se à delegação de competência dos órgãos colegiados aos respectivos presidentes\". O texto não prevê delegação de presidentes aos colegiados, a membros quaisquer ou a órgãos superiores, e o art. 13, III, continua a impedir a delegação das \"matérias de competência exclusiva do órgão ou autoridade\", mesmo por deliberação unânime.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 12, parágrafo único"
+ },
+ {
+   "id": "adm-m03-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 3º da Lei 4.717/1965 (Lei da Ação Popular), os atos lesivos ao patrimônio das pessoas de direito público ou privado, ou das entidades mencionadas no art. 1º, cujos vícios não se compreendam nas especificações do artigo anterior, serão:",
+   "options": [
+     "nulos de pleno direito, não se admitindo qualquer convalidação",
+     "inexistentes, independentemente de declaração judicial",
+     "revogáveis pela autoridade competente, por motivo de conveniência",
+     "anuláveis, segundo as prescrições legais",
+     "eficazes até a decisão final, que declarará sua ineficácia"
+   ],
+   "answer": 3,
+   "explanation": "O art. 2º da Lei 4.717/1965 (Lei da Ação Popular) lista os casos de nulidade (incompetência, vício de forma, ilegalidade do objeto, inexistência dos motivos e desvio de finalidade). O art. 3º trata dos demais: os atos lesivos \"cujos vícios não se compreendam nas especificações do artigo anterior, serão anuláveis, segundo as prescrições legais, enquanto compatíveis com a natureza deles\". Os vícios fora do rol do art. 2º, portanto, geram anulabilidade, e não nulidade absoluta, inexistência ou revogação, conceitos que o dispositivo não emprega.",
+   "lawRef": "Lei 4.717/1965 (Lei da Ação Popular), art. 3º"
+ },
+ {
+   "id": "adm-m03-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a competência administrativa, nos termos do art. 11 da Lei 9.784/1999 (Lei do Processo Administrativo Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "A competência é irrenunciável.",
+     "A competência se exerce pelos órgãos administrativos a que foi atribuída como própria.",
+     "Ressalvam-se do exercício pelo órgão competente os casos de delegação legalmente admitidos.",
+     "Ressalvam-se do exercício pelo órgão competente os casos de avocação legalmente admitidos.",
+     "A competência pode ser renunciada, se houver interesse público."
+   ],
+   "answer": 4,
+   "explanation": "O art. 11 da Lei 9.784/1999 (Lei do Processo Administrativo Federal) diz: \"A competência é irrenunciável e se exerce pelos órgãos administrativos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos\". As quatro primeiras alternativas reproduzem partes do texto. A última é incorreta porque a lei não admite renúncia nem mesmo motivada: a competência é \"irrenunciável\", e só pode ser exercida por outro órgão nos casos de delegação e avocação previstos em lei.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 11"
+ },
+ {
+   "id": "adm-m03-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a delegação de competência na Lei 9.784/1999 (Lei do Processo Administrativo Federal), considere:\n\nI. O ato de delegação e sua revogação deverão ser publicados no meio oficial.\nII. O ato de delegação é revogável a qualquer tempo pela autoridade delegante.\nIII. As decisões adotadas por delegação devem mencionar explicitamente essa qualidade e considerar-se-ão editadas pelo delegante.\n\nEstá(ão) correta(s):",
+   "options": [
+     "I, apenas.",
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I e III, apenas.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "O art. 14 da Lei 9.784/1999 (Lei do Processo Administrativo Federal) dispõe: caput, \"o ato de delegação e sua revogação deverão ser publicados no meio oficial\" (item I correto); § 2º, \"o ato de delegação é revogável a qualquer tempo pela autoridade delegante\" (item II correto). O item III erra no final: o § 3º diz que as decisões adotadas por delegação \"devem mencionar explicitamente esta qualidade e considerar-se-ão editadas pelo delegado\", e não pelo delegante.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 14, caput, § 2º e § 3º"
+ },
+ {
+   "id": "adm-m03-autoral-16",
+   "origem": "autoral-ia",
+   "q": "De acordo com o art. 15 da Lei 9.784/1999 (Lei do Processo Administrativo Federal), a avocação de competência:",
+   "options": [
+     "será permitida, em caráter excepcional, por motivos relevantes devidamente justificados e de forma temporária, em relação a órgão inferior",
+     "será permitida em caráter definitivo, em relação a órgão hierarquicamente inferior, sempre que a autoridade superior julgar conveniente ao serviço",
+     "será permitida, em caráter excepcional e por motivos relevantes devidamente justificados, em relação a competência de órgão hierarquicamente superior",
+     "será permitida de forma temporária, em relação a qualquer competência, bastando a comunicação ao órgão inferior, sem necessidade de justificativa",
+     "será vedada, admitindo-se apenas a delegação de competência pelo órgão inferior ao superior, por motivo justificado"
+   ],
+   "answer": 0,
+   "explanation": "O art. 15 da Lei 9.784/1999 (Lei do Processo Administrativo Federal) estabelece: \"Será permitida, em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior\". Reúne, portanto, quatro requisitos: caráter excepcional, motivos relevantes, justificativa e temporariedade, e só alcança competência de órgão inferior. As demais alternativas alteram um desses elementos (avocação definitiva, órgão superior, dispensa de justificativa) ou negam a avocação, que a lei admite.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 15"
+ },
+ {
+   "id": "adm-m03-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 17 da Lei 9.784/1999 (Lei do Processo Administrativo Federal), inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante:",
+   "options": [
+     "a autoridade de maior grau hierárquico do órgão a que se dirige o requerimento",
+     "o Ministro de Estado ou a autoridade de nível equivalente na estrutura do ente",
+     "o órgão de assessoria jurídica, que o distribuirá à autoridade competente",
+     "a autoridade de menor grau hierárquico para decidir",
+     "o órgão de controle interno, que definirá a autoridade competente para decidir"
+   ],
+   "answer": 3,
+   "explanation": "O art. 17 da Lei 9.784/1999 (Lei do Processo Administrativo Federal) diz: \"Inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante a autoridade de menor grau hierárquico para decidir\". A regra aproxima a decisão de quem está mais perto dos fatos e preserva a possibilidade de recurso às instâncias superiores. As alternativas que apontam a autoridade de maior grau, o Ministro, a assessoria jurídica ou o controle interno não têm base no texto.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 17"
+ },
+ {
+   "id": "adm-m03-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, nos casos do art. 50 da Lei 9.784/1999 (Lei do Processo Administrativo Federal). Considere se o ato:\n\nI. Nega, limita ou afeta direitos ou interesses.\nII. Decide processo administrativo de concurso ou seleção pública.\nIII. É praticado no exercício de competência vinculada.\nIV. Importa anulação, revogação, suspensão ou convalidação de ato administrativo.\n\nExigem motivação com indicação dos fatos e dos fundamentos jurídicos:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 50 da Lei 9.784/1999 (Lei do Processo Administrativo Federal) exige motivação, com indicação dos fatos e dos fundamentos jurídicos, quando os atos: inciso I, \"neguem, limitem ou afetem direitos ou interesses\"; inciso III, \"decidam processos administrativos de concurso ou seleção pública\"; inciso VIII, \"importem anulação, revogação, suspensão ou convalidação de ato administrativo\". O item III da questão (competência vinculada) não corresponde a nenhum inciso do rol: a lei elenca hipóteses de motivação obrigatória por seu conteúdo, e não pela natureza vinculada ou discricionária do ato. Estão corretos, portanto, os itens I, II e IV.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 50, I, III e VIII"
+ },
+ {
+   "id": "adm-m03-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as regras de motivação previstas nos §§ 2º e 3º do art. 50 da Lei 9.784/1999 (Lei do Processo Administrativo Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "Na solução de vários assuntos da mesma natureza, pode ser usado meio mecânico que reproduza os fundamentos das decisões.",
+     "O meio mecânico de reprodução dos fundamentos só é admitido se não prejudicar direito ou garantia dos interessados.",
+     "A motivação das decisões de órgãos colegiados e comissões constará da respectiva ata ou de termo escrito.",
+     "A motivação de decisões orais constará da respectiva ata ou de termo escrito.",
+     "As decisões orais dispensam o registro da motivação, bastando a ciência verbal do interessado sobre os fundamentos."
+   ],
+   "answer": 4,
+   "explanation": "O art. 50, § 2º, da Lei 9.784/1999 (Lei do Processo Administrativo Federal) diz que, \"na solução de vários assuntos da mesma natureza, pode ser utilizado meio mecânico que reproduza os fundamentos das decisões, desde que não prejudique direito ou garantia dos interessados\". O § 3º determina: \"A motivação das decisões de órgãos colegiados e comissões ou de decisões orais constará da respectiva ata ou de termo escrito\". A última alternativa é a incorreta, porque as decisões orais também devem ter a motivação registrada em ata ou termo escrito, não bastando a ciência verbal.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 50, §§ 2º e 3º"
+ },
+ {
+   "id": "adm-m03-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 14, § 1º, da Lei 9.784/1999 (Lei do Processo Administrativo Federal), o ato de delegação de competência:",
+   "options": [
+     "especificará apenas as matérias transferidas, ficando a critério do delegado a definição dos poderes, dos limites de atuação, da duração e dos objetivos da delegação",
+     "especificará as matérias e os poderes transferidos, os limites da atuação do delegado e a duração, vedada qualquer ressalva de exercício da atribuição delegada pelo próprio delegante",
+     "especificará as matérias e poderes transferidos, os limites da atuação do delegado, a duração e os objetivos da delegação e o recurso cabível, podendo conter ressalva de exercício da atribuição delegada",
+     "especificará as matérias, os poderes, os limites, a duração e os objetivos da delegação, dispensada a indicação do recurso cabível, que seguirá a regra geral da lei",
+     "especificará as matérias e os poderes transferidos, os limites da atuação e os objetivos da delegação, sendo a duração sempre indeterminada até a revogação pelo delegante"
+   ],
+   "answer": 2,
+   "explanation": "O art. 14, § 1º, da Lei 9.784/1999 (Lei do Processo Administrativo Federal) dispõe: \"O ato de delegação especificará as matérias e poderes transferidos, os limites da atuação do delegado, a duração e os objetivos da delegação e o recurso cabível, podendo conter ressalva de exercício da atribuição delegada\". Todos esses elementos devem constar do ato, inclusive o recurso cabível e a duração, e o delegante pode ressalvar o exercício da atribuição. As alternativas erradas suprimem algum elemento (poderes, limites, recurso, duração) ou vedam a ressalva.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 14, § 1º"
  }
 ];

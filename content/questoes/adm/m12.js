@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 11 da Lei 11.107/2005 (Lei dos Consórcios Públicos) diz que a retirada depende de \"ato formal de seu representante na assembléia geral, na forma previamente disciplinada por lei\". O § 1º diz que os bens destinados pelo ente que se retira só serão revertidos ou retrocedidos se houver expressa previsão no contrato de consórcio ou no instrumento de transferência ou alienação, e o § 2º diz que a retirada ou a extinção não prejudica as obrigações já constituídas, inclusive os contratos de programa. A extinção depende de instrumento aprovado pela assembleia geral e ratificado por lei de todos os entes, e o art. 12, § 2º, diz que, até que haja decisão que indique os responsáveis por cada obrigação, os entes consorciados responderão solidariamente pelas obrigações remanescentes, garantido o direito de regresso. O art. 10, parágrafo único, diz que os agentes gestores não respondem pessoalmente pelas obrigações do consórcio, salvo por atos contrários à lei ou aos estatutos.",
   "lawRef": "Lei 11.107/2005 (Lei dos Consórcios Públicos), art. 10, parágrafo único; art. 11, caput e §§ 1º e 2º; art. 12, § 2º (solidariedade residual)"
+ },
+ {
+   "id": "adm-m12-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a composição do conselho de administração das organizações sociais, prevista no art. 3º, I e III, da Lei 9.637/1998 (Lei das Organizações Sociais), julgue os itens.\nI. Deve ser composto por 20 a 40% de membros natos representantes do Poder Público, definidos pelo estatuto da entidade.\nII. Deve ser composto por 30 a 50% de membros natos representantes de entidades da sociedade civil, definidos pelo estatuto.\nIII. No caso de associação civil, até 10% dos membros podem ser eleitos dentre os membros ou associados.\nIV. Os representantes do Poder Público e das entidades da sociedade civil devem corresponder a mais de 50% do Conselho.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "I, III e IV.",
+     "I, II e IV.",
+     "II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 3º, I, \"a\", fixa \"20 a 40% (vinte a quarenta por cento) de membros natos representantes do Poder Público\" (item I certo); a alínea \"c\" admite \"até 10% (dez por cento), no caso de associação civil, de membros eleitos dentre os membros ou os associados\" (item III certo); e o inciso III determina que os representantes das alíneas \"a\" e \"b\" \"devem corresponder a mais de 50% (cinqüenta por cento) do Conselho\" (item IV certo). O item II está errado: a alínea \"b\" prevê \"20 a 30% (vinte a trinta por cento) de membros natos representantes de entidades da sociedade civil\", e não 30 a 50%.",
+   "lawRef": "Lei 9.637/1998 (Lei das Organizações Sociais), art. 3º, I, \"a\", \"b\" e \"c\", e III"
+ },
+ {
+   "id": "adm-m12-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 3º da Lei 9.637/1998 (Lei das Organizações Sociais): os membros eleitos ou indicados para compor o conselho de administração devem ter mandato de ___ anos, admitida ___ recondução; o primeiro mandato de metade dos membros eleitos ou indicados deve ser de ___ anos; e o Conselho deve reunir-se ordinariamente, no mínimo, ___ vezes a cada ano.",
+   "options": [
+     "cinco; uma; dois; quatro.",
+     "quatro; duas; um; quatro.",
+     "três; uma; dois; três.",
+     "quatro; uma; três; duas.",
+     "quatro; uma; dois; três."
+   ],
+   "answer": 4,
+   "explanation": "O art. 3º dispõe: inciso II, \"os membros eleitos ou indicados para compor o Conselho devem ter mandato de quatro anos, admitida uma recondução\"; inciso IV, \"o primeiro mandato de metade dos membros eleitos ou indicados deve ser de dois anos, segundo critérios estabelecidos no estatuto\"; inciso VI, \"o Conselho deve reunir-se ordinariamente, no mínimo, três vezes a cada ano e, extraordinariamente, a qualquer tempo\". As demais alternativas alteram o prazo do mandato, o número de reconduções, a duração do primeiro mandato escalonado ou a frequência mínima das reuniões ordinárias.",
+   "lawRef": "Lei 9.637/1998 (Lei das Organizações Sociais), art. 3º, II, IV e VI"
+ },
+ {
+   "id": "adm-m12-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a execução e a fiscalização do contrato de gestão, nos termos dos arts. 8º a 10 da Lei 9.637/1998 (Lei das Organizações Sociais), assinale a alternativa INCORRETA.",
+   "options": [
+     "No pedido de indisponibilidade e sequestro de bens por indícios de malversação, até o término da ação a própria organização social permanecerá como depositária e gestora dos bens e valores sequestrados.",
+     "Os resultados atingidos devem ser analisados periodicamente por comissão de avaliação, indicada pela autoridade supervisora, composta por especialistas de notória capacidade e adequada qualificação.",
+     "A entidade qualificada apresentará relatório sobre a execução do contrato ao término de cada exercício ou a qualquer momento, conforme recomende o interesse público.",
+     "Os responsáveis pela fiscalização que tomarem conhecimento de irregularidade na utilização de recursos ou bens públicos darão ciência ao Tribunal de Contas da União, sob pena de responsabilidade solidária.",
+     "A execução do contrato de gestão será fiscalizada pelo órgão ou entidade supervisora da área de atuação correspondente à atividade fomentada."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a alternativa A. O art. 10, § 3º, diz que \"Até o término da ação, o Poder Público permanecerá como depositário e gestor dos bens e valores seqüestrados ou indisponíveis e velará pela continuidade das atividades sociais da entidade\", e não a organização social. As demais reproduzem a lei: art. 8º, caput (fiscalização pelo órgão supervisor); art. 8º, § 2º (comissão de avaliação \"composta por especialistas de notória capacidade e adequada qualificação\"); art. 8º, § 1º (relatório \"ao término de cada exercício ou a qualquer momento\"); e art. 9º (ciência ao Tribunal de Contas da União, \"sob pena de responsabilidade solidária\").",
+   "lawRef": "Lei 9.637/1998 (Lei das Organizações Sociais), art. 8º, caput e §§ 1º e 2º; art. 9º; art. 10, § 3º"
+ },
+ {
+   "id": "adm-m12-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a elaboração do contrato de gestão previsto nos arts. 6º e 7º da Lei 9.637/1998 (Lei das Organizações Sociais), assinale a alternativa correta.",
+   "options": [
+     "É elaborado unilateralmente pelo órgão supervisor, cabendo ao conselho de administração da entidade apenas tomar ciência de seu teor antes da assinatura.",
+     "Deve ser submetido ao Ministro de Estado ou autoridade supervisora antes de aprovado pelo conselho de administração, que apenas o homologa.",
+     "Dispensa a estipulação de limites para despesas com remuneração dos dirigentes, matéria reservada ao estatuto da organização social.",
+     "É elaborado de comum acordo entre o órgão supervisor e a organização social e, após aprovação pelo conselho de administração, submetido ao Ministro de Estado ou autoridade supervisora.",
+     "Deve ser remetido ao Tribunal de Contas da União para aprovação prévia, condição de eficácia do ajuste e de seu primeiro repasse."
+   ],
+   "answer": 3,
+   "explanation": "O art. 6º diz que o contrato de gestão é \"elaborado de comum acordo entre o órgão ou entidade supervisora e a organização social\" e, no parágrafo único, que \"deve ser submetido, após aprovação pelo Conselho de Administração da entidade, ao Ministro de Estado ou autoridade supervisora da área correspondente à atividade fomentada\". Erra quem o descreve como unilateral, inverte a ordem das aprovações ou exige aprovação prévia do TCU, que a lei não prevê. Também erra a opção sobre remuneração: o art. 7º, II, exige \"a estipulação dos limites e critérios para despesa com remuneração e vantagens de qualquer natureza a serem percebidas pelos dirigentes e empregados\".",
+   "lawRef": "Lei 9.637/1998 (Lei das Organizações Sociais), art. 6º, caput e parágrafo único, e art. 7º, II"
+ },
+ {
+   "id": "adm-m12-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Segundo os arts. 5º e 6º da Lei 9.790/1999 (Lei das OSCIPs), assinale a alternativa que descreve corretamente o procedimento de qualificação como organização da sociedade civil de interesse público.",
+   "options": [
+     "O requerimento escrito é dirigido ao Ministério da Justiça, que decide em sessenta dias; deferido o pedido, emite o certificado de qualificação em trinta dias da decisão.",
+     "O requerimento escrito é dirigido ao Ministério da Justiça, que decide em trinta dias; deferido o pedido, emite o certificado de qualificação no prazo de quinze dias da decisão.",
+     "O requerimento escrito é dirigido ao Ministério do Planejamento, que decide em trinta dias; deferido o pedido, emite o certificado em quinze dias.",
+     "O requerimento escrito é dirigido ao Ministério da Justiça, que decide em trinta dias, podendo indeferir o pedido por documentação incompleta, hipótese em que a decisão é comunicada apenas ao interessado.",
+     "O requerimento escrito é dirigido ao Ministério da Justiça e instruído com a declaração de isenção do imposto de renda, sendo dispensada a ata de eleição da diretoria."
+   ],
+   "answer": 1,
+   "explanation": "O art. 6º determina que, recebido o requerimento, \"o Ministério da Justiça decidirá, no prazo de trinta dias, deferindo ou não o pedido\", e o § 1º que, deferido, emitirá o certificado \"no prazo de quinze dias da decisão\". Erram as alternativas que alteram os prazos ou o órgão. O § 2º ainda exige que o indeferimento seja comunicado \"mediante publicação no Diário Oficial\" (e não apenas ao interessado), e o art. 5º, II, inclui a \"ata de eleição de sua atual diretoria\" entre os documentos obrigatórios, ao lado do estatuto registrado em cartório, do balanço, da declaração de isenção e da inscrição no cadastro de contribuintes.",
+   "lawRef": "Lei 9.790/1999 (Lei das OSCIPs), art. 5º, I a V, e art. 6º, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "adm-m12-autoral-16",
+   "origem": "autoral-ia",
+   "q": "O art. 4º da Lei 9.790/1999 (Lei das OSCIPs) exige que os estatutos das entidades interessadas na qualificação contenham certas normas. Julgue os itens.\nI. Constituição de conselho fiscal ou órgão equivalente, dotado de competência para opinar sobre os relatórios de desempenho financeiro e contábil e sobre as operações patrimoniais, emitindo pareceres para os organismos superiores.\nII. Possibilidade de instituir remuneração para os dirigentes que atuem efetivamente na gestão executiva e para aqueles que prestam serviços específicos, respeitados os valores praticados pelo mercado na região de atuação.\nIII. Transferência do patrimônio líquido, em caso de dissolução, a outra pessoa jurídica qualificada nos termos da própria Lei, preferencialmente de mesmo objeto social.\nIV. Reversão à União do acervo patrimonial disponível, adquirido com recursos públicos durante a qualificação, na hipótese de a entidade perder a qualificação.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "I, III e IV.",
+     "II, III e IV.",
+     "I, II e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O art. 4º exige estatutos que disponham sobre: III - \"a constituição de conselho fiscal ou órgão equivalente, dotado de competência para opinar sobre os relatórios de desempenho financeiro e contábil\"; VI - \"a possibilidade de se instituir remuneração para os dirigentes da entidade que atuem efetivamente na gestão executiva e para aqueles que a ela prestam serviços específicos, respeitados... os valores praticados pelo mercado\"; IV - dissolução com transferência do patrimônio líquido \"a outra pessoa jurídica qualificada nos termos desta Lei\". O item IV está errado: pelo inciso V, o acervo adquirido com recursos públicos será \"transferido a outra pessoa jurídica qualificada nos termos desta Lei, preferencialmente que tenha o mesmo objeto social\", e não revertido à União.",
+   "lawRef": "Lei 9.790/1999 (Lei das OSCIPs), art. 4º, III, IV, V e VI"
+ },
+ {
+   "id": "adm-m12-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre o Termo de Parceria disciplinado nos arts. 10 e 11 da Lei 9.790/1999 (Lei das OSCIPs), assinale a alternativa INCORRETA.",
+   "options": [
+     "A celebração do Termo de Parceria será precedida de consulta aos Conselhos de Políticas Públicas das áreas correspondentes de atuação existentes, nos respectivos níveis de governo.",
+     "A execução do objeto será fiscalizada exclusivamente por órgão do Poder Público da área correspondente, vedada a participação dos Conselhos de Políticas Públicas.",
+     "É cláusula essencial a de publicação, na imprensa oficial, de extrato do Termo de Parceria e de demonstrativo de sua execução física e financeira, sob pena de não liberação dos recursos.",
+     "A execução do objeto será acompanhada e fiscalizada por órgão do Poder Público da área de atuação correspondente, e pelos Conselhos de Políticas Públicas das áreas correspondentes.",
+     "É cláusula essencial a de previsão expressa dos critérios objetivos de avaliação de desempenho a serem utilizados, mediante indicadores de resultado."
+   ],
+   "answer": 1,
+   "explanation": "O art. 11, caput, determina que a execução do Termo de Parceria \"será acompanhada e fiscalizada por órgão do Poder Público da área de atuação correspondente à atividade fomentada, e pelos Conselhos de Políticas Públicas das áreas correspondentes de atuação existentes, em cada nível de governo\"; logo, não há exclusividade nem vedação aos conselhos. As demais estão corretas: art. 10, § 1º (consulta prévia aos Conselhos); art. 10, § 2º, III (critérios objetivos de avaliação, \"mediante indicadores de resultado\") e VI (publicação de extrato \"sob pena de não liberação dos recursos previstos no Termo de Parceria\").",
+   "lawRef": "Lei 9.790/1999 (Lei das OSCIPs), art. 10, § 1º e § 2º, III e VI; art. 11, caput"
+ },
+ {
+   "id": "adm-m12-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre as prerrogativas dos consórcios públicos e a celebração de convênios, nos termos dos arts. 2º e 14 da Lei 11.107/2005 (Lei dos Consórcios Públicos), julgue os itens.\nI. Nos termos do contrato de consórcio de direito público, o consórcio pode promover desapropriações e instituir servidões nos termos de declaração de utilidade ou necessidade pública, ou interesse social, realizada pelo Poder Público.\nII. O consórcio pode ser contratado pela administração direta ou indireta dos entes consorciados, dispensada a licitação.\nIII. O consórcio pode outorgar concessão, permissão ou autorização de obras ou serviços públicos mediante autorização prevista no contrato de consórcio, que indique de forma específica o objeto e as condições.\nIV. Nos convênios celebrados pela União com consórcios públicos, as exigências legais de regularidade aplicam-se aos entes federativos consorciados, e não ao consórcio.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "III e IV.",
+     "I, II, III e IV.",
+     "I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "O art. 2º, § 1º, II, permite ao consórcio \"promover desapropriações e instituir servidões nos termos de declaração de utilidade ou necessidade pública, ou interesse social, realizada pelo Poder Público\"; o inciso III, \"ser contratado pela administração direta ou indireta dos entes da Federação consorciados, dispensada a licitação\"; e o § 3º, outorgar \"concessão, permissão ou autorização de obras ou serviços públicos mediante autorização prevista no contrato de consórcio público\". O item IV inverte o art. 14, parágrafo único: \"as exigências legais de regularidade aplicar-se-ão ao próprio consórcio público envolvido, e não aos entes federativos nele consorciados\".",
+   "lawRef": "Lei 11.107/2005 (Lei dos Consórcios Públicos), art. 2º, § 1º, II e III, e § 3º; art. 14, parágrafo único"
+ },
+ {
+   "id": "adm-m12-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o protocolo de intenções e o contrato de consórcio público, previstos no art. 4º da Lei 11.107/2005 (Lei dos Consórcios Públicos), assinale a alternativa correta.",
+   "options": [
+     "O protocolo de intenções deve definir o número de votos de cada ente na assembleia geral, sendo assegurado um voto a cada ente consorciado.",
+     "O protocolo de intenções dispensa publicação, bastando a ratificação por lei de cada ente subscritor.",
+     "É válida a cláusula do contrato de consórcio que preveja contribuição financeira periódica e fixa de cada ente da Federação ao consórcio público.",
+     "Em consórcio formado por um Estado e Municípios com territórios nele contidos, a área de atuação corresponde apenas ao território do Estado.",
+     "O número de votos para as deliberações da assembleia geral é fixado em lei federal, e não no protocolo de intenções."
+   ],
+   "answer": 0,
+   "explanation": "O art. 4º, § 2º, dispõe: \"O protocolo de intenções deve definir o número de votos que cada ente da Federação consorciado possui na assembléia geral, sendo assegurado 1 (um) voto a cada ente consorciado\". As demais erram: o § 5º manda que o protocolo \"deverá ser publicado na imprensa oficial\"; o § 3º declara \"nula a cláusula do contrato de consórcio que preveja determinadas contribuições financeiras ou econômicas de ente da Federação ao consórcio público\", salvo exceções de bens e gestão associada; o § 1º, I, define a área de atuação como a soma dos territórios dos Municípios quando o consórcio for constituído por Municípios ou \"por um Estado e Municípios com territórios nele contidos\"; e o inciso VII prevê no protocolo o número de votos.",
+   "lawRef": "Lei 11.107/2005 (Lei dos Consórcios Públicos), art. 4º, VII, § 1º, I, e §§ 2º, 3º e 5º"
+ },
+ {
+   "id": "adm-m12-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Complete conforme a Lei 11.107/2005 (Lei dos Consórcios Públicos): a extinção de contrato de consórcio público dependerá de instrumento aprovado pela assembleia geral, ratificado mediante lei por ___ os entes consorciados; já a alteração do contrato de consórcio público dependerá de instrumento aprovado pela assembleia geral, ratificado mediante lei pela ___ dos entes consorciados.",
+   "options": [
+     "todos; todos.",
+     "maioria; todos.",
+     "todos; maioria.",
+     "dois terços; maioria.",
+     "todos; dois terços."
+   ],
+   "answer": 2,
+   "explanation": "O art. 12 prevê que \"A extinção de contrato de consórcio público dependerá de instrumento aprovado pela assembleia geral, ratificado mediante lei por todos os entes consorciados\", e o art. 12-A, que \"A alteração de contrato de consórcio público dependerá de instrumento aprovado pela assembleia geral, ratificado mediante lei pela maioria dos entes consorciados\". Ou seja, a extinção exige ratificação por todos; a alteração, apenas pela maioria. As alternativas que invertem os quóruns, exigem todos nas duas hipóteses ou falam em dois terços não correspondem ao texto legal.",
+   "lawRef": "Lei 11.107/2005 (Lei dos Consórcios Públicos), art. 12, caput, e art. 12-A"
  }
 ];

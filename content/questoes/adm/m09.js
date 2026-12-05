@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 39 da Lei 8.987/1995 (Lei de Concessões e Permissões) diz: \"O contrato de concessão poderá ser rescindido por iniciativa da concessionária, no caso de descumprimento das normas contratuais pelo poder concedente, mediante ação judicial especialmente intentada para esse fim\". O parágrafo único completa: \"os serviços prestados pela concessionária não poderão ser interrompidos ou paralisados, até a decisão judicial transitada em julgado\". Por isso, a concessionária não pode rescindir por simples notificação nem invocar a exceção do contrato não cumprido para paralisar o serviço, e uma liminar não autoriza a paralisação. A caducidade é outra figura: decorre do inadimplemento da concessionária, e não do poder concedente.",
   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 39 e parágrafo único (rescisão por iniciativa da concessionária)"
+ },
+ {
+   "id": "adm-m09-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o serviço adequado na Lei 8.987/1995 (Lei de Concessões e Permissões), assinale a alternativa INCORRETA.",
+   "options": [
+     "Toda concessão ou permissão pressupõe a prestação de serviço adequado ao pleno atendimento dos usuários, conforme esta Lei, as normas pertinentes e o respectivo contrato firmado.",
+     "A atualidade compreende a modernidade das técnicas, do equipamento e das instalações e a sua conservação, bem como a melhoria e expansão do serviço.",
+     "A cortesia na prestação do serviço e a generalidade figuram entre as condições que caracterizam o serviço adequado, ao lado de outras previstas em lei, como a regularidade.",
+     "A eficiência e a segurança, ao lado da regularidade e da continuidade, estão entre as condições que caracterizam o serviço adequado nessa lei.",
+     "Serviço adequado é o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na sua prestação e razoabilidade das tarifas."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a E. O art. 6º, § 1º, diz que \"serviço adequado é o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na sua prestação e modicidade das tarifas\"; a lei fala em \"modicidade\", e não em \"razoabilidade\" das tarifas. A A reproduz o caput: toda concessão ou permissão \"pressupõe a prestação de serviço adequado ao pleno atendimento dos usuários\". A B é o § 2º: \"a atualidade compreende a modernidade das técnicas, do equipamento e das instalações e a sua conservação, bem como a melhoria e expansão do serviço\". A C e a D citam condições que de fato constam do § 1º.",
+   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 6º, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "adm-m09-autoral-12",
+   "origem": "autoral-ia",
+   "q": "O art. 7º-A da Lei 8.987/1995 (Lei de Concessões e Permissões) obriga as concessionárias de serviços públicos, nos Estados e no Distrito Federal, a oferecer ao consumidor e ao usuário:",
+   "options": [
+     "no mínimo três datas opcionais de vencimento, dentro do mês de vencimento",
+     "no mínimo seis datas opcionais de vencimento, dentro do trimestre de vencimento",
+     "no mínimo seis datas opcionais de vencimento, dentro do mês de vencimento",
+     "no máximo seis datas opcionais de vencimento, dentro do mês de vencimento",
+     "no mínimo dez datas opcionais de vencimento, dentro do mês de vencimento"
+   ],
+   "answer": 2,
+   "explanation": "O art. 7º-A determina que as concessionárias, \"nos Estados e no Distrito Federal, são obrigadas a oferecer ao consumidor e ao usuário, dentro do mês de vencimento, o mínimo de seis datas opcionais para escolherem os dias de vencimento de seus débitos\". A C reproduz o número (seis, como mínimo) e o período (o mês de vencimento). A A e a E trocam o número. A B troca o período por trimestre, e a D transforma o mínimo em máximo, o que inverte o sentido da regra.",
+   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 7º-A"
+ },
+ {
+   "id": "adm-m09-autoral-13",
+   "origem": "autoral-ia",
+   "q": "No julgamento da licitação de concessão, a Lei 8.987/1995 (Lei de Concessões e Permissões), em seu art. 15, prevê que será considerado um dos critérios abaixo. Julgue os itens.\nI. O menor valor da tarifa do serviço público a ser prestado.\nII. A maior oferta, nos casos de pagamento ao poder concedente pela outorga da concessão.\nIII. A melhor proposta técnica, com preço fixado no edital.\nIV. O menor prazo de duração da concessão, quando houver pagamento pelos usuários.",
+   "options": [
+     "Estão previstos apenas os critérios dos itens I, II e III.",
+     "Estão previstos apenas os critérios dos itens I e II.",
+     "Estão previstos apenas os critérios dos itens I e IV.",
+     "Estão previstos apenas os critérios dos itens II, III e IV.",
+     "Estão previstos os critérios de todos os itens."
+   ],
+   "answer": 0,
+   "explanation": "O art. 15 lista os critérios: \"I - o menor valor da tarifa do serviço público a ser prestado; II - a maior oferta, nos casos de pagamento ao poder concedente pela outorga da concessão; [...] IV - melhor proposta técnica, com preço fixado no edital\", além das combinações dos demais incisos (III, V, VI e VII). O menor prazo de duração da concessão (item IV da questão) não é critério de julgamento previsto na lei. Por isso estão corretos os itens I, II e III (alternativa A).",
+   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 15, incisos I, II e IV"
+ },
+ {
+   "id": "adm-m09-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 17 da Lei 8.987/1995 (Lei de Concessões e Permissões), na licitação para concessão, será desclassificada a proposta:",
+   "options": [
+     "cuja tarifa seja inferior à média das propostas apresentadas, ainda que financeiramente compatível com os objetivos da licitação Esse parâmetro vale tanto para a Administração quanto para o parceiro.",
+     "que utilize subsídios previstos em lei, mesmo que estejam à disposição de todos os concorrentes, por tornarem a disputa desigual",
+     "de qualquer entidade estatal, ainda que integrante da esfera político-administrativa do poder concedente, por vedação absoluta",
+     "que, para sua viabilização, necessite de vantagens ou subsídios que não estejam previamente autorizados em lei e à disposição de todos os concorrentes",
+     "de empresa estrangeira, sempre que houver proposta de empresa brasileira, independentemente de igualdade de condições entre elas"
+   ],
+   "answer": 3,
+   "explanation": "O art. 17, caput, estabelece: \"Considerar-se-á desclassificada a proposta que, para sua viabilização, necessite de vantagens ou subsídios que não estejam previamente autorizados em lei e à disposição de todos os concorrentes\". A D é a única literal. A B inverte a regra, pois subsídio autorizado em lei e acessível a todos não desclassifica. A C erra porque o § 1º só alcança a \"entidade estatal alheia à esfera político-administrativa do poder concedente\". A E confunde com o art. 15, § 4º, que dá preferência à empresa brasileira apenas \"em igualdade de condições\", sem desclassificar. A A inventa critério de tarifa mínima.",
+   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 17, caput e §§ 1º e 2º"
+ },
+ {
+   "id": "adm-m09-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Prevista no edital a inversão da ordem das fases de habilitação e julgamento da licitação para concessão (art. 18-A da Lei 8.987/1995), julgue os itens.\nI. Encerrada a classificação das propostas ou o oferecimento de lances, será aberto o invólucro com os documentos de habilitação do licitante mais bem classificado.\nII. Verificado o atendimento das exigências do edital, o licitante será declarado vencedor.\nIII. Inabilitado o licitante melhor classificado, a licitação será revogada e reaberta, com novo prazo para apresentação de propostas.\nIV. Proclamado o resultado final, o objeto será adjudicado ao vencedor nas condições técnicas e econômicas por ele ofertadas.",
+   "options": [
+     "Estão corretos apenas os itens I e II.",
+     "Estão corretos apenas os itens I, II e IV.",
+     "Estão corretos apenas os itens I, III e IV.",
+     "Estão corretos apenas os itens II e III.",
+     "Todos os itens estão corretos."
+   ],
+   "answer": 1,
+   "explanation": "O item III está errado. O art. 18-A, III, manda que, \"inabilitado o licitante melhor classificado, serão analisados os documentos habilitatórios do licitante com a proposta classificada em segundo lugar, e assim sucessivamente, até que um licitante classificado atenda às condições fixadas no edital\", sem revogar ou reabrir a licitação. Os itens I, II e IV reproduzem os incisos I, II e IV: abertura do invólucro de habilitação do mais bem classificado, declaração do vencedor e adjudicação \"nas condições técnicas e econômicas por ele ofertadas\". Resposta: B.",
+   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 18-A, incisos I a IV"
+ },
+ {
+   "id": "adm-m09-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a participação de consórcios na licitação de concessão (arts. 19 e 20 da Lei 8.987/1995 (Lei de Concessões e Permissões)), assinale a alternativa INCORRETA.",
+   "options": [
+     "O licitante vencedor fica dispensado de constituir e registrar o consórcio antes da celebração do contrato, bastando o compromisso apresentado na licitação.",
+     "É impedida a participação de empresas consorciadas na mesma licitação por meio de mais de um consórcio ou isoladamente.",
+     "A empresa líder é responsável perante o poder concedente pelo cumprimento do contrato, sem prejuízo da responsabilidade solidária das demais consorciadas.",
+     "Se previsto no edital e no interesse do serviço, o poder concedente pode determinar que o vencedor em consórcio se constitua em empresa antes da celebração do contrato.",
+     "Deve haver comprovação de compromisso, público ou particular, de constituição de consórcio, subscrito pelas consorciadas."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a A. O art. 19, § 1º, diz que \"o licitante vencedor fica obrigado a promover, antes da celebração do contrato, a constituição e registro do consórcio, nos termos do compromisso referido no inciso I\". As demais seguem a lei: art. 19, IV (impedimento de participação \"por intermédio de mais de um consórcio ou isoladamente\"); art. 19, § 2º (\"a empresa líder do consórcio é a responsável perante o poder concedente [...] sem prejuízo da responsabilidade solidária das demais consorciadas\"); art. 20 (constituir-se em empresa, \"desde que previsto no edital\"); e art. 19, I (comprovação de compromisso \"público ou particular\").",
+   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 19, incisos I e IV, e §§ 1º e 2º, e art. 20"
+ },
+ {
+   "id": "adm-m09-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Segundo a Lei 8.987/1995 (Lei de Concessões e Permissões), os contratos relativos à concessão de serviço público precedido da execução de obra pública deverão, adicionalmente às cláusulas essenciais:",
+   "options": [
+     "estipular prazo máximo de cinco anos para a conclusão das obras e vedar a subconcessão durante a execução",
+     "exigir garantia de proposta de um por cento do valor da obra e prever indenização prévia pelo poder concedente",
+     "prever que a concessionária contratará as obras mediante licitação própria, fixando cronograma apenas para a operação",
+     "submeter o cronograma à aprovação do Poder Legislativo e dispensar garantia quando a concessionária for consórcio",
+     "estipular os cronogramas físico-financeiros de execução das obras vinculadas e exigir garantia do fiel cumprimento das obrigações relativas a elas"
+   ],
+   "answer": 4,
+   "explanation": "O art. 23, parágrafo único, diz que esses contratos deverão, adicionalmente: \"I - estipular os cronogramas físico-financeiros de execução das obras vinculadas à concessão; e II - exigir garantia do fiel cumprimento, pela concessionária, das obrigações relativas às obras vinculadas à concessão\". A E reproduz os dois requisitos. As demais trazem exigências que não constam do dispositivo: prazo máximo de cinco anos e vedação à subconcessão (A), garantia de proposta e indenização prévia (B), licitação própria das obras (C) e aprovação legislativa do cronograma com dispensa de garantia (D).",
+   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 23, parágrafo único, incisos I e II"
+ },
+ {
+   "id": "adm-m09-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O art. 23-A da Lei 8.987/1995 (Lei de Concessões e Permissões) permite que o contrato de concessão preveja mecanismos privados para a resolução de disputas, inclusive a arbitragem, a ser realizada:",
+   "options": [
+     "no Brasil ou no exterior, em língua portuguesa ou inglesa, a critério das partes contratantes",
+     "no Brasil e em língua portuguesa, nos termos da Lei 9.307/1996",
+     "no Brasil e em língua portuguesa, vedada nos contratos de concessão precedida de obra pública",
+     "no exterior, em língua inglesa, quando a concessionária for empresa estrangeira ou consórcio com participação estrangeira",
+     "no Brasil e em língua portuguesa, desde que haja autorização legislativa específica para cada contrato"
+   ],
+   "answer": 1,
+   "explanation": "O art. 23-A dispõe que \"o contrato de concessão poderá prever o emprego de mecanismos privados para resolução de disputas decorrentes ou relacionadas ao contrato, inclusive a arbitragem, a ser realizada no Brasil e em língua portuguesa, nos termos da Lei nº 9.307, de 23 de setembro de 1996\". A B reproduz isso. A A e a D admitem arbitragem no exterior ou em outra língua, o que a lei não permite. A C cria uma vedação para concessão precedida de obra, inexistente no texto, e a E exige uma autorização legislativa específica que o dispositivo não pede.",
+   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 23-A"
+ },
+ {
+   "id": "adm-m09-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as incumbências do poder concedente na Lei 8.987/1995 (Lei de Concessões e Permissões), art. 29, julgue os itens.\nI. Receber, apurar e solucionar queixas e reclamações dos usuários, que serão cientificados, em até sessenta dias, das providências tomadas.\nII. Declarar de utilidade pública os bens necessários à execução do serviço ou obra pública, promovendo as desapropriações, diretamente ou mediante outorga de poderes à concessionária, caso em que será desta a responsabilidade pelas indenizações cabíveis.\nIII. Estimular a formação de associações de usuários para defesa de interesses relativos ao serviço.\nIV. Aplicar as penalidades regulamentares e contratuais.",
+   "options": [
+     "Estão corretos apenas os itens I e II, e mais nenhum.",
+     "Estão corretos apenas os itens I, II e III.",
+     "Estão corretos apenas os itens III e IV.",
+     "Estão corretos apenas os itens II, III e IV.",
+     "Todos os itens estão corretos."
+   ],
+   "answer": 3,
+   "explanation": "O item I está errado. O art. 29, VII, determina que as queixas e reclamações dos usuários serão apuradas e solucionadas, \"que serão cientificados, em até trinta dias, das providências tomadas\", e não em sessenta. Os demais reproduzem o art. 29: o inciso VIII (declarar de utilidade pública os bens e promover as desapropriações, \"diretamente ou mediante outorga de poderes à concessionária, caso em que será desta a responsabilidade pelas indenizações cabíveis\"), o inciso XII (\"estimular a formação de associações de usuários\") e o inciso II (\"aplicar as penalidades regulamentares e contratuais\"). Resposta: D.",
+   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 29, incisos II, VII, VIII e XII"
+ },
+ {
+   "id": "adm-m09-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a assunção do controle ou da administração temporária da concessionária por seus financiadores e garantidores (art. 27-A da Lei 8.987/1995 (Lei de Concessões e Permissões)), assinale a alternativa correta.",
+   "options": [
+     "É autorizada apenas a financiadores que mantenham vínculo societário direto com a concessionária, dispensada qualquer exigência de regularidade jurídica e fiscal.",
+     "O poder concedente deve exigir dos financiadores e garantidores o atendimento integral dos requisitos de capacidade técnica, idoneidade financeira e regularidade, sem possibilidade de dispensa.",
+     "Nas condições do contrato, o poder concedente autoriza a assunção por financiadores e garantidores sem vínculo societário direto, exigindo regularidade jurídica e fiscal e podendo dispensar os demais requisitos.",
+     "Autorizada a assunção, extinguem-se as obrigações da concessionária e de seus controladores perante terceiros, o poder concedente e os usuários dos serviços públicos.",
+     "A administração temporária só se configura se houver transferência da propriedade de ações ou quotas aos financiadores, sendo vedada sem essa transferência."
+   ],
+   "answer": 2,
+   "explanation": "O art. 27-A prevê que, \"nas condições estabelecidas no contrato de concessão, o poder concedente autorizará a assunção do controle ou da administração temporária da concessionária por seus financiadores e garantidores com quem não mantenha vínculo societário direto\". O § 1º manda exigir \"regularidade jurídica e fiscal, podendo alterar ou dispensar os demais requisitos\". A C reproduz isso. A A inverte o vínculo societário e dispensa a regularidade. A B nega a possibilidade de dispensa. A D contraria o § 2º: a assunção \"não alterará as obrigações da concessionária e de seus controladores\". A E erra porque o § 4º define a administração temporária justamente \"sem a transferência da propriedade de ações ou quotas\".",
+   "lawRef": "Lei 8.987/1995 (Lei de Concessões e Permissões), art. 27-A, caput e §§ 1º, 2º e 4º"
  }
 ];

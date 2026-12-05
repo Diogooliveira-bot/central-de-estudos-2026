@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "A polícia administrativa limita bens, direitos e atividades (vigilância sanitária, trânsito, posturas), é exercida por diversos órgãos e tem caráter predominantemente preventivo. A polícia judiciária prepara a atuação da Justiça criminal e recai sobre pessoas. O art. 144, § 4º, da Constituição Federal diz que \"às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares\"; no âmbito federal, o § 1º, IV, atribui essa função à Polícia Federal.",
   "lawRef": "Constituição Federal, art. 144, § 1º, IV, e § 4º (polícia judiciária); doutrina sobre polícia administrativa"
+ },
+ {
+   "id": "adm-m04-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Segundo o parágrafo único do art. 116 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), a representação contra ilegalidade, omissão ou abuso de poder:",
+   "options": [
+     "será encaminhada diretamente à autoridade superior àquela contra a qual é formulada, dispensada a via hierárquica",
+     "será apreciada pela própria autoridade contra a qual é formulada, assegurando-se ao representando ampla defesa",
+     "será encaminhada pela via hierárquica e apreciada por comissão designada pela autoridade, sem participação do representando",
+     "será encaminhada pela via hierárquica e apreciada pela autoridade superior àquela contra a qual é formulada, assegurando-se ao representando ampla defesa",
+     "será encaminhada pela via hierárquica e apreciada pela autoridade superior àquela contra a qual é formulada, dispensada a ampla defesa do representando"
+   ],
+   "answer": 3,
+   "explanation": "O art. 116, XII, da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) impõe ao servidor o dever de \"representar contra ilegalidade, omissão ou abuso de poder\". O parágrafo único completa: \"A representação de que trata o inciso XII será encaminhada pela via hierárquica e apreciada pela autoridade superior àquela contra a qual é formulada, assegurando-se ao representando ampla defesa\". Por isso erram as alternativas que dispensam a via hierárquica, entregam a apreciação à própria autoridade acusada ou a uma comissão, ou afastam a ampla defesa do representando.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 116, XII e parágrafo único"
+ },
+ {
+   "id": "adm-m04-autoral-12",
+   "origem": "autoral-ia",
+   "q": "De acordo com o art. 131 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), os registros das penalidades de advertência e de suspensão serão cancelados:",
+   "options": [
+     "após 5 e 3 anos de efetivo exercício, respectivamente, com efeitos retroativos à data da aplicação",
+     "após 3 e 5 anos de efetivo exercício, respectivamente, se não houver nova infração disciplinar, sem efeitos retroativos",
+     "após 2 e 5 anos de efetivo exercício, respectivamente, se não houver nova infração disciplinar, sem efeitos retroativos",
+     "após 3 e 5 anos de efetivo exercício, respectivamente, ainda que haja nova infração disciplinar no período",
+     "após 180 dias e 2 anos de efetivo exercício, respectivamente, se não houver nova infração, sem efeitos retroativos"
+   ],
+   "answer": 1,
+   "explanation": "O art. 131 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) estabelece que \"as penalidades de advertência e de suspensão terão seus registros cancelados, após o decurso de 3 (três) e 5 (cinco) anos de efetivo exercício, respectivamente, se o servidor não houver, nesse período, praticado nova infração disciplinar\", e o parágrafo único acrescenta: \"O cancelamento da penalidade não surtirá efeitos retroativos\". As alternativas trocam a ordem dos prazos, usam outros números (os de 180 dias e 2 anos são prazos de prescrição, do art. 142), ignoram a condição de nova infração ou criam efeito retroativo.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 131, caput e parágrafo único"
+ },
+ {
+   "id": "adm-m04-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a penalidade de suspensão na Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), considere:\n\nI. A suspensão será aplicada em caso de reincidência das faltas punidas com advertência e de violação das demais proibições que não tipifiquem infração sujeita a demissão, não podendo exceder 90 dias.\nII. Será punido com suspensão de até 15 dias o servidor que, injustificadamente, recusar-se a ser submetido a inspeção médica determinada pela autoridade competente, cessando os efeitos da penalidade uma vez cumprida a determinação.\nIII. Quando houver conveniência para o serviço, a suspensão poderá ser convertida em multa, na base de 30% por dia de vencimento ou remuneração, ficando o servidor dispensado de permanecer em serviço.\n\nEstá(ão) correta(s):",
+   "options": [
+     "I e II, apenas.",
+     "I e III, apenas.",
+     "II e III, apenas.",
+     "I, apenas.",
+     "I, II e III."
+   ],
+   "answer": 0,
+   "explanation": "O art. 130 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) diz que a suspensão será aplicada \"em caso de reincidência das faltas punidas com advertência e de violação das demais proibições que não tipifiquem infração sujeita a penalidade de demissão, não podendo exceder de 90 (noventa) dias\" (item I). O § 1º prevê suspensão \"de até 15 (quinze) dias\" para quem se recusar, sem justificativa, a inspeção médica (item II). O item III erra: o § 2º fala em multa \"na base de 50% (cinqüenta por cento) por dia de vencimento ou remuneração, ficando o servidor obrigado a permanecer em serviço\", e não em 30% nem em dispensa do serviço.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 130, caput, § 1º e § 2º"
+ },
+ {
+   "id": "adm-m04-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 132 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), a demissão será aplicada nos seguintes casos, EXCETO:",
+   "options": [
+     "incontinência pública e conduta escandalosa, na repartição",
+     "ofensa física, em serviço, a servidor ou a particular, salvo em legítima defesa própria ou de outrem",
+     "revelação de segredo do qual se apropriou em razão do cargo",
+     "acumulação ilegal de cargos, empregos ou funções públicas",
+     "recusa em atualizar dados cadastrais quando solicitado"
+   ],
+   "answer": 4,
+   "explanation": "O art. 132 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) lista as hipóteses de demissão, entre elas: V, \"incontinência pública e conduta escandalosa, na repartição\"; VII, \"ofensa física, em serviço, a servidor ou a particular, salvo em legítima defesa própria ou de outrem\"; IX, \"revelação de segredo do qual se apropriou em razão do cargo\"; XII, \"acumulação ilegal de cargos, empregos ou funções públicas\". A recusa em atualizar dados cadastrais é a proibição do art. 117, XIX, e o art. 129 a pune com advertência, pois o inciso XIII do art. 132 só leva à demissão a transgressão dos \"incisos IX a XVI do art. 117\".",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 132, V, VII, IX, XII e XIII; art. 117, XIX; art. 129"
+ },
+ {
+   "id": "adm-m04-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 139 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), entende-se por inassiduidade habitual a falta ao serviço, sem causa justificada:",
+   "options": [
+     "por trinta dias consecutivos",
+     "por sessenta dias consecutivos, durante o período de doze meses",
+     "por sessenta dias, interpoladamente, durante o período de doze meses",
+     "por trinta dias, interpoladamente, durante o período de doze meses",
+     "por sessenta dias, interpoladamente, durante o período de vinte e quatro meses"
+   ],
+   "answer": 2,
+   "explanation": "O art. 139 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) diz: \"Entende-se por inassiduidade habitual a falta ao serviço, sem causa justificada, por sessenta dias, interpoladamente, durante o período de doze meses\". Não se confunde com o abandono de cargo, que o art. 138 define como \"a ausência intencional do servidor ao serviço por mais de trinta dias consecutivos\". As demais alternativas misturam os números e a forma de contagem (consecutivos ou interpolados) ou alteram o período de apuração.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 139 (e art. 138)"
+ },
+ {
+   "id": "adm-m04-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a competência para aplicar penalidades disciplinares, conforme o art. 141 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), considere:\n\nI. Demissão e cassação de aposentadoria ou disponibilidade são aplicadas pelo Presidente da República, pelos Presidentes das Casas do Poder Legislativo e dos Tribunais Federais e pelo Procurador-Geral da República, conforme o Poder, órgão ou entidade a que o servidor se vincule.\nII. A suspensão superior a 30 dias é aplicada pelas autoridades administrativas de hierarquia imediatamente inferior às mencionadas no item I.\nIII. A advertência e a suspensão de até 30 dias são aplicadas pela autoridade que houver feito a nomeação.\nIV. A destituição de cargo em comissão é aplicada pela autoridade que houver feito a nomeação.\n\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "I, II e IV, apenas.",
+     "II, III e IV, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 141 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) prevê: I, o Presidente da República e as demais autoridades máximas aplicam \"demissão e cassação de aposentadoria ou disponibilidade\"; II, as autoridades de hierarquia imediatamente inferior aplicam \"suspensão superior a 30 (trinta) dias\"; IV, a \"autoridade que houver feito a nomeação\" aplica a destituição de cargo em comissão. O item III erra: no inciso III, a advertência e a suspensão de até 30 dias são aplicadas \"pelo chefe da repartição e outras autoridades na forma dos respectivos regimentos ou regulamentos\".",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 141, I a IV"
+ },
+ {
+   "id": "adm-m04-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a prescrição da ação disciplinar, nos termos do art. 142 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), é correto afirmar:",
+   "options": [
+     "prescreve em 5 anos quanto à suspensão e em 2 anos quanto à advertência, contados da data da prática do fato, ainda que desconhecido",
+     "prescreve em 5 anos nas infrações puníveis com demissão, em 2 anos na suspensão e em 1 ano na advertência, contados da ciência do fato",
+     "a abertura de sindicância ou a instauração de processo disciplinar suspende a prescrição por 140 dias, após os quais o prazo volta a correr",
+     "prescreve em 5 anos nas infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão, em 2 anos na suspensão e em 180 dias na advertência",
+     "os prazos da lei penal só se aplicam às infrações disciplinares se houver condenação criminal transitada em julgado antes do término do processo"
+   ],
+   "answer": 3,
+   "explanation": "O art. 142 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) dispõe que a ação disciplinar prescreverá \"em 5 (cinco) anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão\", \"em 2 (dois) anos, quanto à suspensão\" e \"em 180 (cento e oitenta) dias, quanto à advertência\". O § 1º diz que o prazo \"começa a correr da data em que o fato se tornou conhecido\". O § 3º diz que a abertura de sindicância ou a instauração de processo disciplinar \"interrompe a prescrição, até a decisão final proferida por autoridade competente\" (e não a suspende por 140 dias), e o § 2º aplica os prazos da lei penal às infrações \"capituladas também como crime\", sem exigir condenação.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 142, I a III e §§ 1º a 3º"
+ },
+ {
+   "id": "adm-m04-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a comissão do processo disciplinar na Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), assinale a alternativa INCORRETA.",
+   "options": [
+     "O processo disciplinar será conduzido por comissão composta de três servidores estáveis designados pela autoridade competente.",
+     "O presidente da comissão deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado.",
+     "Não poderá participar da comissão parente do acusado, consanguíneo ou afim, em linha reta ou colateral, até o segundo grau.",
+     "A comissão exercerá suas atividades com independência e imparcialidade, assegurado o sigilo necessário à elucidação do fato.",
+     "A comissão terá como secretário servidor designado pelo seu presidente, podendo a indicação recair em um de seus membros."
+   ],
+   "answer": 2,
+   "explanation": "O art. 149 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) prevê a comissão de \"três servidores estáveis\", cujo presidente \"deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado\"; o § 1º permite que o secretário seja membro da comissão; e o § 2º determina: \"Não poderá participar de comissão de sindicância ou de inquérito, cônjuge, companheiro ou parente do acusado, consangüíneo ou afim, em linha reta ou colateral, até o terceiro grau\". Logo, a alternativa que fala em segundo grau é a incorreta. A independência e a imparcialidade constam do art. 150.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 149, caput, § 1º e § 2º; art. 150"
+ },
+ {
+   "id": "adm-m04-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o prazo de defesa do indiciado no processo disciplinar, conforme o art. 161 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), considere:\n\nI. O indiciado será citado para apresentar defesa escrita no prazo de 5 dias, assegurando-se-lhe vista do processo na repartição.\nII. Havendo dois ou mais indiciados, o prazo será comum e de 20 dias.\nIII. O prazo de defesa poderá ser prorrogado pelo dobro, para diligências reputadas indispensáveis.\n\nEstá(ão) correta(s):",
+   "options": [
+     "II e III, apenas.",
+     "I e II, apenas.",
+     "I e III, apenas.",
+     "III, apenas.",
+     "I, II e III."
+   ],
+   "answer": 0,
+   "explanation": "O art. 161, § 1º, da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) diz que o indiciado será citado \"para apresentar defesa escrita, no prazo de 10 (dez) dias, assegurando-se-lhe vista do processo na repartição\", e não de 5 dias (item I errado; os cinco dias aparecem apenas no rito sumário do art. 133, § 2º). O § 2º diz: \"Havendo dois ou mais indiciados, o prazo será comum e de 20 (vinte) dias\" (item II correto). O § 3º diz: \"O prazo de defesa poderá ser prorrogado pelo dobro, para diligências reputadas indispensáveis\" (item III correto).",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 161, §§ 1º a 3º"
+ },
+ {
+   "id": "adm-m04-autoral-20",
+   "origem": "autoral-ia",
+   "q": "O afastamento preventivo do servidor, previsto no art. 147 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais), pode ser determinado pela autoridade instauradora do processo disciplinar como medida cautelar para que o servidor não influa na apuração. Quanto ao prazo e à remuneração:",
+   "options": [
+     "até 30 dias, prorrogável por igual prazo, com redução da remuneração à metade",
+     "até 60 dias, com desconto de um terço da remuneração, prorrogável até a conclusão do processo",
+     "até 90 dias, sem prejuízo da remuneração, prorrogável até a conclusão do processo",
+     "até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo, mantendo-se os efeitos após esse período até a conclusão do processo",
+     "até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo, findo o qual cessam os efeitos, ainda que não concluído o processo"
+   ],
+   "answer": 4,
+   "explanation": "O art. 147 da Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Federais) autoriza o afastamento do exercício do cargo \"pelo prazo de até 60 (sessenta) dias, sem prejuízo da remuneração\". O parágrafo único completa: \"O afastamento poderá ser prorrogado por igual prazo, findo o qual cessarão os seus efeitos, ainda que não concluído o processo\". Assim, erram as alternativas que reduzem ou descontam a remuneração, usam prazos de 30 ou 90 dias ou permitem manter o afastamento até a conclusão do processo.",
+   "lawRef": "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União), art. 147, caput e parágrafo único"
  }
 ];
