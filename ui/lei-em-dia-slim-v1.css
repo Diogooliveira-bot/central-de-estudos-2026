@@ -122,3 +122,35 @@ html.bc-led-slim{--led-blue:#12365a;--led-blue-soft:#eaf3fa;--led-border:#dce5ed
   .bc-led-slim .main-answers { max-width:100%!important; }
   .bc-led-slim .filter-topbar { padding-left:max(24px,calc((100vw - 1360px)/2))!important; padding-right:max(24px,calc((100vw - 1360px)/2))!important; }
 }
+
+/* Layout amplo no tablet, inclusive em modo de site para computador.
+   A classe é detectada pelo JavaScript a partir da tela física e do touch. */
+@media (min-width:700px) {
+  .bc-led-tablet.bc-led-slim .qc-content,
+  .bc-led-tablet.bc-led-slim .audit-content {
+    width:100%!important;
+    max-width:1360px!important;
+    box-sizing:border-box!important;
+  }
+  .bc-led-tablet.bc-led-slim .study-grid.question-first {
+    width:100%!important;
+    max-width:1360px!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    margin-inline:auto!important;
+    box-sizing:border-box!important;
+  }
+  .bc-led-tablet.bc-led-slim .study-grid .right-column {
+    width:100%!important;
+    max-width:none!important;
+  }
+  .bc-led-tablet.bc-led-slim .exercise-card,
+  .bc-led-tablet.bc-led-slim .audit-panel,
+  .bc-led-tablet.bc-led-slim .bc-accordion {
+    width:100%!important;
+    max-width:none!important;
+    box-sizing:border-box!important;
+  }
+}
+@media (min-width:700px) and (max-width:1099px) {
+  .bc-led-tablet.bc-led-slim .metric-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
