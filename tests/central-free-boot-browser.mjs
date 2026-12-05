@@ -130,7 +130,7 @@ try{
  }
  // Lei em Dia: interface original também no Gratuito, com limite diário no servidor.
  await page.goto(base+'/tools/decorando.html',{waitUntil:'domcontentloaded'});
- await page.getByText('Selecione a disciplina').first().waitFor({timeout:15000});
+ await page.locator('.bc-discipline-step button.qc-select').waitFor({state:'visible',timeout:15000});
  if(!page.url().includes('/tools/decorando.html'))throw Error('Gratuito foi desviado do Lei em Dia original');
  await page.locator('.bc-discipline-step button.qc-select').click();
  await page.locator('.qc-pop .qc-opt').filter({hasText:'Direito Administrativo'}).first().click();
