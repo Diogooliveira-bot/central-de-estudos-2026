@@ -11,6 +11,8 @@
     ?allActiveAll().filter(q=>typeof lastAttempt==='function'&&lastAttempt(q.id)?.correct===false).length:0;
   const safeText=(el,value)=>{if(el)el.textContent=value};
   document.documentElement.classList.add('bc-led-slim');
+  // Reconhece tablet mesmo quando o navegador está em modo "Versão para computador".
+  try{const sw=Math.min(screen.width,screen.height),lw=Math.max(screen.width,screen.height);if(navigator.maxTouchPoints>=2&&sw>=600&&sw<=1400&&lw>=900)document.documentElement.classList.add('bc-led-tablet')}catch(_){}
 
   // ETAPA 1 revisada: somente Disciplina e Módulo na tela de escolha.
   // Filtros e históricos seguem preservados na aplicação original.
