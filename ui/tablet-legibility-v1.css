@@ -282,7 +282,9 @@ html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeVie
     max-width:none!important;
     box-sizing:border-box!important;
   }
-}\n\n/* Tipografia ampliada exclusivamente em tablets touch.
+}
+
+/* Tipografia ampliada exclusivamente em tablets touch.
    Mantém celular e desktop inalterados; prioriza leitura confortável em paisagem. */
 @media (min-width:700px) and (any-pointer:coarse) {
   /* Leitor de apostilas e teoria */
