@@ -137,16 +137,18 @@ test('tablet: Questões, módulo e Lei em Dia usam a largura da tela (sem coluna
  assert.match(legibility,/#homeView\.bc-focus-reading \.home-grid \{ max-width:min\(1400px,100%\)!important/);
  assert.match(legibility,/\.bcqa-overlay \.bcqa-dialog \{ width:min\(1360px,100%\)/);
  const slim=readFileSync('ui/lei-em-dia-slim-v1.css','utf8');
- assert.match(slim,/@media \(min-width:700px\)/);\n assert.match(slim,/\.bc-led-tablet\.bc-led-slim \.study-grid\.question-first/);\n assert.match(readFileSync('ui/lei-em-dia-slim-v1.js','utf8'),/classList\.add\('bc-led-tablet'\)/);
+ assert.match(slim,/@media \(min-width:700px\)/);
+ assert.match(slim,/\.bc-led-tablet\.bc-led-slim \.study-grid\.question-first/);
+ assert.match(readFileSync('ui/lei-em-dia-slim-v1.js','utf8'),/classList\.add\('bc-led-tablet'\)/);
  assert.match(slim,/\.bc-led-slim \.study-grid\.question-first[^}]*max-width:min\(1360px,100%\)!important/);
  const tool=readFileSync('tools/decorando.html','utf8');
  assert.match(tool,/lei-em-dia-slim-v1\.css\?v=20261205r2/);
 });
 
 test('tablet: painéis e filtros administrativos da Lei em Dia usam largura útil',()=>{
- const legibility=readFileSync('ui/tablet-legibility-v1.css','utf8');
- assert.match(legibility,/\.compact-filter-content,[\s\S]*max-width:1360px!important/);
- assert.match(legibility,/\.lei-admin-editor \{[\s\S]*width:100%!important/);
- assert.match(legibility,/@media \(min-width:700px\) and \(any-pointer:coarse\)/);
- assert.match(legibility,/\.filter-grid \{[\s\S]*repeat\(2,minmax\(0,1fr\)\)/);
+ const slim=readFileSync('ui/lei-em-dia-slim-v1.css','utf8');
+ assert.match(slim,/\.compact-filter-content,[\s\S]*max-width:1360px!important/);
+ assert.match(slim,/\.lei-admin-editor \{[\s\S]*width:100%!important/);
+ assert.match(slim,/@media \(min-width:700px\)/);
+ assert.match(slim,/\.filter-grid \{[\s\S]*repeat\(2,minmax\(0,1fr\)\)/);
 });
