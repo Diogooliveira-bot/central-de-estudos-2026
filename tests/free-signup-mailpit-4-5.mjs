@@ -83,8 +83,16 @@ try{
  });
  let recoveryMessage='';
  for(let i=0;i<20;i++){
-   const r=await fetch('http://127.0.0.1:8025/view/latest.txt');
-   if(r.ok)recoveryMessage=await r.text();
+   const listing=await fetch('http://127.0.0.1:8025/api/v1/messages');
+   if(listing.ok){
+     const data=await listing.json();
+     const found=(data.messages||[]).find(message=>
+       (message.To||[]).some(recipient=>String(recipient.Address||'').toLowerCase()==='mailpit-reset@example.invalid'));
+     if(found){
+       const r=await fetch('http://127.0.0.1:8025/view/'+encodeURIComponent(found.ID)+'.txt');
+       if(r.ok)recoveryMessage=await r.text();
+     }
+   }
    if(recoveryMessage.includes(resetLink))break;
    await new Promise(resolve=>setTimeout(resolve,150));
  }
