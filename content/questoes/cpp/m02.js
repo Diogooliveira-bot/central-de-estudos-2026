@@ -185,17 +185,17 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m02-autoral-13",
    "origem": "autoral-ia",
-   "q": "Para o cumprimento de citações, inquirições e outras diligências no exterior, o juiz brasileiro expede carta rogatória. Segundo o art. 783 do Código de Processo Penal, as cartas rogatórias serão remetidas pelo respectivo juiz:",
+   "q": "Sobre a contagem dos prazos no processo penal, nos termos do art. 798 do Código de Processo Penal, assinale a alternativa correta.",
    "options": [
-     "ao Ministro da Justiça, para que peça o cumprimento, por via diplomática, às autoridades estrangeiras",
-     "diretamente à autoridade judiciária estrangeira competente, sem intermediação de qualquer órgão do Poder Executivo",
-     "ao Procurador-Geral da República, que as encaminha ao consulado brasileiro mais próximo do local da diligência",
-     "ao presidente do tribunal de segundo grau, que as remete à autoridade estrangeira por intermédio da embaixada",
-     "ao Ministro das Relações Exteriores, que as cumpre por via consular sem intervenção das autoridades estrangeiras"
+     "O prazo que terminar em domingo ou dia feriado considera-se prorrogado até o dia útil imediato.",
+     "Os prazos são contínuos, mas se interrompem por férias, domingo ou dia feriado, voltando a correr por inteiro no dia útil seguinte.",
+     "O prazo só se considera findo depois que o escrivão certifica nos autos o seu término, sem o que não se opera a preclusão.",
+     "Os prazos continuam a correr mesmo havendo impedimento do juiz ou obstáculo judicial oposto pela parte contrária, mas não em caso de força maior.",
+     "Computa-se no prazo o dia do começo, excluindo-se o do vencimento, e os prazos correm em cartório."
    ],
    "answer": 0,
-   "explanation": "Correta a A. O art. 783 dispõe: “As cartas rogatórias serão, pelo respectivo juiz, remetidas ao Ministro da Justiça, a fim de ser pedido o seu cumprimento, por via diplomática, às autoridades estrangeiras competentes”. As demais alternativas alteram o destinatário da remessa (autoridade estrangeira, Procurador-Geral, tribunal ou outro ministro) ou a via de cumprimento, que é a diplomática.",
-   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 783"
+   "explanation": "Correta a A. O art. 798, § 3º, diz: \"O prazo que terminar em domingo ou dia feriado considerar-se-á prorrogado até o dia útil imediato\". A B erra porque o caput diz que os prazos são \"contínuos e peremptórios, não se interrompendo por férias, domingo ou dia feriado\". A C erra porque, pelo § 2º, \"será, porém, considerado findo o prazo, ainda que omitida aquela formalidade, se feita a prova do dia em que começou a correr\". A D erra porque, pelo § 4º, \"não correrão os prazos, se houver impedimento do juiz, força maior, ou obstáculo judicial oposto pela parte contrária\". A E inverte o § 1º: \"não se computará no prazo o dia do começo, incluindo-se, porém, o do vencimento\".",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 798, caput e §§ 1º a 4º"
  },
  {
    "id": "cpp-m02-autoral-14",
@@ -230,17 +230,17 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m02-autoral-16",
    "origem": "autoral-ia",
-   "q": "Segundo o art. 788 do Código de Processo Penal, a sentença penal estrangeira será homologada quando a aplicação da lei brasileira produzir na espécie as mesmas consequências e concorrerem determinados requisitos. Julgue as afirmativas.\nI. Estar revestida das formalidades externas necessárias, segundo a legislação do país de origem.\nII. Haver sido proferida por juiz competente, mediante citação regular, segundo a mesma legislação.\nIII. Ter passado em julgado.\nIV. Estar autenticada por autoridade do país de origem, dispensada a autenticação por cônsul brasileiro.\nSão requisitos do art. 788 apenas os itens:",
+   "q": "Segundo o art. 800 do Código de Processo Penal, quando outros prazos não estiverem estabelecidos, os juízes singulares darão seus despachos e decisões dentro de determinados prazos. Julgue as afirmativas.\nI. De dez dias, se a decisão for definitiva ou interlocutória mista.\nII. De cinco dias, se a decisão for interlocutória simples.\nIII. De dois dias, se se tratar de despacho de expediente.\nIV. Os prazos para o juiz contam-se do termo de conclusão.\nSão corretas apenas as afirmativas:",
    "options": [
-     "I e IV.",
-     "II e IV.",
+     "I e III.",
+     "II e III.",
      "III e IV.",
-     "I, II e IV, somente.",
-     "I, II e III."
+     "I, II e III.",
+     "I, II e IV."
    ],
    "answer": 4,
-   "explanation": "São requisitos os itens I, II e III. O art. 788 exige que a sentença esteja “revestida das formalidades externas necessárias, segundo a legislação do país de origem”, tenha sido “proferida por juiz competente, mediante citação regular, segundo a mesma legislação” e tenha “passado em julgado”. O item IV erra porque o mesmo artigo exige que a sentença esteja “devidamente autenticada por cônsul brasileiro”, e não por autoridade do país de origem. O texto exige também tradução feita por tradutor público.",
-   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 788, I a V"
+   "explanation": "São corretos os itens I, II e IV. O art. 800 fixa \"dez dias, se a decisão for definitiva, ou interlocutória mista\" (I), \"cinco dias, se for interlocutória simples\" (II) e \"um dia, se se tratar de despacho de expediente\", e não dois, o que torna errado o item III. O § 1º acrescenta que \"os prazos para o juiz contar-se-ão do termo de conclusão\" (IV).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 800, caput, I a III, e § 1º"
  },
  {
    "id": "cpp-m02-autoral-17",
@@ -260,17 +260,17 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m02-autoral-18",
    "origem": "autoral-ia",
-   "q": "Distribuído o requerimento de homologação de sentença penal estrangeira, o relator mandará citar o interessado para deduzir embargos. De acordo com o art. 789, § 2º, do Código de Processo Penal, o prazo para os embargos é de:",
+   "q": "Sobre a suspensão do curso do prazo processual prevista no art. 798-A do Código de Processo Penal, assinale a alternativa correta.",
    "options": [
-     "dez dias, se o interessado residir no Distrito Federal, e de trinta dias, no caso contrário",
-     "cinco dias, se o interessado residir no Distrito Federal, e de quinze dias, no caso contrário",
-     "dez dias, se o interessado residir no Distrito Federal, e de vinte dias, no caso contrário",
-     "trinta dias, se o interessado residir no Distrito Federal, e de dez dias, no caso contrário",
-     "dez dias, qualquer que seja o local de residência do interessado citado pelo relator"
+     "Suspende-se o curso do prazo nos dias de 20 de dezembro a 20 de janeiro, inclusive, salvo nos processos que envolvam réus presos, vinculados a essas prisões, entre outras exceções.",
+     "Suspende-se o curso do prazo nos dias de 1º de dezembro a 31 de janeiro, inclusive, sem exceção para qualquer espécie de processo ou de procedimento.",
+     "Suspende-se o curso do prazo nos dias de 20 de dezembro a 20 de janeiro, inclusive, e a suspensão alcança também os processos que envolvam réus presos.",
+     "Suspende-se o curso do prazo nos dias de 20 de dezembro a 20 de janeiro, inclusive, mas os procedimentos da Lei Maria da Penha não constam das exceções.",
+     "Suspende-se o curso do prazo nos dias de 2 a 31 de julho, inclusive, salvo nas medidas consideradas urgentes, mediante despacho fundamentado."
    ],
    "answer": 0,
-   "explanation": "Correta a A. O art. 789, § 2º, prevê: “Distribuído o requerimento de homologação, o relator mandará citar o interessado para deduzir embargos, dentro de dez dias, se residir no Distrito Federal, de trinta dias, no caso contrário”. A alternativa D inverte os prazos; B e C trocam o prazo maior por outros valores; E ignora a diferença de prazo conforme a residência.",
-   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 789, § 2º"
+   "explanation": "Correta a A. O art. 798-A diz: \"Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive, salvo nos seguintes casos: I - que envolvam réus presos, nos processos vinculados a essas prisões; II - nos procedimentos regidos pela Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha); III - nas medidas consideradas urgentes, mediante despacho fundamentado do juízo competente\". A B e a E erram o período, a C ignora a exceção dos réus presos e a D nega a exceção dos procedimentos da Lei 11.340/2006 (Lei Maria da Penha).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 798-A, caput e incisos I a III"
  },
  {
    "id": "cpp-m02-autoral-19",
@@ -290,16 +290,16 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m02-autoral-20",
    "origem": "autoral-ia",
-   "q": "De acordo com o art. 789, § 1º, do Código de Processo Penal, a homologação de sentença emanada de autoridade judiciária de Estado que não tiver tratado de extradição com o Brasil dependerá:",
+   "q": "De acordo com o art. 798, § 5º, do Código de Processo Penal, salvo os casos expressos, os prazos correrão:",
    "options": [
-     "de requerimento do Procurador-Geral da República, independentemente de qualquer outra providência",
-     "de prévia consulta ao Ministério das Relações Exteriores, que decide sobre a conveniência do pedido",
-     "de requisição do Ministro da Justiça",
-     "de reciprocidade assegurada por tratado específico celebrado com o Estado de origem da sentença",
-     "de simples pedido do interessado, sem outra exigência além da citação para os embargos"
+     "exclusivamente da data em que a decisão foi proferida, ainda que a parte não estivesse presente nem tenha sido intimada, vedado considerar a ciência inequívoca manifestada nos autos",
+     "da intimação ou, se mais favorável à parte, do trânsito em julgado da decisão, vedado considerar a ciência inequívoca manifestada nos autos",
+     "da intimação; da audiência ou sessão em que for proferida a decisão, se a parte estiver presente; ou do dia em que a parte manifestar nos autos ciência inequívoca da sentença ou despacho",
+     "somente da intimação pessoal da parte, sendo irrelevante a sua presença na audiência ou sessão em que for proferida a decisão",
+     "da data da juntada do mandado aos autos, e nunca da audiência ou sessão em que a decisão tenha sido proferida"
    ],
    "answer": 2,
-   "explanation": "Correta a C. O art. 789, § 1º, dispõe que a homologação de sentença de Estado sem tratado de extradição com o Brasil “dependerá de requisição do Ministro da Justiça”. Já o caput prevê que, havendo tratado de extradição, o Procurador-Geral da República pedirá ao Ministro da Justiça providências para obter os elementos que o habilitem a requerer a homologação, e é essa lógica que a alternativa A desloca para o caso do parágrafo.",
-   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 789, § 1º"
+   "explanation": "Correta a C. O art. 798, § 5º, dispõe: \"Salvo os casos expressos, os prazos correrão: a) da intimação; b) da audiência ou sessão em que for proferida a decisão, se a ela estiver presente a parte; c) do dia em que a parte manifestar nos autos ciência inequívoca da sentença ou despacho\". As demais alternativas suprimem uma das hipóteses ou criam marcos que o texto não prevê, como o trânsito em julgado ou a juntada do mandado.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 798, § 5º, a a c"
  }
 ];

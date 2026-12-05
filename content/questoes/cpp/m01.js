@@ -185,17 +185,17 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m01-autoral-13",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas sobre os efeitos da sentença penal no juízo cível. Faz coisa julgada no cível, conforme o art. 65 do Código de Processo Penal, a sentença penal que reconhecer ter sido o ato praticado:\nI. em estado de necessidade.\nII. em legítima defesa.\nIII. em obediência a ordem de superior hierárquico não manifestamente ilegal.\nIV. no exercício regular de direito.\nEstá correto o que se afirma em:",
+   "q": "Julgue as afirmativas sobre o exame de corpo de delito, conforme os arts. 158 e 167 do Código de Processo Penal.\nI. Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto.\nII. A confissão do acusado pode suprir o exame de corpo de delito quando a infração tiver deixado vestígios.\nIII. Não sendo possível o exame de corpo de delito, por haverem desaparecido os vestígios, a prova testemunhal poderá suprir-lhe a falta.\nIV. Dar-se-á prioridade à realização do exame de corpo de delito quando se tratar de crime que envolva violência doméstica e familiar contra mulher.\nEstá correto o que se afirma em:",
    "options": [
      "II e III apenas.",
      "III e IV apenas.",
-     "I, III e IV apenas.",
+     "I e II apenas.",
      "I, II e III apenas.",
-     "I, II e IV apenas."
+     "I, III e IV apenas."
    ],
    "answer": 4,
-   "explanation": "Corretos os itens I, II e IV (alternativa E). O art. 65 dispõe: “Faz coisa julgada no cível a sentença penal que reconhecer ter sido o ato praticado em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito”. A obediência hierárquica (item III) não consta desse rol, razão pela qual as alternativas que a incluem estão erradas.",
-   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 65"
+   "explanation": "Corretos os itens I, III e IV (alternativa E). O art. 158 dispõe: \"Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado\", e seu parágrafo único manda dar prioridade ao exame quando o crime envolver \"violência doméstica e familiar contra mulher\". O art. 167 diz: \"Não sendo possível o exame de corpo de delito, por haverem desaparecido os vestígios, a prova testemunhal poderá suprir-lhe a falta\". O item II erra, porque a confissão não supre o exame.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 158, caput e parágrafo único, I, e 167"
  },
  {
    "id": "cpp-m01-autoral-14",
@@ -215,17 +215,17 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m01-autoral-15",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas conforme o art. 156 do Código de Processo Penal.\nI. A prova da alegação incumbirá a quem a fizer.\nII. É facultado ao juiz ordenar de ofício, mesmo antes de iniciada a ação penal, a produção antecipada de provas urgentes e relevantes, observando a necessidade, a adequação e a proporcionalidade.\nIII. É facultado ao juiz determinar de ofício, no curso da instrução ou antes de proferir sentença, diligências para dirimir dúvida sobre ponto relevante.\nIV. A faculdade de determinar diligências de ofício só pode ser exercida depois de iniciada a ação penal e com a concordância das partes.\nEstá correto o que se afirma em:",
+   "q": "Julgue as afirmativas conforme o art. 156 do Código de Processo Penal.\nI. A prova da alegação incumbirá a quem a fizer.\nII. É facultado ao juiz determinar de ofício, no curso da instrução ou antes de proferir sentença, a realização de diligências para dirimir dúvida sobre ponto relevante.\nIII. É vedado ao juiz determinar de ofício, em qualquer hipótese, a realização de diligências, devendo a prova ser produzida exclusivamente pelas partes.\nIV. A faculdade de determinar diligências de ofício só pode ser exercida depois de iniciada a ação penal e com a concordância das partes.\nEstá correto o que se afirma em:",
    "options": [
-     "I e II apenas.",
+     "I e III apenas.",
      "II e IV apenas.",
      "I e IV apenas.",
-     "I, II e III apenas.",
-     "I, II, III e IV, sem exceção."
+     "I e II apenas.",
+     "I, II, III e IV."
    ],
    "answer": 3,
-   "explanation": "Corretos os itens I, II e III. O art. 156 diz que “A prova da alegação incumbirá a quem a fizer, sendo, porém, facultado ao juiz de ofício” ordenar, “mesmo antes de iniciada a ação penal, a produção antecipada de provas consideradas urgentes e relevantes” e determinar, “no curso da instrução, ou antes de proferir sentença, a realização de diligências para dirimir dúvida sobre ponto relevante”. O item IV é falso: o texto não exige concordância das partes e permite a ordem antes mesmo da ação penal.",
-   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 156, caput e incisos I e II"
+   "explanation": "Corretos os itens I e II. O art. 156 diz que \"a prova da alegação incumbirá a quem a fizer, sendo, porém, facultado ao juiz de ofício\" determinar, \"no curso da instrução, ou antes de proferir sentença, a realização de diligências para dirimir dúvida sobre ponto relevante\". O item III erra ao vedar toda diligência de ofício e atribuir a prova só às partes, e o item IV erra ao exigir concordância das partes, requisito que o texto não traz.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 156, caput e inciso II"
  },
  {
    "id": "cpp-m01-autoral-16",

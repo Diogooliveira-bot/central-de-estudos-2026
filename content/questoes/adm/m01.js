@@ -185,7 +185,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "adm-m01-autoral-13",
    "origem": "autoral-ia",
-   "q": "Sobre os princípios que o art. 5º da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), manda observar na aplicação da Lei, assinale a alternativa INCORRETA.",
+   "q": "Sobre os princípios que o art. 5º da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) manda observar na aplicação da Lei, assinale a alternativa INCORRETA.",
    "options": [
      "Constam do rol o princípio do planejamento e o da segregação de funções.",
      "Constam do rol o princípio da competitividade e o da celeridade.",
@@ -224,7 +224,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
      "II e IV, apenas."
    ],
    "answer": 3,
-   "explanation": "O art. 11 da Lei 8.429/1992 (Lei de Improbidade Administrativa) exige \"ação ou omissão dolosa\": o item I erra ao incluir a conduta culposa, pois o dispositivo diz que constitui improbidade \"a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade\". Os itens II, III e IV reproduzem incisos do mesmo artigo: \"negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei\" (IV), \"deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades\" (VI) e a frustração do caráter concorrencial de concurso, chamamento ou licitação (V).",
+   "explanation": "O art. 11 da Lei 8.429/1992 (Lei de Improbidade Administrativa) exige \"ação ou omissão dolosa\": o item I erra ao incluir a conduta culposa, pois o dispositivo diz que constitui improbidade \"a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade\". Os itens II, III e IV reproduzem incisos do mesmo artigo: \"negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei\" (item II, inciso IV), \"deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades\" (item III, inciso VI) e a frustração do caráter concorrencial de concurso, chamamento ou licitação (item IV, inciso V).",
    "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), art. 11, caput e incisos IV, V e VI, na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa)"
  },
  {

@@ -179,7 +179,7 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
      "Se a ação ocorre sob uma lei e o resultado só vem depois de sua revogação, o momento do crime é o da própria ação."
    ],
    "answer": 3,
-   "explanation": "O art. 4º do Código Penal diz que \"considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado\". A alternativa D é a incorreta porque inverte a regra e adota o momento do resultado. As demais aplicam o texto: o dia do disparo ou da omissão e o momento da ação (mesmo com revogação posterior da lei) é que fixam o tempo do crime.",
+   "explanation": "O art. 4º do Código Penal diz que \"considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado\". A alternativa D é a incorreta porque inverte a regra e adota o momento do resultado. As demais aplicam o texto: o tempo do crime é o da ação (o disparo) ou o da omissão, mesmo que o resultado ocorra depois ou que a lei seja revogada nesse intervalo.",
    "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 4º"
  },
  {
@@ -293,13 +293,13 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
    "q": "Sobre a eficácia de sentença estrangeira, nos termos do art. 9º do Código Penal, assinale a alternativa correta.",
    "options": [
      "Para obrigar o condenado à reparação do dano e a outros efeitos civis, a homologação independe de pedido da parte interessada, bastando a sentença.",
-     "Para sujeitar o condenado a medida de segurança, exige-se tratado de extradição ou, sem ele, requisição do Ministro da Justiça.",
+     "Para obrigar o condenado à reparação do dano e a outros efeitos civis, a homologação depende de pedido da parte interessada.",
      "A sentença estrangeira pode ser homologada para aumentar a pena privativa de liberdade já imposta no Brasil ao condenado.",
      "Para os efeitos civis, a homologação depende de requisição do Ministro da Justiça, ainda que haja pedido da parte interessada.",
      "A homologação é possível ainda que a aplicação da lei brasileira não produza, na espécie, as mesmas consequências da sentença."
    ],
    "answer": 1,
-   "explanation": "O art. 9º do Código Penal permite homologar a sentença estrangeira para obrigar o condenado à reparação do dano e a outros efeitos civis ou para sujeitá-lo a medida de segurança. O parágrafo único diz que a homologação depende, para os efeitos civis, \"de pedido da parte interessada\" e, para os outros efeitos, \"da existência de tratado de extradição com o país de cuja autoridade judiciária emanou a sentença, ou, na falta de tratado, de requisição do Ministro da Justiça\". A alternativa B reproduz isso.",
-   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 9º, I, II e parágrafo único, \"a\" e \"b\""
+   "explanation": "O art. 9º do Código Penal permite homologar a sentença estrangeira para obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis ou para sujeitá-lo a medida de segurança, quando a aplicação da lei brasileira produz na espécie as mesmas consequências. O parágrafo único, a, diz que a homologação depende, para os efeitos civis, \"de pedido da parte interessada\". A alternativa B reproduz isso; a A nega a exigência do pedido, a C inventa homologação para aumentar pena já imposta, a D troca o pedido por requisição do Ministro da Justiça e a E ignora a condição de que a lei brasileira produza as mesmas consequências.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 9º, caput, I e parágrafo único, \"a\""
  }
 ];
