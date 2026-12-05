@@ -140,7 +140,7 @@ test('tablet: Questões, módulo e Lei em Dia usam a largura da tela (sem coluna
  assert.match(slim,/@media \(min-width:900px\) and \(any-pointer:coarse\)/);
  assert.match(slim,/\.bc-led-slim \.study-grid\.question-first[^}]*max-width:min\(1360px,100%\)!important/);
  const tool=readFileSync('tools/decorando.html','utf8');
- assert.match(tool,/lei-em-dia-slim-v1\.css\?v=20261204/);
+ assert.match(tool,/lei-em-dia-slim-v1\.css\?v=20261205r1/);
 });
 
 test('tablet: painéis e filtros administrativos da Lei em Dia usam largura útil',()=>{
