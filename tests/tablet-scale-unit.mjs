@@ -90,8 +90,8 @@ test('CSS responsivo de tablet é isolado e chega depois do estilo geral',()=>{
  assert.match(css,/bc-tablet-portrait/);
  assert.doesNotMatch(css,/\bzoom\s*:/);
  assert.ok(boot.indexOf('ui/tablet-scale-v1.js?v=20261117tablet1')>0);
- assert.ok(boot.indexOf('ui/tablet-legibility-v1.css?v=20261204r1')>boot.indexOf('ui/auto-scale-v1.css?v=20261115responsive1'));
- for(const p of ['/ui/tablet-scale-v1.js?v=20261117tablet1','/ui/tablet-legibility-v1.css?v=20261204r1']){
+ assert.ok(boot.indexOf('ui/tablet-legibility-v1.css?v=20261205r1')>boot.indexOf('ui/auto-scale-v1.css?v=20261115responsive1'));
+ for(const p of ['/ui/tablet-scale-v1.js?v=20261117tablet1','/ui/tablet-legibility-v1.css?v=20261205r1']){
   assert.ok(manifest.files.includes(p),p+' não incluído no pacote offline');
  }
 });
@@ -140,5 +140,13 @@ test('tablet: Questões, módulo e Lei em Dia usam a largura da tela (sem coluna
  assert.match(slim,/@media \(min-width:900px\) and \(any-pointer:coarse\)/);
  assert.match(slim,/\.bc-led-slim \.study-grid\.question-first[^}]*max-width:min\(1360px,100%\)!important/);
  const tool=readFileSync('tools/decorando.html','utf8');
- assert.match(tool,/lei-em-dia-slim-v1\.css\?v=20261204/);
+ assert.match(tool,/lei-em-dia-slim-v1\.css\?v=20261205r1/);
+});
+
+test('tablet: painéis e filtros administrativos da Lei em Dia usam largura útil',()=>{
+ const legibility=readFileSync('ui/tablet-legibility-v1.css','utf8');
+ assert.match(legibility,/\.compact-filter-content,[\s\S]*max-width:1360px!important/);
+ assert.match(legibility,/\.lei-admin-editor \{[\s\S]*width:100%!important/);
+ assert.match(legibility,/@media \(min-width:700px\) and \(any-pointer:coarse\)/);
+ assert.match(legibility,/\.filter-grid \{[\s\S]*repeat\(2,minmax\(0,1fr\)\)/);
 });
