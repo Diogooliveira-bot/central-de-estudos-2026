@@ -525,3 +525,32 @@ html.bc-ui-v1 #subjects .work-approved-history .history-label { color:#687582; }
  html.bc-ui-v1 #subjects .work-approved-reading { grid-template-columns:34px minmax(0,1fr); gap:9px; }
  html.bc-ui-v1 #subjects .work-approved-reading-icon { width:32px; height:32px; font-size:1.125rem; }
 }
+
+/* Leitura orientada: dispositivo em destaque + três blocos (Foco, Atenção, Como estudar) com o mesmo padrão. */
+html.bc-ui-v1 #subjects .cf-reading { display:grid; gap:12px; padding:0!important; border:0!important; background:transparent!important; }
+html.bc-ui-v1 #subjects .cf-reading > strong:first-child {
+  display:inline-flex; align-items:center; justify-self:start; gap:8px; padding:8px 14px; border-radius:999px;
+  background:#e4f3f1; color:#0b5f5a; font-size:1rem; font-weight:800; line-height:1.3;
+}
+html.bc-ui-v1 #subjects .cf-reading .bc-orient-bare { display:grid; gap:10px; margin:0; padding:0; position:relative; }
+html.bc-ui-v1 #subjects .cf-reading .bc-orient-bare .bc-orient-head { position:absolute; top:-46px; right:0; margin:0; }
+html.bc-ui-v1 #subjects .cf-reading .bc-orient-bare .bc-orient-body { display:grid; gap:10px; }
+html.bc-ui-v1 #subjects .cf-reading .bc-orient-bare p {
+  margin:0; padding:12px 16px 14px; border:1px solid #dbe3ea; border-left:4px solid #1d9e96; border-radius:12px;
+  background:#fff; color:#243142; font-size:1rem!important; line-height:1.65!important;
+}
+html.bc-ui-v1 #subjects .cf-reading .bc-orient-bare p strong {
+  display:block; margin-bottom:4px; color:#0b5f5a; font-size:0.75rem!important; font-weight:800; letter-spacing:.08em; text-transform:uppercase;
+}
+html.bc-ui-v1 #subjects .cf-reading .bc-orient-bare p:nth-child(2) { border-left-color:#d98a1c; }
+html.bc-ui-v1 #subjects .cf-reading .bc-orient-bare p:nth-child(2) strong { color:#9a5b00; }
+html.bc-ui-v1 #subjects .cf-reading .bc-orient-bare p:nth-child(3) { border-left-color:#4a6fd8; }
+html.bc-ui-v1 #subjects .cf-reading .bc-orient-bare p:nth-child(3) strong { color:#2f4fa8; }
+html.bc-ui-v1 #subjects .penal-approved-reading .cf-actions .cf-btn { min-height:46px; padding:10px 22px; font-size:1rem; font-weight:800; }
+html.bc-ui-v1 #subjects .penal-approved-reading .cf-actions .cf-btn:not(.good) { background:#0b6f69; border-color:#0b6f69; color:#fff; }
+[data-theme="dark"] html.bc-ui-v1 #subjects .cf-reading > strong:first-child,
+html[data-theme="dark"].bc-ui-v1 #subjects .cf-reading > strong:first-child { background:#12403f; color:#9fe3dc; }
+html[data-theme="dark"].bc-ui-v1 #subjects .cf-reading .bc-orient-bare p { background:#14283a; border-color:#2c4559; color:#e6eef6; }
+html[data-theme="dark"].bc-ui-v1 #subjects .cf-reading .bc-orient-bare p strong { color:#9fe3dc; }
+html.bc-ui-v1 #subjects .penal-approved-reading .cf-step-head { gap:14px; align-items:center; }
+html.bc-ui-v1 #subjects .penal-approved-reading .cf-step-no { flex:0 0 42px; margin-right:4px; }

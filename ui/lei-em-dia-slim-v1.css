@@ -125,10 +125,10 @@ html.bc-led-slim{--led-blue:#12365a;--led-blue-soft:#eaf3fa;--led-border:#dce5ed
 
 /* Tablet: letras maiores na Lei em Dia (a página roda isolada, sem a escala do app). */
 @media (min-width:700px) and (max-width:899px) and (any-pointer:coarse) {
-  html { zoom:1.4; }
+  html { zoom:1.8; }
 }
 @media (min-width:900px) and (any-pointer:coarse) {
-  html { zoom:1.55; }
+  html { zoom:2.1; }
   .bc-led-slim .qc-content,
   .bc-led-slim .compact-filter-content,
   .bc-led-slim .filter-content,
