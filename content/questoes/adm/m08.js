@@ -155,47 +155,47 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "adm-m08-autoral-11",
    "origem": "autoral-ia",
-   "q": "Segundo o art. 5º, LXX, da Constituição Federal, o mandado de segurança coletivo pode ser impetrado por:",
+   "q": "Conforme a Lei 12.016/2009 (Lei do Mandado de Segurança), quando o documento necessário à prova do alegado se achar em repartição pública ou em poder de autoridade que se recuse a fornecê-lo por certidão, o juiz:",
    "options": [
-     "partido político com representação no Congresso Nacional ou em Assembleia Legislativa, e por associação com mais de dois anos de funcionamento",
-     "qualquer cidadão, na defesa de direitos difusos, e por partido político, ainda que sem representação no Congresso Nacional",
-     "organização sindical, entidade de classe ou associação, independentemente do tempo de constituição, em defesa de seus membros ou associados",
-     "partido político com representação no Congresso Nacional; e organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano",
-     "partido político com representação no Congresso Nacional e associação legalmente constituída há pelo menos um ano, sendo vedada a legitimidade de organização sindical e de entidade de classe, em qualquer hipótese"
+     "indeferirá de plano a inicial, por ausência de direito líquido e certo, sem ordenar diligência alguma",
+     "ordenará, ao final do processo, por ofício, a exibição do documento, com prazo de 30 (trinta) dias",
+     "determinará que o impetrante o obtenha em ação própria, suspendendo o prazo para a impetração",
+     "ordenará, preliminarmente, por ofício, a exibição do documento e marcará o prazo de 10 (dez) dias",
+     "ordenará, preliminarmente, por ofício, a exibição do documento e marcará o prazo de 5 (cinco) dias"
    ],
    "answer": 3,
-   "explanation": "O art. 5º, LXX, da Constituição prevê dois grupos de legitimados: \"a) partido político com representação no Congresso Nacional; b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados\". A D reproduz a regra. A A acrescenta representação em Assembleia e muda o prazo para dois anos, a B dá legitimidade a qualquer cidadão (que é do art. 5º, LXXIII, a ação popular) e dispensa a representação do partido, a C elimina o tempo mínimo de um ano para a associação, e a E exclui a organização sindical, que o texto inclui expressamente.",
-   "lawRef": "Constituição Federal, art. 5º, inciso LXX, alíneas a e b"
+   "explanation": "O art. 6º, § 1º, da Lei 12.016/2009 (Lei do Mandado de Segurança) trata do caso: \"o juiz ordenará, preliminarmente, por ofício, a exibição desse documento em original ou em cópia autêntica e marcará, para o cumprimento da ordem, o prazo de 10 (dez) dias\". Não há indeferimento imediato nem remessa a ação própria, a ordem vem de forma preliminar (não \"ao final\") e o prazo é de dez dias, e não de cinco ou de trinta. O § 2º acrescenta que, se a autoridade que se recusou a fornecer o documento for a própria coatora, \"a ordem far-se-á no próprio instrumento da notificação\".",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 6º, §§ 1º e 2º"
  },
  {
    "id": "adm-m08-autoral-12",
    "origem": "autoral-ia",
-   "q": "Sobre as ações constitucionais do art. 5º da Constituição Federal, julgue os itens.\nI. Conceder-se-á habeas corpus sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder.\nII. Conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público.\nIII. Conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania.\nIV. Conceder-se-á habeas data para assegurar o conhecimento de informações relativas à pessoa do impetrante ou de terceiros, constantes de registros ou bancos de dados de entidades governamentais.",
+   "q": "Segundo o art. 169 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), as contratações públicas, além de estarem subordinadas ao controle social, sujeitam-se a linhas de defesa. Considere:\n\nI. A primeira linha é integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade.\nII. A segunda linha é integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade.\nIII. A terceira linha é integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas.\nIV. A implementação das práticas de gestão de riscos e de controle preventivo é de responsabilidade do tribunal de contas.\n\nEstá correto o que se afirma em:",
    "options": [
-     "Estão corretos apenas os itens I, II e III.",
-     "Estão corretos apenas os itens I e IV.",
-     "Estão corretos apenas os itens II e IV.",
-     "Estão corretos apenas os itens III e IV.",
-     "Estão corretos apenas os itens I, II e IV."
+     "I, II e III, apenas.",
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
    ],
    "answer": 0,
-   "explanation": "O item IV é o único errado. O art. 5º, LXXII, a, concede o habeas data \"para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público\"; não alcança informações de terceiros. Os itens I, II e III reproduzem, respectivamente, os incisos LXVIII (\"liberdade de locomoção, por ilegalidade ou abuso de poder\"), LXIX (\"direito líquido e certo, não amparado por habeas-corpus ou habeas-data\") e LXXI (\"a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais\"). Resposta: A.",
-   "lawRef": "Constituição Federal, art. 5º, incisos LXVIII, LXIX, LXXI e LXXII, alínea a"
+   "explanation": "Os itens I, II e III reproduzem os incisos I, II e III do art. 169 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos). O item IV está errado: o § 1º dispõe que a implementação das práticas de gestão de riscos e de controle preventivo \"será de responsabilidade da alta administração do órgão ou entidade\", e não do tribunal de contas, que integra a terceira linha de defesa. O caput exige \"práticas contínuas e permanentes de gestão de riscos e de controle preventivo\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 169, caput, incisos I a III e § 1º"
  },
  {
    "id": "adm-m08-autoral-13",
    "origem": "autoral-ia",
-   "q": "Conforme o art. 5º, LXXIII, da Constituição Federal, a ação popular:",
+   "q": "Conforme a Lei 4.717/1965 (Lei da Ação Popular), decorridos 60 (sessenta) dias da publicação da sentença condenatória de segunda instância sem que o autor ou terceiro promova a execução, o representante do Ministério Público:",
    "options": [
-     "pode ser proposta por qualquer pessoa física ou jurídica, para anular ato lesivo ao patrimônio público, à moralidade administrativa ou à ordem econômica, com isenção de custas",
-     "pode ser proposta por qualquer cidadão contra ato lesivo ao patrimônio público ou à moralidade, e o autor fica isento de custas e de sucumbência mesmo se houver má-fé",
-     "pode ser proposta por qualquer cidadão contra ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade, ao meio ambiente e ao patrimônio histórico e cultural, sendo o autor, salvo comprovada má-fé, isento de custas e de sucumbência",
-     "pode ser proposta por qualquer cidadão contra ato lesivo ao patrimônio público ou de entidade de que o Estado participe e à moralidade administrativa, ficando o autor isento de custas judiciais, mas sujeito ao ônus da sucumbência, em qualquer hipótese, mesmo sem má-fé",
-     "pode ser proposta por qualquer cidadão contra ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e à ordem econômica, ficando o autor isento de custas e do ônus da sucumbência, salvo culpa grave"
+     "poderá promovê-la em até 90 (noventa) dias, sem consequência funcional caso não o faça",
+     "a promoverá nos 60 (sessenta) dias seguintes, sob pena de falta grave",
+     "a promoverá nos 30 (trinta) dias seguintes, sob pena de falta grave",
+     "a promoverá nos 30 (trinta) dias seguintes, sob pena de perda do cargo",
+     "aguardará provocação da pessoa jurídica lesada, a quem a lei reserva a execução"
    ],
    "answer": 2,
-   "explanation": "O art. 5º, LXXIII, diz: \"qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência\". A C reproduz esse texto. A A troca o legitimado (cidadão) por pessoa física ou jurídica, a B afasta a ressalva da má-fé, a D mantém o ônus da sucumbência, que a Constituição também afasta, e a E coloca \"ordem econômica\" no lugar do patrimônio histórico e cultural e substitui \"má-fé\" por \"culpa grave\".",
-   "lawRef": "Constituição Federal, art. 5º, inciso LXXIII"
+   "explanation": "O art. 16 da Lei 4.717/1965 (Lei da Ação Popular) diz: \"Caso decorridos 60 (sessenta) dias da publicação da sentença condenatória de segunda instância, sem que o autor ou terceiro promova a respectiva execução. o representante do Ministério Público a promoverá nos 30 (trinta) dias seguintes, sob pena de falta grave\". Logo, o prazo do Ministério Público é de trinta dias (e não de sessenta ou noventa), a execução é dever funcional, e a sanção prevista é a falta grave, não a perda do cargo.",
+   "lawRef": "Lei 4.717/1965 (Lei da Ação Popular), art. 16"
  },
  {
    "id": "adm-m08-autoral-14",

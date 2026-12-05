@@ -170,62 +170,62 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "adm-m01-autoral-12",
    "origem": "autoral-ia",
-   "q": "Sobre o art. 37, § 3º, da Constituição Federal, que trata da participação do usuário na administração pública, considere as afirmativas:\n\nI. A lei disciplinará as formas de participação do usuário na administração pública direta e indireta, regulando especialmente as reclamações relativas à prestação dos serviços públicos em geral.\nII. A lei assegurará a avaliação periódica da qualidade dos serviços, que será feita exclusivamente de forma externa.\nIII. A lei regulará o acesso dos usuários a registros administrativos e a informações sobre atos de governo, observado o disposto no art. 5º, X e XXXIII.\nIV. A lei disciplinará a representação contra o exercício negligente ou abusivo de cargo, emprego ou função na administração pública.\n\nEstão corretas:",
+   "q": "Segundo o art. 2º, parágrafo único, da Lei 9.784/1999 (Lei do Processo Administrativo Federal), nos processos administrativos serão observados, entre outros, os critérios a seguir. Considere:\n\nI. Objetividade no atendimento do interesse público, vedada a promoção pessoal de agentes ou autoridades.\nII. Atuação segundo padrões éticos de probidade, decoro e boa-fé.\nIII. Divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas em regulamento.\nIV. Indicação dos pressupostos de fato e de direito que determinarem a decisão.\n\nEstá correto o que se afirma em:",
    "options": [
-     "I, III e IV, apenas.",
-     "I e II, apenas.",
+     "I, II e IV, apenas.",
      "I, II e III, apenas.",
      "II, III e IV, apenas.",
-     "III e IV, apenas."
+     "I e III, apenas.",
+     "I, II, III e IV."
    ],
    "answer": 0,
-   "explanation": "O art. 37, § 3º, da Constituição Federal diz que \"a lei disciplinará as formas de participação do usuário na administração pública direta e indireta, regulando especialmente\": I) \"as reclamações relativas à prestação dos serviços públicos em geral, asseguradas a manutenção de serviços de atendimento ao usuário e a avaliação periódica, externa e interna, da qualidade dos serviços\"; II) \"o acesso dos usuários a registros administrativos e a informações sobre atos de governo, observado o disposto no art. 5º, X e XXXIII\"; III) \"a disciplina da representação contra o exercício negligente ou abusivo de cargo, emprego ou função na administração pública\". O item II da questão erra ao dizer que a avaliação é exclusivamente externa: o texto fala em avaliação \"externa e interna\". Os itens I, III e IV reproduzem o dispositivo.",
-   "lawRef": "Constituição Federal, art. 37, § 3º, I a III"
+   "explanation": "Os itens I, II e IV reproduzem o art. 2º, parágrafo único, III, IV e VII, da Lei 9.784/1999 (Lei do Processo Administrativo Federal): \"objetividade no atendimento do interesse público, vedada a promoção pessoal de agentes ou autoridades\", \"atuação segundo padrões éticos de probidade, decoro e boa-fé\" e \"indicação dos pressupostos de fato e de direito que determinarem a decisão\". O item III está errado: o inciso V prevê \"divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas na Constituição\", e não em regulamento.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 2º, parágrafo único, III, IV, V e VII"
  },
  {
    "id": "adm-m01-autoral-13",
    "origem": "autoral-ia",
-   "q": "Quanto às consequências dos atos de improbidade administrativa previstas no art. 37, § 4º, da Constituição Federal, assinale a alternativa INCORRETA.",
+   "q": "Sobre os princípios que o art. 5º da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), manda observar na aplicação da Lei, assinale a alternativa INCORRETA.",
    "options": [
-     "Importam a suspensão dos direitos políticos, na forma e gradação previstas em lei.",
-     "Importam a perda da função pública, na forma e gradação previstas em lei.",
-     "Importam a indisponibilidade dos bens, na forma e gradação previstas em lei.",
-     "Importam o ressarcimento ao erário, sem prejuízo da ação penal cabível.",
-     "Importam a perda da função pública, na forma e gradação previstas em lei complementar, sem prejuízo da ação penal."
+     "Constam do rol o princípio do planejamento e o da segregação de funções.",
+     "Constam do rol o princípio da competitividade e o da celeridade.",
+     "O dispositivo manda observar também as disposições da Lei de Introdução às Normas do Direito Brasileiro (Decreto-Lei 4.657/1942).",
+     "Constam do rol o princípio da vinculação ao edital e o do julgamento objetivo.",
+     "Constam do rol o princípio da hierarquia e o da especialidade."
    ],
    "answer": 4,
-   "explanation": "O art. 37, § 4º, da Constituição Federal dispõe que \"os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível\". As quatro primeiras alternativas reproduzem o texto. A última é a incorreta: o dispositivo remete a \"forma e gradação\" à lei, e não à lei complementar, e a lei é que define o conjunto das consequências, não se limitando à perda da função pública. As demais alternativas reproduzem o texto, inclusive a ressalva final da \"ação penal cabível\".",
-   "lawRef": "Constituição Federal, art. 37, § 4º"
+   "explanation": "O art. 5º da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) determina que, na aplicação da Lei, \"serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável\". Hierarquia e especialidade não constam do rol, por isso a alternativa E é a incorreta. As demais reproduzem o texto, inclusive a remissão ao Decreto-Lei nº 4.657, de 4 de setembro de 1942.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 5º"
  },
  {
    "id": "adm-m01-autoral-14",
    "origem": "autoral-ia",
-   "q": "De acordo com o art. 37, § 5º, da Constituição Federal, é correto afirmar:",
+   "q": "Sobre a delegação de competência na Administração Federal, nos termos do Decreto-Lei 200/1967 (Organização da Administração Federal), é correto afirmar que:",
    "options": [
-     "O prazo de prescrição dos ilícitos que causem prejuízo ao erário é fixado pela própria Constituição, em cinco anos, para qualquer agente.",
-     "A lei estabelecerá os prazos de prescrição para ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento.",
-     "A lei estabelecerá prazos de prescrição apenas para ilícitos praticados por servidores públicos, sem alcançar particulares que causem prejuízo ao erário.",
-     "A lei estabelecerá os prazos de prescrição desses ilícitos, inclusive os das respectivas ações de ressarcimento, que seguem o mesmo regime.",
-     "Cabe a lei complementar de cada ente fixar os prazos de prescrição desses ilícitos, vedada qualquer ressalva quanto às ações de ressarcimento."
+     "é facultada apenas ao Presidente da República, sendo vedada aos Ministros de Estado e às demais autoridades",
+     "o ato de delegação indicará com precisão a autoridade delegante, a autoridade delegada e as atribuições objeto de delegação",
+     "dispensa regulamento, bastando a vontade da autoridade delegante para que a autoridade delegada pratique os atos em seu nome",
+     "é utilizada como instrumento de centralização, a fim de que as decisões fiquem próximas da cúpula da Administração Federal",
+     "retira da autoridade delegante todo e qualquer controle sobre os atos que forem praticados pela autoridade delegada"
    ],
    "answer": 1,
-   "explanation": "O art. 37, § 5º, da Constituição Federal diz: \"A lei estabelecerá os prazos de prescrição para ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento\". Assim, a Constituição remete os prazos à lei (não os fixa) e alcança o agente \"servidor ou não\". As alternativas erram ao atribuir o prazo à própria Constituição, ao limitá-lo a servidores, ao incluir as ações de ressarcimento no regime de prazos (o texto as \"ressalva\") e ao exigir lei complementar, expressão que o dispositivo não usa.",
-   "lawRef": "Constituição Federal, art. 37, § 5º"
+   "explanation": "O art. 12, parágrafo único, do Decreto-Lei 200/1967 (Organização da Administração Federal) dispõe: \"O ato de delegação indicará com precisão a autoridade delegante, a autoridade delegada e as atribuições objeto de delegação\". Quanto às demais: o caput do art. 12 faculta a delegação \"ao Presidente da República, aos Ministros de Estado e, em geral, às autoridades da Administração Federal\", \"conforme se dispuser em regulamento\"; o art. 11 diz que a delegação é \"instrumento de descentralização administrativa\", para situar as decisões \"na proximidade dos fatos, pessoas ou problemas a atender\"; e o art. 13 determina que o controle exerça-se \"em todos os níveis e em todos os órgãos\".",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), arts. 11, 12 e parágrafo único"
  },
  {
    "id": "adm-m01-autoral-15",
    "origem": "autoral-ia",
-   "q": "O art. 37, § 8º, da Constituição Federal trata da ampliação da autonomia gerencial, orçamentária e financeira por meio de contrato de desempenho. Considere:\n\nI. O contrato é firmado entre os administradores do órgão ou entidade e o poder público e tem por objeto a fixação de metas de desempenho.\nII. A ampliação da autonomia alcança somente entidades da administração indireta, ficando excluídos os órgãos da administração direta.\nIII. Cabe à lei dispor sobre o prazo de duração do contrato, os controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes e a remuneração do pessoal.\n\nEstá(ão) correta(s):",
+   "q": "Sobre os atos de improbidade administrativa que atentam contra os princípios da administração pública, previstos no art. 11 da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação dada pela Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), considere:\n\nI. Constitui ato de improbidade desse tipo a ação ou omissão dolosa ou culposa que viole os deveres de honestidade, de imparcialidade e de legalidade.\nII. Negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei.\nIII. Deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades.\nIV. Frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de procedimento licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de terceiros.\n\nEstá correto o que se afirma em:",
    "options": [
-     "I, apenas.",
-     "II, apenas.",
-     "I e II, apenas.",
+     "I, II e IV, apenas.",
      "I e III, apenas.",
-     "II e III, apenas."
+     "I, II, III e IV.",
+     "II, III e IV, apenas.",
+     "II e IV, apenas."
    ],
    "answer": 3,
-   "explanation": "O art. 37, § 8º, da Constituição Federal estabelece que \"a autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração direta e indireta poderá ser ampliada mediante contrato, a ser firmado entre seus administradores e o poder público, que tenha por objeto a fixação de metas de desempenho para o órgão ou entidade, cabendo à lei dispor sobre\" o prazo de duração do contrato, os controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes, e a remuneração do pessoal. Estão certos os itens I e III. O item II erra porque o texto alcança \"órgãos e entidades da administração direta e indireta\", sem excluir a direta.",
-   "lawRef": "Constituição Federal, art. 37, § 8º, I a III"
+   "explanation": "O art. 11 da Lei 8.429/1992 (Lei de Improbidade Administrativa) exige \"ação ou omissão dolosa\": o item I erra ao incluir a conduta culposa, pois o dispositivo diz que constitui improbidade \"a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade\". Os itens II, III e IV reproduzem incisos do mesmo artigo: \"negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei\" (IV), \"deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades\" (VI) e a frustração do caráter concorrencial de concurso, chamamento ou licitação (V).",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), art. 11, caput e incisos IV, V e VI, na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa)"
  },
  {
    "id": "adm-m01-autoral-16",
