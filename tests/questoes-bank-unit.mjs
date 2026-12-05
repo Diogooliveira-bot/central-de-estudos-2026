@@ -53,10 +53,10 @@ test('carregador: enunciados e correção vêm do servidor; sem gabarito no clie
   assert.equal(B.modulos('rlm').length, 15);
   assert.equal(B.modulos('info').length, 15);
   const itens = await B.get('adm', 3);
-  assert.equal(itens.length, 10);
+  assert.equal(itens.length, 20);
   assert.ok(!JSON.stringify(itens).match(/"answer"|"explanation"|"lawRef"/), 'sem gabarito antes de responder');
   assert.equal(B.usage().remaining, 2);
-  assert.equal((await B.get('adm', 3)).length, 10);
+  assert.equal((await B.get('adm', 3)).length, 20);
   assert.equal(api.chamadas.modulo, 1, 'segunda abertura usa o cache do enunciado');
   assert.equal((await B.get('adm', 21)).length, 10);
   const ok = await B.answer('adm', 3, itens[0].id, 0);
