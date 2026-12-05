@@ -155,151 +155,151 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m01-autoral-11",
    "origem": "autoral-ia",
-   "q": "Complete o art. 5º, XII, da Constituição Federal: é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ______, nas hipóteses e na forma que a lei estabelecer para fins de ______.",
+   "q": "Transitada em julgado a sentença penal condenatória, o Código de Processo Penal disciplina a execução, no juízo cível, para o efeito de reparação do dano (art. 63). Assinale a alternativa correta.",
    "options": [
-     "ordem judicial ou requisição do Ministério Público; investigação criminal ou instrução processual penal",
-     "ordem judicial; investigação criminal, apenas",
-     "ordem judicial; investigação criminal ou instrução processual penal",
-     "autorização da autoridade policial; investigação criminal ou instrução processual penal",
-     "ordem judicial; instrução processual penal, vedada a investigação criminal"
+     "Apenas o ofendido pode promover essa execução, e seus herdeiros dependem de ação de conhecimento própria no juízo cível",
+     "A execução cabe sempre ao Ministério Público, que a promove como substituto processual do ofendido e de seus herdeiros",
+     "O ofendido, seu representante legal ou seus herdeiros podem promover a execução no juízo cível, para reparar o dano",
+     "A execução só pode ser feita pelo valor apurado em liquidação, sendo vedado usar o valor mínimo fixado na própria sentença penal",
+     "A execução é promovida no próprio juízo criminal, que fixa o valor do dano durante a execução da pena imposta ao condenado"
    ],
    "answer": 2,
-   "explanation": "O art. 5º, XII, da CF diz que “é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal”. A exceção exige ordem judicial (não basta requisição do Ministério Público nem autorização policial) e alcança as duas finalidades, investigação criminal e instrução processual penal, sem excluir nenhuma delas.",
-   "lawRef": "Constituição Federal, art. 5º, XII"
+   "explanation": "Correta a C. O art. 63 diz que, transitada em julgado a sentença condenatória, “poderão promover-lhe a execução, no juízo cível, para o efeito da reparação do dano, o ofendido, seu representante legal ou seus herdeiros”, e o parágrafo único admite que a execução seja feita “pelo valor fixado nos termos do inciso IV do caput do art. 387 deste Código sem prejuízo da liquidação para a apuração do dano efetivamente sofrido”. A errou ao excluir os herdeiros; B, ao tornar o Ministério Público o executor em todo caso; D, ao vedar o valor mínimo; E, ao deslocar a execução para o juízo criminal.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 63 e parágrafo único"
  },
  {
    "id": "cpp-m01-autoral-12",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas sobre a prisão, conforme o art. 5º da Constituição Federal.\nI. A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada.\nII. O preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial.\nIII. A prisão ilegal será relaxada pela autoridade judiciária no prazo de quarenta e oito horas.\nIV. Ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança.\nEstá correto o que se afirma em:",
+   "q": "Sobre a ação para ressarcimento do dano causado pelo crime, assinale a alternativa correta, conforme o art. 64 do Código de Processo Penal.",
    "options": [
-     "I, II e IV, apenas.",
-     "I e II, apenas.",
-     "II, III e IV, apenas.",
-     "I e III, apenas.",
-     "I, II, III e IV."
+     "Pode ser proposta no juízo cível contra o autor do crime e, se for o caso, contra o responsável civil",
+     "Só pode ser proposta depois do trânsito em julgado da sentença condenatória, sendo vedado ajuizá-la enquanto a ação penal estiver em curso",
+     "Pode ser proposta somente contra o responsável civil, pois o autor do crime responde apenas na execução da sentença penal condenatória",
+     "Intentada a ação penal, o juiz criminal deve suspender obrigatoriamente o curso da ação civil até o julgamento definitivo da ação penal",
+     "Deve ser proposta no próprio juízo criminal, que decide em conjunto a reparação do dano, ficando vedado o ajuizamento no juízo cível"
    ],
    "answer": 0,
-   "explanation": "Estão corretos os itens I (art. 5º, LXII: a prisão e o local onde se encontre serão “comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada”), II (LXIV: “o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial”) e IV (LXVI: “ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança”). O item III erra porque o art. 5º, LXV, diz que “a prisão ilegal será imediatamente relaxada pela autoridade judiciária”, sem prazo de 48 horas.",
-   "lawRef": "Constituição Federal, art. 5º, LXII, LXIV, LXV e LXVI"
+   "explanation": "Correta a A. O art. 64 estabelece que, sem prejuízo da execução do art. 63, “a ação para ressarcimento do dano poderá ser proposta no juízo cível, contra o autor do crime e, se for caso, contra o responsável civil”, e o parágrafo único dispõe: “Intentada a ação penal, o juiz da ação civil poderá suspender o curso desta, até o julgamento definitivo daquela”. A errou quanto ao momento da propositura (B), à legitimidade passiva (C) e ao foro (E); D transforma em dever a suspensão, que o texto trata como faculdade do juiz da ação civil.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 64 e parágrafo único"
  },
  {
    "id": "cpp-m01-autoral-13",
    "origem": "autoral-ia",
-   "q": "Paulo, civilmente identificado por carteira de identidade, é conduzido à delegacia por suspeita de furto. Quanto à identificação criminal, o art. 5º, LVIII, da Constituição Federal estabelece que o civilmente identificado:",
+   "q": "Julgue as afirmativas sobre os efeitos da sentença penal no juízo cível. Faz coisa julgada no cível, conforme o art. 65 do Código de Processo Penal, a sentença penal que reconhecer ter sido o ato praticado:\nI. em estado de necessidade.\nII. em legítima defesa.\nIII. em obediência a ordem de superior hierárquico não manifestamente ilegal.\nIV. no exercício regular de direito.\nEstá correto o que se afirma em:",
    "options": [
-     "não será submetido a identificação criminal, salvo se a autoridade policial a entender conveniente",
-     "poderá ser submetido a identificação criminal, a critério do juiz, ouvido o Ministério Público",
-     "será submetido a identificação criminal nos crimes inafiançáveis, por previsão constitucional expressa",
-     "não será submetido a identificação criminal em hipótese alguma, nem mesmo se a lei a previr",
-     "não será submetido a identificação criminal, salvo nas hipóteses previstas em lei"
+     "II e III apenas.",
+     "III e IV apenas.",
+     "I, III e IV apenas.",
+     "I, II e III apenas.",
+     "I, II e IV apenas."
    ],
    "answer": 4,
-   "explanation": "O art. 5º, LVIII, da CF diz que “o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei”. A exceção, portanto, depende de previsão legal, e não da conveniência da autoridade policial nem de decisão discricionária do juiz. Também não há previsão constitucional automática para os crimes inafiançáveis, e a regra não é absoluta: a própria Constituição remete à lei as hipóteses excepcionais.",
-   "lawRef": "Constituição Federal, art. 5º, LVIII"
+   "explanation": "Corretos os itens I, II e IV (alternativa E). O art. 65 dispõe: “Faz coisa julgada no cível a sentença penal que reconhecer ter sido o ato praticado em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito”. A obediência hierárquica (item III) não consta desse rol, razão pela qual as alternativas que a incluem estão erradas.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 65"
  },
  {
    "id": "cpp-m01-autoral-14",
    "origem": "autoral-ia",
-   "q": "Quanto à instituição do júri, assinale a alternativa INCORRETA, conforme o art. 5º, XXXVIII, da Constituição Federal.",
+   "q": "Assinale a alternativa INCORRETA quanto à atuação do Ministério Público em favor do titular do direito à reparação do dano, conforme o art. 68 do Código de Processo Penal.",
    "options": [
-     "É reconhecida a instituição do júri, com a organização que lhe der a lei.",
-     "É assegurada a ampla defesa, com os meios e recursos a ela inerentes, no julgamento pelo júri.",
-     "É assegurada a plenitude de defesa.",
-     "É assegurado o sigilo das votações.",
-     "É assegurada a competência para o julgamento dos crimes dolosos contra a vida."
+     "Sendo pobre o titular do direito à reparação, o Ministério Público pode promover a execução da sentença condenatória, a pedido do interessado",
+     "O Ministério Público promove a ação civil do titular pobre por iniciativa própria, sem depender de requerimento do ofendido",
+     "A condição de pobreza do titular é aferida com remissão aos §§ 1º e 2º do art. 32 do Código de Processo Penal, indicados no próprio art. 68",
+     "Além da execução prevista no art. 63, o Ministério Público pode promover, em favor do titular pobre, a ação civil de que trata o art. 64",
+     "Sendo o titular do direito à reparação do dano pessoa que não é pobre, o art. 68 não autoriza a atuação do Ministério Público nesses casos"
    ],
    "answer": 1,
-   "explanation": "O art. 5º, XXXVIII, da CF reconhece o júri “com a organização que lhe der a lei, assegurados: a) a plenitude de defesa; b) o sigilo das votações; c) a soberania dos veredictos; d) a competência para o julgamento dos crimes dolosos contra a vida”. A incorreta troca a “plenitude de defesa” pela “ampla defesa, com os meios e recursos a ela inerentes”, fórmula do inciso LV, e não do inciso que trata do júri. As demais repetem o texto constitucional.",
-   "lawRef": "Constituição Federal, art. 5º, XXXVIII, a a d"
+   "explanation": "A incorreta é a B. O art. 68 prevê: “Quando o titular do direito à reparação do dano for pobre (art. 32, §§ 1º e 2º), a execução da sentença condenatória (art. 63) ou a ação civil (art. 64) será promovida, a seu requerimento, pelo Ministério Público”. Logo, a atuação do Ministério Público depende de requerimento do titular, o que torna falsa a ideia de iniciativa própria. As demais (A, C, D e E) reproduzem corretamente o artigo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 68"
  },
  {
    "id": "cpp-m01-autoral-15",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas sobre direitos do acusado e do condenado previstos no art. 5º da Constituição Federal.\nI. O Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos.\nII. O Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença.\nIII. São gratuitas as ações de habeas corpus e habeas data, e, na forma da lei, os atos necessários ao exercício da cidadania.\nIV. São gratuitos para os reconhecidamente pobres, na forma da lei, o registro civil de nascimento e a certidão de casamento.\nEstão corretas:",
+   "q": "Julgue as afirmativas conforme o art. 156 do Código de Processo Penal.\nI. A prova da alegação incumbirá a quem a fizer.\nII. É facultado ao juiz ordenar de ofício, mesmo antes de iniciada a ação penal, a produção antecipada de provas urgentes e relevantes, observando a necessidade, a adequação e a proporcionalidade.\nIII. É facultado ao juiz determinar de ofício, no curso da instrução ou antes de proferir sentença, diligências para dirimir dúvida sobre ponto relevante.\nIV. A faculdade de determinar diligências de ofício só pode ser exercida depois de iniciada a ação penal e com a concordância das partes.\nEstá correto o que se afirma em:",
    "options": [
-     "I e II, apenas.",
-     "II, III e IV, apenas.",
-     "I, III e IV, apenas.",
-     "I, II e III, apenas.",
-     "I, II, III e IV."
+     "I e II apenas.",
+     "II e IV apenas.",
+     "I e IV apenas.",
+     "I, II e III apenas.",
+     "I, II, III e IV, sem exceção."
    ],
    "answer": 3,
-   "explanation": "Estão corretos os itens I (art. 5º, LXXIV: “o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos”), II (LXXV: “o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença”) e III (LXXVII: “são gratuitas as ações de habeas-corpus e habeas-data, e, na forma da lei, os atos necessários ao exercício da cidadania”). O item IV erra: o art. 5º, LXXVI, torna gratuitos para os pobres o registro civil de nascimento e a “certidão de óbito”, não a de casamento.",
-   "lawRef": "Constituição Federal, art. 5º, LXXIV a LXXVII"
+   "explanation": "Corretos os itens I, II e III. O art. 156 diz que “A prova da alegação incumbirá a quem a fizer, sendo, porém, facultado ao juiz de ofício” ordenar, “mesmo antes de iniciada a ação penal, a produção antecipada de provas consideradas urgentes e relevantes” e determinar, “no curso da instrução, ou antes de proferir sentença, a realização de diligências para dirimir dúvida sobre ponto relevante”. O item IV é falso: o texto não exige concordância das partes e permite a ordem antes mesmo da ação penal.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 156, caput e incisos I e II"
  },
  {
    "id": "cpp-m01-autoral-16",
    "origem": "autoral-ia",
-   "q": "Complete, conforme o art. 5º da Constituição Federal: “não haverá ______ de exceção” (XXXVII) e “ninguém será processado nem sentenciado senão pela ______” (LIII).",
+   "q": "Complete o art. 155, caput, do Código de Processo Penal: o juiz formará sua convicção pela livre apreciação da prova produzida em ______, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na ______, ressalvadas as provas ______, não repetíveis e antecipadas.",
    "options": [
-     "juízo ou tribunal; autoridade competente",
-     "juízo ou tribunal; autoridade judiciária",
-     "tribunal ou comissão; autoridade competente",
-     "juízo ou tribunal; autoridade territorialmente competente",
-     "tribunal ou órgão administrativo; autoridade anteriormente designada em lei"
+     "contraditório judicial; investigação; cautelares",
+     "contraditório judicial; instrução; periciais",
+     "audiência pública; investigação; documentais",
+     "juízo de primeiro grau; denúncia; cautelares",
+     "contraditório judicial; investigação; testemunhais"
    ],
    "answer": 0,
-   "explanation": "O art. 5º, XXXVII, da CF diz que “não haverá juízo ou tribunal de exceção”, e o inciso LIII diz que “ninguém será processado nem sentenciado senão pela autoridade competente”. As alternativas trocam “competente” por “judiciária” ou por “territorialmente competente”, restringindo ou alterando o texto, e inserem “comissão” ou “órgão administrativo”, expressões que não constam do inciso XXXVII.",
-   "lawRef": "Constituição Federal, art. 5º, XXXVII e LIII"
+   "explanation": "A sequência correta é a da alternativa A. O art. 155 determina que “O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas”. As demais trocam a expressão “contraditório judicial”, o local de colheita dos elementos informativos ou a espécie de prova ressalvada (periciais, documentais ou testemunhais não constam do texto).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 155, caput"
  },
  {
    "id": "cpp-m01-autoral-17",
    "origem": "autoral-ia",
-   "q": "O art. 5º, LXXVIII, da Constituição Federal, incluído pela Emenda Constitucional 45/2004, dispõe que a todos, no âmbito judicial e administrativo, são assegurados:",
+   "q": "Absolvido o réu no juízo criminal, o art. 66 do Código de Processo Penal trata da possibilidade de propositura da ação civil. De acordo com esse dispositivo, a ação civil poderá ser proposta:",
    "options": [
-     "a duração do processo em prazo máximo de um ano e os meios que garantam sua publicidade",
-     "a razoável duração do processo, apenas no âmbito judicial, e a prioridade absoluta na tramitação",
-     "a razoável duração do processo e os meios que garantam a celeridade de sua tramitação",
-     "o julgamento em prazo certo fixado em lei e a gratuidade das custas processuais",
-     "a celeridade de tramitação, ficando a duração do processo a critério de cada juiz"
+     "em qualquer caso de absolvição, ainda que tenha sido reconhecida categoricamente a inexistência material do fato no juízo criminal",
+     "somente se a absolvição se fundar na insuficiência de provas, pois nos demais casos a sentença criminal faz coisa julgada no cível",
+     "quando não tiver sido, categoricamente, reconhecida a inexistência material do fato, apesar da absolvição",
+     "apenas se o ofendido tiver se habilitado como assistente do Ministério Público e recorrido da sentença absolutória prolatada",
+     "unicamente depois de decorrido o prazo de prescrição da pretensão punitiva, contado a partir da data do trânsito em julgado da absolvição"
    ],
    "answer": 2,
-   "explanation": "O art. 5º, LXXVIII, da CF diz que “a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação”. A Constituição não fixa prazo máximo em anos nem em lei, não limita a garantia ao âmbito judicial e não a deixa ao critério de cada juiz: o texto abrange também o processo administrativo.",
-   "lawRef": "Constituição Federal, art. 5º, LXXVIII"
+   "explanation": "Correta a C. O art. 66 prevê: “Não obstante a sentença absolutória no juízo criminal, a ação civil poderá ser proposta quando não tiver sido, categoricamente, reconhecida a inexistência material do fato”. A alternativa A ignora essa ressalva; B cria uma restrição (só insuficiência de provas) que o artigo não contém; D e E acrescentam condições (assistência à acusação, prescrição) inexistentes no texto.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 66"
  },
  {
    "id": "cpp-m01-autoral-18",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas conforme o art. 5º da Constituição Federal.\nI. A lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito.\nII. Ninguém será privado da liberdade ou de seus bens sem o devido processo legal e sem prévia indenização.\nIII. São inadmissíveis, no processo, as provas obtidas por meios ilícitos.\nIV. Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.\nEstá correto o que se afirma em:",
+   "q": "Julgue as afirmativas sobre as provas ilícitas, conforme o art. 157 do Código de Processo Penal.\nI. São inadmissíveis, devendo ser desentranhadas do processo, as provas ilícitas, assim entendidas as obtidas em violação a normas constitucionais ou legais.\nII. São também inadmissíveis as provas derivadas das ilícitas, salvo quando não evidenciado o nexo de causalidade entre umas e outras, ou quando puderem ser obtidas por uma fonte independente.\nIII. Considera-se fonte independente aquela que por si só, seguindo os trâmites típicos e de praxe da investigação ou instrução criminal, seria capaz de conduzir ao fato objeto da prova.\nIV. Preclusa a decisão de desentranhamento, a prova inadmissível será arquivada em segredo de justiça, sendo vedada sua inutilização.\nEstá correto o que se afirma em:",
    "options": [
-     "I e II, apenas.",
-     "II, III e IV, apenas.",
-     "I e IV, apenas.",
-     "I, II, III e IV.",
-     "I, III e IV, apenas."
+     "I e II apenas.",
+     "II e IV apenas.",
+     "III e IV apenas.",
+     "I, II e IV, sendo só esses corretos.",
+     "I, II e III apenas."
    ],
    "answer": 4,
-   "explanation": "Estão corretos I (art. 5º, XXXV: “a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito”), III (LVI: “são inadmissíveis, no processo, as provas obtidas por meios ilícitos”) e IV (XXXIX: “não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal”). O item II erra ao acrescentar “prévia indenização”: o art. 5º, LIV, diz apenas que “ninguém será privado da liberdade ou de seus bens sem o devido processo legal”.",
-   "lawRef": "Constituição Federal, art. 5º, XXXV, XXXIX, LIV e LVI"
+   "explanation": "Corretos os itens I, II e III. O art. 157 considera inadmissíveis as provas ilícitas, “assim entendidas as obtidas em violação a normas constitucionais ou legais”, e também as derivadas, salvo se não evidenciado o nexo de causalidade ou se puderem ser obtidas por fonte independente, assim entendida a que “por si só, seguindo os trâmites típicos e de praxe, próprios da investigação ou instrução criminal, seria capaz de conduzir ao fato objeto da prova”. O item IV erra: segundo o § 3º, “esta será inutilizada por decisão judicial, facultado às partes acompanhar o incidente”.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 157, caput e §§ 1º a 3º"
  },
  {
    "id": "cpp-m01-autoral-19",
    "origem": "autoral-ia",
-   "q": "Sobre as garantias relativas à pena e ao preso, previstas no art. 5º, XLVI a L, da Constituição Federal, assinale a alternativa INCORRETA.",
+   "q": "Assinale a alternativa INCORRETA quanto às hipóteses que, nos termos do art. 67 do Código de Processo Penal, não impedem a propositura da ação civil.",
    "options": [
-     "A pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado.",
-     "Às presidiárias serão asseguradas condições para que possam permanecer com seus filhos até os seis anos de idade destes.",
-     "É assegurado aos presos o respeito à integridade física e moral.",
-     "Não haverá penas de caráter perpétuo.",
-     "A lei regulará a individualização da pena."
+     "O despacho de arquivamento do inquérito ou das peças de informação não impede a propositura da ação civil, conforme o inciso I",
+     "A decisão que julgar extinta a punibilidade impede a propositura da ação civil, por ter força de sentença de mérito no juízo criminal",
+     "A sentença absolutória que decidir que o fato imputado não constitui crime não impede a propositura da ação civil, conforme o inciso III",
+     "O arquivamento das peças de informação, assim como o do inquérito, integra o rol do art. 67 e não obsta a ação de reparação do dano",
+     "Os três incisos do art. 67 enumeram situações em que a ação civil pode ser proposta, apesar da decisão ou do despacho no juízo criminal"
    ],
    "answer": 1,
-   "explanation": "O art. 5º, L, da CF diz que “às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação”; a referência a seis anos de idade não consta do texto, e por isso a alternativa é a incorreta. As demais reproduzem o inciso XLVIII (“a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado”), o XLIX (“é assegurado aos presos o respeito à integridade física e moral”), o XLVII, b (penas “de caráter perpétuo”, vedadas) e o XLVI (“a lei regulará a individualização da pena”).",
-   "lawRef": "Constituição Federal, art. 5º, XLVI a L"
+   "explanation": "A incorreta é a B. O art. 67 diz: “Não impedirão igualmente a propositura da ação civil: I - o despacho de arquivamento do inquérito ou das peças de informação; II - a decisão que julgar extinta a punibilidade; III - a sentença absolutória que decidir que o fato imputado não constitui crime”. A decisão que julga extinta a punibilidade está expressamente entre as hipóteses que não impedem a ação civil, e não entre as que a impedem.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 67, I a III"
  },
  {
    "id": "cpp-m01-autoral-20",
    "origem": "autoral-ia",
-   "q": "O art. 5º, XLV, da Constituição Federal diz que nenhuma pena passará da pessoa do condenado, mas admite que a obrigação de reparar o dano e a decretação do perdimento de bens sejam, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do:",
+   "q": "Quanto à prova no processo penal, o parágrafo único do art. 155 do Código de Processo Penal dispõe que somente quanto a determinada matéria serão observadas as restrições estabelecidas na lei civil. Essa matéria é:",
    "options": [
-     "valor do dano efetivamente causado pelo crime",
-     "valor da pena de multa fixada na sentença",
-     "dobro do valor do patrimônio transferido",
-     "valor do patrimônio transferido",
-     "quinhão de cada sucessor, ainda que superior ao patrimônio transferido"
+     "a propriedade dos bens apreendidos.",
+     "a validade dos contratos mencionados.",
+     "o domicílio das pessoas envolvidas.",
+     "o estado das pessoas.",
+     "a capacidade das testemunhas."
    ],
    "answer": 3,
-   "explanation": "O art. 5º, XLV, da CF diz que “nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido”. O limite, portanto, é o patrimônio efetivamente recebido pelos sucessores, e não o valor do dano, o da multa ou um múltiplo do que foi transferido.",
-   "lawRef": "Constituição Federal, art. 5º, XLV"
+   "explanation": "Correta a D. O parágrafo único do art. 155 estabelece: “Somente quanto ao estado das pessoas serão observadas as restrições estabelecidas na lei civil”. Assim, a prova do estado civil, por exemplo, segue as regras da lei civil, ao passo que, quanto às demais matérias, vigora a liberdade probatória do caput do artigo. As outras alternativas indicam matérias que o texto legal não menciona.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 155, parágrafo único"
  }
 ];

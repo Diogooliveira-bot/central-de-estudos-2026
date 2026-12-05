@@ -155,47 +155,47 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "penal-m17-autoral-11",
    "origem": "autoral-ia",
-   "q": "Sobre o princípio da intranscendência da pena no art. 5º, XLV, da Constituição Federal, julgue os itens.\nI. Nenhuma pena passará da pessoa do condenado.\nII. A obrigação de reparar o dano pode, nos termos da lei, ser estendida aos sucessores e contra eles executada, até o limite do valor do patrimônio transferido.\nIII. A decretação do perdimento de bens pode, nos termos da lei, ser estendida aos sucessores e contra eles executada, até o limite do valor do patrimônio transferido.\nIV. A pena de multa, por ser de natureza patrimonial, pode ser executada contra os sucessores sem limite ao valor do patrimônio transferido.\nEstá correto o que se afirma em:",
+   "q": "Sobre as penas restritivas de direitos da pessoa jurídica, conforme o art. 22 da Lei 9.605/1998 (Lei dos Crimes Ambientais), julgue os itens. I. A suspensão de atividades será aplicada quando o estabelecimento, obra ou atividade funcionar sem a devida autorização. II. A interdição será aplicada quando o estabelecimento, obra ou atividade estiver funcionando sem a devida autorização, ou em desacordo com a concedida. III. A proibição de contratar com o Poder Público não poderá exceder o prazo de dez anos. IV. A suspensão de atividades pode ser parcial ou total. Estão corretos:",
    "options": [
-     "I e IV, apenas.",
-     "II e IV, apenas.",
-     "III e IV, apenas.",
-     "I, II e IV, somente.",
-     "I, II e III, apenas."
+     "Apenas I e II.",
+     "Apenas II e III.",
+     "Apenas I, II e IV.",
+     "Apenas III e IV.",
+     "Apenas II, III e IV."
    ],
    "answer": 4,
-   "explanation": "O art. 5º, XLV, diz: \"nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido\". Os itens I, II e III reproduzem esse texto. O item IV está errado por duas razões: a regra geral é que nenhuma pena passa da pessoa do condenado, e o inciso só admite estender aos sucessores a reparação do dano e o perdimento de bens, sempre \"até o limite do valor do patrimônio transferido\", e não sem limite.",
-   "lawRef": "Constituição Federal, art. 5º, XLV"
+   "explanation": "O art. 22 da Lei 9.605/1998 (Lei dos Crimes Ambientais) prevê a \"suspensão parcial ou total de atividades\" e diz, no § 2º, que \"a interdição será aplicada quando o estabelecimento, obra ou atividade estiver funcionando sem a devida autorização, ou em desacordo com a concedida\". No § 3º, a proibição de contratar \"não poderá exceder o prazo de dez anos\". O item I erra: a suspensão, pelo § 1º, aplica-se quando as atividades \"não estiverem obedecendo às disposições legais ou regulamentares, relativas à proteção do meio ambiente\".",
+   "lawRef": "Lei 9.605/1998 (Lei dos Crimes Ambientais), art. 22, I, II, §§ 1º a 3º"
  },
  {
    "id": "penal-m17-autoral-12",
    "origem": "autoral-ia",
-   "q": "Sobre as vedações e garantias relativas às penas, no art. 5º da Constituição Federal, julgue os itens.\nI. Não haverá pena de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX.\nII. Não haverá penas de caráter perpétuo, de trabalhos forçados, de banimento nem cruéis.\nIII. A pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o estado civil do apenado.\nIV. Às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação.\nEstá correto o que se afirma em:",
+   "q": "A prestação de serviços à comunidade pela pessoa jurídica, nos termos do art. 23 da Lei 9.605/1998 (Lei dos Crimes Ambientais), consistirá em: I. custeio de programas e de projetos ambientais; II. execução de obras de recuperação de áreas degradadas; III. manutenção de espaços públicos; IV. contribuições a entidades ambientais ou culturais privadas. Estão corretos:",
    "options": [
-     "I, II e IV, apenas.",
-     "I e III, apenas.",
-     "II, III e IV, apenas.",
-     "I, II e III, apenas.",
-     "III e IV, apenas."
+     "Apenas I, II e III.",
+     "Apenas I, II e IV.",
+     "Apenas II, III e IV.",
+     "I, II, III e IV.",
+     "Apenas I e IV."
    ],
    "answer": 0,
-   "explanation": "O art. 5º, XLVII, diz que não haverá penas \"a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX; b) de caráter perpétuo; c) de trabalhos forçados; d) de banimento; e) cruéis\" (itens I e II). O inciso L diz que \"às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação\" (item IV). O item III erra o último critério: o inciso XLVIII diz que a pena será cumprida em estabelecimentos distintos \"de acordo com a natureza do delito, a idade e o sexo do apenado\", e não o estado civil.",
-   "lawRef": "Constituição Federal, art. 5º, XLVII, XLVIII e L"
+   "explanation": "O art. 23 da Lei 9.605/1998 (Lei dos Crimes Ambientais) diz que a prestação de serviços à comunidade pela pessoa jurídica consistirá em \"custeio de programas e de projetos ambientais\", \"execução de obras de recuperação de áreas degradadas\", \"manutenção de espaços públicos\" e \"contribuições a entidades ambientais ou culturais públicas\". O item IV está errado ao falar em entidades privadas, pois a lei se refere a entidades públicas.",
+   "lawRef": "Lei 9.605/1998 (Lei dos Crimes Ambientais), art. 23, I a IV"
  },
  {
    "id": "penal-m17-autoral-13",
    "origem": "autoral-ia",
-   "q": "Assinale a alternativa INCORRETA sobre os incisos penais e processuais penais do art. 5º da Constituição Federal.",
+   "q": "Sobre a aplicação da pena e a reparação do dano na Lei 9.605/1998 (Lei dos Crimes Ambientais), assinale a alternativa INCORRETA.",
    "options": [
-     "A lei regulará a individualização da pena e adotará, entre outras, a privação ou restrição da liberdade, a perda de bens, a multa, a prestação social alternativa e a suspensão ou interdição de direitos.",
-     "Não será concedida extradição de estrangeiro por crime político ou de opinião.",
-     "A prisão de qualquer pessoa e o local onde se encontre serão comunicados, em até vinte e quatro horas, ao juiz competente e à família do preso ou à pessoa por ele indicada.",
-     "O preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial.",
-     "O Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença."
+     "Na imposição e gradação da penalidade, observa-se a gravidade do fato, tendo em vista os motivos da infração e suas consequências para a saúde pública e o meio ambiente.",
+     "A verificação da reparação exigida para a suspensão condicional da pena é feita mediante laudo de reparação do dano ambiental.",
+     "A sentença penal condenatória deve sempre fixar o valor máximo da reparação dos danos, vedada a liquidação posterior para apurar o dano efetivo.",
+     "A perícia produzida no inquérito civil ou no juízo cível poderá ser aproveitada no processo penal, instaurando-se o contraditório.",
+     "A perícia de constatação do dano ambiental, sempre que possível, fixará o montante do prejuízo para efeitos de fiança e cálculo de multa."
    ],
    "answer": 2,
-   "explanation": "A incorreta é a C. O art. 5º, LXII, diz que \"a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada\"; a Constituição fala em comunicação imediata, e não fixa prazo de vinte e quatro horas. As demais reproduzem o texto: o inciso XLVI inclui, entre as penas, \"prestação social alternativa\" e \"suspensão ou interdição de direitos\"; o inciso LII proíbe a extradição \"de estrangeiro por crime político ou de opinião\"; o inciso LXIV garante \"identificação dos responsáveis por sua prisão ou por seu interrogatório policial\"; e o inciso LXXV manda o Estado indenizar \"o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença\".",
-   "lawRef": "Constituição Federal, art. 5º, XLVI, LII, LXII, LXIV e LXXV"
+   "explanation": "O art. 20 da Lei 9.605/1998 (Lei dos Crimes Ambientais) diz que a sentença penal condenatória, \"sempre que possível, fixará o valor mínimo para reparação dos danos causados pela infração\", e o parágrafo único admite a execução pelo valor fixado, \"sem prejuízo da liquidação para apuração do dano efetivamente sofrido\". A alternativa C erra ao falar em valor máximo e ao vedar a liquidação. As demais seguem os arts. 6º, I, 17 e 19, que tratam de gravidade, laudo de reparação e perícia.",
+   "lawRef": "Lei 9.605/1998 (Lei dos Crimes Ambientais), arts. 6º, I, 17, 19 e 20"
  },
  {
    "id": "penal-m17-autoral-14",

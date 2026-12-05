@@ -290,16 +290,16 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "penal-m04-autoral-20",
    "origem": "autoral-ia",
-   "q": "Complete a lacuna do art. 5º, XI, da Constituição Federal: \"a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, ______, por determinação judicial\".",
+   "q": "Complete as lacunas do art. 142 do Código Penal, que trata de hipóteses em que não há injúria ou difamação punível: \"II - a opinião desfavorável da crítica literária, artística ou científica, salvo quando inequívoca a intenção de ______. Parágrafo único - Nos casos dos ns. I e III, responde pela injúria ou pela difamação quem lhe dá ______.\"",
    "options": [
-     "a qualquer hora do dia ou da noite",
-     "durante a noite, em caso de urgência",
-     "durante o dia",
-     "entre as seis e as dezoito horas",
-     "durante o dia ou a noite, conforme a gravidade do crime"
+     "injuriar ou difamar; ciência",
+     "caluniar ou difamar; publicidade",
+     "injuriar ou difamar; publicidade",
+     "ofender a honra alheia; publicidade",
+     "injuriar ou caluniar; conhecimento"
    ],
    "answer": 2,
-   "explanation": "O art. 5º, XI, diz que \"a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial\". Flagrante delito, desastre e socorro valem a qualquer hora; a ordem judicial só autoriza o ingresso durante o dia. As demais alternativas ampliam esse horário ou criam critérios (urgência, gravidade do crime, faixa de horas) ausentes do texto.",
-   "lawRef": "Constituição Federal, art. 5º, XI"
+   "explanation": "O art. 142 do Código Penal diz que não constituem injúria ou difamação punível a opinião desfavorável da crítica literária, artística ou científica, \"salvo quando inequívoca a intenção de injuriar ou difamar\", e que, \"nos casos dos ns. I e III, responde pela injúria ou pela difamação quem lhe dá publicidade\". Calúnia não consta do inciso II, e o parágrafo único fala em dar publicidade, não em ciência ou conhecimento.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 142, II e parágrafo único"
  }
 ];

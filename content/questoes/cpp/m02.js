@@ -170,77 +170,77 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m02-autoral-12",
    "origem": "autoral-ia",
-   "q": "O art. 22, I, da Constituição Federal atribui à União competência privativa para legislar sobre direito processual. A respeito do parágrafo único do mesmo artigo, é correto afirmar que:",
+   "q": "Conforme o art. 781 do Código de Processo Penal, as sentenças estrangeiras não serão homologadas, nem as cartas rogatórias cumpridas, se:",
    "options": [
-     "lei ordinária federal poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas no artigo",
-     "lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas no artigo",
-     "lei complementar poderá autorizar os Estados e os Municípios a legislar sobre as matérias relacionadas no artigo",
-     "lei complementar poderá autorizar os Estados a legislar sobre normas gerais das matérias relacionadas no artigo",
-     "emenda à constituição estadual poderá autorizar a Assembleia Legislativa a legislar sobre as matérias do artigo"
+     "o crime a que se referirem for de ação penal exclusivamente privada segundo a lei brasileira",
+     "forem contrárias à ordem pública e aos bons costumes",
+     "não houver tratado de reciprocidade firmado com o Estado de origem da decisão ou do pedido",
+     "o acusado a que se referirem for brasileiro nato, qualquer que seja o crime em apuração",
+     "estiverem redigidas em língua estrangeira, ainda que acompanhadas de tradução oficial"
    ],
    "answer": 1,
-   "explanation": "O art. 22 da CF diz que compete privativamente à União legislar sobre “direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho” e, no parágrafo único, que “lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo”. A autorização exige lei complementar (não lei ordinária), alcança os Estados (não os Municípios) e se limita a questões específicas, e não a normas gerais.",
-   "lawRef": "Constituição Federal, art. 22, I e parágrafo único"
+   "explanation": "Correta a B. O art. 781 prevê: “As sentenças estrangeiras não serão homologadas, nem as cartas rogatórias cumpridas, se contrárias à ordem pública e aos bons costumes”. As demais alternativas criam obstáculos que o artigo não contém: natureza privada da ação, ausência de tratado, nacionalidade do acusado ou idioma do documento.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 781"
  },
  {
    "id": "cpp-m02-autoral-13",
    "origem": "autoral-ia",
-   "q": "O art. 24, XI, da Constituição Federal inclui “procedimentos em matéria processual” na competência concorrente da União, dos Estados e do Distrito Federal. Segundo o § 1º do mesmo artigo, no âmbito da legislação concorrente:",
+   "q": "Para o cumprimento de citações, inquirições e outras diligências no exterior, o juiz brasileiro expede carta rogatória. Segundo o art. 783 do Código de Processo Penal, as cartas rogatórias serão remetidas pelo respectivo juiz:",
    "options": [
-     "a competência da União limitar-se-á a estabelecer normas gerais",
-     "a competência da União será ilimitada, cabendo aos Estados apenas regulamentar a lei federal",
-     "a competência da União abrangerá normas gerais e específicas, e a dos Estados será meramente complementar",
-     "a competência da União limitar-se-á a normas gerais, e os Estados só legislarão após autorização por lei complementar",
-     "a competência dos Estados limitar-se-á a estabelecer normas gerais, cabendo à União legislar sobre as peculiaridades"
+     "ao Ministro da Justiça, para que peça o cumprimento, por via diplomática, às autoridades estrangeiras",
+     "diretamente à autoridade judiciária estrangeira competente, sem intermediação de qualquer órgão do Poder Executivo",
+     "ao Procurador-Geral da República, que as encaminha ao consulado brasileiro mais próximo do local da diligência",
+     "ao presidente do tribunal de segundo grau, que as remete à autoridade estrangeira por intermédio da embaixada",
+     "ao Ministro das Relações Exteriores, que as cumpre por via consular sem intervenção das autoridades estrangeiras"
    ],
    "answer": 0,
-   "explanation": "O art. 24, XI, da CF coloca os “procedimentos em matéria processual” na competência concorrente, e o § 1º diz: “No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais”. As alternativas erradas ampliam a competência da União, invertem os papéis ou exigem lei complementar, exigência que pertence ao parágrafo único do art. 22 e não ao regime da competência concorrente.",
-   "lawRef": "Constituição Federal, art. 24, XI e § 1º"
+   "explanation": "Correta a A. O art. 783 dispõe: “As cartas rogatórias serão, pelo respectivo juiz, remetidas ao Ministro da Justiça, a fim de ser pedido o seu cumprimento, por via diplomática, às autoridades estrangeiras competentes”. As demais alternativas alteram o destinatário da remessa (autoridade estrangeira, Procurador-Geral, tribunal ou outro ministro) ou a via de cumprimento, que é a diplomática.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 783"
  },
  {
    "id": "cpp-m02-autoral-14",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas sobre a competência legislativa concorrente, conforme os §§ 2º a 4º do art. 24 da Constituição Federal.\nI. A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados.\nII. Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades.\nIII. A superveniência de lei federal sobre normas gerais revoga a lei estadual anterior, ainda que compatível com ela.\nIV. A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.\nEstão corretas:",
+   "q": "Julgue as afirmativas sobre o Título do Código de Processo Penal que trata das relações jurisdicionais com autoridade estrangeira.\nI. Sem prejuízo de convenções ou tratados, aplicam-se suas regras à homologação de sentenças penais estrangeiras e à expedição e ao cumprimento de cartas rogatórias (art. 780).\nII. O trânsito, por via diplomática, dos documentos apresentados constitui prova bastante de sua autenticidade (art. 782).\nIII. Os documentos que transitarem por via diplomática só provam sua autenticidade se também autenticados por cônsul brasileiro (art. 782).\nIV. Suas regras se aplicam à execução, no Brasil, da pena imposta por sentença estrangeira, e não à expedição de cartas rogatórias (art. 780).\nEstá correto o que se afirma em:",
    "options": [
-     "I e II, apenas.",
-     "II, III e IV, apenas.",
-     "I, III e IV, apenas.",
-     "III e IV, apenas.",
-     "I, II e IV, apenas."
+     "II e III apenas.",
+     "III e IV apenas.",
+     "I e IV apenas.",
+     "I, II e III apenas.",
+     "I e II apenas."
    ],
    "answer": 4,
-   "explanation": "Estão corretos I (art. 24, § 2º: “a competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados”), II (§ 3º: “inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades”) e IV (§ 4º: “a superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário”). O item III erra: o texto fala em suspensão da eficácia e apenas no que for contrário, não em revogação integral.",
-   "lawRef": "Constituição Federal, art. 24, §§ 2º a 4º"
+   "explanation": "Corretos apenas os itens I e II. O art. 780 manda aplicar o Título, “sem prejuízo de convenções ou tratados”, à “homologação de sentenças penais estrangeiras e à expedição e ao cumprimento de cartas rogatórias para citações, inquirições e outras diligências necessárias à instrução de processo penal”, e o art. 782 diz: “O trânsito, por via diplomática, dos documentos apresentados constituirá prova bastante de sua autenticidade”. O item III cria exigência de autenticação consular que o art. 782 dispensa, e o item IV exclui as cartas rogatórias, que o art. 780 inclui expressamente.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 780 e 782"
  },
  {
    "id": "cpp-m02-autoral-15",
    "origem": "autoral-ia",
-   "q": "Complete o art. 5º, § 3º, da Constituição Federal: os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em ______, por ______, serão equivalentes ______.",
+   "q": "Complete o art. 784, caput, do Código de Processo Penal: as cartas rogatórias emanadas de autoridades estrangeiras competentes ______ de homologação e serão atendidas se encaminhadas por via ______ e desde que o crime, segundo a lei brasileira, não ______ a extradição.",
    "options": [
-     "dois turnos; dois terços dos votos dos respectivos membros; às emendas constitucionais",
-     "um turno; três quintos dos votos dos respectivos membros; às emendas constitucionais",
-     "dois turnos; três quintos dos votos dos respectivos membros; às emendas constitucionais",
-     "dois turnos; três quintos dos votos dos respectivos membros; às leis complementares",
-     "dois turnos; maioria absoluta dos votos dos respectivos membros; às leis ordinárias"
+     "dependem; consular; admita",
+     "dependem; diplomática; exclua",
+     "não dependem; diplomática; exclua",
+     "não dependem; consular; exclua",
+     "não dependem; diplomática; admita"
    ],
    "answer": 2,
-   "explanation": "O art. 5º, § 3º, da CF diz que “os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais”. O quórum é o mesmo das emendas (três quintos), em dois turnos; trocar por dois terços, um turno, maioria absoluta ou equiparar a leis complementares ou ordinárias contraria o texto.",
-   "lawRef": "Constituição Federal, art. 5º, § 3º"
+   "explanation": "A sequência correta é a da alternativa C. O art. 784 prevê: “As cartas rogatórias emanadas de autoridades estrangeiras competentes não dependem de homologação e serão atendidas se encaminhadas por via diplomática e desde que o crime, segundo a lei brasileira, não exclua a extradição”. Dependência de homologação (A e B), via consular (A e D) e crime que admita a extradição (A e E) contrariam o texto, que impõe o contrário em cada ponto.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 784, caput"
  },
  {
    "id": "cpp-m02-autoral-16",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas conforme a Constituição Federal.\nI. As normas definidoras dos direitos e garantias fundamentais dependem de regulamentação em lei para terem aplicação (art. 5º, § 1º).\nII. Os direitos e garantias expressos na Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que o Brasil seja parte (art. 5º, § 2º).\nIII. O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão (art. 5º, § 4º).\nIV. A União, no Distrito Federal e nos Territórios, e os Estados criarão juizados especiais para infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssimo (art. 98, I).\nEstá correto o que se afirma em:",
+   "q": "Segundo o art. 788 do Código de Processo Penal, a sentença penal estrangeira será homologada quando a aplicação da lei brasileira produzir na espécie as mesmas consequências e concorrerem determinados requisitos. Julgue as afirmativas.\nI. Estar revestida das formalidades externas necessárias, segundo a legislação do país de origem.\nII. Haver sido proferida por juiz competente, mediante citação regular, segundo a mesma legislação.\nIII. Ter passado em julgado.\nIV. Estar autenticada por autoridade do país de origem, dispensada a autenticação por cônsul brasileiro.\nSão requisitos do art. 788 apenas os itens:",
    "options": [
-     "I, II e III, apenas.",
-     "I e IV, apenas.",
-     "II e III, apenas.",
-     "I, II, III e IV.",
-     "II, III e IV, apenas."
+     "I e IV.",
+     "II e IV.",
+     "III e IV.",
+     "I, II e IV, somente.",
+     "I, II e III."
    ],
    "answer": 4,
-   "explanation": "Estão corretos II (art. 5º, § 2º: os direitos expressos “não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte”), III (§ 4º: “o Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão”) e IV (art. 98, I: juizados especiais competentes para “infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssimo”). O item I erra: o art. 5º, § 1º, diz que as normas definidoras dos direitos e garantias fundamentais “têm aplicação imediata”.",
-   "lawRef": "Constituição Federal, art. 5º, §§ 1º, 2º e 4º, e art. 98, I"
+   "explanation": "São requisitos os itens I, II e III. O art. 788 exige que a sentença esteja “revestida das formalidades externas necessárias, segundo a legislação do país de origem”, tenha sido “proferida por juiz competente, mediante citação regular, segundo a mesma legislação” e tenha “passado em julgado”. O item IV erra porque o mesmo artigo exige que a sentença esteja “devidamente autenticada por cônsul brasileiro”, e não por autoridade do país de origem. O texto exige também tradução feita por tradutor público.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 788, I a V"
  },
  {
    "id": "cpp-m02-autoral-17",
@@ -260,46 +260,46 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m02-autoral-18",
    "origem": "autoral-ia",
-   "q": "Quanto aos efeitos do tempo sobre as situações já consolidadas, o art. 5º, XXXVI, da Constituição Federal estabelece que a lei não prejudicará:",
+   "q": "Distribuído o requerimento de homologação de sentença penal estrangeira, o relator mandará citar o interessado para deduzir embargos. De acordo com o art. 789, § 2º, do Código de Processo Penal, o prazo para os embargos é de:",
    "options": [
-     "o direito adquirido, o ato jurídico perfeito e a coisa julgada",
-     "o direito adquirido, o ato processual já praticado e a coisa julgada",
-     "o direito adquirido, o ato jurídico perfeito e a prescrição consumada",
-     "a expectativa de direito, o ato jurídico perfeito e a coisa julgada",
-     "o direito adquirido e a coisa julgada, mas não o ato jurídico perfeito"
+     "dez dias, se o interessado residir no Distrito Federal, e de trinta dias, no caso contrário",
+     "cinco dias, se o interessado residir no Distrito Federal, e de quinze dias, no caso contrário",
+     "dez dias, se o interessado residir no Distrito Federal, e de vinte dias, no caso contrário",
+     "trinta dias, se o interessado residir no Distrito Federal, e de dez dias, no caso contrário",
+     "dez dias, qualquer que seja o local de residência do interessado citado pelo relator"
    ],
    "answer": 0,
-   "explanation": "O art. 5º, XXXVI, da CF diz que “a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada”. As alternativas trocam “ato jurídico perfeito” por “ato processual já praticado”, substituem a “coisa julgada” pela “prescrição consumada”, falam em “expectativa de direito” (que não é direito adquirido) ou excluem um dos três elementos.",
-   "lawRef": "Constituição Federal, art. 5º, XXXVI"
+   "explanation": "Correta a A. O art. 789, § 2º, prevê: “Distribuído o requerimento de homologação, o relator mandará citar o interessado para deduzir embargos, dentro de dez dias, se residir no Distrito Federal, de trinta dias, no caso contrário”. A alternativa D inverte os prazos; B e C trocam o prazo maior por outros valores; E ignora a diferença de prazo conforme a residência.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 789, § 2º"
  },
  {
    "id": "cpp-m02-autoral-19",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas sobre a competência constitucional em matéria de cooperação jurídica internacional, conforme a Constituição Federal.\nI. Compete ao Supremo Tribunal Federal processar e julgar, originariamente, a extradição solicitada por Estado estrangeiro.\nII. Compete ao Superior Tribunal de Justiça processar e julgar, originariamente, a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias.\nIII. Compete aos juízes federais processar e julgar a execução de sentença estrangeira, após a homologação.\nIV. Compete ao Supremo Tribunal Federal processar e julgar, originariamente, a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias.\nEstão corretas:",
+   "q": "Na carta rogatória emanada de autoridade estrangeira que verse sobre crime de ação privada, segundo a lei brasileira, o art. 784, § 3º, do Código de Processo Penal estabelece que, após o exequatur:",
    "options": [
-     "I e II, apenas.",
-     "II, III e IV, apenas.",
-     "I, III e IV, apenas.",
-     "I, II e III, apenas.",
-     "I, II, III e IV."
+     "o andamento depende do Ministério Público, que arcará com as despesas da diligência",
+     "o cumprimento ocorre de ofício pelo juiz criminal, com as despesas suportadas pelo Estado",
+     "o andamento depende de nova requisição do Ministro da Justiça, que arcará com as custas",
+     "o andamento dependerá do interessado, a quem incumbirá o pagamento das despesas",
+     "a carta será devolvida à origem, pois esses crimes não admitem diligência no Brasil"
    ],
    "answer": 3,
-   "explanation": "Estão corretos I (art. 102, I, g: ao Supremo Tribunal Federal compete “a extradição solicitada por Estado estrangeiro”), II (art. 105, I, i: ao Superior Tribunal de Justiça compete “a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias”) e III (art. 109, X: aos juízes federais compete a execução de “sentença estrangeira, após a homologação”). O item IV erra: a homologação de sentenças estrangeiras e o exequatur são do Superior Tribunal de Justiça (art. 105, I, i), e não do Supremo Tribunal Federal.",
-   "lawRef": "Constituição Federal, art. 102, I, g; art. 105, I, i; art. 109, X"
+   "explanation": "Correta a D. O art. 784, § 3º, determina: “Versando sobre crime de ação privada, segundo a lei brasileira, o andamento, após o exequatur, dependerá do interessado, a quem incumbirá o pagamento das despesas”. As alternativas A, B e C atribuem a iniciativa e o custeio ao Ministério Público, ao Estado ou ao Ministro da Justiça, e a E nega o cumprimento da carta, o que o texto não prevê.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 784, § 3º"
  },
  {
    "id": "cpp-m02-autoral-20",
    "origem": "autoral-ia",
-   "q": "O art. 24 da Constituição Federal enumera matérias sobre as quais a União, os Estados e o Distrito Federal legislam concorrentemente. Assinale a alternativa INCORRETA, ou seja, a que traz matéria que NÃO consta desse rol.",
+   "q": "De acordo com o art. 789, § 1º, do Código de Processo Penal, a homologação de sentença emanada de autoridade judiciária de Estado que não tiver tratado de extradição com o Brasil dependerá:",
    "options": [
-     "Direito penitenciário.",
-     "Procedimentos em matéria processual.",
-     "Direito processual.",
-     "Assistência jurídica e Defensoria pública.",
-     "Criação, funcionamento e processo do juizado de pequenas causas."
+     "de requerimento do Procurador-Geral da República, independentemente de qualquer outra providência",
+     "de prévia consulta ao Ministério das Relações Exteriores, que decide sobre a conveniência do pedido",
+     "de requisição do Ministro da Justiça",
+     "de reciprocidade assegurada por tratado específico celebrado com o Estado de origem da sentença",
+     "de simples pedido do interessado, sem outra exigência além da citação para os embargos"
    ],
    "answer": 2,
-   "explanation": "O art. 24 da CF diz que compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre “direito tributário, financeiro, penitenciário, econômico e urbanístico” (I), “criação, funcionamento e processo do juizado de pequenas causas” (X), “procedimentos em matéria processual” (XI) e “assistência jurídica e Defensoria pública” (XIII). O “direito processual”, em si, está no art. 22, I, que o atribui privativamente à União; só os procedimentos em matéria processual são concorrentes.",
-   "lawRef": "Constituição Federal, art. 24, I, X, XI e XIII, e art. 22, I"
+   "explanation": "Correta a C. O art. 789, § 1º, dispõe que a homologação de sentença de Estado sem tratado de extradição com o Brasil “dependerá de requisição do Ministro da Justiça”. Já o caput prevê que, havendo tratado de extradição, o Procurador-Geral da República pedirá ao Ministro da Justiça providências para obter os elementos que o habilitem a requerer a homologação, e é essa lógica que a alternativa A desloca para o caso do parágrafo.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 789, § 1º"
  }
 ];

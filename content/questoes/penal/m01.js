@@ -155,107 +155,107 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "penal-m01-autoral-11",
    "origem": "autoral-ia",
-   "q": "Segundo o art. 5º da Constituição Federal, considere: I. a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão; II. constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático; III. a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins e o terrorismo são crimes imprescritíveis; IV. os crimes definidos como hediondos são inafiançáveis e insuscetíveis de graça ou anistia. Estão corretas apenas:",
+   "q": "Sobre a lei excepcional ou temporária, de acordo com o art. 3º do Código Penal, julgue os itens. I. Aplica-se ao fato praticado durante sua vigência, ainda que cessadas as circunstâncias que a determinaram. II. Aplica-se ao fato praticado durante sua vigência, ainda que decorrido o período de sua duração. III. Decorrido o período de sua duração, não pode mais ser aplicada a nenhum fato, nem mesmo ao praticado durante sua vigência. IV. Aplica-se também ao fato praticado antes de sua vigência, quando for mais gravosa ao agente. Estão corretos:",
    "options": [
-     "I e II",
-     "I, II e IV",
-     "II, III e IV",
-     "I, III e IV",
-     "III e IV"
+     "Apenas I, II e III.",
+     "Apenas I e II.",
+     "Apenas II e IV.",
+     "Apenas I, III e IV.",
+     "I, II, III e IV."
    ],
    "answer": 1,
-   "explanation": "O art. 5º, XLII, diz que \"a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão\" (item I correto). O inciso XLIV diz que \"constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático\" (item II correto). O item III erra: o inciso XLIII fala em crimes \"inafiançáveis e insuscetíveis de graça ou anistia\", e não em imprescritíveis; a imprescritibilidade constitucional é só a do racismo e a dos grupos armados. O item IV está certo, pois o mesmo inciso XLIII inclui \"os definidos como crimes hediondos\". Logo, I, II e IV.",
-   "lawRef": "Constituição Federal, art. 5º, XLII, XLIII e XLIV"
+   "explanation": "O art. 3º do Código Penal diz que \"a lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência\". Por isso estão certos os itens I e II. O item III erra ao negar a aplicação depois de findo o prazo, e o item IV erra ao estender a lei mais gravosa a fatos anteriores à vigência, pois o texto só alcança o fato \"praticado durante sua vigência\".",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 3º"
  },
  {
    "id": "penal-m01-autoral-12",
    "origem": "autoral-ia",
-   "q": "Sobre as garantias do art. 5º da Constituição Federal ligadas à prisão e ao processo penal, assinale a alternativa INCORRETA.",
+   "q": "Sobre o tempo do crime, nos termos do art. 4º do Código Penal, assinale a alternativa INCORRETA.",
    "options": [
-     "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
-     "O civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.",
-     "Ninguém será privado da liberdade ou de seus bens sem o devido processo legal.",
-     "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, sem exceção de qualquer espécie.",
-     "O preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado."
+     "O disparo é feito em 1º de março e a vítima morre em 10 de abril; o crime considera-se praticado em 1º de março.",
+     "Na omissão, considera-se praticado o crime no momento da omissão, ainda que outro seja o momento do resultado.",
+     "O tempo do crime é definido pelo momento da ação ou omissão, e não pelo momento em que o resultado se produz.",
+     "Se o resultado vem depois da ação, o crime considera-se praticado no momento do resultado.",
+     "Se a ação ocorre sob uma lei e o resultado só vem depois de sua revogação, o momento do crime é o da própria ação."
    ],
    "answer": 3,
-   "explanation": "A alternativa incorreta suprime a ressalva do art. 5º, LXI: \"ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei\". Logo, há exceção prevista no próprio texto. As demais reproduzem a Constituição: o inciso LVII diz que \"ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória\"; o LVIII, que \"o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei\"; o LIV, que \"ninguém será privado da liberdade ou de seus bens sem o devido processo legal\"; e o LXIII, que \"o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado\".",
-   "lawRef": "Constituição Federal, art. 5º, LIV, LVII, LVIII, LXI e LXIII"
+   "explanation": "O art. 4º do Código Penal diz que \"considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado\". A alternativa D é a incorreta porque inverte a regra e adota o momento do resultado. As demais aplicam o texto: o dia do disparo ou da omissão e o momento da ação (mesmo com revogação posterior da lei) é que fixam o tempo do crime.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 4º"
  },
  {
    "id": "penal-m01-autoral-13",
    "origem": "autoral-ia",
-   "q": "O art. 5º, XLVI, da Constituição Federal diz que a lei regulará a individualização da pena e adotará, entre outras, determinadas modalidades. Assinale a alternativa que as relaciona exatamente como consta do texto constitucional.",
+   "q": "Complete as lacunas do art. 5º, § 1º, do Código Penal, sobre o que se considera extensão do território nacional: \"as embarcações e aeronaves brasileiras, de natureza ______ ou a serviço do governo brasileiro onde quer que se encontrem, bem como as aeronaves e as embarcações brasileiras, mercantes ou de propriedade privada, que se achem, respectivamente, no espaço aéreo correspondente ou em ______\".",
    "options": [
-     "privação ou restrição da liberdade; perda de bens; multa; prestação social alternativa; suspensão ou interdição de direitos",
-     "privação ou restrição da liberdade; perda de bens; multa; prestação pecuniária; suspensão ou interdição de direitos",
-     "privação ou restrição da liberdade; confisco geral de bens; multa; prestação social alternativa; interdição de direitos",
-     "privação ou restrição da liberdade; perda de bens; multa; prestação social alternativa; perda de cargo ou função pública",
-     "privação ou restrição da liberdade; perda de bens; multa; prestação social alternativa; advertência"
+     "pública; alto-mar",
+     "militar; alto-mar",
+     "pública; porto estrangeiro",
+     "oficial; mar territorial estrangeiro",
+     "militar; águas de qualquer país"
    ],
    "answer": 0,
-   "explanation": "O art. 5º, XLVI, diz que \"a lei regulará a individualização da pena e adotará, entre outras, as seguintes: a) privação ou restrição da liberdade; b) perda de bens; c) multa; d) prestação social alternativa; e) suspensão ou interdição de direitos\". As demais alternativas trocam um item por figura que existe em outros textos mas não consta desse rol: \"prestação pecuniária\" (a constitucional é a prestação social alternativa), \"confisco geral de bens\" (a letra b fala em perda de bens), perda de cargo ou função pública e advertência (a letra e é suspensão ou interdição de direitos).",
-   "lawRef": "Constituição Federal, art. 5º, XLVI"
+   "explanation": "O art. 5º, § 1º, do Código Penal diz que se consideram extensão do território nacional \"as embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro onde quer que se encontrem\", bem como as brasileiras, mercantes ou de propriedade privada, \"que se achem, respectivamente, no espaço aéreo correspondente ou em alto-mar\". Trocar \"pública\" por \"militar\" ou \"oficial\" e \"alto-mar\" por porto ou mar territorial estrangeiro altera o texto legal.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 5º, § 1º"
  },
  {
    "id": "penal-m01-autoral-14",
    "origem": "autoral-ia",
-   "q": "Sobre a instituição do júri no art. 5º, XXXVIII, da Constituição Federal, assinale a alternativa INCORRETA.",
+   "q": "Sobre o lugar do crime, nos termos do art. 6º do Código Penal, assinale a alternativa INCORRETA.",
    "options": [
-     "A plenitude de defesa é assegurada à instituição do júri.",
-     "O sigilo das votações é assegurado à instituição do júri.",
-     "A soberania dos veredictos é assegurada à instituição do júri.",
-     "A competência para julgar os crimes dolosos contra a vida é assegurada ao júri, nos termos da Constituição.",
-     "A defesa é assegurada na forma de ampla defesa, garantia específica da instituição do júri."
+     "Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, sem excluir outros lugares.",
+     "Considera-se também praticado o crime no lugar em que se produziu o resultado.",
+     "Considera-se também praticado o crime no lugar em que o resultado deveria produzir-se.",
+     "Basta que parte da ação ou omissão ocorra em certo lugar para o crime ali se considerar praticado.",
+     "Considera-se praticado o crime só onde o resultado se produziu, sendo irrelevante a ação ou omissão."
    ],
    "answer": 4,
-   "explanation": "O art. 5º, XXXVIII, diz que \"é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados: a) a plenitude de defesa; b) o sigilo das votações; c) a soberania dos veredictos; d) a competência para o julgamento dos crimes dolosos contra a vida\". A alternativa incorreta troca a garantia da letra a: o texto fala em \"plenitude de defesa\", e não em ampla defesa; a ampla defesa aparece no art. 5º, LV, e vale para litigantes e acusados em geral. As outras quatro repetem as letras a, b, c e d.",
-   "lawRef": "Constituição Federal, art. 5º, XXXVIII, \"a\" a \"d\""
+   "explanation": "O art. 6º do Código Penal diz que \"considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado\". A alternativa E é a incorreta, pois restringe o lugar do crime ao do resultado, quando a lei também considera o lugar da ação ou omissão e o lugar em que o resultado deveria produzir-se. As demais reproduzem o texto.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 6º"
  },
  {
    "id": "penal-m01-autoral-15",
    "origem": "autoral-ia",
-   "q": "Sobre a extradição no art. 5º, LI e LII, da Constituição Federal, considere: I. nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum praticado antes da naturalização; II. o brasileiro naturalizado também pode ser extraditado em caso de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei; III. não será concedida extradição de estrangeiro por crime político ou de opinião; IV. o naturalizado pode ser extraditado por qualquer crime comum, inclusive o praticado depois da naturalização. Estão corretas apenas:",
+   "q": "Segundo o art. 7º, I, do Código Penal, ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes: I. contra a vida ou a liberdade do Presidente da República; II. contra a administração pública, por quem está a seu serviço; III. de genocídio, ainda que o agente seja estrangeiro e não domiciliado no Brasil; IV. contra o patrimônio ou a fé pública de autarquia ou de fundação instituída pelo Poder Público. Estão corretos:",
    "options": [
-     "I e III",
-     "II e IV",
-     "I, II e III",
-     "I, II e IV",
-     "I, II, III e IV"
+     "Apenas I e II.",
+     "Apenas I, II e III.",
+     "Apenas I, II e IV.",
+     "Apenas II, III e IV.",
+     "I, II, III e IV."
    ],
    "answer": 2,
-   "explanation": "O art. 5º, LI, diz que \"nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei\" (itens I e II corretos). O inciso LII diz que \"não será concedida extradição de estrangeiro por crime político ou de opinião\" (item III correto). O item IV erra no momento do crime: só o crime comum cometido antes da naturalização autoriza a extradição do naturalizado; o tráfico é hipótese à parte e dispensa essa data.",
-   "lawRef": "Constituição Federal, art. 5º, LI e LII"
+   "explanation": "O art. 7º, I, do Código Penal inclui os crimes \"contra a vida ou a liberdade do Presidente da República\", os \"contra o patrimônio ou a fé pública\" de autarquia ou fundação instituída pelo Poder Público e os \"contra a administração pública, por quem está a seu serviço\". O item III erra: o genocídio só se sujeita à lei brasileira \"quando o agente for brasileiro ou domiciliado no Brasil\". Portanto estão corretos I, II e IV.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 7º, I, \"a\" a \"d\""
  },
  {
    "id": "penal-m01-autoral-16",
    "origem": "autoral-ia",
-   "q": "Sobre a ação penal no art. 5º, LIX, da Constituição Federal, assinale a alternativa correta.",
+   "q": "Nos casos do art. 7º, II, do Código Penal (crimes praticados no estrangeiro), a aplicação da lei brasileira depende do concurso de certas condições. Assinale a alternativa correta.",
    "options": [
-     "Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal.",
-     "Será admitida ação popular nos crimes de ação pública, se esta não for intentada no prazo legal.",
-     "Será admitida ação privada nos crimes de ação pública, se o inquérito for arquivado a pedido do titular da ação.",
-     "Será admitida ação privada nos crimes de ação pública, se a vítima comprovar a inércia por mais de seis meses.",
-     "Será admitida ação privada nos crimes de ação pública, desde que o crime seja de menor potencial ofensivo."
+     "Uma das condições é que o fato seja punível também no país em que foi praticado.",
+     "Dispensa-se que o agente entre no território nacional, bastando a punibilidade do fato no Brasil.",
+     "Exige-se que o agente tenha sido absolvido no estrangeiro, para que não haja nova condenação.",
+     "Basta que o crime esteja entre os que autorizam a extradição, ficando dispensadas as demais condições.",
+     "A lei brasileira se aplica ainda que o agente tenha sido perdoado no estrangeiro por esse mesmo crime."
    ],
    "answer": 0,
-   "explanation": "O art. 5º, LIX, diz que \"será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal\". A condição é a inércia do titular da ação pública dentro do prazo que a lei fixar. As demais alternativas trocam um elemento: a via é a ação privada, e não a popular; o arquivamento do inquérito não é a condição do texto; e o dispositivo não fixa prazo de seis meses nem limita a hipótese a infrações de menor potencial ofensivo, pois remete ao \"prazo legal\" e vale para os crimes de ação pública em geral.",
-   "lawRef": "Constituição Federal, art. 5º, LIX (ação privada subsidiária)"
+   "explanation": "O art. 7º, § 2º, do Código Penal diz que a aplicação da lei brasileira \"depende do concurso das seguintes condições\": entrar o agente no território nacional; \"ser o fato punível também no país em que foi praticado\"; estar o crime entre aqueles que autorizam a extradição; \"não ter sido o agente absolvido no estrangeiro ou não ter aí cumprido a pena\"; e \"não ter sido o agente perdoado no estrangeiro\". As condições são cumulativas, o que torna erradas as demais alternativas.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 7º, § 2º, \"a\" a \"e\""
  },
  {
    "id": "penal-m01-autoral-17",
    "origem": "autoral-ia",
-   "q": "Considere as afirmativas: I. a lei penal não retroagirá, salvo para beneficiar o réu; II. as regras gerais do Código Penal aplicam-se aos fatos incriminados por lei especial, se esta não dispuser de modo diverso; III. a lei penal não retroagirá, salvo para beneficiar o réu ou a vítima; IV. as regras gerais do Código Penal aplicam-se aos fatos incriminados por lei especial somente quando esta as mencionar expressamente. Estão corretas apenas:",
+   "q": "Sobre a pena cumprida no estrangeiro, conforme o art. 8º do Código Penal, julgue os itens. I. Atenua a pena imposta no Brasil pelo mesmo crime, quando as penas forem diversas. II. Quando as penas forem idênticas, apenas atenua a pena imposta no Brasil, sem ser computada. III. Quando as penas forem idênticas, é computada na pena imposta no Brasil. IV. Afasta a imposição de qualquer pena no Brasil pelo mesmo crime. Estão corretos:",
    "options": [
-     "I, II e III",
-     "II e IV",
-     "I e III",
-     "I e II",
-     "II, III e IV"
+     "Apenas I e II.",
+     "Apenas II e III.",
+     "Apenas I, III e IV.",
+     "Apenas I e III.",
+     "Apenas II e IV."
    ],
    "answer": 3,
-   "explanation": "O art. 5º, XL, da Constituição Federal diz que \"a lei penal não retroagirá, salvo para beneficiar o réu\" (item I correto); o item III acrescenta \"ou a vítima\", exceção que o texto não traz. O art. 12 do Código Penal diz que \"as regras gerais deste Código aplicam-se aos fatos incriminados por lei especial, se esta não dispuser de modo diverso\" (item II correto). O item IV inventa a exigência de menção expressa: a regra do Código se aplica por força do próprio art. 12 e só cede se a lei especial dispuser de modo diverso. Estão corretos I e II.",
-   "lawRef": "Constituição Federal, art. 5º, XL; Código Penal (Decreto-Lei 2.848/1940), art. 12"
+   "explanation": "O art. 8º do Código Penal diz que \"a pena cumprida no estrangeiro atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas\". Assim, o item I está certo (atenua se diversas) e o III também (computada se idênticas). O item II erra ao trocar o efeito para as idênticas, e o IV erra ao afastar a pena no Brasil, pois a lei apenas atenua ou computa.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 8º"
  },
  {
    "id": "penal-m01-autoral-18",
@@ -275,31 +275,31 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "penal-m01-autoral-19",
    "origem": "autoral-ia",
-   "q": "Sobre o art. 5º, XLVIII a L, e XLVII, da Constituição Federal, considere: I. a pena será cumprida em estabelecimentos distintos, de acordo com a quantidade da pena, a idade e o sexo do apenado; II. é assegurado aos presos o respeito à integridade física e moral; III. às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação; IV. não haverá penas de banimento nem de caráter perpétuo. Estão corretas apenas:",
+   "q": "Sobre a contagem de prazo e as frações da pena, julgue os itens. I. O dia do começo inclui-se no cômputo do prazo. II. O dia do começo exclui-se do cômputo, incluindo-se o do vencimento. III. Contam-se os dias, os meses e os anos pelo calendário comum. IV. Nas penas privativas de liberdade e nas restritivas de direitos, desprezam-se as frações de dia. Estão corretos:",
    "options": [
-     "I, II e III",
-     "I e IV",
-     "I, II, III e IV",
-     "II e III",
-     "II, III e IV"
+     "Apenas I e II.",
+     "Apenas II e III.",
+     "Apenas I, II e III.",
+     "Apenas III e IV.",
+     "Apenas I, III e IV."
    ],
    "answer": 4,
-   "explanation": "O item I erra: o art. 5º, XLVIII, diz que \"a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado\", e não conforme a quantidade da pena. O item II reproduz o inciso XLIX (\"é assegurado aos presos o respeito à integridade física e moral\") e o III reproduz o inciso L (\"às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação\"). O item IV está certo, pois o inciso XLVII veda penas \"de caráter perpétuo\" e \"de banimento\". Estão corretos II, III e IV.",
-   "lawRef": "Constituição Federal, art. 5º, XLVII, XLVIII, XLIX e L"
+   "explanation": "O art. 10 do Código Penal diz que \"o dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum\", e o art. 11 diz que \"desprezam-se, nas penas privativas de liberdade e nas restritivas de direitos, as frações de dia\". Estão certos os itens I, III e IV. O item II erra, pois o dia do começo se inclui, e não se exclui, do cômputo.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), arts. 10 e 11"
  },
  {
    "id": "penal-m01-autoral-20",
    "origem": "autoral-ia",
-   "q": "Sobre as garantias processuais do art. 5º da Constituição Federal, assinale a alternativa correta.",
+   "q": "Sobre a eficácia de sentença estrangeira, nos termos do art. 9º do Código Penal, assinale a alternativa correta.",
    "options": [
-     "O contraditório e a ampla defesa são assegurados aos litigantes somente em processo judicial, e não em processo administrativo.",
-     "Aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e a ampla defesa, com os meios e recursos a ela inerentes.",
-     "Ninguém será processado nem sentenciado senão pelo juiz do local do fato, sendo vedada qualquer outra regra de competência.",
-     "A prisão ilegal será imediatamente relaxada pelo Ministério Público, que a comunicará ao juiz competente logo em seguida.",
-     "Ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, apenas se prestar fiança."
+     "Para obrigar o condenado à reparação do dano e a outros efeitos civis, a homologação independe de pedido da parte interessada, bastando a sentença.",
+     "Para sujeitar o condenado a medida de segurança, exige-se tratado de extradição ou, sem ele, requisição do Ministro da Justiça.",
+     "A sentença estrangeira pode ser homologada para aumentar a pena privativa de liberdade já imposta no Brasil ao condenado.",
+     "Para os efeitos civis, a homologação depende de requisição do Ministro da Justiça, ainda que haja pedido da parte interessada.",
+     "A homologação é possível ainda que a aplicação da lei brasileira não produza, na espécie, as mesmas consequências da sentença."
    ],
    "answer": 1,
-   "explanation": "O art. 5º, LV, diz que \"aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes\". As demais trocam um elemento: o art. 5º, LIII, diz que \"ninguém será processado nem sentenciado senão pela autoridade competente\", e não pelo juiz do local do fato; o inciso LXV diz que \"a prisão ilegal será imediatamente relaxada pela autoridade judiciária\", e não pelo Ministério Público; e o inciso LXVI diz que ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, \"com ou sem fiança\". A restrição ao processo judicial também contraria o inciso LV.",
-   "lawRef": "Constituição Federal, art. 5º, LIII, LV, LXV e LXVI"
+   "explanation": "O art. 9º do Código Penal permite homologar a sentença estrangeira para obrigar o condenado à reparação do dano e a outros efeitos civis ou para sujeitá-lo a medida de segurança. O parágrafo único diz que a homologação depende, para os efeitos civis, \"de pedido da parte interessada\" e, para os outros efeitos, \"da existência de tratado de extradição com o país de cuja autoridade judiciária emanou a sentença, ou, na falta de tratado, de requisição do Ministro da Justiça\". A alternativa B reproduz isso.",
+   "lawRef": "Código Penal (Decreto-Lei 2.848/1940), art. 9º, I, II e parágrafo único, \"a\" e \"b\""
  }
 ];
