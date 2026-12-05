@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 30 do Decreto-Lei 4.657/1942 (Lei de Introdução às Normas do Direito Brasileiro — LINDB) diz: \"As autoridades públicas devem atuar para aumentar a segurança jurídica na aplicação das normas, inclusive por meio de regulamentos, súmulas administrativas e respostas a consultas\". O parágrafo único diz: \"Os instrumentos previstos no caput deste artigo terão caráter vinculante em relação ao órgão ou entidade a que se destinam, até ulterior revisão\". Assim, a resposta a consulta não é mera opinião: vincula a própria entidade, que não pode decidir de modo diverso em caso idêntico enquanto não a revisar. O efeito vinculante não alcança toda a Administração nem o Judiciário, não é exclusivo das súmulas e não impede a revisão posterior.",
   "lawRef": "LINDB (Decreto-Lei 4.657/1942), art. 30, caput e parágrafo único"
+ },
+ {
+   "id": "adm-m07-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Segundo a LINDB (Decreto-Lei 4.657/1942), na aplicação de sanções, nas esferas administrativa, controladora ou judicial, serão consideradas:",
+   "options": [
+     "apenas a natureza da infração e o dano causado, sendo vedado considerar atenuantes ou os antecedentes do agente",
+     "a natureza e a gravidade da infração, os danos à administração pública, as circunstâncias agravantes ou atenuantes e os antecedentes do agente",
+     "a natureza e a gravidade da infração, os danos à administração pública, a capacidade econômica do agente e a existência de sanção anterior em outro Poder",
+     "a gravidade da infração e o proveito econômico obtido pelo agente, bem como o nível hierárquico do cargo por ele ocupado",
+     "a natureza da infração e os danos provocados a terceiros, dispensada a análise das circunstâncias agravantes e dos antecedentes do agente"
+   ],
+   "answer": 1,
+   "explanation": "O art. 22, § 2º, determina: \"Na aplicação de sanções, serão consideradas a natureza e a gravidade da infração cometida, os danos que dela provierem para a administração pública, as circunstâncias agravantes ou atenuantes e os antecedentes do agente.\" Por isso a B está certa. A A e a E excluem elementos que a lei manda considerar (atenuantes, antecedentes), e a C e a D incluem critérios que o texto não prevê, como \"capacidade econômica\", \"sanção anterior em outro Poder\", \"proveito econômico\" e \"nível hierárquico do cargo\".",
+   "lawRef": "LINDB (Decreto-Lei 4.657/1942, Lei de Introdução às Normas do Direito Brasileiro), art. 22, § 2º"
+ },
+ {
+   "id": "adm-m07-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Conforme o art. 22, § 3º, da LINDB (Decreto-Lei 4.657/1942), a respeito das sanções já aplicadas ao agente pelo mesmo fato:",
+   "options": [
+     "a primeira sanção aplicada impede a imposição de qualquer outra sanção ao agente, ainda que de natureza diversa",
+     "as sanções de esferas diferentes são independentes, e uma não interfere na dosimetria da outra aplicada depois",
+     "as sanções só serão consideradas se tiverem transitado em julgado ou se tornado definitivas na via administrativa",
+     "serão levadas em conta na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato",
+     "serão levadas em conta na dosimetria de todas as demais sanções, ainda que de natureza distinta ou de fatos diversos"
+   ],
+   "answer": 3,
+   "explanation": "O art. 22, § 3º, dispõe: \"As sanções aplicadas ao agente serão levadas em conta na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato.\" A D reproduz a regra. A E amplia demais (\"natureza distinta\", \"fatos diversos\"), pois a lei exige dois requisitos cumulativos: mesma natureza e mesmo fato. A B nega a compensação na dosimetria, e a A cria uma vedação que o texto não traz. A C acrescenta exigência de trânsito em julgado que não consta do dispositivo.",
+   "lawRef": "LINDB (Decreto-Lei 4.657/1942, Lei de Introdução às Normas do Direito Brasileiro), art. 22, § 3º"
+ },
+ {
+   "id": "adm-m07-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre o que a LINDB (Decreto-Lei 4.657/1942) considera \"orientações gerais\" para fins de revisão da validade de atos, contratos, ajustes, processos ou normas administrativas (art. 24), julgue os itens.\nI. Interpretações e especificações contidas em atos públicos de caráter geral.\nII. Interpretações adotadas por prática administrativa reiterada e de amplo conhecimento público.\nIII. Interpretações contidas em parecer isolado emitido no próprio processo que está sendo revisto.\nIV. Prática administrativa reiterada, ainda que desconhecida do público.",
+   "options": [
+     "Estão corretos apenas os itens I e II.",
+     "Estão corretos apenas os itens I e III.",
+     "Estão corretos apenas os itens II e IV.",
+     "Estão corretos apenas os itens I, II e IV.",
+     "Estão corretos apenas os itens III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 24, parágrafo único, diz: \"Consideram-se orientações gerais as interpretações e especificações contidas em atos públicos de caráter geral [...] e ainda as adotadas por prática administrativa reiterada e de amplo conhecimento público.\" Os itens I e II estão nesse texto. O item III é falso, pois parecer isolado do próprio processo revisto não é ato público de caráter geral nem prática reiterada. O item IV é falso porque a prática reiterada só conta se for \"de amplo conhecimento público\". Assim, só I e II estão corretos (alternativa A).",
+   "lawRef": "LINDB (Decreto-Lei 4.657/1942, Lei de Introdução às Normas do Direito Brasileiro), art. 24, parágrafo único"
+ },
+ {
+   "id": "adm-m07-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Segundo a LINDB (Decreto-Lei 4.657/1942), o compromisso celebrado pela autoridade administrativa com os interessados, previsto no art. 26, buscará solução jurídica ______ com os interesses gerais.",
+   "options": [
+     "razoável, equânime, eficiente e compatível",
+     "proporcional, isonômica, célere e compatível",
+     "proporcional, equânime, econômica e compatível",
+     "legal, impessoal, eficiente e compatível",
+     "proporcional, equânime, eficiente e compatível"
+   ],
+   "answer": 4,
+   "explanation": "O art. 26, § 1º, I, estabelece que o compromisso \"buscará solução jurídica proporcional, equânime, eficiente e compatível com os interesses gerais\". Só a alternativa E traz os quatro adjetivos na forma literal. As demais trocam um ou mais deles: \"razoável\" no lugar de \"proporcional\" (A), \"isonômica\" e \"célere\" (B), \"econômica\" no lugar de \"eficiente\" (C), e \"legal\" e \"impessoal\", que lembram princípios do art. 37 da Constituição mas não são os termos do dispositivo (D).",
+   "lawRef": "LINDB (Decreto-Lei 4.657/1942, Lei de Introdução às Normas do Direito Brasileiro), art. 26, § 1º, inciso I"
+ },
+ {
+   "id": "adm-m07-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre o compromisso processual previsto no art. 27 da LINDB (Decreto-Lei 4.657/1942), assinale a alternativa INCORRETA.",
+   "options": [
+     "A compensação por benefícios indevidos ou prejuízos anormais ou injustos pode ser imposta pela decisão do processo, em qualquer das três esferas.",
+     "Para prevenir ou regular a compensação, poderá ser celebrado compromisso processual entre os envolvidos no processo em que ela é discutida.",
+     "O compromisso processual só pode ser celebrado depois de proferida a decisão sobre a compensação, sendo vedado celebrá-lo para preveni-la.",
+     "A decisão sobre a compensação será motivada, ouvidas previamente as partes sobre seu cabimento, sua forma e, se for o caso, seu valor.",
+     "A decisão do processo, nas esferas administrativa, controladora ou judicial, poderá impor a compensação, e não há obrigação legal de impô-la."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a C. O art. 27, § 2º, dispõe que, \"para prevenir ou regular a compensação, poderá ser celebrado compromisso processual entre os envolvidos\", ou seja, o instrumento serve justamente para prevenir ou regular, e não exige decisão prévia. A A e a E decorrem do caput: a decisão \"poderá impor compensação por benefícios indevidos ou prejuízos anormais ou injustos\", verbo que indica faculdade nas esferas \"administrativa, controladora ou judicial\". A D é o § 1º: \"ouvidas previamente as partes sobre seu cabimento, sua forma e, se for o caso, seu valor\".",
+   "lawRef": "LINDB (Decreto-Lei 4.657/1942, Lei de Introdução às Normas do Direito Brasileiro), art. 27, § 2º, e art. 27, caput e § 1º"
+ },
+ {
+   "id": "adm-m07-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre os limites do compromisso previsto no art. 26, § 1º, da LINDB (Decreto-Lei 4.657/1942), assinale a alternativa INCORRETA.",
+   "options": [
+     "O compromisso pode conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral, se houver relevante interesse geral.",
+     "O compromisso deverá prever com clareza as obrigações das partes, o prazo para seu cumprimento e as sanções aplicáveis em caso de descumprimento.",
+     "O compromisso poderá ser celebrado para eliminar irregularidade, incerteza jurídica ou situação contenciosa, inclusive na expedição de licença.",
+     "O compromisso será celebrado pela autoridade administrativa com os interessados, desde que presentes razões de relevante interesse geral.",
+     "O compromisso poderá ser precedido de consulta pública, quando for o caso, além da oitiva prévia do órgão jurídico."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a A. O art. 26, § 1º, III, diz que o compromisso \"não poderá conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral\", e o relevante interesse geral não afasta essa vedação. A B reproduz o inciso IV: deverá \"prever com clareza as obrigações das partes, o prazo para seu cumprimento e as sanções aplicáveis em caso de descumprimento\". A C, a D e a E vêm do caput: eliminar \"irregularidade, incerteza jurídica ou situação contenciosa\", \"inclusive no caso de expedição de licença\"; celebrar o compromisso \"após oitiva do órgão jurídico e, quando for o caso, após realização de consulta pública\", presentes \"razões de relevante interesse geral\".",
+   "lawRef": "LINDB (Decreto-Lei 4.657/1942, Lei de Introdução às Normas do Direito Brasileiro), art. 26, § 1º, incisos III e IV, e art. 26, caput"
+ },
+ {
+   "id": "adm-m07-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre as esferas de decisão e os objetos alcançados pelos arts. 20 a 27 da LINDB (Decreto-Lei 4.657/1942), julgue os itens.\nI. O art. 20 veda decidir com base em valores jurídicos abstratos, sem considerar as consequências práticas, nas esferas administrativa, controladora e judicial.\nII. O art. 21 exige indicar as consequências da decisão que decretar a invalidação de ato, contrato, ajuste, processo ou norma administrativa.\nIII. O art. 23, ao tratar de interpretação nova sobre norma de conteúdo indeterminado, aplica-se somente às decisões da esfera controladora.\nIV. O art. 27 permite que a decisão do processo, nas esferas administrativa, controladora ou judicial, imponha compensação por benefícios indevidos ou prejuízos anormais ou injustos.",
+   "options": [
+     "Estão corretos apenas os itens I e II.",
+     "Estão corretos apenas os itens I e III.",
+     "Estão corretos apenas os itens II, III e IV.",
+     "Estão corretos apenas os itens III e IV.",
+     "Estão corretos apenas os itens I, II e IV."
+   ],
+   "answer": 4,
+   "explanation": "O item III é falso. O art. 23 refere-se à \"decisão administrativa, controladora ou judicial que estabelecer interpretação ou orientação nova sobre norma de conteúdo indeterminado\", sem limitar-se à esfera controladora. O item I reproduz o art. 20: \"Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão\". O item II é o art. 21: a decisão de invalidação \"deverá indicar de modo expresso suas consequências jurídicas e administrativas\". O item IV é o art. 27, caput: \"poderá impor compensação por benefícios indevidos ou prejuízos anormais ou injustos\". Correta: E.",
+   "lawRef": "LINDB (Decreto-Lei 4.657/1942, Lei de Introdução às Normas do Direito Brasileiro), arts. 20, 21, 23 e 27, caput"
+ },
+ {
+   "id": "adm-m07-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a consulta pública para edição de atos normativos prevista no art. 29, caput e § 1º, da LINDB (Decreto-Lei 4.657/1942), julgue os itens.\nI. A convocação conterá a minuta do ato normativo.\nII. A convocação fixará o prazo e as demais condições da consulta pública, observadas as normas legais e regulamentares específicas, se houver.\nIII. A consulta pública é obrigatória para todo ato normativo de autoridade administrativa, inclusive os de mera organização interna.\nIV. A consulta pública só pode ser realizada no âmbito do Poder Executivo e exclusivamente de forma presencial.",
+   "options": [
+     "Estão corretos apenas os itens I e III.",
+     "Estão corretos apenas os itens II e IV.",
+     "Estão corretos apenas os itens I e II.",
+     "Estão corretos apenas os itens I, II e III.",
+     "Estão corretos apenas os itens III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Estão certos apenas os itens I e II, que reproduzem o art. 29, § 1º: \"A convocação conterá a minuta do ato normativo e fixará o prazo e demais condições da consulta pública, observadas as normas legais e regulamentares específicas, se houver.\" O item III é falso: segundo o caput, a edição de atos normativos, \"salvo os de mera organização interna\", \"poderá ser precedida de consulta pública\", ou seja, é faculdade, e não obrigação. O item IV também é falso: o caput vale \"em qualquer órgão ou Poder\" e fala em consulta \"preferencialmente por meio eletrônico\", sem exigir forma presencial.",
+   "lawRef": "LINDB (Decreto-Lei 4.657/1942, Lei de Introdução às Normas do Direito Brasileiro), art. 29, caput e § 1º"
+ },
+ {
+   "id": "adm-m07-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Complete as lacunas conforme o art. 26, caput, da LINDB (Decreto-Lei 4.657/1942): o compromisso celebrado pela autoridade administrativa com os interessados, observada a ______ aplicável, só produzirá efeitos a partir de sua ______.",
+   "options": [
+     "legislação; assinatura pelas partes",
+     "legislação; publicação oficial",
+     "regulamentação; publicação oficial",
+     "legislação; homologação judicial",
+     "regulamentação; aprovação do órgão jurídico"
+   ],
+   "answer": 1,
+   "explanation": "O art. 26, caput, prevê que a autoridade administrativa poderá celebrar compromisso com os interessados, \"observada a legislação aplicável, o qual só produzirá efeitos a partir de sua publicação oficial\". Logo, a alternativa B está certa. A A erra ao fixar a assinatura como marco dos efeitos, e a D acrescenta homologação judicial que a lei não exige. A C e a E trocam \"legislação\" por \"regulamentação\", e a E ainda cria aprovação do órgão jurídico, quando a lei exige apenas a prévia \"oitiva do órgão jurídico\", que é etapa anterior à celebração.",
+   "lawRef": "LINDB (Decreto-Lei 4.657/1942, Lei de Introdução às Normas do Direito Brasileiro), art. 26, caput"
+ },
+ {
+   "id": "adm-m07-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Complete as lacunas conforme o art. 22 da LINDB (Decreto-Lei 4.657/1942): na interpretação de normas sobre gestão pública, serão considerados os ______ do gestor e as exigências das políticas públicas a seu cargo, ______ dos administrados.",
+   "options": [
+     "obstáculos e dificuldades reais; com prevalência sobre os direitos",
+     "interesses e conveniências; sem prejuízo dos direitos",
+     "recursos orçamentários disponíveis; observados os interesses",
+     "obstáculos e dificuldades reais; sem prejuízo dos direitos",
+     "obstáculos e dificuldades teóricos; independentemente dos direitos"
+   ],
+   "answer": 3,
+   "explanation": "O art. 22, caput, determina: \"Na interpretação de normas sobre gestão pública, serão considerados os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados.\" A D é a única literal. A A inverte a relação ao dar prevalência às dificuldades do gestor, enquanto o texto preserva os direitos dos administrados. A B, a C e a E trocam o objeto considerado (\"interesses e conveniências\", \"recursos orçamentários\", dificuldades \"teóricos\").",
+   "lawRef": "LINDB (Decreto-Lei 4.657/1942, Lei de Introdução às Normas do Direito Brasileiro), art. 22, caput"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O parágrafo único do art. 204 da Constituição Federal diz que é facultado aos Estados e ao Distrito Federal vincular a programa de apoio à inclusão e promoção social até cinco décimos por cento (0,5%) de sua receita tributária líquida, vedada a aplicação desses recursos no pagamento de despesas com pessoal e encargos sociais, serviço da dívida ou qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados. A alternativa A inclui os Municípios, que não são mencionados, e permite gastar com pessoal. A C troca 0,5% por 5% e reduz as vedações. A B contraria o próprio parágrafo único, que dá essa faculdade a Estados e Distrito Federal. A E ignora que a regra geral do art. 167, IV, de vedação de vinculação de receita de impostos comporta exceções previstas na Constituição, entre elas a deste parágrafo único.",
   "lawRef": "Constituição Federal, art. 204, parágrafo único (vinculação de receita a programa de inclusão social); art. 167, IV"
+ },
+ {
+   "id": "cf-m14-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas sobre a seguridade social, previstas no art. 194 da Constituição Federal.\nI. A seguridade social compreende um conjunto integrado de ações de iniciativa exclusiva dos Poderes Públicos, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.\nII. Um dos objetivos da organização da seguridade social é a universalidade da cobertura e do atendimento.\nIII. Um dos objetivos é a irredutibilidade do valor dos benefícios.\nIV. Um dos objetivos é a eqüidade na forma de participação no custeio.\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e III, apenas.",
+     "I e IV, apenas.",
+     "II e III, apenas.",
+     "II, III e IV, apenas.",
+     "Todas as afirmativas estão corretas."
+   ],
+   "answer": 3,
+   "explanation": "O item I está errado: o art. 194, caput, diz que a seguridade social compreende \"um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade\", e não de iniciativa exclusiva dos Poderes Públicos. Estão corretos os objetivos listados no parágrafo único: II (\"universalidade da cobertura e do atendimento\"), IV (\"irredutibilidade do valor dos benefícios\") e V (\"eqüidade na forma de participação no custeio\"), que correspondem aos itens II, III e IV da questão.",
+   "lawRef": "Constituição Federal, art. 194, caput e parágrafo único, I, IV e V (seguridade social e seus objetivos)"
+ },
+ {
+   "id": "cf-m14-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre a pessoa jurídica em débito com o sistema da seguridade social, nos termos do art. 195, § 3º, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "Como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios",
+     "Como estabelecido em lei, poderá contratar com o Poder Público, mas não dele receber benefícios ou incentivos fiscais ou creditícios",
+     "Como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios fiscais, mas poderá receber incentivos creditícios",
+     "Se o débito superar doze meses, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios",
+     "Como estabelecido em lei, não poderá contratar com o Poder Público, mas pode receber benefícios fiscais se garantir o débito"
+   ],
+   "answer": 0,
+   "explanation": "O art. 195, § 3º, dispõe: \"A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios\". As erradas liberam a contratação, liberam os incentivos creditícios, criam um prazo de doze meses que o texto não prevê ou admitem benefícios fiscais mediante garantia do débito, o que o dispositivo não menciona.",
+   "lawRef": "Constituição Federal, art. 195, § 3º (pessoa jurídica em débito com a seguridade social)"
+ },
+ {
+   "id": "cf-m14-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre o orçamento da seguridade social, nos termos do art. 195, §§ 1º e 2º, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social integram o orçamento da União, e a proposta é elaborada de forma integrada pelos órgãos de saúde, previdência e assistência social",
+     "As receitas dos entes federados destinadas à seguridade constam dos respectivos orçamentos, e a proposta é elaborada pelo órgão da previdência social, que gere os recursos das três áreas",
+     "As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade constam dos respectivos orçamentos, e a proposta é elaborada de forma integrada pelos órgãos de saúde, previdência e assistência",
+     "As receitas dos entes federados destinadas à seguridade constam dos respectivos orçamentos, e a proposta é elaborada de forma integrada, conforme as metas e prioridades da lei orçamentária anual",
+     "As receitas dos entes federados destinadas à seguridade constam dos respectivos orçamentos, e a proposta é elaborada de forma integrada, centralizada a gestão dos recursos em um único órgão"
+   ],
+   "answer": 2,
+   "explanation": "O art. 195, § 1º, dispõe que as receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social \"constarão dos respectivos orçamentos, não integrando o orçamento da União\". O § 2º determina que a proposta \"será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos\". Erram as que incluem as receitas no orçamento da União, as que entregam a elaboração a um só órgão ou centralizam a gestão e a que troca a lei de diretrizes orçamentárias pela lei orçamentária anual.",
+   "lawRef": "Constituição Federal, art. 195, §§ 1º e 2º (orçamento da seguridade social)"
+ },
+ {
+   "id": "cf-m14-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre os agentes comunitários de saúde e os agentes de combate às endemias, conforme o art. 198 da Constituição Federal.",
+   "options": [
+     "Os gestores locais do sistema único de saúde poderão admiti-los por meio de processo seletivo público, conforme a natureza e a complexidade de suas atribuições.",
+     "Eles se submetem ao regime jurídico dos servidores nomeados para cargo de provimento efetivo.",
+     "O vencimento desses agentes não será inferior a dois salários mínimos, repassados pela União aos Municípios, aos Estados e ao Distrito Federal.",
+     "Os recursos repassados pela União para pagamento de seu vencimento não serão objeto de inclusão no cálculo do limite de despesa com pessoal.",
+     "É vedada, em qualquer hipótese, a contratação temporária ou terceirizada desses agentes, inclusive em caso de emergência em saúde pública."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a que veda a contratação em qualquer hipótese. O art. 198, § 4º-A, veda a contratação temporária ou terceirizada desses agentes, \"salvo a hipótese de emergência em saúde pública, na forma da lei\". As demais reproduzem o texto: § 4º (\"processo seletivo público\"), § 4º-B (\"regime jurídico dos servidores nomeados para cargo de provimento efetivo\"), § 9º (\"não será inferior a 2 (dois) salários mínimos\") e § 11 (recursos repassados pela União \"não serão objeto de inclusão no cálculo para fins do limite de despesa com pessoal\").",
+   "lawRef": "Constituição Federal, art. 198, §§ 4º, 4º-A, 4º-B, 9º e 11 (agentes comunitários de saúde e agentes de combate às endemias)"
+ },
+ {
+   "id": "cf-m14-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre as diretrizes das ações governamentais na área da assistência social, nos termos do art. 204, caput, I e II, da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "À esfera federal cabem a coordenação e a execução dos programas; às esferas estadual e municipal, apenas a edição das normas gerais",
+     "À esfera federal cabem a coordenação e as normas gerais; às esferas estadual e municipal e às entidades beneficentes e de assistência social, a coordenação e a execução dos programas",
+     "As ações serão realizadas exclusivamente com recursos do orçamento da seguridade social, vedadas outras fontes de financiamento",
+     "A participação da população, por meio de organizações representativas, restringe-se ao controle das ações em todos os níveis, sem alcançar a formulação das políticas",
+     "A execução dos programas cabe exclusivamente aos Estados e Municípios, sendo vedada a execução por entidades beneficentes"
+   ],
+   "answer": 1,
+   "explanation": "O art. 204, I, prevê \"descentralização político-administrativa, cabendo a coordenação e as normas gerais à esfera federal e a coordenação e a execução dos respectivos programas às esferas estadual e municipal, bem como a entidades beneficentes e de assistência social\". O caput admite recursos do orçamento da seguridade social \"além de outras fontes\", e o inciso II prevê participação da população \"na formulação das políticas e no controle das ações em todos os níveis\". Daí os erros das demais: inversão de competências, fonte exclusiva, limitação da participação ao controle e exclusão das entidades beneficentes.",
+   "lawRef": "Constituição Federal, art. 204, caput, I e II (diretrizes da assistência social)"
+ },
+ {
+   "id": "cf-m14-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre a assistência à saúde, conforme o art. 199 da Constituição Federal.",
+   "options": [
+     "A assistência à saúde é livre à iniciativa privada.",
+     "É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, salvo nos casos previstos em lei.",
+     "A lei disporá sobre as condições e os requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para fins de transplante, pesquisa e tratamento.",
+     "A coleta, o processamento e a transfusão de sangue e seus derivados poderão ser comercializados, na forma da lei.",
+     "A lei disporá também sobre a coleta, o processamento e a transfusão de sangue e seus derivados."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que admite comercialização. O art. 199, § 4º, determina que a lei disporá sobre a remoção de órgãos, tecidos e substâncias humanas e sobre \"a coleta, processamento e transfusão de sangue e seus derivados, sendo vedado todo tipo de comercialização\". As demais reproduzem o texto: caput (\"A assistência à saúde é livre à iniciativa privada\") e § 3º (\"É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, salvo nos casos previstos em lei\").",
+   "lawRef": "Constituição Federal, art. 199, caput, §§ 3º e 4º (assistência à saúde e iniciativa privada)"
+ },
+ {
+   "id": "cf-m14-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas sobre as competências do sistema único de saúde, previstas no art. 200 da Constituição Federal.\nI. Compete-lhe executar as ações de vigilância sanitária e epidemiológica, bem como as de saúde do trabalhador.\nII. Compete-lhe ordenar a formação de recursos humanos na área de saúde.\nIII. Compete-lhe participar da formulação da política e da execução das ações de saneamento básico.\nIV. Compete-lhe colaborar na proteção do meio ambiente, excluído o do trabalho.\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e III, apenas.",
+     "I e IV, apenas.",
+     "II, III e IV, apenas.",
+     "III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O item IV está errado: o art. 200, VIII, prevê \"colaborar na proteção do meio ambiente, nele compreendido o do trabalho\". Estão corretos o I (inciso II: \"executar as ações de vigilância sanitária e epidemiológica, bem como as de saúde do trabalhador\"), o II (inciso III: \"ordenar a formação de recursos humanos na área de saúde\") e o III (inciso IV: \"participar da formulação da política e da execução das ações de saneamento básico\").",
+   "lawRef": "Constituição Federal, art. 200, II, III, IV e VIII (competências do sistema único de saúde)"
+ },
+ {
+   "id": "cf-m14-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Considere as afirmativas sobre a previdência social, previstas no art. 201 da Constituição Federal.\nI. A previdência social atenderá, na forma da lei, à cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e idade avançada.\nII. A previdência social atenderá, na forma da lei, à proteção à maternidade, especialmente à gestante.\nIII. A previdência social atenderá, na forma da lei, à proteção ao trabalhador em situação de desemprego, voluntário ou involuntário.\nIV. A previdência social atenderá, na forma da lei, ao salário-família e ao auxílio-reclusão para os dependentes dos segurados de baixa renda.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e III, apenas.",
+     "II, III e IV, apenas.",
+     "I, II e IV, apenas.",
+     "III e IV, apenas.",
+     "Todas as afirmativas estão corretas."
+   ],
+   "answer": 2,
+   "explanation": "O item III está errado: o art. 201, III, fala em \"proteção ao trabalhador em situação de desemprego involuntário\", sem incluir o desemprego voluntário. Estão corretos o I (inciso I: \"cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e idade avançada\"), o II (inciso II: \"proteção à maternidade, especialmente à gestante\") e o IV (inciso IV: \"salário-família e auxílio-reclusão para os dependentes dos segurados de baixa renda\").",
+   "lawRef": "Constituição Federal, art. 201, caput e I a IV (eventos cobertos pela previdência social)"
+ },
+ {
+   "id": "cf-m14-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o regime geral de previdência social, conforme o art. 201, §§ 2º, 6º, 11 e 14, da Constituição Federal.",
+   "options": [
+     "Nenhum benefício que substitua o salário de contribuição ou o rendimento do trabalho do segurado terá valor mensal inferior ao salário mínimo.",
+     "Os ganhos habituais do empregado, a qualquer título, serão incorporados ao salário para efeito de contribuição previdenciária e consequente repercussão em benefícios, nos casos e na forma da lei.",
+     "É vedada a contagem de tempo de contribuição fictício para efeito de concessão dos benefícios previdenciários e de contagem recíproca.",
+     "O reajustamento dos benefícios, para preservar-lhes em caráter permanente o valor real, obedece a critérios definidos em lei.",
+     "A gratificação natalina dos aposentados e pensionistas terá por base a média dos proventos recebidos durante o ano."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a que fala em média dos proventos do ano. O art. 201, § 6º, estabelece que a gratificação natalina \"terá por base o valor dos proventos do mês de dezembro de cada ano\". As demais estão no texto: § 2º (\"valor mensal inferior ao salário mínimo\"), § 11 (\"ganhos habituais do empregado [...] incorporados ao salário para efeito de contribuição previdenciária\"), § 14 (\"vedada a contagem de tempo de contribuição fictício\") e § 4º (reajustamento \"para preservar-lhes, em caráter permanente, o valor real, conforme critérios definidos em lei\").",
+   "lawRef": "Constituição Federal, art. 201, §§ 2º, 4º, 6º, 11 e 14 (regime geral de previdência social)"
+ },
+ {
+   "id": "cf-m14-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre os objetivos da assistência social, nos termos do art. 203 da Constituição Federal, assinale a alternativa correta.",
+   "options": [
+     "A assistência social tem por objetivo o amparo às crianças e adolescentes carentes, desde que inseridos em programa de transferência de renda",
+     "A assistência social tem por objetivo a habilitação e a reabilitação das pessoas portadoras de deficiência e a promoção de sua integração à vida comunitária",
+     "A assistência social tem por objetivo a promoção da integração ao mercado de trabalho, mediante a garantia de emprego aos beneficiários",
+     "A assistência social tem por objetivo a redução da vulnerabilidade socioeconômica apenas de famílias em situação de extrema pobreza",
+     "A assistência social será prestada somente a quem tenha contribuído à seguridade social e tem por objetivo a proteção à família"
+   ],
+   "answer": 1,
+   "explanation": "O art. 203, IV, indica como objetivo \"a habilitação e reabilitação das pessoas portadoras de deficiência e a promoção de sua integração à vida comunitária\". As demais alteram o texto: o inciso II fala em \"amparo às crianças e adolescentes carentes\", sem condição de programa; o inciso III em \"promoção da integração ao mercado de trabalho\", sem garantia de emprego; o inciso VI em \"famílias em situação de pobreza ou de extrema pobreza\"; e o caput diz que a assistência é prestada \"independentemente de contribuição à seguridade social\".",
+   "lawRef": "Constituição Federal, art. 203, caput, II, III, IV e VI (objetivos da assistência social)"
  }
 ];

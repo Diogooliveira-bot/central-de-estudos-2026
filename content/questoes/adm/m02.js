@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "Entre o ente que cria e a entidade criada não há hierarquia, mas vinculação. O art. 19 do Decreto-Lei 200/1967 (lei que organiza a Administração Pública Federal) diz que todo órgão da Administração Federal, direta ou indireta, \"está sujeito à supervisão do Ministro de Estado competente\". O art. 26 diz que, na Administração Indireta, a supervisão visa assegurar a realização dos objetivos da entidade, a harmonia com a política do Governo, a eficiência administrativa e \"a autonomia administrativa, operacional e financeira da entidade\". É o controle finalístico ou tutela, que só existe nos limites previstos em lei. A autarquia não age por delegação: a competência é dela, recebida por lei.",
   "lawRef": "Decreto-Lei 200/1967 (lei que organiza a Administração Pública Federal), arts. 19 e 26 (supervisão ministerial)"
+ },
+ {
+   "id": "adm-m02-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o conceito de autarquia no art. 5º, I, do Decreto-Lei 200/1967 (Organização da Administração Federal), considere:\n\nI. É o serviço autônomo, criado por lei.\nII. É dotada de personalidade jurídica de direito privado, com capital exclusivo da União.\nIII. Destina-se a executar atividades típicas da Administração Pública, que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada.\n\nEstá(ão) correta(s):",
+   "options": [
+     "I, apenas.",
+     "I e III, apenas.",
+     "II, apenas.",
+     "II e III, apenas.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "O art. 5º, I, do Decreto-Lei 200/1967 (Organização da Administração Federal) define autarquia como \"o serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da Administração Pública, que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada\". Os itens I e III reproduzem o texto. O item II erra: a personalidade de direito privado e o \"capital exclusivo da União\" são características da empresa pública, descrita no inciso II do mesmo artigo, e não da autarquia.",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), art. 5º, I"
+ },
+ {
+   "id": "adm-m02-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 5º, III e § 1º, do Decreto-Lei 200/1967 (Organização da Administração Federal), quando a atividade explorada pela sociedade de economia mista for submetida a regime de monopólio estatal:",
+   "options": [
+     "a entidade passa a ser empresa pública, com capital exclusivo da União",
+     "a maioria acionária caberá à União ou a entidade da Administração Indireta, como na regra geral",
+     "a União poderá alienar a maioria das ações, desde que mantenha ações de classe especial",
+     "a maioria acionária caberá apenas à União, em caráter permanente",
+     "a entidade fica dispensada da forma de sociedade anônima, podendo adotar outra forma admitida em direito"
+   ],
+   "answer": 3,
+   "explanation": "O art. 5º, III, do Decreto-Lei 200/1967 (Organização da Administração Federal) define a sociedade de economia mista como entidade de direito privado, criada por lei para a exploração de atividade econômica, \"sob a forma de sociedade anônima, cujas ações com direito a voto pertençam em sua maioria à União ou a entidade da Administração Indireta\". O § 1º traz a exceção: quando a atividade for submetida a regime de monopólio estatal, \"a maioria acionária caberá apenas à União, em caráter permanente\". Por isso erra a alternativa que mantém a regra geral (que admite entidade da Administração Indireta) e as que preveem alienação da maioria ou outra forma societária: o texto exige sociedade anônima e maioria permanente da União.",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), art. 5º, III e § 1º"
+ },
+ {
+   "id": "adm-m02-autoral-13",
+   "origem": "autoral-ia",
+   "q": "De acordo com o art. 5º, § 3º, do Decreto-Lei 200/1967 (Organização da Administração Federal), as fundações públicas adquirem personalidade jurídica com a inscrição da escritura pública de sua constituição no:",
+   "options": [
+     "Registro Civil de Pessoas Jurídicas, não se lhes aplicando as demais disposições do Código Civil concernentes às fundações",
+     "Registro Público de Empresas Mercantis, aplicando-se a elas todas as normas do Código Civil sobre fundações",
+     "Diário Oficial da União, por ato do Ministro de Estado a cuja área de competência esteja vinculada a entidade, não se lhes aplicando o Código Civil",
+     "Cartório de Registro de Títulos e Documentos, dispensada a escritura pública, não se lhes aplicando o Código Civil",
+     "Registro Civil de Pessoas Jurídicas, aplicando-se integralmente a elas as disposições do Código Civil sobre as fundações privadas"
+   ],
+   "answer": 0,
+   "explanation": "O art. 5º, § 3º, do Decreto-Lei 200/1967 (Organização da Administração Federal) diz que as entidades de que trata o inciso IV (fundações públicas) \"adquirem personalidade jurídica com a inscrição da escritura pública de sua constituição no Registro Civil de Pessoas Jurídicas, não se lhes aplicando as demais disposições do Código Civil concernentes às fundações\". As alternativas erram ao trocar o registro (empresas mercantis, títulos e documentos), ao exigir publicação no Diário Oficial no lugar do registro e ao dizer que o Código Civil se aplica às fundações públicas, quando o texto afasta essa aplicação.",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), art. 5º, § 3º"
+ },
+ {
+   "id": "adm-m02-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a descentralização, nos termos do art. 10 do Decreto-Lei 200/1967 (Organização da Administração Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "Dentro dos quadros da Administração Federal, distinguindo-se claramente o nível de direção do de execução.",
+     "Da Administração Federal para a das unidades federadas, quando estejam devidamente aparelhadas e mediante convênio.",
+     "Da Administração Federal para a órbita privada, mediante contratos ou concessões.",
+     "Compete à estrutura central de direção o estabelecimento das normas, critérios, programas e princípios que os serviços de execução devem respeitar.",
+     "Da Administração Federal para a órbita privada, mediante convênios, dispensados os contratos e as concessões."
+   ],
+   "answer": 4,
+   "explanation": "O art. 10, § 1º, do Decreto-Lei 200/1967 (Organização da Administração Federal) estabelece que a descentralização será posta em prática \"dentro dos quadros da Administração Federal, distinguindo-se claramente o nível de direção do de execução\" (a); \"da Administração Federal para a das unidades federadas, quando estejam devidamente aparelhadas e mediante convênio\" (b); e \"da Administração Federal para a órbita privada, mediante contratos ou concessões\" (c). A alternativa incorreta troca o instrumento do plano (c): para a órbita privada o texto fala em \"contratos ou concessões\", e o convênio aparece no plano das unidades federadas. A alternativa sobre as normas e critérios reproduz o art. 10, § 4º: \"compete à estrutura central de direção o estabelecimento das normas, critérios, programas e princípios, que os serviços responsáveis pela execução são obrigados a respeitar\".",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), art. 10, § 1º, a, b e c, e § 4º"
+ },
+ {
+   "id": "adm-m02-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 25 do Decreto-Lei 200/1967 (Organização da Administração Federal), a supervisão ministerial tem por principal objetivo, na área de competência do Ministro de Estado, entre outros pontos. Considere:\n\nI. Proteger a administração dos órgãos supervisionados contra interferências e pressões ilegítimas.\nII. Acompanhar os custos globais dos programas setoriais do Governo, a fim de alcançar uma prestação econômica de serviços.\nIII. Transmitir ao Tribunal de Contas, sem prejuízo da fiscalização deste, informes relativos à administração financeira e patrimonial dos órgãos do Ministério.\nIV. Avaliar o comportamento administrativo dos órgãos supervisionados e diligenciar para que estejam confiados a dirigentes indicados pelo Presidente da República.\n\nEstão corretos:",
+   "options": [
+     "I e II, apenas.",
+     "II e IV, apenas.",
+     "I, II e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 25 do Decreto-Lei 200/1967 (Organização da Administração Federal) lista como objetivos da supervisão ministerial, entre outros: VI, \"proteger a administração dos órgãos supervisionados contra interferências e pressões ilegítimas\"; IX, \"acompanhar os custos globais dos programas setoriais do Govêrno, a fim de alcançar uma prestação econômica de serviços\"; e XI, \"transmitir ao Tribunal de Contas, sem prejuízo da fiscalização deste, informes relativos à administração financeira e patrimonial dos órgãos do Ministério\". O item IV erra: o inciso V manda \"avaliar o comportamento administrativo dos órgãos supervisionados e diligenciar no sentido de que estejam confiados a dirigentes capacitados\", e não a dirigentes indicados pelo Presidente.",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), art. 25, V, VI, IX e XI"
+ },
+ {
+   "id": "adm-m02-autoral-16",
+   "origem": "autoral-ia",
+   "q": "O art. 27, parágrafo único, do Decreto-Lei 200/1967 (Organização da Administração Federal) trata das empresas públicas e das sociedades de economia mista. Segundo o dispositivo, assegurar-se-á a essas entidades:",
+   "options": [
+     "regime de funcionamento idêntico ao das autarquias, cabendo-lhes ajustar-se ao plano geral do Governo",
+     "condições de funcionamento idênticas às do setor privado, dispensada a supervisão ministerial",
+     "autonomia plena em relação ao Ministério, ficando sujeitas apenas ao controle do Tribunal de Contas",
+     "condições de funcionamento idênticas às do setor privado, dispensado o ajuste ao plano geral do Governo",
+     "condições de funcionamento idênticas às do setor privado, sob a supervisão ministerial, devendo ajustar-se ao plano geral do Governo"
+   ],
+   "answer": 4,
+   "explanation": "O art. 27, parágrafo único, do Decreto-Lei 200/1967 (Organização da Administração Federal) diz: \"Assegurar-se-á às emprêsas públicas e às sociedades de economia mista condições de funcionamento idênticas às do setor privado cabendo a essas entidades, sob a supervisão ministerial, ajustar-se ao plano geral do Govêrno\". A correta combina os três elementos: funcionamento igual ao do setor privado, supervisão ministerial mantida e ajuste ao plano geral. As demais erram ao equiparar essas entidades às autarquias, ao dispensar a supervisão, ao dispensar o ajuste ao plano de governo ou ao falar em autonomia plena.",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), art. 27, parágrafo único"
+ },
+ {
+   "id": "adm-m02-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 28 do Decreto-Lei 200/1967 (Organização da Administração Federal), a entidade da Administração Indireta deverá estar habilitada a, entre outras coisas:\n\nI. Prestar contas da sua gestão, pela forma e nos prazos estipulados em cada caso.\nII. Prestar informações solicitadas pelo Congresso Nacional diretamente a este, dispensada a intermediação do Ministro de Estado.\nIII. Evidenciar os resultados positivos ou negativos de seus trabalhos, indicando suas causas e justificando as medidas postas em prática ou cuja adoção se impuser, no interesse do Serviço Público.\n\nEstá(ão) correta(s):",
+   "options": [
+     "I, apenas.",
+     "I e III, apenas.",
+     "II, apenas.",
+     "II e III, apenas.",
+     "I, II e III."
+   ],
+   "answer": 1,
+   "explanation": "O art. 28 do Decreto-Lei 200/1967 (Organização da Administração Federal) dispõe que a entidade da Administração Indireta deverá estar habilitada a: I, \"prestar contas da sua gestão, pela forma e nos prazos estipulados em cada caso\"; II, \"prestar a qualquer momento, por intermédio do Ministro de Estado, as informações solicitadas pelo Congresso Nacional\"; III, \"evidenciar os resultados positivos ou negativos de seus trabalhos, indicando suas causas e justificando as medidas postas em prática ou cuja adoção se impuser, no interêsse do Serviço Público\". O item II da questão erra ao dispensar o Ministro: as informações ao Congresso são prestadas \"por intermédio do Ministro de Estado\". Estão certos os itens I e III.",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), art. 28, I a III"
+ },
+ {
+   "id": "adm-m02-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O art. 173, § 1º, da Constituição Federal determina que a lei estabelecerá o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias que explorem atividade econômica de produção ou comercialização de bens ou de prestação de serviços. Assinale a alternativa que NÃO corresponde a um dos temas que a lei deve disciplinar.",
+   "options": [
+     "A sua função social e as formas de fiscalização pelo Estado e pela sociedade.",
+     "A constituição e o funcionamento dos conselhos de administração e fiscal, com a participação de acionistas minoritários.",
+     "Os privilégios fiscais que não sejam extensivos às empresas do setor privado.",
+     "Os mandatos, a avaliação de desempenho e a responsabilidade dos administradores.",
+     "A licitação e a contratação de obras, serviços, compras e alienações, observados os princípios da administração pública."
+   ],
+   "answer": 2,
+   "explanation": "O art. 173, § 1º, da Constituição Federal lista, como matérias do estatuto jurídico dessas entidades: I, \"sua função social e formas de fiscalização pelo Estado e pela sociedade\"; II, a sujeição ao regime próprio das empresas privadas; III, \"licitação e contratação de obras, serviços, compras e alienações, observados os princípios da administração pública\"; IV, \"a constituição e o funcionamento dos conselhos de administração e fiscal, com a participação de acionistas minoritários\"; V, \"os mandatos, a avaliação de desempenho e a responsabilidade dos administradores\". Privilégios fiscais não estão no rol; ao contrário, o § 2º diz que elas \"não poderão gozar de privilégios fiscais não extensivos às do setor privado\".",
+   "lawRef": "Constituição Federal, art. 173, § 1º, I a V, e § 2º"
+ },
+ {
+   "id": "adm-m02-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 37, § 9º, da Constituição Federal, o teto remuneratório do inciso XI aplica-se às empresas públicas e às sociedades de economia mista, e suas subsidiárias:",
+   "options": [
+     "que receberem recursos da União, dos Estados, do Distrito Federal ou dos Municípios para pagamento de despesas de pessoal ou de custeio em geral",
+     "que explorarem atividade econômica em regime de monopólio estatal, independentemente do recebimento de recursos públicos de qualquer natureza",
+     "que forem controladas pela União, ainda que não recebam recursos públicos para pagamento de pessoal ou de custeio",
+     "que receberem recursos públicos para realizar investimentos e adquirir bens de capital, excluídas as despesas de custeio",
+     "que prestarem serviços públicos, ainda que sejam integralmente custeadas por receitas próprias e tarifas"
+   ],
+   "answer": 0,
+   "explanation": "O art. 37, § 9º, da Constituição Federal diz: \"O disposto no inciso XI aplica-se às empresas públicas e às sociedades de economia mista, e suas subsidiárias, que receberem recursos da União, dos Estados, do Distrito Federal ou dos Municípios para pagamento de despesas de pessoal ou de custeio em geral\". O critério, portanto, é o recebimento de recursos para pessoal ou custeio em geral. Erram as alternativas que usam outros critérios: monopólio, simples controle estatal, recursos só para investimento (\"bens de capital\") ou prestação de serviço público com receitas próprias.",
+   "lawRef": "Constituição Federal, art. 37, § 9º, c/c inciso XI"
+ },
+ {
+   "id": "adm-m02-autoral-20",
+   "origem": "autoral-ia",
+   "q": "O art. 37, XXII, da Constituição Federal trata das administrações tributárias. Segundo o dispositivo, elas, como atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas:",
+   "options": [
+     "terão autonomia financeira e orçamentária própria, e atuarão de forma independente em cada ente federativo",
+     "serão exercidas por servidores de carreiras específicas da União, e os demais entes poderão delegar-lhes a fiscalização, mediante convênio",
+     "terão recursos prioritários e atuarão de forma integrada, sendo vedado o compartilhamento de cadastros e informações fiscais por força do sigilo",
+     "terão recursos prioritários e atuarão de forma integrada, inclusive com compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio",
+     "terão precedência sobre os demais setores da administração, e atuarão de forma integrada apenas no âmbito da mesma esfera federativa"
+   ],
+   "answer": 3,
+   "explanation": "O art. 37, XXII, da Constituição Federal diz que \"as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas, terão recursos prioritários para a realização de suas atividades e atuarão de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio\". Assim, o dispositivo prevê recursos prioritários e atuação integrada com compartilhamento (e não vedação), alcançando todos os entes federativos, e não fala em autonomia financeira própria nem em precedência sobre outros setores.",
+   "lawRef": "Constituição Federal, art. 37, XXII"
  }
 ];

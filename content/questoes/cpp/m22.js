@@ -290,16 +290,16 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m22-autoral-20",
    "origem": "autoral-ia",
-   "q": "De acordo com o art. 5º, LXX, da Constituição Federal, o mandado de segurança coletivo pode ser impetrado por:",
+   "q": "Julgando procedente a revisão criminal, de acordo com os arts. 626 e 627 do Código de Processo Penal, assinale a alternativa correta.",
    "options": [
-     "partido político com representação na Assembleia Legislativa de qualquer Estado, ou entidade de classe com mais de cinco anos de existência, em defesa do interesse público primário e dos direitos difusos e coletivos em geral, de forma ampla e irrestrita.",
-     "organização sindical, entidade de classe ou associação, independentemente do tempo de constituição, em defesa de interesses difusos.",
-     "qualquer cidadão, em defesa do patrimônio público, ficando isento de custas judiciais e do ônus da sucumbência.",
-     "partido político com representação no Congresso Nacional, ou organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados.",
-     "partido político com representação no Congresso Nacional, ou associação funcionando há pelo menos dois anos, em defesa de interesses difusos."
+     "O tribunal poderá alterar a classificação da infração e absolver o réu, mas não poderá anular o processo nem modificar a pena imposta.",
+     "O tribunal poderá modificar a pena, inclusive para agravá-la, quando houver recurso do Ministério Público contra a decisão revista.",
+     "A absolvição não restabelece os direitos perdidos em virtude da condenação, os quais dependem de ação própria no juízo cível.",
+     "O tribunal poderá absolver o réu, modificar a pena ou anular o processo, sem que possa, de qualquer maneira, agravar a pena imposta pela decisão revista.",
+     "Absolvido o réu, o restabelecimento dos direitos perdidos dependerá de pedido expresso, ficando o tribunal impedido de impor medida de segurança."
    ],
    "answer": 3,
-   "explanation": "O art. 5º, LXX, da Constituição prevê que o mandado de segurança coletivo pode ser impetrado por “a) partido político com representação no Congresso Nacional; b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados”. A alternativa C descreve a ação popular (inciso LXXIII), e as demais alteram o âmbito de representação do partido, o tempo de funcionamento ou o objeto da defesa.",
-   "lawRef": "Constituição da República Federativa do Brasil de 1988, art. 5º, LXX, “a” e “b”"
+   "explanation": "O art. 626 estabelece que, julgada procedente a revisão, o tribunal “poderá alterar a classificação da infração, absolver o réu, modificar a pena ou anular o processo”, e o parágrafo único veda o agravamento: “não poderá ser agravada a pena imposta pela decisão revista”. Pelo art. 627, “a absolvição implicará o restabelecimento de todos os direitos perdidos em virtude da condenação, devendo o tribunal, se for caso, impor a medida de segurança cabível”. As demais alternativas contrariam esses dispositivos.",
+   "lawRef": "Decreto-Lei 3.689/1941 (Código de Processo Penal), art. 626, caput e parágrafo único; art. 627"
  }
 ];

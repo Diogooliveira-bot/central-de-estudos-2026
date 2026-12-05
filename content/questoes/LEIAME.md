@@ -57,3 +57,9 @@ Cada um dos 22 módulos de `cpp` tem 20 questões: as 10 autorais originais e 10
 
 ## Direito Processual Civil — série de letra da lei (dez/2026)
 Cada um dos 20 módulos de `cpc` tem 20 questões: as 10 autorais originais e 10 de letra da lei (ids `cpc-mNN-autoral-11` a `-20`), nível médio, sem jurisprudência nem doutrina. Ficaram de fora os trechos do CPC alterados pela Lei 15.484/2026 e dispositivos com notas de ADI/ADPF.
+
+## Direito Administrativo — série de letra da lei (dez/2026)
+Os módulos 1 a 20 de `adm` têm 20 questões: as 10 autorais originais e 10 de letra da lei (ids `adm-mNN-autoral-11` a `-20`), nível médio, sem jurisprudência nem doutrina. Os módulos 21 e 22 (AMC e regime municipal) ficaram de fora por não terem texto oficial de referência. Evitados dispositivos revogados, vetados, suspensos ou com nota de ADI.
+
+## Direito Constitucional — série de letra da lei (dez/2026)
+Cada um dos 15 módulos de `cf` tem 20 questões: as 10 autorais originais e 10 de letra da lei (ids `cf-mNN-autoral-11` a `-20`), nível médio, sem jurisprudência nem doutrina, conferidas contra o texto compilado da Constituição e as leis do módulo 12. Evitados pontos alterados pelas emendas mais recentes (EC 142/2026 e outras com nota de vigência).

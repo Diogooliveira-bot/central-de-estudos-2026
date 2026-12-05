@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "A publicidade é a regra, mas não é absoluta. O art. 5º, XXXIII, da Constituição Federal garante o direito de receber dos órgãos públicos informações de interesse particular ou coletivo, \"ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado\"; o art. 5º, X, protege a intimidade e a vida privada. A Lei 12.527/2011 (Lei de Acesso à Informação) regulamenta esse direito para toda a Administração, direta e indireta. A doutrina trata a publicação como requisito de eficácia, e não de validade. E o STF (Tema 483) considera legítima a divulgação, inclusive na internet, do nome dos servidores e do valor de seus vencimentos.",
   "lawRef": "Constituição Federal, art. 37, caput, e art. 5º, X e XXXIII; Lei 12.527/2011 (Lei de Acesso à Informação); STF, Tema 483 da repercussão geral"
+ },
+ {
+   "id": "adm-m01-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Segundo a Lei 9.784/1999 (Lei do Processo Administrativo Federal), nos processos administrativos serão observados, entre outros, os critérios de atendimento a fins de interesse geral, vedada a renúncia total ou parcial de poderes ou competências, salvo:",
+   "options": [
+     "ato motivado do superior hierárquico",
+     "parecer favorável do órgão de consultoria jurídica",
+     "autorização em lei",
+     "previsão em regimento interno do órgão",
+     "concordância expressa dos interessados"
+   ],
+   "answer": 2,
+   "explanation": "O art. 2º, parágrafo único, II, da Lei 9.784/1999 (Lei do Processo Administrativo Federal) manda observar, nos processos administrativos, o \"atendimento a fins de interesse geral, vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei\". Só a lei pode autorizar a renúncia, porque as competências são conferidas pelo ordenamento e não pertencem ao agente. Ato do superior, parecer jurídico, regimento interno ou concordância dos interessados não substituem a lei, e por isso as demais alternativas, que trazem outras formas de autorização, estão erradas.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 2º, parágrafo único, II"
+ },
+ {
+   "id": "adm-m01-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 2º, parágrafo único, da Lei 9.784/1999 (Lei do Processo Administrativo Federal), nos processos administrativos serão observados, entre outros, os critérios a seguir. Considere:\n\nI. Objetividade no atendimento do interesse público, vedada a promoção pessoal de agentes ou autoridades.\nII. Atuação segundo padrões éticos de probidade, decoro e boa-fé.\nIII. Divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas em regulamento.\nIV. Indicação dos pressupostos de fato e de direito que determinarem a decisão.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e IV, apenas.",
+     "I, II e III, apenas.",
+     "II, III e IV, apenas.",
+     "I e III, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "Os itens I, II e IV reproduzem o art. 2º, parágrafo único, III, IV e VII, da Lei 9.784/1999 (Lei do Processo Administrativo Federal): \"objetividade no atendimento do interesse público, vedada a promoção pessoal de agentes ou autoridades\", \"atuação segundo padrões éticos de probidade, decoro e boa-fé\" e \"indicação dos pressupostos de fato e de direito que determinarem a decisão\". O item III está errado: o inciso V prevê \"divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas na Constituição\", e não em regulamento.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 2º, parágrafo único, III, IV, V e VII"
+ },
+ {
+   "id": "adm-m01-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre os princípios que o art. 5º da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) manda observar na aplicação da Lei, assinale a alternativa INCORRETA.",
+   "options": [
+     "Constam do rol o princípio do planejamento e o da segregação de funções.",
+     "Constam do rol o princípio da competitividade e o da celeridade.",
+     "O dispositivo manda observar também as disposições da Lei de Introdução às Normas do Direito Brasileiro (Decreto-Lei 4.657/1942).",
+     "Constam do rol o princípio da vinculação ao edital e o do julgamento objetivo.",
+     "Constam do rol o princípio da hierarquia e o da especialidade."
+   ],
+   "answer": 4,
+   "explanation": "O art. 5º da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) determina que, na aplicação da Lei, \"serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável\". Hierarquia e especialidade não constam do rol, por isso a alternativa E é a incorreta. As demais reproduzem o texto, inclusive a remissão ao Decreto-Lei nº 4.657, de 4 de setembro de 1942.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 5º"
+ },
+ {
+   "id": "adm-m01-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a delegação de competência na Administração Federal, nos termos do Decreto-Lei 200/1967 (Organização da Administração Federal), é correto afirmar que:",
+   "options": [
+     "é facultada apenas ao Presidente da República, sendo vedada aos Ministros de Estado e às demais autoridades",
+     "o ato de delegação indicará com precisão a autoridade delegante, a autoridade delegada e as atribuições objeto de delegação",
+     "dispensa regulamento, bastando a vontade da autoridade delegante para que a autoridade delegada pratique os atos em seu nome",
+     "é utilizada como instrumento de centralização, a fim de que as decisões fiquem próximas da cúpula da Administração Federal",
+     "retira da autoridade delegante todo e qualquer controle sobre os atos que forem praticados pela autoridade delegada"
+   ],
+   "answer": 1,
+   "explanation": "O art. 12, parágrafo único, do Decreto-Lei 200/1967 (Organização da Administração Federal) dispõe: \"O ato de delegação indicará com precisão a autoridade delegante, a autoridade delegada e as atribuições objeto de delegação\". Quanto às demais: o caput do art. 12 faculta a delegação \"ao Presidente da República, aos Ministros de Estado e, em geral, às autoridades da Administração Federal\", \"conforme se dispuser em regulamento\"; o art. 11 diz que a delegação é \"instrumento de descentralização administrativa\", para situar as decisões \"na proximidade dos fatos, pessoas ou problemas a atender\"; e o art. 13 determina que o controle exerça-se \"em todos os níveis e em todos os órgãos\".",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), arts. 11, 12 e parágrafo único"
+ },
+ {
+   "id": "adm-m01-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre os atos de improbidade administrativa que atentam contra os princípios da administração pública, previstos no art. 11 da Lei 8.429/1992 (Lei de Improbidade Administrativa), na redação dada pela Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa), considere:\n\nI. Constitui ato de improbidade desse tipo a ação ou omissão dolosa ou culposa que viole os deveres de honestidade, de imparcialidade e de legalidade.\nII. Negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei.\nIII. Deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades.\nIV. Frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de procedimento licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de terceiros.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e IV, apenas.",
+     "I e III, apenas.",
+     "I, II, III e IV.",
+     "II, III e IV, apenas.",
+     "II e IV, apenas."
+   ],
+   "answer": 3,
+   "explanation": "O art. 11 da Lei 8.429/1992 (Lei de Improbidade Administrativa) exige \"ação ou omissão dolosa\": o item I erra ao incluir a conduta culposa, pois o dispositivo diz que constitui improbidade \"a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade\". Os itens II, III e IV reproduzem incisos do mesmo artigo: \"negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei\" (item II, inciso IV), \"deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades\" (item III, inciso VI) e a frustração do caráter concorrencial de concurso, chamamento ou licitação (item IV, inciso V).",
+   "lawRef": "Lei 8.429/1992 (Lei de Improbidade Administrativa), art. 11, caput e incisos IV, V e VI, na redação da Lei 14.230/2021 (lei que alterou a Lei de Improbidade Administrativa)"
+ },
+ {
+   "id": "adm-m01-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre os critérios a serem observados nos processos administrativos, segundo o art. 2º, parágrafo único, da Lei 9.784/1999 (Lei do Processo Administrativo Federal), considere:\n\nI. Proibição de cobrança de despesas processuais, ressalvadas as previstas em lei.\nII. Impulsão do processo administrativo apenas a requerimento do interessado, vedada a atuação de ofício.\nIII. Adoção de formas simples, suficientes para propiciar adequado grau de certeza, segurança e respeito aos direitos dos administrados.\nIV. Garantia dos direitos à comunicação, à apresentação de alegações finais, à produção de provas e à interposição de recursos em todo processo, ainda que dele não possam resultar sanções nem haja litígio.\n\nEstão corretos:",
+   "options": [
+     "I, apenas.",
+     "I e III, apenas.",
+     "II e IV, apenas.",
+     "I, III e IV, apenas.",
+     "II, III e IV, apenas."
+   ],
+   "answer": 1,
+   "explanation": "O art. 2º, parágrafo único, da Lei 9.784/1999 (Lei do Processo Administrativo Federal) prevê: XI, \"proibição de cobrança de despesas processuais, ressalvadas as previstas em lei\" (item I correto); IX, \"adoção de formas simples, suficientes para propiciar adequado grau de certeza, segurança e respeito aos direitos dos administrados\" (item III correto). O item II erra: o inciso XII prevê \"impulsão, de ofício, do processo administrativo, sem prejuízo da atuação dos interessados\". O item IV erra: o inciso X garante esses direitos \"nos processos de que possam resultar sanções e nas situações de litígio\", e não em todo processo.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 2º, parágrafo único, IX, X, XI e XII"
+ },
+ {
+   "id": "adm-m01-autoral-17",
+   "origem": "autoral-ia",
+   "q": "O art. 6º do Decreto-Lei 200/1967 (Organização da Administração Federal) enumera os princípios fundamentais a que obedecerão as atividades da Administração Federal. Assinale a alternativa que NÃO corresponde a um desses princípios.",
+   "options": [
+     "Supervisão ministerial",
+     "Delegação de competência",
+     "Coordenação",
+     "Descentralização",
+     "Planejamento"
+   ],
+   "answer": 0,
+   "explanation": "O art. 6º do Decreto-Lei 200/1967 (Organização da Administração Federal) diz que \"as atividades da Administração Federal obedecerão aos seguintes princípios fundamentais\": I, planejamento; II, coordenação; III, descentralização; IV, delegação de competência; V, controle. A supervisão ministerial é tratada em outro ponto do decreto (Título IV, art. 19 e seguintes) e não consta do rol do art. 6º; por isso é a alternativa que não corresponde a um princípio fundamental. As demais constam literalmente do artigo.",
+   "lawRef": "Decreto-Lei 200/1967 (Organização da Administração Federal), art. 6º, I a V"
+ },
+ {
+   "id": "adm-m01-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O art. 37, § 2º, da Constituição Federal prevê a consequência da inobservância do disposto nos incisos II e III do mesmo artigo, que tratam da exigência de concurso público e do prazo de validade do concurso. Essa consequência é:",
+   "options": [
+     "a anulabilidade do ato, que pode ser convalidado, e a punição da autoridade responsável",
+     "a nulidade do ato, afastada a punição da autoridade quando houver boa-fé",
+     "a nulidade do ato e a responsabilização do agente beneficiado, na forma da lei",
+     "a nulidade do ato e a punição da autoridade responsável, nos termos da lei",
+     "a suspensão do ato até ratificação legislativa, sem prejuízo da punição da autoridade"
+   ],
+   "answer": 3,
+   "explanation": "O art. 37, § 2º, da Constituição Federal estabelece: \"A não observância do disposto nos incisos II e III implicará a nulidade do ato e a punição da autoridade responsável, nos termos da lei\". A consequência é a nulidade (não mera anulabilidade, nem suspensão) e a punição recai sobre a \"autoridade responsável\", e não sobre o beneficiado. O dispositivo também não prevê afastamento da punição por boa-fé nem ratificação pelo Legislativo; as demais alternativas acrescentam condições que o texto não contém.",
+   "lawRef": "Constituição Federal, art. 37, § 2º, c/c incisos II e III"
+ },
+ {
+   "id": "adm-m01-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa em que TODOS os princípios indicados constam expressamente do caput do art. 2º da Lei 9.784/1999 (Lei do Processo Administrativo Federal).",
+   "options": [
+     "legalidade, publicidade, motivação, razoabilidade e eficiência",
+     "finalidade, impessoalidade, proporcionalidade, contraditório e interesse público",
+     "moralidade, ampla defesa, segurança jurídica, economicidade e eficiência",
+     "legalidade, finalidade, oficialidade, razoabilidade e moralidade",
+     "finalidade, motivação, proporcionalidade, contraditório e segurança jurídica"
+   ],
+   "answer": 4,
+   "explanation": "O caput do art. 2º da Lei 9.784/1999 (Lei do Processo Administrativo Federal) diz que a Administração Pública obedecerá, \"dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência\". A publicidade e a impessoalidade, embora estejam no art. 37 da Constituição, não aparecem nesse rol (a lei fala em \"divulgação oficial\" e em \"objetividade\" no parágrafo único). Também não constam \"economicidade\" nem \"oficialidade\". Só a última alternativa reúne exclusivamente princípios do rol.",
+   "lawRef": "Lei 9.784/1999 (Lei do Processo Administrativo Federal), art. 2º, caput"
+ },
+ {
+   "id": "adm-m01-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 37, § 7º, da Constituição Federal, quanto ao ocupante de cargo ou emprego cuja função possibilite o acesso a informações privilegiadas, é correto afirmar:",
+   "options": [
+     "Lei complementar disporá sobre os requisitos e as restrições aplicáveis ao ocupante de cargo efetivo da administração direta que tenha acesso a informações sigilosas.",
+     "Cada órgão disporá em regulamento próprio sobre os requisitos e as restrições aplicáveis aos seus agentes, dispensada a edição de lei.",
+     "A lei disporá sobre os requisitos e as restrições ao ocupante de cargo ou emprego da administração direta e indireta que possibilite o acesso a informações privilegiadas.",
+     "A lei disporá sobre as restrições aplicáveis apenas ao ocupante de cargo em comissão da administração direta, excluídos os empregados públicos.",
+     "A Constituição veda, por si só, que o agente exerça atividade privada nos dois anos seguintes ao desligamento do cargo ou emprego."
+   ],
+   "answer": 2,
+   "explanation": "O art. 37, § 7º, da Constituição Federal dispõe: \"A lei disporá sobre os requisitos e as restrições ao ocupante de cargo ou emprego da administração direta e indireta que possibilite o acesso a informações privilegiadas\". O dispositivo exige lei (não regulamento de cada órgão nem, necessariamente, lei complementar), alcança \"cargo ou emprego\" da administração \"direta e indireta\" (e não só cargos efetivos ou em comissão da direta) e não fixa por si mesmo nenhum prazo de afastamento: apenas remete à lei os requisitos e as restrições.",
+   "lawRef": "Constituição Federal, art. 37, § 7º"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 21 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) diz que a Administração \"poderá convocar, com antecedência mínima de 8 (oito) dias úteis, audiência pública, presencial ou a distância, na forma eletrônica\", com disponibilização prévia de informações pertinentes, inclusive o ETP e elementos do edital, e possibilidade de manifestação de todos os interessados. Assim, a audiência é facultativa (a obrigatoriedade por valor era regra da lei anterior, erro da B), pode ser eletrônica (erro da C) e tem prazo legal mínimo de 8 dias úteis (erro da A). O parágrafo único diz que a Administração também \"poderá submeter a licitação a prévia consulta pública\", na qual os interessados formulam sugestões no prazo fixado; é instrumento diferente, sem o prazo de 5 dias úteis afirmado na E.",
   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 21, caput e parágrafo único (audiência e consulta pública)"
+ },
+ {
+   "id": "adm-m15-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o conteúdo da fase preparatória do processo licitatório, descrito no art. 18 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa INCORRETA.",
+   "options": [
+     "A fase preparatória é caracterizada pelo planejamento e deve compatibilizar-se com o plano de contratações anual, sempre que elaborado, e com as leis orçamentárias.",
+     "A fase preparatória compreende a elaboração de minuta de contrato, quando necessária, que constará obrigatoriamente como anexo do edital de licitação.",
+     "A fase preparatória compreende a definição do objeto por meio de termo de referência, anteprojeto, projeto básico ou projeto executivo, conforme o caso.",
+     "A fase preparatória compreende a motivação sobre o momento da divulgação do orçamento da licitação, dispensada a observância do art. 24 da Lei.",
+     "A fase preparatória compreende a motivação circunstanciada das condições do edital, como a justificativa de exigências de qualificação técnica, com indicação das parcelas de maior relevância técnica ou valor significativo do objeto."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a alternativa D. O art. 18, XI, inclui na fase preparatória \"a motivação sobre o momento da divulgação do orçamento da licitação, observado o art. 24 desta Lei\", ou seja, o art. 24 deve ser observado. As demais reproduzem o artigo: caput (compatibilização \"com o plano de contratações anual de que trata o inciso VII do caput do art. 12 desta Lei, sempre que elaborado, e com as leis orçamentárias\"); inciso VI (\"minuta de contrato, quando necessária, que constará obrigatoriamente como anexo do edital de licitação\"); inciso II (objeto definido \"por meio de termo de referência, anteprojeto, projeto básico ou projeto executivo, conforme o caso\") e inciso IX (motivação circunstanciada das condições do edital).",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 18, caput, II, VI, IX e XI"
+ },
+ {
+   "id": "adm-m15-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre o estudo técnico preliminar para contratação de obras e serviços comuns de engenharia, nos termos do art. 18, § 3º, da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa correta.",
+   "options": [
+     "Se demonstrada a inexistência de prejuízo para a aferição dos padrões de desempenho e qualidade almejados, a especificação do objeto poderá ser realizada apenas em termo de referência ou em projeto básico, dispensada a elaboração de projetos.",
+     "A especificação do objeto poderá ser realizada apenas em anteprojeto, dispensada a elaboração de projeto básico, sem necessidade de demonstrar a ausência de prejuízo ao desempenho.",
+     "A dispensa de elaboração de projetos alcança obras e serviços especiais de engenharia, desde que demonstrada a inexistência de prejuízo para os padrões de desempenho e qualidade.",
+     "A especificação do objeto poderá ser realizada apenas no edital, dispensados termo de referência e projeto básico, se demonstrada a inexistência de prejuízo para a aferição do desempenho.",
+     "O estudo técnico preliminar é dispensado nas obras e serviços comuns de engenharia, bastando a elaboração de termo de referência ou projeto básico."
+   ],
+   "answer": 0,
+   "explanation": "O art. 18, § 3º, dispõe: \"Em se tratando de estudo técnico preliminar para contratação de obras e serviços comuns de engenharia, se demonstrada a inexistência de prejuízo para a aferição dos padrões de desempenho e qualidade almejados, a especificação do objeto poderá ser realizada apenas em termo de referência ou em projeto básico, dispensada a elaboração de projetos\". Erram as alternativas que falam em anteprojeto, em obras e serviços especiais, em especificação só no edital ou em dispensa do próprio estudo técnico preliminar: a lei não dispensa o estudo, apenas permite, nos casos comuns, que a especificação ocorra no termo de referência ou no projeto básico.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 18, § 3º"
+ },
+ {
+   "id": "adm-m15-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre as providências exigidas dos órgãos com competências regulamentares sobre administração de materiais, obras, serviços, licitações e contratos, nos termos do art. 19 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), julgue os itens.\nI. Devem instituir instrumentos que permitam, preferencialmente, a centralização dos procedimentos de aquisição e contratação de bens e serviços.\nII. Devem criar catálogo eletrônico de padronização de compras, serviços e obras, admitida a adoção do catálogo do Poder Executivo federal por todos os entes federativos.\nIII. A não utilização do catálogo eletrônico de padronização ou dos modelos de minutas deve ser justificada por escrito e anexada ao respectivo processo licitatório.\nIV. O catálogo eletrônico poderá ser utilizado em licitações cujo critério de julgamento seja o de melhor técnica ou o de técnica e preço.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I, II e III.",
+     "I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 19, I, manda \"instituir instrumentos que permitam, preferencialmente, a centralização dos procedimentos de aquisição e contratação de bens e serviços\"; o inciso II, \"criar catálogo eletrônico de padronização de compras, serviços e obras, admitida a adoção do catálogo do Poder Executivo federal por todos os entes federativos\"; e o § 2º, que a não utilização do catálogo ou das minutas \"deverá ser justificada por escrito e anexada ao respectivo processo licitatório\". O item IV é falso: pelo § 1º, o catálogo \"poderá ser utilizado em licitações cujo critério de julgamento seja o de menor preço ou o de maior desconto\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 19, I, II, § 1º e § 2º"
+ },
+ {
+   "id": "adm-m15-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre os itens de consumo adquiridos pela Administração, nos termos do art. 20 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa correta.",
+   "options": [
+     "Podem ser de qualidade superior à necessária, desde que a escolha seja justificada no processo, vedada, em qualquer caso, a aquisição de artigos de luxo.",
+     "Devem ser de qualidade comum, não superior à necessária, vedados os artigos de luxo; Executivo, Legislativo e Judiciário definirão em regulamento os limites entre comum e luxo.",
+     "Devem ser de qualidade comum, vedada a aquisição de artigos de luxo apenas quando o valor da compra superar o limite da dispensa de licitação prevista na Lei.",
+     "Devem ser de qualidade comum, e os limites entre as categorias comum e luxo serão definidos por lei complementar de cada ente federativo, após audiência pública.",
+     "Devem ser de qualidade comum, e os limites entre as categorias comum e luxo serão definidos exclusivamente pelo Poder Executivo federal, valendo para todos os entes."
+   ],
+   "answer": 1,
+   "explanation": "O art. 20, caput, estabelece que \"Os itens de consumo adquiridos para suprir as demandas das estruturas da Administração Pública deverão ser de qualidade comum, não superior à necessária para cumprir as finalidades às quais se destinam, vedada a aquisição de artigos de luxo\". O § 1º acrescenta: \"Os Poderes Executivo, Legislativo e Judiciário definirão em regulamento os limites para o enquadramento dos bens de consumo nas categorias comum e luxo\". Logo, não se admite qualidade superior mesmo com justificativa, a vedação do luxo não depende de valor, a definição não cabe a lei complementar e não é exclusiva do Executivo federal.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 20, caput e § 1º"
+ },
+ {
+   "id": "adm-m15-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre a matriz de alocação de riscos prevista no art. 22 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), julgue os itens.\nI. A matriz deve promover a alocação eficiente dos riscos de cada contrato e estabelecer a responsabilidade que caiba a cada parte, bem como os mecanismos que afastem a ocorrência do sinistro e mitiguem os seus efeitos.\nII. O contrato deverá refletir a alocação da matriz, especialmente quanto às hipóteses de alteração para restabelecimento da equação econômico-financeira nos casos em que o sinistro seja considerado na matriz como causa de desequilíbrio não suportada pela parte que pretenda o restabelecimento.\nIII. O contrato deverá refletir a alocação da matriz, especialmente quanto à contratação de seguros obrigatórios previamente definidos no contrato, integrado o custo de contratação ao preço ofertado.\nIV. Nas contratações integradas ou semi-integradas, os riscos decorrentes de fatos supervenientes associados à escolha da solução de projeto básico pelo contratado devem ser alocados como de responsabilidade da Administração.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I e IV.",
+     "II, III e IV.",
+     "I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "O art. 22, § 1º, exige que a matriz promova \"a alocação eficiente dos riscos de cada contrato\" e estabeleça \"a responsabilidade que caiba a cada parte contratante, bem como os mecanismos que afastem a ocorrência do sinistro e mitiguem os seus efeitos\" (item I). O § 2º manda o contrato refletir a matriz \"especialmente quanto\" às hipóteses de alteração para restabelecer a equação econômico-financeira (inciso I, item II) e à \"contratação de seguros obrigatórios previamente definidos no contrato, integrado o custo de contratação ao preço ofertado\" (inciso III, item III). O item IV é falso: o § 4º determina que esses riscos \"deverão ser alocados como de sua responsabilidade\", isto é, do contratado.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 22, §§ 1º, 2º, I e III, e § 4º"
+ },
+ {
+   "id": "adm-m15-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a estimativa do valor da contratação, nos termos do art. 23 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa correta.",
+   "options": [
+     "Nas contratações diretas por dispensa ou inexigibilidade, não sendo possível estimar o valor na forma dos §§ 1º, 2º e 3º, a comprovação de preços é dispensada, bastando declaração do contratado.",
+     "Nas contratações diretas, se não for possível estimar o valor na forma dos §§ 1º, 2º e 3º, o contratado comprova previamente a conformidade dos preços por notas fiscais emitidas a outros contratantes até 1 ano antes, ou por outro meio idôneo.",
+     "Nas contratações diretas, o contratado deverá comprovar os preços por notas fiscais emitidas para outros contratantes no período de até 6 meses anterior à contratação, vedado qualquer outro meio idôneo.",
+     "Na contratação integrada ou semi-integrada, é exigido dos licitantes, no orçamento de suas propostas, nível de detalhamento inferior ao do orçamento sintético, bastando valores globais por etapa.",
+     "Nas contratações diretas, a comprovação de preços cabe exclusivamente à Administração, por pesquisa com ao menos 3 fornecedores, vedada a apresentação de notas fiscais pelo contratado."
+   ],
+   "answer": 1,
+   "explanation": "O art. 23, § 4º, estabelece que, nas contratações diretas \"quando não for possível estimar o valor do objeto na forma estabelecida nos §§ 1º, 2º e 3º deste artigo, o contratado deverá comprovar previamente que os preços estão em conformidade com os praticados em contratações semelhantes de objetos de mesma natureza, por meio da apresentação de notas fiscais emitidas para outros contratantes no período de até 1 (um) ano anterior à data da contratação pela Administração, ou por outro meio idôneo\". As demais erram: não há dispensa de comprovação, o prazo não é de 6 meses nem se veda outro meio, e o § 6º exige dos licitantes \"no mínimo, o mesmo nível de detalhamento do orçamento sintético\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 23, § 4º e § 6º"
+ },
+ {
+   "id": "adm-m15-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre o conteúdo do edital, nos termos do art. 25 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), julgue os itens.\nI. Todos os elementos do edital, incluídos minuta de contrato, termos de referência, anteprojeto, projetos e outros anexos, deverão ser divulgados em sítio eletrônico oficial na mesma data de divulgação do edital, sem necessidade de registro ou de identificação para acesso.\nII. Nas contratações de obras, serviços e fornecimentos de grande vulto, o edital deverá prever a obrigatoriedade de implantação de programa de integridade pelo licitante vencedor, no prazo de 6 meses, contado da celebração do contrato.\nIII. Independentemente do prazo de duração do contrato, será obrigatória a previsão no edital de índice de reajustamento de preço, com data-base vinculada à data do orçamento estimado.\nIV. Nas licitações de serviços contínuos, o critério de reajustamento será a repactuação quando não houver regime de dedicação exclusiva de mão de obra ou predominância de mão de obra.\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e III.",
+     "I e IV.",
+     "II e IV.",
+     "III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 25, § 3º, exige a divulgação de todos os elementos do edital \"na mesma data de divulgação do edital, sem necessidade de registro ou de identificação para acesso\" (item I); o § 4º impõe o programa de integridade \"no prazo de 6 (seis) meses, contado da celebração do contrato\" nas contratações de grande vulto (item II); e o § 7º torna obrigatória a previsão de índice de reajustamento, \"Independentemente do prazo de duração do contrato\" (item III). O item IV inverte o § 8º: nos serviços contínuos, a repactuação cabe \"quando houver regime de dedicação exclusiva de mão de obra ou predominância de mão de obra\", e o reajustamento em sentido estrito, quando não houver.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 25, §§ 3º, 4º, 7º e 8º"
+ },
+ {
+   "id": "adm-m15-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 26 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos): a margem de preferência poderá ser de até ___ sobre o preço dos bens e serviços que não se enquadrem nos incisos I ou II do caput; para bens e serviços nacionais resultantes de desenvolvimento e inovação tecnológica no País, definidos conforme regulamento do Poder Executivo federal, poderá ser de até ___; e ela não se aplica aos bens e serviços nacionais se a capacidade de produção ou de prestação no País for ___ à quantidade a ser adquirida ou contratada.",
+   "options": [
+     "5%; 20%; inferior.",
+     "10%; 20%; superior.",
+     "10%; 25%; inferior.",
+     "20%; 10%; inferior.",
+     "10%; 20%; inferior."
+   ],
+   "answer": 4,
+   "explanation": "O art. 26, § 1º, II, dispõe que a margem de preferência \"poderá ser de até 10% (dez por cento) sobre o preço dos bens e serviços que não se enquadrem no disposto nos incisos I ou II do caput\"; o § 2º, que para bens e serviços nacionais \"resultantes de desenvolvimento e inovação tecnológica no País\" a margem \"poderá ser de até 20% (vinte por cento)\"; e o § 5º, que a margem \"não se aplica\" se a capacidade de produção ou prestação no País \"for inferior à quantidade a ser adquirida ou contratada\". As alternativas trocam os percentuais (5%, 25%, ou 20% e 10% invertidos) ou a relação (superior em lugar de inferior).",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 26, § 1º, II, § 2º e § 5º, I"
+ },
+ {
+   "id": "adm-m15-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as disposições do art. 25 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa INCORRETA.",
+   "options": [
+     "O edital deverá conter o objeto da licitação e as regras relativas à convocação, ao julgamento, à habilitação, aos recursos e às penalidades, à fiscalização e à gestão do contrato, à entrega do objeto e às condições de pagamento.",
+     "Sempre que o objeto permitir, a Administração adotará minutas padronizadas de edital e de contrato com cláusulas uniformes.",
+     "Desde que demonstrado em estudo técnico preliminar que não há prejuízo à competitividade e à eficiência do contrato, o edital poderá prever a utilização de mão de obra, materiais, tecnologias e matérias-primas existentes no local da execução.",
+     "O edital deverá, obrigatoriamente, atribuir ao contratado a responsabilidade pela obtenção do licenciamento ambiental e pela realização da desapropriação autorizada pelo poder público.",
+     "Os licenciamentos ambientais de obras e serviços de engenharia licitados e contratados nos termos da Lei terão prioridade de tramitação nos órgãos e entidades integrantes do Sisnama."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que impõe a atribuição obrigatória. O art. 25, § 5º, diz que \"O edital poderá prever a responsabilidade do contratado pela: I - obtenção do licenciamento ambiental; II - realização da desapropriação autorizada pelo poder público\", portanto é faculdade. As demais estão certas: caput (conteúdo mínimo do edital); § 1º (\"Sempre que o objeto permitir, a Administração adotará minutas padronizadas de edital e de contrato com cláusulas uniformes\"); § 2º (mão de obra e materiais locais, conforme estudo técnico preliminar) e § 6º (\"prioridade de tramitação nos órgãos e entidades integrantes do Sistema Nacional do Meio Ambiente (Sisnama)\").",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 25, caput, §§ 1º, 2º, 5º e 6º"
+ },
+ {
+   "id": "adm-m15-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a margem de preferência prevista nos arts. 26 e 27 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa correta.",
+   "options": [
+     "Para bens manufaturados e serviços nacionais que atendam a normas técnicas brasileiras, a margem é definida por decisão de cada ente federativo, conforme sua autoridade local.",
+     "A margem poderá ser estendida a bens e serviços originários de Estados Partes do Mercosul, independentemente de reciprocidade, por decisão da autoridade que conduz a licitação.",
+     "Para bens manufaturados e serviços nacionais que atendam a normas técnicas brasileiras, a margem será definida em decisão fundamentada do Poder Executivo federal.",
+     "A relação de empresas favorecidas pela margem de preferência, com o volume de recursos destinado a cada uma, será divulgada a cada licitação, no edital.",
+     "A margem de preferência é obrigatória em toda licitação, para bens reciclados, recicláveis ou biodegradáveis, independentemente de regulamento."
+   ],
+   "answer": 2,
+   "explanation": "O art. 26, § 1º, I, estabelece que a margem de preferência \"será definida em decisão fundamentada do Poder Executivo federal, no caso do inciso I do caput deste artigo\" (bens manufaturados e serviços nacionais que atendam a normas técnicas brasileiras). O inciso III do mesmo parágrafo só permite estender a margem ao Mercosul \"desde que haja reciprocidade com o País prevista em acordo internacional aprovado pelo Congresso Nacional\". O art. 27 manda divulgar em sítio eletrônico oficial, \"a cada exercício financeiro\", a relação de empresas favorecidas. E o caput do art. 26 diz que \"poderá\" ser estabelecida margem, inclusive para bens reciclados \"conforme regulamento\", sem obrigatoriedade.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 26, caput, II, § 1º, I e III; art. 27"
  }
 ];

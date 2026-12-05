@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 73 da Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC) diz que, garantida a prévia defesa, podem ser aplicadas: I – advertência; II – suspensão temporária da participação em chamamento e impedimento de celebrar parceria ou contrato com órgãos e entidades \"da esfera de governo da administração pública sancionadora, por prazo não superior a dois anos\"; III – declaração de inidoneidade, que alcança \"todas as esferas de governo\", enquanto perdurarem os motivos ou até a reabilitação. O § 1º diz que as sanções II e III são de competência exclusiva de Ministro de Estado ou de Secretário estadual, distrital ou municipal, com defesa em dez dias da abertura de vista. O § 2º diz que prescreve \"em cinco anos, contados a partir da data da apresentação da prestação de contas\", a aplicação de penalidade por infração na execução, e o § 3º diz que a prescrição se interrompe com ato administrativo voltado à apuração da infração.",
   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 73, I a III e §§ 1º a 3º (sanções, competência e prescrição)"
+ },
+ {
+   "id": "adm-m11-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a comissão de seleção, tal como definida no art. 2º, X, da Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), na redação vigente, assinale a alternativa correta.",
+   "options": [
+     "Órgão colegiado destinado a monitorar e avaliar as parcerias celebradas, constituído por ato publicado em meio oficial, com participação de ao menos um servidor efetivo.",
+     "Órgão colegiado destinado a processar e julgar chamamentos públicos, constituído por ato publicado em meio oficial de comunicação, assegurada a participação de pelo menos um servidor ocupante de cargo efetivo ou emprego permanente.",
+     "Órgão colegiado destinado a processar e julgar chamamentos públicos, constituído por ato publicado em meio oficial, com participação obrigatória de representante do conselho de política pública.",
+     "Órgão colegiado destinado a processar e julgar chamamentos públicos, constituído por ato interno da unidade, sem exigência de publicação, composto somente por servidores efetivos.",
+     "Órgão singular destinado a processar e julgar chamamentos públicos, designado pelo gestor da parceria, com participação facultativa de servidor ocupante de cargo efetivo."
+   ],
+   "answer": 1,
+   "explanation": "O art. 2º, X, define a comissão de seleção como \"órgão colegiado destinado a processar e julgar chamamentos públicos, constituído por ato publicado em meio oficial de comunicação, assegurada a participação de pelo menos um servidor ocupante de cargo efetivo ou emprego permanente do quadro de pessoal da administração pública\". A alternativa que fala em monitorar e avaliar descreve a comissão de monitoramento e avaliação (art. 2º, XI), e não a de seleção. As demais trocam o ato de constituição (que exige publicação em meio oficial), exigem representante de conselho que o texto não prevê ou transformam o órgão colegiado em singular, o que contraria o texto literal.",
+   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 2º, X"
+ },
+ {
+   "id": "adm-m11-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre as regras do art. 24, § 2º, da Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC) para os atos de convocação do chamamento público, julgue os itens.\nI. É vedado admitir cláusulas ou condições que comprometam, restrinjam ou frustrem o caráter competitivo em decorrência de qualquer circunstância impertinente ou irrelevante para o específico objeto da parceria.\nII. É admitida a seleção de propostas apresentadas exclusivamente por concorrentes sediados ou com representação atuante e reconhecida na unidade da Federação onde será executado o objeto da parceria.\nIII. É admitido o estabelecimento de cláusula que delimite o território ou a abrangência da prestação de atividades ou da execução de projetos, conforme estabelecido nas políticas setoriais.\nIV. É admitido, em qualquer chamamento, fixar preferência por entidades cujos dirigentes sejam naturais do Município que realiza o chamamento.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "I e III.",
+     "II e III.",
+     "I, II e III.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O art. 24, § 2º, veda cláusulas que comprometam o caráter competitivo \"em decorrência de qualquer circunstância impertinente ou irrelevante para o específico objeto da parceria, admitidos\": I - \"a seleção de propostas apresentadas exclusivamente por concorrentes sediados ou com representação atuante e reconhecida na unidade da Federação onde será executado o objeto da parceria\"; II - \"o estabelecimento de cláusula que delimite o território ou a abrangência da prestação de atividades ou da execução de projetos, conforme estabelecido nas políticas setoriais\". Logo, os itens I, II e III estão certos. O item IV está errado: preferência por naturalidade dos dirigentes é circunstância impertinente, que o parágrafo veda e não está entre as duas exceções admitidas.",
+   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 24, § 2º, I e II"
+ },
+ {
+   "id": "adm-m11-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Complete a lacuna conforme o art. 27 da Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC): será impedida de participar da comissão de seleção pessoa que, nos últimos ___ anos, tenha mantido relação jurídica com ao menos ___ das entidades participantes do chamamento público; configurado o impedimento, será designado membro substituto de qualificação ___ à do substituído; e será obrigatoriamente justificada a seleção de proposta que não for a mais adequada ao ___ constante do chamamento público.",
+   "options": [
+     "cinco; uma; equivalente; valor de referência.",
+     "três; uma; equivalente; valor de referência.",
+     "cinco; todas; equivalente; valor de referência.",
+     "cinco; uma; superior; valor de referência.",
+     "cinco; uma; equivalente; prazo de execução."
+   ],
+   "answer": 0,
+   "explanation": "Os §§ 2º, 3º e 5º do art. 27 dizem: \"Será impedida de participar da comissão de seleção pessoa que, nos últimos cinco anos, tenha mantido relação jurídica com, ao menos, uma das entidades participantes do chamamento público\"; \"deverá ser designado membro substituto que possua qualificação equivalente à do substituído\"; e \"Será obrigatoriamente justificada a seleção de proposta que não for a mais adequada ao valor de referência constante do chamamento público\". Erram as alternativas que falam em três anos, em relação com todas as entidades, em qualificação superior (a lei exige equivalente) ou em prazo de execução no lugar do valor de referência.",
+   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 27, §§ 2º, 3º e 5º"
+ },
+ {
+   "id": "adm-m11-autoral-14",
+   "origem": "autoral-ia",
+   "q": "O art. 39 da Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC) lista organizações impedidas de celebrar parcerias. Julgue os itens.\nI. Fica impedida a organização que tenha como dirigente membro de Poder ou do Ministério Público, ou dirigente de órgão ou entidade da administração pública da mesma esfera governamental em que será celebrado o termo, estendida a vedação a cônjuges, companheiros e parentes até o segundo grau.\nII. Fica impedida a organização que tenha tido as contas rejeitadas nos últimos cinco anos, ainda que a apreciação das contas esteja pendente de decisão sobre recurso com efeito suspensivo.\nIII. Fica impedida a organização que tenha tido contas de parceria julgadas irregulares ou rejeitadas por Tribunal ou Conselho de Contas, em decisão irrecorrível, nos últimos oito anos.\nIV. Não são considerados membros de Poder, para esse fim, os integrantes de conselhos de direitos e de políticas públicas.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "II, III e IV.",
+     "I e III.",
+     "I, III e IV."
+   ],
+   "answer": 4,
+   "explanation": "O item I reproduz o art. 39, III: dirigente \"membro de Poder ou do Ministério Público, ou dirigente de órgão ou entidade da administração pública da mesma esfera governamental na qual será celebrado o termo de colaboração ou de fomento\". O item III reproduz o inciso VI (\"nos últimos 8 (oito) anos\", decisão irrecorrível). O item IV reproduz o § 6º: \"Não são considerados membros de Poder os integrantes de conselhos de direitos e de políticas públicas\". O item II está errado: o inciso IV, \"c\", afasta o impedimento por contas rejeitadas quando \"a apreciação das contas estiver pendente de decisão sobre recurso com efeito suspensivo\".",
+   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 39, III, IV, VI e § 6º"
+ },
+ {
+   "id": "adm-m11-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre as cláusulas essenciais do termo de colaboração, do termo de fomento ou do acordo de cooperação, previstas no art. 42 da Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), assinale a alternativa INCORRETA.",
+   "options": [
+     "A obrigação de prestar contas, com definição de forma, metodologia e prazos.",
+     "A prerrogativa atribuída à administração pública para assumir ou transferir a responsabilidade pela execução do objeto, no caso de paralisação.",
+     "A faculdade de os partícipes rescindirem o instrumento a qualquer tempo, com prazo mínimo de antecedência para a publicidade dessa intenção não inferior a 30 dias.",
+     "O livre acesso dos agentes da administração pública, do controle interno e do Tribunal de Contas aos processos, documentos, informações e locais de execução do objeto.",
+     "A indicação do foro, com obrigatoriedade de prévia tentativa de solução administrativa com participação de órgão de assessoramento jurídico da administração pública."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a que fala em 30 dias. O art. 42, XVI, exige \"a faculdade dos partícipes rescindirem o instrumento, a qualquer tempo, com as respectivas condições, sanções e delimitações claras de responsabilidades, além da estipulação de prazo mínimo de antecedência para a publicidade dessa intenção, que não poderá ser inferior a 60 (sessenta) dias\". As demais estão de acordo com o texto: inciso VII (\"forma, metodologia e prazos\"), inciso XII (prerrogativa de assumir ou transferir a execução \"no caso de paralisação, de modo a evitar sua descontinuidade\"), inciso XV (livre acesso) e inciso XVII (foro com \"prévia tentativa de solução administrativa\" e participação de órgão de assessoramento jurídico).",
+   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 42, VII, XII, XV, XVI e XVII"
+ },
+ {
+   "id": "adm-m11-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre as regras do art. 46 da Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC) acerca das despesas pagas com recursos da parceria, julgue os itens.\nI. A inadimplência da administração pública não transfere à organização da sociedade civil a responsabilidade pelo pagamento de obrigações vinculadas à parceria com recursos próprios.\nII. A inadimplência da organização, em decorrência de atrasos na liberação de repasses relacionados à parceria, não poderá acarretar restrições à liberação de parcelas subsequentes.\nIII. O pagamento de remuneração da equipe contratada pela organização com recursos da parceria gera vínculo trabalhista com o poder público.\nIV. Podem ser pagas com recursos da parceria diárias referentes a deslocamento, hospedagem e alimentação, nos casos em que a execução do objeto assim o exija.\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e IV.",
+     "I e II.",
+     "II e III.",
+     "I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "O art. 46, § 1º, dispõe que \"A inadimplência da administração pública não transfere à organização da sociedade civil a responsabilidade pelo pagamento de obrigações vinculadas à parceria com recursos próprios\"; o § 2º diz que a inadimplência da organização por atrasos na liberação de repasses \"não poderá acarretar restrições à liberação de parcelas subsequentes\"; o inciso II autoriza as diárias \"nos casos em que a execução do objeto da parceria assim o exija\". O item III é falso: o § 3º afirma que o pagamento da remuneração da equipe \"não gera vínculo trabalhista com o poder público\". Corretos: I, II e IV.",
+   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 46, II e §§ 1º a 3º"
+ },
+ {
+   "id": "adm-m11-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 48 da Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), as parcelas serão liberadas em estrita conformidade com o respectivo cronograma de desembolso, exceto em certos casos, nos quais ficarão retidas até o saneamento das impropriedades. Assinale a hipótese de retenção prevista expressamente nesse artigo.",
+   "options": [
+     "Quando a organização apresentar prestação de contas parcial aprovada com ressalvas de natureza formal, apontadas pela administração pública durante a execução.",
+     "Quando a organização contratar, com recursos da parceria, equipe de pessoal cujo dimensionamento esteja previsto no plano de trabalho aprovado pelo gestor.",
+     "Quando a administração pública atrasar a análise da prestação de contas de outra parceria da mesma organização, ainda pendente de decisão do gestor.",
+     "Quando a organização deixar de adotar, sem justificativa suficiente, as medidas saneadoras apontadas pela administração ou pelos órgãos de controle interno ou externo.",
+     "Quando a organização solicitar a alteração do plano de trabalho para ampliação de metas do objeto, ainda que aprovada pela administração pública parceira."
+   ],
+   "answer": 3,
+   "explanation": "O art. 48, III, prevê a retenção \"quando a organização da sociedade civil deixar de adotar sem justificativa suficiente as medidas saneadoras apontadas pela administração pública ou pelos órgãos de controle interno ou externo\". As outras duas hipóteses do artigo são: I - \"quando houver evidências de irregularidade na aplicação de parcela anteriormente recebida\"; II - \"quando constatado desvio de finalidade na aplicação dos recursos ou o inadimplemento da organização da sociedade civil em relação a obrigações estabelecidas no termo\". Ressalvas formais, contratação de equipe prevista no plano de trabalho, atraso da administração em outra parceria e pedido de ampliação de metas não constam do rol do art. 48.",
+   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 48, I a III"
+ },
+ {
+   "id": "adm-m11-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre as alterações da parceria, nos termos dos arts. 55 e 57 da Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), julgue os itens.\nI. A vigência poderá ser alterada mediante solicitação da organização, formalizada e justificada, apresentada à administração pública em, no mínimo, trinta dias antes do termo inicialmente previsto.\nII. A prorrogação de ofício do termo de colaboração ou de fomento deve ser feita pela administração quando ela der causa a atraso na liberação de recursos financeiros, limitada ao exato período do atraso verificado.\nIII. O plano de trabalho poderá ser revisto para alteração de valores ou de metas, mediante termo aditivo ou por apostila ao plano de trabalho original.\nIV. A prorrogação de ofício pode ser feita livremente pela administração, por até o dobro do prazo original, ainda que não tenha dado causa a atraso na liberação de recursos.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e III.",
+     "I, II e III.",
+     "I, III e IV.",
+     "II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O art. 55 prevê que a vigência pode ser alterada por solicitação da organização, \"a ser apresentada à administração pública em, no mínimo, trinta dias antes do termo inicialmente previsto\" (item I). Seu parágrafo único manda prorrogar de ofício quando a administração \"der causa a atraso na liberação de recursos financeiros, limitada ao exato período do atraso verificado\" (item II). O art. 57 diz que \"O plano de trabalho da parceria poderá ser revisto para alteração de valores ou de metas, mediante termo aditivo ou por apostila ao plano de trabalho original\" (item III). O item IV é falso: a prorrogação de ofício exige atraso causado pela administração e se limita ao período do atraso, não ao dobro do prazo.",
+   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 55, caput e parágrafo único, e art. 57"
+ },
+ {
+   "id": "adm-m11-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre monitoramento, avaliação e obrigações do gestor na Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), assinale a alternativa INCORRETA.",
+   "options": [
+     "Nas parcerias com vigência superior a um ano, a administração realizará, sempre que possível, pesquisa de satisfação com os beneficiários do plano de trabalho.",
+     "O relatório técnico de monitoramento e avaliação é submetido à comissão de monitoramento e avaliação designada, que o homologa, independentemente da prestação de contas devida pela organização.",
+     "Sem prejuízo da fiscalização da administração e dos órgãos de controle, a execução da parceria será acompanhada e fiscalizada pelos conselhos de políticas públicas das áreas correspondentes.",
+     "Compete ao gestor emitir parecer técnico conclusivo de análise da prestação de contas final, levando em consideração o conteúdo do relatório técnico de monitoramento e avaliação.",
+     "Nas parcerias financiadas com recursos de fundos específicos, o monitoramento e a avaliação serão realizados pelo órgão de controle interno do ente repassador."
+   ],
+   "answer": 4,
+   "explanation": "O art. 59, § 2º, dispõe: \"No caso de parcerias financiadas com recursos de fundos específicos, o monitoramento e a avaliação serão realizados pelos respectivos conselhos gestores, respeitadas as exigências desta Lei\", e não pelo órgão de controle interno. As demais estão certas: art. 58, § 2º (\"vigência superior a 1 (um) ano... pesquisa de satisfação\"); art. 59, caput (relatório submetido à comissão, \"que o homologará, independentemente da obrigatoriedade de apresentação da prestação de contas\"); art. 61, IV (parecer técnico conclusivo \"levando em consideração o conteúdo do relatório técnico\") e art. 60 (\"será acompanhada e fiscalizada pelos conselhos de políticas públicas\").",
+   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 58, § 2º; art. 59, caput e § 2º; art. 60; art. 61, IV"
+ },
+ {
+   "id": "adm-m11-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Constatada irregularidade ou omissão na prestação de contas de uma parceria regida pela Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), assinale a alternativa que descreve corretamente o procedimento previsto no art. 70.",
+   "options": [
+     "Será concedido prazo de 30 dias por notificação, prorrogável uma única vez por até 15 dias, e, não sanada a falha, a autoridade poderá, a seu critério, arquivar o processo.",
+     "Será concedido prazo de 45 dias por notificação, prorrogável, no máximo, por igual período, dentro do prazo de que dispõe a administração para analisar e decidir sobre a prestação de contas.",
+     "Será concedido prazo de 45 dias, improrrogável, e, não sanada a falha, a autoridade deve apenas registrar a impropriedade em plataforma eletrônica pública.",
+     "Será concedido prazo de 90 dias por notificação, prorrogável por até 30 dias, contado do término da vigência da parceria.",
+     "Será concedido prazo de 45 dias por notificação, prorrogável, no máximo, por igual período, após o qual a organização fica automaticamente impedida de celebrar novas parcerias por cinco anos."
+   ],
+   "answer": 1,
+   "explanation": "O art. 70, § 1º, estabelece que o prazo para sanar a irregularidade ou cumprir a obrigação \"é limitado a 45 (quarenta e cinco) dias por notificação, prorrogável, no máximo, por igual período, dentro do prazo que a administração pública possui para analisar e decidir sobre a prestação de contas e comprovação de resultados\". Pelo § 2º, esgotado o prazo sem saneamento, a autoridade \"sob pena de responsabilidade solidária, deve adotar as providências para apuração dos fatos, identificação dos responsáveis, quantificação do dano e obtenção do ressarcimento\". Por isso erram as opções que falam em 30 dias, prazo improrrogável, 90 dias, mero arquivamento ou impedimento automático por cinco anos, que a lei não prevê nesse artigo.",
+   "lawRef": "Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil — MROSC), art. 70, caput e §§ 1º e 2º"
  }
 ];

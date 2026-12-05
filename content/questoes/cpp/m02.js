@@ -170,77 +170,77 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m02-autoral-12",
    "origem": "autoral-ia",
-   "q": "O art. 22, I, da Constituição Federal atribui à União competência privativa para legislar sobre direito processual. A respeito do parágrafo único do mesmo artigo, é correto afirmar que:",
+   "q": "Conforme o art. 781 do Código de Processo Penal, as sentenças estrangeiras não serão homologadas, nem as cartas rogatórias cumpridas, se:",
    "options": [
-     "lei ordinária federal poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas no artigo",
-     "lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas no artigo",
-     "lei complementar poderá autorizar os Estados e os Municípios a legislar sobre as matérias relacionadas no artigo",
-     "lei complementar poderá autorizar os Estados a legislar sobre normas gerais das matérias relacionadas no artigo",
-     "emenda à constituição estadual poderá autorizar a Assembleia Legislativa a legislar sobre as matérias do artigo"
+     "o crime a que se referirem for de ação penal exclusivamente privada segundo a lei brasileira",
+     "forem contrárias à ordem pública e aos bons costumes",
+     "não houver tratado de reciprocidade firmado com o Estado de origem da decisão ou do pedido",
+     "o acusado a que se referirem for brasileiro nato, qualquer que seja o crime em apuração",
+     "estiverem redigidas em língua estrangeira, ainda que acompanhadas de tradução oficial"
    ],
    "answer": 1,
-   "explanation": "O art. 22 da CF diz que compete privativamente à União legislar sobre “direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho” e, no parágrafo único, que “lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo”. A autorização exige lei complementar (não lei ordinária), alcança os Estados (não os Municípios) e se limita a questões específicas, e não a normas gerais.",
-   "lawRef": "Constituição Federal, art. 22, I e parágrafo único"
+   "explanation": "Correta a B. O art. 781 prevê: “As sentenças estrangeiras não serão homologadas, nem as cartas rogatórias cumpridas, se contrárias à ordem pública e aos bons costumes”. As demais alternativas criam obstáculos que o artigo não contém: natureza privada da ação, ausência de tratado, nacionalidade do acusado ou idioma do documento.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 781"
  },
  {
    "id": "cpp-m02-autoral-13",
    "origem": "autoral-ia",
-   "q": "O art. 24, XI, da Constituição Federal inclui “procedimentos em matéria processual” na competência concorrente da União, dos Estados e do Distrito Federal. Segundo o § 1º do mesmo artigo, no âmbito da legislação concorrente:",
+   "q": "Sobre a contagem dos prazos no processo penal, nos termos do art. 798 do Código de Processo Penal, assinale a alternativa correta.",
    "options": [
-     "a competência da União limitar-se-á a estabelecer normas gerais",
-     "a competência da União será ilimitada, cabendo aos Estados apenas regulamentar a lei federal",
-     "a competência da União abrangerá normas gerais e específicas, e a dos Estados será meramente complementar",
-     "a competência da União limitar-se-á a normas gerais, e os Estados só legislarão após autorização por lei complementar",
-     "a competência dos Estados limitar-se-á a estabelecer normas gerais, cabendo à União legislar sobre as peculiaridades"
+     "O prazo que terminar em domingo ou dia feriado considera-se prorrogado até o dia útil imediato.",
+     "Os prazos são contínuos, mas se interrompem por férias, domingo ou dia feriado, voltando a correr por inteiro no dia útil seguinte.",
+     "O prazo só se considera findo depois que o escrivão certifica nos autos o seu término, sem o que não se opera a preclusão.",
+     "Os prazos continuam a correr mesmo havendo impedimento do juiz ou obstáculo judicial oposto pela parte contrária, mas não em caso de força maior.",
+     "Computa-se no prazo o dia do começo, excluindo-se o do vencimento, e os prazos correm em cartório."
    ],
    "answer": 0,
-   "explanation": "O art. 24, XI, da CF coloca os “procedimentos em matéria processual” na competência concorrente, e o § 1º diz: “No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais”. As alternativas erradas ampliam a competência da União, invertem os papéis ou exigem lei complementar, exigência que pertence ao parágrafo único do art. 22 e não ao regime da competência concorrente.",
-   "lawRef": "Constituição Federal, art. 24, XI e § 1º"
+   "explanation": "Correta a A. O art. 798, § 3º, diz: \"O prazo que terminar em domingo ou dia feriado considerar-se-á prorrogado até o dia útil imediato\". A B erra porque o caput diz que os prazos são \"contínuos e peremptórios, não se interrompendo por férias, domingo ou dia feriado\". A C erra porque, pelo § 2º, \"será, porém, considerado findo o prazo, ainda que omitida aquela formalidade, se feita a prova do dia em que começou a correr\". A D erra porque, pelo § 4º, \"não correrão os prazos, se houver impedimento do juiz, força maior, ou obstáculo judicial oposto pela parte contrária\". A E inverte o § 1º: \"não se computará no prazo o dia do começo, incluindo-se, porém, o do vencimento\".",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 798, caput e §§ 1º a 4º"
  },
  {
    "id": "cpp-m02-autoral-14",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas sobre a competência legislativa concorrente, conforme os §§ 2º a 4º do art. 24 da Constituição Federal.\nI. A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados.\nII. Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades.\nIII. A superveniência de lei federal sobre normas gerais revoga a lei estadual anterior, ainda que compatível com ela.\nIV. A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.\nEstão corretas:",
+   "q": "Julgue as afirmativas sobre o Título do Código de Processo Penal que trata das relações jurisdicionais com autoridade estrangeira.\nI. Sem prejuízo de convenções ou tratados, aplicam-se suas regras à homologação de sentenças penais estrangeiras e à expedição e ao cumprimento de cartas rogatórias (art. 780).\nII. O trânsito, por via diplomática, dos documentos apresentados constitui prova bastante de sua autenticidade (art. 782).\nIII. Os documentos que transitarem por via diplomática só provam sua autenticidade se também autenticados por cônsul brasileiro (art. 782).\nIV. Suas regras se aplicam à execução, no Brasil, da pena imposta por sentença estrangeira, e não à expedição de cartas rogatórias (art. 780).\nEstá correto o que se afirma em:",
    "options": [
-     "I e II, apenas.",
-     "II, III e IV, apenas.",
-     "I, III e IV, apenas.",
-     "III e IV, apenas.",
-     "I, II e IV, apenas."
+     "II e III apenas.",
+     "III e IV apenas.",
+     "I e IV apenas.",
+     "I, II e III apenas.",
+     "I e II apenas."
    ],
    "answer": 4,
-   "explanation": "Estão corretos I (art. 24, § 2º: “a competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados”), II (§ 3º: “inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades”) e IV (§ 4º: “a superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário”). O item III erra: o texto fala em suspensão da eficácia e apenas no que for contrário, não em revogação integral.",
-   "lawRef": "Constituição Federal, art. 24, §§ 2º a 4º"
+   "explanation": "Corretos apenas os itens I e II. O art. 780 manda aplicar o Título, “sem prejuízo de convenções ou tratados”, à “homologação de sentenças penais estrangeiras e à expedição e ao cumprimento de cartas rogatórias para citações, inquirições e outras diligências necessárias à instrução de processo penal”, e o art. 782 diz: “O trânsito, por via diplomática, dos documentos apresentados constituirá prova bastante de sua autenticidade”. O item III cria exigência de autenticação consular que o art. 782 dispensa, e o item IV exclui as cartas rogatórias, que o art. 780 inclui expressamente.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), arts. 780 e 782"
  },
  {
    "id": "cpp-m02-autoral-15",
    "origem": "autoral-ia",
-   "q": "Complete o art. 5º, § 3º, da Constituição Federal: os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em ______, por ______, serão equivalentes ______.",
+   "q": "Complete o art. 784, caput, do Código de Processo Penal: as cartas rogatórias emanadas de autoridades estrangeiras competentes ______ de homologação e serão atendidas se encaminhadas por via ______ e desde que o crime, segundo a lei brasileira, não ______ a extradição.",
    "options": [
-     "dois turnos; dois terços dos votos dos respectivos membros; às emendas constitucionais",
-     "um turno; três quintos dos votos dos respectivos membros; às emendas constitucionais",
-     "dois turnos; três quintos dos votos dos respectivos membros; às emendas constitucionais",
-     "dois turnos; três quintos dos votos dos respectivos membros; às leis complementares",
-     "dois turnos; maioria absoluta dos votos dos respectivos membros; às leis ordinárias"
+     "dependem; consular; admita",
+     "dependem; diplomática; exclua",
+     "não dependem; diplomática; exclua",
+     "não dependem; consular; exclua",
+     "não dependem; diplomática; admita"
    ],
    "answer": 2,
-   "explanation": "O art. 5º, § 3º, da CF diz que “os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais”. O quórum é o mesmo das emendas (três quintos), em dois turnos; trocar por dois terços, um turno, maioria absoluta ou equiparar a leis complementares ou ordinárias contraria o texto.",
-   "lawRef": "Constituição Federal, art. 5º, § 3º"
+   "explanation": "A sequência correta é a da alternativa C. O art. 784 prevê: “As cartas rogatórias emanadas de autoridades estrangeiras competentes não dependem de homologação e serão atendidas se encaminhadas por via diplomática e desde que o crime, segundo a lei brasileira, não exclua a extradição”. Dependência de homologação (A e B), via consular (A e D) e crime que admita a extradição (A e E) contrariam o texto, que impõe o contrário em cada ponto.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 784, caput"
  },
  {
    "id": "cpp-m02-autoral-16",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas conforme a Constituição Federal.\nI. As normas definidoras dos direitos e garantias fundamentais dependem de regulamentação em lei para terem aplicação (art. 5º, § 1º).\nII. Os direitos e garantias expressos na Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que o Brasil seja parte (art. 5º, § 2º).\nIII. O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão (art. 5º, § 4º).\nIV. A União, no Distrito Federal e nos Territórios, e os Estados criarão juizados especiais para infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssimo (art. 98, I).\nEstá correto o que se afirma em:",
+   "q": "Segundo o art. 800 do Código de Processo Penal, quando outros prazos não estiverem estabelecidos, os juízes singulares darão seus despachos e decisões dentro de determinados prazos. Julgue as afirmativas.\nI. De dez dias, se a decisão for definitiva ou interlocutória mista.\nII. De cinco dias, se a decisão for interlocutória simples.\nIII. De dois dias, se se tratar de despacho de expediente.\nIV. Os prazos para o juiz contam-se do termo de conclusão.\nSão corretas apenas as afirmativas:",
    "options": [
-     "I, II e III, apenas.",
-     "I e IV, apenas.",
-     "II e III, apenas.",
-     "I, II, III e IV.",
-     "II, III e IV, apenas."
+     "I e III.",
+     "II e III.",
+     "III e IV.",
+     "I, II e III.",
+     "I, II e IV."
    ],
    "answer": 4,
-   "explanation": "Estão corretos II (art. 5º, § 2º: os direitos expressos “não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte”), III (§ 4º: “o Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão”) e IV (art. 98, I: juizados especiais competentes para “infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssimo”). O item I erra: o art. 5º, § 1º, diz que as normas definidoras dos direitos e garantias fundamentais “têm aplicação imediata”.",
-   "lawRef": "Constituição Federal, art. 5º, §§ 1º, 2º e 4º, e art. 98, I"
+   "explanation": "São corretos os itens I, II e IV. O art. 800 fixa \"dez dias, se a decisão for definitiva, ou interlocutória mista\" (I), \"cinco dias, se for interlocutória simples\" (II) e \"um dia, se se tratar de despacho de expediente\", e não dois, o que torna errado o item III. O § 1º acrescenta que \"os prazos para o juiz contar-se-ão do termo de conclusão\" (IV).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 800, caput, I a III, e § 1º"
  },
  {
    "id": "cpp-m02-autoral-17",
@@ -260,46 +260,46 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpp-m02-autoral-18",
    "origem": "autoral-ia",
-   "q": "Quanto aos efeitos do tempo sobre as situações já consolidadas, o art. 5º, XXXVI, da Constituição Federal estabelece que a lei não prejudicará:",
+   "q": "Sobre a suspensão do curso do prazo processual prevista no art. 798-A do Código de Processo Penal, assinale a alternativa correta.",
    "options": [
-     "o direito adquirido, o ato jurídico perfeito e a coisa julgada",
-     "o direito adquirido, o ato processual já praticado e a coisa julgada",
-     "o direito adquirido, o ato jurídico perfeito e a prescrição consumada",
-     "a expectativa de direito, o ato jurídico perfeito e a coisa julgada",
-     "o direito adquirido e a coisa julgada, mas não o ato jurídico perfeito"
+     "Suspende-se o curso do prazo nos dias de 20 de dezembro a 20 de janeiro, inclusive, salvo nos processos que envolvam réus presos, vinculados a essas prisões, entre outras exceções.",
+     "Suspende-se o curso do prazo nos dias de 1º de dezembro a 31 de janeiro, inclusive, sem exceção para qualquer espécie de processo ou de procedimento.",
+     "Suspende-se o curso do prazo nos dias de 20 de dezembro a 20 de janeiro, inclusive, e a suspensão alcança também os processos que envolvam réus presos.",
+     "Suspende-se o curso do prazo nos dias de 20 de dezembro a 20 de janeiro, inclusive, mas os procedimentos da Lei Maria da Penha não constam das exceções.",
+     "Suspende-se o curso do prazo nos dias de 2 a 31 de julho, inclusive, salvo nas medidas consideradas urgentes, mediante despacho fundamentado."
    ],
    "answer": 0,
-   "explanation": "O art. 5º, XXXVI, da CF diz que “a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada”. As alternativas trocam “ato jurídico perfeito” por “ato processual já praticado”, substituem a “coisa julgada” pela “prescrição consumada”, falam em “expectativa de direito” (que não é direito adquirido) ou excluem um dos três elementos.",
-   "lawRef": "Constituição Federal, art. 5º, XXXVI"
+   "explanation": "Correta a A. O art. 798-A diz: \"Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive, salvo nos seguintes casos: I - que envolvam réus presos, nos processos vinculados a essas prisões; II - nos procedimentos regidos pela Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha); III - nas medidas consideradas urgentes, mediante despacho fundamentado do juízo competente\". A B e a E erram o período, a C ignora a exceção dos réus presos e a D nega a exceção dos procedimentos da Lei 11.340/2006 (Lei Maria da Penha).",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 798-A, caput e incisos I a III"
  },
  {
    "id": "cpp-m02-autoral-19",
    "origem": "autoral-ia",
-   "q": "Julgue as afirmativas sobre a competência constitucional em matéria de cooperação jurídica internacional, conforme a Constituição Federal.\nI. Compete ao Supremo Tribunal Federal processar e julgar, originariamente, a extradição solicitada por Estado estrangeiro.\nII. Compete ao Superior Tribunal de Justiça processar e julgar, originariamente, a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias.\nIII. Compete aos juízes federais processar e julgar a execução de sentença estrangeira, após a homologação.\nIV. Compete ao Supremo Tribunal Federal processar e julgar, originariamente, a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias.\nEstão corretas:",
+   "q": "Na carta rogatória emanada de autoridade estrangeira que verse sobre crime de ação privada, segundo a lei brasileira, o art. 784, § 3º, do Código de Processo Penal estabelece que, após o exequatur:",
    "options": [
-     "I e II, apenas.",
-     "II, III e IV, apenas.",
-     "I, III e IV, apenas.",
-     "I, II e III, apenas.",
-     "I, II, III e IV."
+     "o andamento depende do Ministério Público, que arcará com as despesas da diligência",
+     "o cumprimento ocorre de ofício pelo juiz criminal, com as despesas suportadas pelo Estado",
+     "o andamento depende de nova requisição do Ministro da Justiça, que arcará com as custas",
+     "o andamento dependerá do interessado, a quem incumbirá o pagamento das despesas",
+     "a carta será devolvida à origem, pois esses crimes não admitem diligência no Brasil"
    ],
    "answer": 3,
-   "explanation": "Estão corretos I (art. 102, I, g: ao Supremo Tribunal Federal compete “a extradição solicitada por Estado estrangeiro”), II (art. 105, I, i: ao Superior Tribunal de Justiça compete “a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias”) e III (art. 109, X: aos juízes federais compete a execução de “sentença estrangeira, após a homologação”). O item IV erra: a homologação de sentenças estrangeiras e o exequatur são do Superior Tribunal de Justiça (art. 105, I, i), e não do Supremo Tribunal Federal.",
-   "lawRef": "Constituição Federal, art. 102, I, g; art. 105, I, i; art. 109, X"
+   "explanation": "Correta a D. O art. 784, § 3º, determina: “Versando sobre crime de ação privada, segundo a lei brasileira, o andamento, após o exequatur, dependerá do interessado, a quem incumbirá o pagamento das despesas”. As alternativas A, B e C atribuem a iniciativa e o custeio ao Ministério Público, ao Estado ou ao Ministro da Justiça, e a E nega o cumprimento da carta, o que o texto não prevê.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 784, § 3º"
  },
  {
    "id": "cpp-m02-autoral-20",
    "origem": "autoral-ia",
-   "q": "O art. 24 da Constituição Federal enumera matérias sobre as quais a União, os Estados e o Distrito Federal legislam concorrentemente. Assinale a alternativa INCORRETA, ou seja, a que traz matéria que NÃO consta desse rol.",
+   "q": "De acordo com o art. 798, § 5º, do Código de Processo Penal, salvo os casos expressos, os prazos correrão:",
    "options": [
-     "Direito penitenciário.",
-     "Procedimentos em matéria processual.",
-     "Direito processual.",
-     "Assistência jurídica e Defensoria pública.",
-     "Criação, funcionamento e processo do juizado de pequenas causas."
+     "exclusivamente da data em que a decisão foi proferida, ainda que a parte não estivesse presente nem tenha sido intimada, vedado considerar a ciência inequívoca manifestada nos autos",
+     "da intimação ou, se mais favorável à parte, do trânsito em julgado da decisão, vedado considerar a ciência inequívoca manifestada nos autos",
+     "da intimação; da audiência ou sessão em que for proferida a decisão, se a parte estiver presente; ou do dia em que a parte manifestar nos autos ciência inequívoca da sentença ou despacho",
+     "somente da intimação pessoal da parte, sendo irrelevante a sua presença na audiência ou sessão em que for proferida a decisão",
+     "da data da juntada do mandado aos autos, e nunca da audiência ou sessão em que a decisão tenha sido proferida"
    ],
    "answer": 2,
-   "explanation": "O art. 24 da CF diz que compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre “direito tributário, financeiro, penitenciário, econômico e urbanístico” (I), “criação, funcionamento e processo do juizado de pequenas causas” (X), “procedimentos em matéria processual” (XI) e “assistência jurídica e Defensoria pública” (XIII). O “direito processual”, em si, está no art. 22, I, que o atribui privativamente à União; só os procedimentos em matéria processual são concorrentes.",
-   "lawRef": "Constituição Federal, art. 24, I, X, XI e XIII, e art. 22, I"
+   "explanation": "Correta a C. O art. 798, § 5º, dispõe: \"Salvo os casos expressos, os prazos correrão: a) da intimação; b) da audiência ou sessão em que for proferida a decisão, se a ela estiver presente a parte; c) do dia em que a parte manifestar nos autos ciência inequívoca da sentença ou despacho\". As demais alternativas suprimem uma das hipóteses ou criam marcos que o texto não prevê, como o trânsito em julgado ou a juntada do mandado.",
+   "lawRef": "Código de Processo Penal (Decreto-Lei 3.689/1941), art. 798, § 5º, a a c"
  }
 ];

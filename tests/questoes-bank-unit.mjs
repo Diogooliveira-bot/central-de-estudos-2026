@@ -11,7 +11,7 @@ test('banco de questões: catálogo compartilhado e complementos autorais AMC', 
   const { erros, indice, total } = validarTudo(root);
   assert.deepEqual(erros, []);
   for (const d of Object.keys(DISCIPLINAS)) assert.equal(indice[d].length, MODULOS[d], `${d}: faltam módulos publicados`);
-  assert.equal(total, 4110); // 3120 (inclui Penal 17×20, Civil 15×20, Processo Penal 22×20 e Processo Civil 20×20) + 990 questões de Certo/Errado de Trânsito (disciplina ctb: 33 módulos × 30: 10 revisão, 10 completo, 10 letra da lei); RLM M02–M15 tem 20 cada
+  assert.equal(total, 4460); // 3120 (inclui Penal 17×20, Civil 15×20, Processo Penal 22×20 e Processo Civil 20×20) + 990 questões de Certo/Errado de Trânsito (disciplina ctb: 33 módulos × 30: 10 revisão, 10 completo, 10 letra da lei); RLM M02–M15 tem 20 cada
 });
 
 test('índice do banco confere com os arquivos (rode "npm run questoes:index" se falhar)', () => {
@@ -53,10 +53,10 @@ test('carregador: enunciados e correção vêm do servidor; sem gabarito no clie
   assert.equal(B.modulos('rlm').length, 15);
   assert.equal(B.modulos('info').length, 15);
   const itens = await B.get('adm', 3);
-  assert.equal(itens.length, 10);
+  assert.equal(itens.length, 20);
   assert.ok(!JSON.stringify(itens).match(/"answer"|"explanation"|"lawRef"/), 'sem gabarito antes de responder');
   assert.equal(B.usage().remaining, 2);
-  assert.equal((await B.get('adm', 3)).length, 10);
+  assert.equal((await B.get('adm', 3)).length, 20);
   assert.equal(api.chamadas.modulo, 1, 'segunda abertura usa o cache do enunciado');
   assert.equal((await B.get('adm', 21)).length, 10);
   const ok = await B.answer('adm', 3, itens[0].id, 0);

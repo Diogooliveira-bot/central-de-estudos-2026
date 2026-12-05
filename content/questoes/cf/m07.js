@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 4,
   "explanation": "O art. 168 da Constituição Federal diz que os recursos correspondentes às dotações orçamentárias destinadas aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública serão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar. O art. 164 diz que a competência da União para emitir moeda é exercida exclusivamente pelo Banco Central (o que afasta a B); o § 1º veda ao Banco Central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional ou a órgão ou entidade que não seja instituição financeira (afasta a A); o § 2º diz que o Banco Central poderá comprar e vender títulos de emissão do Tesouro Nacional, com o objetivo de regular a oferta de moeda ou a taxa de juros (afasta a D); e o § 3º diz que as disponibilidades de caixa dos Estados, do DF e dos Municípios serão depositadas em instituições financeiras oficiais, ressalvados os casos previstos em lei (afasta a C).",
   "lawRef": "Constituição Federal, art. 164, caput e §§ 1º a 3º, e art. 168 (Banco Central e duodécimos)"
+ },
+ {
+   "id": "cf-m07-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a emenda à Constituição (art. 60 da Constituição Federal).\n\nI - A Constituição poderá ser emendada mediante proposta de um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal.\nII - A proposta de mais da metade das Assembleias Legislativas das unidades da Federação exige que cada uma delas se manifeste pela maioria absoluta de seus membros.\nIII - A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.\nIV - A emenda à Constituição será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e III.",
+     "I, III e IV.",
+     "II, III e IV.",
+     "I e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O item II está errado: o art. 60, III, diz que as Assembleias se manifestam, cada uma delas, “pela maioria relativa de seus membros”, e não pela maioria absoluta. O item I reproduz o inciso I (“um terço, no mínimo, dos membros”). O item III reproduz o § 1º (“não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio”). O item IV reproduz o § 3º (“promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal”). Portanto, I, III e IV.",
+   "lawRef": "Constituição Federal, art. 60, I a III e §§ 1º e 3º (proposta, limitações circunstanciais e promulgação da emenda)"
+ },
+ {
+   "id": "cf-m07-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 61, § 2º, da Constituição Federal: a iniciativa popular pode ser exercida pela apresentação à Câmara dos Deputados de projeto de lei subscrito por, no mínimo, ______ do eleitorado nacional, distribuído pelo menos por ______ Estados, com não menos de ______ dos eleitores de cada um deles.",
+   "options": [
+     "um por cento; três; três décimos por cento",
+     "um por cento; cinco; três por cento",
+     "cinco por cento; cinco; três décimos por cento",
+     "um por cento; cinco; três décimos por cento",
+     "três décimos por cento; cinco; um por cento"
+   ],
+   "answer": 3,
+   "explanation": "O art. 61, § 2º, exige projeto “subscrito por, no mínimo, um por cento do eleitorado nacional, distribuído pelo menos por cinco Estados, com não menos de três décimos por cento dos eleitores de cada um deles”. A letra A reduz os Estados para três. A B muda o percentual por Estado para três por cento. A C eleva o total para cinco por cento. A E inverte os percentuais, colocando três décimos como piso nacional e um por cento por Estado. Só a D combina os três números do texto.",
+   "lawRef": "Constituição Federal, art. 61, § 2º (iniciativa popular de lei)"
+ },
+ {
+   "id": "cf-m07-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 62, § 2º, da Constituição Federal dispõe que a medida provisória que implique instituição ou majoração de impostos só produzirá efeitos no exercício financeiro seguinte se convertida em lei até o último dia daquele em que foi editada. Dentre os impostos abaixo, assinale aquele que o próprio dispositivo ressalva dessa regra.",
+   "options": [
+     "Imposto sobre importação de produtos estrangeiros.",
+     "Imposto sobre a renda e proventos de qualquer natureza.",
+     "Imposto sobre grandes fortunas.",
+     "Imposto sobre a propriedade territorial rural.",
+     "Imposto da competência residual da União, mediante lei complementar."
+   ],
+   "answer": 0,
+   "explanation": "O art. 62, § 2º, ressalva da regra os impostos “previstos nos arts. 153, I, II, IV, V, e 154, II”: importação, exportação, produtos industrializados, operações de crédito, câmbio e seguro, e o imposto extraordinário de guerra. Logo, o imposto de importação (art. 153, I) está fora da exigência de conversão até o último dia do exercício. A renda (153, III), as grandes fortunas (153, VII), o ITR (153, VI) e os impostos residuais (154, I) não constam da lista de exceções, de modo que a medida provisória que os criasse ou majorasse ficaria sujeita ao “só produzirá efeitos no exercício financeiro seguinte”.",
+   "lawRef": "Constituição Federal, art. 62, § 2º (medida provisória e impostos)"
+ },
+ {
+   "id": "cf-m07-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre a tramitação das medidas provisórias no Congresso Nacional (art. 62 da Constituição Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "A deliberação de cada Casa sobre o mérito da medida provisória depende de juízo prévio sobre o atendimento de seus pressupostos constitucionais.",
+     "A votação das medidas provisórias é iniciada na Câmara dos Deputados.",
+     "Aprovado projeto de lei de conversão que altere o texto original, a medida provisória se mantém integralmente em vigor até que o projeto seja sancionado ou vetado.",
+     "A comissão mista de Deputados e Senadores examina a medida provisória e emite parecer, antes de ela ser apreciada, em sessão separada, pelo plenário de cada Casa.",
+     "A comissão mista aprecia a medida provisória em caráter terminativo, dispensada a deliberação do plenário de cada uma das Casas."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a E: pelo § 9º, a comissão mista apenas “examinar as medidas provisórias e sobre elas emitir parecer, antes de serem apreciadas, em sessão separada, pelo plenário de cada uma das Casas”. Não há caráter terminativo. As demais conferem: o § 5º exige “juízo prévio sobre o atendimento de seus pressupostos constitucionais”; o § 8º determina que a votação seja “iniciada na Câmara dos Deputados”; e o § 12 mantém a medida “integralmente em vigor até que seja sancionado ou vetado o projeto” de conversão que a altere.",
+   "lawRef": "Constituição Federal, art. 62, §§ 5º, 8º, 9º e 12 (tramitação das medidas provisórias)"
+ },
+ {
+   "id": "cf-m07-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre a tramitação de projetos de lei (art. 64 da Constituição Federal).\n\nI - A discussão e votação dos projetos de lei de iniciativa do Presidente da República, do Supremo Tribunal Federal e dos Tribunais Superiores terão início no Senado Federal.\nII - Solicitada a urgência pelo Presidente da República, se a Câmara e o Senado não se manifestarem, cada qual sucessivamente, em até quarenta e cinco dias, sobrestam-se as demais deliberações legislativas da respectiva Casa, com exceção das que tenham prazo constitucional determinado.\nIII - A apreciação das emendas do Senado Federal pela Câmara dos Deputados far-se-á no prazo de dez dias.\nIV - Os prazos da urgência não correm nos períodos de recesso do Congresso Nacional, nem se aplicam aos projetos de código.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "I, II e III.",
+     "II, III e IV.",
+     "I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "O item I está errado: o art. 64, caput, manda iniciar na Câmara dos Deputados, e não no Senado, os projetos do Presidente, do Supremo Tribunal Federal e dos Tribunais Superiores. O item II corresponde ao § 2º (“em até quarenta e cinco dias”, sobrestando-se as demais deliberações, “com exceção das que tenham prazo constitucional determinado”). O item III reproduz o § 3º (“no prazo de dez dias”). O item IV reproduz o § 4º (“não correm nos períodos de recesso... nem se aplicam aos projetos de código”). Gabarito: II, III e IV.",
+   "lawRef": "Constituição Federal, art. 64, caput e §§ 1º a 4º (início na Câmara, urgência e prazos)"
+ },
+ {
+   "id": "cf-m07-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre as vedações e regras do art. 167 da Constituição Federal, assinale a alternativa INCORRETA.",
+   "options": [
+     "É vedado o início de programas ou projetos não incluídos na lei orçamentária anual.",
+     "Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão na lei de diretrizes orçamentárias, sob pena de crime de responsabilidade.",
+     "É vedada a concessão ou utilização de créditos ilimitados.",
+     "É vedada a instituição de fundos de qualquer natureza sem prévia autorização legislativa.",
+     "Os créditos especiais e extraordinários têm vigência no exercício em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a B. O art. 167, § 1º, exige “prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade”, e não inclusão na lei de diretrizes orçamentárias. As demais seguem o texto: o inciso I veda “o início de programas ou projetos não incluídos na lei orçamentária anual”; o inciso VII veda “créditos ilimitados”; o inciso IX veda “fundos de qualquer natureza, sem prévia autorização legislativa”; e o § 2º trata dos “últimos quatro meses daquele exercício”, caso em que os créditos reabertos nos limites de seus saldos são incorporados ao orçamento seguinte.",
+   "lawRef": "Constituição Federal, art. 167, I, VII, IX e §§ 1º e 2º (vedações orçamentárias e vigência dos créditos)"
+ },
+ {
+   "id": "cf-m07-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens sobre as competências do Tribunal de Contas da União (art. 71, §§ 1º a 4º, da Constituição Federal).\n\nI - No caso de contrato, o ato de sustação será adotado diretamente pelo Congresso Nacional, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.\nII - Se o Congresso Nacional ou o Poder Executivo, no prazo de noventa dias, não efetivar as medidas, o Tribunal decidirá a respeito.\nIII - As decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de título executivo.\nIV - O Tribunal encaminhará ao Congresso Nacional, semestral e anualmente, relatório de suas atividades.\n\nEstão corretos apenas os itens:",
+   "options": [
+     "I e IV.",
+     "II e IV.",
+     "III e IV.",
+     "I, II, III e IV.",
+     "I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "O item IV está errado: o art. 71, § 4º, manda encaminhar relatório de atividades “trimestral e anualmente”, e não semestral. Os demais reproduzem o texto: o § 1º (“o ato de sustação será adotado diretamente pelo Congresso Nacional”), o § 2º (“no prazo de noventa dias... o Tribunal decidirá a respeito”) e o § 3º (“eficácia de título executivo” para decisões que imputem débito ou multa). Assim, só I, II e III estão corretos.",
+   "lawRef": "Constituição Federal, art. 71, §§ 1º a 4º (sustação de contratos, título executivo e relatórios do Tribunal de Contas da União)"
+ },
+ {
+   "id": "cf-m07-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a composição e os requisitos de nomeação dos Ministros do Tribunal de Contas da União (art. 73 da Constituição Federal), assinale a alternativa INCORRETA.",
+   "options": [
+     "O Tribunal é integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional.",
+     "Os Ministros são nomeados dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade.",
+     "Exige-se mais de cinco anos de exercício de função ou de efetiva atividade profissional que demande conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública.",
+     "Um terço dos Ministros é escolhido pelo Presidente da República, com aprovação do Senado Federal, e dois terços pelo Congresso Nacional.",
+     "Os Ministros têm as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Ministros do Superior Tribunal de Justiça."
+   ],
+   "answer": 2,
+   "explanation": "A incorreta é a C: o art. 73, § 1º, IV, exige “mais de dez anos de exercício de função ou de efetiva atividade profissional” que demande os conhecimentos do inciso III, e não cinco anos. As demais seguem o texto: o caput fala em “nove Ministros”; o inciso I, na redação da Emenda Constitucional 122/2022, fixa “mais de trinta e cinco e menos de setenta anos”; o § 2º divide a escolha em “um terço pelo Presidente da República, com aprovação do Senado Federal” e “dois terços pelo Congresso Nacional”; e o § 3º equipara as garantias às dos Ministros do Superior Tribunal de Justiça.",
+   "lawRef": "Constituição Federal, art. 73, caput e §§ 1º a 3º (composição e requisitos dos Ministros do Tribunal de Contas da União)"
+ },
+ {
+   "id": "cf-m07-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o processo de apreciação dos projetos orçamentários pelo Congresso Nacional (art. 166 da Constituição Federal), assinale a alternativa correta.",
+   "options": [
+     "As emendas ao projeto de lei orçamentária anual podem indicar recursos provenientes de anulação de despesa que incida sobre dotações para pessoal e seus encargos.",
+     "As emendas são apresentadas ao Plenário de cada Casa, que sobre elas emitirá parecer, e apreciadas pela Comissão mista permanente.",
+     "Os recursos que ficarem sem despesas correspondentes em razão de veto, emenda ou rejeição do projeto podem ser utilizados por créditos especiais ou suplementares, independentemente de nova autorização legislativa.",
+     "O Presidente da República pode enviar mensagem ao Congresso Nacional para propor modificação nos projetos enquanto não iniciada a votação, na Comissão mista, da parte cuja alteração é proposta.",
+     "A Comissão mista permanente examina e emite parecer sobre as contas apresentadas anualmente pelo Tribunal de Contas da União."
+   ],
+   "answer": 3,
+   "explanation": "Está correta a D, que reproduz o § 5º: o Presidente “poderá enviar mensagem ao Congresso Nacional para propor modificação nos projetos... enquanto não iniciada a votação, na Comissão mista, da parte cuja alteração é proposta”. A A erra porque o § 3º, II, “a”, exclui da anulação as dotações “para pessoal e seus encargos”. A B inverte o § 2º: as emendas são apresentadas “na Comissão mista”, que emite parecer, e apreciadas pelo Plenário. A C ignora o § 8º, que exige “prévia e específica autorização legislativa”. A E troca o autor das contas: o § 1º, I, fala nas contas “apresentadas anualmente pelo Presidente da República”.",
+   "lawRef": "Constituição Federal, art. 166, §§ 1º, 2º, 3º, 5º e 8º (apreciação dos projetos orçamentários)"
+ },
+ {
+   "id": "cf-m07-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 169, §§ 4º a 6º, da Constituição Federal, o servidor estável que perde o cargo para o cumprimento do limite de despesa com pessoal faz jus a indenização correspondente a ______ de remuneração por ano de serviço, e o cargo extinto não pode ser recriado, com atribuições iguais ou assemelhadas, pelo prazo de ______.",
+   "options": [
+     "um mês; quatro anos",
+     "dois meses; quatro anos",
+     "um mês; dois anos",
+     "uma remuneração integral; cinco anos",
+     "um mês; oito anos"
+   ],
+   "answer": 0,
+   "explanation": "O art. 169, § 5º, assegura ao servidor que perder o cargo “indenização correspondente a um mês de remuneração por ano de serviço”, e o § 6º considera o cargo extinto, “vedada a criação de cargo, emprego ou função com atribuições iguais ou assemelhadas pelo prazo de quatro anos”. A B dobra a indenização e a D a transforma em remuneração integral por ano, o que o texto não prevê. As letras C e E erram apenas o prazo (dois e oito anos). Lembre que a perda do cargo só ocorre após as medidas do § 3º e mediante ato normativo motivado (§ 4º).",
+   "lawRef": "Constituição Federal, art. 169, §§ 4º a 6º (perda do cargo do servidor estável, indenização e vedação de recriação)"
  }
 ];

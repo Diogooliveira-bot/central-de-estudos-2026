@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "Entre a Administração direta e as entidades da indireta não há hierarquia, mas vinculação. O controle que o ministério exerce é a supervisão ministerial, chamada de tutela ou controle finalístico, que só existe nos limites da lei. O art. 26 do Decreto-Lei 200/1967 (lei que organiza a Administração Pública Federal) diz que, no tocante à Administração Indireta, a supervisão ministerial visará a assegurar, essencialmente, a realização dos objetivos fixados nos atos de constituição da entidade, a harmonia com a política e a programação do Governo, a eficiência administrativa e a autonomia administrativa, operacional e financeira da entidade. Por isso o ministro não pode, por conta própria, reformar ou avocar decisões da autarquia como se fosse seu superior. Esse controle é interno ao Poder Executivo, e não externo como o do TCU.",
   "lawRef": "Decreto-Lei 200/1967 (lei que organiza a Administração Pública Federal), arts. 19 e 26 (supervisão ministerial); doutrina sobre controle finalístico"
+ },
+ {
+   "id": "adm-m08-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Conforme a Lei 12.016/2009 (Lei do Mandado de Segurança), quando o documento necessário à prova do alegado se achar em repartição pública ou em poder de autoridade que se recuse a fornecê-lo por certidão, o juiz:",
+   "options": [
+     "indeferirá de plano a inicial, por ausência de direito líquido e certo, sem ordenar diligência alguma",
+     "ordenará, ao final do processo, por ofício, a exibição do documento, com prazo de 30 (trinta) dias",
+     "determinará que o impetrante o obtenha em ação própria, suspendendo o prazo para a impetração",
+     "ordenará, preliminarmente, por ofício, a exibição do documento e marcará o prazo de 10 (dez) dias",
+     "ordenará, preliminarmente, por ofício, a exibição do documento e marcará o prazo de 5 (cinco) dias"
+   ],
+   "answer": 3,
+   "explanation": "O art. 6º, § 1º, da Lei 12.016/2009 (Lei do Mandado de Segurança) trata do caso: \"o juiz ordenará, preliminarmente, por ofício, a exibição desse documento em original ou em cópia autêntica e marcará, para o cumprimento da ordem, o prazo de 10 (dez) dias\". Não há indeferimento imediato nem remessa a ação própria, a ordem vem de forma preliminar (não \"ao final\") e o prazo é de dez dias, e não de cinco ou de trinta. O § 2º acrescenta que, se a autoridade que se recusou a fornecer o documento for a própria coatora, \"a ordem far-se-á no próprio instrumento da notificação\".",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 6º, §§ 1º e 2º"
+ },
+ {
+   "id": "adm-m08-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 169 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), as contratações públicas, além de estarem subordinadas ao controle social, sujeitam-se a linhas de defesa. Considere:\n\nI. A primeira linha é integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade.\nII. A segunda linha é integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade.\nIII. A terceira linha é integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas.\nIV. A implementação das práticas de gestão de riscos e de controle preventivo é de responsabilidade do tribunal de contas.\n\nEstá correto o que se afirma em:",
+   "options": [
+     "I, II e III, apenas.",
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, III e IV, apenas.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "Os itens I, II e III reproduzem os incisos I, II e III do art. 169 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos). O item IV está errado: o § 1º dispõe que a implementação das práticas de gestão de riscos e de controle preventivo \"será de responsabilidade da alta administração do órgão ou entidade\", e não do tribunal de contas, que integra a terceira linha de defesa. O caput exige \"práticas contínuas e permanentes de gestão de riscos e de controle preventivo\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 169, caput, incisos I a III e § 1º"
+ },
+ {
+   "id": "adm-m08-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Conforme a Lei 4.717/1965 (Lei da Ação Popular), decorridos 60 (sessenta) dias da publicação da sentença condenatória de segunda instância sem que o autor ou terceiro promova a execução, o representante do Ministério Público:",
+   "options": [
+     "poderá promovê-la em até 90 (noventa) dias, sem consequência funcional caso não o faça",
+     "a promoverá nos 60 (sessenta) dias seguintes, sob pena de falta grave",
+     "a promoverá nos 30 (trinta) dias seguintes, sob pena de falta grave",
+     "a promoverá nos 30 (trinta) dias seguintes, sob pena de perda do cargo",
+     "aguardará provocação da pessoa jurídica lesada, a quem a lei reserva a execução"
+   ],
+   "answer": 2,
+   "explanation": "O art. 16 da Lei 4.717/1965 (Lei da Ação Popular) diz: \"Caso decorridos 60 (sessenta) dias da publicação da sentença condenatória de segunda instância, sem que o autor ou terceiro promova a respectiva execução. o representante do Ministério Público a promoverá nos 30 (trinta) dias seguintes, sob pena de falta grave\". Logo, o prazo do Ministério Público é de trinta dias (e não de sessenta ou noventa), a execução é dever funcional, e a sanção prevista é a falta grave, não a perda do cargo.",
+   "lawRef": "Lei 4.717/1965 (Lei da Ação Popular), art. 16"
+ },
+ {
+   "id": "adm-m08-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Nos termos da Lei 12.016/2009 (Lei do Mandado de Segurança), não se concederá mandado de segurança quando se tratar:\nI. de ato do qual caiba recurso administrativo, ainda que sem efeito suspensivo;\nII. de decisão judicial da qual caiba recurso com efeito suspensivo;\nIII. de decisão judicial transitada em julgado.\nEstá(ão) correto(s):",
+   "options": [
+     "apenas o item I.",
+     "apenas os itens I e II.",
+     "apenas os itens I e III.",
+     "os itens I, II e III.",
+     "apenas os itens II e III."
+   ],
+   "answer": 4,
+   "explanation": "O art. 5º veda o mandado de segurança: \"I - de ato do qual caiba recurso administrativo com efeito suspensivo, independentemente de caução; II - de decisão judicial da qual caiba recurso com efeito suspensivo; III - de decisão judicial transitada em julgado\". O item I está errado porque omite a exigência de efeito suspensivo: a mera existência de recurso administrativo sem efeito suspensivo não impede o mandado. Os itens II e III reproduzem a lei. A alternativa correta é a E.",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 5º, incisos I, II e III"
+ },
+ {
+   "id": "adm-m08-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Complete conforme a Lei 12.016/2009 (Lei do Mandado de Segurança): ao despachar a inicial, o juiz ordenará a notificação do coator para prestar informações no prazo de ____ dias; findo esse prazo, o Ministério Público opinará no prazo improrrogável de ____ dias; e, com ou sem parecer, a decisão deverá ser proferida em ____ dias.",
+   "options": [
+     "10; 5; 60",
+     "10; 10; 30",
+     "10; 15; 30",
+     "15; 10; 60",
+     "5; 15; 30"
+   ],
+   "answer": 1,
+   "explanation": "O art. 7º, I, manda notificar o coator \"a fim de que, no prazo de 10 (dez) dias, preste as informações\". O art. 12 completa: o Ministério Público \"opinará, dentro do prazo improrrogável de 10 (dez) dias\", e, no parágrafo único, \"com ou sem o parecer do Ministério Público, os autos serão conclusos ao juiz, para a decisão, a qual deverá ser necessariamente proferida em 30 (trinta) dias\". Daí a sequência 10, 10 e 30 (alternativa B). As demais alteram um ou mais prazos, como 5 ou 15 dias para o parecer e 60 dias para a decisão.",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 7º, inciso I, e art. 12, caput e parágrafo único"
+ },
+ {
+   "id": "adm-m08-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre a relação entre o mandado de segurança coletivo e as ações individuais, dispõe a Lei 12.016/2009 (Lei do Mandado de Segurança) que o mandado de segurança coletivo:",
+   "options": [
+     "induz litispendência para as ações individuais, que devem ser extintas sem resolução do mérito quando propostas pelos membros do grupo ou categoria",
+     "beneficia o impetrante a título individual em qualquer caso, ainda que ele não desista do seu mandado de segurança no prazo legal",
+     "exige que o impetrante individual desista de seu mandado no prazo de 15 dias para ser beneficiado pela coisa julgada coletiva",
+     "não induz litispendência, mas a coisa julgada não beneficia o impetrante individual que não pedir desistência em 30 dias da ciência comprovada da impetração coletiva",
+     "não induz litispendência, mas a coisa julgada não beneficia o impetrante individual que não pedir desistência em 120 dias da impetração coletiva"
+   ],
+   "answer": 3,
+   "explanation": "O art. 22, § 1º, estabelece que \"o mandado de segurança coletivo não induz litispendência para as ações individuais, mas os efeitos da coisa julgada não beneficiarão o impetrante a título individual se não requerer a desistência de seu mandado de segurança no prazo de 30 (trinta) dias a contar da ciência comprovada da impetração da segurança coletiva\". A D reproduz o texto. A A afirma litispendência, que a lei nega. A B ignora a exigência de desistência. A C usa prazo de 15 dias, e a E usa 120 dias (que é o prazo do art. 23 para impetrar) sem a ciência comprovada.",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 22, § 1º"
+ },
+ {
+   "id": "adm-m08-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a sentença e o recurso no mandado de segurança, assinale a alternativa INCORRETA, conforme a Lei 12.016/2009 (Lei do Mandado de Segurança).",
+   "options": [
+     "A sentença que conceder o mandado de segurança só pode ser executada após o trânsito em julgado, vedada a execução provisória.",
+     "Da sentença, denegando ou concedendo o mandado, cabe apelação.",
+     "Concedida a segurança, a sentença estará sujeita obrigatoriamente ao duplo grau de jurisdição.",
+     "Estende-se à autoridade coatora o direito de recorrer.",
+     "O pagamento de vencimentos e vantagens a servidor, assegurados em sentença concessiva, só alcança as prestações vencidas a contar do ajuizamento da inicial."
+   ],
+   "answer": 0,
+   "explanation": "A incorreta é a A. O art. 14, § 3º, diz que \"a sentença que conceder o mandado de segurança pode ser executada provisoriamente\", salvo nos casos em que for vedada a concessão da liminar; a lei, portanto, admite a execução provisória. As demais reproduzem o art. 14: o caput (\"cabe apelação\"), o § 1º (\"estará sujeita obrigatoriamente ao duplo grau de jurisdição\"), o § 2º (\"Estende-se à autoridade coatora o direito de recorrer\") e o § 4º (pagamento \"somente será efetuado relativamente às prestações que se vencerem a contar da data do ajuizamento da inicial\").",
+   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 14, caput e §§ 1º a 4º"
+ },
+ {
+   "id": "adm-m08-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Sobre a escolha dos Ministros do Tribunal de Contas da União, o art. 73, § 2º, da Constituição Federal dispõe que serão escolhidos:",
+   "options": [
+     "metade pelo Presidente da República, com aprovação do Senado Federal, e metade pelo Congresso Nacional, sem lista prévia",
+     "um terço pelo Congresso Nacional e dois terços pelo Presidente da República, com aprovação do Senado Federal, entre membros do Ministério Público",
+     "um terço pelo Presidente da República, todos dentre auditores e membros do Ministério Público junto ao Tribunal, em lista tríplice, e dois terços pelo Congresso Nacional",
+     "um terço pelo Presidente da República, sem aprovação do Senado Federal, sendo os demais escolhidos pelo Congresso Nacional entre auditores, procuradores e membros do Ministério Público de Contas",
+     "um terço pelo Presidente da República, com aprovação do Senado, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, e dois terços pelo Congresso"
+   ],
+   "answer": 4,
+   "explanation": "O art. 73, § 2º, dispõe: \"I - um terço pelo Presidente da República, com aprovação do Senado Federal, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento; II - dois terços pelo Congresso Nacional\". A E reproduz esse arranjo. A A usa metade e metade, a B inverte as proporções, a C diz que \"todos\" os indicados pelo Presidente vêm de auditores e membros do Ministério Público (a lei fala em dois, alternadamente), e a D dispensa a aprovação do Senado.",
+   "lawRef": "Constituição Federal, art. 73, § 2º, incisos I e II"
+ },
+ {
+   "id": "adm-m08-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as competências do Tribunal de Contas da União, julgue os itens, conforme o art. 71 da Constituição Federal.\nI. Compete-lhe fiscalizar a aplicação de quaisquer recursos repassados pela União, mediante convênio, acordo, ajuste ou outros instrumentos congêneres, a Estado, ao Distrito Federal ou a Município.\nII. Compete-lhe prestar as informações solicitadas pelo Congresso Nacional, por qualquer de suas Casas ou por qualquer das respectivas Comissões, sobre a fiscalização e os resultados de auditorias e inspeções.\nIII. As decisões do Tribunal de que resulte imputação de débito ou multa têm eficácia de título executivo.\nIV. O Tribunal encaminha ao Congresso Nacional, semestral e bienalmente, relatório de suas atividades.",
+   "options": [
+     "Estão corretos apenas os itens I e II.",
+     "Estão corretos apenas os itens I e IV.",
+     "Estão corretos apenas os itens I, II e III.",
+     "Estão corretos apenas os itens II, III e IV.",
+     "Todos os itens estão corretos."
+   ],
+   "answer": 2,
+   "explanation": "O item IV está errado. O art. 71, § 4º, diz que \"o Tribunal encaminhará ao Congresso Nacional, trimestral e anualmente, relatório de suas atividades\". Os demais reproduzem a Constituição: o inciso VI (\"fiscalizar a aplicação de quaisquer recursos repassados pela União mediante convênio, acordo, ajuste ou outros instrumentos congêneres, a Estado, ao Distrito Federal ou a Município\"), o inciso VII (prestar informações solicitadas pelo Congresso, por qualquer de suas Casas ou Comissões) e o § 3º (\"terão eficácia de título executivo\"). A alternativa C está correta.",
+   "lawRef": "Constituição Federal, art. 71, incisos VI e VII, e §§ 3º e 4º"
+ },
+ {
+   "id": "adm-m08-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a ação popular, assinale a alternativa INCORRETA, conforme a Lei 4.717/1965 (Lei da Ação Popular).",
+   "options": [
+     "A ação prescreve em 5 (cinco) anos.",
+     "A sentença que julgar a lide manifestamente temerária condenará o autor ao pagamento do dobro das custas.",
+     "A sentença tem eficácia de coisa julgada oponível erga omnes, exceto se improcedente por deficiência de prova, caso em que qualquer cidadão poderá propor outra ação com nova prova.",
+     "O Ministério Público acompanhará a ação, sendo-lhe vedado, em qualquer hipótese, assumir a defesa do ato impugnado ou dos seus autores.",
+     "As certidões e informações requeridas pelo cidadão devem ser fornecidas dentro de 15 dias da entrega, sob recibo, do requerimento."
+   ],
+   "answer": 1,
+   "explanation": "A incorreta é a B. O art. 13 prevê que a sentença que julgar a lide \"manifestamente temerária, condenará o autor ao pagamento do décuplo das custas\", e não do dobro. As demais estão corretas: o art. 21 (\"prescreve em 5 (cinco) anos\"); o art. 18 (\"eficácia de coisa julgada oponível erga omnes, exceto no caso de haver sido a ação julgada improcedente por deficiência de prova\"); o art. 6º, § 4º (\"vedado, em qualquer hipótese, assumir a defesa do ato impugnado\"); e o art. 1º, § 5º (\"dentro de 15 (quinze) dias da entrega, sob recibo\").",
+   "lawRef": "Lei 4.717/1965 (Lei da Ação Popular), arts. 1º, § 5º, 6º, § 4º, 13, 18 e 21"
  }
 ];

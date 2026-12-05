@@ -12,6 +12,9 @@ function fixture(opts) {
   const dom = new JSDOM('<!doctype html><html><body><nav id="centralSidebar"><div class="nav"><button data-central-native="disciplines">Disciplinas</button></div></nav><div class="student-nav-scroll"><button class="student-quick-nav">Lei em Dia</button><button class="student-quick-nav">Vade Mecum</button></div><section id="studentMorePanel"><div class="student-more-grid"><button data-student-more-action="settings">Config</button></div></section></body></html>', { url: 'https://t.local/', runScripts: 'outside-only', pretendToBeVisual: true });
   const w = dom.window;
   for (const f of ['content/questoes/index.js', 'content/questoes/titulos.js', 'content/questoes/adm/m03.js', 'ui/questoes-bank-v1.js', 'ui/questoes-area-v1.js']) w.eval(read(f));
+  // Os testes desta área usam um módulo de 10 questões: o módulo real tem 20 (10 originais + 10 de letra da lei), então reduzimos aqui.
+  w.BC_QUESTOES.adm[3].length = 10;
+  w.BC_QUESTOES_QTD.adm[3] = 10;
   dom.api = installFakeQuestoesApi(w, opts);
   return dom;
 }
@@ -169,7 +172,7 @@ test('módulo com mais de 10 questões: tudo acompanha a quantidade real', async
   assert.match(d.querySelector('.bcqa-q[data-i="11"] .bcqa-meta').textContent, /QUESTÃO 12 DE 12/);
   assert.match(d.querySelector('[data-stats]').textContent, /0\/12 respondidas/);
   w.BCQuestoesArea.openHub();
-  assert.match(d.querySelector('[data-disc="adm"]').textContent, /222 questões/);
+  assert.match(d.querySelector('[data-disc="adm"]').textContent, /412 questões/);
   assert.doesNotMatch(d.body.textContent, /Dez questões|10 questões inéditas/);
   dom.window.close();
 });

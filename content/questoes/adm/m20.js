@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 1,
   "explanation": "O art. 52 da Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD) prevê advertência, multa simples (de até 2% do faturamento da pessoa jurídica de direito privado, limitada a R$ 50 milhões por infração), multa diária, publicização, bloqueio, eliminação, suspensão parcial do banco de dados, suspensão da atividade de tratamento e proibição de atividades. O § 3º diz que as sanções dos incisos I, IV, V, VI, X, XI e XII podem ser aplicadas às entidades e aos órgãos públicos, sem prejuízo da Lei 8.112/1990 (Estatuto dos Servidores Públicos Federais), da Lei 8.429/1992 (Lei de Improbidade Administrativa) e da Lei 12.527/2011 (Lei de Acesso à Informação); as multas dos incisos II e III ficam de fora (A e C estão erradas). O § 1º diz que as sanções são aplicadas após procedimento administrativo com ampla defesa (E está errada). O § 6º diz que as suspensões e a proibição só cabem depois de imposta ao menos uma das sanções dos incisos II a VI no mesmo caso, e o inciso XI diz que a suspensão dura no máximo 6 meses, prorrogável por igual período (D está errada).",
   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), art. 52, caput e §§ 1º, 3º e 6º (sanções administrativas)"
+ },
+ {
+   "id": "adm-m20-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre o tratamento de dados pessoais de acesso público e a dispensa de consentimento na Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), analise as afirmativas.\nI. O tratamento de dados pessoais cujo acesso é público deve considerar a finalidade, a boa-fé e o interesse público que justificaram sua disponibilização.\nII. É dispensada a exigência de consentimento para os dados tornados manifestamente públicos pelo titular, resguardados os direitos do titular e os princípios previstos na Lei.\nIII. A dispensa da exigência de consentimento desobriga os agentes de tratamento das demais obrigações previstas na Lei, inclusive da observância dos princípios gerais.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "Apenas I.",
+     "II e III, apenas.",
+     "I, II e III.",
+     "Apenas III."
+   ],
+   "answer": 0,
+   "explanation": "Estão corretos os itens I e II. O art. 7º, § 3º, dispõe que \"o tratamento de dados pessoais cujo acesso é público deve considerar a finalidade, a boa-fé e o interesse público que justificaram sua disponibilização\", e o § 4º dispensa o consentimento \"para os dados tornados manifestamente públicos pelo titular, resguardados os direitos do titular e os princípios previstos nesta Lei\". O item III contraria o § 6º: \"A eventual dispensa da exigência do consentimento não desobriga os agentes de tratamento das demais obrigações previstas nesta Lei, especialmente da observância dos princípios gerais\".",
+   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), art. 7º, §§ 3º, 4º e 6º (dados de acesso público e dispensa de consentimento)"
+ },
+ {
+   "id": "adm-m20-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 9º da Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), que trata do acesso facilitado do titular às informações sobre o tratamento de seus dados, assinale a correta.",
+   "options": [
+     "Se houver mudança da finalidade do tratamento não compatível com o consentimento original, basta o controlador informar o titular em até 30 dias após a alteração, mantido o consentimento.",
+     "O consentimento será meramente anulável se as informações fornecidas ao titular tiverem conteúdo enganoso ou abusivo, cabendo ao titular provar o prejuízo sofrido.",
+     "Havendo mudança de finalidade incompatível com o consentimento original, o controlador deve informar previamente o titular, que poderá revogar o consentimento.",
+     "Quando o tratamento for condição para o fornecimento de produto ou serviço, o titular será informado de seus direitos apenas se os solicitar expressamente ao controlador.",
+     "As informações devem ser disponibilizadas ao titular de forma clara, mas a identificação do controlador e suas informações de contato podem ser omitidas na hipótese de consentimento."
+   ],
+   "answer": 2,
+   "explanation": "O art. 9º, § 2º, prevê que, se houver \"mudanças da finalidade para o tratamento de dados pessoais não compatíveis com o consentimento original, o controlador deverá informar previamente o titular sobre as mudanças de finalidade, podendo o titular revogar o consentimento, caso discorde das alterações\". Erram as demais: o § 1º diz que o consentimento \"será considerado nulo\" se as informações tiverem \"conteúdo enganoso ou abusivo\" ou não forem apresentadas previamente com transparência; o § 3º manda informar o titular \"com destaque\" quando o tratamento for condição para fornecer produto ou serviço; e os incisos III e IV do caput incluem \"identificação do controlador\" e \"informações de contato do controlador\" entre as informações a serem disponibilizadas.",
+   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), art. 9º, caput e §§ 1º a 3º (acesso facilitado às informações sobre o tratamento)"
+ },
+ {
+   "id": "adm-m20-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o término do tratamento e a eliminação de dados pessoais, segundo os arts. 15 e 16 da Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD).",
+   "options": [
+     "O término do tratamento ocorre, entre outras hipóteses, quando se verifica que a finalidade foi alcançada ou que os dados deixaram de ser necessários ou pertinentes à finalidade específica.",
+     "O término do tratamento pode decorrer de comunicação do titular, inclusive no exercício do direito de revogação do consentimento, resguardado o interesse público.",
+     "O término do tratamento pode decorrer de determinação da autoridade nacional, quando houver violação ao disposto na Lei.",
+     "Os dados pessoais serão eliminados após o término do tratamento, autorizada a conservação para o cumprimento de obrigação legal ou regulatória pelo controlador.",
+     "Após o término do tratamento, é autorizada a conservação para uso exclusivo do controlador, vedado o acesso por terceiro, ainda que os dados não estejam anonimizados."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a que dispensa a anonimização. O art. 16, IV, autoriza a conservação para \"uso exclusivo do controlador, vedado seu acesso por terceiro, e desde que anonimizados os dados\". As demais seguem o texto: o art. 15, I, prevê a \"verificação de que a finalidade foi alcançada ou de que os dados deixaram de ser necessários ou pertinentes ao alcance da finalidade específica almejada\"; o inciso III, a \"comunicação do titular, inclusive no exercício de seu direito de revogação do consentimento\", resguardado o interesse público; o inciso IV, a \"determinação da autoridade nacional, quando houver violação ao disposto nesta Lei\"; e o art. 16, I, a conservação para \"cumprimento de obrigação legal ou regulatória pelo controlador\".",
+   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), arts. 15, I, III e IV, e 16, I e IV (término do tratamento e conservação)"
+ },
+ {
+   "id": "adm-m20-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre o tratamento dado pela Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD) às empresas públicas e sociedades de economia mista, assinale a correta.",
+   "options": [
+     "As que atuam em regime de concorrência, sujeitas ao art. 173 da Constituição, têm o mesmo tratamento dos órgãos do Poder Público; ao operacionalizarem políticas públicas, o das pessoas jurídicas de direito privado.",
+     "Em regime de concorrência (art. 173 da CF), têm o tratamento das pessoas jurídicas de direito privado; ao operacionalizarem políticas públicas, o dos órgãos do Poder Público.",
+     "Recebem sempre o tratamento dispensado aos órgãos e entidades do Poder Público, qualquer que seja a atividade que exerçam ou o regime em que atuem.",
+     "Recebem sempre o tratamento dispensado às pessoas jurídicas de direito privado particulares, ainda que estejam executando políticas públicas.",
+     "Ficam excluídas do âmbito de aplicação da Lei quando atuarem em regime de concorrência, mas se submetem às regras do Poder Público quando prestarem serviço público."
+   ],
+   "answer": 1,
+   "explanation": "O art. 24 da LGPD dispõe: \"As empresas públicas e as sociedades de economia mista que atuam em regime de concorrência, sujeitas ao disposto no art. 173 da Constituição Federal, terão o mesmo tratamento dispensado às pessoas jurídicas de direito privado particulares\"; e o parágrafo único acrescenta que, \"quando estiverem operacionalizando políticas públicas e no âmbito da execução delas, terão o mesmo tratamento dispensado aos órgãos e às entidades do Poder Público\". As demais opções invertem a regra, generalizam um único tratamento ou criam uma exclusão do âmbito da Lei que o art. 24 não prevê.",
+   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), art. 24, caput e parágrafo único (empresas públicas e sociedades de economia mista)"
+ },
+ {
+   "id": "adm-m20-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA. Segundo o art. 33 da Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), a transferência internacional de dados pessoais somente é permitida, entre outros casos:",
+   "options": [
+     "para países ou organismos internacionais que proporcionem grau de proteção de dados pessoais adequado ao previsto na Lei.",
+     "quando o controlador oferecer e comprovar garantias de cumprimento dos princípios, dos direitos do titular e do regime de proteção de dados, na forma de cláusulas-padrão contratuais.",
+     "quando a transferência for necessária para a cooperação jurídica internacional entre órgãos públicos de inteligência, de investigação e de persecução, de acordo com os instrumentos de direito internacional.",
+     "quando o titular tiver fornecido consentimento genérico, que abranja também outras finalidades, desde que haja informação prévia sobre o caráter internacional da operação.",
+     "quando a transferência for necessária para a proteção da vida ou da incolumidade física do titular ou de terceiro."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que admite consentimento genérico. O art. 33, VIII, exige que \"o titular tiver fornecido o seu consentimento específico e em destaque para a transferência, com informação prévia sobre o caráter internacional da operação, distinguindo claramente esta de outras finalidades\". As demais estão no artigo: inciso I (países ou organismos que proporcionem \"grau de proteção de dados pessoais adequado\"); inciso II, \"b\" (cláusulas-padrão contratuais, entre outras garantias); inciso III (cooperação jurídica internacional entre órgãos públicos de inteligência, de investigação e de persecução); e inciso IV (proteção da vida ou da incolumidade física do titular ou de terceiro).",
+   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), art. 33, I a IV e VIII (transferência internacional de dados)"
+ },
+ {
+   "id": "adm-m20-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre o encarregado pelo tratamento de dados pessoais na Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), analise as afirmativas.\nI. A identidade e as informações de contato do encarregado deverão ser divulgadas publicamente, de forma clara e objetiva, preferencialmente no sítio eletrônico do controlador.\nII. As atividades do encarregado consistem, entre outras, em aceitar reclamações e comunicações dos titulares, prestar esclarecimentos e adotar providências, bem como receber comunicações da autoridade nacional e adotar providências.\nIII. A autoridade nacional não pode estabelecer hipóteses de dispensa da necessidade de indicação do encarregado, ainda que considerados a natureza e o porte da entidade.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "I, II e III.",
+     "Apenas III."
+   ],
+   "answer": 1,
+   "explanation": "Estão corretos os itens I e II. O art. 41, § 1º, dispõe que \"a identidade e as informações de contato do encarregado deverão ser divulgadas publicamente, de forma clara e objetiva, preferencialmente no sítio eletrônico do controlador\", e o § 2º, I e II, inclui entre as atividades do encarregado \"aceitar reclamações e comunicações dos titulares, prestar esclarecimentos e adotar providências\" e \"receber comunicações da autoridade nacional e adotar providências\". O item III contraria o § 3º, segundo o qual a autoridade nacional \"poderá estabelecer normas complementares sobre a definição e as atribuições do encarregado, inclusive hipóteses de dispensa da necessidade de sua indicação, conforme a natureza e o porte da entidade ou o volume de operações de tratamento de dados\".",
+   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), art. 41, caput e §§ 1º a 3º (encarregado pelo tratamento de dados pessoais)"
+ },
+ {
+   "id": "adm-m20-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a segurança dos dados pessoais, segundo os arts. 46 a 49 da Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), assinale a correta.",
+   "options": [
+     "O dever de garantir a segurança da informação prevista na Lei cessa com o término do tratamento dos dados pessoais pelo agente.",
+     "A adoção de medidas de segurança cabe exclusivamente ao controlador, ficando o operador isento desse dever quando atue em nome daquele.",
+     "A autoridade nacional não pode dispor sobre padrões técnicos mínimos de segurança, matéria reservada à regulamentação do Poder Executivo.",
+     "O atendimento aos requisitos de segurança e aos padrões de boas práticas pelos sistemas de tratamento é recomendável, mas não obrigatório.",
+     "As medidas de segurança devem ser observadas desde a concepção do produto ou serviço até a sua execução."
+   ],
+   "answer": 4,
+   "explanation": "O art. 46, § 2º, determina que as medidas de segurança \"deverão ser observadas desde a fase de concepção do produto ou do serviço até a sua execução\". As demais erram: o art. 47 obriga \"os agentes de tratamento ou qualquer outra pessoa que intervenha em uma das fases do tratamento\" a garantir a segurança da informação \"mesmo após o seu término\"; o art. 46, caput, impõe o dever aos \"agentes de tratamento\" (controlador e operador); o § 1º diz que \"a autoridade nacional poderá dispor sobre padrões técnicos mínimos\"; e o art. 49 afirma que os sistemas \"devem ser estruturados de forma a atender aos requisitos de segurança, aos padrões de boas práticas e de governança\".",
+   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), arts. 46, caput e §§ 1º e 2º, 47 e 49 (segurança e sigilo de dados)"
+ },
+ {
+   "id": "adm-m20-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 48 da Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), em relação à comunicação de incidente de segurança, assinale a correta.",
+   "options": [
+     "O controlador comunica à autoridade nacional e ao titular o incidente que possa acarretar risco ou dano relevante, em prazo razoável definido pela autoridade.",
+     "O controlador deve comunicar apenas à autoridade nacional, no prazo improrrogável de 72 horas, o incidente que possa acarretar risco ou dano relevante aos titulares.",
+     "O operador deve comunicar o incidente diretamente aos titulares, ficando o controlador dispensado de comunicar à autoridade nacional.",
+     "A comunicação somente é obrigatória quando houver dano efetivo e comprovado aos titulares, vedada a comunicação de simples risco.",
+     "No juízo de gravidade do incidente, a comprovação de medidas técnicas que tornem os dados ininteligíveis para terceiros não autorizados deve ser desconsiderada."
+   ],
+   "answer": 0,
+   "explanation": "O art. 48, caput, determina: \"O controlador deverá comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares\", e o § 1º acrescenta que a comunicação \"será feita em prazo razoável, conforme definido pela autoridade nacional\". Erram as demais: a Lei não fixa 72 horas nem limita a comunicação à autoridade; o dever é do controlador; basta \"risco ou dano relevante\"; e o § 3º manda avaliar, no juízo de gravidade, \"eventual comprovação de que foram adotadas medidas técnicas adequadas que tornem os dados pessoais afetados ininteligíveis\", e não desconsiderá-la.",
+   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), art. 48, caput e §§ 1º a 3º (comunicação de incidente de segurança)"
+ },
+ {
+   "id": "adm-m20-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre o registro das operações e o relatório de impacto, na Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), analise as afirmativas.\nI. Apenas o controlador deve manter registro das operações de tratamento de dados pessoais que realizar, sendo o operador dispensado dessa obrigação.\nII. A autoridade nacional poderá determinar ao controlador que elabore relatório de impacto à proteção de dados pessoais, inclusive de dados sensíveis, referente a suas operações de tratamento, nos termos de regulamento, observados os segredos comercial e industrial.\nIII. O relatório deverá conter, no mínimo, a descrição dos tipos de dados coletados, a metodologia utilizada para a coleta e para a garantia da segurança das informações e a análise do controlador com relação a medidas, salvaguardas e mecanismos de mitigação de risco adotados.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas I.",
+     "I e II, apenas.",
+     "II e III, apenas.",
+     "Todos os itens estão corretos.",
+     "Apenas III."
+   ],
+   "answer": 2,
+   "explanation": "Estão corretos os itens II e III. O art. 38, caput, permite que a autoridade nacional determine ao controlador que elabore relatório de impacto, \"inclusive de dados sensíveis\", e o parágrafo único exige conteúdo mínimo com \"a descrição dos tipos de dados coletados, a metodologia utilizada para a coleta e para a garantia da segurança das informações e a análise do controlador com relação a medidas, salvaguardas e mecanismos de mitigação de risco adotados\". O item I erra: o art. 37 estabelece que \"o controlador e o operador devem manter registro das operações de tratamento de dados pessoais que realizarem, especialmente quando baseado no legítimo interesse\".",
+   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), arts. 37 e 38, caput e parágrafo único (registro das operações e relatório de impacto)"
+ },
+ {
+   "id": "adm-m20-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Segundo os princípios do art. 6º da Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), assinale a alternativa que traz princípio e definição corretamente associados.",
+   "options": [
+     "Transparência: garantia, aos titulares, de consulta facilitada e gratuita sobre a forma e a duração do tratamento, bem como sobre a integralidade de seus dados pessoais.",
+     "Segurança: adoção de medidas para prevenir a ocorrência de danos em virtude do tratamento de dados pessoais, ainda que sem relação com acessos não autorizados.",
+     "Não discriminação: limitação do tratamento ao mínimo necessário para a realização de suas finalidades, com abrangência dos dados pertinentes e proporcionais.",
+     "Responsabilização e prestação de contas: demonstração, pelo agente, de medidas eficazes que comprovem o cumprimento das normas de proteção de dados e a eficácia dessas medidas.",
+     "Qualidade dos dados: impossibilidade de realização do tratamento para fins discriminatórios ilícitos ou abusivos, mesmo com o consentimento do titular."
+   ],
+   "answer": 3,
+   "explanation": "O art. 6º, X, define \"responsabilização e prestação de contas: demonstração, pelo agente, da adoção de medidas eficazes e capazes de comprovar a observância e o cumprimento das normas de proteção de dados pessoais e, inclusive, da eficácia dessas medidas\". As demais trocam definições: a consulta facilitada e gratuita é o \"livre acesso\" (inciso IV); a \"transparência\" (inciso VI) é a garantia de \"informações claras, precisas e facilmente acessíveis\"; a \"segurança\" (inciso VII) é a utilização de \"medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados\"; a limitação ao mínimo necessário é a \"necessidade\" (inciso III); e a vedação de fins discriminatórios ilícitos ou abusivos é a \"não discriminação\" (inciso IX).",
+   "lawRef": "Lei 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), art. 6º, III, IV, VI, VII, IX e X (princípios do tratamento de dados)"
  }
 ];

@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 2,
   "explanation": "O art. 6º, XLVI, da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) diz que a ARP é documento \"vinculativo e obrigacional, com característica de compromisso para futura contratação\". O art. 83 diz que a existência de preços registrados implica compromisso de fornecimento nas condições estabelecidas, mas \"não obrigará a Administração a contratar\", facultada a realização de licitação específica, desde que motivada. Assim, quem fica vinculado é o fornecedor (erro da D), e a Administração não precisa adquirir todo o quantitativo nem indenizar (erro da A e da E). O registro de preços não é modalidade: o art. 78 diz que são procedimentos auxiliares o credenciamento, a pré-qualificação, o procedimento de manifestação de interesse, o sistema de registro de preços e o registro cadastral (erro da B).",
   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), arts. 6º, XLVI, 78 e 83 (registro de preços)"
+ },
+ {
+   "id": "adm-m14-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Sobre a aplicação das regras de tratamento favorecido às microempresas e empresas de pequeno porte nas licitações da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), nos termos do art. 4º, julgue os itens.\nI. Aplicam-se às licitações e contratos da Lei as disposições dos arts. 42 a 49 da Lei Complementar 123/2006.\nII. Na licitação para aquisição de bens ou contratação de serviços em geral, essas disposições não se aplicam ao item cujo valor estimado for superior à receita bruta máxima admitida para enquadramento como empresa de pequeno porte.\nIII. Os benefícios ficam limitados às microempresas e empresas de pequeno porte que, no ano-calendário da licitação, ainda não tenham celebrado contratos com a Administração cujos valores somados extrapolem a receita bruta máxima admitida para enquadramento como empresa de pequeno porte, devendo o órgão exigir declaração de observância desse limite.\nIV. Nas contratações com prazo de vigência superior a 1 ano, será considerado o valor total do contrato na aplicação dos limites dos §§ 1º e 2º.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "I, II e III.",
+     "II, III e IV.",
+     "I, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O art. 4º, caput, manda aplicar \"os arts. 42 a 49 da Lei Complementar nº 123\" (item I). O § 1º, I, afasta essas disposições, nas licitações de bens e serviços em geral, \"ao item cujo valor estimado for superior à receita bruta máxima admitida para fins de enquadramento como empresa de pequeno porte\" (item II). O § 2º limita os benefícios às microempresas e empresas de pequeno porte que, no ano-calendário da licitação, ainda não tenham celebrado contratos cujos valores somados extrapolem aquela receita, com declaração do licitante (item III). O item IV está errado: o § 3º determina que, nas contratações com vigência superior a 1 ano, \"será considerado o valor anual do contrato\", e não o valor total.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 4º, caput e §§ 1º a 3º"
+ },
+ {
+   "id": "adm-m14-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Sobre as definições do art. 6º da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa INCORRETA.",
+   "options": [
+     "Serviços e fornecimentos contínuos são os serviços contratados e as compras realizadas pela Administração para a manutenção da atividade administrativa, decorrentes de necessidades permanentes ou prolongadas.",
+     "Nos serviços contínuos com regime de dedicação exclusiva de mão de obra, os empregados do contratado ficam à disposição nas dependências do contratante para a prestação dos serviços.",
+     "Nos serviços contínuos com regime de dedicação exclusiva de mão de obra, o contratado possibilita a fiscalização pelo contratante quanto à distribuição, controle e supervisão dos recursos humanos alocados aos seus contratos.",
+     "Nos serviços contínuos com regime de dedicação exclusiva de mão de obra, o contratado pode compartilhar os recursos humanos e materiais de uma contratação para execução simultânea de outros contratos.",
+     "Serviços não contínuos ou contratados por escopo são os que impõem ao contratado o dever de realizar prestação específica em período predeterminado, prorrogável, desde que justificadamente, pelo prazo necessário à conclusão do objeto."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que permite o compartilhamento. O art. 6º, XVI, \"b\", exige que \"o contratado não compartilhe os recursos humanos e materiais disponíveis de uma contratação para execução simultânea de outros contratos\". As demais reproduzem o texto: inciso XV (contínuos: \"manutenção da atividade administrativa, decorrentes de necessidades permanentes ou prolongadas\"); inciso XVI, \"a\" (empregados \"à disposição nas dependências do contratante\") e \"c\" (possibilidade de \"fiscalização pelo contratante quanto à distribuição, controle e supervisão dos recursos humanos\"); e inciso XVII (serviços por escopo, \"podendo ser prorrogado, desde que justificadamente, pelo prazo necessário à conclusão do objeto\").",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 6º, XV, XVI, alíneas \"a\", \"b\" e \"c\", e XVII"
+ },
+ {
+   "id": "adm-m14-autoral-13",
+   "origem": "autoral-ia",
+   "q": "Sobre a matriz de riscos, definida no art. 6º, XXVII, da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa correta.",
+   "options": [
+     "No caso de obrigações de meio, a matriz estabelece com precisão as frações do objeto em que não haverá liberdade para os contratados inovarem, devendo haver obrigação de aderência entre a execução e a solução predefinida no anteprojeto ou no projeto básico.",
+     "No caso de obrigações de resultado, a matriz estabelece com precisão as frações do objeto em que não haverá liberdade para os contratados inovarem em soluções metodológicas ou tecnológicas, com obrigação de aderência ao anteprojeto.",
+     "A matriz é cláusula contratual caracterizadora do equilíbrio econômico-financeiro final do contrato, definidora apenas dos riscos assumidos pelo contratado.",
+     "A matriz lista os eventos supervenientes que possam causar impacto no equilíbrio econômico-financeiro, sendo vedada a previsão de termo aditivo por ocasião de sua ocorrência.",
+     "A matriz é documento autônomo, que não integra o contrato, e define os riscos da Administração antes da assinatura do ajuste."
+   ],
+   "answer": 0,
+   "explanation": "O art. 6º, XXVII, define a matriz de riscos como \"cláusula contratual definidora de riscos e de responsabilidades entre as partes e caracterizadora do equilíbrio econômico-financeiro inicial do contrato\", com, no mínimo, a listagem de eventos supervenientes e a \"previsão de eventual necessidade de prolação de termo aditivo\"; na alínea \"b\", para obrigações de resultado, as frações com liberdade de inovar; na alínea \"c\", \"no caso de obrigações de meio, estabelecimento preciso das frações do objeto com relação às quais não haverá liberdade para os contratados inovarem... devendo haver obrigação de aderência entre a execução e a solução predefinida\". As demais trocam resultado e meio, falam em equilíbrio final, vedam o aditivo ou tratam a matriz como documento fora do contrato.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 6º, XXVII, alíneas \"a\", \"b\" e \"c\""
+ },
+ {
+   "id": "adm-m14-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Sobre as vedações impostas ao agente público designado para atuar na área de licitações e contratos, previstas no art. 9º da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa correta.",
+   "options": [
+     "É vedado estabelecer tratamento diferenciado de natureza comercial, legal, trabalhista, previdenciária ou qualquer outra entre empresas brasileiras e estrangeiras, inclusive quanto a moeda e local de pagamento, salvo quando envolvido financiamento de agência internacional de que o Brasil seja parte.",
+     "As vedações do art. 9º aplicam-se sem ressalvas, inclusive nos casos em que a lei autorize expressamente tratamento distinto.",
+     "É vedado estabelecer tratamento diferenciado de natureza comercial, legal, trabalhista, previdenciária ou qualquer outra entre empresas brasileiras e estrangeiras, inclusive quanto a moeda, modalidade e local de pagamento, mesmo quando envolvido financiamento de agência internacional.",
+     "Pode participar da execução do contrato agente público do órgão contratante, desde que não integre a equipe que conduziu a licitação.",
+     "A resistência ao andamento dos processos só configura vedação quando o agente atue com dolo específico de obter vantagem para si."
+   ],
+   "answer": 2,
+   "explanation": "O art. 9º, II, veda \"estabelecer tratamento diferenciado de natureza comercial, legal, trabalhista, previdenciária ou qualquer outra entre empresas brasileiras e estrangeiras, inclusive no que se refere a moeda, modalidade e local de pagamento, mesmo quando envolvido financiamento de agência internacional\"; por isso não há a exceção mencionada na primeira alternativa. O caput ressalva \"os casos previstos em lei\", e não ocorre aplicação sem ressalvas. O § 1º dispõe que \"Não poderá participar, direta ou indiretamente, da licitação ou da execução do contrato agente público de órgão ou entidade licitante ou contratante\". O inciso III veda \"opor resistência injustificada ao andamento dos processos\", sem exigir dolo específico.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 9º, caput, II, III e § 1º"
+ },
+ {
+   "id": "adm-m14-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Sobre as regras do art. 12 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) para o processo licitatório, julgue os itens.\nI. Os documentos serão produzidos por escrito, com data e local de sua realização e assinatura dos responsáveis.\nII. O desatendimento de exigências meramente formais que não comprometam a aferição da qualificação do licitante ou a compreensão do conteúdo de sua proposta não importará seu afastamento da licitação nem a invalidação do processo.\nIII. O reconhecimento de firma somente será exigido quando houver dúvida de autenticidade, salvo imposição legal.\nIV. A prova de autenticidade de cópia de documento público ou particular somente poderá ser feita mediante autenticação em cartório.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e II.",
+     "II e IV.",
+     "I e IV.",
+     "II, III e IV.",
+     "I, II e III."
+   ],
+   "answer": 4,
+   "explanation": "Os itens I, II e III reproduzem o art. 12, I (\"os documentos serão produzidos por escrito, com data e local de sua realização e assinatura dos responsáveis\"), III (\"o desatendimento de exigências meramente formais... não importará seu afastamento da licitação ou a invalidação do processo\") e V (\"o reconhecimento de firma somente será exigido quando houver dúvida de autenticidade, salvo imposição legal\"). O item IV está errado: o inciso IV diz que \"a prova de autenticidade de cópia de documento público ou particular poderá ser feita perante agente da Administração, mediante apresentação de original ou de declaração de autenticidade por advogado, sob sua responsabilidade pessoal\", sem exigir cartório.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 12, I, III, IV e V"
+ },
+ {
+   "id": "adm-m14-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Sobre as pessoas que não podem disputar licitação ou participar da execução de contrato, nos termos do art. 14 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa correta.",
+   "options": [
+     "Não pode disputar a licitação a empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 10% do capital com direito a voto, quando a licitação versar sobre obra, serviços ou fornecimento de bens a ela necessários, ainda que subcontratado.",
+     "Não pode participar a pessoa que, nos 5 anos anteriores à divulgação do edital, tenha sido condenada administrativamente por exploração de trabalho infantil.",
+     "Não pode disputar a licitação a empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5% do capital com direito a voto, responsável técnico ou subcontratado, quando a licitação versar sobre obra, serviços ou fornecimento de bens a ela necessários.",
+     "Podem concorrer entre si empresas controladoras, controladas ou coligadas, desde que apresentem propostas por meio de representantes distintos.",
+     "Equiparam-se aos autores do projeto apenas as empresas controladoras das empresas responsáveis pela elaboração do projeto."
+   ],
+   "answer": 2,
+   "explanation": "O art. 14, II, impede a participação de \"empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com direito a voto, responsável técnico ou subcontratado\". As demais erram: o percentual não é 10%; o inciso VI exige condenação \"judicialmente, com trânsito em julgado\", nos \"5 (cinco) anos anteriores à divulgação do edital\"; o inciso V proíbe empresas \"controladoras, controladas ou coligadas... concorrendo entre si\"; e o § 3º diz que \"Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo econômico\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 14, II, V, VI e § 3º"
+ },
+ {
+   "id": "adm-m14-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Complete conforme o art. 15 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos): o edital deverá estabelecer para o consórcio acréscimo de ___ sobre o valor exigido de licitante individual para a habilitação econômico-financeira, salvo justificação; esse acréscimo não se aplica aos consórcios compostos, em sua totalidade, de ___; e, para efeito de habilitação técnica, admite-se o ___ dos quantitativos de cada consorciado.",
+   "options": [
+     "10% a 20%; microempresas e pequenas empresas; somatório.",
+     "10% a 30%; microempresas e pequenas empresas; somatório.",
+     "10% a 30%; empresas nacionais; somatório.",
+     "10% a 30%; microempresas e pequenas empresas; maior quantitativo apresentado por um dos consorciados.",
+     "20% a 30%; microempresas e pequenas empresas; somatório."
+   ],
+   "answer": 1,
+   "explanation": "O art. 15, § 1º, determina: \"O edital deverá estabelecer para o consórcio acréscimo de 10% (dez por cento) a 30% (trinta por cento) sobre o valor exigido de licitante individual para a habilitação econômico-financeira, salvo justificação\". O § 2º afasta o acréscimo \"aos consórcios compostos, em sua totalidade, de microempresas e pequenas empresas, assim definidas em lei\". E o inciso III do caput admite, \"para efeito de habilitação técnica, [o] somatório dos quantitativos de cada consorciado\". As demais alternativas alteram a faixa percentual, o beneficiário da exceção ou o critério de soma dos quantitativos.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 15, III, §§ 1º e 2º"
+ },
+ {
+   "id": "adm-m14-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Os profissionais organizados sob a forma de cooperativa poderão participar de licitação, nos termos do art. 16 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), quando preenchidas condições. Julgue os itens.\nI. A constituição e o funcionamento da cooperativa observarem as regras da legislação aplicável, em especial a Lei 5.764/1971 (Lei das Cooperativas), a Lei 12.690/2012 (Lei das Cooperativas de Trabalho) e a Lei Complementar 130/2009.\nII. A cooperativa apresentar demonstrativo de atuação em regime cooperado, com repartição de receitas e despesas entre os cooperados.\nIII. Qualquer cooperado, com igual qualificação, ser capaz de executar o objeto contratado, sendo vedado à Administração indicar nominalmente pessoas.\nIV. O objeto da licitação referir-se, no caso de cooperativas da Lei 12.690/2012, a serviços especializados constantes do objeto social, a serem executados de forma principal e em substituição à atuação da cooperativa.\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e III.",
+     "I e IV.",
+     "II e IV.",
+     "III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 0,
+   "explanation": "Os itens I, II e III reproduzem o art. 16, I (legislação aplicável, \"em especial a Lei nº 5.764... a Lei nº 12.690... e a Lei Complementar nº 130\"), II (\"demonstrativo de atuação em regime cooperado, com repartição de receitas e despesas entre os cooperados\") e III (\"qualquer cooperado, com igual qualificação, for capaz de executar o objeto contratado, vedado à Administração indicar nominalmente pessoas\"). O item IV está errado: o inciso IV exige que o objeto se refira a \"serviços especializados constantes do objeto social da cooperativa, a serem executados de forma complementar à sua atuação\", e não de forma principal ou substitutiva.",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 16, I a IV"
+ },
+ {
+   "id": "adm-m14-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as fases do processo de licitação e a forma de sua realização, previstas no art. 17 da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), assinale a alternativa correta.",
+   "options": [
+     "A fase de habilitação poderá, mediante ato motivado com explicitação dos benefícios, anteceder apenas a fase recursal e a de homologação, ainda que isso não esteja previsto no edital da licitação.",
+     "As licitações serão realizadas preferencialmente sob a forma presencial, admitida a forma eletrônica quando motivada.",
+     "Na licitação presencial, a sessão pública de apresentação de propostas será registrada em ata, dispensada a gravação em áudio e vídeo.",
+     "Em relação ao licitante provisoriamente vencedor, o órgão poderá realizar prova de conceito e exame de conformidade da proposta mesmo sem previsão no edital, se houver urgência.",
+     "A fase de habilitação poderá, mediante ato motivado com explicitação dos benefícios decorrentes, anteceder as fases de apresentação de propostas e lances e de julgamento, desde que expressamente previsto no edital."
+   ],
+   "answer": 4,
+   "explanation": "O art. 17, § 1º, dispõe que a habilitação \"poderá, mediante ato motivado com explicitação dos benefícios decorrentes, anteceder as fases referidas nos incisos III e IV do caput\", isto é, propostas e lances e julgamento, \"desde que expressamente previsto no edital de licitação\". As demais erram: o § 2º diz que as licitações serão realizadas \"preferencialmente sob a forma eletrônica, admitida a utilização da forma presencial, desde que motivada\", com sessão \"registrada em ata e gravada em áudio e vídeo\" (também § 5º); e o § 3º só autoriza análise de amostras e prova de conceito do provisoriamente vencedor \"Desde que previsto no edital\".",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 17, § 1º, § 2º, § 3º e § 5º"
+ },
+ {
+   "id": "adm-m14-autoral-20",
+   "origem": "autoral-ia",
+   "q": "O art. 1º, § 3º, da Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos) trata de licitações com recursos de empréstimo ou doação de agência oficial de cooperação estrangeira ou de organismo financeiro de que o Brasil seja parte, e o § 5º trata de contratações de reservas internacionais. Assinale a alternativa INCORRETA.",
+   "options": [
+     "Podem ser admitidas condições decorrentes de acordos internacionais aprovados pelo Congresso Nacional e ratificados pelo Presidente da República.",
+     "Podem ser admitidas condições peculiares à seleção e à contratação constantes de normas das agências ou organismos, desde que exigidas para a obtenção do empréstimo ou doação.",
+     "Podem ser admitidas condições peculiares das agências ou organismos, desde que não conflitem com os princípios constitucionais em vigor.",
+     "As contratações relativas à gestão das reservas internacionais do País serão disciplinadas por regulamento do Ministro da Fazenda, dispensada a observância dos princípios do art. 37 da Constituição Federal.",
+     "As condições peculiares das agências ou organismos devem ser indicadas no contrato de empréstimo ou doação e ter sido objeto de parecer favorável do órgão jurídico do contratante do financiamento, previamente à celebração do contrato."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que fala em regulamento do Ministro da Fazenda. O art. 1º, § 5º, diz que as contratações relativas à gestão das reservas internacionais, \"inclusive as de serviços conexos ou acessórios a essa atividade, serão disciplinadas em ato normativo próprio do Banco Central do Brasil, assegurada a observância dos princípios estabelecidos no caput do art. 37 da Constituição Federal\". As demais estão corretas: § 3º, I (acordos internacionais \"aprovados pelo Congresso Nacional e ratificados pelo Presidente da República\") e II, alíneas \"a\" (exigidas para a obtenção do empréstimo ou doação), \"b\" (não conflitem com os princípios constitucionais) e \"c\" (indicadas no contrato e com parecer favorável do órgão jurídico).",
+   "lawRef": "Lei 14.133/2021 (Lei de Licitações e Contratos Administrativos), art. 1º, § 3º, I e II, \"a\" a \"c\", e § 5º"
  }
 ];

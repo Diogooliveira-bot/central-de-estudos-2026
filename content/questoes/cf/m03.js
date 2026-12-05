@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 17, § 2º, da Constituição Federal diz que os partidos políticos, após adquirirem personalidade jurídica na forma da lei civil, registrarão seus estatutos no Tribunal Superior Eleitoral. A ordem é: primeiro a personalidade civil (registro em cartório), depois o registro do estatuto no TSE, e não o contrário (A) nem em Tribunal Regional (B). O art. 17, § 1º, diz que é assegurada aos partidos autonomia para definir sua estrutura, organização e funcionamento e adotar os critérios de escolha e o regime de suas coligações nas eleições majoritárias, vedada a celebração de coligações nas eleições proporcionais (C erra). O art. 17, II, diz que é vedado o recebimento de recursos financeiros de entidade ou governo estrangeiros, ou subordinação a estes, o que afasta E. Os demais preceitos do caput são caráter nacional, prestação de contas à Justiça Eleitoral e funcionamento parlamentar de acordo com a lei.",
   "lawRef": "Constituição Federal, art. 17, caput, II e §§ 1º e 2º (partidos políticos)"
+ },
+ {
+   "id": "cf-m03-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, a respeito dos direitos dos trabalhadores urbanos e rurais previstos no art. 7º da Constituição Federal.\nI. A remuneração do serviço extraordinário deve ser superior, no mínimo, em cem por cento à do normal.\nII. O gozo de férias anuais remuneradas deve ocorrer com, pelo menos, um terço a mais do que o salário normal.\nIII. A licença à gestante, sem prejuízo do emprego e do salário, tem a duração de cento e oitenta dias.\nIV. O aviso prévio é proporcional ao tempo de serviço, sendo no mínimo de trinta dias, nos termos da lei.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e III.",
+     "II e IV.",
+     "I, II e IV.",
+     "II, III e IV.",
+     "III e IV."
+   ],
+   "answer": 1,
+   "explanation": "O item II reproduz o inciso XVII (\"férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal\") e o item IV, o inciso XXI (\"aviso prévio proporcional ao tempo de serviço, sendo no mínimo de trinta dias, nos termos da lei\"). O item I erra o percentual: o inciso XVI fala em serviço extraordinário \"superior, no mínimo, em cinqüenta por cento à do normal\". O item III erra o prazo: o inciso XVIII fixa a licença à gestante em \"cento e vinte dias\".",
+   "lawRef": "Constituição Federal, art. 7º, XVI, XVII, XVIII e XXI"
+ },
+ {
+   "id": "cf-m03-autoral-12",
+   "origem": "autoral-ia",
+   "q": "O art. 7º, XXXIII, da Constituição Federal proíbe o trabalho noturno, perigoso ou insalubre a menores de ___ anos e de qualquer trabalho a menores de ___ anos, salvo na condição de aprendiz, a partir de ___ anos. Assinale a alternativa que preenche corretamente as lacunas.",
+   "options": [
+     "dezesseis; quatorze; doze.",
+     "dezoito; dezesseis; doze.",
+     "dezoito; quatorze; dezesseis.",
+     "dezoito; dezesseis; quatorze.",
+     "vinte e um; dezesseis; quatorze."
+   ],
+   "answer": 3,
+   "explanation": "Na redação vigente do art. 7º, XXXIII, há \"proibição de trabalho noturno, perigoso ou insalubre a menores de dezoito e de qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos\". As demais alternativas alteram um dos números (doze, vinte e um) ou invertem quatorze e dezesseis, o que repete a redação anterior à Emenda Constitucional 20/1998, que fixava a proibição geral em quatorze anos.",
+   "lawRef": "Constituição Federal, art. 7º, XXXIII"
+ },
+ {
+   "id": "cf-m03-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 8º, VIII, da Constituição Federal protege o empregado sindicalizado contra a dispensa. Assinale a alternativa que reproduz corretamente essa garantia.",
+   "options": [
+     "É vedada a dispensa do sindicalizado desde o registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o fim do mandato, salvo falta grave.",
+     "É vedada a dispensa do empregado sindicalizado a partir da eleição para cargo de direção sindical e, se titular, até um ano após o final do mandato, salvo se cometer falta grave nos termos da lei.",
+     "É vedada a dispensa do empregado sindicalizado a partir do registro da candidatura e, se eleito, ainda que suplente, até seis meses após o final do mandato, salvo se cometer falta grave nos termos da lei.",
+     "É vedada a dispensa do empregado sindicalizado a partir da posse no cargo de direção sindical até um ano após o final do mandato, salvo justa causa reconhecida em lei.",
+     "É vedada a dispensa arbitrária do empregado sindicalizado candidato a cargo de direção sindical até a data da eleição, nos termos de lei complementar."
+   ],
+   "answer": 0,
+   "explanation": "O art. 8º, VIII, veda \"a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo se cometer falta grave nos termos da lei\". As demais alternativas deslocam o termo inicial (eleição, posse), restringem a garantia ao titular ou reduzem o prazo para seis meses, ou ainda a limitam até a eleição e a condicionam a lei complementar, o que o inciso não prevê.",
+   "lawRef": "Constituição Federal, art. 8º, VIII"
+ },
+ {
+   "id": "cf-m03-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA a respeito da organização sindical, nos termos do art. 8º da Constituição Federal.",
+   "options": [
+     "Ao sindicato cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas.",
+     "Ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato.",
+     "É obrigatória a participação dos sindicatos nas negociações coletivas de trabalho.",
+     "O aposentado filiado tem direito a votar e ser votado nas organizações sindicais.",
+     "A assembleia geral fixará a contribuição para o sistema confederativo, descontada em folha, em substituição à contribuição prevista em lei."
+   ],
+   "answer": 4,
+   "explanation": "Pelo art. 8º, IV, a assembleia geral fixa a contribuição para o sistema confederativo \"independentemente da contribuição prevista em lei\", e não \"em substituição\" a ela. Estão corretas as demais: o inciso III (defesa dos direitos e interesses \"coletivos ou individuais da categoria\"), o V (\"ninguém será obrigado a filiar-se ou a manter-se filiado\"), o VI (\"é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho\") e o VII (o aposentado filiado \"tem direito a votar e ser votado\").",
+   "lawRef": "Constituição Federal, art. 8º, III, IV, V, VI e VII"
+ },
+ {
+   "id": "cf-m03-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, a respeito da nacionalidade, nos termos do art. 12 da Constituição Federal.\nI. Para os originários de países de língua portuguesa, exigem-se, para a naturalização, apenas residência por um ano ininterrupto e idoneidade moral.\nII. São naturalizados os estrangeiros de qualquer nacionalidade residentes no Brasil há mais de quinze anos ininterruptos e sem condenação penal, desde que requeiram a nacionalidade brasileira.\nIII. São naturalizados os estrangeiros de qualquer nacionalidade residentes no Brasil há mais de trinta anos ininterruptos e sem condenação penal, desde que requeiram a nacionalidade brasileira.\nIV. Aos portugueses com residência permanente no País, se houver reciprocidade em favor de brasileiros, serão atribuídos os direitos inerentes ao brasileiro nato, sem exceção.\nEstão corretos apenas os itens:",
+   "options": [
+     "I e III.",
+     "II e IV.",
+     "I e II.",
+     "I, III e IV.",
+     "II, III e IV."
+   ],
+   "answer": 2,
+   "explanation": "Os itens I e II reproduzem o art. 12, II, a e b: apenas \"residência por um ano ininterrupto e idoneidade moral\" para os de língua portuguesa e residência \"há mais de quinze anos ininterruptos e sem condenação penal\" para os demais, mediante requerimento. O item III usa o prazo antigo, de trinta anos. O item IV erra duas vezes: o § 1º atribui os direitos \"inerentes ao brasileiro\", e não ao nato, \"salvo os casos previstos nesta Constituição\".",
+   "lawRef": "Constituição Federal, art. 12, II, a e b, e § 1º"
+ },
+ {
+   "id": "cf-m03-autoral-16",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA quanto às condições de elegibilidade do art. 14, § 3º, VI, da Constituição Federal, que fixa a idade mínima para o exercício de mandatos e cargos eletivos.",
+   "options": [
+     "Vinte e cinco anos para Deputado Estadual ou Distrital.",
+     "Trinta e cinco anos para Presidente e Vice-Presidente da República e Senador.",
+     "Trinta anos para Governador e Vice-Governador de Estado e do Distrito Federal.",
+     "Vinte e um anos para Deputado Federal, Prefeito, Vice-Prefeito e juiz de paz.",
+     "Dezoito anos para Vereador."
+   ],
+   "answer": 0,
+   "explanation": "O art. 14, § 3º, VI, fixa \"c) vinte e um anos para Deputado Federal, Deputado Estadual ou Distrital, Prefeito, Vice-Prefeito e juiz de paz\", de modo que a idade de vinte e cinco anos para Deputado Estadual ou Distrital não existe. Estão corretas as demais: \"a) trinta e cinco anos para Presidente e Vice-Presidente da República e Senador\", \"b) trinta anos para Governador e Vice-Governador de Estado e do Distrito Federal\" e \"d) dezoito anos para Vereador\".",
+   "lawRef": "Constituição Federal, art. 14, § 3º, VI, a a d"
+ },
+ {
+   "id": "cf-m03-autoral-17",
+   "origem": "autoral-ia",
+   "q": "O art. 14, § 8º, da Constituição Federal disciplina a elegibilidade do militar alistável. Assinale a alternativa que reproduz corretamente o dispositivo.",
+   "options": [
+     "Se contar menos de cinco anos de serviço, deverá afastar-se da atividade; se contar mais de cinco anos, será agregado e, se eleito, passará para a inatividade no ato da posse.",
+     "Se contar menos de dez anos de serviço, será agregado pela autoridade superior; se contar mais de dez anos, deverá afastar-se da atividade, qualquer que seja o resultado da eleição.",
+     "Se contar menos de dez anos de serviço, deverá afastar-se da atividade; se contar mais de dez anos, será agregado e, se eleito, retornará à atividade após o mandato.",
+     "Se contar menos de dez anos de serviço, deverá afastar-se da atividade; se contar mais de dez anos, será agregado pela autoridade superior e, se eleito, passará para a reserva no ato da posse, sem prejuízo do mandato.",
+     "Se contar menos de dez anos de serviço, deverá afastar-se da atividade; se contar mais de dez anos, será agregado pela autoridade superior e, se eleito, passará para a inatividade no ato da diplomação."
+   ],
+   "answer": 4,
+   "explanation": "O § 8º do art. 14 prevê: \"I - se contar menos de dez anos de serviço, deverá afastar-se da atividade; II - se contar mais de dez anos de serviço, será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade\". As alternativas erradas trocam o marco de dez para cinco anos, invertem as consequências, falam em retorno à atividade ou deslocam a passagem para a inatividade para o momento da posse.",
+   "lawRef": "Constituição Federal, art. 14, § 8º, I e II"
+ },
+ {
+   "id": "cf-m03-autoral-18",
+   "origem": "autoral-ia",
+   "q": "O art. 14, §§ 10 e 11, da Constituição Federal trata da impugnação de mandato eletivo. Assinale a alternativa que reproduz corretamente os dispositivos.",
+   "options": [
+     "O mandato poderá ser impugnado ante a Justiça Eleitoral no prazo de quinze dias contados da posse, com provas de abuso do poder econômico, corrupção ou fraude; a ação tramitará em segredo de justiça, respondendo o autor se temerária.",
+     "O mandato poderá ser impugnado ante a Justiça Eleitoral no prazo de quinze dias contados da diplomação, com provas de abuso do poder econômico, corrupção ou fraude; a ação tramitará em segredo de justiça.",
+     "O mandato poderá ser impugnado ante a Justiça Eleitoral no prazo de trinta dias contados da diplomação, com provas de abuso do poder econômico, corrupção ou fraude; a ação será pública.",
+     "O mandato poderá ser impugnado ante a Justiça Comum no prazo de quinze dias contados da diplomação, com provas de abuso do poder político, corrupção ou fraude; a ação tramitará em segredo de justiça.",
+     "O mandato poderá ser impugnado ante a Justiça Eleitoral no prazo de quinze dias contados da diplomação, com provas de abuso do poder econômico ou político; a ação será pública e gratuita."
+   ],
+   "answer": 1,
+   "explanation": "Segundo o art. 14, § 10, \"o mandato eletivo poderá ser impugnado ante a Justiça Eleitoral no prazo de quinze dias contados da diplomação, instruída a ação com provas de abuso do poder econômico, corrupção ou fraude\"; e o § 11 completa: \"a ação de impugnação de mandato tramitará em segredo de justiça, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé\". As demais alternativas trocam o termo inicial do prazo, o prazo, a Justiça competente, a causa de pedir ou o caráter sigiloso da ação.",
+   "lawRef": "Constituição Federal, art. 14, §§ 10 e 11"
+ },
+ {
+   "id": "cf-m03-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Nos termos do art. 17, § 3º, da Constituição Federal, somente terão direito a recursos do fundo partidário e a acesso gratuito ao rádio e à televisão os partidos que, alternativamente, preencherem certos requisitos. Assinale a alternativa que os reproduz corretamente.",
+   "options": [
+     "Obtiverem, nas eleições para a Câmara dos Deputados, no mínimo 5% dos votos válidos, distribuídos em pelo menos um terço das unidades da Federação, com mínimo de 2% em cada uma; ou tiverem elegido pelo menos quinze Deputados Federais.",
+     "Obtiverem, nas eleições para a Câmara dos Deputados, no mínimo 3% dos votos válidos, distribuídos em pelo menos metade das unidades da Federação, com mínimo de 1% em cada uma; ou tiverem elegido pelo menos dez Deputados Federais.",
+     "Obtiverem, nas eleições para a Câmara dos Deputados, no mínimo 3% dos votos válidos, distribuídos em pelo menos um terço das unidades da Federação, com mínimo de 2% em cada uma; ou tiverem elegido pelo menos quinze Deputados Federais distribuídos em pelo menos um terço das unidades da Federação.",
+     "Obtiverem, nas eleições para a Câmara dos Deputados e o Senado, no mínimo 3% dos votos válidos em pelo menos um terço das unidades da Federação; e tiverem elegido pelo menos quinze Deputados Federais.",
+     "Tiverem elegido pelo menos quinze Deputados Federais e Senadores distribuídos em pelo menos um terço das unidades da Federação, cumulativamente com 3% dos votos válidos."
+   ],
+   "answer": 2,
+   "explanation": "O art. 17, § 3º, exige que o partido, \"alternativamente\": \"I - obtiverem, nas eleições para a Câmara dos Deputados, no mínimo, 3% (três por cento) dos votos válidos, distribuídos em pelo menos um terço das unidades da Federação, com um mínimo de 2% (dois por cento) dos votos válidos em cada uma delas; ou\" e \"II - tiverem elegido pelo menos quinze Deputados Federais distribuídos em pelo menos um terço das unidades da Federação\". As alternativas erradas alteram percentuais, fração das unidades ou número de deputados, ou tornam os requisitos cumulativos, quando o texto fala em \"alternativamente\".",
+   "lawRef": "Constituição Federal, art. 17, § 3º, I e II"
+ },
+ {
+   "id": "cf-m03-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Julgue os itens a seguir, a respeito do art. 17 da Constituição Federal.\nI. Os partidos políticos devem aplicar no mínimo 10% dos recursos do fundo partidário na criação e na manutenção de programas de promoção e difusão da participação política das mulheres.\nII. O montante do Fundo Especial de Financiamento de Campanha e da parcela do fundo partidário destinada a campanhas eleitorais, bem como o tempo de propaganda gratuita no rádio e na televisão, deverão ser de no mínimo 30% para candidatas, proporcional ao número de candidatas.\nIII. Dos recursos do Fundo Especial de Financiamento de Campanha e do fundo partidário destinados às campanhas, os partidos devem aplicar 30% em candidaturas de pessoas pretas e pardas.\nIV. Os Deputados Federais, Estaduais, Distritais e Vereadores que se desligarem do partido pelo qual tenham sido eleitos perderão o mandato, salvo anuência do partido ou outras hipóteses de justa causa estabelecidas em lei.\nEstão corretos apenas os itens:",
+   "options": [
+     "I, II e III.",
+     "I e IV.",
+     "III e IV.",
+     "II, III e IV.",
+     "I, II, III e IV."
+   ],
+   "answer": 3,
+   "explanation": "O item I erra o percentual: o § 7º exige \"no mínimo 5% (cinco por cento) dos recursos do fundo partidário\" para a participação política das mulheres. Estão corretos o item II (§ 8º, \"no mínimo 30% (trinta por cento), proporcional ao número de candidatas\"), o item III (§ 9º, \"aplicar 30% (trinta por cento) em candidaturas de pessoas pretas e pardas\") e o item IV (§ 6º, perda do mandato de Deputados Federais, Estaduais, Distritais e Vereadores que se desligarem, \"salvo nos casos de anuência do partido ou de outras hipóteses de justa causa estabelecidas em lei\").",
+   "lawRef": "Constituição Federal, art. 17, §§ 6º, 7º, 8º e 9º"
  }
 ];

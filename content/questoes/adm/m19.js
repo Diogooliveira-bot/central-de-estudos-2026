@@ -151,5 +151,155 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
   "answer": 3,
   "explanation": "O art. 32, I, da Lei 12.527/2011 (Lei de Acesso à Informação) diz que constitui conduta ilícita do agente público \"recusar-se a fornecer informação requerida nos termos desta Lei, retardar deliberadamente o seu fornecimento ou fornecê-la intencionalmente de forma incorreta, incompleta ou imprecisa\". A imposição de sigilo para obter proveito ou ocultar ato ilegal é outra conduta, a do inciso V, e não requisito das demais (C está errada). O § 1º, II, diz que, para fins da Lei 8.112/1990 (Estatuto dos Servidores Públicos Federais), essas condutas são infrações administrativas que \"deverão ser apenadas, no mínimo, com suspensão\" (A e B estão erradas). O § 2º diz que o agente pode responder também por improbidade administrativa, nos termos da Lei 1.079/1950 (Lei dos Crimes de Responsabilidade) e da Lei 8.429/1992 (Lei de Improbidade Administrativa), observados os requisitos desta última. A responsabilidade pessoal do servidor não é afastada pela da entidade (E está errada).",
   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 32, I e §§ 1º, II, e 2º (responsabilidade do agente público)"
+ },
+ {
+   "id": "adm-m19-autoral-11",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA sobre o direito de acesso à informação, segundo o art. 7º da Lei 12.527/2011 (Lei de Acesso à Informação).",
+   "options": [
+     "O acesso compreende o direito de obter informação produzida ou custodiada por pessoa física ou entidade privada decorrente de vínculo com órgãos ou entidades, mesmo que o vínculo já tenha cessado.",
+     "O acesso não compreende as informações referentes a projetos de pesquisa e desenvolvimento científicos ou tecnológicos cujo sigilo seja imprescindível à segurança da sociedade e do Estado.",
+     "Quando o acesso integral for negado por a informação ser parcialmente sigilosa, é assegurado o acesso à parte não sigilosa por certidão, extrato ou cópia com ocultação da parte sob sigilo.",
+     "A negativa de acesso às informações, quando não fundamentada, sujeita o responsável a medidas disciplinares, nos termos do art. 32 da Lei.",
+     "O direito de acesso aos documentos utilizados como fundamento de uma decisão é assegurado desde a instauração do procedimento, antes da edição do ato decisório respectivo."
+   ],
+   "answer": 4,
+   "explanation": "A incorreta é a que antecipa o acesso aos documentos de fundamento da decisão. O art. 7º, § 3º, dispõe: \"O direito de acesso aos documentos ou às informações neles contidas utilizados como fundamento da tomada de decisão e do ato administrativo será assegurado com a edição do ato decisório respectivo\". As demais reproduzem o texto: o inciso III inclui a informação custodiada por entidade privada \"mesmo que esse vínculo já tenha cessado\"; o § 1º exclui os projetos de pesquisa cujo sigilo seja imprescindível; o § 2º assegura o acesso à parte não sigilosa \"por meio de certidão, extrato ou cópia com ocultação da parte sob sigilo\"; e o § 4º remete ao art. 32 a negativa não fundamentada.",
+   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 7º, III e §§ 1º a 4º (direito de acesso)"
+ },
+ {
+   "id": "adm-m19-autoral-12",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 8º, § 3º, da Lei 12.527/2011 (Lei de Acesso à Informação), os sítios oficiais em que se divulgam as informações de interesse coletivo devem atender, na forma de regulamento, entre outros, aos seguintes requisitos. Analise-os.\nI. Conter ferramenta de pesquisa de conteúdo que permita o acesso à informação de forma objetiva, transparente, clara e em linguagem de fácil compreensão.\nII. Possibilitar a gravação de relatórios em diversos formatos eletrônicos, inclusive abertos e não proprietários, tais como planilhas e texto.\nIII. Possibilitar o acesso automatizado por sistemas externos exclusivamente em formato proprietário, para preservar a integridade dos dados.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "Apenas I.",
+     "II e III, apenas.",
+     "I, II e III.",
+     "Apenas III."
+   ],
+   "answer": 0,
+   "explanation": "Estão corretos os itens I e II. O art. 8º, § 3º, I, exige \"ferramenta de pesquisa de conteúdo que permita o acesso à informação de forma objetiva, transparente, clara e em linguagem de fácil compreensão\", e o inciso II exige \"possibilitar a gravação de relatórios em diversos formatos eletrônicos, inclusive abertos e não proprietários, tais como planilhas e texto\". O item III contraria o inciso III, que manda \"possibilitar o acesso automatizado por sistemas externos em formatos abertos, estruturados e legíveis por máquina\".",
+   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 8º, § 3º, I a III (requisitos dos sítios oficiais)"
+ },
+ {
+   "id": "adm-m19-autoral-13",
+   "origem": "autoral-ia",
+   "q": "O art. 9º da Lei 12.527/2011 (Lei de Acesso à Informação) prevê a criação de serviço de informações ao cidadão, em local com condições apropriadas. Cabe a esse serviço:",
+   "options": [
+     "atender e orientar o público quanto ao acesso a informações, informar sobre a tramitação de documentos e julgar, em primeira instância, os recursos contra as negativas de acesso.",
+     "atender o público, protocolizar requerimentos de acesso e classificar, no grau reservado, as informações cuja divulgação possa prejudicar a condução de negociações.",
+     "atender e orientar o público sobre o acesso, informar sobre a tramitação de documentos nas unidades e protocolizar requerimentos de acesso.",
+     "orientar o público quanto ao acesso a informações, protocolizar requerimentos e fixar o valor do ressarcimento dos custos de reprodução, a ser pago antes do atendimento.",
+     "informar sobre a tramitação de documentos, protocolizar requerimentos de acesso e exigir do requerente a identificação dos motivos determinantes do pedido de informação."
+   ],
+   "answer": 2,
+   "explanation": "O art. 9º, I, determina a criação de serviço de informações ao cidadão para: \"a) atender e orientar o público quanto ao acesso a informações; b) informar sobre a tramitação de documentos nas suas respectivas unidades; c) protocolizar documentos e requerimentos de acesso a informações\". Não lhe cabe julgar recursos (arts. 15 a 17 tratam dos recursos e das autoridades competentes), classificar informações (competência das autoridades do art. 27) nem exigir motivos do pedido, pois o art. 10, § 3º, veda \"exigências relativas aos motivos determinantes da solicitação de informações de interesse público\".",
+   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 9º, I, \"a\" a \"c\" (serviço de informações ao cidadão)"
+ },
+ {
+   "id": "adm-m19-autoral-14",
+   "origem": "autoral-ia",
+   "q": "Indeferido pelo Ministro de Estado da área o recurso contra o indeferimento de pedido de desclassificação de informação secreta ou ultrassecreta protocolado em órgão da administração pública federal, o art. 17 da Lei 12.527/2011 (Lei de Acesso à Informação) prevê que caberá recurso:",
+   "options": [
+     "ao Presidente da República, como última instância administrativa.",
+     "à Comissão Mista de Reavaliação de Informações.",
+     "à Controladoria-Geral da União, que decidirá em caráter definitivo.",
+     "à Advocacia-Geral da União, para parecer vinculante.",
+     "ao Tribunal de Contas da União, em grau de recurso hierárquico impróprio."
+   ],
+   "answer": 1,
+   "explanation": "O art. 17, § 2º, dispõe: \"Indeferido o recurso previsto no caput que tenha como objeto a desclassificação de informação secreta ou ultrassecreta, caberá recurso à Comissão Mista de Reavaliação de Informações prevista no art. 35\". O caput prevê, antes disso, o recurso \"ao Ministro de Estado da área\", e o § 1º só admite esse recurso depois de submetido \"à apreciação de pelo menos uma autoridade hierarquicamente superior à autoridade que exarou a decisão impugnada\". A lei não prevê recurso ao Presidente da República, à Advocacia-Geral da União ou ao Tribunal de Contas da União nessa hipótese.",
+   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 17, caput e §§ 1º e 2º (recurso contra indeferimento de desclassificação)"
+ },
+ {
+   "id": "adm-m19-autoral-15",
+   "origem": "autoral-ia",
+   "q": "Assinale a alternativa INCORRETA. Nos termos do art. 23 da Lei 12.527/2011 (Lei de Acesso à Informação), são consideradas imprescindíveis à segurança da sociedade ou do Estado e, portanto, passíveis de classificação as informações cuja divulgação ou acesso irrestrito possam:",
+   "options": [
+     "pôr em risco a defesa e a soberania nacionais ou a integridade do território nacional.",
+     "prejudicar ou pôr em risco a condução de negociações ou as relações internacionais do País.",
+     "oferecer elevado risco à estabilidade financeira, econômica ou monetária do País.",
+     "causar risco à arrecadação tributária e ao cumprimento das metas fiscais do exercício financeiro.",
+     "comprometer atividades de inteligência, bem como de investigação ou fiscalização em andamento, relacionadas com a prevenção ou repressão de infrações."
+   ],
+   "answer": 3,
+   "explanation": "A incorreta é a que fala em arrecadação tributária e metas fiscais, hipótese que não consta do rol do art. 23. As demais estão nos incisos: I - \"pôr em risco a defesa e a soberania nacionais ou a integridade do território nacional\"; II - \"prejudicar ou pôr em risco a condução de negociações ou as relações internacionais do País\"; IV - \"oferecer elevado risco à estabilidade financeira, econômica ou monetária do País\"; e VIII - \"comprometer atividades de inteligência, bem como de investigação ou fiscalização em andamento, relacionadas com a prevenção ou repressão de infrações\". O inciso III, por sua vez, trata de \"pôr em risco a vida, a segurança ou a saúde da população\", e o rol não menciona receita tributária nem metas fiscais.",
+   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 23, I a VIII (hipóteses de informações passíveis de classificação)"
+ },
+ {
+   "id": "adm-m19-autoral-16",
+   "origem": "autoral-ia",
+   "q": "No âmbito da administração pública federal, a classificação do sigilo no grau de secreto é de competência das autoridades que podem classificar a informação como ultrassecreta e, também, dos:",
+   "options": [
+     "ocupantes de funções de direção, comando ou chefia de nível DAS 101.5 ou superior, ou de hierarquia equivalente.",
+     "Secretários-Executivos dos Ministérios e dirigentes de agências reguladoras e de serviços sociais autônomos.",
+     "titulares de autarquias, fundações ou empresas públicas e sociedades de economia mista.",
+     "Comandantes de organizações militares e dirigentes de institutos de pesquisa estratégica da administração federal.",
+     "dirigentes das unidades que prestam o serviço de informações ao cidadão em cada órgão ou entidade."
+   ],
+   "answer": 2,
+   "explanation": "O art. 27, II, atribui a classificação \"no grau de secreto, das autoridades referidas no inciso I, dos titulares de autarquias, fundações ou empresas públicas e sociedades de economia mista\". A opção sobre funções de direção de nível DAS 101.5 ou superior traz a regra do grau reservado (inciso III), não a do secreto; os Comandantes da Marinha, do Exército e da Aeronáutica (inciso I, \"d\") não se confundem com comandantes de organizações militares, e institutos de pesquisa não aparecem no rol. Secretários-Executivos, dirigentes de agências e do serviço de informações ao cidadão não constam do rol.",
+   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 27, I a III (competência para classificação no âmbito federal)"
+ },
+ {
+   "id": "adm-m19-autoral-17",
+   "origem": "autoral-ia",
+   "q": "Sobre a decisão que formaliza a classificação de informação em qualquer grau de sigilo, segundo o art. 28 da Lei 12.527/2011 (Lei de Acesso à Informação), analise as afirmativas.\nI. Deverá conter, no mínimo, o assunto sobre o qual versa a informação e o fundamento da classificação, observados os critérios do art. 24.\nII. Deverá conter, no mínimo, a indicação do prazo de sigilo, contado em anos, meses ou dias, ou do evento que defina o seu termo final, e a identificação da autoridade que a classificou.\nIII. A decisão será de acesso público, independentemente do grau de sigilo da informação classificada.\nEstá correto o que se afirma em:",
+   "options": [
+     "I e II, apenas.",
+     "Apenas II.",
+     "I, II e III.",
+     "II e III, apenas.",
+     "Apenas III."
+   ],
+   "answer": 0,
+   "explanation": "Estão corretos os itens I e II, que reproduzem os incisos do art. 28: \"I - assunto sobre o qual versa a informação; II - fundamento da classificação, observados os critérios estabelecidos no art. 24; III - indicação do prazo de sigilo, contado em anos, meses ou dias, ou do evento que defina o seu termo final, conforme limites previstos no art. 24; e IV - identificação da autoridade que a classificou\". O item III erra: o parágrafo único dispõe que \"a decisão referida no caput será mantida no mesmo grau de sigilo da informação classificada\", e não de acesso público.",
+   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 28, I a IV e parágrafo único (decisão de classificação)"
+ },
+ {
+   "id": "adm-m19-autoral-18",
+   "origem": "autoral-ia",
+   "q": "Segundo o art. 30 da Lei 12.527/2011 (Lei de Acesso à Informação), no tocante à publicação de rol de informações e de relatório estatístico, assinale a correta.",
+   "options": [
+     "Semestralmente, a autoridade máxima de cada órgão ou entidade publica o rol das informações desclassificadas no período e relatório estatístico com informações genéricas sobre os solicitantes.",
+     "Anualmente, o responsável pelo serviço de informações ao cidadão publica o rol das informações desclassificadas nos últimos 12 meses e o relatório estatístico de pedidos.",
+     "Anualmente, a autoridade máxima publica o relatório estatístico de pedidos, que deve identificar nominalmente os solicitantes, para fins de controle social.",
+     "Anualmente, a autoridade máxima publica o rol das informações desclassificadas nos últimos 5 anos e o rol dos documentos classificados em apenas um grau de sigilo.",
+     "Anualmente, a autoridade máxima do órgão ou entidade publica, entre outros, o rol das informações desclassificadas nos últimos 12 meses e relatório estatístico com dados genéricos dos solicitantes."
+   ],
+   "answer": 4,
+   "explanation": "O art. 30 dispõe que \"a autoridade máxima de cada órgão ou entidade publicará, anualmente, em sítio à disposição na internet\", entre outros: \"I - rol das informações que tenham sido desclassificadas nos últimos 12 (doze) meses; II - rol de documentos classificados em cada grau de sigilo, com identificação para referência futura; III - relatório estatístico contendo a quantidade de pedidos de informação recebidos, atendidos e indeferidos, bem como informações genéricas sobre os solicitantes\". Erram, portanto, as opções que falam em periodicidade semestral, em publicação pelo responsável do serviço de informações, em identificação nominal dos solicitantes e em período de 5 anos.",
+   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 30, I a III (publicação anual de rol de informações e relatório estatístico)"
+ },
+ {
+   "id": "adm-m19-autoral-19",
+   "origem": "autoral-ia",
+   "q": "Sobre as sanções aplicáveis à pessoa física ou entidade privada que detiver informações em virtude de vínculo com o poder público e deixar de observar a Lei 12.527/2011 (Lei de Acesso à Informação), analise as afirmativas.\nI. A suspensão temporária de participar em licitação e o impedimento de contratar com a administração pública podem ser aplicados por prazo não superior a 5 anos.\nII. As sanções de advertência, rescisão do vínculo com o poder público e suspensão temporária poderão ser aplicadas juntamente com a multa, assegurado o direito de defesa do interessado no prazo de 10 dias.\nIII. A aplicação da declaração de inidoneidade é de competência exclusiva da autoridade máxima do órgão ou entidade pública, facultada a defesa do interessado no prazo de 10 dias da abertura de vista.\nEstá correto o que se afirma em:",
+   "options": [
+     "Apenas II.",
+     "II e III, apenas.",
+     "I e III, apenas.",
+     "Todos os itens estão corretos.",
+     "Apenas I."
+   ],
+   "answer": 1,
+   "explanation": "Estão corretos os itens II e III. O art. 33, § 1º, permite aplicar as sanções dos incisos I, III e IV (advertência, rescisão e suspensão) \"juntamente com a do inciso II, assegurado o direito de defesa do interessado, no respectivo processo, no prazo de 10 (dez) dias\", e o § 3º atribui a declaração de inidoneidade à \"competência exclusiva da autoridade máxima do órgão ou entidade pública, facultada a defesa do interessado, no respectivo processo, no prazo de 10 (dez) dias da abertura de vista\". O item I troca o prazo: o inciso IV fixa suspensão e impedimento \"por prazo não superior a 2 (dois) anos\".",
+   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 33, IV e §§ 1º e 3º (sanções a entidades privadas)"
+ },
+ {
+   "id": "adm-m19-autoral-20",
+   "origem": "autoral-ia",
+   "q": "Sobre a Comissão Mista de Reavaliação de Informações, prevista no art. 35 da Lei 12.527/2011 (Lei de Acesso à Informação), assinale a correta.",
+   "options": [
+     "A revisão de ofício da classificação de informações ultrassecretas ou secretas deve ocorrer, no máximo, a cada 2 anos, e a não deliberação implica a manutenção do sigilo.",
+     "Os integrantes da Comissão cumprem mandato de 4 anos, conforme regulamento, vedada qualquer recondução ao final do mandato.",
+     "A Comissão pode prorrogar o prazo de sigilo de informação ultrassecreta quantas vezes forem necessárias, enquanto subsistir ameaça à soberania nacional.",
+     "A revisão de ofício da classificação de documentos ultrassecretos ou secretos ocorre, no máximo, a cada 4 anos, e a não deliberação implica desclassificação automática.",
+     "A Comissão decide sobre o tratamento e a classificação de informações sigilosas em todos os Poderes e em todos os entes da Federação."
+   ],
+   "answer": 3,
+   "explanation": "O art. 35, § 3º, estabelece que a revisão de ofício \"deverá ocorrer, no máximo, a cada 4 (quatro) anos, após a reavaliação prevista no art. 39, quando se tratar de documentos ultrassecretos ou secretos\", e o § 4º dispõe que a não deliberação nos prazos \"implicará a desclassificação automática das informações\". Erram as demais: o § 5º prevê \"mandato de 2 (dois) anos\" para os integrantes; o § 2º limita a prorrogação do sigilo ultrassecreto a \"uma única renovação\"; e o § 1º diz que a Comissão decide \"no âmbito da administração pública federal\".",
+   "lawRef": "Lei 12.527/2011 (Lei de Acesso à Informação), art. 35, § 1º, III, e §§ 2º a 5º (Comissão Mista de Reavaliação de Informações)"
  }
 ];
