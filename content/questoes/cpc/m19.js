@@ -215,91 +215,91 @@ window.BC_QUESTOES=window.BC_QUESTOES||{};
  {
    "id": "cpc-m19-autoral-15",
    "origem": "autoral-ia",
-   "q": "Sobre a medida cautelar na ação direta de inconstitucionalidade (arts. 10 e 11 da Lei 9.868/1999 (Lei da ADI e da ADC)), assinale a alternativa correta.",
+   "q": "Sobre o incidente de arguição de inconstitucionalidade perante os tribunais, nos termos dos arts. 948 e 949 do Código de Processo Civil (Lei 13.105/2015), julgue os itens.\n\nI. Arguida, em controle difuso, a inconstitucionalidade de lei, o relator, após ouvir o Ministério Público e as partes, submeterá a questão à turma ou à câmara à qual competir o conhecimento do processo.\nII. Rejeitada a arguição, a questão será submetida ao plenário do tribunal ou ao seu órgão especial, onde houver.\nIII. Acolhida a arguição, a questão será submetida ao plenário do tribunal ou ao seu órgão especial, onde houver.\nIV. Os órgãos fracionários não submeterão ao plenário ou ao órgão especial a arguição quando já houver pronunciamento destes ou do plenário do Supremo Tribunal Federal sobre a questão.\n\nEstão corretos:",
    "options": [
-     "É concedida por maioria de dois terços dos membros do Tribunal, após audiência, em 5 dias, dos órgãos ou autoridades de que emanou a norma.",
-     "Dotada de eficácia contra todos, é concedida, como regra, com efeito ex tunc, salvo se o Tribunal entender que deva ser ex nunc.",
-     "Concedida a cautelar, não se torna aplicável a legislação anterior acaso existente, vedada manifestação do Tribunal em sentido diverso.",
-     "Salvo no recesso, é concedida por maioria absoluta dos membros do Tribunal, após audiência, em 5 dias, dos órgãos de que emanou a norma.",
-     "Em caso de excepcional urgência, o Tribunal só pode deferir a medida depois da audiência das autoridades, no prazo de 10 dias."
+     "I e II apenas.",
+     "II e IV apenas.",
+     "I, II e III apenas.",
+     "I, III e IV apenas.",
+     "II, III e IV apenas."
    ],
    "answer": 3,
-   "explanation": "O art. 10, caput, diz: “Salvo no período de recesso, a medida cautelar na ação direta será concedida por decisão da maioria absoluta dos membros do Tribunal […] após a audiência dos órgãos ou autoridades dos quais emanou a lei ou ato normativo impugnado, que deverão pronunciar-se no prazo de cinco dias”. O § 3º diz que, “em caso de excepcional urgência”, a medida pode ser deferida “sem a audiência” desses órgãos. O art. 11, § 1º, diz que a cautelar “será concedida com efeito ex nunc, salvo se o Tribunal entender que deva conceder-lhe eficácia retroativa”, e o § 2º diz que ela “torna aplicável a legislação anterior acaso existente, salvo expressa manifestação em sentido contrário”.",
-   "lawRef": "Lei 9.868/1999 (Lei da ADI e da ADC), art. 10, caput e § 3º, e art. 11, §§ 1º e 2º"
+   "explanation": "O art. 948 prevê que, arguida a inconstitucionalidade em controle difuso, “o relator, após ouvir o Ministério Público e as partes, submeterá a questão à turma ou à câmara”. Pelo art. 949, se a arguição for “rejeitada, prosseguirá o julgamento” e, se “acolhida, a questão será submetida ao plenário do tribunal ou ao seu órgão especial”; o parágrafo único dispensa essa remessa quando já houver pronunciamento do plenário, do órgão especial ou do plenário do Supremo Tribunal Federal. O item II está errado, pois troca os efeitos da rejeição pelos da acolhida.",
+   "lawRef": "Lei 13.105/2015 (Código de Processo Civil), arts. 948 e 949, caput, II e parágrafo único"
  },
  {
    "id": "cpc-m19-autoral-16",
    "origem": "autoral-ia",
-   "q": "Sobre a sentença e os recursos no mandado de segurança, nos termos do art. 14 da Lei 12.016/2009 (Lei do Mandado de Segurança), assinale a alternativa INCORRETA.",
+   "q": "Sobre o incidente de arguição de inconstitucionalidade, nos termos do art. 950 do Código de Processo Civil (Lei 13.105/2015), assinale a alternativa INCORRETA.",
    "options": [
-     "Da sentença, denegando ou concedendo o mandado, cabe apelação.",
-     "O pagamento ao servidor, em sentença concessiva, abrange também as prestações vencidas antes do ajuizamento da inicial.",
-     "Concedida a segurança, a sentença estará sujeita obrigatoriamente ao duplo grau de jurisdição.",
-     "Estende-se à autoridade coatora o direito de recorrer da sentença.",
-     "O pagamento a servidor público de prestações pecuniárias assegurado na sentença alcança as que se vencerem a contar do ajuizamento."
+     "Remetida cópia do acórdão a todos os juízes, o presidente do tribunal designará a sessão de julgamento.",
+     "As pessoas jurídicas de direito público responsáveis pela edição do ato questionado só poderão manifestar-se se forem intimadas de ofício pelo relator, sendo vedado que requeiram a sua participação.",
+     "A parte legitimada à propositura das ações previstas no art. 103 da Constituição Federal poderá manifestar-se, por escrito, sobre a questão constitucional, podendo apresentar memoriais ou requerer a juntada de documentos.",
+     "Considerando a relevância da matéria e a representatividade dos postulantes, o relator poderá admitir, por despacho irrecorrível, a manifestação de outros órgãos ou entidades.",
+     "A manifestação escrita da parte legitimada à propositura das ações do art. 103 da Constituição Federal observará o prazo previsto pelo regimento interno do tribunal."
    ],
    "answer": 1,
-   "explanation": "O art. 14, § 4º, diz: “O pagamento de vencimentos e vantagens pecuniárias assegurados em sentença concessiva de mandado de segurança a servidor público da administração direta ou autárquica federal, estadual e municipal somente será efetuado relativamente às prestações que se vencerem a contar da data do ajuizamento da inicial”. Assim, a que inclui prestações anteriores está incorreta. As demais repetem o artigo: caput (“cabe apelação”), § 1º (“obrigatoriamente ao duplo grau de jurisdição”) e § 2º (“Estende-se à autoridade coatora o direito de recorrer”).",
-   "lawRef": "Lei 12.016/2009 (Lei do Mandado de Segurança), art. 14, caput e §§ 1º, 2º e 4º"
+   "explanation": "A alternativa B é a incorreta. O art. 950, § 1º, dispõe que as pessoas jurídicas de direito público responsáveis pela edição do ato questionado “poderão manifestar-se no incidente de inconstitucionalidade se assim o requererem, observados os prazos e as condições previstos no regimento interno do tribunal”; ou seja, a participação decorre de requerimento delas, e não de intimação de ofício. As demais alternativas reproduzem o caput e os §§ 2º e 3º.",
+   "lawRef": "Lei 13.105/2015 (Código de Processo Civil), art. 950, caput e §§ 1º a 3º"
  },
  {
    "id": "cpc-m19-autoral-17",
    "origem": "autoral-ia",
-   "q": "Completa corretamente as lacunas: segundo a Lei do Habeas Data (Lei 9.507/1997), o requerimento apresentado ao órgão depositário do registro será deferido ou indeferido em ____; a decisão será comunicada ao requerente em ____; e, constatada a inexatidão do dado, a retificação será feita em, no máximo, ____ após a entrada do requerimento.",
+   "q": "Segundo o art. 525, §§ 12 e 13, do Código de Processo Civil (Lei 13.105/2015), na impugnação ao cumprimento de sentença, é correto afirmar:",
    "options": [
-     "24 horas; 48 horas; 10 dias.",
-     "48 horas; 24 horas; 15 dias.",
-     "5 dias; 24 horas; 10 dias.",
-     "72 horas; 24 horas; 5 dias.",
-     "48 horas; 24 horas; 10 dias."
+     "A obrigação reconhecida em título executivo judicial só se torna inexigível se o Supremo Tribunal Federal a declarar inconstitucional em controle concentrado, não bastando o controle difuso.",
+     "Os efeitos da decisão do Supremo Tribunal Federal que considera a norma inconstitucional não podem ser modulados no tempo, aplicando-se sempre retroativamente.",
+     "A inexigibilidade alcança apenas o título fundado em lei declarada inconstitucional, e não o fundado em interpretação da lei tida como incompatível com a Constituição Federal.",
+     "A obrigação é inexigível quando o título se fundar em lei considerada inconstitucional por qualquer tribunal de justiça, dispensada decisão do Supremo Tribunal Federal.",
+     "Considera-se também inexigível a obrigação reconhecida em título fundado em lei considerada inconstitucional pelo Supremo Tribunal Federal, em controle concentrado ou difuso, podendo os efeitos dessa decisão ser modulados no tempo."
    ],
    "answer": 4,
-   "explanation": "O art. 2º diz: “O requerimento será apresentado ao órgão ou entidade depositária do registro ou banco de dados e será deferido ou indeferido no prazo de quarenta e oito horas”, e o parágrafo único diz: “A decisão será comunicada ao requerente em vinte e quatro horas”. O art. 4º, § 1º, diz: “Feita a retificação em, no máximo, dez dias após a entrada do requerimento, a entidade ou órgão depositário do registro ou da informação dará ciência ao interessado”. As demais alternativas invertem ou trocam algum desses prazos. O prazo de 15 dias aparece no art. 8º, parágrafo único, II, que trata da prova de decurso sem decisão para a petição inicial.",
-   "lawRef": "Lei 9.507/1997 (Lei do Habeas Data), art. 2º, caput e parágrafo único, e art. 4º, § 1º"
+   "explanation": "O § 12 do art. 525 estabelece que “considera-se também inexigível a obrigação reconhecida em título executivo judicial fundado em lei ou ato normativo considerado inconstitucional pelo Supremo Tribunal Federal, ou fundado em aplicação ou interpretação da lei ou do ato normativo tido pelo Supremo Tribunal Federal como incompatível com a Constituição Federal, em controle de constitucionalidade concentrado ou difuso”. O § 13 acrescenta que os efeitos da decisão “poderão ser modulados no tempo, em atenção à segurança jurídica”. As demais alternativas contrariam esses dispositivos.",
+   "lawRef": "Lei 13.105/2015 (Código de Processo Civil), art. 525, §§ 12 e 13"
  },
  {
    "id": "cpc-m19-autoral-18",
    "origem": "autoral-ia",
-   "q": "Sobre o processamento da petição inicial no mandado de injunção, segundo a Lei 13.300/2016 (Lei do Mandado de Injunção), assinale a alternativa correta.",
+   "q": "Completa corretamente as lacunas: na reclamação, nos termos dos arts. 989 e 991 do Código de Processo Civil (Lei 13.105/2015), ao despachar, o relator requisitará informações da autoridade a quem for imputada a prática do ato impugnado, que as prestará no prazo de ____; determinará a citação do beneficiário da decisão impugnada, que terá prazo de ____ para apresentar a sua contestação; e o Ministério Público, na reclamação que não houver formulado, terá vista do processo por ____ após o decurso do prazo para informações e para a contestação.",
    "options": [
-     "A inicial é indeferida se a impetração for manifestamente incabível ou improcedente, e da decisão do relator cabe agravo em 5 dias.",
-     "Recebida a inicial, o impetrado é notificado para prestar informações no prazo de 15 dias, sob pena de revelia.",
-     "Findo o prazo das informações, o Ministério Público será ouvido e opinará em 5 dias, após o que os autos irão conclusos.",
-     "O relator não pode indeferir a inicial, que só pode ser rejeitada por decisão do órgão colegiado competente.",
-     "Da decisão do relator que indeferir a inicial cabe agravo, no prazo de 15 dias, ao órgão colegiado competente."
+     "10 (dez) dias; 15 (quinze) dias; 5 (cinco) dias",
+     "5 (cinco) dias; 15 (quinze) dias; 10 (dez) dias",
+     "15 (quinze) dias; 10 (dez) dias; 5 (cinco) dias",
+     "10 (dez) dias; 5 (cinco) dias; 15 (quinze) dias",
+     "15 (quinze) dias; 15 (quinze) dias; 10 (dez) dias"
    ],
    "answer": 0,
-   "explanation": "O art. 6º diz: “A petição inicial será desde logo indeferida quando a impetração for manifestamente incabível ou manifestamente improcedente”, e o parágrafo único diz: “Da decisão de relator que indeferir a petição inicial, caberá agravo, em 5 (cinco) dias, para o órgão colegiado competente”. O art. 5º, I, fixa para as informações o prazo de “10 (dez) dias”, sem falar em revelia, e o art. 7º diz que o Ministério Público “opinará em 10 (dez) dias”. Portanto, as alternativas com 15 dias, 5 dias para o parecer ou vedação ao indeferimento pelo relator trocam o texto da lei.",
-   "lawRef": "Lei 13.300/2016 (Lei do Mandado de Injunção), arts. 5º, I, 6º, caput e parágrafo único, e 7º"
+   "explanation": "O art. 989 manda o relator requisitar informações da autoridade, “que as prestará no prazo de 10 (dez) dias”, e determinar a citação do beneficiário da decisão impugnada, “que terá prazo de 15 (quinze) dias para apresentar a sua contestação”. Já o art. 991 prevê que o Ministério Público, na reclamação que não houver formulado, “terá vista do processo por 5 (cinco) dias”. Assim, a sequência correta é 10, 15 e 5 dias.",
+   "lawRef": "Lei 13.105/2015 (Código de Processo Civil), art. 989, I e III; art. 991"
  },
  {
    "id": "cpc-m19-autoral-19",
    "origem": "autoral-ia",
-   "q": "Na Lei da Ação Popular (Lei 4.717/1965), o art. 6º trata dos sujeitos passivos. Assinale a alternativa INCORRETA.",
+   "q": "Sobre a repercussão geral no recurso extraordinário, nos termos do art. 1.035 do Código de Processo Civil (Lei 13.105/2015), assinale a alternativa INCORRETA.",
    "options": [
-     "A ação será proposta contra as entidades do art. 1º, contra quem tiver autorizado, aprovado, ratificado ou praticado o ato, e contra os beneficiários diretos.",
-     "Se não houver benefício direto do ato lesivo, ou se for ele indeterminado ou desconhecido, a ação será proposta somente contra as outras pessoas indicadas.",
-     "A pessoa jurídica cujo ato seja impugnado pode abster-se de contestar ou atuar ao lado do autor, se isso for útil ao interesse público.",
-     "O Ministério Público acompanhará a ação e, se a pessoa jurídica se abstiver de contestar, poderá assumir a defesa do ato impugnado.",
-     "É facultado a qualquer cidadão habilitar-se como litisconsorte ou assistente do autor da ação popular."
+     "Para efeito de repercussão geral, será considerada a existência ou não de questões relevantes do ponto de vista econômico, político, social ou jurídico que ultrapassem os interesses subjetivos do processo.",
+     "Reconhecida a repercussão geral, o relator no Supremo Tribunal Federal determinará a suspensão do processamento de todos os processos pendentes, individuais ou coletivos, que versem sobre a questão e tramitem no território nacional.",
+     "Negada a repercussão geral, o presidente ou o vice-presidente do tribunal de origem negará seguimento aos recursos extraordinários sobrestados na origem que versem sobre matéria idêntica.",
+     "O recurso que tiver a repercussão geral reconhecida terá preferência absoluta sobre todos os demais feitos, inclusive os que envolvam réu preso e os pedidos de habeas corpus.",
+     "A súmula da decisão sobre a repercussão geral constará de ata, que será publicada no diário oficial e valerá como acórdão."
    ],
    "answer": 3,
-   "explanation": "O art. 6º, § 4º, diz que o Ministério Público acompanhará a ação, cabendo-lhe “apressar a produção da prova e promover a responsabilidade, civil ou criminal, dos que nela incidirem, sendo-lhe vedado, em qualquer hipótese, assumir a defesa do ato impugnado ou dos seus autores”. Por isso a alternativa incorreta é a que permite essa assunção. As demais seguem o texto: caput, § 1º, § 3º (a pessoa jurídica “poderá abster-se de contestar o pedido, ou poderá atuar ao lado do autor, desde que isso se afigure útil ao interesse público”) e § 5º (“É facultado a qualquer cidadão habilitar-se como litisconsorte ou assistente do autor da ação popular”).",
-   "lawRef": "Lei 4.717/1965 (Lei da Ação Popular), art. 6º, caput e §§ 1º, 3º, 4º e 5º"
+   "explanation": "A alternativa D é a incorreta. O art. 1.035, § 9º, dispõe que o recurso com repercussão geral reconhecida “terá preferência sobre os demais feitos, ressalvados os que envolvam réu preso e os pedidos de habeas corpus”; logo, a preferência não alcança esses processos. As demais alternativas reproduzem os §§ 1º, 5º, 8º e 11 do mesmo artigo.",
+   "lawRef": "Lei 13.105/2015 (Código de Processo Civil), art. 1.035, §§ 1º, 5º, 8º, 9º e 11"
  },
  {
    "id": "cpc-m19-autoral-20",
    "origem": "autoral-ia",
-   "q": "Completa corretamente as lacunas: na arguição de descumprimento de preceito fundamental (Lei 9.882/1999), o relator pode ouvir os órgãos responsáveis pelo ato, o Advogado-Geral da União ou o Procurador-Geral da República no prazo comum de ____; apreciado o pedido de liminar, solicita informações às autoridades responsáveis no prazo de ____; e o Ministério Público, nas arguições que não houver formulado, tem vista do processo por ____ após o prazo das informações.",
+   "q": "Segundo o art. 101 do Código de Defesa do Consumidor (Lei 8.078/1990), na ação de responsabilidade civil do fornecedor de produtos e serviços, é correto afirmar:",
    "options": [
-     "10 dias; 5 dias; 5 dias.",
-     "5 dias; 10 dias; 15 dias.",
-     "5 dias; 10 dias; 5 dias.",
-     "3 dias; 10 dias; 5 dias.",
-     "5 dias; 30 dias; 10 dias."
+     "A ação deve ser proposta, obrigatoriamente, no foro do domicílio do réu.",
+     "O réu que houver contratado seguro de responsabilidade não poderá chamar ao processo o segurador, cabendo-lhe apenas a denunciação da lide.",
+     "A ação pode ser proposta no domicílio do autor.",
+     "Declarado falido o réu, o síndico não será intimado a informar a existência de seguro, sendo vedado o ajuizamento de ação diretamente contra o segurador.",
+     "A integração do contraditório pelo Instituto de Resseguros do Brasil é obrigatória quando o réu houver contratado seguro de responsabilidade."
    ],
    "answer": 2,
-   "explanation": "O art. 5º, § 2º, diz que o relator poderá ouvir os órgãos ou autoridades responsáveis, “bem como o Advogado-Geral da União ou o Procurador-Geral da República, no prazo comum de cinco dias”. O art. 6º diz: “Apreciado o pedido de liminar, o relator solicitará as informações às autoridades responsáveis pela prática do ato questionado, no prazo de dez dias”. E o art. 7º, parágrafo único, diz que o Ministério Público, “nas argüições que não houver formulado, terá vista do processo, por cinco dias, após o decurso do prazo para informações”. As outras combinações trocam um ou mais desses prazos.",
-   "lawRef": "Lei 9.882/1999 (Lei da ADPF), art. 5º, § 2º, art. 6º, caput, e art. 7º, parágrafo único"
+   "explanation": "O art. 101 do CDC, em seu inciso I, prevê que “a ação pode ser proposta no domicílio do autor”. O inciso II permite ao réu que contratou seguro de responsabilidade “chamar ao processo o segurador, vedada a integração do contraditório pelo Instituto de Resseguros do Brasil”, e, se o réu for declarado falido, o síndico será intimado a informar a existência de seguro, facultando-se o ajuizamento de ação diretamente contra o segurador. As demais alternativas contrariam esse texto.",
+   "lawRef": "Lei 8.078/1990 (Código de Defesa do Consumidor), art. 101, I e II"
  }
 ];
