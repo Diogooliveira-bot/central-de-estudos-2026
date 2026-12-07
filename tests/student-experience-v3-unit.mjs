@@ -123,9 +123,9 @@ test('fluxo progressivo usa módulos reais e não altera o conteúdo ou o acesso
     read('ui/disciplinas-foco-v1.js'),read('central-offline-files-v66172.json'),
   ]);
   assert.match(boot,/disciplinas-foco-v1\.js\?v=20261129modulepage3/);
-  assert.match(boot,/disciplinas-foco-v1\.css\?v=20261207r2/);
+  assert.match(boot,/disciplinas-foco-v1\.css\?v=20261207r3/);
   assert.ok(JSON.parse(offline).files.includes('/ui/disciplinas-foco-v1.js?v=20261129modulepage3'));
-  assert.ok(JSON.parse(offline).files.includes('/ui/disciplinas-foco-v1.css?v=20261207r2'));
+  assert.ok(JSON.parse(offline).files.includes('/ui/disciplinas-foco-v1.css?v=20261207r3'));
   assert.match(script,/BaseCompletaFocusNavigation/);
   assert.match(script,/moduleNodes\(subject\)/);
   assert.match(script,/m\.head\.click\(\)/);

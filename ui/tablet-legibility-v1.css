@@ -79,7 +79,7 @@ html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeVie
   white-space:normal!important;
   overflow-wrap:anywhere;
 }
-html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView.bc-focus-choice #subjects :is(.subject-count,.bc-row-acc) {
+html.bc-tablet-device.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView.bc-focus-choice #subjects .subject-count {
   font-size:.9rem!important;
   white-space:normal!important;
 }

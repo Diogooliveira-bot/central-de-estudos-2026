@@ -324,3 +324,7 @@ html:is([data-bc-theme="dark"],[data-bc-theme="oled"]) .bcqa-pills .err{color:#f
   html.bc-tablet-device.bc-ui-v1 .bcqa-overlay .bcqa-dialog .bcqa-q h3 { font-size:min(1.65rem,3.6vh)!important; }
   html.bc-tablet-device.bc-ui-v1 .bcqa-overlay .bcqa-dialog .bcqa-option { font-size:min(1.45rem,3.3vh)!important; }
 }
+
+/* Percentual de acertos discreto (só na área de Questões) */
+.bcqa-card small.bcqa-acc{font-size:0.72rem;opacity:.8;color:var(--muted,#667e8d)}
+@media (min-width:700px){html.bc-ui-v1 .bcqa-overlay .bcqa-dialog .bcqa-card small.bcqa-acc{font-size:.95rem}}

@@ -261,7 +261,7 @@ html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView:not(.bc-focus-m
 html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView:not(.bc-focus-modules-stage):not(.bc-focus-reading) #subjects .bc-row-icon{grid-column:1!important;grid-row:1!important}
 html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView:not(.bc-focus-modules-stage):not(.bc-focus-reading) #subjects .chev{grid-column:3!important;grid-row:1!important}
 html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView:not(.bc-focus-modules-stage):not(.bc-focus-reading) #subjects .bc-disc-row{
-  grid-column:2!important;grid-row:1!important;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(80px,1fr) auto auto;align-items:center;gap:6px 18px;min-width:0;text-align:left;
+  grid-column:2!important;grid-row:1!important;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(80px,1fr) auto;align-items:center;gap:6px 18px;min-width:0;text-align:left;
 }
 .bc-disc-main{display:flex;flex-direction:column;min-width:0}
 .bc-disc-main b{font-size:1rem;font-weight:700;color:var(--text,#17212f);letter-spacing:-.01em;line-height:1.3}
@@ -269,20 +269,15 @@ html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView:not(.bc-focus-m
 .bc-disc-bar{display:block;height:6px;border-radius:99px;background:#e1edf3;overflow:hidden}
 .bc-disc-bar i{display:block;height:100%;width:0;border-radius:99px;background:#16c6c2}
 .bc-disc-pct{font-size:.8125rem;font-weight:700;color:#0b7f7a;min-width:2.6em;text-align:right}
-.bc-row-acc{font-size:.8125rem;font-weight:600;color:#7a8b98;white-space:nowrap;min-width:9.5em;text-align:right}
-.bc-row-acc.is-empty{font-weight:500;opacity:.75}
 @media(max-width:700px){
   html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView:not(.bc-focus-modules-stage):not(.bc-focus-reading) #subjects .bc-disc-row{grid-template-columns:minmax(0,1fr) auto;gap:6px 10px}
   html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView:not(.bc-focus-modules-stage):not(.bc-focus-reading) #subjects .bc-disc-row{grid-template-columns:minmax(0,1fr)}
-  .bc-disc-bar,.bc-disc-pct,.bc-row-acc{grid-column:1}
+  .bc-disc-bar,.bc-disc-pct{grid-column:1}
   .bc-disc-pct{display:none}
-  .bc-row-acc{min-width:0;text-align:left;font-size:.75rem}
-  .bc-row-acc.is-empty{display:none}
 }
 html[data-central-theme="dark-premium"] .bc-disc-main b,html[data-central-theme="oled-black"] .bc-disc-main b{color:#eaf1f8}
 html[data-central-theme="dark-premium"] .bc-disc-main small,html[data-central-theme="oled-black"] .bc-disc-main small{color:#9db1c0}
 html[data-central-theme="dark-premium"] .bc-disc-bar,html[data-central-theme="oled-black"] .bc-disc-bar{background:#26414f}
-html[data-central-theme="dark-premium"] .bc-row-acc,html[data-central-theme="oled-black"] .bc-row-acc{color:#9db1c0}
 
 /* Aba Disciplinas: também uma por linha, igual à lista do Início. */
 html.bc-ui-v1 #disciplinesView #disciplineGrid{grid-template-columns:minmax(0,1fr)!important;max-width:1100px;margin-inline:auto}
