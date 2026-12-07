@@ -138,32 +138,16 @@
   }
 
   // Ordem fixa da barra, igual em todas as disciplinas.
-  // Texto justificado por padrão (decisão do proprietário); o aluno pode desligar
-  // e a escolha fica guardada no aparelho, para todos os leitores.
-  const JUSTIFY_KEY = 'base-completa:reading-justify:v1';
-  // Padrão: justificado no computador; no celular, alinhado à esquerda (justificar em tela
-  // estreita abre buracos entre as palavras). A escolha do aluno no botão sempre prevalece.
-  let justify = !(g.matchMedia && g.matchMedia('(max-width: 640px)').matches);
-  try { const saved = localStorage.getItem(JUSTIFY_KEY); if (saved === '0' || saved === '1') justify = saved === '1'; } catch (_) {}
+  // Texto sempre justificado (decisão do proprietário), sem botão para o aluno.
+  // Exceção: celular estreito (até 640px) fica alinhado à esquerda, porque justificar
+  // em tela estreita abre buracos entre as palavras.
   function applyJustify() {
-    document.documentElement.classList.toggle('bc-reading-justify', justify);
-    document.querySelectorAll('.bc-std-justify').forEach(b => {
-      b.setAttribute('aria-pressed', String(justify));
-      b.textContent = justify ? '☰ Justificado' : '☰ Justificar';
-    });
+    const narrow = !!(g.matchMedia && g.matchMedia('(max-width: 640px)').matches);
+    document.documentElement.classList.toggle('bc-reading-justify', !narrow);
   }
-  function justifyButton(host) {
-    if (!host || host.querySelector('.bc-std-justify')) return;
-    const button = document.createElement('button');
-    button.type = 'button'; button.className = 'bc-std-justify';
-    button.setAttribute('aria-label', 'Justificar o texto da leitura');
-    button.addEventListener('click', () => {
-      justify = !justify;
-      try { localStorage.setItem(JUSTIFY_KEY, justify ? '1' : '0'); } catch (_) {}
-      applyJustify();
-    });
-    host.appendChild(button);
-    applyJustify();
+  applyJustify();
+  if (g.matchMedia) {
+    try { g.matchMedia('(max-width: 640px)').addEventListener('change', applyJustify); } catch (_) { /* navegador antigo */ }
   }
 
   function order(overlay) {
@@ -175,9 +159,7 @@
     [pick('.bc-native-reader-meta'), pick('[data-finish-reading], .bc-std-finish'), pick('input[type="search"]'),
       pick('.bc-reading-chapters-toggle'), pick('.bc-reading-appearance-controls')]
       .filter(Boolean).forEach(element => tools.appendChild(element));
-    justifyButton(tools);
-    const justifyNode = pick('.bc-std-justify');
-    if (justifyNode) tools.appendChild(justifyNode);
+    tools.querySelectorAll('.bc-std-justify').forEach(node => node.remove());
   }
 
   // CPC M01–M07: capa do PDF (BASE COMPLETA, letras espaçadas) antes do 1º capítulo,
@@ -273,7 +255,6 @@
   function scan() {
     queued = false;
     document.querySelectorAll('.bc-native-reader-overlay').forEach(standardize);
-    document.querySelectorAll('.bc-guided-overlay .bc-m01-toolbar').forEach(justifyButton);
   }
   new MutationObserver(() => { if (!queued) { queued = true; requestAnimationFrame(() => requestAnimationFrame(scan)); } })
     .observe(document.documentElement, {childList: true, subtree: true});
