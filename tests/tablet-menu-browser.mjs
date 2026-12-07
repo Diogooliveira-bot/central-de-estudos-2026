@@ -51,7 +51,7 @@ try {
         l: r.left, r: r.right, t: r.top, b: r.bottom,
         nome: document.querySelector('#studentMoreProfile b')?.textContent,
         chip: document.querySelector('#studentMoreProfile small')?.textContent,
-        itens: [...document.querySelectorAll('#studentMorePanel .student-more-grid>button, #studentMorePanel [data-student-scale]')].map((e) => ({ t: e.textContent.trim().slice(0, 20), h: e.getBoundingClientRect().height })),
+        itens: [...document.querySelectorAll('#studentMorePanel .student-more-grid>button')].map((e) => ({ t: e.textContent.trim().slice(0, 20), h: e.getBoundingClientRect().height })),
         acoes: [...document.querySelectorAll('#studentMorePanel .student-more-grid>button')].map((e) => e.dataset.studentMoreAction || e.id),
       };
     });
@@ -61,10 +61,7 @@ try {
     for (const i of painel.itens) assert.ok(i.h >= 44, `${nome}: "${i.t}" pequeno para toque (${Math.round(i.h)})`);
     for (const a of ['settings', 'bcStudyReportMore', 'bcStudySupportMore', 'logout']) assert.ok(painel.acoes.includes(a), `${nome}: falta ${a} no painel`);
     assert.equal(painel.acoes.at(-1), 'logout', nome + ': "Sair" por último');
-    await page.click('[data-student-scale="1.15"]');
-    const escala = await page.evaluate(() => ({ attr: document.documentElement.getAttribute('data-bc-ui-scale'), ativo: document.querySelector('[data-student-scale].active')?.dataset.studentScale }));
-    assert.equal(escala.attr, '1.15', nome + ': tamanho da letra aplicado');
-    assert.equal(escala.ativo, '1.15', nome + ': botão ativo marcado');
+    assert.equal(await page.evaluate(() => document.querySelectorAll('[data-student-scale],#bcUiScale').length), 0, nome + ': sem controle de tamanho da letra');
     await page.keyboard.press('Escape');
     assert.equal(await page.evaluate(() => document.querySelector('#studentMorePanel').hidden), true, nome + ': Esc fecha o painel');
     await ctx.close();

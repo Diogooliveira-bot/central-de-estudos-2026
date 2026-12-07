@@ -3,6 +3,8 @@
   const UX = global.CentralStudentUX;
   if (!UX || global.__centralStudentShellV3) return;
   global.__centralStudentShellV3 = true;
+  // O tamanho da letra é sempre Automático: quem escolheu um tamanho manual antes volta ao padrão.
+  try { if (global.BCUiScale && Number(global.BCUiScale.get()) !== 0) global.BCUiScale.set(0); } catch (_) { /* segue no padrão */ }
   const { byId, setText } = UX;
   let syncState = global.__BASE_COMPLETA_PREVIEW_GUEST__ === true
     ? { message:'Modo de testes · dados locais, sem sincronização.', type:'ok' }
@@ -97,15 +99,6 @@
     if (label && label.textContent !== name) label.textContent = name;
     if (sub && sub.textContent !== chip) sub.textContent = chip;
     if (sub) sub.hidden = !chip;
-    let current = 0;
-    try { current = Number(global.BCUiScale?.get?.() ?? 0); } catch (_) { current = 0; }
-    document.querySelectorAll('#studentMorePanel [data-student-scale]').forEach((button) => {
-      const active = Number(button.dataset.studentScale) === current;
-      button.classList.toggle('active', active);
-      button.setAttribute('aria-pressed', String(active));
-    });
-    const scale = document.querySelector('#studentMorePanel .student-more-scale');
-    if (scale) scale.hidden = !global.BCUiScale;
   }
   function ensureNavigation() {
     const nav = document.querySelector('#centralSidebar .nav');
@@ -180,23 +173,12 @@
         <div class="student-more-head"><div><small>BASE COMPLETA</small><b>Mais opções</b></div><button type="button" data-student-close-more aria-label="Fechar">×</button></div>
         <div class="student-more-tools" role="group" aria-label="Ferramentas de estudo"><div class="student-more-tools-title">FERRAMENTAS</div></div>
         <div class="student-more-profile" id="studentMoreProfile" aria-live="polite"><span class="student-more-avatar" aria-hidden="true"></span><span class="student-more-who"><b></b><small></small></span></div>
-        <div class="student-more-scale" role="group" aria-label="Tamanho da letra">
-          <span class="student-more-scale-label">Tamanho da letra</span>
-          <div class="student-more-scale-options">
-            <button type="button" data-student-scale="0">Auto</button>
-            <button type="button" data-student-scale="1">Normal</button>
-            <button type="button" data-student-scale="1.15">Maior</button>
-            <button type="button" data-student-scale="1.3">Muito maior</button>
-          </div>
-        </div>
         <div class="student-more-grid">
           <button type="button" data-student-more-action="settings"><span aria-hidden="true">⚙</span><span><b>Configurações</b><small>Tema, conta e dados</small></span></button>
           <button type="button" data-student-more-action="logout"><span aria-hidden="true">⇥</span><span><b>Sair da conta</b><small>Encerrar esta sessão</small></span></button>
         </div>
         <div id="studentConnectionStatus" class="student-connection-status" role="status"></div>`;
       panel.addEventListener('click', (event) => {
-        const scaleButton = event.target.closest('[data-student-scale]');
-        if (scaleButton) { global.BCUiScale?.set(Number(scaleButton.dataset.studentScale)); syncMoreProfile(); return; }
         const action = event.target.closest('[data-student-more-action]')?.dataset.studentMoreAction;
         if (action) runMoreAction(action);
         if (event.target.closest('[data-student-close-more]')) closeMore(true);
