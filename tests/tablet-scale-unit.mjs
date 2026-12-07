@@ -34,9 +34,8 @@ test('resize, orientação e restauração recalculam sem recarregar',async t=>{
  w.dispatchEvent(new w.Event('pageshow'));assert.equal(scale(w),1.15);
 });
 test('preferência alterada em outra aba atualiza o controle',t=>{const w=boot(t);w.BCUiScale.set(1.15);w.localStorage.setItem('central-v6:ui-scale:v1','1.3');w.dispatchEvent(new w.StorageEvent('storage',{key:'central-v6:ui-scale:v1'}));assert.equal(scale(w),1.3);});
-test('controle tem quatro opções, opera imediatamente e informa a opção ativa',async t=>{
- const w=boot(t);await new Promise(r=>setTimeout(r,20));const block=w.document.querySelector('#bcUiScale');assert.ok(block);assert.equal(block.querySelectorAll('button').length,4);
- block.querySelector('[data-bc-ui-scale="1.3"]').click();assert.equal(scale(w),1.3);assert.equal(block.querySelector('.is-active').getAttribute('aria-pressed'),'true');
+test('controle manual de tamanho não é mais exibido',async t=>{
+ const w=boot(t);await new Promise(r=>setTimeout(r,20));assert.equal(w.document.querySelector('#bcUiScale'),null);
 });
 test('tipografia compartilhada não depende de zoom ou alteração dinâmica de viewport',()=>{
  const css=readFileSync('ui/auto-scale-v1.css','utf8');assert.doesNotMatch(css,/\bzoom\s*:/);assert.doesNotMatch(source,/setAttribute\('content'/);
@@ -93,9 +92,9 @@ test('CSS responsivo de tablet é isolado e chega depois do estilo geral',()=>{
  assert.match(css,/font-size:1\.125rem!important/);
  assert.match(css,/font-size:1rem!important/);
  assert.match(css,/any-pointer:coarse/);
- assert.ok(boot.indexOf('ui/tablet-scale-v1.js?v=20261117tablet1')>0);
+ assert.ok(boot.indexOf('ui/tablet-scale-v1.js?v=20261207r1')>0);
  assert.ok(boot.indexOf('ui/tablet-legibility-v1.css?v=20261205r4')>boot.indexOf('ui/auto-scale-v1.css?v=20261115responsive1'));
- for(const p of ['/ui/tablet-scale-v1.js?v=20261117tablet1','/ui/tablet-legibility-v1.css?v=20261205r4']){
+ for(const p of ['/ui/tablet-scale-v1.js?v=20261207r1','/ui/tablet-legibility-v1.css?v=20261205r4']){
   assert.ok(manifest.files.includes(p),p+' não incluído no pacote offline');
  }
 });

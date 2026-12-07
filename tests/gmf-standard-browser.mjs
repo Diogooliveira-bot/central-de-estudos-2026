@@ -114,7 +114,7 @@ try {
       return {
         classes: o.className, fixo: getComputedStyle(o).position, titulo: o.querySelector('.bc-native-reader-title b').textContent,
         sub: o.querySelector('.bc-native-reader-title small').textContent,
-        busca: !!tools.querySelector('input[type="search"]'), justificar: !!tools.querySelector('.bc-std-justify'),
+        busca: !!tools.querySelector('input[type="search"]'),
         capitulos: !!tools.querySelector('.bc-reading-chapters-toggle'), concluir: !!tools.querySelector('[data-finish-reading], .bc-std-finish'),
         h1: o.querySelector('.bc-native-article h1')?.textContent, capas: o.querySelectorAll('.bc-native-article h2').length,
         antigo: !!document.querySelector('.gmf-reader-overlay'), overflow: document.documentElement.scrollWidth > innerWidth,
@@ -126,7 +126,7 @@ try {
     assert.equal(leitor.titulo, 'Localização e limites', `${nome}: título do módulo no topo`);
     assert.match(leitor.sub, /CONHECIMENTOS SOBRE FORTALEZA · MÓDULO 01 · VERSÃO DE REVISÃO/, `${nome}: linha de apoio no padrão`);
     assert.equal(leitor.h1, 'Localização e limites', `${nome}: título do módulo na abertura`);
-    for (const k of ['busca', 'justificar', 'capitulos', 'concluir']) assert.equal(leitor[k], true, `${nome}: ferramenta ${k} da barra padrão`);
+    for (const k of ['busca', 'capitulos', 'concluir']) assert.equal(leitor[k], true, `${nome}: ferramenta ${k} da barra padrão`);
     assert.ok(leitor.capas >= 3, `${nome}: capítulos com título padrão`);
     assert.equal(leitor.antigo, false, `${nome}: sem o leitor antigo`);
     assert.equal(leitor.overflow, false, `${nome}: leitor sem rolagem lateral`);

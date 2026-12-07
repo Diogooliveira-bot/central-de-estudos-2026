@@ -74,6 +74,7 @@
     });
   }
   function ensureControl() {
+    return; // Controle manual removido: o tamanho é sempre Automático.
     var body = document.querySelector('#centralSettingsBackdrop .central-settings-body');
     if (!body || document.getElementById('bcUiScale')) return;
     var block = document.createElement('section');
