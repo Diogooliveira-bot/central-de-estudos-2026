@@ -117,6 +117,43 @@
   document.addEventListener('click', (event) => {
     if (event.target.closest?.('[data-finish-reading],.bc-std-finish')) addGoal('r');
   }, true);
+  // Percentual de acertos por disciplina (histórico de questões deste aparelho), mostrado de forma discreta.
+  function subjectAccuracy(id) {
+    let right = 0, wrong = 0;
+    try {
+      const hist = JSON.parse(localStorage.getItem('central-v6:questoes:v2') || '{}').h || {};
+      const prefix = `${id}-m`;
+      for (const key of Object.keys(hist)) {
+        if (!key.startsWith(prefix)) continue;
+        right += Number(hist[key].c) || 0; wrong += Number(hist[key].e) || 0;
+      }
+    } catch (_) { return null; }
+    const total = right + wrong;
+    return total ? { percent:Math.round(right / total * 100), total } : null;
+  }
+  function ensureAccuracy() {
+    document.querySelectorAll('#subjects > .subject[data-id]').forEach((section) => {
+      const head = section.querySelector(':scope > .subject-head'); if (!head) return;
+      let row = head.querySelector(':scope > .bc-disc-row');
+      if (!row) {
+        row = document.createElement('span'); row.className = 'bc-disc-row';
+        row.innerHTML = '<span class="bc-disc-main"><b></b><small></small></span><span class="bc-disc-bar" aria-hidden="true"><i></i></span><span class="bc-disc-pct"></span><span class="bc-row-acc"></span>';
+        head.appendChild(row);
+      }
+      const name = head.querySelector('.subject-name')?.textContent.trim() || '';
+      const count = head.querySelector('.subject-count')?.textContent.trim() || '';
+      const pct = Math.max(0, Math.min(100, parseInt(head.querySelector('.subject-pct')?.textContent, 10) || 0));
+      setText(row.querySelector('.bc-disc-main b'), name);
+      setText(row.querySelector('.bc-disc-main small'), count);
+      setText(row.querySelector('.bc-disc-pct'), `${pct}%`);
+      const fill = row.querySelector('.bc-disc-bar i'); if (fill && fill.style.width !== `${pct}%`) fill.style.width = `${pct}%`;
+      const acc = subjectAccuracy(section.dataset.id);
+      const node = row.querySelector('.bc-row-acc');
+      setText(node, acc ? `${acc.percent}% de acertos` : 'sem questões ainda');
+      node.classList.toggle('is-empty', !acc);
+      if (acc) node.title = `${acc.total} respostas registradas neste aparelho`; else node.removeAttribute('title');
+    });
+  }
   function ensureWeekSummary() {
     const left = byId('homeView')?.querySelector('.home-grid > div:first-child');
     const intro = byId('disciplinasHome');
@@ -366,7 +403,7 @@
     }, 700);
   }
   function enhance() {
-    canonicalProgress(); ensureNextStep(); ensureWeekSummary(); ensureSubjectSummaries(); ensureDisciplineCards(); ensurePerformance(); ensureOnboarding();
+    canonicalProgress(); ensureNextStep(); ensureWeekSummary(); ensureAccuracy(); ensureSubjectSummaries(); ensureDisciplineCards(); ensurePerformance(); ensureOnboarding();
   }
   global.CentralStudentOnboarding = { open:openOnboarding, close:closeOnboarding, read:() => readJSON(PROFILE_KEY, null) };
   UX.register('dashboard', enhance);

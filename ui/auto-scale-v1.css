@@ -46,7 +46,7 @@ html.bc-ui-v1 .bc-ui-scale-options button { white-space:normal; overflow-wrap:an
   html.bc-ui-v1.bc-topnav body #centralSidebar .student-nav-scroll .nav-text { white-space:normal!important; overflow-wrap:anywhere; }
 }
 @media(min-width:700px) {
-  html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView.bc-focus-choice #subjects { grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))!important; }
+  html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView.bc-focus-choice #subjects { grid-template-columns:minmax(0,1fr)!important; }
 }
 @media(max-width:600px) {
   #appRoot #homeView .bc-focus-module-card { grid-template-columns: minmax(0,1fr) auto 1rem; }
