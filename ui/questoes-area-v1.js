@@ -34,6 +34,13 @@
     t.h[id] = r; gravarHist(t);
     try { g.BCDailyGoal?.question(); } catch (_) { /* meta do dia é opcional */ }
   }
+  // Percentual de acertos (acertos ÷ respostas registradas neste aparelho). prefixo: "disc-m" ou "disc-mNN-".
+  function taxaAcertos(prefixo) {
+    const t = lerHist(); let c = 0, e = 0;
+    Object.keys(t.h).forEach(id => { if (id.startsWith(prefixo)) { c += t.h[id].c || 0; e += t.h[id].e || 0; } });
+    return c + e ? Math.round(c / (c + e) * 100) : null;
+  }
+  const taxaHtml = p => p == null ? '' : '<small class="bcqa-acc">' + p + '% de acertos</small>';
   // Resumo por módulo a partir do histórico (sem baixar os arquivos): id "adm-m03-autoral-01" → adm:3.
   function resumoModulo(disc, n) {
     const t = lerHist(), pref = disc + '-m' + nn(n) + '-';
@@ -138,7 +145,7 @@
       const mods = B.modulos(d); let resp = 0;
       mods.forEach(n => { resp += resumoModulo(d, n).respondidas; });
       const total = mods.reduce((a, n) => a + qtdDe(d, n), 0), pct = total ? Math.round(resp / total * 100) : 0;
-      return '<button type="button" class="bcqa-card" data-disc="' + d + '"><b>' + esc(B.nomes[d]) + '</b><small>' + mods.length + ' módulos · ' + total + ' questões</small>' + barra(pct) + '<small>' + resp + ' já respondidas</small></button>';
+      return '<button type="button" class="bcqa-card" data-disc="' + d + '"><b>' + esc(B.nomes[d]) + '</b><small>' + mods.length + ' módulos · ' + total + ' questões</small>' + barra(pct) + '<small>' + resp + ' já respondidas</small>' + taxaHtml(taxaAcertos(d + '-m')) + '</button>';
     }).join('');
     const corpo = pintar('Questões', 'Escolha a disciplina', '<p class="bcqa-intro">Questões inéditas por módulo, com correção na hora e comentário. Ao abrir um módulo, as respostas começam zeradas; o histórico mostra se você acertou ou errou da última vez.</p><div class="bcqa-grid">' + (cards || '<p class="bcqa-empty">As questões ainda estão carregando. Tente de novo em instantes.</p>') + '</div>', false);
     corpo.querySelectorAll('[data-disc]').forEach(b => b.addEventListener('click', () => abrirDisciplina(b.dataset.disc)));
@@ -156,7 +163,7 @@
     const cards = mods.map(n => {
       const s = resumoModulo(disc, n), qt = qtdDe(disc, n), pct = Math.round(Math.min(s.respondidas, qt) / qt * 100);
       const t = (titulos()[disc] || {})[n] || ('Módulo ' + nn(n));
-      return '<button type="button" class="bcqa-card" data-mod="' + n + '"><small>MÓDULO ' + nn(n) + '</small><b>' + esc(t) + '</b>' + barra(pct) + '<small>' + (s.respondidas ? s.respondidas + '/' + qt + ' já respondidas · ' + s.acertos + ' certas na última vez' : qt + ' questões') + '</small></button>';
+      return '<button type="button" class="bcqa-card" data-mod="' + n + '"><small>MÓDULO ' + nn(n) + '</small><b>' + esc(t) + '</b>' + barra(pct) + '<small>' + (s.respondidas ? s.respondidas + '/' + qt + ' já respondidas · ' + s.acertos + ' certas na última vez' : qt + ' questões') + '</small>' + taxaHtml(taxaAcertos(disc + '-m' + nn(n) + '-')) + '</button>';
     }).join('');
     const corpo = pintar(B ? B.nomes[disc] : 'Questões', 'Escolha o módulo', '<div class="bcqa-grid">' + cards + '</div>', true);
     corpo.querySelectorAll('[data-mod]').forEach(b => b.addEventListener('click', () => abrirModulo(disc, Number(b.dataset.mod), false)));

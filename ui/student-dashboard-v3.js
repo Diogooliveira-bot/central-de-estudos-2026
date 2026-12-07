@@ -117,6 +117,24 @@
   document.addEventListener('click', (event) => {
     if (event.target.closest?.('[data-finish-reading],.bc-std-finish')) addGoal('r');
   }, true);
+  function ensureDisciplineRows() {
+    document.querySelectorAll('#subjects > .subject[data-id]').forEach((section) => {
+      const head = section.querySelector(':scope > .subject-head'); if (!head) return;
+      let row = head.querySelector(':scope > .bc-disc-row');
+      if (!row) {
+        row = document.createElement('span'); row.className = 'bc-disc-row';
+        row.innerHTML = '<span class="bc-disc-main"><b></b><small></small></span><span class="bc-disc-bar" aria-hidden="true"><i></i></span><span class="bc-disc-pct"></span>';
+        head.appendChild(row);
+      }
+      const name = head.querySelector('.subject-name')?.textContent.trim() || '';
+      const count = head.querySelector('.subject-count')?.textContent.trim() || '';
+      const pct = Math.max(0, Math.min(100, parseInt(head.querySelector('.subject-pct')?.textContent, 10) || 0));
+      setText(row.querySelector('.bc-disc-main b'), name);
+      setText(row.querySelector('.bc-disc-main small'), count);
+      setText(row.querySelector('.bc-disc-pct'), `${pct}%`);
+      const fill = row.querySelector('.bc-disc-bar i'); if (fill && fill.style.width !== `${pct}%`) fill.style.width = `${pct}%`;
+    });
+  }
   function ensureWeekSummary() {
     const left = byId('homeView')?.querySelector('.home-grid > div:first-child');
     const intro = byId('disciplinasHome');
@@ -366,7 +384,7 @@
     }, 700);
   }
   function enhance() {
-    canonicalProgress(); ensureNextStep(); ensureWeekSummary(); ensureSubjectSummaries(); ensureDisciplineCards(); ensurePerformance(); ensureOnboarding();
+    canonicalProgress(); ensureNextStep(); ensureWeekSummary(); ensureDisciplineRows(); ensureSubjectSummaries(); ensureDisciplineCards(); ensurePerformance(); ensureOnboarding();
   }
   global.CentralStudentOnboarding = { open:openOnboarding, close:closeOnboarding, read:() => readJSON(PROFILE_KEY, null) };
   UX.register('dashboard', enhance);
