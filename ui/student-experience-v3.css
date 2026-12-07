@@ -483,3 +483,7 @@ html.student-experience-v3 .student-more-grid>[data-student-more-action="logout"
 @media (max-width:460px) {
   html.student-experience-v3 .student-more-scale-options button {font-size:0.75rem;}
 }
+
+/* Botões de ação da tarefa da agenda (Ler, Questões, Lei em Dia). */
+.agenda-task-links{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center}
+.agenda-task-links .agenda-study{min-height:44px;padding:8px 12px;font-weight:800}

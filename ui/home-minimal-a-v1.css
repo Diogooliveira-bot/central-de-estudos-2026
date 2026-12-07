@@ -188,3 +188,8 @@ html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView .side-col>.card
     font-size:1.1875rem!important;
   }
 }
+
+/* Meta de hoje: uma barra única; "Hoje na agenda" só aparece quando há tarefas hoje. */
+html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView .student-week-summary .student-goal-bar{display:block;height:8px;margin-top:8px;border-radius:99px;background:rgba(127,127,127,.22);overflow:hidden}
+html.student-experience-v3.bc-ui-v1.bc-topnav #appRoot #homeView .student-week-summary .student-goal-bar i{display:block;height:100%;border-radius:99px;background:#1d9e96;transition:width .3s}
+html.student-experience-v3.bc-ui-v1.bc-topnav.bc-agenda-today-empty #appRoot #homeView .home-today-card{display:none!important}

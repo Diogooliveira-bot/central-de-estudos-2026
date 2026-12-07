@@ -5,7 +5,8 @@
 
   var KEY='central-v6:appearance';
   var THEMES=['paper-yellow','paper-white','sage-study','editorial-gray','legal-mist','dark-premium','oled-black'];
-  var LEGACY={light:'paper-white',dark:'dark-premium',oled:'oled-black'};
+  // Só três temas são oferecidos; quem tinha salvo outro é levado ao mais parecido.
+  var LEGACY={light:'paper-white',dark:'dark-premium',oled:'dark-premium','oled-black':'dark-premium','sage-study':'paper-white','editorial-gray':'paper-white','legal-mist':'paper-white'};
   var progressSelector='.progress-line,.subject-bar,.cf-module-bar,.cf-qbar,.anki-duo-progress,.ct-meter,.bc-progress';
   var pendingRoots=new Set();
   var progressScheduled=false;
