@@ -36,6 +36,11 @@
     }
   }
   function nextRecommendation() {
+    const last = readLast();
+    if (last && typeof last === 'object') return {
+      eyebrow:'Continuar de onde parou', title:friendlyLastTitle(last),
+      meta:Number.isFinite(Number(last.at)) && Number(last.at)>0 ? 'Último acesso: '+new Date(Number(last.at)).toLocaleString('pt-BR') : 'Retome o último conteúdo acessado', action:'resume', label:'Continuar estudo',
+    };
     const pending = agendaTasks(0).find((task) => !task.done);
     if (pending) {
       const id = subjectId(pending.disciplineId || pending.discipline);
@@ -45,11 +50,6 @@
         action:id ? 'subject' : 'plan', id, label:id ? 'Começar agora' : 'Ver plano',
       };
     }
-    const last = readLast();
-    if (last && typeof last === 'object') return {
-      eyebrow:'Continuar de onde parou', title:friendlyLastTitle(last),
-      meta:Number.isFinite(Number(last.at)) && Number(last.at)>0 ? 'Último acesso: '+new Date(Number(last.at)).toLocaleString('pt-BR') : 'Retome o último conteúdo acessado', action:'resume', label:'Continuar estudo',
-    };
     const list = subjects().filter((subject) => subject.id !== 'rlm');
     let selected = list[0]; let moduleNumber = 1;
     for (const subject of list) {
@@ -96,6 +96,23 @@
     }
     return { total, done, pending:Math.max(0, total - done), percent:total ? Math.round(done / total * 100) : 0 };
   }
+  // Meta do dia: 10 questões e 1 leitura concluída. Contagem guardada só neste aparelho.
+  const GOAL_KEY = 'base-completa:daily-goal:v1';
+  const GOAL_QUESTIONS = 10, GOAL_READINGS = 1;
+  function todayKey() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function readGoal() {
+    try { const x = JSON.parse(localStorage.getItem(GOAL_KEY) || 'null'); if (x && x.day === todayKey()) return { day:x.day, q:Number(x.q) || 0, r:Number(x.r) || 0 }; } catch (_) { /* sem dados */ }
+    return { day:todayKey(), q:0, r:0 };
+  }
+  function addGoal(field) {
+    const goal = readGoal(); goal[field] += 1;
+    try { localStorage.setItem(GOAL_KEY, JSON.stringify(goal)); } catch (_) { /* segue sem salvar */ }
+    UX.schedule?.();
+  }
+  global.BCDailyGoal = { question:() => addGoal('q'), reading:() => addGoal('r'), get:readGoal };
+  document.addEventListener('click', (event) => {
+    if (event.target.closest?.('[data-finish-reading],.bc-std-finish')) addGoal('r');
+  }, true);
   function ensureWeekSummary() {
     const left = byId('homeView')?.querySelector('.home-grid > div:first-child');
     const intro = byId('disciplinasHome');
@@ -103,13 +120,20 @@
     let summary = byId('studentWeekSummary');
     if (!summary) {
       summary = document.createElement('section'); summary.id = 'studentWeekSummary'; summary.className = 'student-week-summary';
-      summary.setAttribute('aria-label', 'Resumo dos próximos sete dias'); left.insertBefore(summary, intro);
+      summary.setAttribute('aria-label', 'Meta de hoje'); left.insertBefore(summary, intro);
     }
-    const stats = weekStats(); const signature = `${stats.done}:${stats.pending}:${stats.percent}`;
+    const goal = readGoal(); const stats = weekStats();
+    const q = Math.min(goal.q, GOAL_QUESTIONS), r = Math.min(goal.r, GOAL_READINGS);
+    const percent = Math.round((q + r) / (GOAL_QUESTIONS + GOAL_READINGS) * 100);
+    const todayTasks = agendaTasks(0); const agenda = todayTasks.length;
+    document.documentElement.classList.toggle('bc-agenda-today-empty', agenda === 0);
+    const signature = `${goal.day}:${goal.q}:${goal.r}:${agenda}:${stats.done}`;
     if (summary.dataset.signature === signature) return;
     summary.dataset.signature = signature;
-    summary.innerHTML = `<div><small>Próximos 7 dias</small><b>${stats.total ? `${stats.done} de ${stats.total} concluídas` : 'Plano ainda vazio'}</b></div>
-      <div><span><b>${stats.done}</b><small>concluídas</small></span><span><b>${stats.pending}</b><small>pendentes</small></span><span><b>${stats.percent}%</b><small>ritmo</small></span></div>`;
+    summary.setAttribute('aria-label', 'Meta de hoje');
+    summary.innerHTML = `<div><small>Meta de hoje</small><b>${percent >= 100 ? 'Meta cumprida. Bom trabalho!' : `${GOAL_READINGS} leitura e ${GOAL_QUESTIONS} questões`}</b>
+      <span class="student-goal-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percent}"><i style="width:${percent}%"></i></span></div>
+      <div><span><b>${r}/${GOAL_READINGS}</b><small>leitura</small></span><span><b>${q}/${GOAL_QUESTIONS}</b><small>questões</small></span><span><b>${percent}%</b><small>da meta</small></span></div>`;
   }
   function lastMatchesSubject(last, subject) {
     if (!last || !subject) return false;

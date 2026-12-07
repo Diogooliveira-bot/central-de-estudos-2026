@@ -82,6 +82,7 @@ html.bc-ui-v1 .bc-reading-appearance .bc-native-study-progress {border-color:var
 html.bc-ui-v1 .bc-reading-appearance .bc-native-article table {display:block;max-width:100%;overflow:auto;border-color:var(--bc-reading-line)!important;}
 html.bc-ui-v1 .bc-reading-appearance .bc-native-article :is(td,th) {border-color:var(--bc-reading-line)!important;}
 html.bc-ui-v1 .bc-reading-appearance .bc-native-article th {background:var(--bc-reading-inset)!important;}
+.bc-reading-appearance-controls[hidden],#bc-reading-legacy-controls[hidden] {display:none!important;}
 .bc-reading-appearance-controls {display:flex;align-items:center;gap:5px;margin-left:auto;font:600 0.8125rem/1.3 system-ui,sans-serif;}
 .bc-reading-appearance-controls button {min-height:40px;padding:8px 12px;border:1px solid var(--bc-reading-line);border-radius:5px;background:var(--bc-reading-paper);color:var(--bc-reading-text);cursor:pointer;white-space:nowrap;}
 .bc-reading-appearance-controls output {min-width:42px;text-align:center;color:var(--bc-reading-muted);font-size:0.75rem;}

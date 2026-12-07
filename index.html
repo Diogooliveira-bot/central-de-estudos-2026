@@ -1020,7 +1020,7 @@ setTimeout(function(){
 <div id="centralSettingsBackdrop" class="central-settings-backdrop hidden" onclick="if(event.target===this)closeCentralSettings()">
  <section class="central-settings" role="dialog" aria-modal="true" aria-labelledby="centralSettingsTitle">
   <div class="central-settings-head">
-   <div><h2 id="centralSettingsTitle">Configurações</h2><p>Aparência da Central de Estudos</p></div>
+   <div><h2 id="centralSettingsTitle">Configurações</h2><p>Aparência e conta</p></div>
    <button class="central-settings-close" onclick="closeCentralSettings()" aria-label="Fechar">×</button>
   </div>
   <div class="central-settings-body">
@@ -1039,30 +1039,10 @@ setTimeout(function(){
      <div class="central-theme-preview" aria-hidden="true"><i style="--swatch:#F8F7F3"></i><i style="--swatch:#FFFFFF"></i><i style="--swatch:#DDD8CE"></i><i style="--swatch:#0E8583"></i></div>
      <button type="button" class="central-theme-option" data-central-theme-choice="paper-white" onclick="setCentralTheme('paper-white')">Aplicar tema</button>
     </article>
-    <article class="central-theme-card" data-theme-card="sage-study">
-     <div class="central-theme-card-head"><span class="central-theme-name">Verde sálvia estudo</span><span class="central-theme-active">Ativo</span></div>
-     <div class="central-theme-preview" aria-hidden="true"><i style="--swatch:#EAF0E9"></i><i style="--swatch:#F5F9F4"></i><i style="--swatch:#C8D5CA"></i><i style="--swatch:#176F6B"></i></div>
-     <button type="button" class="central-theme-option" data-central-theme-choice="sage-study" onclick="setCentralTheme('sage-study')">Aplicar tema</button>
-    </article>
-    <article class="central-theme-card" data-theme-card="editorial-gray">
-     <div class="central-theme-card-head"><span class="central-theme-name">Cinza editorial</span><span class="central-theme-active">Ativo</span></div>
-     <div class="central-theme-preview" aria-hidden="true"><i style="--swatch:#EFF0EF"></i><i style="--swatch:#FFFFFF"></i><i style="--swatch:#D1D4D2"></i><i style="--swatch:#167E82"></i></div>
-     <button type="button" class="central-theme-option" data-central-theme-choice="editorial-gray" onclick="setCentralTheme('editorial-gray')">Aplicar tema</button>
-    </article>
-    <article class="central-theme-card" data-theme-card="legal-mist">
-     <div class="central-theme-card-head"><span class="central-theme-name">Azul névoa jurídico</span><span class="central-theme-active">Ativo</span></div>
-     <div class="central-theme-preview" aria-hidden="true"><i style="--swatch:#EAF0F5"></i><i style="--swatch:#FAFCFE"></i><i style="--swatch:#C7D4DE"></i><i style="--swatch:#0F8087"></i></div>
-     <button type="button" class="central-theme-option" data-central-theme-choice="legal-mist" onclick="setCentralTheme('legal-mist')">Aplicar tema</button>
-    </article>
     <article class="central-theme-card" data-theme-card="dark-premium">
      <div class="central-theme-card-head"><span class="central-theme-name">Escuro premium</span><span class="central-theme-active">Ativo</span></div>
      <div class="central-theme-preview" aria-hidden="true"><i style="--swatch:#071820"></i><i style="--swatch:#0E2833"></i><i style="--swatch:#294753"></i><i style="--swatch:#31C9C0"></i></div>
      <button type="button" class="central-theme-option" data-central-theme-choice="dark-premium" onclick="setCentralTheme('dark-premium')">Aplicar tema</button>
-    </article>
-    <article class="central-theme-card" data-theme-card="oled-black">
-     <div class="central-theme-card-head"><span class="central-theme-name">OLED preto</span><span class="central-theme-active">Ativo</span></div>
-     <div class="central-theme-preview" aria-hidden="true"><i style="--swatch:#000000"></i><i style="--swatch:#090E11"></i><i style="--swatch:#242D31"></i><i style="--swatch:#2AD0C5"></i></div>
-     <button type="button" class="central-theme-option" data-central-theme-choice="oled-black" onclick="setCentralTheme('oled-black')">Aplicar tema</button>
     </article>
    </div>
    <div class="central-settings-note">O tema é aplicado à tela inicial, agenda, disciplinas, módulos, questões, anotações, Vade Mecum, Lei em Dia, editor, menus, modais, tabelas e progresso. Nenhum conteúdo ou avanço é alterado.</div>
@@ -1074,6 +1054,8 @@ setTimeout(function(){
    </div>
    <div class="central-settings-note">Escolha se deseja receber novidades e ofertas por e-mail ou WhatsApp. Os e-mails essenciais de segurança e assinatura continuam sendo enviados.</div>
 
+   <button class="central-btn-sec" id="centralPwaInstall" type="button" onclick="centralPwaInstall()" style="margin-top:8px;width:100%">📱 Instalar como aplicativo</button>
+   <details class="central-settings-advanced" style="margin-top:12px"><summary style="cursor:pointer;font-weight:800;padding:10px 0">Avançado · cópia de segurança</summary>
    <span class="central-setting-label">Backup geral</span>
    <div class="central-backup-row">
     <button class="central-btn-sec" onclick="centralBackupExport()">⬇ Baixar backup geral</button>
@@ -1084,9 +1066,9 @@ setTimeout(function(){
    </div>
    <div id="centralBackupStatus" class="central-backup-status">O backup por arquivo funciona mesmo sem banco online. Quando o site estiver no Vercel com o banco configurado, você também poderá guardar snapshots gerais no servidor.</div>
    <div id="centralBackupHistoryList" class="central-backup-history hidden"></div>
-   <button class="central-btn-sec" id="centralPwaInstall" type="button" onclick="centralPwaInstall()" style="margin-top:8px;width:100%">📱 Instalar como aplicativo</button>
    <div class="central-settings-note"><b>Backup geral:</b> inclui os dados da Central — progresso, Português nativo, agenda, resultados de questões já registrados, Vade Mecum, Lei Seca, RLM e preferências.</div>
-   <div class="central-settings-note" style="margin-top:7px"><b>Segurança do backup online:</b> configure no Vercel as variáveis <code>DATABASE_URL</code> e <code>BACKUP_SECRET</code>. A chave é solicitada somente quando você usa o histórico online e fica apenas na sessão atual do navegador.</div>
+
+   </details>
   <script id="central-backup-geral-v6674">
 (function(){
 'use strict';

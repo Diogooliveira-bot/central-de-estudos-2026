@@ -105,7 +105,7 @@ async function novaPagina(width = 1200, usuario = crypto.randomUUID()) {
   await page.evaluate(() => window.BCQuestoesArea.openModule('adm', 3));
   await page.waitForSelector('.bcqa-q');
   const uso0 = await page.locator('[data-uso]').textContent();
-  if (!/0 de 5 questões respondidas hoje/.test(uso0)) failures.push('faixa de uso inicial: ' + uso0);
+  if (!/0 de 5 questões hoje/.test(uso0)) failures.push('faixa de uso inicial: ' + uso0);
   for (let i = 0; i < 5; i++) {
     await page.locator('.bcqa-q').nth(i).locator('[data-op="' + gab[i] + '"]').click();
     await page.locator('.bcqa-q').nth(i).locator('[data-responder]').click();

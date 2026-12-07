@@ -181,11 +181,11 @@ test('Gratuito: faixa "X de 5", 5 respostas liberadas e a 6ª bloqueada com avis
   const dom = fixture({ plan: 'free', limit: 5 }), w = dom.window, d = w.document;
   w.BCQuestoesArea.openModule('adm', 3); await tick();
   const banco = w.BC_QUESTOES.adm[3];
-  assert.match(d.querySelector('[data-uso]').textContent, /0 de 5 questões respondidas hoje · restam 5/);
+  assert.match(d.querySelector('[data-uso]').textContent, /0 de 5 questões hoje · restam 5/);
   for (let i = 0; i < 5; i++) await responder(d, i, banco[i].answer);
   assert.equal(dom.api.chamadas.responder, 5);
   assert.match(d.querySelector('[data-uso]').textContent, /Você usou as 5 questões gratuitas de hoje/);
-  assert.match(d.querySelector('[data-uso]').textContent, /meia-noite/);
+  assert.match(d.querySelector('[data-uso]').textContent, /voltam amanhã/);
   // a 6ª: seleção possível, mas Responder fica desligado e explica o motivo; não há chamada ao servidor
   d.querySelector('.bcqa-q[data-i="5"] [data-op="1"]').click();
   assert.equal(d.querySelector('.bcqa-q[data-i="5"] [data-responder]').disabled, true);
@@ -235,7 +235,7 @@ test('Premium: sem faixa de limite e sem bloqueio', async () => {
 test('hub mostra a faixa de limite do Gratuito', async () => {
   const dom = fixture({ plan: 'free', limit: 5, answered: ['a', 'b'] }), w = dom.window, d = w.document;
   w.BCQuestoesArea.openHub(); await tick();
-  assert.match(d.querySelector('[data-uso]').textContent, /2 de 5 questões respondidas hoje · restam 3/);
+  assert.match(d.querySelector('[data-uso]').textContent, /2 de 5 questões hoje · restam 3/);
   dom.window.close();
 });
 

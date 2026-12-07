@@ -21,6 +21,12 @@
     catch (_) { return normalize(null); }
   }
   var preference = read();
+  function themeMode() {
+    var theme = document.documentElement.getAttribute('data-bc-theme') || '';
+    return theme === 'dark-premium' || theme === 'oled-black' ? 'night' : 'paper';
+  }
+  preference.mode = themeMode();
+  document.addEventListener('bc:appearancechange', function () { preference.mode = themeMode(); syncPreference(); });
   function setAttribute(element, name, value) {
     if (element.getAttribute(name) !== value) element.setAttribute(name, value);
   }
@@ -53,6 +59,7 @@
   function controls() {
     var group = document.createElement('div');
     group.className = 'bc-reading-appearance-controls';
+    group.hidden = true; // tamanho e cor da leitura seguem o aparelho e o tema escolhido
     group.setAttribute('role', 'group');
     group.setAttribute('aria-label', 'Aparência da leitura');
     group.innerHTML = '<button type="button" data-bc-reading-size="-1" aria-label="Diminuir fonte da leitura">A−</button><output aria-label="Tamanho da fonte"></output><button type="button" data-bc-reading-size="1" aria-label="Aumentar fonte da leitura">A+</button><span class="bc-reading-mode-options" role="group" aria-label="Cor da página"><button type="button" data-bc-reading-mode-choice="paper" aria-pressed="false">Papel</button><button type="button" data-bc-reading-mode-choice="night" aria-pressed="false">Noturno</button></span>';
@@ -131,7 +138,7 @@
       bar = document.createElement('div'); bar.id = 'bc-reading-legacy-controls';
       bar.appendChild(controls()); document.body.appendChild(bar);
     }
-    if (bar) bar.hidden = !legacy;
+    if (bar) bar.hidden = true;
     var visible = legacy || !!document.querySelector('.bc-native-reader-overlay,.bc-reading-cf');
     if (document.documentElement.classList.contains('bc-reading-visible') !== visible)
       document.documentElement.classList.toggle('bc-reading-visible', visible);

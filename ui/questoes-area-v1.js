@@ -32,6 +32,7 @@
     const t = lerHist(), r = t.h[id] || { c: 0, e: 0 };
     r.u = acertou ? 'c' : 'e'; if (acertou) r.c++; else r.e++;
     t.h[id] = r; gravarHist(t);
+    try { g.BCDailyGoal?.question(); } catch (_) { /* meta do dia é opcional */ }
   }
   // Resumo por módulo a partir do histórico (sem baixar os arquivos): id "adm-m03-autoral-01" → adm:3.
   function resumoModulo(disc, n) {
@@ -203,8 +204,8 @@
     if (!u || u.plan === 'premium' || u.plan === 'staff') return '';
     if (!limitado()) return '';
     const pl = '<a class="bcqa-link" href="https://basecompleta.com.br/#planos" target="_blank" rel="noopener">Conheça o Premium</a>';
-    if (u.remaining === 0) return '<div class="bcqa-uso bcqa-uso-fim" role="status" data-uso>' + mascote('ideia') + '<div><b>Você usou as ' + u.limit + ' questões gratuitas de hoje.</b> A cota volta à meia-noite (horário de Brasília). Você ainda pode rever as que já respondeu hoje. No Premium não há limite diário · ' + pl + '</div></div>';
-    return '<div class="bcqa-uso" role="status" data-uso><b>Plano gratuito:</b> ' + u.used + ' de ' + u.limit + ' questões respondidas hoje · restam ' + u.remaining + '. Cada questão nova gasta 1; repetir uma já respondida hoje não gasta.</div>';
+    if (u.remaining === 0) return '<div class="bcqa-uso bcqa-uso-fim" role="status" data-uso>' + mascote('ideia') + '<div><b>Você usou as ' + u.limit + ' questões gratuitas de hoje.</b> Elas voltam amanhã; você pode rever as já respondidas. No Premium não há limite · ' + pl + '</div></div>';
+    return '<div class="bcqa-uso" role="status" data-uso><b>Plano gratuito:</b> ' + u.used + ' de ' + u.limit + ' questões hoje · restam ' + u.remaining + '.</div>';
   }
   function histHtml(q) {
     const h = sess.previa[q.id];
