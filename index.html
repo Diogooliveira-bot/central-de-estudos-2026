@@ -1726,6 +1726,7 @@ window.openEmbeddedTool=openEmbeddedTool;
   }
 
   function studyButton(task) {
+    if (window.BCAgendaLinks) return window.BCAgendaLinks.buttons(task);
     const subjects = {pt:'Português',cf:'Direito Constitucional',adm:'Direito Administrativo',civil:'Direito Civil',cpc:'Direito Processual Civil',penal:'Direito Penal',cpp:'Direito Processual Penal',rlm:'Raciocínio Lógico-Matemático'};
     const id = Object.keys(subjects).find(id => task.discipline === id || task.discipline === subjects[id]);
     return id ? `<button class="btn sm agenda-study" type="button" onclick="centralHardSubject('${id}')" aria-label="Estudar ${escapeHtml(subjects[id])}">Estudar</button>` : '';

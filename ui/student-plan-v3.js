@@ -5,6 +5,56 @@
   global.__centralStudentPlanV3 = true;
   const { byId, setText, localDate, escapeHTML } = UX;
 
+  // ---- Tarefa da agenda → botões que abrem direto o que fazer (ler, questões, Lei em Dia) ----
+  const LINK_LABELS = { read:'📖 Ler', questions:'✍️ Questões', law:'⚖️ Lei em Dia', vade:'📕 Vade Mecum' };
+  const plain = (text) => String(text || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  function taskActions(task) {
+    const text = plain(task && task.task);
+    const subject = (UX.subjectId && UX.subjectId(task && (task.disciplineId || task.discipline))) || '';
+    const found = /\bm(?:odulo)?\s*0*(\d{1,2})\b/.exec(text);
+    const actions = [];
+    if (/lei em dia|lei seca|letra da lei/.test(text)) actions.push('law');
+    if (/\bquest(?:ao|oes)\b|exercicio|simulado|caderno/.test(text)) actions.push('questions');
+    if (/\bler\b|leitura|teoria|apostila|resumo|revisar|revisao|estudar|conteudo/.test(text)) actions.push('read');
+    if (/vade/.test(text)) actions.push('vade');
+    if (!actions.length) actions.push('read');
+    return { subject, n:found ? Number(found[1]) : 0, actions:actions.filter((a) => a !== 'read' || subject) };
+  }
+  function runTaskAction(action, subject, n) {
+    if (action === 'law') return global.openEmbeddedTool?.('decorando', subject ? (n ? { discipline:subject, module:n } : { discipline:subject }) : {}, null);
+    if (action === 'vade') return global.openEmbeddedTool?.('vade', {}, null);
+    if (action === 'questions') {
+      const area = global.BCQuestoesArea; if (!area) return false;
+      if (subject && n) return area.openModule(subject, n);
+      return subject ? area.openDiscipline(subject) : area.openHub();
+    }
+    if (action === 'read' && subject) {
+      const nav = global.BaseCompletaFocusNavigation; if (!nav) return global.centralHardSubject?.(subject);
+      global.openHome?.(); nav.chooseSubject(subject);
+      if (!n) return true;
+      let tries = 0;
+      const wait = () => {
+        if (nav.state.subject === subject && nav.state.stage === 'modules') return nav.openModule(n - 1);
+        if (++tries < 25) setTimeout(wait, 150);
+      };
+      wait(); return true;
+    }
+    return false;
+  }
+  function taskButtons(task) {
+    const info = taskActions(task);
+    if (!info.actions.length) return '';
+    return '<span class="agenda-task-links">' + info.actions.map((action) =>
+      `<button type="button" class="btn sm agenda-study" data-agenda-link="${action}" data-agenda-subject="${escapeHTML(info.subject)}" data-agenda-module="${info.n}">${LINK_LABELS[action]}</button>`).join('') + '</span>';
+  }
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest && event.target.closest('[data-agenda-link]');
+    if (!button) return;
+    event.preventDefault();
+    runTaskAction(button.dataset.agendaLink, button.dataset.agendaSubject, Number(button.dataset.agendaModule) || 0);
+  });
+  global.BCAgendaLinks = { taskActions, buttons:taskButtons, run:runTaskAction };
+
   function ensureStudyPath() {
     // CF has its own native study flow; do not duplicate the general suggested sequence.
     document.querySelectorAll('#subjects > .subject[data-id="cf"] > .subject-body > .student-study-path, #subjects > .subject[data-id="pt"] > .subject-body > .student-study-path').forEach(guide => guide.remove());

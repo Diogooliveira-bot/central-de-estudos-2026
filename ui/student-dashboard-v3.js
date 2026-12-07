@@ -47,7 +47,7 @@
       return {
         eyebrow:'Tarefa de hoje', title:String(pending.task || 'Continuar o plano de hoje'),
         meta:`${pending.time || 'Sem horário'} · ${UX.SUBJECT_LABELS[id] || pending.discipline || 'Estudo'} · cerca de 25 min`,
-        action:id ? 'subject' : 'plan', id, label:id ? 'Começar agora' : 'Ver plano',
+        action:id ? 'subject' : 'plan', id, label:id ? 'Começar agora' : 'Ver plano', task:pending,
       };
     }
     const list = subjects().filter((subject) => subject.id !== 'rlm');
@@ -64,6 +64,10 @@
     };
   }
   function activateNextStep(data) {
+    if (data.task && global.BCAgendaLinks) {
+      const info = global.BCAgendaLinks.taskActions(data.task);
+      if (info.actions.length) return global.BCAgendaLinks.run(info.actions[0], info.subject, info.n);
+    }
     if (data.action === 'resume') return global.centralResumeLast?.();
     if (data.action === 'plan') return global.CentralAgenda?.open();
     if (data.action === 'subjects') return global.centralHardOpen?.('disciplines');
