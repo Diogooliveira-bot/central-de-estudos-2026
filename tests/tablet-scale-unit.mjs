@@ -125,8 +125,8 @@ test('login de tablet tem card, campos e textos maiores sem zoom nem alteração
  const css=html.slice(html.indexOf('/* Legibilidade real no tablet'),html.indexOf('</style>',html.indexOf('/* Legibilidade real no tablet')));
  assert.match(html,/<meta name="viewport" content="width=device-width,initial-scale=1">/);
  assert.match(css,/html\.bc-login-tablet \.card/);
- assert.match(css,/width:min\(calc\(100vw - 48px\),clamp\(760px,72vw,1100px\)\)/);
- assert.match(css,/html\.bc-login-tablet input:not\(\[type="checkbox"\]\)\{min-height:clamp\(66px,7vw,100px\);font-size:clamp\(20px,2\.4vw,33px\)/);
+ assert.match(css,/width:min\(calc\(100vw - 48px\),clamp\(950px,90vw,1375px\)\)/);
+ assert.match(css,/html\.bc-login-tablet input:not\(\[type="checkbox"\]\)\{min-height:clamp\(82\.5px,8\.75vw,125px\);font-size:clamp\(25px,3vw,41\.25px\)/);
  assert.match(css,/html\.bc-login-tablet \.access-help/);
  assert.match(css,/html\.bc-login-tablet \.logo/);
  assert.doesNotMatch(css,/\bzoom\s*:|\btransform\s*:\s*scale/);
