@@ -52,6 +52,8 @@ test('CF M12: linhas numeradas da tabela não viram cabeçalhos',()=>{
  assert.match(html,/<td data-label="[^"]+">1<\/td>/);
  assert.match(html,/<td data-label=\"[^\"]+\">/,'células devem preservar o rótulo para a apresentação responsiva');
  assert.match(read('ui/cf-apostila-reading-v1.css'),/data-cf-editorial-module="12"/,'o ajuste visual deve ficar isolado no M12');
+ const other=e.render(context.window.BASE_NATIVE_CONTENT.cf.m01.complete,1);
+ assert.doesNotMatch(other,/data-label=/,'módulos fora do M12 não recebem a marcação responsiva');
  assert.doesNotMatch(html,/<h2>1<\/h2>/);
  assert.match(html,/Controle de constitucionalidade|controle de constitucionalidade/i);
  assert.ok(d.questions?.complete?.length===10);
