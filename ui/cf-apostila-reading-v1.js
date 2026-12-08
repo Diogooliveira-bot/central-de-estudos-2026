@@ -199,7 +199,7 @@ function render(raw,n){
 }
 function styles(){
  if(typeof document==='undefined'||document.getElementById('cf-apostila-reading-v1-style'))return;
- const link=document.createElement('link');link.id='cf-apostila-reading-v1-style';link.rel='stylesheet';link.href='/ui/cf-apostila-reading-v1.css?v=20261119cfleisync1';document.head.appendChild(link);
+ const link=document.createElement('link');link.id='cf-apostila-reading-v1-style';link.rel='stylesheet';link.href='/ui/cf-apostila-reading-v1.css?v=20261208cfm12responsive1';document.head.appendChild(link);
 }
 g.CfApostilaReading=Object.freeze({render,styles,lawList,citedConstitution,lawCatalog,ensureInline});
 styles();
