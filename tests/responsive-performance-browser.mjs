@@ -131,7 +131,8 @@ try{
    };
    try{
     await inspect('home');
-    if(!process.env.BC_BASELINE){await p.evaluate(()=>BCUiScale.set(1.15));await p.reload({waitUntil:'domcontentloaded'});await ready(p);if(await p.evaluate(()=>BCUiScale.get())!==1.15)throw Error('size preference lost after reload');await p.setViewportSize({width:height,height:width});await p.waitForTimeout(120);if(await p.evaluate(()=>BCUiScale.get())!==1.15)throw Error('size preference lost after rotation');await p.setViewportSize({width,height});await p.evaluate(()=>BCUiScale.set(0));}
+    { // Executa a mesma verificação de persistência na base e no PR para comparação válida.
+     await p.evaluate(()=>BCUiScale.set(1.15));await p.reload({waitUntil:'domcontentloaded'});await ready(p);if(await p.evaluate(()=>BCUiScale.get())!==1.15)throw Error('size preference lost after reload');await p.setViewportSize({width:height,height:width});await p.waitForTimeout(120);if(await p.evaluate(()=>BCUiScale.get())!==1.15)throw Error('size preference lost after rotation');await p.setViewportSize({width,height});await p.evaluate(()=>BCUiScale.set(0));}
     await p.evaluate(()=>openDisciplines());await settle(p);await inspect('disciplines');
     await p.evaluate(()=>{openHome();BaseCompletaFocusNavigation.chooseSubject('adm');});await p.locator('#bcFocusModules .bc-focus-module-card').first().waitFor({timeout:30000});await settle(p);await inspect('modules');
     await p.locator('#bcFocusModules .bc-focus-module-card').first().click();if(await p.locator('.bc-focus-loading').isVisible())await p.screenshot({path:out+`/${width}x${height}-loading.png`});await p.waitForFunction(()=>BaseCompletaFocusNavigation.state.stage==='reading',null,{timeout:30000});
