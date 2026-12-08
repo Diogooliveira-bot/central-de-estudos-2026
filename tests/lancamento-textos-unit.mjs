@@ -6,13 +6,16 @@ import { FREE_SIGNUP_TERMS_VERSION } from '../lib/free-signup-handler.js';
 const read = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
 const texto = f => read(f).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
 
-test('vitrine e página "Conheça" não prometem TEC nem Informática e mostram 8 disciplinas', () => {
-  for (const f of ['vitrine/index.html', 'conheca.html']) {
-    const t = texto(f);
-    assert.doesNotMatch(t, /\bTEC\b/, f + ': TEC foi retirado dos alunos');
-    assert.doesNotMatch(t, /Informática/, f + ': a Central não tem Informática');
-    assert.match(read(f), /<strong>08<\/strong> disciplinas/, f + ': 8 disciplinas');
-  }
+test('vitrine e página "Conheça" não prometem TEC e mostram a cobertura correta de disciplinas', () => {
+  const vitrine = texto('vitrine/index.html');
+  assert.doesNotMatch(vitrine, /\bTEC\b/, 'vitrine: TEC não é oferecido');
+  assert.match(vitrine, /Informática/, 'vitrine: Informática consta na formação básica');
+  assert.match(read('vitrine/index.html'), /<strong>09<\/strong> disciplinas/, 'vitrine: 9 disciplinas');
+
+  const conheca = texto('conheca.html');
+  assert.doesNotMatch(conheca, /\bTEC\b/, 'Conheça: TEC não é oferecido');
+  assert.doesNotMatch(conheca, /Informática/, 'Conheça: mantém a cobertura atual de 8 disciplinas');
+  assert.match(read('conheca.html'), /<strong>08<\/strong> disciplinas/, 'Conheça: 8 disciplinas');
   const v = texto('vitrine/index.html');
   assert.match(v, /até 5 questões inéditas por dia/i, 'vitrine cita o limite do plano gratuito');
   assert.match(v, /Premium não tem limite diário/i);
