@@ -140,27 +140,29 @@ button:active{transform:translateY(1px)}
 @media (min-width:600px){
  html.bc-login-tablet body{padding:24px}
  html.bc-login-tablet .card{
-  width:min(680px,calc(100vw - 48px));
+  width:min(calc(100vw - 48px),clamp(950px,90vw,1375px));
   max-height:calc(100dvh - 48px);
-  padding:clamp(34px,4.2vw,52px);
-  border-radius:24px;
+  padding:clamp(50px,6.25vw,95px);
+  border-radius:28px;
  }
- html.bc-login-tablet .logo{width:168px;height:112px;margin:2px auto 12px}
- html.bc-login-tablet .eyebrow{font-size:13px;letter-spacing:.12em}
- html.bc-login-tablet .title{font-size:clamp(38px,3.7vw,46px);line-height:1.12}
- html.bc-login-tablet .brand-subtitle{font-size:17px}
- html.bc-login-tablet .subtitle{font-size:16px;margin:19px 0 28px}
- html.bc-login-tablet label{font-size:15px;margin:16px 0 8px}
- html.bc-login-tablet input:not([type="checkbox"]){min-height:56px;font-size:17px;padding:14px 16px}
- html.bc-login-tablet .remember{font-size:14px;gap:11px}
- html.bc-login-tablet .remember input{width:21px;height:21px}
- html.bc-login-tablet button:not(.password-toggle){min-height:58px;font-size:17px}
+ html.bc-login-tablet .logo{width:clamp(250px,23.75vw,362.5px);height:clamp(167.5px,15.75vw,242.5px);margin:2px auto 14px}
+ html.bc-login-tablet .eyebrow{font-size:clamp(18.75px,2.25vw,30px);letter-spacing:.12em}
+ html.bc-login-tablet .title{font-size:clamp(57.5px,7vw,102.5px);line-height:1.12}
+ html.bc-login-tablet .brand-subtitle{font-size:clamp(25px,3vw,41.25px)}
+ html.bc-login-tablet .subtitle{font-size:clamp(23.75px,2.88vw,38.75px);margin:22px 0 32px}
+ html.bc-login-tablet label{font-size:clamp(22.5px,2.75vw,36.25px);margin:20px 0 10px}
+ html.bc-login-tablet input:not([type="checkbox"]){min-height:clamp(82.5px,8.75vw,125px);font-size:clamp(25px,3vw,41.25px);padding:16px 20px}
+ html.bc-login-tablet .remember{font-size:clamp(21.25px,2.5vw,35px);gap:13px}
+ html.bc-login-tablet .remember input{width:clamp(32.5px,3.25vw,47.5px);height:clamp(32.5px,3.25vw,47.5px)}
+ html.bc-login-tablet button:not(.password-toggle){min-height:clamp(87.5px,9vw,127.5px);font-size:clamp(25px,3.12vw,42.5px)}
  html.bc-login-tablet .access-help,
- html.bc-login-tablet #publicSignupLink{font-size:15px;line-height:1.55}
- html.bc-login-tablet .msg{font-size:14px}
+ html.bc-login-tablet #publicSignupLink{font-size:clamp(22.5px,2.62vw,36.25px);line-height:1.55}
+ html.bc-login-tablet .msg{font-size:clamp(21.25px,2.38vw,32.5px)}
+ html.bc-login-tablet #loginForm .password-field #password{padding-right:clamp(90px,9.5vw,135px)!important}
  html.bc-login-tablet #loginForm .password-field #togglePassword{
-  width:52px!important;height:52px!important;min-height:52px!important;max-width:52px!important
+  width:clamp(80px,8vw,115px)!important;height:clamp(80px,8vw,115px)!important;min-height:clamp(80px,8vw,115px)!important;max-width:clamp(80px,8vw,115px)!important
  }
+ html.bc-login-tablet #loginForm .password-field #togglePassword svg{width:clamp(32.5px,3.25vw,47.5px)!important;height:clamp(32.5px,3.25vw,47.5px)!important;max-width:none!important;max-height:none!important}
 }
 </style>
 </head>
