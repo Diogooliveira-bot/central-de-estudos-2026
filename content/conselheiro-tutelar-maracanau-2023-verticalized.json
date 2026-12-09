@@ -1,33 +1,31 @@
 {
   "id": "conselheiro-tutelar-maracanau-2023",
-  "name": "Conselheiro Tutelar — Maracanaú/CE (referência 2023)",
+  "name": "Conselheiro Tutelar — Maracanaú/CE (edital encerrado · 2023)",
   "organ": "Conselho Municipal dos Direitos da Criança e do Adolescente — CMDCA Maracanaú",
   "state": "CE",
   "sphere": "Municipal",
   "year": 2023,
   "noticeNumber": "001/2023",
   "noticeDate": "2023-03-30",
-  "status": "publicado",
+  "status": "encerrado",
   "active": true,
   "featured": true,
   "board": null,
   "vacancies": 10,
-  "salary": null,
+  "salary": "R$ 3.100,00 + 20% de adicional de sobreaviso (valor histórico do edital de 2023)",
   "registrationStart": null,
   "registrationEnd": null,
-  "examDate": null,
+  "examDate": "2023-07-09",
   "lastVerified": "2026-12-09",
-  "summary": "Preparação baseada no Edital nº 001/2023 e na Resolução nº 21/2023 do CMDCA, referentes ao processo de escolha para o mandato 2024–2028. É uma referência histórica: não há novo edital de abertura confirmado neste cadastro. A prova objetiva teve 60 questões de múltipla escolha, 2 pontos cada (120 pontos; mínimo 72); a redação valeu 100 pontos, com mínimo 60. O edital não distribui as questões por disciplina, portanto a Central não atribui pesos por matéria. As Leis Municipais nº 3.355/2021 e nº 3.012/2021 aparecem como referências do regime da função, mas não integram a lista de conteúdos da prova no item 6.1.",
+  "summary": "Preparação baseada no Edital nº 001/2023 e na Resolução nº 21/2023 do CMDCA, referentes à escolha para o mandato 2024–2028. Referência histórica, não é novo concurso aberto. A prova objetiva teve 60 questões de múltipla escolha, 2 pontos cada (120 pontos; mínimo 72). A redação valeu 100 pontos, com mínimo 60. O edital não distribui as questões por disciplina, portanto a Central não atribui pesos por matéria. As Leis Municipais nº 3.355/2023 e nº 3.012/2021 aparecem no regime da função, mas não integram o conteúdo programático do item 6.1.",
   "pending": [
-    "Conferir o conteúdo integral da Resolução nº 21/2023 para verificar se detalha Português, Informática e SIPIA além do que consta no item 6.1 do Edital nº 001/2023.",
-    "Aguardar novo edital de Maracanaú e substituir/atualizar o programa histórico quando houver publicação oficial.",
-    "Não criar questões nem novos materiais de Lei em Dia; aproveitar apenas os módulos existentes e manter lacunas em produção.",
-    "Não foi localizada, na consulta oficial de 09/12/2026, publicação de novo edital de escolha do Conselho Tutelar; manter o programa de 2023 identificado como referência histórica."
+    "Aguardar novo edital oficial de escolha em Maracanaú e atualizar o programa histórico quando houver publicação.",
+    "Não criar questões nem novos materiais de Lei em Dia; aproveitar apenas módulos existentes e manter lacunas de conteúdo como Em produção."
   ],
   "sources": [
     {
       "type": "edital",
-      "title": "Edital nº 001/2023 — cópia digital do processo de escolha (fonte secundária)",
+      "title": "Edital nº 001/2023 — cópia digital do processo de escolha (fonte secundária; conferir com atos oficiais)",
       "url": "https://pt.scribd.com/document/638717605/Untitled"
     },
     {
@@ -44,6 +42,11 @@
       "type": "cmdca",
       "title": "Página oficial do CMDCA de Maracanaú",
       "url": "https://www.maracanau.ce.gov.br/conselho-municipal-dos-direitos-da-crianca-e-adolescente-cmdca/"
+    },
+    {
+      "type": "convocacao-historica",
+      "title": "Prefeitura de Maracanaú — Edital de Convocação nº 02/2025 para substituição temporária de suplente",
+      "url": "https://www.maracanau.ce.gov.br/sasc-divulga-edital-de-convocacao-para-substituicao-de-conselheiro-tutelar-em-maracanau/"
     },
     {
       "type": "conselho",
@@ -350,5 +353,6 @@
       ]
     }
   ],
-  "currentStage": "Referência histórica 2023; acompanhar publicação do próximo edital."
+  "currentStage": "Processo de escolha 2023 concluído. O Edital de Convocação nº 02/2025 tratou de substituição temporária de suplente, não de novo processo seletivo.",
+  "currentStageDate": "2025-01-23"
 }
