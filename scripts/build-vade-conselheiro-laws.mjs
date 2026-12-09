@@ -1,8 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { gzipSync, gunzipSync } from "node:zlib";
-import { randomUUID } from "node:crypto";
 
-const ROOT = new URL("../", import.meta.url);
 const VadePath = new URL("../tools/vade.html", import.meta.url);
 const ManifestPath = new URL("../data/vade-conselheiro-tutelar-maracanau.json", import.meta.url);
 
@@ -35,7 +33,7 @@ function plainText(html) {
 }
 function extractArticles(html, lawId) {
   const chunks = [];
-  const blockPattern = /<(?:p|div|li|h[1-6])\b[^>]*>([\s\S]*?)<\/(?:p|div|li|h[1-6])>/gi;
+  const blockPattern = /<(p|li|h[1-6])\b[^>]*>([\s\S]*?)<\/\1>/gi;
   for (const match of html.matchAll(blockPattern)) {
     const text = plainText(match[2]);
     if (text) chunks.push(text);
