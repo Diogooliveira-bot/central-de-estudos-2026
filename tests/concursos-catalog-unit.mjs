@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { CONCURSOS_2026_SEED, RESEARCH_REJECTIONS } from '../lib/concursos-seed.js';
 import { coverage, normalizeContest } from '../lib/concursos-handler.js';
 import { SHARED_MODULES } from '../lib/shared-module-catalog.js';
+import { isInContestCatalogScope } from '../lib/concursos-catalog-scope.js';
 import { JSDOM } from 'jsdom';
 
 test('catálogo público previamente aberto continua legível offline sem liberar administração',async()=>{
@@ -190,4 +191,24 @@ test('catálogo público não interpreta HTML/URLs maliciosos dos dados de edita
   assert.match(overlay.querySelector('.contest-detail').textContent,/onerror=alert/);
   assert.equal(overlay.querySelector('.contest-detail .contest-source[href="#"]')!==null,true);
   dom.window.close();
+});
+
+
+test('escopo do catálogo mantém tribunais, GMF, AMC e Conselheiro Tutelar de Maracanaú', () => {
+  const keep = [
+    {id:'tjce-2026',name:'Tribunal de Justiça do Ceará'},
+    {id:'tce-ce-monitoramento',name:'Tribunal de Contas do Estado do Ceará'},
+    {id:'trt8-2026',name:'Tribunal Regional do Trabalho da 8ª Região'},
+    {id:'amc-fortaleza',name:'AMC Fortaleza'},
+    {id:'gmf-fortaleza-monitoramento',name:'Guarda Municipal de Fortaleza'},
+    {id:'conselheiro-tutelar-maracanau-2023',name:'Conselheiro Tutelar — Maracanaú/CE'}
+  ];
+  const hide = [
+    {id:'alece-2026',name:'Assembleia Legislativa do Ceará'},
+    {id:'sefaz-ce-2026',name:'Secretaria da Fazenda do Ceará'},
+    {id:'prf-2021-policial-rodoviario-federal',name:'Polícia Rodoviária Federal'},
+    {id:'tjpb-2026',name:'Tribunal de Justiça da Paraíba'}
+  ];
+  assert.ok(keep.every(isInContestCatalogScope));
+  assert.ok(hide.every(item => !isInContestCatalogScope(item)));
 });
