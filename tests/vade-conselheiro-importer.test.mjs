@@ -11,6 +11,8 @@ test("importador cobre as nove leis do edital e usa fontes oficiais", () => {
   assert.match(importer, /planalto\.gov\.br/);
   assert.match(importer, /gunzipSync/);
   assert.match(importer, /gzipSync/);
+  assert.match(importer, /quoteDepth/);
+  assert.match(importer, /articleMatch = quoteDepth === 0/);
 });
 
 test("Vade Mecum mantém o carregador offline e a estrutura esperada", () => {
