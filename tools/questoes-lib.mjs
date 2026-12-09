@@ -8,7 +8,7 @@ export const DISCIPLINAS = {
   info: 'Noções de Informática', atual: 'Atualidades', fortaleza: 'Conhecimentos sobre Fortaleza', legesp: 'Legislação Extravagante', dh: 'Direitos Humanos',
   etica:'Noções de Ética',transito:'Legislação de Trânsito',ctb:'Legislação de Trânsito (CTB)',eca:'Legislação da Criança e do Adolescente'
 };
-export const MODULOS = { adm: 22, cpc: 20, pt: 24, penal: 17, cpp: 22, cf: 15, civil: 15, rlm: 15, info: 15, atual: 6, fortaleza: 9, legesp: 11, dh: 4, etica:2,transito:8,ctb:33,eca:7 };
+export const MODULOS = { adm: 22, cpc: 20, pt: 24, penal: 17, cpp: 22, cf: 15, civil: 15, rlm: 15, info: 15, atual: 6, fortaleza: 9, legesp: 11, dh: 4, etica:2,transito:8,ctb:33,eca:11 };
 export const ORIGENS = ['autoral-ia', 'autoral', 'banca'];
 const LETRAS = 'ABCDE';
 const SEM_LEI = new Set(['pt', 'rlm']); // não citam lei: regras de lei/artigo não se aplicam

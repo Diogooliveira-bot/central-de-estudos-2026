@@ -68,7 +68,10 @@ test('Conselheiro Tutelar de Maracanaú mantém o edital histórico correto, o c
   assert.equal(subjectCoverage(byName['ECA e legislação correlata']),'partial');
   assert.equal(subjectCoverage(byName['Assistência Social']),'partial');
   assert.equal(subjectCoverage(byName['Saúde']),'partial');
-  assert.equal(subjectCoverage(byName['Educação']),'missing');
+  assert.equal(subjectCoverage(byName['Educação']),'partial');
+  const ecaLinks=normalized.subjects.flatMap((subject)=>subject.syllabus||[]).flatMap((item)=>item.links||[]).filter((link)=>link.subjectId==='eca');
+  assert.deepEqual([...new Set(ecaLinks.map((link)=>link.moduleId))].sort(),Array.from({length:11},(_,i)=>'eca-m'+String(i+1).padStart(2,'0')));
+  assert.ok(!contest.pending.some((item)=>item.includes('Não criar questões')));
   assert.equal(subjectCoverage(byName['Sistema de Informações e Proteção da Infância e Adolescência (SIPIA)']),'missing');
   assert.equal(subjectCoverage(byName['Produção textual — Redação']),'missing');
   assert.ok(normalized.subjects.flatMap((subject)=>subject.syllabus||[]).flatMap((item)=>item.links||[]).every((item)=>item.status==='approved'&&item.scope==='partial'&&item.evidence));
