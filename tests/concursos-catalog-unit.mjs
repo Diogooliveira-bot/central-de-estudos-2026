@@ -12,7 +12,7 @@ test('catálogo público previamente aberto continua legível offline sem libera
   const w=dom.window;
   const script=readFileSync(new URL('../ui/concursos-catalog-v1.js',import.meta.url),'utf8');
   w.BASE_COMPLETA_USER={id:'aluno-ficticio',role:'aluno'};
-  w.fetch=async()=>({ok:true,json:async()=>({canManage:false,items:[{id:'teste-publico',name:'Concurso fictício',organ:'Órgão fictício',state:'CE',status:'publicado',active:true,cargos:[],subjects:[],sources:[],coverage:{percent:0}}]})});
+  w.fetch=async()=>({ok:true,json:async()=>({canManage:false,items:[{id:'teste-publico',name:'Tribunal fictício',organ:'Órgão fictício',state:'CE',status:'publicado',active:true,cargos:[],subjects:[],sources:[],coverage:{percent:0}}]})});
   w.eval(script);
   await w.CentralContestCatalog.open();
   assert.equal(w.document.querySelectorAll('[data-contest-open="teste-publico"]').length,1);
@@ -175,7 +175,7 @@ test('catálogo público não interpreta HTML/URLs maliciosos dos dados de edita
   const attack='<img src=x onerror=alert(1)>';
   w.BASE_COMPLETA_USER={id:'ficticio',role:'aluno'};
   w.fetch=async()=>({ok:true,json:async()=>({canManage:false,items:[{
-    id:'teste-seguro',name:attack,organ:attack,state:'CE',status:'publicado',active:true,
+    id:'tj-teste-seguro',name:attack,organ:attack,state:'CE',status:'publicado',active:true,
     cargos:[{name:attack,education:attack}],subjects:[{name:attack,coverage:'missing',topics:[attack]}],
     sources:[{title:attack,type:'oficial',url:'javascript:alert(1)'}],
     coverage:{percent:'0; background:url(javascript:alert(1))'},pending:[attack]
