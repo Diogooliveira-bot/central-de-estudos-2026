@@ -186,7 +186,7 @@ test('catálogo público não interpreta HTML/URLs maliciosos dos dados de edita
   assert.match(overlay.textContent,/onerror=alert/);
   assert.equal(overlay.querySelector('img'),null);
   assert.equal(overlay.querySelector('.contest-coverage i span').style.width,'0%');
-  overlay.querySelector('[data-contest-open="teste-seguro"]').click();
+  overlay.querySelector('[data-contest-open="tj-teste-seguro"]').click();
   assert.equal(overlay.querySelector('img'),null);
   assert.match(overlay.querySelector('.contest-detail').textContent,/onerror=alert/);
   assert.equal(overlay.querySelector('.contest-detail .contest-source[href="#"]')!==null,true);
