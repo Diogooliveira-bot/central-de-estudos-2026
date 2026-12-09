@@ -113,7 +113,7 @@ try{
  if(!process.env.BC_PERF_ONLY){
   const sizes=process.env.BC_BASELINE?[[390,844],[820,1180],[1920,1080]]:[[360,800],[390,844],[430,932],[768,1024],[1024,768],[820,1180],[1180,820],[1024,1366],[1366,1024],[1366,768],[1920,1080],[2560,1440]];
   for(const [width,height] of sizes){
-   const c=await browser.newContext({viewport:{width,height},isMobile:width<1100,hasTouch:width<1100,serviceWorkers:'block'}),p=await c.newPage();await p.addInitScript(()=>{const original=Storage.prototype.setItem;Storage.prototype.setItem=function(key,value){if(String(key).includes('central-v6:ui-scale:v1')){try{const rows=JSON.parse(sessionStorage.getItem('__bc_scale_writes__')||'[]');rows.push({key:String(key),value:String(value),stack:(new Error()).stack});sessionStorage.setItem('__bc_scale_writes__',JSON.stringify(rows.slice(-30)));}catch(_){}}return original.call(this,key,value);};});await p.goto(base,{waitUntil:'domcontentloaded'});await ready(p);
+   const c=await browser.newContext({viewport:{width,height},isMobile:width<1100,hasTouch:width<1100,serviceWorkers:'block'}),p=await c.newPage();await p.goto(base,{waitUntil:'domcontentloaded'});await ready(p);
    const inspect=async screen=>{
     const samples=[];
     for(const scale of [0,1,1.15,1.3]){
@@ -131,8 +131,8 @@ try{
    };
    try{
     await inspect('home');
-    { // Executa a mesma verificação de persistência na base e no PR para comparação válida.
-     await p.evaluate(()=>BCUiScale.set(1.15));await p.reload({waitUntil:'domcontentloaded'});await ready(p);const scaleDiag=await p.evaluate(()=>({api:typeof BCUiScale,chosen:typeof BCUiScale==='undefined'?null:BCUiScale.get(),attribute:document.documentElement.getAttribute('data-bc-ui-mode'),storageMode:window.__CENTRAL_STORAGE_MODE__||null,scopedValue:(()=>{try{return localStorage.getItem('central-v6:ui-scale:v1')}catch(e){return 'ERR:'+e.message}})(),nativeValue:(()=>{try{return window.localStorage.getItem('central-v6:ui-scale:v1')}catch(e){return 'ERR:'+e.message}})(),userId:window.__BASE_COMPLETA_USER_ID__||null,userRole:window.__BASE_COMPLETA_USER_ROLE__||null,writes:(()=>{try{return JSON.parse(sessionStorage.getItem('__bc_scale_writes__')||'[]')}catch(e){return 'ERR:'+e.message}})()}));if(scaleDiag.chosen!==1.15)throw Error('size preference lost after reload: '+JSON.stringify(scaleDiag));await p.setViewportSize({width:height,height:width});await p.waitForTimeout(120);if(await p.evaluate(()=>BCUiScale.get())!==1.15)throw Error('size preference lost after rotation');await p.setViewportSize({width,height});await p.evaluate(()=>BCUiScale.set(0));}
+    { // O shell do aluno mantém a tipografia em Automático; escolha manual não é uma preferência suportada.
+     await p.reload({waitUntil:'domcontentloaded'});await ready(p);if(await p.evaluate(()=>BCUiScale.get())!==0)throw Error('student shell must initialize typography in automatic mode');await p.setViewportSize({width:height,height:width});await p.waitForTimeout(120);if(await p.evaluate(()=>BCUiScale.get())!==0)throw Error('automatic typography mode changed after rotation');await p.setViewportSize({width,height});}
     await p.evaluate(()=>openDisciplines());await settle(p);await inspect('disciplines');
     await p.evaluate(()=>{openHome();BaseCompletaFocusNavigation.chooseSubject('adm');});await p.locator('#bcFocusModules .bc-focus-module-card').first().waitFor({timeout:30000});await settle(p);await inspect('modules');
     await p.locator('#bcFocusModules .bc-focus-module-card').first().click();if(await p.locator('.bc-focus-loading').isVisible())await p.screenshot({path:out+`/${width}x${height}-loading.png`});await p.waitForFunction(()=>BaseCompletaFocusNavigation.state.stage==='reading',null,{timeout:30000});
