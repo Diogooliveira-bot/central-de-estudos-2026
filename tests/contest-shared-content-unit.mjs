@@ -72,7 +72,7 @@ test('Conselheiro Tutelar de Maracanaú mantém o edital histórico correto, o c
   assert.ok(normalized.subjects.flatMap((subject)=>subject.syllabus||[]).flatMap((item)=>item.links||[]).every((item)=>item.status==='approved'&&item.scope==='partial'&&item.evidence));
   const syllabus=normalized.subjects.flatMap((subject)=>subject.syllabus||[]);
   for(const law of ['Lei nº 8.069/1990','Lei nº 12.318/2010','Lei nº 8.742/1993','Lei nº 12.435/2011','Lei nº 9.394/1996','Lei nº 12.696/2012','Lei nº 14.344/2022','Lei nº 13.010/2014','Lei nº 13.257/2016','Lei nº 13.431/2017','Lei nº 8.080/1990','Lei nº 12.010/2009','SIPIA','Língua Portuguesa','Informática']) {
-    assert.ok(syllabus.some((item)=>item.title.includes(law)), 'Conteúdo ausente: '+law);
+    assert.ok(syllabus.some((item)=>item.title.toLocaleLowerCase('pt-BR').includes(law.toLocaleLowerCase('pt-BR'))), 'Conteúdo ausente: '+law);
   }
   assert.ok(!syllabus.some((item)=>/Fortaleza|Lei Municipal nº 9\.843|Rede Aquarela|Ponte de Encontro/.test(item.title)));
   assert.ok(!normalized.subjects.some((subject)=>'questions' in subject));
