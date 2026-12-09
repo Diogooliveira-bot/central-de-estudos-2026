@@ -37,7 +37,7 @@ function extractArticles(html, lawId) {
   const chunks = [];
   const blockPattern = /<(?:p|div|li|h[1-6])\b[^>]*>([\s\S]*?)<\/(?:p|div|li|h[1-6])>/gi;
   for (const match of html.matchAll(blockPattern)) {
-    const text = plainText(match[1]);
+    const text = plainText(match[2]);
     if (text) chunks.push(text);
   }
   const articles = [];
