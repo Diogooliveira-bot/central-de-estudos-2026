@@ -58,7 +58,9 @@
     "auditar-questoes-amc": "node scripts/auditar-questoes-gmf.mjs --amc",
     "test:gmf": "node --test tests/gmf-disciplines-unit.mjs tests/gmf-m01-content-security-unit.mjs tests/gmf-study-objective-unit.mjs tests/gmf-verticalized-unit.mjs",
     "test:prf-verticalized": "node --test tests/prf-catalog-unit.mjs tests/prf-verticalized-unit.mjs tests/multi-exams-unit.mjs",
-    "build:transito": "node scripts/build-transito-study-content.mjs && node scripts/build-transito-lei-em-dia.mjs"
+    "build:transito": "node scripts/build-transito-study-content.mjs && node scripts/build-transito-lei-em-dia.mjs",
+    "vade:conselheiro:build": "node scripts/build-vade-conselheiro-laws.mjs",
+    "test:vade-conselheiro": "node --test tests/vade-conselheiro-manifest.test.mjs tests/vade-conselheiro-importer.test.mjs"
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.3.16",
