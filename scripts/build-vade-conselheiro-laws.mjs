@@ -81,7 +81,10 @@ async function main() {
     if (!url) throw new Error("Fonte oficial não configurada para " + meta.id);
     const response = await fetch(url, { headers: { "user-agent": "BaseCompleta-VadeMecum/1.0 (legislation indexing)" } });
     if (!response.ok) throw new Error("Falha ao obter " + meta.number + ": HTTP " + response.status);
-    const sourceHtml = await response.text();
+    const sourceBytes = Buffer.from(await response.arrayBuffer());
+    const declaredCharset = (response.headers.get("content-type") || "").match(/charset=([^;]+)/i)?.[1]?.trim().replace(/["']/g, "").toLowerCase();
+    const charset = declaredCharset && ["windows-1252", "iso-8859-1", "latin1"].includes(declaredCharset) ? "windows-1252" : "utf-8";
+    const sourceHtml = new TextDecoder(charset).decode(sourceBytes);
     const articles = extractArticles(sourceHtml, meta.id);
     if (!articles.length) throw new Error("Nenhum artigo foi extraído de " + meta.number + "; não será publicado texto vazio.");
     const lawMeta = {
