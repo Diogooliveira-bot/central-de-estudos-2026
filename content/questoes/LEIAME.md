@@ -63,3 +63,6 @@ Os módulos 1 a 20 de `adm` têm 20 questões: as 10 autorais originais e 10 de 
 
 ## Direito Constitucional — série de letra da lei (dez/2026)
 Cada um dos 15 módulos de `cf` tem 20 questões: as 10 autorais originais e 10 de letra da lei (ids `cf-mNN-autoral-11` a `-20`), nível médio, sem jurisprudência nem doutrina, conferidas contra o texto compilado da Constituição e as leis do módulo 12. Evitados pontos alterados pelas emendas mais recentes (EC 142/2026 e outras com nota de vigência).
+
+## Legislação da Criança e do Adolescente (ECA) — edital do Conselho Tutelar (dez/2026)
+A disciplina `eca` tem 7 módulos de 20 questões de letra da lei (ids `eca-mNN-autoral-01` a `-20`), nível médio, sem jurisprudência nem doutrina, conferidas contra o texto compilado do ECA (Lei 8.069/1990). Ela ainda não aparece no menu geral de Questões: será ligada ao edital do Conselheiro Tutelar de Maracanaú. A lista "Lei em Dia" de cada módulo (dispositivos alterados recentemente) está em `content/conselheiro-tutelar/eca-lei-em-dia.json`. Próximos módulos previstos: leis correlatas (Henry Borel, Menino Bernardo, Primeira Infância, Escuta Protegida, Alienação Parental), LOAS/SUAS, SUS/LDB e SIPIA.
