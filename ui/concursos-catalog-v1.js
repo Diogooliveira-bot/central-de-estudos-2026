@@ -45,9 +45,15 @@
     overlay.addEventListener('click',onClick);overlay.addEventListener('input',onInput);overlay.addEventListener('change',onInput);
     return overlay;
   }
+  function inCatalogScope(item) {
+    const id=String(item?.id||'').toLowerCase();
+    const identity=[item?.name,item?.organ,item?.id].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+    return id==='amc-fortaleza'||id==='gmf-fortaleza-monitoramento'||id==='conselheiro-tutelar-maracanau-2023'||/\btribunal\b|\b(tj|tce|tcm|tcu|trt|trf|tre|stj|stf|tst)[a-z0-9-]*\b/.test(identity);
+  }
   function filtered() {
     const q=filters.q.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
     return (payload?.items||[]).filter(item => {
+      if(!inCatalogScope(item))return false;
       const text=[item.name,item.organ,item.state,...(item.cargos||[]).map(c=>c.name)].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
       return (!q||text.includes(q))&&(!filters.state||item.state===filters.state)&&(!filters.status||item.status===filters.status)&&(!filters.cargo||(item.cargos||[]).some(c=>c.name.toLowerCase().includes(filters.cargo.toLowerCase())));
     });
