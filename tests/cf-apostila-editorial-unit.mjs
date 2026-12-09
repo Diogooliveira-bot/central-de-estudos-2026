@@ -49,7 +49,11 @@ test('CF M12: linhas numeradas da tabela não viram cabeçalhos',()=>{
  const html=e.render(d.complete,12);
  assert.match(html,/<div class="cf-apostila-table-scroll"/);
  assert.match(html,/<h3>/,'subtítulos precisam ser distintos de capítulos');
- assert.match(html,/<td>1<\/td>/);
+ assert.match(html,/<td data-label="[^"]+">1<\/td>/);
+ assert.match(html,/<td data-label=\"[^\"]+\">/,'células devem preservar o rótulo para a apresentação responsiva');
+ assert.match(read('ui/cf-apostila-reading-v1.css'),/data-cf-editorial-module="12"/,'o ajuste visual deve ficar isolado no M12');
+ const other=e.render(context.window.BASE_NATIVE_CONTENT.cf.m01.complete,1);
+ assert.doesNotMatch(other,/data-label=/,'módulos fora do M12 não recebem a marcação responsiva');
  assert.doesNotMatch(html,/<h2>1<\/h2>/);
  assert.match(html,/Controle de constitucionalidade|controle de constitucionalidade/i);
  assert.ok(d.questions?.complete?.length===10);
@@ -61,7 +65,10 @@ test('CF: código da central adia o carregamento junto com a disciplina e manté
  const ui=read('ui/cf-native-study-v2.js');
  const guided=read('content/cf/cf-teoria-guiada-reader-v1.js');
  const css=read('ui/cf-apostila-reading-v1.css');
- assert.ok(index.includes('ui/cf-apostila-reading-v1.js?v=20261119cfpremiumlaw2'));
+ assert.ok(index.includes('ui/cf-apostila-reading-v1.js?v=20261208cfm12responsive1'));
+ const offline=JSON.parse(read('central-offline-files-v66172.json')).files;
+ assert.ok(offline.includes('/ui/cf-apostila-reading-v1.js?v=20261208cfm12responsive1'));
+ assert.ok(offline.includes('/ui/cf-apostila-reading-v1.css?v=20261208cfm12responsive1'));
  assert.ok(central.includes("path==='ui/cf-apostila-reading-v1.js'"));
  assert.ok(ui.includes('g.CfApostilaReading.render(d.complete,n)'));
  assert.ok(ui.includes("stdMark(100)")&&ui.includes("completeRead:true"));

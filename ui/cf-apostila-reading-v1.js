@@ -170,7 +170,7 @@ function render(raw,n){
   if(rows.length<2){output+=rows.map(row=>'<p class="cf-apostila-tableline">'+escape(row.join(' — '))+'</p>').join('');rows=[];return}
   const head=rows.shift(),width=Math.max(1,head.length);
   output+='<div class="cf-apostila-table-scroll" role="region" aria-label="Tabela comparativa" tabindex="0"><table><thead><tr>'+head.map(s=>'<th scope="col">'+escape(s)+'</th>').join('')+'</tr></thead><tbody>'+
-   rows.map(row=>'<tr>'+Array.from({length:width},(_,i)=>'<td>'+escape(i===width-1?row.slice(i).join(' · '):(row[i]||''))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+   rows.map(row=>'<tr>'+Array.from({length:width},(_,i)=>'<td'+(Number(n)===12?' data-label="'+escape(head[i]||'Informação')+'"':'')+'>'+escape(i===width-1?row.slice(i).join(' · '):(row[i]||''))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
   rows=[];
  };
  const flush=()=>{flushText();flushRows();flushList();};
@@ -199,7 +199,7 @@ function render(raw,n){
 }
 function styles(){
  if(typeof document==='undefined'||document.getElementById('cf-apostila-reading-v1-style'))return;
- const link=document.createElement('link');link.id='cf-apostila-reading-v1-style';link.rel='stylesheet';link.href='/ui/cf-apostila-reading-v1.css?v=20261119cfleisync1';document.head.appendChild(link);
+ const link=document.createElement('link');link.id='cf-apostila-reading-v1-style';link.rel='stylesheet';link.href='/ui/cf-apostila-reading-v1.css?v=20261208cfm12responsive1';document.head.appendChild(link);
 }
 g.CfApostilaReading=Object.freeze({render,styles,lawList,citedConstitution,lawCatalog,ensureInline});
 styles();

@@ -47,3 +47,39 @@ html[data-bc-reading-mode="night"] #cf-native-reader .cf-apostila h2,html[data-b
 #cf-native-reader .cf-apostila .cf-apostila-law-inline .cf-apostila-law-body p:last-child{margin-bottom:0}
 html[data-bc-reading-mode="night"] #cf-native-reader .cf-apostila .cf-apostila-law-inline{background:rgba(255,255,255,.045)}
 @media(max-width:600px){#cf-native-reader .cf-apostila .cf-apostila-law-inline{padding:2px 11px 4px;margin:10px 0 20px}}
+
+/* M12 — tabelas viram cartões de consulta em telas menores.
+   O conteúdo e a ordem das células permanecem idênticos; apenas a apresentação muda. */
+@media(max-width:820px){
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] .cf-apostila-table-scroll{
+  overflow:visible;margin:1.2em 0 1.5em;border:0;
+ }
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] table{
+  display:block!important;width:100%;min-width:0;border-collapse:separate;border-spacing:0;
+ }
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] thead{display:none!important}
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] tbody{display:block!important;width:100%}
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] tr{
+  display:block!important;width:100%;margin:0 0 12px;padding:9px 14px;
+  border:1px solid #dbe5ed;border-radius:8px;background:#fff;
+ }
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] td{
+  display:grid!important;grid-template-columns:minmax(94px,31%) minmax(0,1fr);
+  gap:10px;width:100%;padding:8px 0!important;border:0!important;
+  border-bottom:1px solid #edf2f5!important;overflow-wrap:anywhere;
+ }
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] td:last-child{border-bottom:0!important}
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] td::before{
+  display:block!important;content:attr(data-label);font-size:.72em;line-height:1.45;
+  font-weight:750;letter-spacing:.035em;text-transform:uppercase;color:#60788a;
+ }
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] td:first-child{
+  color:#173759;font-weight:700;
+ }
+}
+@media(max-width:420px){
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] tr{padding:8px 11px}
+ #cf-native-reader .cf-apostila[data-cf-editorial-module="12"] td{
+  grid-template-columns:minmax(82px,29%) minmax(0,1fr);gap:8px;font-size:.95em;
+ }
+}
