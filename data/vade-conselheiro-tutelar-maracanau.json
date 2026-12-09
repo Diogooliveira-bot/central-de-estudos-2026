@@ -20,7 +20,8 @@
         "Lei 12.010/2009",
         "Lei 12.696/2012"
       ],
-      "status": "source_confirmed_pending_structuring"
+      "status": "official_source_checked",
+      "sourceCheckedAt": "2026-12-09"
     },
     {
       "id": "alienacao-parental",
@@ -30,7 +31,11 @@
       "category": "infancia",
       "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm",
       "treatment": "texto vigente com alterações posteriores, inclusive Lei 14.340/2022",
-      "status": "source_confirmed_pending_structuring"
+      "status": "official_source_checked",
+      "sourceCheckedAt": "2026-12-09",
+      "relatedAmendments": [
+        "Lei 14.340/2022"
+      ]
     },
     {
       "id": "loas",
@@ -43,7 +48,8 @@
       "relatedAmendments": [
         "Lei 12.435/2011"
       ],
-      "status": "source_confirmed_pending_structuring"
+      "status": "official_source_checked",
+      "sourceCheckedAt": "2026-12-09"
     },
     {
       "id": "ldb",
@@ -53,7 +59,8 @@
       "category": "educacao",
       "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9394compilado.htm",
       "treatment": "texto consolidado vigente",
-      "status": "source_confirmed_pending_structuring"
+      "status": "official_source_checked",
+      "sourceCheckedAt": "2026-12-09"
     },
     {
       "id": "henry-borel",
@@ -63,7 +70,8 @@
       "category": "infancia",
       "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14344.htm",
       "treatment": "texto legal vigente",
-      "status": "source_confirmed_pending_structuring"
+      "status": "official_source_checked",
+      "sourceCheckedAt": "2026-12-09"
     },
     {
       "id": "menino-bernardo",
@@ -73,7 +81,8 @@
       "category": "infancia",
       "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13010.htm",
       "treatment": "lei alteradora; conteúdo também refletido no ECA consolidado",
-      "status": "source_confirmed_pending_structuring"
+      "status": "official_source_checked",
+      "sourceCheckedAt": "2026-12-09"
     },
     {
       "id": "primeira-infancia",
@@ -83,7 +92,11 @@
       "category": "infancia",
       "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13257.htm",
       "treatment": "texto legal vigente",
-      "status": "source_confirmed_pending_structuring"
+      "status": "official_source_checked",
+      "sourceCheckedAt": "2026-12-09",
+      "relatedAmendments": [
+        "Lei 14.880/2024"
+      ]
     },
     {
       "id": "escuta-protegida",
@@ -93,7 +106,9 @@
       "category": "infancia",
       "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13431.htm",
       "treatment": "texto legal vigente",
-      "status": "source_confirmed_pending_structuring"
+      "status": "official_source_checked",
+      "sourceCheckedAt": "2026-12-09",
+      "relatedAmendments": []
     },
     {
       "id": "sus",
@@ -103,7 +118,8 @@
       "category": "saude",
       "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
       "treatment": "texto legal vigente",
-      "status": "source_confirmed_pending_structuring"
+      "status": "official_source_checked",
+      "sourceCheckedAt": "2026-12-09"
     }
   ],
   "supportingContent": [
@@ -121,6 +137,8 @@
     "LOAS deve conter as alterações promovidas pela Lei 12.435/2011 no texto consolidado, com referência à lei alteradora.",
     "Separar a redação do edital de 2023 das alterações legislativas posteriores, sem apagar nem retroagir mudanças.",
     "SIPIA é conteúdo de apoio operacional, não lei.",
-    "Não marcar texto como integralmente conferido antes de validar a extração artigo por artigo contra a fonte oficial."
+    "Não marcar texto como integralmente conferido antes de validar a extração artigo por artigo contra a fonte oficial.",
+    "A Lei 14.340/2022 alterou a Lei de Alienação Parental e deve ser refletida no texto vigente; manter referência cruzada à alteração.",
+    "A Lei 14.880/2024 alterou o Marco Legal da Primeira Infância; o texto exibido deve refletir a redação vigente."
   ]
 }
