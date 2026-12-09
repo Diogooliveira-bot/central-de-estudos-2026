@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { normalizeSyllabus, subjectCoverage, topicCoverage } from '../lib/contest-coverage.js';
 import { normalizeContest, coverage } from '../lib/concursos-handler.js';
 import { CONCURSOS_2026_SEED } from '../lib/concursos-seed.js';
@@ -75,6 +76,14 @@ test('Conselheiro Tutelar de Maracanaú mantém o edital histórico correto, o c
   }
   assert.ok(!syllabus.some((item)=>/Fortaleza|Lei Municipal nº 9\.843|Rede Aquarela|Ponte de Encontro/.test(item.title)));
   assert.ok(!normalized.subjects.some((subject)=>'questions' in subject));
+});
+
+test('versão do catálogo de concursos está sincronizada com o pacote offline', () => {
+  const html=readFileSync(new URL('../central-v119.html',import.meta.url),'utf8');
+  const manifest=JSON.parse(readFileSync(new URL('../central-offline-files-v66172.json',import.meta.url),'utf8'));
+  const versions=[...html.matchAll(/ui\/concursos-catalog-v1\.js\?v=([^'"]+)/g)].map((match)=>match[1]);
+  assert.equal(versions.length,1);
+  assert.ok(manifest.files.includes('/ui/concursos-catalog-v1.js?v='+versions[0]));
 });
 
 test('seleção simultânea de editais não aceita duplicatas nem tipos inválidos', () => {
