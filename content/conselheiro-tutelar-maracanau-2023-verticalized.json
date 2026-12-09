@@ -17,7 +17,7 @@
   "registrationEnd": null,
   "examDate": null,
   "lastVerified": "2026-12-09",
-  "summary": "Preparação baseada no Edital nº 001/2023 e na Resolução nº 21/2023 do CMDCA, referentes ao processo de escolha para o mandato 2024–2028. É uma referência histórica: não há novo edital de abertura confirmado neste cadastro. A legislação municipal nº 3.355/2021 e nº 3.012/2021 aparece como referência do regime da função, mas não integra a lista de conteúdos da prova no item 6.1. O item 6.1 não distribui as 60 questões por disciplina; por isso, a Central não atribui pesos ou quantidades por matéria.",
+  "summary": "Preparação baseada no Edital nº 001/2023 e na Resolução nº 21/2023 do CMDCA, referentes ao processo de escolha para o mandato 2024–2028. É uma referência histórica: não há novo edital de abertura confirmado neste cadastro. A prova objetiva teve 60 questões de múltipla escolha, 2 pontos cada (120 pontos; mínimo 72); a redação valeu 100 pontos, com mínimo 60. O edital não distribui as questões por disciplina, portanto a Central não atribui pesos por matéria. As Leis Municipais nº 3.355/2021 e nº 3.012/2021 aparecem como referências do regime da função, mas não integram a lista de conteúdos da prova no item 6.1.",
   "pending": [
     "Conferir o conteúdo integral da Resolução nº 21/2023 para verificar se detalha Português, Informática e SIPIA além do que consta no item 6.1 do Edital nº 001/2023.",
     "Aguardar novo edital de Maracanaú e substituir/atualizar o programa histórico quando houver publicação oficial.",
@@ -349,5 +349,6 @@
         }
       ]
     }
-  ]
+  ],
+  "currentStage": "Referência histórica 2023; acompanhar publicação do próximo edital."
 }
