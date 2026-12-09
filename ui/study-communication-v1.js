@@ -373,7 +373,7 @@
       ${isPreviewDemo()?'<p class="bc-comm-note"><strong>Modo de teste:</strong> as informações e mensagens ficam no ambiente de homologação, sem envio automático de e-mails.</p>':''}
       <div class="bc-comm-tabs" role="tablist">
         <button type="button" data-bc-tab="report" aria-selected="true">Meu relatório</button>
-        <button type="button" data-bc-tab="support" aria-selected="false">Fale conosco</button>
+        <button type="button" data-bc-tab="support" aria-selected="false">Ajuda</button>
         ${user().role==='aluno'?'<button type="button" data-bc-tab="student-tickets" aria-selected="false">Meus atendimentos</button>':''}
         ${user().role==='aluno'?'<button type="button" data-bc-tab="notices" aria-selected="false">Notificações</button>':''}
         ${user().role==='admin'?'<button type="button" data-bc-tab="inbox" aria-selected="false">Mensagens recebidas</button>':''}
@@ -433,7 +433,7 @@
         document.getElementById('bcStudySupportNav')?.remove();
         for (const [id,title,subtitle,tab,icon] of [
           ['bcStudyReportMore','Meu relatório','Módulos e progresso','report','▤'],
-          ['bcStudySupportMore','Fale conosco','Dúvidas e atendimento','support','✉'],
+          ['bcStudySupportMore','Ajuda','Dúvidas e atendimentos','support','✉'],
           ...(user().role==='aluno'?[['bcStudyNoticesMore','Notificações','Avisos da Base Completa','notices','♢']]:[])
         ]) {
           if (document.getElementById(id)) continue;
@@ -455,7 +455,7 @@
         if (nav) {
           for (const [id,title,tab,icon] of [
             ['bcStudyReportNav','Meu relatório','report','▤'],
-            ['bcStudySupportNav','Fale conosco','support','✉'],
+            ['bcStudySupportNav','Ajuda','support','✉'],
             ...(user().role==='aluno'?[['bcStudyNoticesNav','Notificações','notices','♢']]:[])
           ]) {
             if (document.getElementById(id)) continue;
