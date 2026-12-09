@@ -17,11 +17,12 @@
   "registrationEnd": null,
   "examDate": null,
   "lastVerified": "2026-12-09",
-  "summary": "Preparação baseada no Edital nº 001/2023 e na Resolução nº 21/2023 do CMDCA, referentes ao processo de escolha para o mandato 2024–2028. É uma referência histórica: não há novo edital de abertura confirmado neste cadastro. A legislação municipal nº 3.355/2021 e nº 3.012/2021 aparece como referência do regime da função, mas não integra a lista de conteúdos da prova no item 6.1.",
+  "summary": "Preparação baseada no Edital nº 001/2023 e na Resolução nº 21/2023 do CMDCA, referentes ao processo de escolha para o mandato 2024–2028. É uma referência histórica: não há novo edital de abertura confirmado neste cadastro. A legislação municipal nº 3.355/2021 e nº 3.012/2021 aparece como referência do regime da função, mas não integra a lista de conteúdos da prova no item 6.1. O item 6.1 não distribui as 60 questões por disciplina; por isso, a Central não atribui pesos ou quantidades por matéria.",
   "pending": [
     "Conferir o conteúdo integral da Resolução nº 21/2023 para verificar se detalha Português, Informática e SIPIA além do que consta no item 6.1 do Edital nº 001/2023.",
     "Aguardar novo edital de Maracanaú e substituir/atualizar o programa histórico quando houver publicação oficial.",
-    "Não criar questões nem novos materiais de Lei em Dia; aproveitar apenas os módulos existentes e manter lacunas em produção."
+    "Não criar questões nem novos materiais de Lei em Dia; aproveitar apenas os módulos existentes e manter lacunas em produção.",
+    "Não foi localizada, na consulta oficial de 09/12/2026, publicação de novo edital de escolha do Conselho Tutelar; manter o programa de 2023 identificado como referência histórica."
   ],
   "sources": [
     {
@@ -38,6 +39,16 @@
       "type": "situacao",
       "title": "Prefeitura de Maracanaú — prova de conhecimentos e redação do processo de escolha",
       "url": "https://www.maracanau.ce.gov.br/prefeitura-realizara-prova-de-conhecimentos-e-redacao-para-o-processo-de-escolha-dos-membros-do-conselho-tutelar-de-maracanau/"
+    },
+    {
+      "type": "cmdca",
+      "title": "Página oficial do CMDCA de Maracanaú",
+      "url": "https://www.maracanau.ce.gov.br/conselho-municipal-dos-direitos-da-crianca-e-adolescente-cmdca/"
+    },
+    {
+      "type": "conselho",
+      "title": "Página oficial do Conselho Tutelar de Maracanaú",
+      "url": "https://www.maracanau.ce.gov.br/conselho-tutelar/"
     }
   ],
   "cargos": [
