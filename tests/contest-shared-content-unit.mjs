@@ -43,6 +43,29 @@ test('PRF separa assuntos e só considera as seis seções conferidas parcialmen
   const data=normalizeContest(prf);
   assert.ok(data.subjects.every((subject)=>subjectCoverage(subject)!=='complete'));
 });
+test('Conselheiro Tutelar de Maracanaú usa o programa do Edital 001/2023 e só reaproveita vínculos parciais auditados', () => {
+  const contest=CONCURSOS_2026_SEED.find((item)=>item.id==='conselheiro-tutelar-maracanau-2023');
+  assert.ok(contest);
+  assert.equal(contest.state,'CE');
+  assert.equal(contest.noticeNumber,'001/2023');
+  assert.equal(contest.subjects.length,8);
+  const normalized=normalizeContest(contest);
+  const byName=Object.fromEntries(normalized.subjects.map((subject)=>[subject.name,subject]));
+  assert.equal(subjectCoverage(byName['ECA e legislação correlata']),'partial');
+  assert.equal(subjectCoverage(byName['Assistência Social']),'partial');
+  assert.equal(subjectCoverage(byName['Saúde']),'partial');
+  assert.equal(subjectCoverage(byName['Educação']),'missing');
+  assert.equal(subjectCoverage(byName['Sistema de Informações e Proteção da Infância e Adolescência (SIPIA)']),'missing');
+  assert.ok(normalized.subjects.flatMap((subject)=>subject.syllabus||[]).flatMap((item)=>item.links||[]).every((item)=>item.status==='approved'&&item.scope==='partial'&&item.evidence));
+  const syllabus=normalized.subjects.flatMap((subject)=>subject.syllabus||[]);
+  assert.ok(syllabus.some((item)=>item.title.includes('Lei nº 8.069/1990')));
+  assert.ok(syllabus.some((item)=>item.title.includes('Lei nº 12.318/2010')));
+  assert.ok(syllabus.some((item)=>item.title.includes('Lei nº 8.080/1990')));
+  assert.ok(syllabus.some((item)=>item.title.includes('SIPIA')));
+  assert.ok(!syllabus.some((item)=>/Fortaleza|Lei Municipal nº 9\.843|Rede Aquarela|Ponte de Encontro/.test(item.title)));
+  assert.ok(!normalized.subjects.some((subject)=>'questions' in subject));
+});
+
 test('seleção simultânea de editais não aceita duplicatas nem tipos inválidos', () => {
   assert.ok(validSelectedContestIds(['exam-tjpb-2026-analista-judiciaria','exam-trt8-2026-analista-judiciaria']));
   assert.equal(validSelectedContestIds(['exam-tjpb-2026-analista-judiciaria','exam-tjpb-2026-analista-judiciaria']),false);
