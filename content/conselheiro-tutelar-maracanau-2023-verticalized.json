@@ -9,7 +9,7 @@
   "noticeDate": "2023-03-30",
   "status": "encerrado",
   "active": true,
-  "featured": true,
+  "featured": false,
   "board": null,
   "vacancies": 10,
   "salary": "R$ 3.100,00 + 20% de adicional de sobreaviso (valor histórico do edital de 2023)",
