@@ -17,10 +17,11 @@
   "registrationEnd": null,
   "examDate": "2023-07-09",
   "lastVerified": "2026-12-09",
-  "summary": "Preparação baseada no Edital nº 001/2023 e na Resolução nº 21/2023 do CMDCA, referentes à escolha para o mandato 2024–2028. Referência histórica, não é novo concurso aberto. A prova objetiva teve 60 questões de múltipla escolha, 2 pontos cada (120 pontos; mínimo 72). A redação valeu 100 pontos, com mínimo 60. O edital não distribui as questões por disciplina, portanto a Central não atribui pesos por matéria. As Leis Municipais nº 3.355/2023 e nº 3.012/2021 aparecem no regime da função, mas não integram o conteúdo programático do item 6.1.",
+  "summary": "Preparação baseada no Edital nº 001/2023 e na Resolução nº 21/2023 do CMDCA, referentes à escolha para o mandato 2024–2028. Referência histórica, não é novo concurso aberto. A prova objetiva teve 60 questões de múltipla escolha, 2 pontos cada (120 pontos; mínimo 72). A redação valeu 100 pontos, com mínimo 60. O edital não distribui as questões por disciplina, portanto a Central não atribui pesos por matéria. O edital apresenta divergência na referência à Lei Municipal nº 3.355 (menciona 2021 na fundamentação e 2023 em outros itens) e também cita a Lei nº 3.012/2021 para o regime da função; essa legislação municipal não integra o conteúdo programático do item 6.1.",
   "pending": [
     "Aguardar novo edital oficial de escolha em Maracanaú e atualizar o programa histórico quando houver publicação.",
-    "Não criar questões nem novos materiais de Lei em Dia; aproveitar apenas módulos existentes e manter lacunas de conteúdo como Em produção."
+    "Não criar questões nem novos materiais de Lei em Dia; aproveitar apenas módulos existentes e manter lacunas de conteúdo como Em produção.",
+    "Conferir em fonte legislativa municipal primária o ano correto da Lei Municipal nº 3.355, pois o próprio texto do Edital nº 001/2023 apresenta referências divergentes (2021 e 2023)."
   ],
   "sources": [
     {
@@ -52,6 +53,11 @@
       "type": "conselho",
       "title": "Página oficial do Conselho Tutelar de Maracanaú",
       "url": "https://www.maracanau.ce.gov.br/conselho-tutelar/"
+    },
+    {
+      "type": "resultado-historico",
+      "title": "Diário do Nordeste — resultado da escolha de 2023 e mandato 2024–2028",
+      "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/veja-resultado-da-eleicao-do-conselho-tutelar-em-maracanau-1.3425776"
     }
   ],
   "cargos": [
