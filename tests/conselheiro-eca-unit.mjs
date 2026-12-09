@@ -5,9 +5,9 @@ import { JSDOM } from 'jsdom';
 const read = (p) => fs.readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 const lei = JSON.parse(read('content/conselheiro-tutelar/eca-lei-em-dia.json'));
 
-test('Lei em Dia do ECA: 11 módulos com itens conferidos', () => {
+test('Lei em Dia do ECA: 12 módulos com itens conferidos', () => {
   const ids = Object.keys(lei.modules).sort();
-  assert.deepEqual(ids, Array.from({ length: 11 }, (_, i) => 'eca-m' + String(i + 1).padStart(2, '0')));
+  assert.deepEqual(ids, Array.from({ length: 12 }, (_, i) => 'eca-m' + String(i + 1).padStart(2, '0')));
   for (const id of ids) {
     assert.ok(lei.modules[id].title && lei.modules[id].items.length >= 6, id);
     for (const it of lei.modules[id].items) assert.ok(it.article && it.text, id);

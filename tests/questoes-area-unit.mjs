@@ -147,7 +147,7 @@ test('ligação na Central: scripts e estilos no bootstrap; banco atrás do logi
   }
   const arquivos = fs.readdirSync(path.join(root, 'content/questoes')).filter(d => fs.statSync(path.join(root, 'content/questoes', d)).isDirectory())
     .flatMap(d => fs.readdirSync(path.join(root, 'content/questoes', d)).map(f => `/content/questoes/${d}/${f}`));
-  assert.equal(arquivos.length, 249); // módulos preexistentes + GMF + 14 bancos autorais AMC + 33 módulos ctb (Trânsito, Certo/Errado) + 7 módulos eca (ECA, Conselheiro Tutelar)
+  assert.equal(arquivos.length, 250); // módulos preexistentes + GMF + 14 bancos autorais AMC + 33 módulos ctb (Trânsito, Certo/Errado) + 7 módulos eca (ECA, Conselheiro Tutelar)
   // Índice e títulos (sem gabarito) valem para todo aluno logado. Os arquivos de módulo trazem o GABARITO:
   // o Gratuito não os baixa (enunciados e correção saem de /api/questoes, que aplica o limite diário).
   for (const a of ['/content/questoes/index.js', '/content/questoes/titulos.js']) assert.equal(protectedAsset(a)?.feature, 'theory.summary', a);

@@ -388,6 +388,35 @@
           "text": "A formação dos profissionais da educação tem como fundamento a proteção integral dos direitos de crianças e adolescentes e o apoio à formação permanente para identificar maus-tratos, negligência e violência sexual (inciso IV, incluído pela Lei 14.679/2023 (lei que alterou a Lei de Diretrizes e Bases da Educação Nacional)). São professores da educação infantil, na carreira do magistério, os que exercem função docente com as crianças, com formação no magistério ou superior e aprovados em concurso público (§ 2º, incluído pela Lei 15.326/2026 (lei que alterou a Lei de Diretrizes e Bases da Educação Nacional))."
         }
       ]
+    },
+    "eca-m12": {
+      "title": "SIPIA — Sistema de Informação para a Infância e Adolescência (Manual do Novo SIPIA)",
+      "items": [
+        {
+          "article": "Manual do Novo SIPIA, seção 1.2 (Histórico e Evolução)",
+          "text": "Atual segundo o Manual: o novo SIPIA-CT foi lançado em maio de 2024, migrado para o servidor do Serviço Federal de Processamento de Dados (Serpro), com integração à plataforma de acesso GOV.BR para proteger os dados sensíveis cadastrados."
+        },
+        {
+          "article": "Manual do Novo SIPIA, seção 4 (Termo de Responsabilidade)",
+          "text": "Atual segundo o Manual: a partir de 25/06/2024, novos usuários passam a aceitar o termo de responsabilidade durante o cadastro de acesso; os cadastros já ativos veem o termo como pop-up que impede qualquer ação até o aceite."
+        },
+        {
+          "article": "Manual do Novo SIPIA, seção 5.5 (Selo de Confiabilidade)",
+          "text": "Atual segundo o Manual: para acessar o SIPIA-CT basta o selo bronze na plataforma GOV.BR. Quem tem selo prata ou ouro e altera a senha volta ao selo bronze, pois a troca de senha é tratada como redefinição de segurança."
+        },
+        {
+          "article": "Manual do Novo SIPIA, seção 6 (Usabilidades do Sistema)",
+          "text": "Atual segundo o Manual: com a nova atualização, foi introduzida a funcionalidade Gerenciar Bairros, que inclui bairros no Sistema e permite estatísticas mais precisas e melhor análise de dados em nível territorial."
+        },
+        {
+          "article": "Manual do Novo SIPIA, seção 10.3.7 (Crianças/Adolescentes no Procedimento)",
+          "text": "Atual segundo o Manual: o novo Sistema incluiu duas informações no cadastro de criança ou adolescente: Desacompanhado(a), para quem não está aos cuidados de nenhum adulto responsável, e Comprovada, que indica data de nascimento documentada oficialmente."
+        },
+        {
+          "article": "Manual do Novo SIPIA, seção 10.3.15 (Resposta e acompanhamento da execução da medida/documento)",
+          "text": "Atual segundo o Manual: o envio por e-mail exige a assinatura de, no mínimo, 3 conselheiros tutelares nos documentos com essa exigência; documentos feitos em horário noturno, das 22h às 5h, podem ser enviados com apenas uma assinatura, por causa do regime de plantão."
+        }
+      ]
     }
   }
 }

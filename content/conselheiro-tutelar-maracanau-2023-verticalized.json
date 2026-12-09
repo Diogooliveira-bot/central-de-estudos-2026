@@ -468,7 +468,16 @@
         {
           "id": "maracanau-sipia-01",
           "title": "Sistema de Informações e Proteção da Infância e Adolescência — SIPIA",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m12",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões e itens conferidos contra o Manual do Novo SIPIA (Ministério dos Direitos Humanos e da Cidadania), com revisão independente (dez/2026)."
+            }
+          ],
           "supplement": null
         }
       ]
