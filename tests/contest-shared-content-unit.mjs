@@ -50,6 +50,8 @@ test('Conselheiro Tutelar de Maracanaú mantém o edital histórico correto, o c
   assert.equal(contest.state,'CE');
   assert.equal(contest.noticeNumber,'001/2023');
   assert.equal(contest.status,'encerrado');
+  assert.equal(contest.active,true);
+  assert.equal(contest.featured,false);
   assert.equal(contest.noticeDate,'2023-03-30');
   assert.equal(contest.examDate,'2023-07-09');
   
