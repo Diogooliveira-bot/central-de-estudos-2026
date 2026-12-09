@@ -57,7 +57,8 @@ test('Conselheiro Tutelar de Maracanaú mantém o edital histórico correto, o c
   assert.match(contest.summary,/60 questões/);
   assert.match(contest.summary,/mínimo 72/);
   assert.match(contest.summary,/redação valeu 100/);
-  assert.match(contest.summary,/3\.355\/2023/);
+  assert.match(contest.summary,/3\.355.*2021.*2023/);
+  assert.ok(contest.pending.some((item)=>item.includes('referências divergentes')));
   const normalized=normalizeContest(contest);
   assert.equal(normalized.questionMode,'multiple-choice');
   const byName=Object.fromEntries(normalized.subjects.map((subject)=>[subject.name,subject]));
