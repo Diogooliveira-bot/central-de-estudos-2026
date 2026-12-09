@@ -51,7 +51,7 @@ test('Conselheiro Tutelar de Maracanaú mantém o edital histórico correto, o c
   assert.equal(contest.status,'encerrado');
   assert.equal(contest.noticeDate,'2023-03-30');
   assert.equal(contest.examDate,'2023-07-09');
-  assert.equal(contest.questionMode,'multiple-choice');
+  
   assert.equal(contest.vacancies,10);
   assert.equal(contest.subjects.length,8);
   assert.match(contest.summary,/60 questões/);
@@ -59,6 +59,7 @@ test('Conselheiro Tutelar de Maracanaú mantém o edital histórico correto, o c
   assert.match(contest.summary,/redação valeu 100/);
   assert.match(contest.summary,/3\.355\/2023/);
   const normalized=normalizeContest(contest);
+  assert.equal(normalized.questionMode,'multiple-choice');
   const byName=Object.fromEntries(normalized.subjects.map((subject)=>[subject.name,subject]));
   assert.equal(subjectCoverage(byName['ECA e legislação correlata']),'partial');
   assert.equal(subjectCoverage(byName['Assistência Social']),'partial');
