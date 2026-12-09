@@ -32,26 +32,33 @@ function plainText(html) {
     .replace(/[\t\u00a0 ]+/g, " ").replace(/ *\n */g, "\n").replace(/\n{2,}/g, "\n").trim();
 }
 function extractArticles(html, lawId) {
-  const chunks = [];
-  const blockPattern = /<(p|li|h[1-6])\b[^>]*>([\s\S]*?)<\/\1>/gi;
-  for (const match of html.matchAll(blockPattern)) {
-    const text = plainText(match[2]);
-    if (text) chunks.push(text);
-  }
   const articles = [];
   let current = null;
-  for (const chunk of chunks) {
-    const match = chunk.match(/^(Art\.?\s*\d+[º°o]?\s*(?:-[A-Z])?\.?)(?:\s+|$)([\s\S]*)$/i);
-    if (match) {
+  let quoteDepth = 0;
+  const tokens = /<blockquote\b[^>]*>|<\/blockquote>|<(p|li|h[1-6])\b[^>]*>([\s\S]*?)<\/\1>/gi;
+  for (const token of html.matchAll(tokens)) {
+    if (/^<blockquote\b/i.test(token[0])) { quoteDepth++; continue; }
+    if (/^<\/blockquote/i.test(token[0])) { quoteDepth = Math.max(0, quoteDepth - 1); continue; }
+    const text = plainText(token[2]);
+    if (!text) continue;
+    const articleMatch = quoteDepth === 0
+      ? text.match(/^(Art\.?\s*\d+[º°o]?\s*(?:-[A-Z])?\.?)(?:\s+|$)([\s\S]*)$/i)
+      : null;
+    if (articleMatch) {
       if (current) articles.push(current);
-      const label = match[1].replace(/\s+/g, " ").trim();
-      current = { id: lawId + "-" + label.toLowerCase().replace(/[^a-z0-9]+/g, "-"), label, heading: "", paragraphs: match[2] ? [match[2].trim()] : [] };
-    } else if (current) {
-      current.paragraphs.push(chunk);
+      const label = articleMatch[1].replace(/\s+/g, " ").trim();
+      current = {
+        id: lawId + "-" + label.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+        label,
+        heading: "",
+        paragraphs: articleMatch[2] ? [articleMatch[2].trim()] : []
+      };
+    } else if (current && !/^(?:TÍTULO|CAPÍTULO|SEÇÃO|SUBSEÇÃO|BRASÍLIA,|ESTE TEXTO NÃO SUBSTITUI)\b/i.test(text)) {
+      current.paragraphs.push(text);
     }
   }
   if (current) articles.push(current);
-  return articles.filter(a => a.paragraphs.length);
+  return articles.filter(article => article.paragraphs.length);
 }
 function findMatching(source, start, open, close) {
   let depth = 0, quote = "", escaped = false;
