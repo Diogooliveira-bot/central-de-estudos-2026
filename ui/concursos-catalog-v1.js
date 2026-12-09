@@ -71,7 +71,9 @@
   }
   function badgeBar(item) {
     const div=node('div','contest-badges');
-    div.append(node('span','contest-badge '+(item.status==='publicado'?'published':'expected'),item.status==='publicado'?'Edital publicado':'Previsto / autorizado'));
+    const statusClass=item.status==='publicado'?'published':item.status==='previsto'?'expected':'';
+    const statusLabel=item.status==='publicado'?'Edital publicado':item.status==='encerrado'?'Processo encerrado':'Previsto / autorizado';
+    div.append(node('span','contest-badge '+statusClass,statusLabel));
     div.append(node('span','contest-badge '+(item.state==='CE'?'ce':''),item.state));
     if(item.featured)div.append(node('span','contest-badge ce','Prioridade'));
     if(item.active===false)div.append(node('span','contest-badge','Inativo'));
@@ -118,7 +120,7 @@
     const all=node('option','','Todos os locais');all.value='';state.append(all);
     for(const value of states){const opt=node('option','',value);opt.value=value;opt.selected=filters.state===value;state.append(opt);}
     const status=node('select');status.dataset.contestFilter='status';
-    for(const [value,title] of [['','Todas as situações'],['publicado','Edital publicado'],['previsto','Previsto / autorizado']]) {
+    for(const [value,title] of [['','Todas as situações'],['publicado','Edital publicado'],['previsto','Previsto / autorizado'],['encerrado','Processo encerrado']]) {
       const opt=node('option','',title);opt.value=value;opt.selected=filters.status===value;status.append(opt);
     }
     const cargo=node('input');cargo.dataset.contestFilter='cargo';cargo.value=filters.cargo;cargo.placeholder='Filtrar por cargo';cargo.setAttribute('aria-label','Filtrar por cargo');
@@ -176,7 +178,7 @@
     if(offlineCopy)article.append(notice());
     if(!offlineCopy&&item.active!==false) {
       const bar=node('div','contest-admin-bar');
-      if(item.status!=='encerrado')bar.append(control('Adicionar/remover dos meus editais','contest-admin-button','data-contest-follow',item.id));
+      bar.append(control('Adicionar/remover dos meus editais','contest-admin-button','data-contest-follow',item.id));
       bar.append(control('Abrir Edital Vertical','contest-admin-button','data-contest-verticalized',item.id),
         node('small','','O progresso do edital é individual; programa pré-edital segue identificado como referência.'));
       article.append(bar);
@@ -189,6 +191,7 @@
       bar.append(edit,toggle);article.append(bar);
     }
     if(item.status==='previsto')article.append(node('p','contest-notice','Atenção: não existe edital de abertura de 2026 confirmado neste cadastro. Dados antigos não são apresentados como atuais.'));
+    if(item.status==='encerrado')article.append(node('p','contest-notice','Processo seletivo encerrado. Este registro serve apenas como referência histórica de estudo; convocação de suplente não reabre o processo de escolha.'));
     if(item.id==='gmf-fortaleza-monitoramento'){
       const bar=node('div','contest-admin-bar');bar.append(control('Selecionar GMF como objetivo de estudos','contest-admin-button','data-contest-objective','gmf-fortaleza'),control('Abrir edital verticalizado · GMF','contest-admin-button','data-contest-gmf-verticalized','gmf-fortaleza'));article.append(bar);
     }
