@@ -164,6 +164,7 @@
       console.warn('[Edital AMC] Módulo sem página de estudo integrada à Central.',moduleId);
       return false;
     }
+    if(disciplineId==='eca'&&/^eca-m\d{2}$/.test(moduleId)){close();return openConselheiroECA(moduleId);}
     if (!disciplineId || !moduleId || (!gmfReuse && typeof navigation?.openContext !== 'function')) {
       console.warn('[Edital verticalizado] Navegação para módulo indisponível', disciplineId, moduleId);
       return false;
@@ -193,6 +194,14 @@
     }
     navigation.openContext({ subject:disciplineId, module:moduleId });
     return true;
+  }
+  async function openConselheiroECA(moduleId){
+    const n=Number(String(moduleId).replace(/\D/g,''));
+    if(!n)return false;
+    try{
+      if(!global.ConselheiroECA)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='/ui/conselheiro-eca-v1.js?v=20261209eca1';script.onload=resolve;script.onerror=()=>reject(new Error('Leitor indisponível.'));document.head.appendChild(script);});
+      return await global.ConselheiroECA.open(n);
+    }catch(error){console.error('[Conselheiro] Falha ao abrir o módulo',error);return false;}
   }
   async function loadAMCCourseReader() {
     const script=document.createElement('script');
@@ -248,7 +257,7 @@
   function storageJson(key){try{return JSON.parse(storageValue(key)||'{}')||{};}catch(_){return {};}}
   function moduleNumber(target){
     const id=String(target?.moduleId||''),subject=String(target?.subjectId||'');
-    const patterns={transito:/^ctb-0?(\d{1,2})$/,cf:/^(?:w|cf-)0?(\d{1,2})$/,cpc:/^cpc-?m?0?(\d{1,2})$/,penal:/^(?:p|penal-)0?(\d{1,2})$/,adm:/^adm-0?(\d{1,2})(?:-|$)/,civil:/^civil-(?:m)?0?(\d{1,2})(?:-|$)/,cpp:/^cpp-(?:m)?0?(\d{1,2})$/,pt:/^(?:pt-(?:auto24-)?|m)0?(\d{1,2})$/i,rlm:/^(?:rlm-(?:tjce2026-)?|)m?0?(\d{1,2})$/i,info:/^info-(?:m)?0?(\d{1,2})$/i};
+    const patterns={eca:/^eca-m(\d{2})$/,transito:/^ctb-0?(\d{1,2})$/,cf:/^(?:w|cf-)0?(\d{1,2})$/,cpc:/^cpc-?m?0?(\d{1,2})$/,penal:/^(?:p|penal-)0?(\d{1,2})$/,adm:/^adm-0?(\d{1,2})(?:-|$)/,civil:/^civil-(?:m)?0?(\d{1,2})(?:-|$)/,cpp:/^cpp-(?:m)?0?(\d{1,2})$/,pt:/^(?:pt-(?:auto24-)?|m)0?(\d{1,2})$/i,rlm:/^(?:rlm-(?:tjce2026-)?|)m?0?(\d{1,2})$/i,info:/^info-(?:m)?0?(\d{1,2})$/i};
     const match=id.match(patterns[subject]||new RegExp('^gmf-'+subject.replace(/[^a-z0-9-]/g,'')+'-m(\\d{2})$'));
     if(match)return Number(match[1]);
     const amc=id.match(/^(?:ethics|traffic)-m(\d{2})$/);if(subject==='amc'&&amc)return Number(amc[1]);
@@ -343,6 +352,7 @@
               else console.warn('[AMC] Módulo sem página de estudo integrada à Central.',target.moduleId);
               return;
             }
+            if(target.subjectId==='eca'&&/^eca-m\d{2}$/.test(target.moduleId)){await openConselheiroECA(target.moduleId);return;}
             if(global.BaseCompletaFocusNavigation?.openByModuleId){const ok=await global.BaseCompletaFocusNavigation.openByModuleId(target.subjectId,target.moduleId);if(!ok)global.CentralStudyNavigation?.openContext?.({subject:target.subjectId,module:target.moduleId});}
             else global.CentralStudyNavigation?.openContext?.({subject:target.subjectId,module:target.moduleId});
           });links.append(button);
