@@ -43,12 +43,21 @@ test('PRF separa assuntos e só considera as seis seções conferidas parcialmen
   const data=normalizeContest(prf);
   assert.ok(data.subjects.every((subject)=>subjectCoverage(subject)!=='complete'));
 });
-test('Conselheiro Tutelar de Maracanaú usa o programa do Edital 001/2023 e só reaproveita vínculos parciais auditados', () => {
+test('Conselheiro Tutelar de Maracanaú mantém o edital histórico correto, o conteúdo do item 6.1 e vínculos parciais auditados', () => {
   const contest=CONCURSOS_2026_SEED.find((item)=>item.id==='conselheiro-tutelar-maracanau-2023');
   assert.ok(contest);
   assert.equal(contest.state,'CE');
   assert.equal(contest.noticeNumber,'001/2023');
+  assert.equal(contest.status,'encerrado');
+  assert.equal(contest.noticeDate,'2023-03-30');
+  assert.equal(contest.examDate,'2023-07-09');
+  assert.equal(contest.questionMode,'multiple-choice');
+  assert.equal(contest.vacancies,10);
   assert.equal(contest.subjects.length,8);
+  assert.match(contest.summary,/60 questões/);
+  assert.match(contest.summary,/mínimo 72/);
+  assert.match(contest.summary,/redação valeu 100/);
+  assert.match(contest.summary,/3\.355\/2023/);
   const normalized=normalizeContest(contest);
   const byName=Object.fromEntries(normalized.subjects.map((subject)=>[subject.name,subject]));
   assert.equal(subjectCoverage(byName['ECA e legislação correlata']),'partial');
@@ -56,12 +65,12 @@ test('Conselheiro Tutelar de Maracanaú usa o programa do Edital 001/2023 e só 
   assert.equal(subjectCoverage(byName['Saúde']),'partial');
   assert.equal(subjectCoverage(byName['Educação']),'missing');
   assert.equal(subjectCoverage(byName['Sistema de Informações e Proteção da Infância e Adolescência (SIPIA)']),'missing');
+  assert.equal(subjectCoverage(byName['Produção textual — Redação']),'missing');
   assert.ok(normalized.subjects.flatMap((subject)=>subject.syllabus||[]).flatMap((item)=>item.links||[]).every((item)=>item.status==='approved'&&item.scope==='partial'&&item.evidence));
   const syllabus=normalized.subjects.flatMap((subject)=>subject.syllabus||[]);
-  assert.ok(syllabus.some((item)=>item.title.includes('Lei nº 8.069/1990')));
-  assert.ok(syllabus.some((item)=>item.title.includes('Lei nº 12.318/2010')));
-  assert.ok(syllabus.some((item)=>item.title.includes('Lei nº 8.080/1990')));
-  assert.ok(syllabus.some((item)=>item.title.includes('SIPIA')));
+  for(const law of ['Lei nº 8.069/1990','Lei nº 12.318/2010','Lei nº 8.742/1993','Lei nº 12.435/2011','Lei nº 9.394/1996','Lei nº 12.696/2012','Lei nº 14.344/2022','Lei nº 13.010/2014','Lei nº 13.257/2016','Lei nº 13.431/2017','Lei nº 8.080/1990','Lei nº 12.010/2009','SIPIA','Língua Portuguesa','Informática']) {
+    assert.ok(syllabus.some((item)=>item.title.includes(law)), 'Conteúdo ausente: '+law);
+  }
   assert.ok(!syllabus.some((item)=>/Fortaleza|Lei Municipal nº 9\.843|Rede Aquarela|Ponte de Encontro/.test(item.title)));
   assert.ok(!normalized.subjects.some((subject)=>'questions' in subject));
 });
