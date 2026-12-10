@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { CONCURSOS_2026_SEED, RESEARCH_REJECTIONS } from '../lib/concursos-seed.js';
 import { coverage, normalizeContest } from '../lib/concursos-handler.js';
 import { SHARED_MODULES } from '../lib/shared-module-catalog.js';
+import { isInContestCatalogScope } from '../lib/concursos-catalog-scope.js';
 import { JSDOM } from 'jsdom';
 
 test('catálogo público previamente aberto continua legível offline sem liberar administração',async()=>{
@@ -11,7 +12,7 @@ test('catálogo público previamente aberto continua legível offline sem libera
   const w=dom.window;
   const script=readFileSync(new URL('../ui/concursos-catalog-v1.js',import.meta.url),'utf8');
   w.BASE_COMPLETA_USER={id:'aluno-ficticio',role:'aluno'};
-  w.fetch=async()=>({ok:true,json:async()=>({canManage:false,items:[{id:'teste-publico',name:'Concurso fictício',organ:'Órgão fictício',state:'CE',status:'publicado',active:true,cargos:[],subjects:[],sources:[],coverage:{percent:0}}]})});
+  w.fetch=async()=>({ok:true,json:async()=>({canManage:false,items:[{id:'teste-publico',name:'Tribunal fictício',organ:'Órgão fictício',state:'CE',status:'publicado',active:true,cargos:[],subjects:[],sources:[],coverage:{percent:0}}]})});
   w.eval(script);
   await w.CentralContestCatalog.open();
   assert.equal(w.document.querySelectorAll('[data-contest-open="teste-publico"]').length,1);
@@ -174,7 +175,7 @@ test('catálogo público não interpreta HTML/URLs maliciosos dos dados de edita
   const attack='<img src=x onerror=alert(1)>';
   w.BASE_COMPLETA_USER={id:'ficticio',role:'aluno'};
   w.fetch=async()=>({ok:true,json:async()=>({canManage:false,items:[{
-    id:'teste-seguro',name:attack,organ:attack,state:'CE',status:'publicado',active:true,
+    id:'tj-teste-seguro',name:attack,organ:attack,state:'CE',status:'publicado',active:true,
     cargos:[{name:attack,education:attack}],subjects:[{name:attack,coverage:'missing',topics:[attack]}],
     sources:[{title:attack,type:'oficial',url:'javascript:alert(1)'}],
     coverage:{percent:'0; background:url(javascript:alert(1))'},pending:[attack]
@@ -185,9 +186,29 @@ test('catálogo público não interpreta HTML/URLs maliciosos dos dados de edita
   assert.match(overlay.textContent,/onerror=alert/);
   assert.equal(overlay.querySelector('img'),null);
   assert.equal(overlay.querySelector('.contest-coverage i span').style.width,'0%');
-  overlay.querySelector('[data-contest-open="teste-seguro"]').click();
+  overlay.querySelector('[data-contest-open="tj-teste-seguro"]').click();
   assert.equal(overlay.querySelector('img'),null);
   assert.match(overlay.querySelector('.contest-detail').textContent,/onerror=alert/);
   assert.equal(overlay.querySelector('.contest-detail .contest-source[href="#"]')!==null,true);
   dom.window.close();
+});
+
+
+test('escopo do catálogo mantém tribunais, GMF, AMC e Conselheiro Tutelar de Maracanaú', () => {
+  const keep = [
+    {id:'tjce-2026',name:'Tribunal de Justiça do Ceará'},
+    {id:'tce-ce-monitoramento',name:'Tribunal de Contas do Estado do Ceará'},
+    {id:'trt8-2026',name:'Tribunal Regional do Trabalho da 8ª Região'},
+    {id:'tjpb-2026',name:'Tribunal de Justiça da Paraíba'},
+    {id:'amc-fortaleza',name:'AMC Fortaleza'},
+    {id:'gmf-fortaleza-monitoramento',name:'Guarda Municipal de Fortaleza'},
+    {id:'conselheiro-tutelar-maracanau-2023',name:'Conselheiro Tutelar — Maracanaú/CE'}
+  ];
+  const hide = [
+    {id:'alece-2026',name:'Assembleia Legislativa do Ceará'},
+    {id:'sefaz-ce-2026',name:'Secretaria da Fazenda do Ceará'},
+    {id:'prf-2021-policial-rodoviario-federal',name:'Polícia Rodoviária Federal'},
+  ];
+  assert.ok(keep.every(isInContestCatalogScope));
+  assert.ok(hide.every(item => !isInContestCatalogScope(item)));
 });
