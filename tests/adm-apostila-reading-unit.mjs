@@ -40,7 +40,7 @@ test('40 approved views load through the real compressed reader, with literal la
     assert.equal(webp.subarray(8,12).toString(),'WEBP',`${stem} integration image is WebP`);
     assert.ok(webp.length<220_000,`${stem} WebP stays optimized for delivery`);
    }
-  }else if(mode==='summary')assert.equal(d.querySelectorAll('.adm-guided-review-art').length,0,'other modules remain unchanged');
+  }else if(mode==='summary'){const comArtes=[2,3,4,5,6].includes(n);if(comArtes)assert.ok(d.querySelectorAll('.adm-guided-review-art').length>0,'módulo com artes publicadas mostra as artes');else assert.equal(d.querySelectorAll('.adm-guided-review-art').length,0,'other modules remain unchanged');}
   if(mode==='complete'){assert.ok(d.querySelectorAll('details.law').length>0);blocks+=d.querySelectorAll('details.law').length;}
  }
  assert.ok(blocks>150,'legislação recolhível das versões completas preservada');assert.equal(w.document.querySelectorAll('link[data-adm-apostila-style]').length,1);dom.window.close();
