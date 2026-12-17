@@ -3,7 +3,7 @@
 -- A questão excluída deixa de ser entregue e corrigida para todos; o arquivo em content/questoes não é alterado.
 --
 -- Ordem de publicação: aplicar no banco de Production ANTES de publicar o código.
--- (Sem a tabela, as questões continuam normais e o botão Excluir responde "banco ainda não preparado".)
+-- (Opcional: a primeira exclusão feita pelo administrador cria esta mesma tabela sozinha, como outros recursos da Central.)
 -- Reversão: DROP TABLE public.central_questoes_excluidas;  (as questões voltam a aparecer)
 BEGIN;
 CREATE TABLE IF NOT EXISTS public.central_questoes_excluidas (

@@ -295,13 +295,11 @@ test('exclusão: administrador exclui de vez; some do módulo e não pode mais s
   assert.equal((await excluir(adm, alvo, 'admin', 'adm', 4)).statusCode, 404, 'id de outro módulo não vale');
 });
 
-test('exclusão: sem a tabela (migração pendente) as questões seguem normais e o botão avisa 503', async () => {
+test('exclusão: sem a tabela as questões seguem normais e a primeira exclusão cria a tabela', async () => {
   const adm = await aluno({ plan: 'premium', role: 'admin', ends: new Date(Date.now() + 864e5 * 30) });
-  await db.exec('ALTER TABLE central_questoes_excluidas RENAME TO central_questoes_excluidas_x');
-  try {
-    assert.equal((await modulo(adm)).statusCode, 200);
-    assert.equal((await excluir(adm, IDS[0])).statusCode, 503);
-  } finally {
-    await db.exec('ALTER TABLE central_questoes_excluidas_x RENAME TO central_questoes_excluidas');
-  }
+  await db.exec('DROP TABLE central_questoes_excluidas');
+  assert.equal((await modulo(adm)).statusCode, 200);
+  assert.equal((await excluir(adm, IDS[0])).statusCode, 200);
+  const m = (await modulo(adm)).body;
+  assert.ok(!m.items.some(q => q.id === IDS[0]));
 });
