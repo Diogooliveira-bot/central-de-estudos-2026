@@ -235,7 +235,12 @@
     const erro = sess.erro[q.id] ? '<small class="bcqa-erro" role="alert">' + esc(sess.erro[q.id]) + '</small>' : '';
     const acao = feita ? '' : '<div class="bcqa-actions"><button type="button" class="bcqa-btn bcqa-primary" data-responder ' + (Number.isInteger(escolha) && !bloqueada && !ocupada ? '' : 'disabled') + '>' + (ocupada ? 'Corrigindo…' : 'Responder') + '</button>' + dica + erro + '</div>';
     const fb = feita ? '<div class="bcqa-feedback ' + (r.correct ? 'ok' : 'err') + (sess.novoFb === q.id ? ' bcqa-pop' : '') + '" role="status"><div class="bcqa-fb-head"><i aria-hidden="true">' + (r.correct ? '✓' : '✕') + '</i><strong>' + (r.correct ? 'Resposta correta' : 'Resposta incorreta · gabarito ' + (q.options.length === 2 ? q.options[r.answer] : LETRAS[r.answer])) + '</strong></div>' + (r.explanation ? '<p class="bcqa-fb-text"><span class="bcqa-fb-label">Comentário</span>' + esc(r.explanation) + '</p>' : '') + (r.lawRef ? '<span class="bcqa-base">Base: ' + esc(r.lawRef) + '</span>' : '') + '</div>' : '';
-    return '<section class="bcqa-q' + (sess.trocou ? ' bcqa-enter' : '') + '" data-i="' + i + '"><p class="bcqa-meta">QUESTÃO ' + nn(i + 1) + ' DE ' + sess.items.length + '</p>' + histHtml(q) + '<h3>' + esc(q.q) + '</h3><div class="bcqa-options" role="radiogroup" aria-label="Alternativas">' + ops + '</div>' + acao + fb + '</section>';
+    return '<section class="bcqa-q' + (sess.trocou ? ' bcqa-enter' : '') + '" data-i="' + i + '"><p class="bcqa-meta">QUESTÃO ' + nn(i + 1) + ' DE ' + sess.items.length + '</p>' + histHtml(q) + '<h3>' + esc(q.q) + '</h3><div class="bcqa-options" role="radiogroup" aria-label="Alternativas">' + ops + '</div>' + acao + fb + excluirHtml(q) + '</section>';
+  }
+  // Botão só para administrador (o servidor confere de novo). Exclusão definitiva, com confirmação.
+  function excluirHtml(q) {
+    const B = bank();
+    return B.podeExcluir && B.podeExcluir() ? '<div class="bcqa-admin"><button type="button" class="bcqa-btn bcqa-excluir" data-excluir>Excluir questão (administrador)</button>' + (sess.erro['x' + q.id] ? '<small class="bcqa-erro" role="alert">' + esc(sess.erro['x' + q.id]) + '</small>' : '') + '</div>' : '';
   }
   function mascote(pose) { return '<img class="bcqa-mascote" src="/assets/mascote/mascote-' + pose + '.webp" alt="" aria-hidden="true" width="40" height="96" loading="lazy" decoding="async">'; }
   function resultadoHtml(c) {
@@ -301,6 +306,15 @@
         if (r[j]) delete r[j]; else { r[j] = true; if (sess.sel[q.id] === j) sess.sel[q.id] = undefined; }
         redesenhar();
       }));
+      sec.querySelector('[data-excluir]')?.addEventListener('click', async () => {
+        if (!window.confirm('Excluir esta questão DE VEZ para todos os alunos? Não dá para desfazer por aqui.')) return;
+        const atual = sess, r = await bank().excluir(atual.disc, atual.n, q.id);
+        if (sess !== atual) return;
+        if (!r.ok) { sess.erro['x' + q.id] = r.mensagem; redesenhar(); return; }
+        sess.items = sess.items.filter(x => x.id !== q.id);
+        if (!sess.items.length) { abrirModulo(atual.disc, atual.n, fromModule); return; }
+        sess.i = Math.min(sess.i, sess.items.length - 1); sess.trocou = true; desenhar();
+      });
       sec.querySelector('[data-responder]')?.addEventListener('click', async () => {
         const j = sess.sel[q.id]; if (!Number.isInteger(j) || respondida(q) || sess.busy[q.id] || semCota(q)) return;
         const atual = sess; sess.busy[q.id] = true; delete sess.erro[q.id]; redesenhar();

@@ -328,3 +328,8 @@ html:is([data-bc-theme="dark"],[data-bc-theme="oled"]) .bcqa-pills .err{color:#f
 /* Percentual de acertos discreto (só na área de Questões) */
 .bcqa-card small.bcqa-acc{font-size:0.72rem;opacity:.8;color:var(--muted,#667e8d)}
 @media (min-width:700px){html.bc-ui-v1 .bcqa-overlay .bcqa-dialog .bcqa-card small.bcqa-acc{font-size:.95rem}}
+
+/* Botão de exclusão (só administrador) */
+.bcqa-admin{margin-top:14px;padding-top:10px;border-top:1px dashed rgba(180,60,60,.35)}
+.bcqa-excluir{color:#9a2b2b;border-color:rgba(154,43,43,.45);background:transparent;font-size:.85rem}
+@media (min-width:700px){html.bc-ui-v1 .bcqa-overlay .bcqa-dialog .bcqa-excluir{font-size:1.05rem;min-height:3rem}}
