@@ -53,6 +53,7 @@
       title:'TRT-8 2026 — Analista Judiciário, Área Judiciária',
       description:'Edital 01/2026 da FCC, com retificação de 08/10/2026. Conteúdos em auditoria; links e cobertura parcial.',
       subjectIds:['pt','rlm','cf','adm','civil','cpc'],
+      onlyExamSubjects:true,
       examSubjects:[
         {id:'trt8-pt',title:'Língua Portuguesa',subjectId:'pt',status:'partial',note:'Teoria disponível; correspondências por módulo em auditoria.'},
         {id:'trt8-rlm',title:'Matemática e Raciocínio lógico',subjectId:'rlm',status:'partial'},
