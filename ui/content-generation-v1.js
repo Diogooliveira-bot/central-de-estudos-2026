@@ -10,7 +10,7 @@
 (function (g) {
   'use strict';
   if (g.BCContentGeneration) return;
-  var GEN = { adm: 1, cf: 1, civil: 1, cpc: 1, cpp: 1, penal: 1, pt: 1, rlm: 1, info: 1, gmf: 1 };
+  var GEN = { adm: 2, cf: 1, civil: 1, cpc: 1, cpp: 1, penal: 1, pt: 1, rlm: 1, info: 1, gmf: 1 };
   var NAMES = {
     'direito penal': 'penal', 'direito processual penal': 'cpp', 'direito constitucional': 'cf', 'direito administrativo': 'adm',
     'direito civil': 'civil', 'direito processual civil': 'cpc', 'portugues': 'pt', 'lingua portuguesa': 'pt',

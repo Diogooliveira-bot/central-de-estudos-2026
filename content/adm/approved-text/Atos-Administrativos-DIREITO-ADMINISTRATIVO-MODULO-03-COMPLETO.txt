@@ -64,9 +64,9 @@ Competência: regras legais
 
 A Lei 9.784/99 estabelece que a competência é irrenunciável e deve ser exercida pelo órgão a que foi atribuída, ressalvadas delegação e avocação legalmente admitidas. A delegação pode alcançar órgão ou titular sem subordinação hierárquica, se não houver impedimento legal e houver conveniência ligada a circunstâncias técnicas, sociais, econômicas, jurídicas ou territoriais.
 
-Não pode delegar — art. 13edição de atos normativos; decisão de recursos administrativos; matérias de competência exclusiva.
+Não pode delegar — art. 13: edição de atos normativos; decisão de recursos administrativos; matérias de competência exclusiva.
 
-Avocação — art. 15excepcional, temporária, por motivos relevantes e justificados, de competência de órgão hierarquicamente inferior.
+Avocação — art. 15: excepcional, temporária, por motivos relevantes e justificados, de competência de órgão hierarquicamente inferior.
 
 O ato de delegação e sua revogação devem ser publicados no meio oficial; deve especificar matéria, poderes, limites, duração, objetivos e recurso cabível. A delegação é revogável a qualquer tempo e a decisão praticada por delegação é considerada editada pelo delegado.
 
@@ -312,7 +312,12 @@ Art. 54: 5 anos para ato favorável, salvo má-fé; trato contínuo conta do pri
 
 Artigos para ler
 
-Lei 9.784/99 · arts. 2º e 11–17princípios, competência, delegação e avocação Lei 9.784/99 · art. 22forma e formalismo moderado Lei 9.784/99 · art. 50hipóteses e padrão de motivação Lei 9.784/99 · arts. 53–55anulação, revogação, decadência e convalidação LINDB · arts. 20–24 e 30consequências, transição, orientações da época e segurança jurídica CF · art. 37, caputlegalidade, impessoalidade, moralidade, publicidade e eficiência
+• Lei 9.784/99 · arts. 2º e 11–17 — princípios, competência, delegação e avocação
+• Lei 9.784/99 · art. 22 — forma e formalismo moderado
+• Lei 9.784/99 · art. 50 — hipóteses e padrão de motivação
+• Lei 9.784/99 · arts. 53–55 — anulação, revogação, decadência e convalidação
+• LINDB · arts. 20–24 e 30 — consequências, transição, orientações da época e segurança jurídica
+• CF · art. 37, caput — legalidade, impessoalidade, moralidade, publicidade e eficiência
 
 REVISÃO 5–10 MIN
 
