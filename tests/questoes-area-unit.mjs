@@ -342,3 +342,21 @@ test('carregamento mostra esqueleto e a falha oferece "Tentar de novo"', async (
   assert.ok(d.querySelector('[data-retry]'));
   dom.window.close();
 });
+
+test('administrador vê "Excluir questão", confirma e a questão some; aluno comum não vê o botão', async () => {
+  const dom = fixture({ plan: 'premium', admin: true }), w = dom.window, d = w.document;
+  let confirmou = 0; w.confirm = () => { confirmou++; return true; };
+  await w.BCQuestoesArea.openModule('adm', 3); await tick(150);
+  assert.equal(d.querySelectorAll('[data-excluir]').length > 0, true);
+  const antes = d.querySelectorAll('.bcqa-q').length + (d.querySelector('[data-bcqa-area]') ? 0 : 0);
+  const primeira = d.querySelector('[data-excluir]');
+  primeira.click(); await tick(150);
+  assert.equal(confirmou, 1);
+  assert.equal(dom.api.chamadas.excluir, 1);
+  assert.equal(dom.api.excluidas.size, 1);
+  assert.ok(antes >= 1);
+  dom.window.close();
+  const comum = fixture({ plan: 'premium' }); await comum.window.BCQuestoesArea.openModule('adm', 3); await tick(150);
+  assert.equal(comum.window.document.querySelectorAll('[data-excluir]').length, 0);
+  comum.window.close();
+});

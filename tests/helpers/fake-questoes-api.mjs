@@ -1,8 +1,9 @@
 // Servidor de mentira de /api/questoes para testes do navegador/jsdom.
 // Reproduz o contrato real (enunciados sem gabarito; correção só em "responder"; limite diário do Gratuito).
-export function installFakeQuestoesApi(w, { plan = 'free', limit = 5, answered = [], falhar = null } = {}) {
+export function installFakeQuestoesApi(w, { plan = 'free', limit = 5, answered = [], falhar = null, admin = false } = {}) {
   const usados = new Set(answered);
-  const chamadas = { responder: 0, modulo: 0, uso: 0 };
+  const chamadas = { responder: 0, modulo: 0, uso: 0, excluir: 0 };
+  const excluidas = new Set();
   const usage = () => plan === 'free'
     ? { plan: 'free', enabled: true, limit, used: usados.size, remaining: Math.max(0, limit - usados.size), answeredToday: [...usados], resetsAt: '00:00 America/Sao_Paulo' }
     : { plan, limit: null, used: 0, remaining: null, answeredToday: [] };
@@ -16,8 +17,14 @@ export function installFakeQuestoesApi(w, { plan = 'free', limit = 5, answered =
     if (action === 'modulo') {
       chamadas.modulo++;
       const items = (w.BC_QUESTOES?.[u.searchParams.get('disc')]?.[Number(u.searchParams.get('n'))] || [])
-        .map(q => ({ id: q.id, q: q.q, options: q.options.slice(), origem: q.origem }));
-      return items.length ? json(200, { items, usage: usage() }) : json(404, { error: 'Módulo sem questões' });
+        .filter(q => !excluidas.has(q.id)).map(q => ({ id: q.id, q: q.q, options: q.options.slice(), origem: q.origem }));
+      return items.length ? json(200, { items, usage: usage(), podeExcluir: admin }) : json(404, { error: 'Módulo sem questões' });
+    }
+    if (action === 'excluir') {
+      chamadas.excluir++;
+      if (!admin) return json(403, { error: 'Somente administradores podem excluir questões' });
+      excluidas.add(JSON.parse(opts.body || '{}').id);
+      return json(200, { ok: true });
     }
     if (action === 'responder') {
       chamadas.responder++;
@@ -33,5 +40,5 @@ export function installFakeQuestoesApi(w, { plan = 'free', limit = 5, answered =
     }
     return json(400, {});
   };
-  return { chamadas, usados };
+  return { chamadas, usados, excluidas };
 }

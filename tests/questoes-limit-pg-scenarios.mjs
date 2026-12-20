@@ -16,7 +16,7 @@ function sql(strings, ...values) {
   return db.query(text, values.map(v => v instanceof Date ? v.toISOString() : v)).then(r => r.rows);
 }
 const handler = createQuestoesHandler({
-  requireSession: async req => req.userId ? { ok: true, sql, user: { id: req.userId } } : { ok: false, status: 401, error: 'Sessão necessária' },
+  requireSession: async req => req.userId ? { ok: true, sql, user: { id: req.userId, role: req.role || 'aluno' } } : { ok: false, status: 401, error: 'Sessão necessária' },
 });
 function res() { return { headers: {}, setHeader(k, v) { this.headers[k] = v; }, end(v) { this.body = v ? JSON.parse(v) : null; } }; }
 async function call(req) { const r = res(); await handler({ headers: { host: 'app.example', origin: 'https://app.example' }, ...req }, r); return r; }
@@ -262,4 +262,44 @@ test('ctb (Certo/Errado): lista pública sem gabarito; escolha 0/1 corrige; esco
   // as duas respostas inválidas acima não gastaram cota: restam 3 das 5 do dia
   for (let i = 2; i < 5; i++) assert.equal((await responder(id, banco[i].id, 0, 'ctb', 1)).statusCode, 200);
   assert.equal((await responder(id, banco[5].id, 0, 'ctb', 1)).statusCode, 429);
+});
+
+// ---- exclusão definitiva pelo administrador (migração 012) ----
+const excluir = (userId, id, role = 'admin', disc = 'adm', n = 3) => call({ method: 'POST', query: { action: 'excluir' }, body: { disc, n, id, choice: 0 }, userId, role });
+const moduloComo = (userId, role, disc = 'adm', n = 3) => call({ method: 'GET', query: { action: 'modulo', disc, n: String(n) }, userId, role });
+
+test('exclusão: aluno comum não consegue excluir (403) e a questão continua', async () => {
+  const comum = await aluno({ plan: 'premium', ends: new Date(Date.now() + 864e5 * 30) });
+  const alvo = IDS[IDS.length - 1];
+  const r = await excluir(comum, alvo, 'aluno');
+  assert.equal(r.statusCode, 403);
+  const m = await modulo(comum);
+  assert.ok(m.body.items.some(q => q.id === alvo));
+  assert.equal(m.body.podeExcluir, false);
+});
+
+test('exclusão: administrador exclui de vez; some do módulo e não pode mais ser respondida', async () => {
+  const adm = await aluno({ plan: 'premium', role: 'admin', ends: new Date(Date.now() + 864e5 * 30) });
+  const aluno1 = await aluno({ plan: 'premium', ends: new Date(Date.now() + 864e5 * 30) });
+  const alvo = IDS[IDS.length - 1];
+  const antes = (await moduloComo(adm, 'admin')).body;
+  assert.equal(antes.podeExcluir, true);
+  const r = await excluir(adm, alvo);
+  assert.equal(r.statusCode, 200);
+  assert.equal((await excluir(adm, alvo)).statusCode, 200, 'repetir é inofensivo');
+  const depois = (await modulo(aluno1)).body;
+  assert.equal(depois.items.length, antes.items.length - 1);
+  assert.ok(!depois.items.some(q => q.id === alvo));
+  assert.equal((await responder(aluno1, alvo)).statusCode, 404);
+  assert.equal((await excluir(adm, 'adm-m03-inexistente')).statusCode, 404);
+  assert.equal((await excluir(adm, alvo, 'admin', 'adm', 4)).statusCode, 404, 'id de outro módulo não vale');
+});
+
+test('exclusão: sem a tabela as questões seguem normais e a primeira exclusão cria a tabela', async () => {
+  const adm = await aluno({ plan: 'premium', role: 'admin', ends: new Date(Date.now() + 864e5 * 30) });
+  await db.exec('DROP TABLE central_questoes_excluidas');
+  assert.equal((await modulo(adm)).statusCode, 200);
+  assert.equal((await excluir(adm, IDS[0])).statusCode, 200);
+  const m = (await modulo(adm)).body;
+  assert.ok(!m.items.some(q => q.id === IDS[0]));
 });

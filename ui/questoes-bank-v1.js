@@ -35,6 +35,7 @@
       return { status: r.status, ok: r.ok, corpo };
     } catch (_) { return { status: 0, ok: false, corpo: null }; }
   }
+  let admin = false;   // o servidor só avisa 'podeExcluir' para administrador
   function guardarUso(u) { if (u && typeof u === 'object') ultimoUso = u; }
   // Enunciados do módulo (sem gabarito). Devolve [] e deixa o motivo em erro().
   function carregar(disc, n) {
@@ -45,6 +46,7 @@
       delete pending[key];
       if (r.ok && r.corpo && Array.isArray(r.corpo.items) && r.corpo.items.length) {
         modulosCache[key] = r.corpo.items; ultimoErro = null; guardarUso(r.corpo.usage);
+        if (r.corpo.podeExcluir === true) admin = true;
         return r.corpo.items;
       }
       ultimoErro = { status: r.status, mensagem: r.status === 404 ? 'As questões deste módulo ainda não estão disponíveis.' : msgPorStatus(r.status) };
@@ -81,5 +83,18 @@
     if (r.ok && r.corpo && r.corpo.usage) guardarUso(r.corpo.usage);
     return usage();
   }
-  g.BCQuestoes = Object.freeze({ version: VERSION, nomes: NOMES, modulos, has, get: carregar, answer: responder, usage, carregarUso, erro });
+  // Exclusão definitiva (só administrador; o servidor confere de novo).
+  async function excluir(disc, n, id) {
+    const r = await chamar(API + '?action=excluir', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ disc, n: Number(n), id })
+    });
+    if (r.ok && r.corpo && r.corpo.ok === true) {
+      const key = disc + ':' + Number(n);
+      if (Array.isArray(modulosCache[key])) modulosCache[key] = modulosCache[key].filter(q => q.id !== id);
+      return { ok: true };
+    }
+    return { ok: false, status: r.status, mensagem: (r.corpo && r.corpo.error) || 'Não foi possível excluir agora. Tente de novo.' };
+  }
+  g.BCQuestoes = Object.freeze({ excluir, podeExcluir: () => admin, version: VERSION, nomes: NOMES, modulos, has, get: carregar, answer: responder, usage, carregarUso, erro });
 })(window);
