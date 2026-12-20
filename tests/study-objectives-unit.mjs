@@ -449,7 +449,10 @@ test('carreira e edital não escondem disciplinas e Informática entra nas trilh
   const hidden = [...w.document.querySelectorAll('#subjects > .subject')].filter((s) => s.hidden || s.classList.contains('study-objective-hidden'));
   assert.equal(hidden.length, 0, 'nenhuma disciplina escondida');
   w.CentralStudyObjectives.setActive('exam-tjpb-2026-analista-judiciaria'); await settle(w);
-  assert.equal([...w.document.querySelectorAll('#subjects > .subject')].filter((s) => s.hidden).length, 0);
+  // TJPB: lista estrita do edital (pedido do proprietário) — só as disciplinas do edital ficam visíveis; as demais saem.
+  const tjpbVisiveis = [...w.document.querySelectorAll('#subjects > .subject')].filter((s) => !s.hidden).map((s) => s.dataset.id);
+  assert.ok(tjpbVisiveis.length > 0);
+  assert.ok(tjpbVisiveis.every((id) => ['pt','cf','adm','civil','cpc','penal','cpp'].includes(id)), 'só disciplinas do edital: ' + tjpbVisiveis);
   dom.window.close();
 });
 
