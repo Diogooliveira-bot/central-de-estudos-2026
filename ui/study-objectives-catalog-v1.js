@@ -34,6 +34,7 @@
       title:'TJPB 2026 — Analista Judiciário, Área Judiciária',
       description:'Catálogo baseado no conteúdo programático oficial do Diário da Justiça de 20/10/2026.',
       subjectIds:['pt','cf','adm','civil','cpc','penal','cpp'],
+      onlyExamSubjects:true,
       examSubjects:[
         { id:'tjp-pt', title:'Língua Portuguesa', subjectId:'pt' },
         { id:'tjp-ethics', title:'Ética e Gestão no Serviço Público', status:'preparation' },

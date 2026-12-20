@@ -1,5 +1,5 @@
 {
-  "source": "Diário da Justiça Eletrônico do TJPB, edição nº 17.456, publicada em 20/10/2026, Anexo I, pp. 27–29.",
+  "source": "Diário da Justiça Eletrônico do TJPB, edição nº 17.456, publicada em 20/10/2026, Anexo I, pp. 27–29; conferido com o Edital nº 01/2026 retificado em 12/11/2026 (site da FGV).",
   "subjects": [
     {
       "id": "tjp-pt",
@@ -407,23 +407,7 @@
         },
         {
           "number": "7.1",
-          "text": "Lei nº 8.429/1992 e suas alterações (Lei de",
-          "organizational": false,
-          "id": "tjp-ethics-7-1",
-          "moduleIds": [],
-          "coverage": "preparation"
-        },
-        {
-          "number": "",
-          "text": "Improbidade Administrativa:",
-          "organizational": true,
-          "id": "tjp-ethics-section-30",
-          "moduleIds": [],
-          "coverage": "preparation"
-        },
-        {
-          "number": "7.1",
-          "text": ")",
+          "text": "Lei nº 8.429/1992 e suas alterações (Lei de Improbidade Administrativa)",
           "organizational": false,
           "id": "tjp-ethics-7-1",
           "moduleIds": [],

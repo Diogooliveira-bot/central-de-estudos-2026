@@ -257,3 +257,16 @@ test('Ética AMC reconhece a teoria completa do módulo unificado sem perder pro
  assert.equal(read(),true);
  dom.window.close();
 });
+
+test('TJPB: ids únicos e nenhum item quebrado no meio de uma frase (conferido com o edital da FGV)',()=>{
+ for(const subject of catalog.subjects){
+  const ids=subject.items.map(item=>item.id);
+  assert.equal(new Set(ids).size,ids.length,'ids repetidos em '+subject.id);
+  for(const item of subject.items){
+   assert.ok(!/^[)\],;.]/.test(item.text),'item começa no meio de frase: '+subject.id+' '+item.number);
+   assert.ok(!/\((?:[^)]*)$/.test(item.text),'parêntese aberto: '+subject.id+' '+item.number+' '+item.text);
+  }
+ }
+ const ethics=catalog.subjects.find(subject=>subject.id==='tjp-ethics').items;
+ assert.ok(ethics.some(item=>item.text==='Lei nº 8.429/1992 e suas alterações (Lei de Improbidade Administrativa)'));
+});
