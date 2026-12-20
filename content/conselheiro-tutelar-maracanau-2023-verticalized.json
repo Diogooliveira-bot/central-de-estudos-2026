@@ -20,8 +20,8 @@
   "summary": "Preparação baseada no Edital nº 001/2023 e na Resolução nº 21/2023 do CMDCA, referentes à escolha para o mandato 2024–2028. Referência histórica, não é novo concurso aberto. A prova objetiva teve 60 questões de múltipla escolha, 2 pontos cada (120 pontos; mínimo 72). A redação valeu 100 pontos, com mínimo 60. O edital não distribui as questões por disciplina, portanto a Central não atribui pesos por matéria. O edital apresenta divergência na referência à Lei Municipal nº 3.355 (menciona 2021 na fundamentação e 2023 em outros itens) e também cita a Lei nº 3.012/2021 para o regime da função; essa legislação municipal não integra o conteúdo programático do item 6.1.",
   "pending": [
     "Aguardar novo edital oficial de escolha em Maracanaú e atualizar o programa histórico quando houver publicação.",
-    "Não criar questões nem novos materiais de Lei em Dia; aproveitar apenas módulos existentes e manter lacunas de conteúdo como Em produção.",
-    "Conferir em fonte legislativa municipal primária o ano correto da Lei Municipal nº 3.355, pois o próprio texto do Edital nº 001/2023 apresenta referências divergentes (2021 e 2023)."
+    "Conferir em fonte legislativa municipal primária o ano correto da Lei Municipal nº 3.355: o PDF oficial do Edital nº 001/2023 (conferido em dez/2026) traz referências divergentes no próprio texto (\"de 21 de março de 2021\" no preâmbulo e \"3.355/2023\" nos itens 1.4, 1.10 e seguintes).",
+    "Falta o roteiro de Redação (sem banco de questões). O programa de Português e Informática segue sem detalhamento no edital."
   ],
   "sources": [
     {
@@ -100,6 +100,62 @@
               "status": "approved",
               "scope": "partial",
               "evidence": "O módulo existente aborda a proteção constitucional da criança e do adolescente e a prioridade absoluta (art. 227). A cobertura é parcial e não substitui o estudo integral do ECA."
+            },
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m01",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            },
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m02",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            },
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m03",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            },
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m04",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            },
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m05",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            },
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m06",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            },
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m07",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
             }
           ],
           "supplement": null
@@ -107,7 +163,16 @@
         {
           "id": "maracanau-eca-02",
           "title": "Lei nº 12.318/2010 — Alienação Parental",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m08",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            }
+          ],
           "supplement": null
         },
         {
@@ -119,25 +184,61 @@
         {
           "id": "maracanau-eca-04",
           "title": "Lei nº 14.344/2022 — Lei Henry Borel",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m08",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            }
+          ],
           "supplement": null
         },
         {
           "id": "maracanau-eca-05",
           "title": "Lei nº 13.010/2014 — Lei Menino Bernardo",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m08",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            }
+          ],
           "supplement": null
         },
         {
           "id": "maracanau-eca-06",
           "title": "Lei nº 13.257/2016 — Marco Legal da Primeira Infância",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m08",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            }
+          ],
           "supplement": null
         },
         {
           "id": "maracanau-eca-07",
           "title": "Lei nº 13.431/2017 — Escuta Protegida",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m08",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            }
+          ],
           "supplement": null
         },
         {
@@ -182,6 +283,14 @@
               "status": "approved",
               "scope": "partial",
               "evidence": "O módulo existente cobre fundamentos constitucionais da assistência social e o benefício de prestação continuada. A cobertura é parcial; a lei orgânica precisa de conferência própria."
+            },
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m09",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
             }
           ],
           "supplement": null
@@ -197,6 +306,14 @@
               "status": "approved",
               "scope": "partial",
               "evidence": "O módulo existente aborda a organização constitucional da assistência social. A cobertura é parcial e não substitui a Lei nº 12.435/2011."
+            },
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m09",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
             }
           ],
           "supplement": null
@@ -217,7 +334,16 @@
         {
           "id": "maracanau-educacao-01",
           "title": "Lei nº 9.394/1996 — Lei de Diretrizes e Bases da Educação Nacional (LDB)",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m11",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
+            }
+          ],
           "supplement": null
         }
       ]
@@ -254,6 +380,14 @@
               "status": "approved",
               "scope": "partial",
               "evidence": "O módulo existente aborda a estrutura constitucional e as diretrizes do SUS. Cobertura parcial."
+            },
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m10",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões de letra da lei (20) e Lei em Dia conferidas contra o texto compilado do Planalto, com revisão independente (dez/2026)."
             }
           ],
           "supplement": null
@@ -334,7 +468,16 @@
         {
           "id": "maracanau-sipia-01",
           "title": "Sistema de Informações e Proteção da Infância e Adolescência — SIPIA",
-          "links": [],
+          "links": [
+            {
+              "subjectId": "eca",
+              "moduleId": "eca-m12",
+              "chapterId": null,
+              "status": "approved",
+              "scope": "partial",
+              "evidence": "Questões e itens conferidos contra o Manual do Novo SIPIA (Ministério dos Direitos Humanos e da Cidadania), com revisão independente (dez/2026)."
+            }
+          ],
           "supplement": null
         }
       ]
