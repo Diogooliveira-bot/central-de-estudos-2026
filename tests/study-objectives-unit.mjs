@@ -453,6 +453,11 @@ test('carreira e edital não escondem disciplinas e Informática entra nas trilh
   const tjpbVisiveis = [...w.document.querySelectorAll('#subjects > .subject')].filter((s) => !s.hidden).map((s) => s.dataset.id);
   assert.ok(tjpbVisiveis.length > 0);
   assert.ok(tjpbVisiveis.every((id) => ['pt','cf','adm','civil','cpc','penal','cpp'].includes(id)), 'só disciplinas do edital: ' + tjpbVisiveis);
+  w.CentralStudyObjectives.setActive('exam-trt8-2026-analista-judiciaria'); await settle(w);
+  // TRT-8: mesma regra do TJPB — só as disciplinas do edital (Português, Raciocínio, CF, Adm, Civil, Proc. Civil).
+  const trtVisiveis = [...w.document.querySelectorAll('#subjects > .subject')].filter((s) => !s.hidden).map((s) => s.dataset.id);
+  assert.ok(trtVisiveis.length > 0);
+  assert.ok(trtVisiveis.every((id) => ['pt','rlm','cf','adm','civil','cpc'].includes(id)), 'TRT-8 só disciplinas do edital: ' + trtVisiveis);
   dom.window.close();
 });
 
