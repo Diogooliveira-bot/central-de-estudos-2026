@@ -282,7 +282,8 @@ html.bc-ui-v1 #subjects .subject[data-id="adm"] .adm-cf-oriented>.adm-reading-fo
 @media (min-width:701px){
  html.bc-ui-v1 .bc-reading-appearance #adm-native-reader .adm-reading-table,
  #adm-native-reader .adm-reading-table{min-width:0}
- #adm-native-reader .adm-reading-table :is(th,td){min-width:4rem;overflow-wrap:break-word;hyphens:auto}
+ #adm-native-reader .adm-reading-table :is(th,td){min-width:4rem;overflow-wrap:anywhere}
+ #adm-native-reader .adm-reading-table :is(th,td):first-child{min-width:7em}
  #adm-native-reader .adm-reading-table[style*="--adm-table-columns:4"]{font-size:.7em}
  #adm-native-reader .adm-reading-table[style*="--adm-table-columns:5"]{font-size:.54em}
 }
