@@ -49,7 +49,7 @@ async function load(number,mode){
  styles();const key=number+':'+mode;
  if(pending.has(key))return pending.get(key);
  const task=(async()=>{
-  if(!g.ADM_APOSTILA_PACKED?.[key])await script('/content/adm/m'+String(number).padStart(2,'0')+'-apostila-'+mode+'.js?v=20261108adm1',()=>!!g.ADM_APOSTILA_PACKED?.[key]);
+  if(!g.ADM_APOSTILA_PACKED?.[key])await script('/content/adm/m'+String(number).padStart(2,'0')+'-apostila-'+mode+'.js?v='+(number===3&&mode==='complete'?'20261220adm3fix1':'20261108adm1'),()=>!!g.ADM_APOSTILA_PACKED?.[key]);
   const originalHtml=await decompress(g.ADM_APOSTILA_PACKED[key]);
   if(mode==='complete')return originalHtml;
   if(!g.ADM_SUBMITTED_REVIEW?.[number]){
