@@ -97,3 +97,13 @@ html body :is(.adm-table-scroll,.cf-apostila-table-scroll,.bc-native-table-wrap,
 /* Modo noturno: a folha da apostila acompanha o fundo escuro (antes ficava branca atrás do texto claro). */
 html[data-bc-reading-mode="night"] :is(.bc-native-article,.bc-universal-sheet,.bc-native-reader-body,.cpc-apostila,.cf-apostila,.bc-bens-flow,.bc-m01-paper,.bc-apostila-paper,.bc-apostila-teoria):not(#sk1):not(#sk2){background:var(--bc-reading-paper,#252525)!important;color:var(--sk-ink)!important}
 html[data-bc-reading-mode="night"] .bc-table-scroll{background:transparent}
+
+/* Tablet e telas largas: tabelas das apostilas dividem a largura da tela (sem largura mínima de 420/640 px, que cortava colunas
+   no tablet com a escala da interface). Em celular continua o formato de cartões / rolagem lateral. */
+@media (min-width:701px){
+ html body .bc-native-reader-body .bc-table-scroll>table{min-width:0!important;width:100%!important;table-layout:auto}
+ html body .bc-native-reader-body .bc-table-scroll :is(th,td){min-width:0!important;overflow-wrap:anywhere}
+ html body .bc-native-reader-body .bc-table-scroll :is(th,td):first-child{min-width:7em!important}
+ html body .bc-native-reader-body .bc-table-scroll>table:has(tr>:nth-child(4)){font-size:.74em!important}
+ html body .bc-native-reader-body .bc-table-scroll>table:has(tr>:nth-child(5)){font-size:.62em!important}
+}
