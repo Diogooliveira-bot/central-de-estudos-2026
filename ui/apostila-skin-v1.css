@@ -107,3 +107,10 @@ html[data-bc-reading-mode="night"] .bc-table-scroll{background:transparent}
  html body .bc-native-reader-body .bc-table-scroll>table:has(tr>:nth-child(4)){font-size:.74em!important}
  html body .bc-native-reader-body .bc-table-scroll>table:has(tr>:nth-child(5)){font-size:.62em!important}
 }
+
+/* Tablet e telas largas: a leitura de todas as disciplinas usa a mesma largura da de Direito Administrativo (1000 px), sem coluna estreita no meio. */
+@media (min-width:701px){
+ html body :is(#bc-leitura-larga,.bc-native-reader-overlay) .bc-native-article{width:min(100%,1000px)!important;max-width:1000px!important}
+ html body :is(#bc-leitura-larga,.bc-native-reader-overlay) .bc-native-article :is(.cpp-visual-pilot,.penal-visual-preview){width:100%!important;max-width:none!important}
+ html body :is(#bc-leitura-larga,.bc-native-reader-overlay) .bc-native-article :is(.cppv-hero>p,.lead){max-width:none!important}
+}
