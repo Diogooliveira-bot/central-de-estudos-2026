@@ -114,3 +114,16 @@ html[data-bc-reading-mode="night"] .bc-table-scroll{background:transparent}
  html body :is(#bc-leitura-larga,.bc-native-reader-overlay) .bc-native-article :is(.cpp-visual-pilot,.penal-visual-preview){width:100%!important;max-width:none!important}
  html body :is(#bc-leitura-larga,.bc-native-reader-overlay) .bc-native-article :is(.cppv-hero>p,.lead){max-width:none!important}
 }
+
+/* Tablet (toque): Português, Informática, Trânsito e Raciocínio Lógico usam a mesma letra grande da leitura de Direito Administrativo. */
+@media (min-width:700px) and (any-pointer:coarse){
+ html.bc-tablet-device :is(.pt-doc,.bc-info-reader-content,.transito-chapter-content,.transito-prose,.rlm-native-article,.rlm-reader-article) :is(p,li,blockquote,td,th,dd,dt){font-size:1.9rem!important;line-height:1.8!important}
+ html.bc-tablet-device :is(.pt-doc,.bc-info-reader-content,.transito-chapter-content,.rlm-native-article,.rlm-reader-article) h1{font-size:2.35rem!important}
+ html.bc-tablet-device :is(.pt-doc,.bc-info-reader-content,.transito-chapter-content,.rlm-native-article,.rlm-reader-article) h2{font-size:3.1rem!important}
+ html.bc-tablet-device :is(.pt-doc,.bc-info-reader-content,.transito-chapter-content,.rlm-native-article,.rlm-reader-article) h3{font-size:2.45rem!important}
+ html.bc-tablet-device .bc-info-reader-content{max-width:none!important}
+ html.bc-tablet-device #centralPortugueseReader .bc-native-article{font-size:1.9rem!important;line-height:1.8!important}
+ html.bc-tablet-device #centralPortugueseReader .bc-native-article :is(p,li,blockquote,td,th){font-size:1em!important;line-height:1.8!important}
+ html.bc-tablet-device :is(.bc-info-reader-content,.transito-chapter-content) table :is(td,th){font-size:1.4rem!important;line-height:1.5!important;overflow-wrap:anywhere}
+ html.bc-tablet-device :is(.bc-info-reader-content,.transito-chapter-content) table{display:table!important;width:100%!important;table-layout:auto}
+}
