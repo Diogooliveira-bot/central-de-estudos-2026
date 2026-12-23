@@ -1,0 +1,85 @@
+name: Vade Mecum — leis do edital Conselheiro Tutelar
+
+on:
+  push:
+    branches:
+      - feat/vade-conselheiro-tutelar-laws
+    paths:
+      - "scripts/build-vade-conselheiro-laws.mjs"
+      - "data/vade-conselheiro-tutelar-maracanau.json"
+      - "tests/vade-conselheiro-*.mjs"
+      - "package.json"
+      - ".github/workflows/vade-conselheiro-import.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vade-conselheiro-import
+  cancel-in-progress: false
+
+jobs:
+  import-and-validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout da branch de implementação
+        uses: actions/checkout@v4
+        with:
+          ref: feat/vade-conselheiro-tutelar-laws
+          fetch-depth: 0
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Importar textos oficiais do Planalto
+        run: npm run vade:conselheiro:build
+
+      - name: Validar manifesto e importador
+        run: npm run test:vade-conselheiro
+
+      - name: Verificar estrutura e conteúdo importado
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import vm from 'node:vm';
+          import zlib from 'node:zlib';
+          const html = fs.readFileSync('tools/vade.html', 'utf8');
+          const groupMatch = html.match(/const LAW_GROUPS=(\[[\s\S]*?\]);/);
+          if (!groupMatch) throw new Error('LAW_GROUPS ausente');
+          const groups = JSON.parse(groupMatch[1]);
+          const payloadMatch = html.match(/<script id="vm-offline-law-data" type="text\/plain">([^<]+)<\/script>/);
+          if (!payloadMatch) throw new Error('Payload offline ausente');
+          const data = JSON.parse(zlib.gunzipSync(Buffer.from(payloadMatch[1], 'base64')).toString('utf8'));
+          const ids = ['eca','alienacao-parental','loas','ldb','henry-borel','menino-bernardo','primeira-infancia','escuta-protegida','sus'];
+          const category = groups.find(g => g.id === 'infancia-assistencia-saude');
+          if (!category || category.laws.length !== ids.length) throw new Error('Grupo ou lista de leis incompleta');
+          for (const id of ids) {
+            const law = data[id];
+            if (!law || !Array.isArray(law.articles) || !law.articles.length) throw new Error('Texto sem artigos: ' + id);
+            if (!category.laws.some(x => x.id === id)) throw new Error('Lei ausente da navegação: ' + id);
+            for (const article of law.articles) {
+              if (!article.id || !article.label || !Array.isArray(article.paragraphs) || !article.paragraphs.length) throw new Error('Artigo inválido: ' + id);
+            }
+          }
+          console.log(JSON.stringify(ids.map(id => ({id, articles:data[id].articles.length})), null, 2));
+          NODE
+
+      - name: Commitar base offline atualizada
+        run: |
+          if ! git diff --quiet -- tools/vade.html; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add tools/vade.html
+            git commit -m "feat(vade): import official Conselheiro Tutelar laws"
+            git push origin HEAD:feat/vade-conselheiro-tutelar-laws
+          else
+            echo "A base offline já estava atualizada."
+          fi
